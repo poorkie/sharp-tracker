@@ -9766,8 +9766,8 @@
   "idx": 0,
   "market_type": "child_moneyline",
   "pick": "Team Yandex (Map 2)",
-  "pnl_100": null,
-  "result": null,
+  "pnl_100": -100.0,
+  "result": "LOSS",
   "sport": "dota2",
   "url": "https://polymarket.com/event/dota2-ty-liquid-2026-11-28",
   "venues": {
@@ -9775,6 +9775,7 @@
     "ask": 0.61,
     "ask_size": 556.0,
     "fee": 0.0167,
+    "pnl_100": -100.0,
     "status": "ok",
     "team": "Team Yandex",
     "ticker": "KXDOTA2MAP-26NOV280630LIQUIDTY-2-TY",
@@ -9783,6 +9784,7 @@
    "pmus": {
     "ask": 0.62,
     "market": "astatc-dota2-ty-liquid-2026-11-28-game2",
+    "pnl_100": -100.0,
     "raw_ask": 0.62,
     "raw_bid": 0.61,
     "side": 0,
@@ -9829,6 +9831,50 @@
     "market": "aec-dota2-1win-pari-2026-11-28",
     "raw_ask": 0.28,
     "raw_bid": 0.26,
+    "side": 0,
+    "status": "ok",
+    "url": "https://polymarket.us/event/dota2-1win-pari-2026-11-28"
+   }
+  }
+ },
+ {
+  "alerted_at": "2026-11-28T14:40:16.523146+00:00",
+  "cid": "0x9f343fd459237ff55dd9f4e23856cd311170462440ba501e39bf63a3632d8bc5",
+  "delay_s": -59,
+  "elite_n": 1491,
+  "elite_price": 0.3834,
+  "elite_roi": 0.0886,
+  "elite_ts": "2026-11-28T14:41:15+00:00",
+  "elite_usd": 6594.84,
+  "elite_wallets": [
+   "0x87da2f16cf98af9b3e2f6ba6d9c4c470815b53d1"
+  ],
+  "event_title": "Dota 2: 1win vs PARIVISION (BO3) - BLAST Slam Playoffs",
+  "fill_price": 0.42,
+  "fill_usd_available": 5058.48,
+  "id": "0x9f343fd4-0-1795876816",
+  "idx": 0,
+  "market_type": "child_moneyline",
+  "pick": "1win (Map 1)",
+  "pnl_100": null,
+  "result": null,
+  "sport": "dota2",
+  "url": "https://polymarket.com/event/dota2-1win-pari-2026-11-28",
+  "venues": {
+   "kalshi": {
+    "ask": 0.41,
+    "ask_size": 30.0,
+    "fee": 0.0169,
+    "status": "ok",
+    "team": "1win",
+    "ticker": "KXDOTA2MAP-26NOV281000PARI1WIN-1-1WIN",
+    "url": "https://kalshi.com/markets/kxdota2map"
+   },
+   "pmus": {
+    "ask": 0.43,
+    "market": "astatc-dota2-1win-pari-2026-11-28-game1",
+    "raw_ask": 0.43,
+    "raw_bid": 0.37,
     "side": 0,
     "status": "ok",
     "url": "https://polymarket.us/event/dota2-1win-pari-2026-11-28"
