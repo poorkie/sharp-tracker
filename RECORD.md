@@ -1,6 +1,6 @@
 # Sharp Tracker: graded record
 
-Updated 2026-11-28 19:40 UTC. Every alert is logged at the price when it fired and graded automatically, losses included. CLV = price at game start minus alert price; consistently positive CLV is the strongest sign of real edge.
+Updated 2026-11-28 19:50 UTC. Every alert is logged at the price when it fired and graded automatically, losses included. CLV = price at game start minus alert price; consistently positive CLV is the strongest sign of real edge.
 
 ## Overall
 | | Record | Units ($100 = 1u) | ROI | Avg CLV | Beat close | Pending |
@@ -29,7 +29,7 @@ Updated 2026-11-28 19:40 UTC. Every alert is logged at the price when it fired a
 ## Last 50 alerts
 | Alerted (UTC) | Sport | Pick | Entry | Close | Books fair | Sharps | Result |
 |---|---|---|---|---|---|---|---|
-| 2026-11-28 19:30 | NBA | [Over 228.5: Thunder vs. Bucks](https://polymarket.com/event/nba-okc-mil-2026-11-28) | 0.51 | 0.43 | – | 4 / $3,077 | pending |
+| 2026-11-28 19:30 | NBA | [Over 228.5: Thunder vs. Bucks](https://polymarket.com/event/nba-okc-mil-2026-11-28) | 0.51 | 0.41 | – | 4 / $3,077 | pending |
 | 2026-11-28 00:50 | NHL | [Sabres: Penguins vs. Sabres](https://polymarket.com/event/nhl-pit-buf-2026-11-27) | 0.54 | 0.54 | 54% | 3 / $6,261 | LOSS (-100) |
 | 2026-11-27 23:30 | NBA | [Under 221.5: Heat vs. Knicks](https://polymarket.com/event/nba-mia-nyk-2026-11-27) | 0.49 | 0.51 | – | 4 / $17,576 | WIN (+102) |
 | 2026-11-27 19:20 | NBA | [Lakers +5.5: Lakers vs. Spurs](https://polymarket.com/event/nba-lal-sas-2026-11-27) | 0.47 | 0.46 | – | 4 / $14,727 | WIN (+111) |
