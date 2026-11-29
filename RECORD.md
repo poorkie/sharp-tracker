@@ -1,6 +1,6 @@
 # Sharp Tracker: graded record
 
-Updated 2026-11-29 00:20 UTC. Every alert is logged at the price when it fired and graded automatically, losses included. CLV = price at game start minus alert price; consistently positive CLV is the strongest sign of real edge.
+Updated 2026-11-29 00:30 UTC. Every alert is logged at the price when it fired and graded automatically, losses included. CLV = price at game start minus alert price; consistently positive CLV is the strongest sign of real edge.
 
 ## Overall
 | | Record | Units ($100 = 1u) | ROI | Avg CLV | Beat close | Pending |
@@ -29,9 +29,9 @@ Updated 2026-11-29 00:20 UTC. Every alert is logged at the price when it fired a
 ## Last 50 alerts
 | Alerted (UTC) | Sport | Pick | Entry | Close | Books fair | Sharps | Result |
 |---|---|---|---|---|---|---|---|
-| 2026-11-28 22:50 | NBA | [Rockets -13.5: 76ers vs. Rockets](https://polymarket.com/event/nba-phi-hou-2026-11-28) | 0.49 | 0.49 | – | 3 / $2,613 | pending |
+| 2026-11-28 22:50 | NBA | [Rockets -13.5: 76ers vs. Rockets](https://polymarket.com/event/nba-phi-hou-2026-11-28) | 0.49 | 0.51 | – | 3 / $2,613 | pending |
 | 2026-11-28 20:20 | NBA | [Wizards +3.5: Magic vs. Wizards](https://polymarket.com/event/nba-orl-was-2026-11-28) | 0.47 | 0.40 | – | 3 / $5,980 | pending |
-| 2026-11-28 20:10 | NBA | [Thunder: Thunder vs. Bucks](https://polymarket.com/event/nba-okc-mil-2026-11-28) | 0.83 | 0.83 | 84% | 3 / $5,273 | pending |
+| 2026-11-28 20:10 | NBA | [Thunder: Thunder vs. Bucks](https://polymarket.com/event/nba-okc-mil-2026-11-28) | 0.83 | 0.84 | 84% | 3 / $5,273 | pending |
 | 2026-11-28 19:30 | NBA | [Over 228.5: Thunder vs. Bucks](https://polymarket.com/event/nba-okc-mil-2026-11-28) | 0.51 | 0.36 | – | 4 / $3,077 | pending |
 | 2026-11-28 00:50 | NHL | [Sabres: Penguins vs. Sabres](https://polymarket.com/event/nhl-pit-buf-2026-11-27) | 0.54 | 0.54 | 54% | 3 / $6,261 | LOSS (-100) |
 | 2026-11-27 23:30 | NBA | [Under 221.5: Heat vs. Knicks](https://polymarket.com/event/nba-mia-nyk-2026-11-27) | 0.49 | 0.51 | – | 4 / $17,576 | WIN (+102) |
