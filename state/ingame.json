@@ -10485,8 +10485,8 @@
   "idx": 0,
   "market_type": "child_moneyline",
   "pick": "Team Liquid (Map 1)",
-  "pnl_100": null,
-  "result": null,
+  "pnl_100": 88.68,
+  "result": "WIN",
   "sport": "dota2",
   "url": "https://polymarket.com/event/dota2-liquid-ty-2026-11-29",
   "venues": {
@@ -10512,10 +10512,11 @@
   "elite_price": 0.47,
   "elite_roi": 0.1052,
   "elite_ts": "2026-11-29T15:33:31+00:00",
-  "elite_usd": 3426.38,
+  "elite_usd": 4135.25,
   "elite_wallets": [
    "0x80bac5c17aec3f5b3d0f01166b639cd453a02e78",
-   "0xecc1a819084d80c7e53191eb2a59c1f6c2589717"
+   "0xecc1a819084d80c7e53191eb2a59c1f6c2589717",
+   "0x03d985ecd892054d9bebe5631f88c454505cf376"
   ],
   "event_title": "Dota 2: Team Liquid vs Team Yandex (BO5) - BLAST Slam Playoffs",
   "fill_price": 0.42,
@@ -10580,6 +10581,50 @@
    "pmus": {
     "reason": "404 Client Error: Not Found for url: https://gateway.polymarket.us/v1/events/slug/epl-ars-mac-2026-11-29",
     "status": "not_listed"
+   }
+  }
+ },
+ {
+  "alerted_at": "2026-11-29T17:10:18.959368+00:00",
+  "cid": "0x2699659de6531d6ff2ed162eedf761c43fd32f08429f7822a490148de08830c5",
+  "delay_s": 413,
+  "elite_n": 1043,
+  "elite_price": 0.43,
+  "elite_roi": 0.1052,
+  "elite_ts": "2026-11-29T17:03:25+00:00",
+  "elite_usd": 2150.0,
+  "elite_wallets": [
+   "0x80bac5c17aec3f5b3d0f01166b639cd453a02e78"
+  ],
+  "event_title": "Dota 2: Team Liquid vs Team Yandex (BO5) - BLAST Slam Playoffs",
+  "fill_price": 0.52,
+  "fill_usd_available": 1330.88,
+  "id": "0x2699659d-0-1795972218",
+  "idx": 0,
+  "market_type": "child_moneyline",
+  "pick": "Team Liquid (Map 2)",
+  "pnl_100": null,
+  "result": null,
+  "sport": "dota2",
+  "url": "https://polymarket.com/event/dota2-liquid-ty-2026-11-29",
+  "venues": {
+   "kalshi": {
+    "ask": 0.52,
+    "ask_size": 65.88,
+    "fee": 0.0175,
+    "status": "ok",
+    "team": "Team Liquid",
+    "ticker": "KXDOTA2MAP-26NOV291030TYLIQUID-2-LIQUID",
+    "url": "https://kalshi.com/markets/kxdota2map"
+   },
+   "pmus": {
+    "ask": 0.51,
+    "market": "astatc-dota2-liquid-ty-2026-11-29-game2",
+    "raw_ask": 0.51,
+    "raw_bid": 0.46,
+    "side": 0,
+    "status": "ok",
+    "url": "https://polymarket.us/event/dota2-liquid-ty-2026-11-29"
    }
   }
  }
