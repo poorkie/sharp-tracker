@@ -1,6 +1,6 @@
 # Sharp Tracker: graded record
 
-Updated 2026-11-30 20:00 UTC. Every alert is logged at the price when it fired and graded automatically, losses included. CLV = price at game start minus alert price; consistently positive CLV is the strongest sign of real edge.
+Updated 2026-11-30 20:10 UTC. Every alert is logged at the price when it fired and graded automatically, losses included. CLV = price at game start minus alert price; consistently positive CLV is the strongest sign of real edge.
 
 ## Overall
 | | Record | Units ($100 = 1u) | ROI | Avg CLV | Beat close | Pending |
@@ -30,9 +30,9 @@ Updated 2026-11-30 20:00 UTC. Every alert is logged at the price when it fired a
 | Alerted (UTC) | Sport | Pick | Entry | Close | Books fair | Sharps | Result |
 |---|---|---|---|---|---|---|---|
 | 2026-11-30 20:00 | NBA | [Over 228.5: Spurs vs. Bucks](https://polymarket.com/event/nba-sas-mil-2026-11-30) | 0.47 | 0.47 | – | 4 / $2,059 | pending |
-| 2026-11-30 19:40 | NBA | [Pistons -2.5: Nuggets vs. Pistons](https://polymarket.com/event/nba-den-det-2026-11-30) | 0.49 | 0.48 | – | 3 / $4,948 | pending |
+| 2026-11-30 19:40 | NBA | [Pistons -2.5: Nuggets vs. Pistons](https://polymarket.com/event/nba-den-det-2026-11-30) | 0.49 | 0.47 | – | 3 / $4,948 | pending |
 | 2026-11-30 19:30 | NBA | [Spurs -12.5: Spurs vs. Bucks](https://polymarket.com/event/nba-sas-mil-2026-11-30) | 0.40 | 0.41 | – | 6 / $8,114 | pending |
-| 2026-11-30 12:00 | NBA | [Spurs: Spurs vs. Bucks](https://polymarket.com/event/nba-sas-mil-2026-11-30) | 0.85 | 0.79 | 84% | 3 / $4,108 | pending |
+| 2026-11-30 12:00 | NBA | [Spurs: Spurs vs. Bucks](https://polymarket.com/event/nba-sas-mil-2026-11-30) | 0.85 | 0.78 | 84% | 3 / $4,108 | pending |
 | 2026-11-29 20:00 | NBA | [Jazz: Suns vs. Jazz](https://polymarket.com/event/nba-phx-uta-2026-11-29) | 0.36 | 0.38 | 37% | 6 / $2,018 | WIN (+174) |
 | 2026-11-29 14:30 | NBA | [Raptors: Nuggets vs. Raptors](https://polymarket.com/event/nba-den-tor-2026-11-29) | 0.40 | 0.43 | 41% | 5 / $3,303 | WIN (+153) |
 | 2026-11-28 22:50 | NBA | [Rockets -13.5: 76ers vs. Rockets](https://polymarket.com/event/nba-phi-hou-2026-11-28) | 0.49 | 0.51 | – | 3 / $2,613 | WIN (+102) |
