@@ -10918,8 +10918,8 @@
   "idx": 1,
   "market_type": "moneyline",
   "pick": "Raptors",
-  "pnl_100": null,
-  "result": null,
+  "pnl_100": 88.68,
+  "result": "WIN",
   "sport": "nba",
   "url": "https://polymarket.com/event/nba-den-tor-2026-11-29",
   "venues": {
@@ -10927,6 +10927,7 @@
     "ask": 0.53,
     "ask_size": 171509.77,
     "fee": 0.0174,
+    "pnl_100": 82.68,
     "status": "ok",
     "team": "Toronto",
     "ticker": "KXNBAGAME-26NOV29DENTOR-TOR",
@@ -10935,6 +10936,7 @@
    "pmus": {
     "ask": 0.53,
     "market": "aec-nba-den-tor-2026-11-29",
+    "pnl_100": 88.68,
     "raw_ask": 0.48,
     "raw_bid": 0.47,
     "side": 1,
@@ -11023,6 +11025,45 @@
     "side": 1,
     "status": "ok",
     "url": "https://polymarket.us/event/nba-orl-det-2026-11-29"
+   }
+  }
+ },
+ {
+  "alerted_at": "2026-11-30T01:50:20.597055+00:00",
+  "cid": "0xcb982bba77001c9670fa4b3b256aef8567df5fcebaac8ec53b6983612f2284dd",
+  "delay_s": 223,
+  "elite_n": 698,
+  "elite_price": 0.43,
+  "elite_roi": 0.1521,
+  "elite_ts": "2026-11-30T01:46:37+00:00",
+  "elite_usd": 1290.0,
+  "elite_wallets": [
+   "0x760907c8840491c8c86fddb843d3f1d801786c4e"
+  ],
+  "event_title": "Clippers vs. Warriors",
+  "fill_price": 0.44,
+  "fill_usd_available": 39429.92,
+  "id": "0xcb982bba-1-1796003420",
+  "idx": 1,
+  "market_type": "moneyline",
+  "pick": "Warriors",
+  "pnl_100": null,
+  "result": null,
+  "sport": "nba",
+  "url": "https://polymarket.com/event/nba-lac-gsw-2026-11-29",
+  "venues": {
+   "kalshi": {
+    "ask": 0.44,
+    "ask_size": 283732.17,
+    "fee": 0.0172,
+    "status": "ok",
+    "team": "Golden State",
+    "ticker": "KXNBAGAME-26NOV29LACGSW-GSW",
+    "url": "https://kalshi.com/markets/kxnbagame"
+   },
+   "pmus": {
+    "reason": "404 Client Error: Not Found for url: https://gateway.polymarket.us/v1/events/slug/nba-lac-gsw-2026-11-29",
+    "status": "not_listed"
    }
   }
  }
