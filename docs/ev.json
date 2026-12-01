@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-01T17:32:01.252225+00:00",
+ "updated": "2026-12-01T19:20:36.323914+00:00",
  "meta": {
-  "credits_remaining": 19680,
+  "credits_remaining": 19520,
   "scans": [
    {
     "at": "2026-12-01T17:03:01.591197+00:00",
@@ -53,14 +53,26 @@
    },
    {
     "at": "2026-12-01T17:32:01.252225+00:00",
-    "sport": "nba",
+    "events": 8,
     "remaining": 19680,
-    "events": 8
+    "sport": "nba"
    },
    {
     "at": "2026-12-01T17:32:01.252225+00:00",
-    "sport": "nfl",
+    "events": 0,
     "remaining": 19680,
+    "sport": "nfl"
+   },
+   {
+    "at": "2026-12-01T19:20:36.323914+00:00",
+    "sport": "nba",
+    "remaining": 19520,
+    "events": 8
+   },
+   {
+    "at": "2026-12-01T19:20:36.323914+00:00",
+    "sport": "nfl",
+    "remaining": 19520,
     "events": 0
    }
   ]
@@ -73,9 +85,9 @@
   "expected_hit": null,
   "units": 0,
   "roi": 0.0,
-  "pending": 3,
-  "moved_our_way_pp": -0.19,
-  "moved_n": 2
+  "pending": 5,
+  "moved_our_way_pp": -0.56,
+  "moved_n": 3
  },
  "by_app": {
   "Novig": {
@@ -87,7 +99,7 @@
    "units": 0,
    "roi": 0.0,
    "pending": 2,
-   "moved_our_way_pp": -0.19,
+   "moved_our_way_pp": -0.48,
    "moved_n": 2
   },
   "Polymarket": {
@@ -98,9 +110,9 @@
    "expected_hit": null,
    "units": 0,
    "roi": 0.0,
-   "pending": 1,
-   "moved_our_way_pp": null,
-   "moved_n": 0
+   "pending": 3,
+   "moved_our_way_pp": -0.72,
+   "moved_n": 1
   }
  },
  "by_sport": {
@@ -112,9 +124,9 @@
    "expected_hit": null,
    "units": 0,
    "roi": 0.0,
-   "pending": 3,
-   "moved_our_way_pp": -0.19,
-   "moved_n": 2
+   "pending": 5,
+   "moved_our_way_pp": -0.56,
+   "moved_n": 3
   }
  },
  "by_stat": {
@@ -127,8 +139,20 @@
    "units": 0,
    "roi": 0.0,
    "pending": 3,
-   "moved_our_way_pp": -0.19,
-   "moved_n": 2
+   "moved_our_way_pp": -0.56,
+   "moved_n": 3
+  },
+  "Points": {
+   "n": 0,
+   "w": 0,
+   "l": 0,
+   "hit": null,
+   "expected_hit": null,
+   "units": 0,
+   "roi": 0.0,
+   "pending": 2,
+   "moved_our_way_pp": null,
+   "moved_n": 0
   }
  },
  "by_side": {
@@ -141,8 +165,20 @@
    "units": 0,
    "roi": 0.0,
    "pending": 3,
-   "moved_our_way_pp": -0.19,
-   "moved_n": 2
+   "moved_our_way_pp": -0.56,
+   "moved_n": 3
+  },
+  "Under": {
+   "n": 0,
+   "w": 0,
+   "l": 0,
+   "hit": null,
+   "expected_hit": null,
+   "units": 0,
+   "roi": 0.0,
+   "pending": 2,
+   "moved_our_way_pp": null,
+   "moved_n": 0
   }
  },
  "open": [
@@ -202,6 +238,8 @@
    ],
    "edge": 0.0727,
    "event_id": "53f52d3ce935c2d20ea97b9fa1ee197d",
+   "fair_now": 0.5127,
+   "fair_now_at": "2026-12-01T19:20:36.323914+00:00",
    "fair_odds": "-111",
    "fair_p": 0.5258,
    "form": {
@@ -232,72 +270,216 @@
    "sport": "nba",
    "start": "2026-12-02T01:40:00Z",
    "stat": "Assists",
-   "why": "Sharp books make Over 6.5 about 53% (Pinnacle -130, Fanduel -130, Draftkings -124). Novig pays +104 (2.04x), worth about +7% per bet at that chance. Form: averaging 9.8 over his last 5 and 8 over 9; over 6.5 in 4 of 9.",
-   "fair_now": 0.5186,
-   "fair_now_at": "2026-12-01T17:32:01.252225+00:00"
+   "why": "Sharp books make Over 6.5 about 53% (Pinnacle -130, Fanduel -130, Draftkings -124). Novig pays +104 (2.04x), worth about +7% per bet at that chance. Form: averaging 9.8 over his last 5 and 8 over 9; over 6.5 in 4 of 9."
   },
   {
    "sport": "nba",
-   "event_id": "3247d10b995acdf0f33dcc9a9a41b199",
-   "game": "Memphis Grizzlies @ Philadelphia 76ers",
-   "start": "2026-12-02T00:10:00Z",
-   "player": "VJ Edgecombe",
-   "market": "player_assists",
-   "stat": "Assists",
-   "line": 4.5,
-   "side": "Over",
+   "event_id": "2dbdfa1ac3e7b7800f68b2f5467dfe76",
+   "game": "Los Angeles Clippers @ Phoenix Suns",
+   "start": "2026-12-02T02:10:00Z",
+   "player": "Brandon Ingram",
+   "market": "player_points",
+   "stat": "Points",
+   "line": 18.5,
+   "side": "Under",
    "app": "polymarket",
    "app_name": "Polymarket",
-   "price": 133,
-   "fair_p": 0.4432,
-   "fair_odds": "+126",
+   "price": 100,
+   "fair_p": 0.5206,
+   "fair_odds": "-109",
    "books": [
     {
      "book": "pinnacle",
-     "over": 113,
-     "under": -150,
-     "p": 0.439
-    },
-    {
-     "book": "fanduel",
-     "over": 112,
-     "under": -148,
-     "p": 0.4415
+     "over": -101,
+     "under": -131,
+     "p": 0.5302
     },
     {
      "book": "draftkings",
-     "over": 107,
-     "under": -141,
-     "p": 0.4523
+     "over": -110,
+     "under": -116,
+     "p": 0.5062
+    },
+    {
+     "book": "betmgm",
+     "over": -110,
+     "under": -120,
+     "p": 0.5101
+    },
+    {
+     "book": "betrivers",
+     "over": 100,
+     "under": -134,
+     "p": 0.5339
     },
     {
      "book": "bovada",
-     "over": 110,
-     "under": -145,
-     "p": 0.4459
+     "over": -110,
+     "under": -120,
+     "p": 0.5101
     },
     {
      "book": "betonlineag",
-     "over": 113,
-     "under": -147,
-     "p": 0.441
+     "over": -103,
+     "under": -125,
+     "p": 0.5227
     },
     {
      "book": "williamhill_us",
-     "over": 110,
-     "under": -145,
-     "p": 0.4459
+     "over": -107,
+     "under": -127,
+     "p": 0.5198
     }
    ],
    "kind": "exchange",
-   "edge": 0.0326,
+   "edge": 0.0412,
    "grade": "B",
-   "id": "3247d10b99-VJ Edgecombe-player_assists-4.5-Over-polymarket",
-   "found_at": "2026-12-01T17:32:01.252225+00:00",
+   "id": "2dbdfa1ac3-Brandon Ingram-player_points-18.5-Under-polymarket",
+   "found_at": "2026-12-01T19:20:36.323914+00:00",
+   "result": null,
+   "actual": null,
+   "form": {
+    "n": 4,
+    "avg": 14.2,
+    "avg5": 14.2,
+    "hits": 4,
+    "last": [
+     16.0,
+     18.0,
+     15.0,
+     8.0
+    ]
+   },
+   "why": "Sharp books make Under 18.5 about 52% (Pinnacle -131, Draftkings -116, Betmgm -120). Polymarket pays +100 (2.00x), worth about +4% per bet at that chance. Form: averaging 14.2 over his last 4 and 14.2 over 4; under 18.5 in 4 of 4."
+  },
+  {
+   "sport": "nba",
+   "event_id": "0afc051c7af2551d2155356da71536b6",
+   "game": "New York Knicks @ Chicago Bulls",
+   "start": "2026-12-02T01:10:00Z",
+   "player": "Jalen Brunson",
+   "market": "player_points",
+   "stat": "Points",
+   "line": 26.5,
+   "side": "Under",
+   "app": "polymarket",
+   "app_name": "Polymarket",
+   "price": 108,
+   "fair_p": 0.4971,
+   "fair_odds": "+101",
+   "books": [
+    {
+     "book": "pinnacle",
+     "over": -120,
+     "under": -111,
+     "p": 0.491
+    },
+    {
+     "book": "fanduel",
+     "over": -118,
+     "under": -114,
+     "p": 0.496
+    },
+    {
+     "book": "draftkings",
+     "over": -114,
+     "under": -112,
+     "p": 0.4979
+    },
+    {
+     "book": "betmgm",
+     "over": -110,
+     "under": -120,
+     "p": 0.5101
+    },
+    {
+     "book": "bovada",
+     "over": -115,
+     "under": -115,
+     "p": 0.5
+    },
+    {
+     "book": "betonlineag",
+     "over": -112,
+     "under": -115,
+     "p": 0.5031
+    },
+    {
+     "book": "williamhill_us",
+     "over": -117,
+     "under": -114,
+     "p": 0.497
+    }
+   ],
+   "kind": "exchange",
+   "edge": 0.034,
+   "grade": "B",
+   "id": "0afc051c7a-Jalen Brunson-player_points-26.5-Under-polymarket",
+   "found_at": "2026-12-01T19:20:36.323914+00:00",
    "result": null,
    "actual": null,
    "form": {
     "n": 10,
+    "avg": 25.8,
+    "avg5": 23.6,
+    "hits": 4,
+    "last": [
+     30.0,
+     22.0,
+     19.0,
+     27.0,
+     20.0
+    ]
+   },
+   "why": "Sharp books make Under 26.5 about 50% (Pinnacle -111, Fanduel -114, Draftkings -112). Polymarket pays +108 (2.08x), worth about +3% per bet at that chance. Form: averaging 23.6 over his last 5 and 25.8 over 10; under 26.5 in 4 of 10."
+  },
+  {
+   "actual": null,
+   "app": "polymarket",
+   "app_name": "Polymarket",
+   "books": [
+    {
+     "book": "pinnacle",
+     "over": 113,
+     "p": 0.439,
+     "under": -150
+    },
+    {
+     "book": "fanduel",
+     "over": 112,
+     "p": 0.4415,
+     "under": -148
+    },
+    {
+     "book": "draftkings",
+     "over": 107,
+     "p": 0.4523,
+     "under": -141
+    },
+    {
+     "book": "bovada",
+     "over": 110,
+     "p": 0.4459,
+     "under": -145
+    },
+    {
+     "book": "betonlineag",
+     "over": 113,
+     "p": 0.441,
+     "under": -147
+    },
+    {
+     "book": "williamhill_us",
+     "over": 110,
+     "p": 0.4459,
+     "under": -145
+    }
+   ],
+   "edge": 0.0326,
+   "event_id": "3247d10b995acdf0f33dcc9a9a41b199",
+   "fair_odds": "+126",
+   "fair_p": 0.4432,
+   "form": {
     "avg": 6.1,
     "avg5": 6.4,
     "hits": 9,
@@ -307,9 +489,26 @@
      5.0,
      7.0,
      7.0
-    ]
+    ],
+    "n": 10
    },
-   "why": "Sharp books make Over 4.5 about 44% (Pinnacle +113, Fanduel +112, Draftkings +107). Polymarket pays +133 (2.33x), worth about +3% per bet at that chance. Form: averaging 6.4 over his last 5 and 6.1 over 10; over 4.5 in 9 of 10."
+   "found_at": "2026-12-01T17:32:01.252225+00:00",
+   "game": "Memphis Grizzlies @ Philadelphia 76ers",
+   "grade": "B",
+   "id": "3247d10b99-VJ Edgecombe-player_assists-4.5-Over-polymarket",
+   "kind": "exchange",
+   "line": 4.5,
+   "market": "player_assists",
+   "player": "VJ Edgecombe",
+   "price": 133,
+   "result": null,
+   "side": "Over",
+   "sport": "nba",
+   "start": "2026-12-02T00:10:00Z",
+   "stat": "Assists",
+   "why": "Sharp books make Over 4.5 about 44% (Pinnacle +113, Fanduel +112, Draftkings +107). Polymarket pays +133 (2.33x), worth about +3% per bet at that chance. Form: averaging 6.4 over his last 5 and 6.1 over 10; over 4.5 in 9 of 10.",
+   "fair_now": 0.436,
+   "fair_now_at": "2026-12-01T19:20:36.323914+00:00"
   },
   {
    "actual": null,
