@@ -116,7 +116,7 @@
   "edge": 0.0727,
   "event_id": "53f52d3ce935c2d20ea97b9fa1ee197d",
   "fair_now": 0.5127,
-  "fair_now_at": "2026-12-01T19:20:36.323914+00:00",
+  "fair_now_at": "2026-12-01T19:25:15.082552+00:00",
   "fair_odds": "-111",
   "fair_p": 0.5258,
   "form": {
@@ -193,8 +193,8 @@
   ],
   "edge": 0.0326,
   "event_id": "3247d10b995acdf0f33dcc9a9a41b199",
-  "fair_now": 0.436,
-  "fair_now_at": "2026-12-01T19:20:36.323914+00:00",
+  "fair_now": 0.4353,
+  "fair_now_at": "2026-12-01T19:25:15.082552+00:00",
   "fair_odds": "+126",
   "fair_p": 0.4432,
   "form": {
@@ -276,6 +276,8 @@
   ],
   "edge": 0.034,
   "event_id": "0afc051c7af2551d2155356da71536b6",
+  "fair_now": 0.4967,
+  "fair_now_at": "2026-12-01T19:25:15.082552+00:00",
   "fair_odds": "+101",
   "fair_p": 0.4971,
   "form": {
@@ -357,6 +359,8 @@
   ],
   "edge": 0.0412,
   "event_id": "2dbdfa1ac3e7b7800f68b2f5467dfe76",
+  "fair_now": 0.5206,
+  "fair_now_at": "2026-12-01T19:25:15.082552+00:00",
   "fair_odds": "-109",
   "fair_p": 0.5206,
   "form": {
@@ -386,5 +390,143 @@
   "start": "2026-12-02T02:10:00Z",
   "stat": "Points",
   "why": "Sharp books make Under 18.5 about 52% (Pinnacle -131, Draftkings -116, Betmgm -120). Polymarket pays +100 (2.00x), worth about +4% per bet at that chance. Form: averaging 14.2 over his last 4 and 14.2 over 4; under 18.5 in 4 of 4."
+ },
+ {
+  "actual": null,
+  "app": "underdog",
+  "app_name": "Underdog",
+  "books": [
+   {
+    "book": "pinnacle",
+    "over": 108,
+    "p": 0.5504,
+    "under": -143
+   },
+   {
+    "book": "fanduel",
+    "over": -106,
+    "p": 0.5192,
+    "under": -125
+   },
+   {
+    "book": "draftkings",
+    "over": 125,
+    "p": 0.5835,
+    "under": -165
+   },
+   {
+    "book": "betrivers",
+    "over": 128,
+    "p": 0.593,
+    "under": -177
+   },
+   {
+    "book": "bovada",
+    "over": 125,
+    "p": 0.5835,
+    "under": -165
+   },
+   {
+    "book": "betonlineag",
+    "over": 112,
+    "p": 0.5565,
+    "under": -145
+   },
+   {
+    "book": "williamhill_us",
+    "over": -108,
+    "p": 0.5169,
+    "under": -125
+   }
+  ],
+  "edge": 0.0108,
+  "event_id": "53f52d3ce935c2d20ea97b9fa1ee197d",
+  "fair_odds": "-124",
+  "fair_p": 0.5528,
+  "form": {
+   "avg": 2.0,
+   "avg5": 1.4,
+   "hits": 6,
+   "last": [
+    0.0,
+    1.0,
+    1.0,
+    2.0,
+    3.0
+   ],
+   "n": 10
+  },
+  "found_at": "2026-12-01T19:25:15.082552+00:00",
+  "game": "Toronto Raptors @ Houston Rockets",
+  "grade": "B",
+  "id": "53f52d3ce9-Reed Sheppard-player_threes-2.5-Under-underdog",
+  "kind": "dfs",
+  "line": 2.5,
+  "market": "player_threes",
+  "player": "Reed Sheppard",
+  "price": -137,
+  "result": null,
+  "side": "Under",
+  "sport": "nba",
+  "start": "2026-12-02T01:40:00Z",
+  "stat": "3-Pointers",
+  "why": "Sharp books make Under 2.5 about 55% (Pinnacle -143, Fanduel -125, Draftkings -165). On Underdog it's a standard pick, which only needs ~54% to pay in a 5-6 pick flex. Form: averaging 1.4 over his last 5 and 2 over 10; under 2.5 in 6 of 10."
+ },
+ {
+  "actual": null,
+  "app": "prizepicks",
+  "app_name": "PrizePicks",
+  "books": [
+   {
+    "book": "pinnacle",
+    "over": 105,
+    "p": 0.5446,
+    "under": -140
+   },
+   {
+    "book": "betrivers",
+    "over": 110,
+    "p": 0.5575,
+    "under": -150
+   },
+   {
+    "book": "bovada",
+    "over": 120,
+    "p": 0.5752,
+    "under": -160
+   }
+  ],
+  "edge": 0.0098,
+  "event_id": "53f52d3ce935c2d20ea97b9fa1ee197d",
+  "fair_odds": "-123",
+  "fair_p": 0.5518,
+  "form": {
+   "avg": 8.3,
+   "avg5": 6.8,
+   "hits": 7,
+   "last": [
+    0.0,
+    5.0,
+    7.0,
+    9.0,
+    13.0
+   ],
+   "n": 10
+  },
+  "found_at": "2026-12-01T19:25:15.082552+00:00",
+  "game": "Toronto Raptors @ Houston Rockets",
+  "grade": "B",
+  "id": "53f52d3ce9-Reed Sheppard-player_points-11.5-Under-prizepicks",
+  "kind": "dfs",
+  "line": 11.5,
+  "market": "player_points",
+  "player": "Reed Sheppard",
+  "price": -137,
+  "result": null,
+  "side": "Under",
+  "sport": "nba",
+  "start": "2026-12-02T01:40:00Z",
+  "stat": "Points",
+  "why": "Sharp books make Under 11.5 about 55% (Pinnacle -140, Betrivers -150, Bovada -160). On PrizePicks it's a standard pick, which only needs ~54% to pay in a 5-6 pick flex. Form: averaging 6.8 over his last 5 and 8.3 over 10; under 11.5 in 7 of 10."
  }
 ]
