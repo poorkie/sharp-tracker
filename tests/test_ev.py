@@ -13,7 +13,7 @@ def _event(pin=(-150, 130), fd=(-145, 120), dk=(-140, 118), pp=-137, novig_under
         return {"key": key, "markets": [{"key": "player_points", "outcomes": outs}]}
     books = [mk("pinnacle", *pin), mk("fanduel", *fd), mk("draftkings", *dk), mk("prizepicks", pp, pp)]
     if novig_over or novig_under:
-        books.append(mk("novig", novig_over or -500, novig_under or 120))
+        books.append(mk("novig", novig_over or -500, novig_under or -105))
     return {"id": "evt1234567890", "sport": "nba", "commence_time": "2026-12-02T00:10:00Z",
             "home_team": "Cleveland Cavaliers", "away_team": "Indiana Pacers", "bookmakers": books}
 
@@ -72,3 +72,18 @@ def test_espn_box_parse(monkeypatch):
     f = espn.form(logs, {"sport": "nba", "player": "Donovan Mitchell", "market": "player_points",
                          "line": 26.5, "side": "Over", "start": "2026-12-02T00:10:00Z"})
     assert f["n"] == 10 and f["hits"] == 6 and f["avg5"] == 25.8
+
+
+def test_novig_uses_order_book_and_polymarket_needs_two_sides():
+    e = _event(novig_over=+150)                         # Odds API says +150: don't trust it
+    key = ("donovan mitchell", "player_points", 26.5)
+    assert [p for p in ev.find([e], NOW, novig={}) if p["app"] == "novig"] == []
+    book = {key: {"Over": (0.50, 300.0)}}                 # real ask 50c (+100), $300 available
+    nv = [p for p in ev.find([e], NOW, novig=book) if p["app"] == "novig"]
+    assert len(nv) == 1 and nv[0]["price"] == -100 and nv[0]["size_usd"] == 300.0
+    assert [p for p in ev.find([e], NOW, novig={key: {"Over": (0.50, 5.0)}}) if p["app"] == "novig"] == []  # too thin
+    pm = _event()
+    pm["bookmakers"].append({"key": "polymarket", "markets": [{"key": "player_points", "outcomes": [
+        {"name": "Over", "description": "Donovan Mitchell", "price": 150, "point": 26.5},
+        {"name": "Under", "description": "Donovan Mitchell", "price": -9900, "point": 26.5}]}]})
+    assert [p for p in ev.find([pm], NOW) if p["app"] == "polymarket"] == []

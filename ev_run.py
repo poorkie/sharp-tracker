@@ -49,6 +49,8 @@ def main():
     log.info("graded %d picks", n)
 
     key = os.environ.get("ODDS_API_KEY")
+    novig = ev.novig_book() if not args.grade and key else {}
+    log.info("novig order book: %d props", len(novig))
     if not args.grade and key:
         for sport in cfg.get("sports", ["nba", "nfl"]):
             try:
@@ -60,7 +62,7 @@ def main():
             meta["credits_remaining"] = info["remaining"]
             meta.setdefault("scans", []).append({"at": now.isoformat(), "sport": sport, **info})
             meta["scans"] = meta["scans"][-200:]
-            found = ev.find(events, now)
+            found = ev.find(events, now, novig)
             new = ev.record(book, found, events, now, stats_fn=lambda pk: espn.form(logs, pk))
             log.info("%s: %d games, %d +EV legs, %d new; %s credits left",
                      sport, info["events"], len(found), len(new), info["remaining"])

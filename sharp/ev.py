@@ -99,6 +99,62 @@ def fetch(sport: str, api_key: str, now: datetime, hours: float, reserve: int,
     return out, {"remaining": remaining, "events": len(out)}
 
 
+NOVIG = "https://api.novig.com/v3/public/catalog/markets"
+NOVIG_TYPES = {"POINTS": "player_points", "REBOUNDS": "player_rebounds", "ASSISTS": "player_assists",
+               "THREE_POINTERS_MADE": "player_threes", "POINTS_REBOUNDS_ASSISTS": "player_points_rebounds_assists",
+               "PASSING_YARDS": "player_pass_yds", "RUSHING_YARDS": "player_rush_yds",
+               "RECEIVING_YARDS": "player_reception_yds", "RECEPTIONS": "player_receptions"}
+MIN_SIZE_USD = 20
+
+
+def _pname(s: str) -> str:
+    n = re.sub(r"[^a-z ]", "", (s or "").lower().replace("-", " "))
+    return " ".join(w for w in n.split() if w not in ("jr", "sr", "ii", "iii", "iv"))
+
+
+def novig_book() -> dict:
+    """Novig's public order book: {(player, market, line): {"Over": (price, $size), "Under": ...}}.
+    Novig only shows bids: buying Over = taking the best Under bid, so the
+    Over costs 1 - (Under bid)."""
+    out, cursor = {}, None
+    for _ in range(15):
+        params = {"limit": 2000}
+        if cursor:
+            params["cursor"] = cursor
+        try:
+            body, _ = _get(NOVIG, params)
+        except Exception as e:
+            log.warning("novig catalog: %s", e)
+            break
+        for m in body.get("items", []):
+            mk = NOVIG_TYPES.get(m.get("marketType"))
+            if not mk or m.get("status") != "OPEN" or (m.get("fee") or {}).get("charged") not in (None, "WHEN_LIVE"):
+                continue
+            player = (m.get("description") or "").split(" " + str(m.get("strike")))[0]
+            bids = {}
+            for o in m.get("outcomes", []):
+                side = "Over" if o.get("name", "").startswith("Over") else "Under" if o.get("name", "").startswith("Under") else None
+                b = o.get("bid") or {}
+                if side and b.get("price"):
+                    bids[side] = (float(b["price"]), float(b.get("qty") or 0))
+            offers_ = {}
+            for side, opp in (("Over", "Under"), ("Under", "Over")):
+                if opp in bids:
+                    px, qty = bids[opp]
+                    cost = 1 - px
+                    offers_[side] = (round(cost, 4), round(qty * cost / 100, 2))  # contracts pay 1 cent
+            if offers_:
+                out[(_pname(player), mk, float(m["strike"]))] = offers_
+        cursor = body.get("next")
+        if not cursor:
+            break
+    return out
+
+
+def _american(p: float) -> int:
+    return round(-100 * p / (1 - p)) if p >= 0.5 else round(100 * (1 - p) / p)
+
+
 def _devig(over: float, under: float) -> float:
     a, b = american_to_prob(over), american_to_prob(under)
     return a / (a + b)
@@ -132,8 +188,9 @@ def fair_over(books: dict) -> tuple[float, list] | None:
     return p, used
 
 
-def find(events: list[dict], now: datetime) -> list[dict]:
+def find(events: list[dict], now: datetime, novig: dict | None = None) -> list[dict]:
     picks = []
+    stats = {"dfs_offers": 0, "dfs_best": 0.0, "exch_offers": 0}
     for ev in events:
         start = ev.get("commence_time")
         game = f"{ev.get('away_team')} @ {ev.get('home_team')}"
@@ -144,7 +201,23 @@ def find(events: list[dict], now: datetime) -> list[dict]:
             p_over, used = fo
             for side, p in (("Over", p_over), ("Under", 1 - p_over)):
                 for app, label in {**DFS, **EXCHANGE}.items():
-                    price = (books.get(app) or {}).get(side)
+                    two = books.get(app) or {}
+                    price = two.get(side)
+                    size = None
+                    if app == "novig" and novig is not None:
+                        nb = novig.get((_pname(player), mk, line), {}).get(side)
+                        if not nb or nb[0] <= 0.02 or nb[0] >= 0.98:
+                            continue
+                        price, size = _american(nb[0]), nb[1]
+                        if size < MIN_SIZE_USD:
+                            continue
+                    elif app in EXCHANGE:
+                        # needs a real two-sided market, not a stale one-sided quote
+                        if "Over" not in two or "Under" not in two:
+                            continue
+                        tot = american_to_prob(two["Over"]) + american_to_prob(two["Under"])
+                        if not 0.99 <= tot <= 1.10:
+                            continue
                     if price is None:
                         continue
                     base = {"sport": ev["sport"], "event_id": ev["id"], "game": game, "start": start,
@@ -153,13 +226,18 @@ def find(events: list[dict], now: datetime) -> list[dict]:
                             "fair_p": round(p, 4), "fair_odds": prob_to_american(p),
                             "books": [{"book": b, "over": o, "under": u, "p": round(q if side == "Over" else 1 - q, 4)}
                                       for b, _, q, o, u in used]}
+                    if size is not None:
+                        base["size_usd"] = size
                     if app in DFS:
                         if abs(price + 137) > 3:         # non-standard payout: skip
                             continue
+                        stats["dfs_offers"] += 1
+                        stats["dfs_best"] = max(stats["dfs_best"], p)
                         if p >= FLEX_BE + 0.008:          # ~55%+: clears flex with a margin
                             picks.append({**base, "kind": "dfs", "edge": round(p - FLEX_BE, 4),
                                           "grade": "A" if p >= POWER2_BE else "B"})
                     else:
+                        stats["exch_offers"] += 1
                         if not -400 <= price <= 400:
                             continue
                         dec = 1 + (price / 100 if price > 0 else 100 / -price)
@@ -167,6 +245,8 @@ def find(events: list[dict], now: datetime) -> list[dict]:
                         if EXCH_MIN_EV <= evv <= 0.25:     # bigger = stale/empty book
                             picks.append({**base, "kind": "exchange", "edge": round(evv, 4),
                                           "grade": "A" if evv >= 0.06 else "B"})
+    log.info("compared %d standard pick'em offers (best fair %.1f%%), %d exchange offers",
+             stats["dfs_offers"], 100 * stats["dfs_best"], stats["exch_offers"])
     for pk in picks:
         pk["id"] = f"{pk['event_id'][:10]}-{pk['player']}-{pk['market']}-{pk['line']}-{pk['side']}-{pk['app']}"
     return picks
