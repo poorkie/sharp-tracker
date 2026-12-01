@@ -371,7 +371,8 @@ def write_up(e: dict) -> str:
         s += (f"On {e['app_name']} it's a standard pick, which only needs ~{FLEX_BE:.0%} to pay in a 5-6 pick flex"
               + (f" and clears the {POWER2_BE:.0%} for a 2-pick power play." if e["fair_p"] >= POWER2_BE else "."))
     else:
-        s += f"{e['app_name']} pays {e['price']:+d}, worth about {e['edge']:+.0%} per bet at that chance."
+        dec = 1 + (e["price"] / 100 if e["price"] > 0 else 100 / -e["price"])
+        s += f"{e['app_name']} pays {e['price']:+d} ({dec:.2f}x), worth about {e['edge']:+.0%} per bet at that chance."
     f = e.get("form") or {}
     if f.get("n"):
         s += (f" Form: averaging {f['avg5']:g} over his last {min(5, f['n'])} and {f['avg']:g} over {f['n']}; "

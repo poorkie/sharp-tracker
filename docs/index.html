@@ -376,6 +376,8 @@ document.querySelector("nav").onclick = e => {
 
 let EV = null, evApp = "All";
 const odds = p => p > 0 ? "+" + p : String(p);
+const mult = a => { const n = typeof a === "string" ? parseFloat(a) : a; if (!isFinite(n) || n === 0) return "";
+  return (1 + (n > 0 ? n / 100 : 100 / -n)).toFixed(2) + "x"; };
 function evRow(name, s) {
   return `<tr><td>${esc(name)}</td><td>${s.n ? s.w + "-" + s.l : "–"}</td><td>${s.hit != null ? (s.hit * 100).toFixed(1) + "%" : "–"}</td>
    <td>${s.expected_hit != null ? (s.expected_hit * 100).toFixed(1) + "%" : "–"}</td>
@@ -399,8 +401,8 @@ function renderEV() {
     <div class="top"><span><span class="sport">${esc(e.sport.toUpperCase())}</span> ${esc(e.game)}</span><span>${new Date(e.start).toLocaleString([], {weekday: "short", hour: "numeric", minute: "2-digit"})}</span></div>
     <div class="pick" style="margin-top:10px"><span class="team" style="font-size:24px">${esc(e.player)}</span></div>
     <div class="pick"><span class="px">${esc(e.side)} ${e.line} ${esc(e.stat)}</span><span class="pill ${e.grade === "A" ? "go" : "build"}">Grade ${e.grade}</span></div>
-    <div class="books" style="margin-top:10px"><span>${esc(e.app_name)} ${e.kind === "dfs" ? "standard pick" : odds(e.price)}</span>
-      <span>Fair ${(e.fair_p * 100).toFixed(1)}% (${esc(e.fair_odds)})</span>
+    <div class="books" style="margin-top:10px"><span>${esc(e.app_name)} ${e.kind === "dfs" ? "standard pick" : odds(e.price) + " · " + mult(e.price)}${e.size_usd ? ` <span class="mute">($${Math.round(e.size_usd)} available)</span>` : ""}</span>
+      <span>Fair ${(e.fair_p * 100).toFixed(1)}% (${esc(e.fair_odds)} · ${mult(e.fair_odds)})</span>
       <span class="pos">${e.kind === "dfs" ? "+" + (e.edge * 100).toFixed(1) + " pts vs 54.2%" : "+" + (e.edge * 100).toFixed(1) + "% EV"}</span>
       ${e.fair_now != null ? `<span class="${sign(e.fair_now - e.fair_p)}">now ${(e.fair_now * 100).toFixed(1)}%</span>` : ""}</div>
     <div class="why">${esc(e.why)}</div></div>`).join("") || `<div class="empty"><b>No +EV picks right now</b>Nothing on your apps beats the sharp books' price at the moment. Next scan late morning or before tip-off.</div>`;
