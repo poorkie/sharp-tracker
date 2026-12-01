@@ -377,3 +377,4 @@ def write_up(e: dict) -> str:
         s += (f" Form: averaging {f['avg5']:g} over his last {min(5, f['n'])} and {f['avg']:g} over {f['n']}; "
               f"{'over' if e['side'] == 'Over' else 'under'} {e['line']:g} in {f['hits']} of {f['n']}.")
     return s
+
