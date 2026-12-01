@@ -46,7 +46,7 @@ STAT_NAME = {"player_points": "Points", "player_rebounds": "Rebounds", "player_a
 SHARP = {"pinnacle": 3.0, "fanduel": 2.0, "draftkings": 1.5, "betmgm": 1.0, "betrivers": 0.75,
          "bovada": 0.75, "betonlineag": 0.75, "williamhill_us": 0.75, "espnbet": 0.75, "fanatics": 0.75}
 DFS = {"prizepicks": "PrizePicks", "underdog": "Underdog", "pick6": "DK Pick6"}
-EXCHANGE = {"novig": "Novig", "polymarket": "Polymarket"}
+EXCHANGE = {"novig": "Novig", "polymarket": "Polymarket", "kalshi": "Kalshi"}
 
 FLEX_BE = 0.542        # 5-6 pick flex break-even per leg
 POWER2_BE = 0.577      # 2-pick power play (3x) break-even per leg
@@ -151,6 +151,55 @@ def novig_book() -> dict:
     return out
 
 
+KALSHI = "https://api.elections.kalshi.com/trade-api/v2/markets"
+KALSHI_SERIES = {   # "X+" markets: Yes = Over (X - 0.5), No = Under
+    "player_points": ["KXNBAPTS", "KXNBAPTSPROT"], "player_rebounds": ["KXNBAREB", "KXNBAREBPROT"],
+    "player_assists": ["KXNBAAST", "KXNBAASTPROT"], "player_threes": ["KXNBA3PT", "KXNBA3PTPROT"],
+    "player_points_rebounds_assists": ["KXNBAPRA", "KXNBAPRAPROT"],
+    "player_pass_yds": ["KXNFLPASSYDS"], "player_rush_yds": ["KXNFLRSHYDS"],
+    "player_reception_yds": ["KXNFLRECYDS"], "player_receptions": ["KXNFLREC"]}
+KALSHI_FEE = 0.07          # taker fee ~ 0.07 x P x (1-P) per $1 contract
+
+
+def kalshi_book() -> dict:
+    """Kalshi player props: {(player, market, line): {"Over": (cost incl. fee, $size), "Under": ...}}.
+    Prefers the 'protected' version (refunded if the player sits) when both exist."""
+    out = {}
+    for mk, series_list in KALSHI_SERIES.items():
+        for series in series_list:
+            cursor = None
+            for _ in range(10):
+                params = {"series_ticker": series, "status": "open", "limit": 1000}
+                if cursor:
+                    params["cursor"] = cursor
+                try:
+                    body, _ = _get(KALSHI, params)
+                except Exception as e:
+                    log.warning("kalshi %s: %s", series, e)
+                    break
+                for m in body.get("markets", []):
+                    if m.get("strike_type") != "greater" or m.get("floor_strike") is None:
+                        continue
+                    player = (m.get("title") or "").split(":")[0]
+                    key = (_pname(player), mk, float(m["floor_strike"]))
+                    if key in out and not series.endswith("PROT"):
+                        continue
+                    sides = {}
+                    ya, na = float(m.get("yes_ask_dollars") or 0), float(m.get("no_ask_dollars") or 0)
+                    ys = float(m.get("yes_ask_size_fp") or 0)
+                    ns = float(m.get("yes_bid_size_fp") or m.get("no_ask_size_fp") or 0)
+                    if 0.02 < ya < 0.98:
+                        sides["Over"] = (round(ya + KALSHI_FEE * ya * (1 - ya), 4), round(ys * ya, 2))
+                    if 0.02 < na < 0.98:
+                        sides["Under"] = (round(na + KALSHI_FEE * na * (1 - na), 4), round(ns * na, 2))
+                    if sides:
+                        out[key] = {**sides, "protected": series.endswith("PROT"), "ticker": m.get("ticker")}
+                cursor = body.get("cursor")
+                if not cursor:
+                    break
+    return out
+
+
 def _american(p: float) -> int:
     return round(-100 * p / (1 - p)) if p >= 0.5 else round(100 * (1 - p) / p)
 
@@ -188,7 +237,7 @@ def fair_over(books: dict) -> tuple[float, list] | None:
     return p, used
 
 
-def find(events: list[dict], now: datetime, novig: dict | None = None) -> list[dict]:
+def find(events: list[dict], now: datetime, novig: dict | None = None, kalshi: dict | None = None) -> list[dict]:
     picks = []
     stats = {"dfs_offers": 0, "dfs_best": 0.0, "exch_offers": 0}
     for ev in events:
@@ -204,7 +253,13 @@ def find(events: list[dict], now: datetime, novig: dict | None = None) -> list[d
                     two = books.get(app) or {}
                     price = two.get(side)
                     size = None
-                    if app == "novig" and novig is not None:
+                    if app == "kalshi":
+                        kb = (kalshi or {}).get((_pname(player), mk, line)) or {}
+                        nb = kb.get(side)
+                        if not nb or nb[1] < MIN_SIZE_USD:
+                            continue
+                        price, size = _american(nb[0]), nb[1]
+                    elif app == "novig" and novig is not None:
                         nb = novig.get((_pname(player), mk, line), {}).get(side)
                         if not nb or nb[0] <= 0.02 or nb[0] >= 0.98:
                             continue
@@ -372,7 +427,9 @@ def write_up(e: dict) -> str:
               + (f" and clears the {POWER2_BE:.0%} for a 2-pick power play." if e["fair_p"] >= POWER2_BE else "."))
     else:
         dec = 1 + (e["price"] / 100 if e["price"] > 0 else 100 / -e["price"])
-        s += f"{e['app_name']} pays {e['price']:+d} ({dec:.2f}x), worth about {e['edge']:+.0%} per bet at that chance."
+        s += (f"{e['app_name']} pays {e['price']:+d} ({dec:.2f}x"
+              + (", after Kalshi's fee" if e["app"] == "kalshi" else "")
+              + f"), worth about {e['edge']:+.0%} per bet at that chance.")
     f = e.get("form") or {}
     if f.get("n"):
         s += (f" Form: averaging {f['avg5']:g} over his last {min(5, f['n'])} and {f['avg']:g} over {f['n']}; "

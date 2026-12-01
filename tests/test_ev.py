@@ -87,3 +87,11 @@ def test_novig_uses_order_book_and_polymarket_needs_two_sides():
         {"name": "Over", "description": "Donovan Mitchell", "price": 150, "point": 26.5},
         {"name": "Under", "description": "Donovan Mitchell", "price": -9900, "point": 26.5}]}]})
     assert [p for p in ev.find([pm], NOW) if p["app"] == "polymarket"] == []
+
+
+def test_kalshi_prop_from_order_book():
+    e = _event()
+    kb = {("donovan mitchell", "player_points", 26.5): {"Over": (0.52, 400.0), "Under": (0.50, 10.0)}}
+    k = [p for p in ev.find([e], NOW, novig={}, kalshi=kb) if p["app"] == "kalshi"]
+    assert len(k) == 1 and k[0]["side"] == "Over" and k[0]["size_usd"] == 400.0     # Under too thin
+    assert "after Kalshi's fee" in ev.write_up(k[0])
