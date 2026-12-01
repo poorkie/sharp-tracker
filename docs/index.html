@@ -372,7 +372,9 @@ document.querySelector("nav").onclick = e => {
   const b = e.target.closest("button"); if (!b) return;
   document.querySelectorAll("nav button").forEach(x => x.classList.toggle("on", x === b));
   ["live", "ev", "ingame", "record", "activity", "sharps"].forEach(t => $("#tab-" + t).classList.toggle("hide", t !== b.dataset.tab));
+  history.replaceState(null, "", "#" + b.dataset.tab);
 };
+{ const t = location.hash.slice(1); const b = t && document.querySelector(`nav button[data-tab="${t}"]`); if (b) b.click(); }
 
 let EV = null, evApp = "All";
 const odds = p => p > 0 ? "+" + p : String(p);

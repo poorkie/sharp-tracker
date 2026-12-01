@@ -14,7 +14,7 @@ from pathlib import Path
 
 import yaml
 
-from sharp import espn, ev
+from sharp import espn, ev, notify
 
 ROOT = Path(__file__).parent
 log = logging.getLogger("ev")
@@ -27,6 +27,25 @@ def load(name, default):
 
 def save(name, data):
     (ROOT / "state" / name).write_text(json.dumps(data, indent=1, sort_keys=True))
+
+
+def alert(new: list[dict], cfg: dict) -> None:
+    """Phone alert (ntfy) for each new Grade A pick."""
+    if not os.environ.get("NTFY_TOPIC") or not cfg.get("alerts", True):
+        return
+    for e in new:
+        if e.get("grade") != "A":
+            continue
+        if e["kind"] == "dfs":
+            px = f"{e['app_name']} standard pick"
+        else:
+            dec = 1 + (e["price"] / 100 if e["price"] > 0 else 100 / -e["price"])
+            px = f"{e['app_name']} {e['price']:+d} ({dec:.2f}x)"
+        title = f"A pick: {e['player']} {e['side']} {e['line']:g} {e['stat']}"
+        start = datetime.fromisoformat(e["start"].replace("Z", "+00:00"))
+        body = f"{px} | fair {e['fair_p']:.0%} | {e['game']}, {start.strftime('%H:%M')} UTC\n\n{ev.write_up(e)}"
+        notify.send(["ntfy"], title, body, "https://sharpersharp.com/#ev")
+        e["alerted"] = True
 
 
 def main():
@@ -65,6 +84,7 @@ def main():
             meta["scans"] = meta["scans"][-200:]
             found = ev.find(events, now, novig, kalshi)
             new = ev.record(book, found, events, now, stats_fn=lambda pk: espn.form(logs, pk))
+            alert(new, cfg)
             log.info("%s: %d games, %d +EV legs, %d new; %s credits left",
                      sport, info["events"], len(found), len(new), info["remaining"])
 

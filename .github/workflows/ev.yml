@@ -35,6 +35,7 @@ jobs:
       - name: Run
         env:
           ODDS_API_KEY: ${{ secrets.ODDS_API_KEY }}
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
         run: |
           if [ "${{ github.event.schedule }}" = "15 10 * * *" ] || [ "${{ inputs.grade_only }}" = "true" ]; then
             python ev_run.py --grade
