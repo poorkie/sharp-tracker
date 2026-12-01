@@ -72,14 +72,14 @@ def _get(url: str, params: dict) -> tuple[object, dict]:
 
 
 def fetch(sport: str, api_key: str, now: datetime, hours: float, reserve: int,
-          max_events: int = 20) -> tuple[list[dict], dict]:
+          max_events: int = 20, only: set | None = None, alt: bool = True) -> tuple[list[dict], dict]:
     """Props for games starting in the next `hours`. Stops before the credit
     balance would fall under `reserve`."""
     cfg = SPORTS[sport]
     evs, hdr = _get(f"{ODDS}/sports/{cfg['key']}/events", {"apiKey": api_key})
     remaining = int(hdr.get("x-requests-remaining") or 0)
     soon = [e for e in evs if now < datetime.fromisoformat(e["commence_time"].replace("Z", "+00:00"))
-            <= now + timedelta(hours=hours)][:max_events]
+            <= now + timedelta(hours=hours) and (only is None or e["id"] in only)][:max_events]
     cost = len(cfg["markets"]) * len(REGIONS.split(","))
     out = []
     for e in soon:
@@ -95,6 +95,17 @@ def fetch(sport: str, api_key: str, now: datetime, hours: float, reserve: int,
             continue
         remaining = int(hdr.get("x-requests-remaining") or remaining - cost)
         body["sport"] = sport
+        # sportsbooks' alternate lines (one region: cheap) for the ladder check
+        alt_cost = len(cfg["markets"])
+        if alt and remaining - alt_cost >= reserve:
+            try:
+                alt, hdr = _get(f"{ODDS}/sports/{cfg['key']}/events/{e['id']}/odds", {
+                    "apiKey": api_key, "regions": "us",
+                    "markets": ",".join(m + "_alternate" for m in cfg["markets"]), "oddsFormat": "american"})
+                body["alt_bookmakers"] = alt.get("bookmakers", [])
+                remaining = int(hdr.get("x-requests-remaining") or remaining - alt_cost)
+            except requests.HTTPError as ex:
+                log.warning("alt lines %s: %s", e["id"], ex)
         out.append(body)
     return out, {"remaining": remaining, "events": len(out)}
 
@@ -144,7 +155,9 @@ def novig_book() -> dict:
                     cost = 1 - px
                     offers_[side] = (round(cost, 4), round(qty * cost / 100, 2))  # contracts pay 1 cent
             if offers_:
-                out[(_pname(player), mk, float(m["strike"]))] = offers_
+                offers_["when"] = (m.get("startsTs") or 0) / 1000
+                offers_["ladder"] = (m.get("marketType") or "")
+                out.setdefault((_pname(player), mk, float(m["strike"])), []).append(offers_)
         cursor = body.get("next")
         if not cursor:
             break
@@ -182,7 +195,11 @@ def kalshi_book() -> dict:
                         continue
                     player = (m.get("title") or "").split(":")[0]
                     key = (_pname(player), mk, float(m["floor_strike"]))
-                    if key in out and not series.endswith("PROT"):
+                    try:
+                        when = datetime.fromisoformat(m["occurrence_datetime"].replace("Z", "+00:00")).timestamp()
+                    except Exception:
+                        when = 0
+                    if any(abs(x["when"] - when) < 6 * 3600 and x["protected"] for x in out.get(key, [])):
                         continue
                     sides = {}
                     ya, na = float(m.get("yes_ask_dollars") or 0), float(m.get("no_ask_dollars") or 0)
@@ -193,11 +210,22 @@ def kalshi_book() -> dict:
                     if 0.02 < na < 0.98:
                         sides["Under"] = (round(na + KALSHI_FEE * na * (1 - na), 4), round(ns * na, 2))
                     if sides:
-                        out[key] = {**sides, "protected": series.endswith("PROT"), "ticker": m.get("ticker")}
+                        entry = {**sides, "protected": series.endswith("PROT"), "ticker": m.get("ticker"), "when": when}
+                        lst = [x for x in out.get(key, []) if abs(x["when"] - when) >= 6 * 3600]
+                        out[key] = lst + [entry]
                 cursor = body.get("cursor")
                 if not cursor:
                     break
     return out
+
+
+def at(book: dict | None, key: tuple, start_iso: str, hours: float = 10) -> dict:
+    """The order-book entry for this prop in the game starting at start_iso."""
+    st = datetime.fromisoformat(start_iso.replace("Z", "+00:00")).timestamp()
+    for x in (book or {}).get(key, []):
+        if not x.get("when") or abs(x["when"] - st) <= hours * 3600:
+            return x
+    return {}
 
 
 def _american(p: float) -> int:
@@ -254,13 +282,13 @@ def find(events: list[dict], now: datetime, novig: dict | None = None, kalshi: d
                     price = two.get(side)
                     size = None
                     if app == "kalshi":
-                        kb = (kalshi or {}).get((_pname(player), mk, line)) or {}
+                        kb = at(kalshi, (_pname(player), mk, line), start)
                         nb = kb.get(side)
                         if not nb or nb[1] < MIN_SIZE_USD:
                             continue
                         price, size = _american(nb[0]), nb[1]
                     elif app == "novig" and novig is not None:
-                        nb = novig.get((_pname(player), mk, line), {}).get(side)
+                        nb = at(novig, (_pname(player), mk, line), start).get(side)
                         if not nb or nb[0] <= 0.02 or nb[0] >= 0.98:
                             continue
                         price, size = _american(nb[0]), nb[1]
@@ -334,7 +362,7 @@ def record(book: list, found: list[dict], events: list[dict], now: datetime, sta
             continue
         # one pick per player/stat/side across apps is fine; avoid both sides
         if any(e["event_id"] == pk["event_id"] and e["player"] == pk["player"] and e["market"] == pk["market"]
-               and e["side"] != pk["side"] for e in book):
+               and e["side"] != pk["side"] and e["line"] == pk["line"] for e in book):
             continue
         pk = {**pk, "found_at": now.isoformat(), "result": None, "actual": None}
         if stats_fn:
@@ -400,7 +428,7 @@ def summary(rows: list[dict]) -> dict:
             "moved_our_way_pp": round(100 * clv, 2) if clv is not None else None, "moved_n": len(moved)}
 
 
-def site_data(book: list, now: datetime, meta: dict) -> dict:
+def site_data(book: list, now: datetime, meta: dict, ladders: list | None = None) -> dict:
     def grp(key):
         g: dict = {}
         for r in book:
@@ -411,13 +439,18 @@ def site_data(book: list, now: datetime, meta: dict) -> dict:
                       key=lambda r: (-r["edge"], r["start"]))
     recent = sorted([r for r in book if r["result"] is not None], key=lambda r: r["start"], reverse=True)[:150]
     return {"updated": now.isoformat(), "meta": meta, "record": summary(book),
-            "by_app": grp("app_name"), "by_sport": grp("sport"), "by_stat": grp("stat"), "by_side": grp("side"),
+            "ladders": [l for l in (ladders or [])
+                        if datetime.fromisoformat(l["start"].replace("Z", "+00:00")) > now],
+            "by_kind": grp("kind"), "by_app": grp("app_name"), "by_sport": grp("sport"), "by_stat": grp("stat"), "by_side": grp("side"),
             "open": upcoming, "recent": recent,
             "rules": {"flex_be": FLEX_BE, "power2_be": POWER2_BE, "exch_min_ev": EXCH_MIN_EV}}
 
 
 def write_up(e: dict) -> str:
     """Plain-English reasoning for a pick."""
+    if e.get("kind") == "rung":
+        from .ladder import write_up as rung_write_up
+        return rung_write_up(e)
     books = sorted(e["books"], key=lambda b: -SHARP.get(b["book"], 0))[:3]
     bl = ", ".join(f"{b['book'].replace('ag', '').title()} {b['over'] if e['side'] == 'Over' else b['under']:+d}"
                    for b in books)

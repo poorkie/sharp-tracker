@@ -39,6 +39,8 @@ jobs:
         run: |
           if [ "${{ github.event.schedule }}" = "15 10 * * *" ] || [ "${{ inputs.grade_only }}" = "true" ]; then
             python ev_run.py --grade
+          elif [ "${{ github.event.schedule }}" = "35 0 * * *" ]; then
+            python ev_run.py --closing
           else
             python ev_run.py
           fi

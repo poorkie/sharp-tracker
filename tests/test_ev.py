@@ -78,10 +78,10 @@ def test_novig_uses_order_book_and_polymarket_needs_two_sides():
     e = _event(novig_over=+150)                         # Odds API says +150: don't trust it
     key = ("donovan mitchell", "player_points", 26.5)
     assert [p for p in ev.find([e], NOW, novig={}) if p["app"] == "novig"] == []
-    book = {key: {"Over": (0.50, 300.0)}}                 # real ask 50c (+100), $300 available
+    book = {key: [{"Over": (0.50, 300.0)}]}                 # real ask 50c (+100), $300 available
     nv = [p for p in ev.find([e], NOW, novig=book) if p["app"] == "novig"]
     assert len(nv) == 1 and nv[0]["price"] == -100 and nv[0]["size_usd"] == 300.0
-    assert [p for p in ev.find([e], NOW, novig={key: {"Over": (0.50, 5.0)}}) if p["app"] == "novig"] == []  # too thin
+    assert [p for p in ev.find([e], NOW, novig={key: [{"Over": (0.50, 5.0)}]}) if p["app"] == "novig"] == []  # too thin
     pm = _event()
     pm["bookmakers"].append({"key": "polymarket", "markets": [{"key": "player_points", "outcomes": [
         {"name": "Over", "description": "Donovan Mitchell", "price": 150, "point": 26.5},
@@ -91,7 +91,31 @@ def test_novig_uses_order_book_and_polymarket_needs_two_sides():
 
 def test_kalshi_prop_from_order_book():
     e = _event()
-    kb = {("donovan mitchell", "player_points", 26.5): {"Over": (0.52, 400.0), "Under": (0.50, 10.0)}}
+    kb = {("donovan mitchell", "player_points", 26.5): [{"Over": (0.52, 400.0), "Under": (0.50, 10.0), "when": 0}]}
     k = [p for p in ev.find([e], NOW, novig={}, kalshi=kb) if p["app"] == "kalshi"]
     assert len(k) == 1 and k[0]["side"] == "Over" and k[0]["size_usd"] == 400.0     # Under too thin
     assert "after Kalshi's fee" in ev.write_up(k[0])
+
+
+def test_ladder_math_and_rungs():
+    from sharp import ladder
+    # Poisson-ish: mean 5 -> P(6+) ~ 38%
+    assert 0.37 < ladder.sf(6, 5.0, 1.0) < 0.39
+    # fitted mean reproduces the main line
+    mu = ladder.fit_mean(26.5, 0.58, 1.9)
+    assert abs(ladder.sf(27, mu, 1.9) - 0.58) < 0.005 and 27 < mu < 29
+    e = _event()                                         # Mitchell main 26.5, fair Over ~57%
+    pn = ("donovan mitchell", "player_points")
+    kalshi = {pn + (29.5,): [{"Over": (0.30, 200.0), "when": 0}],   # 30+: cheap
+              pn + (34.5,): [{"Over": (0.20, 200.0), "when": 0}]}   # 35+: overpriced
+    e["alt_bookmakers"] = [{"key": "fanduel", "markets": [{"key": "player_points_alternate", "outcomes": [
+        {"name": "Over", "description": "Donovan Mitchell", "point": 29.5, "price": 160}]}]}]
+    lads, picks = ladder.build([e], kalshi, {}, {"player_points": 1.9})
+    assert len(lads) == 1 and [r["x"] for r in lads[0]["rungs"]] == [30, 35]
+    r30, r35 = lads[0]["rungs"]
+    assert r30["kalshi"]["buy"] and not r35["kalshi"]["buy"]
+    assert len(picks) == 1 and picks[0]["kind"] == "rung" and picks[0]["line"] == 29.5
+    assert "30+" in ev.write_up(picks[0]) and "Fanduel +160" in ev.write_up(picks[0])
+    # sportsbook cheaper than Kalshi -> no buy even if the model likes it
+    e["alt_bookmakers"][0]["markets"][0]["outcomes"][0]["price"] = 300
+    assert ladder.build([e], kalshi, {}, {"player_points": 1.9})[1] == []
