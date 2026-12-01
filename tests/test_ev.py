@@ -1,0 +1,74 @@
+from datetime import datetime, timezone
+
+from sharp import espn, ev
+
+NOW = datetime(2026, 12, 1, 17, 0, tzinfo=timezone.utc)
+
+
+def _event(pin=(-150, 130), fd=(-145, 120), dk=(-140, 118), pp=-137, novig_under=None, novig_over=None):
+    def mk(key, o, u, desc="Donovan Mitchell", pt=26.5):
+        outs = [{"name": "Over", "description": desc, "price": o, "point": pt}]
+        if u is not None:
+            outs.append({"name": "Under", "description": desc, "price": u, "point": pt})
+        return {"key": key, "markets": [{"key": "player_points", "outcomes": outs}]}
+    books = [mk("pinnacle", *pin), mk("fanduel", *fd), mk("draftkings", *dk), mk("prizepicks", pp, pp)]
+    if novig_over or novig_under:
+        books.append(mk("novig", novig_over or -500, novig_under or 120))
+    return {"id": "evt1234567890", "sport": "nba", "commence_time": "2026-12-02T00:10:00Z",
+            "home_team": "Cleveland Cavaliers", "away_team": "Indiana Pacers", "bookmakers": books}
+
+
+def test_fair_and_dfs_pick():
+    e = _event()
+    picks = ev.find([e], NOW)
+    over = [p for p in picks if p["app"] == "prizepicks" and p["side"] == "Over"]
+    assert len(over) == 1
+    p = over[0]["fair_p"]
+    assert 0.56 < p < 0.59                      # ~57% after removing the vig
+    assert over[0]["grade"] == "B" and over[0]["kind"] == "dfs"
+    assert not [x for x in picks if x["side"] == "Under" and x["app"] == "prizepicks"]
+    assert "Sharp books make Over 26.5 about" in ev.write_up(over[0])
+
+
+def test_no_pick_when_coinflip_or_too_few_books():
+    assert ev.find([_event(pin=(-110, -110), fd=(-112, -108), dk=(-110, -110))], NOW) == []
+    e = _event()
+    e["bookmakers"] = [b for b in e["bookmakers"] if b["key"] in ("fanduel", "prizepicks")]
+    assert ev.find([e], NOW) == []
+
+
+def test_exchange_ev():
+    picks = ev.find([_event(novig_over=-110)], NOW)   # fair ~58% at -110 (52.4%) -> EV ~ +11%
+    nv = [p for p in picks if p["app"] == "novig"]
+    assert len(nv) == 1 and nv[0]["edge"] > 0.08 and nv[0]["kind"] == "exchange"
+
+
+def test_record_dedupe_and_movement_and_grade():
+    book = []
+    e = _event()
+    new = ev.record(book, ev.find([e], NOW), [e], NOW, stats_fn=lambda pk: {"n": 0})
+    assert len(new) == 1
+    assert ev.record(book, ev.find([e], NOW), [e], NOW) == []          # no duplicate
+    e2 = _event(pin=(-170, 145))                                      # market moves toward Over
+    ev.record(book, [], [e2], NOW)
+    assert book[0]["fair_now"] > book[0]["fair_p"]
+    assert ev.grade(book, lambda pk: 31.0, now=datetime(2026, 12, 2, 6, tzinfo=timezone.utc)) == 1 and book[0]["result"] == "WIN"
+    s = ev.summary(book)
+    assert s["w"] == 1 and s["units"] > 0.8 and s["moved_our_way_pp"] > 0
+
+
+def test_espn_box_parse(monkeypatch):
+    summ = {"boxscore": {"players": [{"statistics": [{
+        "labels": ["MIN", "FG", "3PT", "FT", "REB", "AST", "PTS"],
+        "athletes": [{"athlete": {"displayName": "Donovan Mitchell"}, "stats": ["36", "10-20", "4-9", "3-3", "5", "6", "27"]},
+                     {"athlete": {"displayName": "Bench Guy Jr."}, "didNotPlay": True, "stats": []}]}]}]}}
+    monkeypatch.setattr(espn, "_get", lambda url, params=None: summ)
+    b = espn.box("nba", "1")
+    m = b["donovan mitchell"]
+    assert m["player_points"] == 27 and m["player_threes"] == 4 and m["player_points_rebounds_assists"] == 38
+    assert "bench guy" not in b
+    logs = {"nba": {"donovan mitchell": [{"date": f"2026-11-{d:02d}T00:00Z", "player_points": v}
+                                         for d, v in zip(range(10, 20), [20, 30, 28, 25, 31, 22, 27, 29, 18, 33])]}}
+    f = espn.form(logs, {"sport": "nba", "player": "Donovan Mitchell", "market": "player_points",
+                         "line": 26.5, "side": "Over", "start": "2026-12-02T00:10:00Z"})
+    assert f["n"] == 10 and f["hits"] == 6 and f["avg5"] == 25.8

@@ -1,0 +1,299 @@
+"""+EV player props: compare the apps you can bet on to the sharp books.
+
+How a pick is found:
+  1. Pull player props for upcoming games from The Odds API (one call per
+     game: sportsbooks, DFS pick'em apps and exchanges together).
+  2. Fair chance of each Over/Under = the sharp books' two-way prices at the
+     same line with their cut removed (Pinnacle weighted most), averaged.
+  3. Compare with what each of your apps offers on that exact line:
+       - PrizePicks / Underdog / Pick6 (fixed payouts): a leg is worth
+         playing when its fair chance beats the break-even for the slip
+         (~54.2% for 5-6 pick flex, ~57.7% for a 2-pick power play).
+       - Novig / Polymarket (exchanges, real odds): expected value from the
+         price, at least +3%.
+  4. Record each pick once, at the first price seen; later scans update the
+     fair chance so we can see if the market moved our way; ESPN box scores
+     grade it after the game.
+"""
+from __future__ import annotations
+
+import logging
+import re
+import time
+from datetime import datetime, timedelta, timezone
+
+import requests
+
+from .odds import american_to_prob, prob_to_american
+
+log = logging.getLogger(__name__)
+ODDS = "https://api.the-odds-api.com/v4"
+
+SPORTS = {
+    "nba": {"key": "basketball_nba",
+            "markets": ["player_points", "player_rebounds", "player_assists", "player_threes",
+                        "player_points_rebounds_assists"]},
+    "nfl": {"key": "americanfootball_nfl",
+            "markets": ["player_pass_yds", "player_rush_yds", "player_reception_yds", "player_receptions"]},
+}
+REGIONS = "us,us_dfs,us_ex,eu"
+STAT_NAME = {"player_points": "Points", "player_rebounds": "Rebounds", "player_assists": "Assists",
+             "player_threes": "3-Pointers", "player_points_rebounds_assists": "Pts+Reb+Ast",
+             "player_pass_yds": "Pass Yds", "player_rush_yds": "Rush Yds",
+             "player_reception_yds": "Rec Yds", "player_receptions": "Receptions"}
+
+# sharp books and how much each counts toward the fair price
+SHARP = {"pinnacle": 3.0, "fanduel": 2.0, "draftkings": 1.5, "betmgm": 1.0, "betrivers": 0.75,
+         "bovada": 0.75, "betonlineag": 0.75, "williamhill_us": 0.75, "espnbet": 0.75, "fanatics": 0.75}
+DFS = {"prizepicks": "PrizePicks", "underdog": "Underdog", "pick6": "DK Pick6"}
+EXCHANGE = {"novig": "Novig", "polymarket": "Polymarket"}
+
+FLEX_BE = 0.542        # 5-6 pick flex break-even per leg
+POWER2_BE = 0.577      # 2-pick power play (3x) break-even per leg
+EXCH_MIN_EV = 0.03
+MIN_BOOKS = 3          # sharp books needed at the same line (or Pinnacle + 1)
+
+
+class Budget(Exception):
+    pass
+
+
+def _get(url: str, params: dict) -> tuple[object, dict]:
+    for attempt in range(3):
+        r = requests.get(url, params=params, timeout=30)
+        if r.status_code == 429:
+            time.sleep(2 + attempt * 3)
+            continue
+        if r.status_code == 401:
+            raise Budget(r.text[:200])
+        r.raise_for_status()
+        return r.json(), r.headers
+    r.raise_for_status()
+
+
+def fetch(sport: str, api_key: str, now: datetime, hours: float, reserve: int,
+          max_events: int = 20) -> tuple[list[dict], dict]:
+    """Props for games starting in the next `hours`. Stops before the credit
+    balance would fall under `reserve`."""
+    cfg = SPORTS[sport]
+    evs, hdr = _get(f"{ODDS}/sports/{cfg['key']}/events", {"apiKey": api_key})
+    remaining = int(hdr.get("x-requests-remaining") or 0)
+    soon = [e for e in evs if now < datetime.fromisoformat(e["commence_time"].replace("Z", "+00:00"))
+            <= now + timedelta(hours=hours)][:max_events]
+    cost = len(cfg["markets"]) * len(REGIONS.split(","))
+    out = []
+    for e in soon:
+        if remaining - cost < reserve:
+            log.warning("odds credits low (%d left, reserve %d): stopping", remaining, reserve)
+            break
+        try:
+            body, hdr = _get(f"{ODDS}/sports/{cfg['key']}/events/{e['id']}/odds", {
+                "apiKey": api_key, "regions": REGIONS, "markets": ",".join(cfg["markets"]),
+                "oddsFormat": "american"})
+        except requests.HTTPError as ex:
+            log.warning("props %s: %s", e["id"], ex)
+            continue
+        remaining = int(hdr.get("x-requests-remaining") or remaining - cost)
+        body["sport"] = sport
+        out.append(body)
+    return out, {"remaining": remaining, "events": len(out)}
+
+
+def _devig(over: float, under: float) -> float:
+    a, b = american_to_prob(over), american_to_prob(under)
+    return a / (a + b)
+
+
+def offers(event: dict) -> dict:
+    """{(player, market, line): {book: {"Over": price, "Under": price}}}"""
+    table: dict = {}
+    for bk in event.get("bookmakers", []):
+        for m in bk.get("markets", []):
+            if m["key"] not in STAT_NAME:          # skip *_alternate (demons/goblins)
+                continue
+            for o in m.get("outcomes", []):
+                if o.get("name") not in ("Over", "Under") or o.get("point") is None:
+                    continue
+                k = (o.get("description", ""), m["key"], float(o["point"]))
+                table.setdefault(k, {}).setdefault(bk["key"], {})[o["name"]] = o["price"]
+    return table
+
+
+def fair_over(books: dict) -> tuple[float, list] | None:
+    """Weighted no-vig chance of the Over from the sharp books at this line."""
+    used = []
+    for bk, w in SHARP.items():
+        s = books.get(bk) or {}
+        if "Over" in s and "Under" in s and -1000 < s["Over"] < 1000 and -1000 < s["Under"] < 1000:
+            used.append((bk, w, _devig(s["Over"], s["Under"]), s["Over"], s["Under"]))
+    if len(used) < MIN_BOOKS and not (len(used) >= 2 and any(u[0] == "pinnacle" for u in used)):
+        return None
+    p = sum(w * q for _, w, q, _, _ in used) / sum(w for _, w, _, _, _ in used)
+    return p, used
+
+
+def find(events: list[dict], now: datetime) -> list[dict]:
+    picks = []
+    for ev in events:
+        start = ev.get("commence_time")
+        game = f"{ev.get('away_team')} @ {ev.get('home_team')}"
+        for (player, mk, line), books in offers(ev).items():
+            fo = fair_over(books)
+            if not fo:
+                continue
+            p_over, used = fo
+            for side, p in (("Over", p_over), ("Under", 1 - p_over)):
+                for app, label in {**DFS, **EXCHANGE}.items():
+                    price = (books.get(app) or {}).get(side)
+                    if price is None:
+                        continue
+                    base = {"sport": ev["sport"], "event_id": ev["id"], "game": game, "start": start,
+                            "player": player, "market": mk, "stat": STAT_NAME[mk], "line": line,
+                            "side": side, "app": app, "app_name": label, "price": price,
+                            "fair_p": round(p, 4), "fair_odds": prob_to_american(p),
+                            "books": [{"book": b, "over": o, "under": u, "p": round(q if side == "Over" else 1 - q, 4)}
+                                      for b, _, q, o, u in used]}
+                    if app in DFS:
+                        if abs(price + 137) > 3:         # non-standard payout: skip
+                            continue
+                        if p >= FLEX_BE + 0.008:          # ~55%+: clears flex with a margin
+                            picks.append({**base, "kind": "dfs", "edge": round(p - FLEX_BE, 4),
+                                          "grade": "A" if p >= POWER2_BE else "B"})
+                    else:
+                        if not -400 <= price <= 400:
+                            continue
+                        dec = 1 + (price / 100 if price > 0 else 100 / -price)
+                        evv = p * dec - 1
+                        if EXCH_MIN_EV <= evv <= 0.25:     # bigger = stale/empty book
+                            picks.append({**base, "kind": "exchange", "edge": round(evv, 4),
+                                          "grade": "A" if evv >= 0.06 else "B"})
+    for pk in picks:
+        pk["id"] = f"{pk['event_id'][:10]}-{pk['player']}-{pk['market']}-{pk['line']}-{pk['side']}-{pk['app']}"
+    return picks
+
+
+def latest_fair(events: list[dict]) -> dict:
+    """{(event_id, player, market, line): fair Over chance} for line-movement checks."""
+    out = {}
+    for ev in events:
+        for (player, mk, line), books in offers(ev).items():
+            fo = fair_over(books)
+            if fo:
+                out[(ev["id"], player, mk, line)] = fo[0]
+    return out
+
+
+def record(book: list, found: list[dict], events: list[dict], now: datetime, stats_fn=None) -> list[dict]:
+    """Add new picks (first price seen) and refresh fair chance on open ones."""
+    have = {e["id"]: e for e in book}
+    fresh = latest_fair(events)
+    for e in book:
+        if e.get("result") is None:
+            q = fresh.get((e["event_id"], e["player"], e["market"], e["line"]))
+            if q is not None:
+                e["fair_now"] = round(q if e["side"] == "Over" else 1 - q, 4)
+                e["fair_now_at"] = now.isoformat()
+    new = []
+    for pk in found:
+        if pk["id"] in have:
+            continue
+        # one pick per player/stat/side across apps is fine; avoid both sides
+        if any(e["event_id"] == pk["event_id"] and e["player"] == pk["player"] and e["market"] == pk["market"]
+               and e["side"] != pk["side"] for e in book):
+            continue
+        pk = {**pk, "found_at": now.isoformat(), "result": None, "actual": None}
+        if stats_fn:
+            try:
+                pk["form"] = stats_fn(pk)
+            except Exception as ex:
+                log.warning("form %s: %s", pk["player"], ex)
+        book.append(pk)
+        have[pk["id"]] = pk
+        new.append(pk)
+    return new
+
+
+def grade(book: list, box_fn, now: datetime | None = None) -> int:
+    """box_fn(pick) -> actual stat number, None if not final yet, or 'DNP'."""
+    n = 0
+    for e in book:
+        if e.get("result") is not None:
+            continue
+        try:
+            if datetime.fromisoformat(e["start"].replace("Z", "+00:00")) > (now or datetime.now(timezone.utc)) - timedelta(hours=3):
+                continue
+            v = box_fn(e)
+        except Exception as ex:
+            log.warning("grade %s: %s", e["player"], ex)
+            continue
+        if v is None:
+            continue
+        if v == "DNP":
+            e["result"] = "VOID"
+        else:
+            e["actual"] = v
+            e["result"] = "PUSH" if v == e["line"] else (
+                "WIN" if (v > e["line"]) == (e["side"] == "Over") else "LOSS")
+        n += 1
+    return n
+
+
+def pnl_units(e: dict) -> float:
+    """Units won for 1 unit staked. DFS legs are valued at the flex
+    break-even (a leg 'pays' 1/0.542 - 1); exchange picks at their price."""
+    if e["result"] not in ("WIN", "LOSS"):
+        return 0.0
+    if e["result"] == "LOSS":
+        return -1.0
+    if e["kind"] == "dfs":
+        return 1 / FLEX_BE - 1
+    p = e["price"]
+    return p / 100 if p > 0 else 100 / -p
+
+
+def summary(rows: list[dict]) -> dict:
+    done = [r for r in rows if r["result"] in ("WIN", "LOSS")]
+    w = sum(r["result"] == "WIN" for r in done)
+    units = sum(pnl_units(r) for r in done)
+    moved = [r for r in rows if r.get("fair_now") is not None]
+    clv = sum(r["fair_now"] - r["fair_p"] for r in moved) / len(moved) if moved else None
+    exp = sum(r["fair_p"] for r in done)
+    return {"n": len(done), "w": w, "l": len(done) - w, "hit": round(w / len(done), 4) if done else None,
+            "expected_hit": round(exp / len(done), 4) if done else None,
+            "units": round(units, 2), "roi": round(units / len(done), 4) if done else 0.0,
+            "pending": sum(r["result"] is None for r in rows),
+            "moved_our_way_pp": round(100 * clv, 2) if clv is not None else None, "moved_n": len(moved)}
+
+
+def site_data(book: list, now: datetime, meta: dict) -> dict:
+    def grp(key):
+        g: dict = {}
+        for r in book:
+            g.setdefault(r[key], []).append(r)
+        return {k: summary(v) for k, v in sorted(g.items())}
+    upcoming = sorted([r for r in book if r["result"] is None
+                       and datetime.fromisoformat(r["start"].replace("Z", "+00:00")) > now],
+                      key=lambda r: (-r["edge"], r["start"]))
+    recent = sorted([r for r in book if r["result"] is not None], key=lambda r: r["start"], reverse=True)[:150]
+    return {"updated": now.isoformat(), "meta": meta, "record": summary(book),
+            "by_app": grp("app_name"), "by_sport": grp("sport"), "by_stat": grp("stat"), "by_side": grp("side"),
+            "open": upcoming, "recent": recent,
+            "rules": {"flex_be": FLEX_BE, "power2_be": POWER2_BE, "exch_min_ev": EXCH_MIN_EV}}
+
+
+def write_up(e: dict) -> str:
+    """Plain-English reasoning for a pick."""
+    books = sorted(e["books"], key=lambda b: -SHARP.get(b["book"], 0))[:3]
+    bl = ", ".join(f"{b['book'].replace('ag', '').title()} {b['over'] if e['side'] == 'Over' else b['under']:+d}"
+                   for b in books)
+    s = f"Sharp books make {e['side']} {e['line']:g} about {e['fair_p']:.0%} ({bl}). "
+    if e["kind"] == "dfs":
+        s += (f"On {e['app_name']} it's a standard pick, which only needs ~{FLEX_BE:.0%} to pay in a 5-6 pick flex"
+              + (f" and clears the {POWER2_BE:.0%} for a 2-pick power play." if e["fair_p"] >= POWER2_BE else "."))
+    else:
+        s += f"{e['app_name']} pays {e['price']:+d}, worth about {e['edge']:+.0%} per bet at that chance."
+    f = e.get("form") or {}
+    if f.get("n"):
+        s += (f" Form: averaging {f['avg5']:g} over his last {min(5, f['n'])} and {f['avg']:g} over {f['n']}; "
+              f"{'over' if e['side'] == 'Over' else 'under'} {e['line']:g} in {f['hits']} of {f['n']}.")
+    return s

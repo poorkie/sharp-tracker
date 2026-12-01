@@ -179,3 +179,11 @@ odds:
 # One or more of: ntfy, twilio, email, console
 alerts:
   channels: [ntfy]
+
+# +EV player props (ev_run.py, .github/workflows/ev.yml)
+ev:
+  sports: [nba, nfl]
+  hours_ahead: 14            # props for games starting in the next 14 hours
+  max_events: 20
+  reserve_credits: 300       # never spend the Odds API balance below this
+  backfill_days: {nba: 21, nfl: 35}

@@ -1,0 +1,54 @@
+name: ev
+# +EV props: scan twice a day (late morning + before evening tip-offs, Central
+# time), grade overnight. Each scan uses Odds API credits; grading is free.
+on:
+  schedule:
+    - cron: "40 16 * * *"     # 10:40 CT: morning lines
+    - cron: "20 22 * * *"     # 16:20 CT: before the first NBA tip (lines are sharper)
+    - cron: "15 10 * * *"     # 04:15 CT: grade last night (no credits)
+  workflow_dispatch:
+    inputs:
+      grade_only:
+        description: "Grade only (no odds credits)"
+        type: boolean
+        default: false
+  push:
+    branches: [main]
+    paths: ["ev_run.py", "sharp/ev.py", "sharp/espn.py", ".github/workflows/ev.yml"]
+permissions:
+  contents: write
+concurrency:
+  group: ev
+  cancel-in-progress: false
+jobs:
+  ev:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Run
+        env:
+          ODDS_API_KEY: ${{ secrets.ODDS_API_KEY }}
+        run: |
+          if [ "${{ github.event.schedule }}" = "15 10 * * *" ] || [ "${{ inputs.grade_only }}" = "true" ]; then
+            python ev_run.py --grade
+          else
+            python ev_run.py
+          fi
+      - name: Save
+        run: |
+          git config user.name "sharp-tracker-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add state/ev.json state/ev_logs.json state/ev_meta.json docs/ev.json
+          git diff --cached --quiet && exit 0
+          git commit -m "ev $(date -u +%FT%TZ)"
+          for i in 1 2 3 4 5; do
+            git pull --rebase -X ours --quiet && git push && exit 0
+            sleep 10
+          done
+          exit 1
