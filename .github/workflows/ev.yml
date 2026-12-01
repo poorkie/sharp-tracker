@@ -15,7 +15,7 @@ on:
         default: false
   push:
     branches: [main]
-    paths: ["ev_run.py", "sharp/ev.py", "sharp/espn.py", ".github/workflows/ev.yml"]
+    paths: ["ev_run.py", "sharp/ev.py", "sharp/espn.py", "sharp/ladder.py", ".github/workflows/ev.yml"]
 permissions:
   contents: write
 concurrency:
