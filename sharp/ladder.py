@@ -15,10 +15,13 @@ Kalshi (and sometimes Novig) sell ladders like "Sam LaPorta: 60+, 70+, 80+,
 """
 from __future__ import annotations
 
+import logging
 import math
 from statistics import median
 
 from . import ev as E
+
+log = logging.getLogger(__name__)
 
 MIN_EV = 0.06
 GRADE_A_EV = 0.15
@@ -103,6 +106,7 @@ def _alt_prices(ev_body: dict) -> dict:
 def build(events: list[dict], kalshi: dict, novig: dict, ratios: dict) -> tuple[list[dict], list[dict]]:
     """Returns (ladders for the site, buy rungs as picks)."""
     ladders, picks = [], []
+    diag = {"players": 0, "with_rungs": 0, "rungs": 0, "cands": []}
     for ev in events:
         start, game = ev.get("commence_time"), f"{ev.get('away_team')} @ {ev.get('home_team')}"
         alts = _alt_prices(ev)
@@ -121,6 +125,8 @@ def build(events: list[dict], kalshi: dict, novig: dict, ratios: dict) -> tuple[
             mu = fit_mean(line, p_over, ratio)
             pn = E._pname(player)
             strikes = sorted({k[2] for k in list(kalshi) + list(novig) if k[0] == pn and k[1] == mk})
+            diag["players"] += 1
+            diag["with_rungs"] += bool(strikes)
             rungs = []
             for s in strikes:
                 kx = E.at(kalshi, (pn, mk, s), start).get("Over")
@@ -141,6 +147,8 @@ def build(events: list[dict], kalshi: dict, novig: dict, ratios: dict) -> tuple[
                     buy = (evv >= MIN_EV and size >= MIN_SIZE and 0.03 <= cost <= 0.95
                            and (alt_p is None or cost < alt_p) and evv <= 1.5)
                     r[app] = {"cost": cost, "size": size, "ev": round(evv, 4), "buy": buy}
+                    diag["rungs"] += 1
+                    diag["cands"].append((round(evv, 3), player, mk, need, app, cost, size, alt_p and round(alt_p, 3), round(fair, 3)))
                     if buy:
                         pk = {"sport": ev["sport"], "event_id": ev["id"], "game": game, "start": start,
                               "player": player, "market": mk, "stat": E.STAT_NAME[mk], "line": s, "side": "Over",
@@ -159,6 +167,10 @@ def build(events: list[dict], kalshi: dict, novig: dict, ratios: dict) -> tuple[
                                 "market": mk, "stat": E.STAT_NAME[mk], "mean": mu, "main_line": line,
                                 "main_p": round(p_over, 4), "rungs": rungs, "best_ev": round(best, 4)})
     ladders.sort(key=lambda l: -l["best_ev"])
+    log.info("ladders: %d player-stats priced, %d with Kalshi/Novig rungs, %d rung prices, %d buys",
+             diag["players"], diag["with_rungs"], diag["rungs"], len(picks))
+    for c in sorted(diag["cands"], reverse=True)[:12]:
+        log.info("  top rung: ev %+.3f %s %s %d+ on %s cost %.2f size $%.0f book %s fair %.3f", *c)
     return ladders[:40], picks
 
 
