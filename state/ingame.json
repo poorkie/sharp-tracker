@@ -11306,8 +11306,8 @@
   "idx": 0,
   "market_type": "moneyline",
   "pick": "Blue Jackets",
-  "pnl_100": null,
-  "result": null,
+  "pnl_100": 5.26,
+  "result": "WIN",
   "sport": "nhl",
   "url": "https://polymarket.com/event/nhl-cbj-pit-2026-11-30",
   "venues": {
@@ -11315,6 +11315,7 @@
     "ask": 0.94,
     "ask_size": 2613.71,
     "fee": 0.0039,
+    "pnl_100": 5.94,
     "status": "ok",
     "team": "Columbus",
     "ticker": "KXNHLGAME-26NOV30CBJPIT-CBJ",
@@ -11323,6 +11324,7 @@
    "pmus": {
     "ask": 0.94,
     "market": "aec-nhl-cbj-pit-2026-11-30",
+    "pnl_100": 6.38,
     "raw_ask": 0.94,
     "raw_bid": 0.93,
     "side": 0,
@@ -11372,6 +11374,40 @@
     "side": 1,
     "status": "ok",
     "url": "https://polymarket.us/event/nhl-phi-tor-2026-11-30"
+   }
+  }
+ },
+ {
+  "alerted_at": "2026-12-01T03:00:25.126681+00:00",
+  "cid": "0x13518133e53f71b78282e854344d5accb6a84d73628f79e3668c29307f076f1e",
+  "delay_s": -17,
+  "elite_n": 97,
+  "elite_price": 0.52,
+  "elite_roi": 0.1174,
+  "elite_ts": "2026-12-01T03:00:42+00:00",
+  "elite_usd": 520.0,
+  "elite_wallets": [
+   "0xebe6d42fbbd15b89ef9af70e459dd05e20679278"
+  ],
+  "event_title": "Canadiens vs. Utah",
+  "fill_price": 0.54,
+  "fill_usd_available": 180.9,
+  "id": "0x13518133-0-1796094025",
+  "idx": 0,
+  "market_type": "moneyline",
+  "pick": "Canadiens",
+  "pnl_100": null,
+  "result": null,
+  "sport": "nhl",
+  "url": "https://polymarket.com/event/nhl-mon-utah-2026-11-30",
+  "venues": {
+   "kalshi": {
+    "reason": "game not found open on Kalshi",
+    "status": "no_match"
+   },
+   "pmus": {
+    "reason": "404 Client Error: Not Found for url: https://gateway.polymarket.us/v1/events/slug/nhl-mon-utah-2026-11-30",
+    "status": "not_listed"
    }
   }
  }
