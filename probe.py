@@ -1,30 +1,36 @@
-"""One-off: what prop data can we reach for free? Writes PROBE.md."""
+"""One-off: price a PrizePicks 6-pick slip against sportsbook alt lines. Writes PROBE.md."""
 import json, os, requests
+K = os.environ["ODDS_API_KEY"]; O = "https://api.the-odds-api.com/v4"
 out = []
 def p(*a): out.append(" ".join(str(x) for x in a))
-H = {"User-Agent": "Mozilla/5.0"}
-K = os.environ.get("ODDS_API_KEY", "")
-O = "https://api.the-odds-api.com/v4"
-try:
-    r = requests.get(f"{O}/sports/basketball_nba/events", params={"apiKey": K}, timeout=30)
-    ev = r.json(); p("odds api remaining", r.headers.get("x-requests-remaining"), "used", r.headers.get("x-requests-used"))
-    e = ev[0]
-    r = requests.get(f"{O}/sports/basketball_nba/events/{e['id']}/odds", params={"apiKey": K, "regions": "us,us_dfs,us_ex,eu", "markets": "player_points", "oddsFormat": "american"}, timeout=30)
-    b = r.json(); p("props call cost", r.headers.get("x-requests-last"), "remaining", r.headers.get("x-requests-remaining"))
-    for bk in b.get("bookmakers", []):
-        oc = bk["markets"][0]["outcomes"] if bk.get("markets") else []
-        p(" ", bk["key"], len(oc), json.dumps(oc[:2]))
-except Exception as ex:
-    p("odds api error", repr(ex)[:300])
-for name, url in [("underdog", "https://api.underdogfantasy.com/beta/v5/over_under_lines"),
-                  ("prizepicks", "https://api.prizepicks.com/projections?league_id=7&per_page=10&single_stat=true"),
-                  ("novig_nba", "https://api.novig.com/v1/markets?limit=5")]:
-    try:
-        r = requests.get(url, headers=H, timeout=30)
-        p(name, r.status_code, len(r.text), r.text[:600].replace("\n", " "))
-        if name == "underdog" and r.ok:
-            j = r.json(); p("  underdog keys", list(j)[:10], "lines", len(j.get("over_under_lines", [])))
-            p("  sample", json.dumps(j["over_under_lines"][0])[:900])
-    except Exception as ex:
-        p(name, "error", repr(ex)[:200])
+legs = [("LeBron James", "player_points", 19.5, ("Philadelphia", "Memphis")),
+        ("Yaxel Lendeborg", "player_rebounds", 7.5, ("Golden State", "Utah")),
+        ("Kelly Oubre Jr.", "player_points", 12.5, ("Indiana", "Cleveland")),
+        ("VJ Edgecombe", "player_assists", 4.5, ("Philadelphia", "Memphis")),
+        ("Donovan Mitchell", "player_points", 27.5, ("Indiana", "Cleveland")),
+        ("Ivica Zubac", "player_rebounds_assists", 14.5, ("Indiana", "Cleveland"))]
+r = requests.get(f"{O}/sports/basketball_nba/events", params={"apiKey": K}, timeout=30)
+evs = r.json()
+need = {}
+for name, mk, line, teams in legs:
+    ev = next((e for e in evs if all(any(t in x for x in (e["home_team"], e["away_team"])) for t in teams)), None)
+    p(name, "->", ev and (ev["away_team"], ev["home_team"], ev["commence_time"]))
+    if ev:
+        need.setdefault(ev["id"], set()).update({mk, mk + "_alternate"})
+data = {}
+for eid, mks in need.items():
+    r = requests.get(f"{O}/sports/basketball_nba/events/{eid}/odds", params={"apiKey": K, "regions": "us,us_dfs", "markets": ",".join(sorted(mks)), "oddsFormat": "american"}, timeout=30)
+    p("cost", r.headers.get("x-requests-last"), "remaining", r.headers.get("x-requests-remaining"))
+    data[eid] = r.json()
+json.dump(data, open("probe_slip.json", "w"))
+for name, mk, line, teams in legs:
+    p(f"\n## {name} {mk} {line}")
+    for eid, b in data.items():
+        for bk in b.get("bookmakers", []):
+            for m in bk.get("markets", []):
+                if not m["key"].startswith(mk) or (m["key"] != mk and m["key"] != mk + "_alternate"):
+                    continue
+                oc = [o for o in m["outcomes"] if o.get("description") == name and abs(o.get("point", 0) - line) <= 2.01]
+                if oc:
+                    p(f"  {bk['key']:12s} {m['key']:32s}", [(o["name"], o["point"], o["price"]) for o in sorted(oc, key=lambda o: (o['point'], o['name']))])
 open("PROBE.md", "w").write("\n".join(out))
