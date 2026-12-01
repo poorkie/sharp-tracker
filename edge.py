@@ -91,6 +91,7 @@ def main():
         sport = sport_of[cid]
         closes = {}
         out = []
+        outs = [str(o).lower() for o in api.parse_json_list(m.get("outcomes"))]
         for t in trades:
             if t.get("side") != "BUY":
                 continue
@@ -109,7 +110,8 @@ def main():
             out.append({"g": group, "b": bucket(hours), "usd": float(t["size"]) * float(t["price"]),
                         "p": float(t["price"]), "won": prices[idx] >= 0.99,
                         "close": closes.get(idx) if pre else None, "sport": sport,
-                        "type": m.get("sportsMarketType") or "moneyline"})
+                        "type": m.get("sportsMarketType") or "moneyline",
+                        "side": outs[idx] if idx < len(outs) and outs[idx] in ("over", "under") else "team"})
         return out
 
     with ThreadPoolExecutor(args.workers) as ex:
@@ -153,6 +155,17 @@ def main():
     L += ["", "## Elite by bet type", head]
     for t in ("moneyline", "spreads", "totals"):
         L.append(f"| {t} " + fmt(stats([b for b in buys if b["g"] == "ELITE" and b["type"] == t])))
+    L += ["", "## Overs vs. Unders (totals only)"]
+    for g, title in (("ELITE", "Elite"), ("NONE", "Everyone else")):
+        for side in ("over", "under"):
+            rows = [b for b in buys if b["g"] == g and b["type"] == "totals" and b["side"] == side]
+            L += [f"### {title}: {side}s", head]
+            L.append("| pre-game " + fmt(stats([b for b in rows if b["b"] != "in-game"])))
+            L.append("| in-game " + fmt(stats([b for b in rows if b["b"] == "in-game"])))
+            L.append("| **all** " + fmt(stats(rows)))
+            for sp in sorted({b["sport"] for b in rows}):
+                L.append(f"| {sp} " + fmt(stats([b for b in rows if b["sport"] == sp])))
+            L.append("")
     (ROOT / "EDGE.md").write_text("\n".join(L) + "\n")
     print("\n".join(L))
 
