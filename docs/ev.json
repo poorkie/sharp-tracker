@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-01T20:16:43.721468+00:00",
+ "updated": "2026-12-01T20:20:20.008594+00:00",
  "meta": {
-  "credits_remaining": 19200,
+  "credits_remaining": 19000,
   "scans": [
    {
     "at": "2026-12-01T17:03:01.591197+00:00",
@@ -89,17 +89,40 @@
    },
    {
     "at": "2026-12-01T20:16:43.721468+00:00",
-    "sport": "nba",
+    "events": 8,
     "remaining": 19200,
-    "events": 8
+    "sport": "nba"
    },
    {
     "at": "2026-12-01T20:16:43.721468+00:00",
-    "sport": "nfl",
+    "events": 0,
     "remaining": 19200,
+    "sport": "nfl"
+   },
+   {
+    "at": "2026-12-01T20:20:20.008594+00:00",
+    "sport": "nba",
+    "remaining": 19000,
+    "events": 8
+   },
+   {
+    "at": "2026-12-01T20:20:20.008594+00:00",
+    "sport": "nfl",
+    "remaining": 19000,
     "events": 0
    }
-  ]
+  ],
+  "dispersion": {
+   "player_points": 2.75,
+   "player_rebounds": 1.2,
+   "player_assists": 1.07,
+   "player_threes": 1.0,
+   "player_points_rebounds_assists": 2.73,
+   "player_receptions": 1.1,
+   "player_reception_yds": 14.0,
+   "player_rush_yds": 12.0,
+   "player_pass_yds": 18.0
+  }
  },
  "record": {
   "n": 0,
@@ -110,8 +133,35 @@
   "units": 0,
   "roi": 0.0,
   "pending": 8,
-  "moved_our_way_pp": -0.37,
-  "moved_n": 7
+  "moved_our_way_pp": -0.4,
+  "moved_n": 8
+ },
+ "ladders": [],
+ "by_kind": {
+  "dfs": {
+   "n": 0,
+   "w": 0,
+   "l": 0,
+   "hit": null,
+   "expected_hit": null,
+   "units": 0,
+   "roi": 0.0,
+   "pending": 2,
+   "moved_our_way_pp": -0.72,
+   "moved_n": 2
+  },
+  "exchange": {
+   "n": 0,
+   "w": 0,
+   "l": 0,
+   "hit": null,
+   "expected_hit": null,
+   "units": 0,
+   "roi": 0.0,
+   "pending": 6,
+   "moved_our_way_pp": -0.29,
+   "moved_n": 6
+  }
  },
  "by_app": {
   "Novig": {
@@ -123,7 +173,7 @@
    "units": 0,
    "roi": 0.0,
    "pending": 2,
-   "moved_our_way_pp": -0.37,
+   "moved_our_way_pp": -0.45,
    "moved_n": 2
   },
   "Polymarket": {
@@ -135,8 +185,8 @@
    "units": 0,
    "roi": 0.0,
    "pending": 4,
-   "moved_our_way_pp": -0.29,
-   "moved_n": 3
+   "moved_our_way_pp": -0.21,
+   "moved_n": 4
   },
   "PrizePicks": {
    "n": 0,
@@ -147,7 +197,7 @@
    "units": 0,
    "roi": 0.0,
    "pending": 1,
-   "moved_our_way_pp": -0.27,
+   "moved_our_way_pp": -0.53,
    "moved_n": 1
   },
   "Underdog": {
@@ -159,7 +209,7 @@
    "units": 0,
    "roi": 0.0,
    "pending": 1,
-   "moved_our_way_pp": -0.69,
+   "moved_our_way_pp": -0.92,
    "moved_n": 1
   }
  },
@@ -173,8 +223,8 @@
    "units": 0,
    "roi": 0.0,
    "pending": 8,
-   "moved_our_way_pp": -0.37,
-   "moved_n": 7
+   "moved_our_way_pp": -0.4,
+   "moved_n": 8
   }
  },
  "by_stat": {
@@ -187,7 +237,7 @@
    "units": 0,
    "roi": 0.0,
    "pending": 1,
-   "moved_our_way_pp": -0.69,
+   "moved_our_way_pp": -0.92,
    "moved_n": 1
   },
   "Assists": {
@@ -199,7 +249,7 @@
    "units": 0,
    "roi": 0.0,
    "pending": 3,
-   "moved_our_way_pp": -0.47,
+   "moved_our_way_pp": -0.52,
    "moved_n": 3
   },
   "Points": {
@@ -211,8 +261,8 @@
    "units": 0,
    "roi": 0.0,
    "pending": 4,
-   "moved_our_way_pp": -0.15,
-   "moved_n": 3
+   "moved_our_way_pp": -0.18,
+   "moved_n": 4
   }
  },
  "by_side": {
@@ -225,8 +275,8 @@
    "units": 0,
    "roi": 0.0,
    "pending": 4,
-   "moved_our_way_pp": -0.47,
-   "moved_n": 3
+   "moved_our_way_pp": -0.39,
+   "moved_n": 4
   },
   "Under": {
    "n": 0,
@@ -237,7 +287,7 @@
    "units": 0,
    "roi": 0.0,
    "pending": 4,
-   "moved_our_way_pp": -0.29,
+   "moved_our_way_pp": -0.41,
    "moved_n": 4
   }
  },
@@ -298,8 +348,8 @@
    ],
    "edge": 0.0727,
    "event_id": "53f52d3ce935c2d20ea97b9fa1ee197d",
-   "fair_now": 0.5148,
-   "fair_now_at": "2026-12-01T20:16:43.721468+00:00",
+   "fair_now": 0.5134,
+   "fair_now_at": "2026-12-01T20:20:20.008594+00:00",
    "fair_odds": "-111",
    "fair_p": 0.5258,
    "form": {
@@ -383,7 +433,7 @@
    "edge": 0.0412,
    "event_id": "2dbdfa1ac3e7b7800f68b2f5467dfe76",
    "fair_now": 0.5206,
-   "fair_now_at": "2026-12-01T20:16:43.721468+00:00",
+   "fair_now_at": "2026-12-01T20:20:20.008594+00:00",
    "fair_odds": "-109",
    "fair_p": 0.5206,
    "form": {
@@ -415,73 +465,58 @@
    "why": "Sharp books make Under 18.5 about 52% (Pinnacle -131, Draftkings -116, Betmgm -120). Polymarket pays +100 (2.00x), worth about +4% per bet at that chance. Form: averaging 14.2 over his last 4 and 14.2 over 4; under 18.5 in 4 of 4."
   },
   {
-   "sport": "nba",
-   "event_id": "9624072633d6831ccec878409de3e7f8",
-   "game": "Atlanta Hawks @ Miami Heat",
-   "start": "2026-12-02T00:40:00Z",
-   "player": "Giannis Antetokounmpo",
-   "market": "player_points",
-   "stat": "Points",
-   "line": 29.5,
-   "side": "Over",
+   "actual": null,
    "app": "polymarket",
    "app_name": "Polymarket",
-   "price": 108,
-   "fair_p": 0.4998,
-   "fair_odds": "+100",
    "books": [
     {
      "book": "pinnacle",
      "over": -115,
-     "under": -115,
-     "p": 0.5
+     "p": 0.5,
+     "under": -115
     },
     {
      "book": "fanduel",
      "over": -114,
-     "under": -114,
-     "p": 0.5
+     "p": 0.5,
+     "under": -114
     },
     {
      "book": "draftkings",
      "over": -113,
-     "under": -112,
-     "p": 0.501
+     "p": 0.501,
+     "under": -112
     },
     {
      "book": "betrivers",
      "over": -118,
-     "under": -114,
-     "p": 0.504
+     "p": 0.504,
+     "under": -114
     },
     {
      "book": "bovada",
      "over": -115,
-     "under": -115,
-     "p": 0.5
+     "p": 0.5,
+     "under": -115
     },
     {
      "book": "betonlineag",
      "over": -114,
-     "under": -114,
-     "p": 0.5
+     "p": 0.5,
+     "under": -114
     },
     {
      "book": "williamhill_us",
      "over": -112,
-     "under": -120,
-     "p": 0.492
+     "p": 0.492,
+     "under": -120
     }
    ],
-   "kind": "exchange",
    "edge": 0.0397,
-   "grade": "B",
-   "id": "9624072633-Giannis Antetokounmpo-player_points-29.5-Over-polymarket",
-   "found_at": "2026-12-01T20:16:43.721468+00:00",
-   "result": null,
-   "actual": null,
+   "event_id": "9624072633d6831ccec878409de3e7f8",
+   "fair_odds": "+100",
+   "fair_p": 0.4998,
    "form": {
-    "n": 8,
     "avg": 29.8,
     "avg5": 27.4,
     "hits": 5,
@@ -491,9 +526,26 @@
      32.0,
      22.0,
      36.0
-    ]
+    ],
+    "n": 8
    },
-   "why": "Sharp books make Over 29.5 about 50% (Pinnacle -115, Fanduel -114, Draftkings -113). Polymarket pays +108 (2.08x), worth about +4% per bet at that chance. Form: averaging 27.4 over his last 5 and 29.8 over 8; over 29.5 in 5 of 8."
+   "found_at": "2026-12-01T20:16:43.721468+00:00",
+   "game": "Atlanta Hawks @ Miami Heat",
+   "grade": "B",
+   "id": "9624072633-Giannis Antetokounmpo-player_points-29.5-Over-polymarket",
+   "kind": "exchange",
+   "line": 29.5,
+   "market": "player_points",
+   "player": "Giannis Antetokounmpo",
+   "price": 108,
+   "result": null,
+   "side": "Over",
+   "sport": "nba",
+   "start": "2026-12-02T00:40:00Z",
+   "stat": "Points",
+   "why": "Sharp books make Over 29.5 about 50% (Pinnacle -115, Fanduel -114, Draftkings -113). Polymarket pays +108 (2.08x), worth about +4% per bet at that chance. Form: averaging 27.4 over his last 5 and 29.8 over 8; over 29.5 in 5 of 8.",
+   "fair_now": 0.4998,
+   "fair_now_at": "2026-12-01T20:20:20.008594+00:00"
   },
   {
    "actual": null,
@@ -546,7 +598,7 @@
    "edge": 0.034,
    "event_id": "0afc051c7af2551d2155356da71536b6",
    "fair_now": 0.4952,
-   "fair_now_at": "2026-12-01T20:16:43.721468+00:00",
+   "fair_now_at": "2026-12-01T20:20:20.008594+00:00",
    "fair_odds": "+101",
    "fair_p": 0.4971,
    "form": {
@@ -623,7 +675,7 @@
    "edge": 0.0326,
    "event_id": "3247d10b995acdf0f33dcc9a9a41b199",
    "fair_now": 0.4365,
-   "fair_now_at": "2026-12-01T20:16:43.721468+00:00",
+   "fair_now_at": "2026-12-01T20:20:20.008594+00:00",
    "fair_odds": "+126",
    "fair_p": 0.4432,
    "form": {
@@ -765,6 +817,8 @@
    ],
    "edge": 0.0108,
    "event_id": "53f52d3ce935c2d20ea97b9fa1ee197d",
+   "fair_now": 0.5436,
+   "fair_now_at": "2026-12-01T20:20:20.008594+00:00",
    "fair_odds": "-124",
    "fair_p": 0.5528,
    "form": {
@@ -794,9 +848,7 @@
    "sport": "nba",
    "start": "2026-12-02T01:40:00Z",
    "stat": "3-Pointers",
-   "why": "Sharp books make Under 2.5 about 55% (Pinnacle -143, Fanduel -125, Draftkings -165). On Underdog it's a standard pick, which only needs ~54% to pay in a 5-6 pick flex. Form: averaging 1.4 over his last 5 and 2 over 10; under 2.5 in 6 of 10.",
-   "fair_now": 0.5459,
-   "fair_now_at": "2026-12-01T20:16:43.721468+00:00"
+   "why": "Sharp books make Under 2.5 about 55% (Pinnacle -143, Fanduel -125, Draftkings -165). On Underdog it's a standard pick, which only needs ~54% to pay in a 5-6 pick flex. Form: averaging 1.4 over his last 5 and 2 over 10; under 2.5 in 6 of 10."
   },
   {
    "actual": null,
@@ -824,6 +876,8 @@
    ],
    "edge": 0.0098,
    "event_id": "53f52d3ce935c2d20ea97b9fa1ee197d",
+   "fair_now": 0.5465,
+   "fair_now_at": "2026-12-01T20:20:20.008594+00:00",
    "fair_odds": "-123",
    "fair_p": 0.5518,
    "form": {
@@ -853,9 +907,7 @@
    "sport": "nba",
    "start": "2026-12-02T01:40:00Z",
    "stat": "Points",
-   "why": "Sharp books make Under 11.5 about 55% (Pinnacle -140, Betrivers -150, Bovada -160). On PrizePicks it's a standard pick, which only needs ~54% to pay in a 5-6 pick flex. Form: averaging 6.8 over his last 5 and 8.3 over 10; under 11.5 in 7 of 10.",
-   "fair_now": 0.5491,
-   "fair_now_at": "2026-12-01T20:16:43.721468+00:00"
+   "why": "Sharp books make Under 11.5 about 55% (Pinnacle -140, Betrivers -150, Bovada -160). On PrizePicks it's a standard pick, which only needs ~54% to pay in a 5-6 pick flex. Form: averaging 6.8 over his last 5 and 8.3 over 10; under 11.5 in 7 of 10."
   }
  ],
  "recent": [],
