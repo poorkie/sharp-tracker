@@ -1,18 +1,18 @@
 # Sharp Tracker: graded record
 
-Updated 2026-12-01 04:10 UTC. Every alert is logged at the price when it fired and graded automatically, losses included. CLV = price at game start minus alert price; consistently positive CLV is the strongest sign of real edge.
+Updated 2026-12-01 04:20 UTC. Every alert is logged at the price when it fired and graded automatically, losses included. CLV = price at game start minus alert price; consistently positive CLV is the strongest sign of real edge.
 
 ## Overall
 | | Record | Units ($100 = 1u) | ROI | Avg CLV | Beat close | Pending |
 |---|---|---|---|---|---|---|
-| All alerts | 57-60 | -9.86u | -8.4% | -0.4¢ | 34% | 2 |
+| All alerts | 57-61 | -10.86u | -9.2% | -0.4¢ | 34% | 1 |
 
 ## By signal
 | | Record | Units ($100 = 1u) | ROI | Avg CLV | Beat close | Pending |
 |---|---|---|---|---|---|---|
 | CONSENSUS | 5-5 | -1.90u | -19.0% | +0.4¢ | 30% | 0 |
 | ELITE | 9-12 | -5.00u | -23.8% | -0.6¢ | 29% | 0 |
-| ELITE_CONSENSUS | 43-43 | -2.96u | -3.4% | -0.4¢ | 36% | 2 |
+| ELITE_CONSENSUS | 43-44 | -3.96u | -4.5% | -0.4¢ | 36% | 1 |
 
 ## By sport
 | | Record | Units ($100 = 1u) | ROI | Avg CLV | Beat close | Pending |
@@ -22,14 +22,14 @@ Updated 2026-12-01 04:10 UTC. Every alert is logged at the price when it fired a
 | CFB | 1-0 | +1.60u | +159.7% | +4.0¢ | 100% | 0 |
 | LOL | 1-0 | +1.67u | +166.7% | +1.0¢ | 100% | 0 |
 | NBA | 32-30 | -0.04u | -0.1% | -0.8¢ | 40% | 1 |
-| NFL | 19-21 | -8.50u | -21.2% | -0.2¢ | 22% | 1 |
+| NFL | 19-22 | -9.50u | -23.2% | -0.2¢ | 22% | 0 |
 | NHL | 1-8 | -7.06u | -78.4% | +0.3¢ | 33% | 0 |
 | WTA | 1-0 | +1.53u | +153.2% | +0.0¢ | 0% | 0 |
 
 ## Last 50 alerts
 | Alerted (UTC) | Sport | Pick | Entry | Close | Books fair | Sharps | Result |
 |---|---|---|---|---|---|---|---|
-| 2026-12-01 00:20 | NFL | [Under 42.5: Panthers vs. Buccaneers](https://polymarket.com/event/nfl-car-tb-2026-12-01) | 0.46 | 0.46 | – | 4 / $2,340 | pending |
+| 2026-12-01 00:20 | NFL | [Under 42.5: Panthers vs. Buccaneers](https://polymarket.com/event/nfl-car-tb-2026-12-01) | 0.46 | 0.46 | – | 4 / $2,340 | LOSS (-100) |
 | 2026-11-30 20:50 | NBA | [Under 213.5: Wizards vs. Hornets](https://polymarket.com/event/nba-was-cha-2026-11-30) | 0.51 | 0.49 | – | 3 / $2,031 | LOSS (-100) |
 | 2026-11-30 20:20 | NBA | [Pelicans -2.5: Pelicans vs. Kings](https://polymarket.com/event/nba-nop-sac-2026-11-30) | 0.48 | 0.47 | – | 4 / $2,207 | pending |
 | 2026-11-30 20:00 | NBA | [Over 228.5: Spurs vs. Bucks](https://polymarket.com/event/nba-sas-mil-2026-11-30) | 0.47 | 0.55 | – | 4 / $2,059 | WIN (+111) |
