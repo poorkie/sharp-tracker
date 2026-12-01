@@ -1,6 +1,6 @@
 # Sharp Tracker: graded record
 
-Updated 2026-12-01 16:20 UTC. Every alert is logged at the price when it fired and graded automatically, losses included. CLV = price at game start minus alert price; consistently positive CLV is the strongest sign of real edge.
+Updated 2026-12-01 16:30 UTC. Every alert is logged at the price when it fired and graded automatically, losses included. CLV = price at game start minus alert price; consistently positive CLV is the strongest sign of real edge.
 
 ## Overall
 | | Record | Units ($100 = 1u) | ROI | Avg CLV | Beat close | Pending |
@@ -29,10 +29,10 @@ Updated 2026-12-01 16:20 UTC. Every alert is logged at the price when it fired a
 ## Last 50 alerts
 | Alerted (UTC) | Sport | Pick | Entry | Close | Books fair | Sharps | Result |
 |---|---|---|---|---|---|---|---|
-| 2026-12-01 14:50 | NBA | [Knicks -8.5: Knicks vs. Bulls](https://polymarket.com/event/nba-nyk-chi-2026-12-01) | 0.47 | 0.49 | – | 5 / $7,376 | pending |
+| 2026-12-01 14:50 | NBA | [Knicks -8.5: Knicks vs. Bulls](https://polymarket.com/event/nba-nyk-chi-2026-12-01) | 0.47 | 0.48 | – | 5 / $7,376 | pending |
 | 2026-12-01 13:50 | NBA | [Pacers +3.5: Pacers vs. Cavaliers](https://polymarket.com/event/nba-ind-cle-2026-12-01) | 0.51 | 0.51 | – | 4 / $8,247 | pending |
 | 2026-12-01 12:40 | NBA | [Rockets -6.5: Raptors vs. Rockets](https://polymarket.com/event/nba-tor-hou-2026-12-01) | 0.48 | 0.48 | – | 3 / $2,004 | pending |
-| 2026-12-01 09:50 | NBA | [Grizzlies: Grizzlies vs. 76ers](https://polymarket.com/event/nba-mem-phi-2026-12-01) | 0.34 | 0.38 | 35% | 7 / $8,248 | pending |
+| 2026-12-01 09:50 | NBA | [Grizzlies: Grizzlies vs. 76ers](https://polymarket.com/event/nba-mem-phi-2026-12-01) | 0.34 | 0.36 | 35% | 7 / $8,248 | pending |
 | 2026-12-01 00:20 | NFL | [Under 42.5: Panthers vs. Buccaneers](https://polymarket.com/event/nfl-car-tb-2026-12-01) | 0.46 | 0.46 | – | 4 / $2,340 | LOSS (-100) |
 | 2026-11-30 20:50 | NBA | [Under 213.5: Wizards vs. Hornets](https://polymarket.com/event/nba-was-cha-2026-11-30) | 0.51 | 0.49 | – | 3 / $2,031 | LOSS (-100) |
 | 2026-11-30 20:20 | NBA | [Pelicans -2.5: Pelicans vs. Kings](https://polymarket.com/event/nba-nop-sac-2026-11-30) | 0.48 | 0.47 | – | 4 / $2,207 | WIN (+106) |
