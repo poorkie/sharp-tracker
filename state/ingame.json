@@ -12886,8 +12886,8 @@
   "idx": 0,
   "market_type": "moneyline",
   "pick": "GamerLegion",
-  "pnl_100": null,
-  "result": null,
+  "pnl_100": -100.0,
+  "result": "LOSS",
   "sport": "dota2",
   "url": "https://polymarket.com/event/dota2-gl-rise1-2026-12-02",
   "venues": {
@@ -12895,6 +12895,7 @@
     "ask": 0.76,
     "ask_size": 100.0,
     "fee": 0.0128,
+    "pnl_100": -100.0,
     "status": "ok",
     "team": "GamerLegion",
     "ticker": "KXDOTA2GAME-26DEC020930RISEGL-GL",
@@ -13123,8 +13124,8 @@
   "idx": 1,
   "market_type": "child_moneyline",
   "pick": "RISE (Map 2)",
-  "pnl_100": null,
-  "result": null,
+  "pnl_100": 81.82,
+  "result": "WIN",
   "sport": "dota2",
   "url": "https://polymarket.com/event/dota2-gl-rise1-2026-12-02",
   "venues": {
@@ -13132,6 +13133,7 @@
     "ask": 0.53,
     "ask_size": 64.16,
     "fee": 0.0174,
+    "pnl_100": 82.68,
     "status": "ok",
     "team": "RISE",
     "ticker": "KXDOTA2MAP-26DEC020930RISEGL-2-RISE",
@@ -13528,6 +13530,76 @@
    "pmus": {
     "reason": "404 Client Error: Not Found for url: https://gateway.polymarket.us/v1/events/slug/dota2-aur1-playti-2026-12-02",
     "status": "not_listed"
+   }
+  }
+ },
+ {
+  "alerted_at": "2026-12-02T20:20:21.513054+00:00",
+  "cid": "0xda3cca96a59d9bdcc24d0d5869d7240b5f4ffe52046854942e8bdcdd5fac3f76",
+  "delay_s": 449,
+  "elite_n": 120,
+  "elite_price": 0.8158,
+  "elite_roi": 0.1067,
+  "elite_ts": "2026-12-02T20:12:52+00:00",
+  "elite_usd": 513.95,
+  "elite_wallets": [
+   "0xa797d6bd8fe6e404bb4d8e4ab3d97c38336fdede"
+  ],
+  "event_title": "Hull City AFC vs. Nottingham Forest FC",
+  "fill_price": 0.94,
+  "fill_usd_available": 4967.51,
+  "grade": "B",
+  "id": "0xda3cca96-1-1796242821",
+  "idx": 1,
+  "market_type": "moneyline",
+  "pick": "No",
+  "pnl_100": null,
+  "result": null,
+  "sport": "epl",
+  "url": "https://polymarket.com/event/epl-hul-not-2026-12-02",
+  "venues": {
+   "kalshi": {
+    "reason": "Kalshi has no matching market type",
+    "status": "not_offered"
+   },
+   "pmus": {
+    "reason": "no match-winner market",
+    "status": "no_market"
+   }
+  }
+ },
+ {
+  "alerted_at": "2026-12-02T20:20:21.513054+00:00",
+  "cid": "0xe00d6644c0e3868f1a29ce2199565c8f7e6233114d976f017bd37b807e80982c",
+  "delay_s": -85,
+  "elite_n": 120,
+  "elite_price": 0.51,
+  "elite_roi": 0.1067,
+  "elite_ts": "2026-12-02T20:21:46+00:00",
+  "elite_usd": 207.06,
+  "elite_wallets": [
+   "0xa797d6bd8fe6e404bb4d8e4ab3d97c38336fdede"
+  ],
+  "event_title": "Aston Villa FC vs. Everton FC",
+  "fill_price": 0.69,
+  "fill_usd_available": 37.63,
+  "grade": "B",
+  "id": "0xe00d6644-1-1796242821",
+  "idx": 1,
+  "market_type": "moneyline",
+  "pick": "No",
+  "pnl_100": null,
+  "result": null,
+  "sport": "epl",
+  "url": "https://polymarket.com/event/epl-ast-eve-2026-12-02",
+  "venues": {
+   "kalshi": {
+    "reason": "Kalshi has no matching market type",
+    "status": "not_offered"
+   },
+   "pmus": {
+    "reason": "no match-winner market",
+    "status": "no_market"
    }
   }
  }
