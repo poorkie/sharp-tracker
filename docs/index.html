@@ -411,7 +411,9 @@ function renderEV() {
     <div class="books" style="margin-top:10px"><span>${esc(e.app_name)} ${e.kind === "dfs" ? "standard pick" : odds(e.price) + " · " + mult(e.price)}${e.size_usd ? ` <span class="mute">($${Math.round(e.size_usd)} available)</span>` : ""}</span>
       <span>Fair ${(e.fair_p * 100).toFixed(1)}% (${esc(e.fair_odds)} · ${mult(e.fair_odds)})</span>
       <span class="pos">${e.kind === "dfs" ? "+" + (e.edge * 100).toFixed(1) + " pts vs 54.2%" : "+" + (e.edge * 100).toFixed(1) + "% EV"}</span>
-      ${e.fair_now != null ? `<span class="${sign(e.fair_now - e.fair_p)}">now ${(e.fair_now * 100).toFixed(1)}%</span>` : ""}</div>
+      ${e.fair_now != null ? `<span class="${sign(e.fair_now - e.fair_p)}">fair now ${(e.fair_now * 100).toFixed(1)}%</span>` : ""}</div>
+    ${e.kind !== "dfs" ? (() => { const f = e.fair_now ?? e.fair_p, cap = f / 1.03 - (e.app === "kalshi" ? 0.07 * f * (1 - f) : 0);
+      return `<div class="books" style="margin-top:6px"><span class="pos">Worth it up to <b>${Math.floor(cap * 100)}¢</b> (${(1 / cap).toFixed(2)}x or more${e.app === "kalshi" ? ", before Kalshi's fee" : ""}). Pricier than that: skip.</span></div>`; })() : ""}
     <div class="why">${esc(e.why)}</div></div>`).join("") || `<div class="empty"><b>No +EV picks right now</b>Nothing on your apps beats the sharp books' price at the moment. Next scan late morning or before tip-off.</div>`;
   const cx = q => q ? `${Math.round(q.cost * 100)}¢ · ${(1 / q.cost).toFixed(2)}x <span class="${sign(q.ev)}" style="font-size:11px">${q.ev >= 0 ? "+" : ""}${Math.round(q.ev * 100)}%</span>` : `<span class="mute">–</span>`;
   $("#ev-ladders").innerHTML = (EV.ladders || []).map(l => `<div class="card" style="grid-column:1/-1">
