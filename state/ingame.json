@@ -12647,8 +12647,8 @@
   "idx": 1,
   "market_type": "child_moneyline",
   "pick": "Team Nemesis (Map 2)",
-  "pnl_100": null,
-  "result": null,
+  "pnl_100": -100.0,
+  "result": "LOSS",
   "sport": "dota2",
   "url": "https://polymarket.com/event/dota2-xtreme-nem-2026-12-02",
   "venues": {
@@ -12656,6 +12656,7 @@
     "ask": 0.38,
     "ask_size": 129.0,
     "fee": 0.0165,
+    "pnl_100": -100.0,
     "status": "ok",
     "team": "Team Nemesis",
     "ticker": "KXDOTA2MAP-26DEC020600NEMXTREME-2-NEM",
@@ -12664,6 +12665,7 @@
    "pmus": {
     "ask": 0.36,
     "market": "astatc-dota2-xtreme-nem-2026-12-02-game2",
+    "pnl_100": -100.0,
     "raw_ask": 0.66,
     "raw_bid": 0.64,
     "side": 1,
@@ -13211,6 +13213,50 @@
    },
    "pmus": {
     "reason": "404 Client Error: Not Found for url: https://gateway.polymarket.us/v1/events/slug/dota2-og-tt2-2026-12-02",
+    "status": "not_listed"
+   }
+  }
+ },
+ {
+  "a_at": "2026-12-02T17:00:28.370011+00:00",
+  "a_elites": 2,
+  "a_price": 0.61,
+  "alerted_at": "2026-12-02T17:00:28.370011+00:00",
+  "cid": "0x9814d37f0352d8fc311d0e6577e9de4fcd244edc1d6c2e70dcaf2a0dd062ba11",
+  "delay_s": 194,
+  "elite_n": 532,
+  "elite_price": 0.74,
+  "elite_roi": 0.124,
+  "elite_ts": "2026-12-02T16:57:14+00:00",
+  "elite_usd": 15254.1,
+  "elite_wallets": [
+   "0x5b100dbef7ec223acf02717598789ef90b679659",
+   "0x87da2f16cf98af9b3e2f6ba6d9c4c470815b53d1"
+  ],
+  "event_title": "Dota 2: 1win vs Froglings (BO3) - DreamLeague Group Stage",
+  "fill_price": 0.61,
+  "fill_usd_available": 47.13,
+  "grade": "A",
+  "id": "0x9814d37f-0-1796230828",
+  "idx": 0,
+  "market_type": "child_moneyline",
+  "pick": "1win (Map 2)",
+  "pnl_100": null,
+  "result": null,
+  "sport": "dota2",
+  "url": "https://polymarket.com/event/dota2-1win-frogli-2026-12-02",
+  "venues": {
+   "kalshi": {
+    "ask": 0.62,
+    "ask_size": 756.0,
+    "fee": 0.0165,
+    "status": "ok",
+    "team": "1win",
+    "ticker": "KXDOTA2MAP-26DEC020930FRO1WIN-2-1WIN",
+    "url": "https://kalshi.com/markets/kxdota2map"
+   },
+   "pmus": {
+    "reason": "404 Client Error: Not Found for url: https://gateway.polymarket.us/v1/events/slug/dota2-1win-frogli-2026-12-02",
     "status": "not_listed"
    }
   }
