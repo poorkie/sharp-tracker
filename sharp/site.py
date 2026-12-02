@@ -81,6 +81,13 @@ def sharps_table(wallets: dict, limit: int = 200) -> list[dict]:
     return rows[:limit]
 
 
+def _by_grade(book: list) -> dict:
+    from .grades import RULES_SINCE, summary as gsum
+    rows = [e for e in book if e["alerted_at"] >= RULES_SINCE]
+    return {"since": RULES_SINCE, "A": gsum([e for e in rows if e.get("grade") == "A"], "entry_price"),
+            "B": gsum([e for e in rows if e.get("grade") != "A"], "entry_price")}
+
+
 def write(path: Path, now: datetime, live: list, wallets: dict, book: list,
           n_markets: int, queue_len: int, min_wallets: int = 3,
           markets_by_sport: dict | None = None, games: int = 0,
@@ -96,6 +103,8 @@ def write(path: Path, now: datetime, live: list, wallets: dict, book: list,
     for r in live:
         e = by_key.get(r["key"])
         r["lock"] = e.get("lock") if e else None
+        r["grade"] = e.get("grade") if e else None
+        r["grade_why"] = e.get("grade_why") if e else None
         r["max_prob"] = (e.get("max_prob") if e and e.get("max_prob") else r.get("max_prob"))
     linked_wallets = {w for l in (links or []) for w in (l["a"], l["b"])}
     data = {
@@ -122,6 +131,7 @@ def write(path: Path, now: datetime, live: list, wallets: dict, book: list,
             "by_sport": {k: summary(v) for k, v in sorted(by_sport.items())},
             "by_kind": {k: summary(v) for k, v in sorted(by_kind.items())},
             "by_type": {k: summary(v) for k, v in sorted(by_type.items())},
+            "by_grade": _by_grade(book),
         },
         "activity": activity or [],
         "ingame": ingame or {},

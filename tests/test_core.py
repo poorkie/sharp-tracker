@@ -426,6 +426,11 @@ def test_ingame_record_one_pick_per_side_and_grading(monkeypatch):
     new = ingame.record(book, sigs, live, NOW, LIVE_CFG, ask=lambda tok: (0.52, 400), quote=False)
     assert len(new) == 1 and len(book) == 1 and book[0]["elite_wallets"] == ["e", "f"]
     assert book[0]["fill_price"] == 0.52 and book[0]["delay_s"] == 180
+    # 2nd Elite joined: Grade A only in esports/tennis (2+) or with 3+ in other sports
+    if book[0]["sport"] in ("dota2", "lol", "atp", "wta"):
+        assert book[0]["grade"] == "A" and book[0]["a_price"] == 0.52
+    else:
+        assert book[0]["grade"] == "B"
     other = ingame.detect([_t("x", "BUY", 900, idx=1)], live, g, {}, book, NOW, LIVE_CFG)
     assert ingame.record(book, other, live, NOW, LIVE_CFG, ask=lambda tok: (0.48, 400), quote=False) == []  # conflict
     far = ingame.detect([_t("x", "BUY", 900)], {"c1": {**live["c1"], "condition_id": "c1"}}, g, {}, [], NOW, LIVE_CFG)

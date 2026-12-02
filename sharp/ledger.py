@@ -89,6 +89,7 @@ def add_alert(ledger: list, sig: dict, fair: float | None, now: datetime) -> dic
         "book_fair": fair,
         "sharp_usd": sig["sharp_usd"],
         "n_wallets": len(sig["wallets"]),
+        "n_people": sig.get("people", len(sig["wallets"])),
         "game_start": m["game_start"],
         "close_price": sig["price"],
         "result": None,
@@ -97,6 +98,14 @@ def add_alert(ledger: list, sig: dict, fair: float | None, now: datetime) -> dic
     }
     ledger.append(entry)
     return entry
+
+
+def apply_grade(entry: dict) -> None:
+    """Grade A/B once, at the first alert (see sharp/grades.py)."""
+    if entry.get("grade"):
+        return
+    from .grades import pregame
+    entry["grade"], entry["grade_why"] = pregame(entry)
 
 
 def update_closing_prices(ledger: list, markets: dict, now: datetime) -> None:

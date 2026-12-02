@@ -302,11 +302,12 @@ def main():
         nv_client = novig_client(cfg)
         nv_cache: dict = {}
         for e in ingame.record(ig_book, sigs, live_by_cid, now, cfg):
-            if nv_client:
+            if nv_client and not e.get("novig"):
                 e["novig"] = ingame.copy_to_novig(e, live_by_cid[e["cid"]], nv_client, nv_cache, cfg)
                 log.info("novig copy %s: %s %s", e["pick"], e["novig"].get("status"), e["novig"].get("reason", ""))
-            title, body = ingame.format_alert(e)
-            notify.send(channels, title, body, e["url"])
+            if e.get("grade", "B") in cfg["ingame"].get("alert_grades", ["A"]):
+                title, body = ingame.format_alert(e)
+                notify.send(channels, title, body, e["url"])
         log.info("in-game: %d live markets, %d trades, %d Elite bets, %d picks total",
                  len(live_by_cid), len(ig_trades), len(sigs), len(ig_book))
     n_ig = ingame.grade(ig_book, now)
@@ -334,10 +335,15 @@ def main():
         max_prob = worth_up_to(sig, cfg["odds"].get("worth_margin", 0.03))
         title, body = format_alert(sig, view, tz, max_prob)
         is_update = ledger.find(book, sig) is not None
+        entry = ledger.record_alert(book, sig, fair, now)
+        if entry.get("max_prob") is None and max_prob is not None:
+            entry["max_prob"] = max_prob
+        ledger.apply_grade(entry)
+        title = f"Grade {entry['grade']} · " + title
         if is_update:
             title = "UPDATE · " + title
-        notify.send(channels, title, body, sig["market"]["url"])
-        entry = ledger.record_alert(book, sig, fair, now)
+        if entry["grade"] in cfg["consensus"].get("alert_grades", ["A", "B"]):
+            notify.send(channels, title, body, sig["market"]["url"])
         if not entry.get("books"):
             entry["books"] = (view or {}).get("lines") or []
             entry["max_prob"] = max_prob

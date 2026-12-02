@@ -19,7 +19,7 @@ import logging
 from collections import defaultdict
 from datetime import datetime, timedelta, timezone
 
-from . import api
+from . import api, grades
 from .markets import pick_label
 
 log = logging.getLogger(__name__)
@@ -83,7 +83,7 @@ def record(book: list, sigs: list[dict], live: dict, now: datetime, cfg: dict,
     if quote is None and cfg["ingame"].get("venues"):
         from . import venues
         quote = venues.quotes
-    new = []
+    new, upgraded = [], []
     for s in sigs:
         m = live[s["cid"]]
         same = next((e for e in book if e["cid"] == s["cid"] and e["idx"] == s["idx"]), None)
@@ -91,6 +91,17 @@ def record(book: list, sigs: list[dict], live: dict, now: datetime, cfg: dict,
             if s["w"] not in same["elite_wallets"]:
                 same["elite_wallets"].append(s["w"])
                 same["elite_usd"] = round(same["elite_usd"] + s["usd"], 2)
+                if same.get("result") is None and grades.ingame_upgrade(
+                        same, len(same["elite_wallets"]), same["fill_price"], s["elite_price"]):
+                    tok = (m.get("tokens") or [None] * 9)[s["idx"]]
+                    try:
+                        q = ask(tok) if tok else None
+                    except Exception:
+                        q = None
+                    if q and grades.ingame_upgrade(same, len(same["elite_wallets"]), q[0], s["elite_price"]):
+                        same.update({"grade": "A", "a_price": q[0], "a_at": now.isoformat(),
+                                     "a_elites": len(same["elite_wallets"])})
+                        upgraded.append(same)
             continue
         if any(e["cid"] == s["cid"] for e in book):
             continue                                       # Elite on both sides: stay out
@@ -115,11 +126,12 @@ def record(book: list, sigs: list[dict], live: dict, now: datetime, cfg: dict,
              "elite_ts": datetime.fromtimestamp(s["ts_last"], timezone.utc).isoformat(),
              "fill_price": price, "fill_usd_available": round(price * size, 2),
              "delay_s": int(now.timestamp()) - s["ts_last"],
-             "result": None, "pnl_100": None}
+             "result": None, "pnl_100": None, "grade": "B"}
         if quote:
             e["venues"] = quote(m, s["idx"])
         book.append(e)
         new.append(e)
+    new.extend(x for x in upgraded if x not in new)
     return new
 
 
@@ -255,6 +267,15 @@ def grade(book: list, now: datetime) -> int:
     return n
 
 
+def grade_summary(book: list) -> dict:
+    """Record by grade, picks since the rules were set. Grade A picks are
+    graded at the price when they became A."""
+    rows = [r for r in book if r["alerted_at"] >= grades.RULES_SINCE or (r.get("a_at") or "") >= grades.RULES_SINCE]
+    return {"since": grades.RULES_SINCE,
+            "A": grades.summary([r for r in rows if r.get("grade") == "A"], "a_price"),
+            "B": grades.summary([r for r in rows if r.get("grade", "B") != "A"], "fill_price")}
+
+
 def summary(rows: list) -> dict:
     done = [r for r in rows if r["result"] in ("WIN", "LOSS")]
     n = len(done)
@@ -317,7 +338,7 @@ def site_data(book: list) -> dict:
     by_sport = defaultdict(list)
     for e in book:
         by_sport[e["sport"]].append(e)
-    return {"record": summary(book), "novig": novig_summary(book), "venues": venue_summary(book),
+    return {"record": summary(book), "by_grade": grade_summary(book), "novig": novig_summary(book), "venues": venue_summary(book),
             "by_sport": {k: summary(v) for k, v in sorted(by_sport.items())},
             "by_source": {k: summary([e for e in book if (e.get("source") or "scan") == k])
                           for k in ("live", "scan")},
@@ -326,11 +347,12 @@ def site_data(book: list) -> dict:
 
 def format_alert(e: dict) -> tuple[str, str]:
     from .odds import prob_to_american
-    p = e["fill_price"]
+    p = e.get("a_price") or e["fill_price"]
     mins = e["delay_s"] / 60
-    title = f"⚡ LIVE ELITE BET · {e['sport'].upper()}"
+    title = f"⚡ LIVE ELITE BET · {e['sport'].upper()} · Grade {e.get('grade', 'B')}"
     body = "\n".join([
-        f"{e['pick']} @ {p * 100:.0f}¢ ({prob_to_american(p)})",
+        f"{e['pick']} @ {p * 100:.0f}¢ ({prob_to_american(p)}, {1 / p:.2f}x)",
+        f"{e['a_elites']} Elites on this side now" if e.get("a_price") else "",
         e["event_title"],
         f"Elite bought ${e['elite_usd']:,.0f} @ {e['elite_price'] * 100:.0f}¢, {mins:.0f} min ago",
         f"Wallet: ROI {e['elite_roi']:+.0%} over {e['elite_n']} bets" if e.get("elite_roi") is not None else "",

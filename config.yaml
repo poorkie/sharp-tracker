@@ -133,6 +133,7 @@ holders:
 # late, returned ~+9% over ~1,250 bets (z ~ +3.2). Pre-game showed nothing.
 # NFL in-game was -5.9% (z -2.0) and CFB flat, so they're skipped.
 ingame:
+  alert_grades: [A]          # phone alerts only for Grade A in-game picks
   enabled: true
   skip_sports: [nfl, cfb]
   # moneyline = who wins; child_moneyline = esports map/game winners
