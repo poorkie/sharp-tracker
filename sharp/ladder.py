@@ -103,7 +103,8 @@ def _alt_prices(ev_body: dict) -> dict:
     return out
 
 
-def build(events: list[dict], kalshi: dict, novig: dict, ratios: dict) -> tuple[list[dict], list[dict]]:
+def build(events: list[dict], kalshi: dict, novig: dict, ratios: dict,
+          pmus: dict | None = None) -> tuple[list[dict], list[dict]]:
     """Returns (ladders for the site, buy rungs as picks)."""
     ladders, picks = [], []
     diag = {"players": 0, "with_rungs": 0, "rungs": 0, "cands": []}
@@ -124,14 +125,16 @@ def build(events: list[dict], kalshi: dict, novig: dict, ratios: dict) -> tuple[
             ratio = ratios.get(mk, DEFAULT_RATIO.get(mk, 1.5))
             mu = fit_mean(line, p_over, ratio)
             pn = E._pname(player)
-            strikes = sorted({k[2] for k in list(kalshi) + list(novig) if k[0] == pn and k[1] == mk})
+            pmus = pmus or {}
+            strikes = sorted({k[2] for k in list(kalshi) + list(novig) + list(pmus) if k[0] == pn and k[1] == mk})
             diag["players"] += 1
             diag["with_rungs"] += bool(strikes)
             rungs = []
             for s in strikes:
                 kx = E.at(kalshi, (pn, mk, s), start).get("Over")
                 nv = E.at(novig, (pn, mk, s), start).get("Over")
-                if not kx and not nv:
+                pu = E.at(pmus, (pn, mk, s), start).get("Over")
+                if not kx and not nv and not pu:
                     continue
                 need = math.floor(s) + 1
                 fair = sf(need, mu, ratio)
@@ -139,12 +142,12 @@ def build(events: list[dict], kalshi: dict, novig: dict, ratios: dict) -> tuple[
                 alt_p = E.american_to_prob(alt[1]) if alt else None
                 r = {"x": need, "line": s, "fair": round(fair, 4),
                      "book": {"book": alt[0], "price": alt[1], "p": round(alt_p, 4)} if alt else None}
-                for app, quote in (("kalshi", kx), ("novig", nv)):
+                for app, quote in (("kalshi", kx), ("novig", nv), ("pmus", pu)):
                     if not quote:
                         continue
                     cost, size = quote
                     evv = fair / cost - 1
-                    buy = (evv >= MIN_EV and size >= MIN_SIZE and 0.03 <= cost <= 0.95
+                    buy = (evv >= MIN_EV and (size is None or size >= MIN_SIZE) and 0.03 <= cost <= 0.95
                            and (alt_p is None or cost < alt_p) and evv <= 1.5)
                     r[app] = {"cost": cost, "size": size, "ev": round(evv, 4), "buy": buy}
                     diag["rungs"] += 1
@@ -161,8 +164,8 @@ def build(events: list[dict], kalshi: dict, novig: dict, ratios: dict) -> tuple[
                         pk["id"] = f"{ev['id'][:10]}-{player}-{mk}-{s}-Over-{app}-rung"
                         picks.append(pk)
                 rungs.append(r)
-            if any((r.get("kalshi") or {}).get("buy") or (r.get("novig") or {}).get("buy") for r in rungs):
-                best = max(max((r.get(a) or {}).get("ev", -1) for a in ("kalshi", "novig")) for r in rungs)
+            if any((r.get(a) or {}).get("buy") for r in rungs for a in ("kalshi", "novig", "pmus")):
+                best = max(max((r.get(a) or {}).get("ev", -1) for a in ("kalshi", "novig", "pmus")) for r in rungs)
                 ladders.append({"sport": ev["sport"], "game": game, "start": start, "player": player,
                                 "market": mk, "stat": E.STAT_NAME[mk], "mean": mu, "main_line": line,
                                 "main_p": round(p_over, 4), "rungs": rungs, "best_ev": round(best, 4)})
@@ -180,7 +183,8 @@ def write_up(e: dict) -> str:
     s = (f"Sharp books put {e['player']} Over {r['main_line']:g} {e['stat']} at {r['main_p']:.0%}, which works out "
          f"to an average of about {r['mean']:g} tonight. That makes {r['need']}+ about a {e['fair_p']:.0%} chance. "
          f"{e['app_name']} sells {r['need']}+ at {e['price']:+d} ({dec:.2f}x"
-         + (", after Kalshi's fee" if e["app"] == "kalshi" else "") + f"), worth about {e['edge']:+.0%} per bet.")
+         + (", after Kalshi's fee" if e["app"] == "kalshi" else ", after Polymarket US's fee" if e["app"] == "pmus" else "")
+         + f"), worth about {e['edge']:+.0%} per bet.")
     if r.get("book"):
         b = r["book"]
         s += f" Cheaper than the sportsbooks too ({b['book'].title()} {b['price']:+d})."

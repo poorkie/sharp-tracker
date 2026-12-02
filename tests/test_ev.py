@@ -129,3 +129,31 @@ def test_due_slot_runs_once_per_day():
     assert ev_run.due_slot(datetime(2026, 12, 2, 10, 20, tzinfo=timezone.utc), {}, {}) == "grade"   # 4:20 CT
     assert ev_run.due_slot(datetime(2026, 12, 3, 0, 40, tzinfo=timezone.utc), {}, {}) == "closing"  # 6:40pm CT
     assert ev_run.due_slot(datetime(2026, 12, 2, 20, 0, tzinfo=timezone.utc), {}, {}) is None       # 2pm CT
+
+
+def test_pmus_props_parse_and_pick(monkeypatch):
+    start = "2026-12-02T00:10:00Z"
+
+    def fake(url, params):
+        if url.endswith("/events"):
+            if params["offset"]:
+                return {"events": []}, {}
+            return {"events": [{"slug": "nba-ind-cle-2026-12-01", "title": "IND Pacers vs. CLE Cavaliers", "startTime": start},
+                               {"slug": "nba-champ-2027", "title": "NBA Champion", "startTime": start}]}, {}
+        return {"event": {"markets": [
+            {"marketType": "props", "active": True, "slug": "astatc-x-pts-donmit-gte27", "feeCoefficient": 0.11,
+             "question": "Will Donovan Mitchell record at least 27 points in IND Pacers vs. CLE Cavaliers?",
+             "bestAskQuote": {"value": "0.4800"}, "bestBidQuote": {"value": "0.4600"}},
+            {"marketType": "props", "active": True, "slug": "astatc-x-stl-donmit-gte2",
+             "question": "Will Donovan Mitchell record at least 2 steals in IND Pacers vs. CLE Cavaliers?",
+             "bestAskQuote": {"value": "0.5"}, "bestBidQuote": {"value": "0.45"}}]}}, {}
+    monkeypatch.setattr(ev, "_get", fake)
+    book = ev.pmus_book(("nba",), now=NOW)
+    k = ("donovan mitchell", "player_points", 26.5)
+    assert list(book) == [k]                                     # steals ignored, futures ignored
+    over = book[k][0]["Over"][0]
+    assert abs(over - (0.48 + 0.11 * 0.48 * 0.52)) < 1e-4      # fee included (market coef 0.11 > 0.095)
+    assert abs(book[k][0]["Under"][0] - (0.54 + 0.11 * 0.54 * 0.46)) < 1e-4
+    picks = [p for p in ev.find([_event()], NOW, novig={}, kalshi={}, pmus=book) if p["app"] == "pmus"]
+    assert len(picks) == 1 and picks[0]["side"] == "Over" and picks[0]["url"].endswith("nba-ind-cle-2026-12-01")
+    assert "after Polymarket US's fee" in ev.write_up(picks[0])

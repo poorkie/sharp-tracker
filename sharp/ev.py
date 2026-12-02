@@ -47,8 +47,8 @@ SHARP = {"pinnacle": 3.0, "fanduel": 2.0, "draftkings": 1.5, "betmgm": 1.0, "bet
          "bovada": 0.75, "betonlineag": 0.75, "williamhill_us": 0.75, "espnbet": 0.75, "fanatics": 0.75}
 DFS = {"prizepicks": "PrizePicks", "underdog": "Underdog", "pick6": "DK Pick6"}
 # "polymarket" in the Odds API is polymarket.com (international), which US
-# users can't bet, and Polymarket US has no player props, so it's left out.
-EXCHANGE = {"novig": "Novig", "kalshi": "Kalshi"}
+# users can't bet. Polymarket US props come from its own public API (pmus_book).
+EXCHANGE = {"novig": "Novig", "kalshi": "Kalshi", "pmus": "Polymarket US"}
 
 FLEX_BE = 0.542        # 5-6 pick flex break-even per leg
 POWER2_BE = 0.577      # 2-pick power play (3x) break-even per leg
@@ -221,6 +221,74 @@ def kalshi_book() -> dict:
     return out
 
 
+PMUS = "https://gateway.polymarket.us/v1"
+PMUS_FEE_MIN = 0.095       # taker coefficient for accounts under $10k/month volume
+PMUS_STATS = [("combined points, rebounds and assists", "player_points_rebounds_assists"),
+              ("three-point", "player_threes"), ("rebound", "player_rebounds"), ("assist", "player_assists"),
+              ("passing yards", "player_pass_yds"), ("rushing yards", "player_rush_yds"),
+              ("receiving yards", "player_reception_yds"), ("reception", "player_receptions"),
+              ("points", "player_points")]
+
+
+def pmus_book(sports=("nba", "nfl"), now: datetime | None = None, hours: float = 30) -> dict:
+    """Polymarket US player props ("Will X record at least N points?").
+    Yes = Over N-0.5 at the best ask; No = Under at 1 - best bid. Taker fee included."""
+    now = now or datetime.now(timezone.utc)
+    games = []
+    for page in range(25):
+        try:
+            body, _ = _get(f"{PMUS}/events", {"active": "true", "closed": "false", "limit": 100, "offset": page * 100})
+        except Exception as e:
+            log.warning("pmus events: %s", e)
+            break
+        evs = body.get("events") or []
+        if not evs:
+            break
+        for e in evs:
+            slug = e.get("slug") or ""
+            if slug.split("-")[0] in sports and " vs" in (e.get("title") or ""):
+                try:
+                    st = datetime.fromisoformat((e.get("startTime") or e.get("startDate")).replace("Z", "+00:00"))
+                except Exception:
+                    continue
+                if now - timedelta(hours=1) < st < now + timedelta(hours=hours):
+                    games.append((slug, st))
+    out: dict = {}
+    for slug, st in games:
+        try:
+            body, _ = _get(f"{PMUS}/events/slug/{slug}", {})
+        except Exception as e:
+            log.warning("pmus %s: %s", slug, e)
+            continue
+        ev_ = body.get("event") or body
+        for m in ev_.get("markets", []):
+            if m.get("marketType") != "props" or m.get("closed") or not m.get("active", True):
+                continue
+            q = m.get("question") or ""
+            g = re.match(r"Will (.+?) record at least (\d+) (.+?) in ", q)
+            if not g:
+                continue
+            stat = g.group(3).lower()
+            mk = next((v for k, v in PMUS_STATS if k in stat), None)
+            if not mk or "block" in stat or "steal" in stat:
+                continue
+            ask = float((m.get("bestAskQuote") or {}).get("value") or 0)
+            bid = float((m.get("bestBidQuote") or {}).get("value") or 0)
+            theta = max(float(m.get("feeCoefficient") or 0), PMUS_FEE_MIN)
+            sides = {}
+            if 0.02 < ask < 0.98 and (not bid or ask - bid <= 0.10):
+                sides["Over"] = (round(ask + theta * ask * (1 - ask), 4), None)
+            if 0.02 < bid < 0.98 and (not ask or ask - bid <= 0.10):
+                na = 1 - bid
+                sides["Under"] = (round(na + theta * na * (1 - na), 4), None)
+            if sides:
+                key = (_pname(g.group(1)), mk, int(g.group(2)) - 0.5)
+                out.setdefault(key, []).append({**sides, "when": st.timestamp(),
+                                                "url": f"https://polymarket.us/event/{slug}", "market": m.get("slug")})
+    log.info("polymarket US: %d games, %d props", len(games), len(out))
+    return out
+
+
 def at(book: dict | None, key: tuple, start_iso: str, hours: float = 10) -> dict:
     """The order-book entry for this prop in the game starting at start_iso."""
     st = datetime.fromisoformat(start_iso.replace("Z", "+00:00")).timestamp()
@@ -267,7 +335,8 @@ def fair_over(books: dict) -> tuple[float, list] | None:
     return p, used
 
 
-def find(events: list[dict], now: datetime, novig: dict | None = None, kalshi: dict | None = None) -> list[dict]:
+def find(events: list[dict], now: datetime, novig: dict | None = None, kalshi: dict | None = None,
+         pmus: dict | None = None) -> list[dict]:
     picks = []
     stats = {"dfs_offers": 0, "dfs_best": 0.0, "exch_offers": 0}
     for ev in events:
@@ -289,6 +358,13 @@ def find(events: list[dict], now: datetime, novig: dict | None = None, kalshi: d
                         if not nb or nb[1] < MIN_SIZE_USD:
                             continue
                         price, size = _american(nb[0]), nb[1]
+                    elif app == "pmus":
+                        pb = at(pmus, (_pname(player), mk, line), start)
+                        nb = pb.get(side)
+                        if not nb:
+                            continue
+                        price, size = _american(nb[0]), None
+                        two = {"url": pb.get("url")}
                     elif app == "novig" and novig is not None:
                         nb = at(novig, (_pname(player), mk, line), start).get(side)
                         if not nb or nb[0] <= 0.02 or nb[0] >= 0.98:
@@ -313,6 +389,8 @@ def find(events: list[dict], now: datetime, novig: dict | None = None, kalshi: d
                                       for b, _, q, o, u in used]}
                     if size is not None:
                         base["size_usd"] = size
+                    if app == "pmus" and two.get("url"):
+                        base["url"] = two["url"]
                     if app in DFS:
                         if abs(price + 137) > 3:         # non-standard payout: skip
                             continue
@@ -463,7 +541,7 @@ def write_up(e: dict) -> str:
     else:
         dec = 1 + (e["price"] / 100 if e["price"] > 0 else 100 / -e["price"])
         s += (f"{e['app_name']} pays {e['price']:+d} ({dec:.2f}x"
-              + (", after Kalshi's fee" if e["app"] == "kalshi" else "")
+              + (", after Kalshi's fee" if e["app"] == "kalshi" else ", after Polymarket US's fee" if e["app"] == "pmus" else "")
               + f"), worth about {e['edge']:+.0%} per bet at that chance.")
     f = e.get("form") or {}
     if f.get("n"):

@@ -97,6 +97,7 @@ def main():
     key = os.environ.get("ODDS_API_KEY")
     novig = ev.novig_book() if not args.grade and key else {}
     kalshi = ev.kalshi_book() if not args.grade and key else {}
+    pmus = ev.pmus_book(cfg.get("sports", ["nba", "nfl"]), now) if not args.grade and key else {}
     log.info("order books: novig %d props, kalshi %d props", len(novig), len(kalshi))
     ratios = ladder.dispersion(logs)
     meta["dispersion"] = ratios
@@ -116,8 +117,8 @@ def main():
             meta["credits_remaining"] = info["remaining"]
             meta.setdefault("scans", []).append({"at": now.isoformat(), "sport": sport, **info})
             meta["scans"] = meta["scans"][-200:]
-            found = ev.find(events, now, novig, kalshi)
-            lads, rung_picks = ladder.build(events, kalshi, novig, ratios)
+            found = ev.find(events, now, novig, kalshi, pmus)
+            lads, rung_picks = ladder.build(events, kalshi, novig, ratios, pmus)
             ladders_all.extend(lads)
             found += rung_picks
             new = ev.record(book, found, events, now, stats_fn=lambda pk: espn.form(logs, pk))
