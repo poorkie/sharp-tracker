@@ -12385,9 +12385,10 @@
   "elite_price": 0.26,
   "elite_roi": 0.1052,
   "elite_ts": "2026-12-02T11:10:08+00:00",
-  "elite_usd": 260.0,
+  "elite_usd": 15704.54,
   "elite_wallets": [
-   "0x80bac5c17aec3f5b3d0f01166b639cd453a02e78"
+   "0x80bac5c17aec3f5b3d0f01166b639cd453a02e78",
+   "0x87da2f16cf98af9b3e2f6ba6d9c4c470815b53d1"
   ],
   "event_title": "Dota 2: LGD Gaming vs Team Resilience (BO3) - DreamLeague Group Stage",
   "fill_price": 0.27,
@@ -12728,6 +12729,45 @@
    },
    "pmus": {
     "reason": "404 Client Error: Not Found for url: https://gateway.polymarket.us/v1/events/slug/atp-caniato-ivanov-2026-12-02",
+    "status": "not_listed"
+   }
+  }
+ },
+ {
+  "alerted_at": "2026-12-02T13:30:21.920491+00:00",
+  "cid": "0x993293d3e3b04140f8a0b7d01c612e7d9dd62cf796934c0d6397ea57dd25f53d",
+  "delay_s": 283,
+  "elite_n": 276,
+  "elite_price": 0.901,
+  "elite_roi": 0.0724,
+  "elite_ts": "2026-12-02T13:25:38+00:00",
+  "elite_usd": 204.53,
+  "elite_wallets": [
+   "0x03d985ecd892054d9bebe5631f88c454505cf376"
+  ],
+  "event_title": "Dota 2: Team Yandex vs HULIGANI (BO3) - DreamLeague Group Stage",
+  "fill_price": 0.82,
+  "fill_usd_available": 13.68,
+  "id": "0x993293d3-0-1796218221",
+  "idx": 0,
+  "market_type": "moneyline",
+  "pick": "Team Yandex",
+  "pnl_100": null,
+  "result": null,
+  "sport": "dota2",
+  "url": "https://polymarket.com/event/dota2-ty-huliga-2026-12-02",
+  "venues": {
+   "kalshi": {
+    "ask": 0.9,
+    "ask_size": 57.47,
+    "fee": 0.0063,
+    "status": "ok",
+    "team": "Team Yandex",
+    "ticker": "KXDOTA2GAME-26DEC020600HULTY-TY",
+    "url": "https://kalshi.com/markets/kxdota2game"
+   },
+   "pmus": {
+    "reason": "404 Client Error: Not Found for url: https://gateway.polymarket.us/v1/events/slug/dota2-ty-huliga-2026-12-02",
     "status": "not_listed"
    }
   }
