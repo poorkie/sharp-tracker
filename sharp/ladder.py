@@ -133,7 +133,8 @@ def build(events: list[dict], kalshi: dict, novig: dict, ratios: dict,
             for s in strikes:
                 kx = E.at(kalshi, (pn, mk, s), start).get("Over")
                 nv = E.at(novig, (pn, mk, s), start).get("Over")
-                pu = E.at(pmus, (pn, mk, s), start).get("Over")
+                pu_entry = E.at(pmus, (pn, mk, s), start)
+                pu = pu_entry.get("Over")
                 if not kx and not nv and not pu:
                     continue
                 need = math.floor(s) + 1
@@ -162,6 +163,8 @@ def build(events: list[dict], kalshi: dict, novig: dict, ratios: dict,
                                        "book": r["book"]},
                               "books": [{"book": b, "over": o, "under": u, "p": round(q, 4)} for b, _, q, o, u in used]}
                         pk["id"] = f"{ev['id'][:10]}-{player}-{mk}-{s}-Over-{app}-rung"
+                        if app == "pmus":
+                            pk["pm_market"], pk["url"] = pu_entry.get("market"), pu_entry.get("url")
                         picks.append(pk)
                 rungs.append(r)
             if any((r.get(a) or {}).get("buy") for r in rungs for a in ("kalshi", "novig", "pmus")):
@@ -173,7 +176,7 @@ def build(events: list[dict], kalshi: dict, novig: dict, ratios: dict,
     log.info("ladders: %d player-stats priced, %d with Kalshi/Novig rungs, %d rung prices, %d buys",
              diag["players"], diag["with_rungs"], diag["rungs"], len(picks))
     for c in sorted(diag["cands"], reverse=True)[:12]:
-        log.info("  top rung: ev %+.3f %s %s %d+ on %s cost %.2f size $%.0f book %s fair %.3f", *c)
+        log.info("  top rung: ev %+.3f %s %s %d+ on %s cost %.2f size %s book %s fair %.3f", *c)
     return ladders[:40], picks
 
 

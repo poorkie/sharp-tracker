@@ -157,3 +157,15 @@ def test_pmus_props_parse_and_pick(monkeypatch):
     picks = [p for p in ev.find([_event()], NOW, novig={}, kalshi={}, pmus=book) if p["app"] == "pmus"]
     assert len(picks) == 1 and picks[0]["side"] == "Over" and picks[0]["url"].endswith("nba-ind-cle-2026-12-01")
     assert "after Polymarket US's fee" in ev.write_up(picks[0])
+
+
+def test_pmus_verify_needs_real_size(monkeypatch):
+    pk = {"app": "pmus", "pm_market": "m1", "side": "Over", "fair_p": 0.60, "kind": "exchange",
+          "player": "X", "stat": "Points", "line": 9.5, "price": 100, "edge": 0.1}
+    books = {"m1": {"offers": [{"px": {"value": "0.50"}, "qty": "4"}, {"px": {"value": "0.55"}, "qty": "500"}]}}
+    monkeypatch.setattr(ev, "_get", lambda url, params: ({"marketData": books[url.split("/")[-2]]}, {}))
+    assert ev.pmus_verify([dict(pk)], pause=0) == []                      # only $2 at the best price
+    books["m1"]["offers"][0]["qty"] = "100"                               # $50 at 50c
+    out = ev.pmus_verify([dict(pk)], pause=0)
+    assert len(out) == 1 and out[0]["size_usd"] == 50.0 and out[0]["edge"] > 0.1
+    assert ev.pmus_verify([{**pk, "app": "novig"}], pause=0)[0]["app"] == "novig"

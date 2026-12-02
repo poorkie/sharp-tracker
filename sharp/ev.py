@@ -223,6 +223,7 @@ def kalshi_book() -> dict:
 
 PMUS = "https://gateway.polymarket.us/v1"
 PMUS_FEE_MIN = 0.095       # taker coefficient for accounts under $10k/month volume
+PMUS_FEE_MIN_PROPS = 0.11  # prop markets list a 0.11 coefficient
 PMUS_STATS = [("combined points, rebounds and assists", "player_points_rebounds_assists"),
               ("three-point", "player_threes"), ("rebound", "player_rebounds"), ("assist", "player_assists"),
               ("passing yards", "player_pass_yds"), ("rushing yards", "player_rush_yds"),
@@ -286,6 +287,51 @@ def pmus_book(sports=("nba", "nfl"), now: datetime | None = None, hours: float =
                 out.setdefault(key, []).append({**sides, "when": st.timestamp(),
                                                 "url": f"https://polymarket.us/event/{slug}", "market": m.get("slug")})
     log.info("polymarket US: %d games, %d props", len(games), len(out))
+    return out
+
+
+def pmus_verify(picks: list[dict], min_usd: float = MIN_SIZE_USD, pause: float = 1.2) -> list[dict]:
+    """Polymarket US listings show a best price but not how much is offered,
+    and many prop books are nearly empty. Check each Polymarket US pick's
+    real order book; keep it only if >= min_usd is available at a price that
+    still clears the bar (fee included)."""
+    out, cache = [], {}
+    for pk in picks:
+        if pk["app"] != "pmus":
+            out.append(pk)
+            continue
+        slug = pk.get("pm_market")
+        if not slug:
+            continue
+        if slug not in cache:
+            time.sleep(pause)
+            try:
+                body, _ = _get(f"{PMUS}/markets/{slug}/book", {})
+                cache[slug] = body.get("marketData") or {}
+            except Exception as e:
+                log.warning("pmus book %s: %s", slug, e)
+                cache[slug] = None
+        book = cache[slug]
+        if not book:
+            continue
+        yes = pk["side"] == "Over"
+        levels = book.get("offers" if yes else "bids") or []
+        levels = sorted(((float(l["px"]["value"]), float(l["qty"])) for l in levels),
+                        key=lambda x: x[0], reverse=not yes)
+        if not levels:
+            continue
+        px, qty = levels[0]
+        cost = px if yes else 1 - px
+        usd = round(qty * cost, 2)
+        cost_fee = cost + PMUS_FEE_MIN_PROPS * cost * (1 - cost)
+        evv = pk["fair_p"] / cost_fee - 1
+        need = (0.06 if pk["kind"] == "rung" else EXCH_MIN_EV)
+        if usd < min_usd or evv < need:
+            log.info("pmus drop %s %s %s %g: $%.2f available, EV %+.1f%%", pk["player"], pk["stat"], pk["side"],
+                     pk["line"], usd, 100 * evv)
+            continue
+        pk.update({"price": _american(cost_fee), "size_usd": usd, "edge": round(evv, 4)})
+        out.append(pk)
     return out
 
 
@@ -364,7 +410,7 @@ def find(events: list[dict], now: datetime, novig: dict | None = None, kalshi: d
                         if not nb:
                             continue
                         price, size = _american(nb[0]), None
-                        two = {"url": pb.get("url")}
+                        two = {"url": pb.get("url"), "slug": pb.get("market")}
                     elif app == "novig" and novig is not None:
                         nb = at(novig, (_pname(player), mk, line), start).get(side)
                         if not nb or nb[0] <= 0.02 or nb[0] >= 0.98:
@@ -390,7 +436,7 @@ def find(events: list[dict], now: datetime, novig: dict | None = None, kalshi: d
                     if size is not None:
                         base["size_usd"] = size
                     if app == "pmus" and two.get("url"):
-                        base["url"] = two["url"]
+                        base["url"], base["pm_market"] = two["url"], two.get("slug")
                     if app in DFS:
                         if abs(price + 137) > 3:         # non-standard payout: skip
                             continue

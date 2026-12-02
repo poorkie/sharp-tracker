@@ -121,6 +121,8 @@ def main():
             lads, rung_picks = ladder.build(events, kalshi, novig, ratios, pmus)
             ladders_all.extend(lads)
             found += rung_picks
+            have = {e["id"] for e in book}
+            found = ev.pmus_verify([f for f in found if f["id"] not in have])
             new = ev.record(book, found, events, now, stats_fn=lambda pk: espn.form(logs, pk))
             alert(new, cfg)
             log.info("%s: %d games, %d +EV legs, %d new; %s credits left",
