@@ -1,12 +1,8 @@
 name: ev
-# +EV props: scan twice a day (late morning + before evening tip-offs, Central
-# time), grade overnight. Each scan uses Odds API credits; grading is free.
+# +EV props, manual runs only. The daily slots (grade ~4am, morning ~10:30,
+# pre-tip ~4:10pm, closing ~6:25pm Central) run from the main scan, which
+# cron-job.org triggers every 10 minutes (GitHub's own schedule skips runs).
 on:
-  schedule:
-    - cron: "40 16 * * *"     # 10:40 CT: morning lines
-    - cron: "20 22 * * *"     # 16:20 CT: before the first NBA tip (lines are sharper)
-    - cron: "35 0 * * *"      # 18:35 CT: near tip-off, the "closing" check on today's picks
-    - cron: "15 10 * * *"     # 04:15 CT: grade last night (no credits)
   workflow_dispatch:
     inputs:
       grade_only:
@@ -37,10 +33,8 @@ jobs:
           ODDS_API_KEY: ${{ secrets.ODDS_API_KEY }}
           NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
         run: |
-          if [ "${{ github.event.schedule }}" = "15 10 * * *" ] || [ "${{ inputs.grade_only }}" = "true" ]; then
+          if [ "${{ inputs.grade_only }}" = "true" ]; then
             python ev_run.py --grade
-          elif [ "${{ github.event.schedule }}" = "35 0 * * *" ]; then
-            python ev_run.py --closing
           else
             python ev_run.py
           fi

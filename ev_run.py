@@ -10,6 +10,7 @@ import json
 import logging
 import os
 from datetime import datetime, timezone
+from zoneinfo import ZoneInfo
 from pathlib import Path
 
 import yaml
@@ -27,6 +28,20 @@ def load(name, default):
 
 def save(name, data):
     (ROOT / "state" / name).write_text(json.dumps(data, indent=1, sort_keys=True))
+
+
+# Central-time windows; each runs once per day (the main scan calls us every ~10 min)
+SLOTS = [("grade", 4, 0, 9, 59), ("morning", 10, 30, 12, 59), ("pretip", 16, 10, 17, 59), ("closing", 18, 25, 19, 59)]
+
+
+def due_slot(now: datetime, cfg: dict, meta: dict) -> str | None:
+    ct = now.astimezone(ZoneInfo("America/Chicago"))
+    mins = ct.hour * 60 + ct.minute
+    done = meta.get("slots_done", {})
+    for name, h1, m1, h2, m2 in cfg.get("slots") and [tuple(x) for x in cfg["slots"]] or SLOTS:
+        if h1 * 60 + m1 <= mins <= h2 * 60 + m2 and done.get(name) != ct.date().isoformat():
+            return name
+    return None
 
 
 def alert(new: list[dict], cfg: dict) -> None:
@@ -52,11 +67,21 @@ def main():
     logging.basicConfig(level=logging.INFO, format="%(asctime)s %(levelname)s %(name)s: %(message)s")
     ap = argparse.ArgumentParser()
     ap.add_argument("--grade", action="store_true")
+    ap.add_argument("--auto", action="store_true",
+                    help="called every 10 min by the main scan: run whichever daily slot is due, once")
     ap.add_argument("--closing", action="store_true",
                     help="near tip-off: re-check only games with open picks (line movement), no alt lines")
     args = ap.parse_args()
     cfg = (yaml.safe_load((ROOT / "config.yaml").read_text()) or {}).get("ev", {})
     now = datetime.now(timezone.utc)
+    if args.auto:
+        slot = due_slot(now, cfg, load("ev_meta.json", {}))
+        if not slot:
+            log.info("no props slot due")
+            return
+        log.info("props slot due: %s", slot)
+        args.grade = slot == "grade"
+        args.closing = slot == "closing"
     book = load("ev.json", [])
     logs = load("ev_logs.json", {})
     meta = load("ev_meta.json", {})
@@ -100,6 +125,8 @@ def main():
             log.info("%s: %d games, %d +EV legs, %d new; %s credits left",
                      sport, info["events"], len(found), len(new), info["remaining"])
 
+    if args.auto:
+        meta.setdefault("slots_done", {})[slot] = now.astimezone(ZoneInfo("America/Chicago")).date().isoformat()
     for e in book:
         e["why"] = ev.write_up(e)
     save("ev.json", book)

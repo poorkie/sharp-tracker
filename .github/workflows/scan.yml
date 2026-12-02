@@ -39,6 +39,12 @@ jobs:
           ALERT_EMAIL_TO: ${{ secrets.ALERT_EMAIL_TO }}
           NOVIG_TRADING_SEED: ${{ secrets.NOVIG_TRADING_SEED }}
         run: python run.py
+      - name: Props (+EV) when a daily slot is due
+        continue-on-error: true
+        env:
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+          ODDS_API_KEY: ${{ secrets.ODDS_API_KEY }}
+        run: python ev_run.py --auto
       - name: Save state
         run: |
           git config user.name "sharp-tracker-bot"

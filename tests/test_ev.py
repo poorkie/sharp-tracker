@@ -119,3 +119,13 @@ def test_ladder_math_and_rungs():
     # sportsbook cheaper than Kalshi -> no buy even if the model likes it
     e["alt_bookmakers"][0]["markets"][0]["outcomes"][0]["price"] = 300
     assert ladder.build([e], kalshi, {}, {"player_points": 1.9})[1] == []
+
+
+def test_due_slot_runs_once_per_day():
+    import ev_run
+    t = datetime(2026, 12, 2, 16, 45, tzinfo=timezone.utc)          # 10:45 CT
+    assert ev_run.due_slot(t, {}, {}) == "morning"
+    assert ev_run.due_slot(t, {}, {"slots_done": {"morning": "2026-12-02"}}) is None
+    assert ev_run.due_slot(datetime(2026, 12, 2, 10, 20, tzinfo=timezone.utc), {}, {}) == "grade"   # 4:20 CT
+    assert ev_run.due_slot(datetime(2026, 12, 3, 0, 40, tzinfo=timezone.utc), {}, {}) == "closing"  # 6:40pm CT
+    assert ev_run.due_slot(datetime(2026, 12, 2, 20, 0, tzinfo=timezone.utc), {}, {}) is None       # 2pm CT
