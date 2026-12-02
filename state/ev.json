@@ -615,5 +615,173 @@
   "start": "2026-12-02T00:40:00Z",
   "stat": "Points",
   "why": "Sharp books make Over 29.5 about 50% (Pinnacle -115, Fanduel -114, Draftkings -113). Polymarket pays +108 (2.08x), worth about +4% per bet at that chance. Form: averaging 27.4 over his last 5 and 29.8 over 8; over 29.5 in 5 of 8."
+ },
+ {
+  "actual": null,
+  "app": "polymarket",
+  "app_name": "Polymarket",
+  "books": [
+   {
+    "book": "fanduel",
+    "over": -148,
+    "p": 0.5585,
+    "under": 112
+   },
+   {
+    "book": "draftkings",
+    "over": -166,
+    "p": 0.5841,
+    "under": 125
+   },
+   {
+    "book": "betmgm",
+    "over": -185,
+    "p": 0.604,
+    "under": 135
+   },
+   {
+    "book": "betrivers",
+    "over": -148,
+    "p": 0.5526,
+    "under": 107
+   },
+   {
+    "book": "bovada",
+    "over": -165,
+    "p": 0.5835,
+    "under": 125
+   },
+   {
+    "book": "betonlineag",
+    "over": -164,
+    "p": 0.5829,
+    "under": 125
+   }
+  ],
+  "edge": 0.0853,
+  "event_id": "4e780cd917acc3de4a557ee4e415de25",
+  "fair_odds": "-136",
+  "fair_p": 0.5758,
+  "form": {
+   "avg": 1.2,
+   "avg5": 1.0,
+   "hits": 3,
+   "last": [
+    1.0,
+    0.0,
+    2.0,
+    1.0,
+    1.0
+   ],
+   "n": 8
+  },
+  "found_at": "2026-12-02T12:50:29.529782+00:00",
+  "game": "New York Knicks @ Milwaukee Bucks",
+  "grade": "A",
+  "id": "4e780cd917-OG Anunoby-player_assists-1.5-Over-polymarket",
+  "kind": "exchange",
+  "line": 1.5,
+  "market": "player_assists",
+  "player": "OG Anunoby",
+  "price": -113,
+  "result": null,
+  "side": "Over",
+  "sport": "nba",
+  "start": "2026-12-03T01:10:00Z",
+  "stat": "Assists",
+  "why": "Sharp books make Over 1.5 about 58% (Fanduel -148, Draftkings -166, Betmgm -185). Polymarket pays -113 (1.88x), worth about +9% per bet at that chance. Form: averaging 1 over his last 5 and 1.2 over 8; over 1.5 in 3 of 8."
+ },
+ {
+  "actual": null,
+  "app": "novig",
+  "app_name": "Novig",
+  "books": [
+   {
+    "book": "fanduel",
+    "over": -102,
+    "p": 0.4718,
+    "under": -130
+   },
+   {
+    "book": "draftkings",
+    "over": 101,
+    "p": 0.469,
+    "under": -129
+   },
+   {
+    "book": "betmgm",
+    "over": 105,
+    "p": 0.4554,
+    "under": -140
+   },
+   {
+    "book": "betrivers",
+    "over": -108,
+    "p": 0.4831,
+    "under": -125
+   },
+   {
+    "book": "bovada",
+    "over": 100,
+    "p": 0.4694,
+    "under": -130
+   },
+   {
+    "book": "betonlineag",
+    "over": 103,
+    "p": 0.4632,
+    "under": -133
+   },
+   {
+    "book": "williamhill_us",
+    "over": -102,
+    "p": 0.4718,
+    "under": -130
+   }
+  ],
+  "edge": 0.1191,
+  "event_id": "3b94066b7b4f0aebb4edf86db90eedfe",
+  "fair_odds": "-127",
+  "fair_p": 0.5596,
+  "form": {
+   "avg": 6.0,
+   "avg5": 9.0,
+   "hits": 5,
+   "last": [
+    9.0,
+    8.0,
+    6.0,
+    15.0,
+    7.0
+   ],
+   "n": 10
+  },
+  "found_at": "2026-12-02T12:50:29.529782+00:00",
+  "game": "Memphis Grizzlies @ Detroit Pistons",
+  "grade": "B",
+  "id": "3b94066b7b-Kris Murray-player_points-6.5-Over-novig-rung",
+  "kind": "rung",
+  "line": 6.5,
+  "market": "player_points",
+  "player": "Kris Murray",
+  "price": -100,
+  "result": null,
+  "rung": {
+   "book": {
+    "book": "williamhill_us",
+    "p": 0.6,
+    "price": -150
+   },
+   "main_line": 7.5,
+   "main_p": 0.4691,
+   "mean": 7.89,
+   "need": 7
+  },
+  "side": "Over",
+  "size_usd": 65.5,
+  "sport": "nba",
+  "start": "2026-12-03T00:10:00Z",
+  "stat": "Points",
+  "why": "Sharp books put Kris Murray Over 7.5 Points at 47%, which works out to an average of about 7.89 tonight. That makes 7+ about a 56% chance. Novig sells 7+ at -100 (2.00x), worth about +12% per bet. Cheaper than the sportsbooks too (Williamhill_Us -150)."
  }
 ]

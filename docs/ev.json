@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-02T12:48:51.867855+00:00",
+ "updated": "2026-12-02T12:50:29.529782+00:00",
  "meta": {
-  "credits_remaining": 18800,
+  "credits_remaining": 18549,
   "dispersion": {
    "player_points": 2.74,
    "player_rebounds": 1.19,
@@ -133,6 +133,98 @@
     "events": 0,
     "remaining": 18800,
     "sport": "nfl"
+   },
+   {
+    "at": "2026-12-02T12:50:29.529782+00:00",
+    "sport": "nba",
+    "remaining": 18549,
+    "events": 10
+   },
+   {
+    "at": "2026-12-02T12:50:29.529782+00:00",
+    "sport": "nfl",
+    "remaining": 18549,
+    "events": 0
+   }
+  ],
+  "ladders": [
+   {
+    "sport": "nba",
+    "game": "Memphis Grizzlies @ Detroit Pistons",
+    "start": "2026-12-03T00:10:00Z",
+    "player": "Kris Murray",
+    "market": "player_points",
+    "stat": "Points",
+    "mean": 7.89,
+    "main_line": 7.5,
+    "main_p": 0.4691,
+    "rungs": [
+     {
+      "x": 5,
+      "line": 4.5,
+      "fair": 0.7483,
+      "book": {
+       "book": "williamhill_us",
+       "price": -345,
+       "p": 0.7753
+      },
+      "kalshi": {
+       "cost": 0.7535,
+       "size": 500.24,
+       "ev": -0.0069,
+       "buy": false
+      }
+     },
+     {
+      "x": 7,
+      "line": 6.5,
+      "fair": 0.5596,
+      "book": {
+       "book": "williamhill_us",
+       "price": -150,
+       "p": 0.6
+      },
+      "novig": {
+       "cost": 0.5,
+       "size": 65.5,
+       "ev": 0.1191,
+       "buy": true
+      }
+     },
+     {
+      "x": 10,
+      "line": 9.5,
+      "fair": 0.3126,
+      "book": {
+       "book": "fanduel",
+       "price": 200,
+       "p": 0.3333
+      },
+      "kalshi": {
+       "cost": 0.3455,
+       "size": 8.25,
+       "ev": -0.0951,
+       "buy": false
+      }
+     },
+     {
+      "x": 15,
+      "line": 14.5,
+      "fair": 0.0901,
+      "book": {
+       "book": "fanduel",
+       "price": 900,
+       "p": 0.1
+      },
+      "kalshi": {
+       "cost": 0.1063,
+       "size": 2.5,
+       "ev": -0.1525,
+       "buy": false
+      }
+     }
+    ],
+    "best_ev": 0.1191
    }
   ]
  },
@@ -144,11 +236,90 @@
   "expected_hit": 0.5229,
   "units": 0.22,
   "roi": 0.0269,
-  "pending": 0,
+  "pending": 2,
   "moved_our_way_pp": -0.4,
   "moved_n": 8
  },
- "ladders": [],
+ "ladders": [
+  {
+   "sport": "nba",
+   "game": "Memphis Grizzlies @ Detroit Pistons",
+   "start": "2026-12-03T00:10:00Z",
+   "player": "Kris Murray",
+   "market": "player_points",
+   "stat": "Points",
+   "mean": 7.89,
+   "main_line": 7.5,
+   "main_p": 0.4691,
+   "rungs": [
+    {
+     "x": 5,
+     "line": 4.5,
+     "fair": 0.7483,
+     "book": {
+      "book": "williamhill_us",
+      "price": -345,
+      "p": 0.7753
+     },
+     "kalshi": {
+      "cost": 0.7535,
+      "size": 500.24,
+      "ev": -0.0069,
+      "buy": false
+     }
+    },
+    {
+     "x": 7,
+     "line": 6.5,
+     "fair": 0.5596,
+     "book": {
+      "book": "williamhill_us",
+      "price": -150,
+      "p": 0.6
+     },
+     "novig": {
+      "cost": 0.5,
+      "size": 65.5,
+      "ev": 0.1191,
+      "buy": true
+     }
+    },
+    {
+     "x": 10,
+     "line": 9.5,
+     "fair": 0.3126,
+     "book": {
+      "book": "fanduel",
+      "price": 200,
+      "p": 0.3333
+     },
+     "kalshi": {
+      "cost": 0.3455,
+      "size": 8.25,
+      "ev": -0.0951,
+      "buy": false
+     }
+    },
+    {
+     "x": 15,
+     "line": 14.5,
+     "fair": 0.0901,
+     "book": {
+      "book": "fanduel",
+      "price": 900,
+      "p": 0.1
+     },
+     "kalshi": {
+      "cost": 0.1063,
+      "size": 2.5,
+      "ev": -0.1525,
+      "buy": false
+     }
+    }
+   ],
+   "best_ev": 0.1191
+  }
+ ],
  "by_kind": {
   "dfs": {
    "n": 2,
@@ -170,9 +341,21 @@
    "expected_hit": 0.5131,
    "units": 0.37,
    "roi": 0.0617,
-   "pending": 0,
+   "pending": 1,
    "moved_our_way_pp": -0.29,
    "moved_n": 6
+  },
+  "rung": {
+   "n": 0,
+   "w": 0,
+   "l": 0,
+   "hit": null,
+   "expected_hit": null,
+   "units": 0,
+   "roi": 0.0,
+   "pending": 1,
+   "moved_our_way_pp": null,
+   "moved_n": 0
   }
  },
  "by_app": {
@@ -184,7 +367,7 @@
    "expected_hit": 0.5589,
    "units": 0.04,
    "roi": 0.02,
-   "pending": 0,
+   "pending": 1,
    "moved_our_way_pp": -0.45,
    "moved_n": 2
   },
@@ -196,7 +379,7 @@
    "expected_hit": 0.4902,
    "units": 0.33,
    "roi": 0.0825,
-   "pending": 0,
+   "pending": 1,
    "moved_our_way_pp": -0.21,
    "moved_n": 4
   },
@@ -234,7 +417,7 @@
    "expected_hit": 0.5229,
    "units": 0.22,
    "roi": 0.0269,
-   "pending": 0,
+   "pending": 2,
    "moved_our_way_pp": -0.4,
    "moved_n": 8
   }
@@ -260,7 +443,7 @@
    "expected_hit": 0.5203,
    "units": 1.37,
    "roi": 0.4567,
-   "pending": 0,
+   "pending": 1,
    "moved_our_way_pp": -0.52,
    "moved_n": 3
   },
@@ -272,7 +455,7 @@
    "expected_hit": 0.5173,
    "units": -2.0,
    "roi": -0.5,
-   "pending": 0,
+   "pending": 1,
    "moved_our_way_pp": -0.17,
    "moved_n": 4
   }
@@ -286,7 +469,7 @@
    "expected_hit": 0.5152,
    "units": 0.37,
    "roi": 0.0925,
-   "pending": 0,
+   "pending": 2,
    "moved_our_way_pp": -0.39,
    "moved_n": 4
   },
@@ -303,7 +486,176 @@
    "moved_n": 4
   }
  },
- "open": [],
+ "open": [
+  {
+   "sport": "nba",
+   "event_id": "3b94066b7b4f0aebb4edf86db90eedfe",
+   "game": "Memphis Grizzlies @ Detroit Pistons",
+   "start": "2026-12-03T00:10:00Z",
+   "player": "Kris Murray",
+   "market": "player_points",
+   "stat": "Points",
+   "line": 6.5,
+   "side": "Over",
+   "app": "novig",
+   "app_name": "Novig",
+   "price": -100,
+   "size_usd": 65.5,
+   "fair_p": 0.5596,
+   "fair_odds": "-127",
+   "kind": "rung",
+   "edge": 0.1191,
+   "grade": "B",
+   "rung": {
+    "need": 7,
+    "mean": 7.89,
+    "main_line": 7.5,
+    "main_p": 0.4691,
+    "book": {
+     "book": "williamhill_us",
+     "price": -150,
+     "p": 0.6
+    }
+   },
+   "books": [
+    {
+     "book": "fanduel",
+     "over": -102,
+     "under": -130,
+     "p": 0.4718
+    },
+    {
+     "book": "draftkings",
+     "over": 101,
+     "under": -129,
+     "p": 0.469
+    },
+    {
+     "book": "betmgm",
+     "over": 105,
+     "under": -140,
+     "p": 0.4554
+    },
+    {
+     "book": "betrivers",
+     "over": -108,
+     "under": -125,
+     "p": 0.4831
+    },
+    {
+     "book": "bovada",
+     "over": 100,
+     "under": -130,
+     "p": 0.4694
+    },
+    {
+     "book": "betonlineag",
+     "over": 103,
+     "under": -133,
+     "p": 0.4632
+    },
+    {
+     "book": "williamhill_us",
+     "over": -102,
+     "under": -130,
+     "p": 0.4718
+    }
+   ],
+   "id": "3b94066b7b-Kris Murray-player_points-6.5-Over-novig-rung",
+   "found_at": "2026-12-02T12:50:29.529782+00:00",
+   "result": null,
+   "actual": null,
+   "form": {
+    "n": 10,
+    "avg": 6.0,
+    "avg5": 9.0,
+    "hits": 5,
+    "last": [
+     9.0,
+     8.0,
+     6.0,
+     15.0,
+     7.0
+    ]
+   },
+   "why": "Sharp books put Kris Murray Over 7.5 Points at 47%, which works out to an average of about 7.89 tonight. That makes 7+ about a 56% chance. Novig sells 7+ at -100 (2.00x), worth about +12% per bet. Cheaper than the sportsbooks too (Williamhill_Us -150)."
+  },
+  {
+   "sport": "nba",
+   "event_id": "4e780cd917acc3de4a557ee4e415de25",
+   "game": "New York Knicks @ Milwaukee Bucks",
+   "start": "2026-12-03T01:10:00Z",
+   "player": "OG Anunoby",
+   "market": "player_assists",
+   "stat": "Assists",
+   "line": 1.5,
+   "side": "Over",
+   "app": "polymarket",
+   "app_name": "Polymarket",
+   "price": -113,
+   "fair_p": 0.5758,
+   "fair_odds": "-136",
+   "books": [
+    {
+     "book": "fanduel",
+     "over": -148,
+     "under": 112,
+     "p": 0.5585
+    },
+    {
+     "book": "draftkings",
+     "over": -166,
+     "under": 125,
+     "p": 0.5841
+    },
+    {
+     "book": "betmgm",
+     "over": -185,
+     "under": 135,
+     "p": 0.604
+    },
+    {
+     "book": "betrivers",
+     "over": -148,
+     "under": 107,
+     "p": 0.5526
+    },
+    {
+     "book": "bovada",
+     "over": -165,
+     "under": 125,
+     "p": 0.5835
+    },
+    {
+     "book": "betonlineag",
+     "over": -164,
+     "under": 125,
+     "p": 0.5829
+    }
+   ],
+   "kind": "exchange",
+   "edge": 0.0853,
+   "grade": "A",
+   "id": "4e780cd917-OG Anunoby-player_assists-1.5-Over-polymarket",
+   "found_at": "2026-12-02T12:50:29.529782+00:00",
+   "result": null,
+   "actual": null,
+   "form": {
+    "n": 8,
+    "avg": 1.2,
+    "avg5": 1.0,
+    "hits": 3,
+    "last": [
+     1.0,
+     0.0,
+     2.0,
+     1.0,
+     1.0
+    ]
+   },
+   "why": "Sharp books make Over 1.5 about 58% (Fanduel -148, Draftkings -166, Betmgm -185). Polymarket pays -113 (1.88x), worth about +9% per bet at that chance. Form: averaging 1 over his last 5 and 1.2 over 8; over 1.5 in 3 of 8."
+  }
+ ],
  "recent": [
   {
    "actual": 1.0,
