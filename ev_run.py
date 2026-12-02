@@ -123,6 +123,15 @@ def main():
             found += rung_picks
             have = {e["id"] for e in book}
             found = ev.pmus_verify([f for f in found if f["id"] not in have])
+            ok = {f["id"] for f in found} | have
+            for l in lads:                       # thin Polymarket US rungs: not a buy
+                for r in l["rungs"]:
+                    q = r.get("pmus")
+                    if q and q.get("buy") and f"{l['game']}" and not any(
+                            i.endswith(f"-{l['market']}-{r['line']}-Over-pmus-rung") and l["player"] in i for i in ok):
+                        q["buy"], q["thin"] = False, True
+            lads[:] = [l for l in lads if any((r.get(a) or {}).get("buy") for r in l["rungs"]
+                                               for a in ("kalshi", "novig", "pmus"))]
             new = ev.record(book, found, events, now, stats_fn=lambda pk: espn.form(logs, pk))
             alert(new, cfg)
             log.info("%s: %d games, %d +EV legs, %d new; %s credits left",
