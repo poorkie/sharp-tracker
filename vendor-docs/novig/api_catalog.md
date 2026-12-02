@@ -48,9 +48,14 @@ Any key reads these routes, a management key included.
 >   "description": "Kansas City Chiefs at Buffalo Bills — Moneyline",
 >   "startsTs": 1758400800000,
 >   "fee": {
->     "coefficient": "0.06",
->     "makerCredit": "0.25",
->     "charged": "WHEN_LIVE"
+>     "preGame": {
+>       "coefficient": "0.03",
+>       "makerCredit": "0"
+>     },
+>     "live": {
+>       "coefficient": "0.06",
+>       "makerCredit": "0.1"
+>     }
 >   },
 >   "outcomes": [
 >     {

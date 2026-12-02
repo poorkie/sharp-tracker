@@ -1122,7 +1122,7 @@
         "description": "A catalog read: a filter over the listing and a page cursor. A JSON frame\nflattens both into one object; a query string carries the same fields."
       },
       "Chargeability": {
-        "description": "When a market charges its taker. `WHEN_LIVE` charges only while the event is `OPEN_INGAME`. An eligible futures market charges `ALWAYS`, because its event never goes live. A PGA, ATP, WTA, UFC, F1 or NASCAR future carries no futures trading fee. It reads `WHEN_LIVE` and never charges.",
+        "description": "Deprecated: read `MarketFee.preGame` and `MarketFee.live`. `ALWAYS` only when the pre-game\nmaker credit is above 0, otherwise `WHEN_LIVE`.",
         "enum": [
           "ALWAYS",
           "WHEN_LIVE"
@@ -1366,7 +1366,7 @@
           },
           "status": {
             "$ref": "#/components/schemas/EventStatus",
-            "description": "Lifecycle status of an event. `OPEN_INGAME` charges the taker on every `WHEN_LIVE` market.\nThe move to `OPEN_INGAME` voids every resting order on the event's markets."
+            "description": "Lifecycle status of an event. An `OPEN_INGAME` fill pays the market's `fee.live` rate.\nThe move to `OPEN_INGAME` voids every resting order on the event's markets."
           }
         },
         "required": [
@@ -1381,7 +1381,7 @@
         "type": "object"
       },
       "EventStatus": {
-        "description": "Lifecycle status of an event. `OPEN_INGAME` charges the taker on every `WHEN_LIVE` market. The move to `OPEN_INGAME` voids every resting order on the event's markets.",
+        "description": "Lifecycle status of an event. An `OPEN_INGAME` fill pays the market's `fee.live` rate. The move to `OPEN_INGAME` voids every resting order on the event's markets.",
         "enum": [
           "OPEN_PREGAME",
           "CLOSED_PREGAME",
@@ -1432,6 +1432,24 @@
         },
         "required": [
           "trading"
+        ],
+        "type": "object"
+      },
+      "FeeRate": {
+        "description": "What one phase charges: the taker pays `coefficient × P × (1 − P) × contracts`, and the\nmaker on the other side earns `makerCredit` of that fee.",
+        "properties": {
+          "coefficient": {
+            "description": "`c` in the fee formula, a decimal string.",
+            "type": "string"
+          },
+          "makerCredit": {
+            "description": "The maker's share of the taker's fee on the same fill, a decimal string. `\"0\"` when the\nphase charges the taker and credits the maker nothing.",
+            "type": "string"
+          }
+        },
+        "required": [
+          "coefficient",
+          "makerCredit"
         ],
         "type": "object"
       },
@@ -1604,7 +1622,7 @@
           },
           "status": {
             "$ref": "#/components/schemas/EventStatus",
-            "description": "Lifecycle status of an event. `OPEN_INGAME` charges the taker on every `WHEN_LIVE` market.\nThe move to `OPEN_INGAME` voids every resting order on the event's markets."
+            "description": "Lifecycle status of an event. An `OPEN_INGAME` fill pays the market's `fee.live` rate.\nThe move to `OPEN_INGAME` voids every resting order on the event's markets."
           }
         },
         "required": [
@@ -2062,21 +2080,48 @@
         "type": "object"
       },
       "MarketFee": {
-        "description": "What a taker pays on this market. Read it per market. Never derive it from a league list.",
+        "description": "What a taker pays on this market, before and during live play. A fill matched while the\nevent is `OPEN_INGAME` charges `live`. Every other fill charges `preGame`. Read it per\nmarket. Never derive it from a league list.",
         "properties": {
           "charged": {
-            "$ref": "#/components/schemas/Chargeability"
+            "$ref": "#/components/schemas/Chargeability",
+            "description": "Deprecated: `ALWAYS` only when `preGame.makerCredit` is above 0, otherwise\n`WHEN_LIVE`."
           },
           "coefficient": {
-            "description": "`c` in the fee formula, a decimal string.",
+            "deprecated": true,
+            "description": "Deprecated: read `live`, or `preGame` when `live` is `null`. `\"0\"` when neither\nphase charges.",
             "type": "string"
           },
+          "live": {
+            "oneOf": [
+              {
+                "type": "null"
+              },
+              {
+                "$ref": "#/components/schemas/FeeRate",
+                "description": "The terms for a fill matched while the event is `OPEN_INGAME`, or `null` when such a\nfill is not charged."
+              }
+            ]
+          },
           "makerCredit": {
-            "description": "The maker's share of the taker's fee on the same fill, a decimal string.",
+            "deprecated": true,
+            "description": "Deprecated: the `makerCredit` of the same phase as `coefficient`.",
             "type": "string"
+          },
+          "preGame": {
+            "oneOf": [
+              {
+                "type": "null"
+              },
+              {
+                "$ref": "#/components/schemas/FeeRate",
+                "description": "The terms for a fill matched before the event goes live, or `null` when such a fill\nis not charged."
+              }
+            ]
           }
         },
         "required": [
+          "preGame",
+          "live",
           "coefficient",
           "makerCredit",
           "charged"
@@ -2393,7 +2438,7 @@
           },
           "volume": {
             "description": "Contracts the market has traded, all time.",
-            "format": "int32",
+            "format": "int64",
             "minimum": 0,
             "type": "integer"
           }
@@ -2984,7 +3029,7 @@
                     },
                     "status": {
                       "$ref": "#/components/schemas/EventStatus",
-                      "description": "Lifecycle status of an event. `OPEN_INGAME` charges the taker on every `WHEN_LIVE` market.\nThe move to `OPEN_INGAME` voids every resting order on the event's markets."
+                      "description": "Lifecycle status of an event. An `OPEN_INGAME` fill pays the market's `fee.live` rate.\nThe move to `OPEN_INGAME` voids every resting order on the event's markets."
                     }
                   },
                   "required": [
@@ -3046,7 +3091,7 @@
                     },
                     "status": {
                       "$ref": "#/components/schemas/EventStatus",
-                      "description": "Lifecycle status of an event. `OPEN_INGAME` charges the taker on every `WHEN_LIVE` market.\nThe move to `OPEN_INGAME` voids every resting order on the event's markets."
+                      "description": "Lifecycle status of an event. An `OPEN_INGAME` fill pays the market's `fee.live` rate.\nThe move to `OPEN_INGAME` voids every resting order on the event's markets."
                     }
                   },
                   "required": [
@@ -3345,7 +3390,7 @@
                     },
                     "volume": {
                       "description": "Contracts the market has traded, all time.",
-                      "format": "int32",
+                      "format": "int64",
                       "minimum": 0,
                       "type": "integer"
                     }
@@ -5008,6 +5053,91 @@
         },
         "type": "object"
       },
+      "TakerRebateStanding": {
+        "description": "Your taker rebate tier for one Rebate Day, and the Trailing 30-Day Effective Volume that set it.",
+        "properties": {
+          "computedAt": {
+            "description": "When the snapshot ran, in Unix milliseconds. `null` before the first snapshot.",
+            "example": 1796122804512,
+            "format": "int64",
+            "type": [
+              "integer",
+              "null"
+            ]
+          },
+          "nextTier": {
+            "oneOf": [
+              {
+                "type": "null"
+              },
+              {
+                "$ref": "#/components/schemas/TakerRebateThreshold",
+                "description": "The next tier up. `null` at tier `3`."
+              }
+            ]
+          },
+          "parlayRebate": {
+            "description": "The share of your parlay taker fees rebated, as a four-place fraction. `0.1000` is 10%.",
+            "example": "0.1000",
+            "type": "string"
+          },
+          "rebateDay": {
+            "description": "The Rebate Day of the newest tier snapshot, as `YYYY-MM-DD`. It trails today's Rebate Day\nuntil the 6:00 AM ET snapshot lands.",
+            "example": "2026-12-01",
+            "type": "string"
+          },
+          "straightRebate": {
+            "description": "The share of your straight-trade taker fees rebated, as a four-place fraction. `0.0500` is 5%.",
+            "example": "0.0500",
+            "type": "string"
+          },
+          "tier": {
+            "description": "`0` to `3`. Tier `0` earns no rebate.",
+            "example": 1,
+            "format": "int32",
+            "maximum": 3,
+            "minimum": 0,
+            "type": "integer"
+          },
+          "trailingEffectiveVolume": {
+            "description": "Dollars, as a decimal string with exactly five decimal places.",
+            "example": "102000.00000",
+            "type": "string"
+          }
+        },
+        "required": [
+          "rebateDay",
+          "tier",
+          "trailingEffectiveVolume",
+          "straightRebate",
+          "parlayRebate",
+          "nextTier",
+          "computedAt"
+        ],
+        "type": "object"
+      },
+      "TakerRebateThreshold": {
+        "description": "The tier above yours, and the Trailing 30-Day Effective Volume that reaches it.",
+        "properties": {
+          "effectiveVolume": {
+            "description": "Dollars, as a decimal string with exactly five decimal places.",
+            "example": "1000000.00000",
+            "type": "string"
+          },
+          "tier": {
+            "example": 2,
+            "format": "int32",
+            "maximum": 3,
+            "minimum": 1,
+            "type": "integer"
+          }
+        },
+        "required": [
+          "tier",
+          "effectiveVolume"
+        ],
+        "type": "object"
+      },
       "TimeInForce": {
         "description": "`ttl` is required for `GTT`, optional for `PO`, forbidden otherwise.",
         "enum": [
@@ -5015,6 +5145,7 @@
           "GTT",
           "IOC",
           "FOK",
+          "GFC",
           "PO"
         ],
         "type": "string"
@@ -7358,6 +7489,123 @@
           {
             "lang": "typescript",
             "source": "import {\n  createHash, createPrivateKey, sign,\n} from \"node:crypto\";\nimport { readFileSync } from \"node:fs\";\n\nconst HOST = \"https://api.paper.novig.com\";\nconst KEY_ID = \"2c9a7e1d-5b3f-4e8a-a6d0-9f1b3c5e7a24\";\nconst PEM = \"novig-api-key-mgmt-1.pem\";\nconst SUB = \"b7c3a1e9-4d52-4a1f-9c8e-6f0a2b3d5e71\";\nconst ID = \"6f9619ff-8b86-d011-b42d-00c04fc964ff\";\n\nconst path =\n  `/v3/account/subaccounts/${SUB}/transfers/${ID}`;\nconst query = \"\";\nconst body = \"\";\n\nconst ts = Date.now().toString();\nconst hash =\n  createHash(\"sha256\").update(body).digest(\"hex\");\nconst canon = [\n  \"NOVIG-V3\", ts, \"GET\", path, query, hash,\n].join(\"\\n\");\nconst key = createPrivateKey(readFileSync(PEM));\nconst headers: Record<string, string> = {\n  \"Novig-Key-Id\": KEY_ID,\n  \"Novig-Timestamp\": ts,\n  \"Novig-Signature\": sign(null, Buffer.from(canon), key)\n    .toString(\"base64\"),\n};\nconst url = `${HOST}${path}`;\nconst r = await fetch(url, {\n  method: \"GET\",\n  headers,\n});\nconsole.log(await r.text());\n"
+          }
+        ]
+      }
+    },
+    "/v3/account/taker-rebate": {
+      "get": {
+        "description": "| | |\n| --- | --- |\n| **Key** | `any` |\n| **Throttle** | `account` |\n| **Cost** | `1 /request` |\n| **Answers** | <span class=\"st st-ok\">200</span> <span class=\"st st-warn\">401</span> <span class=\"st st-warn\">403</span> <span class=\"st st-hold\">423</span> <span class=\"st st-hold\">429</span> <span class=\"st st-warn\">451</span> |\n| **Idempotent** | `true` |\n\nWe set your tier once a day from the Effective Volume of your trades in the 30 days before\n6:00 AM ET. The tier belongs to your account, so every key on it reads the same answer.\nIt counts the trades of all your subaccounts together.",
+        "operationId": "getAccountTakerRebate",
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/TakerRebateStanding"
+                }
+              }
+            },
+            "description": "Your tier on the Rebate Day of the newest tier snapshot. It trails today's Rebate Day until the 6:00 AM ET snapshot lands."
+          },
+          "401": {
+            "content": {
+              "application/json": {
+                "example": {
+                  "code": "SIGNATURE_REJECTED",
+                  "message": "signature verification failed"
+                },
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorBody"
+                }
+              }
+            },
+            "description": "The signature is absent or invalid, or the key is unknown, revoked, or expired."
+          },
+          "403": {
+            "content": {
+              "application/json": {
+                "example": {
+                  "code": "SCOPE_INSUFFICIENT",
+                  "message": "api key scope is insufficient for this route"
+                },
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorBody"
+                }
+              }
+            },
+            "description": "The key's scope does not grant this route."
+          },
+          "423": {
+            "content": {
+              "application/json": {
+                "example": {
+                  "code": "ACCOUNT_LOCKED",
+                  "message": "The account is locked out of trading."
+                },
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorBody"
+                }
+              }
+            },
+            "description": "The account is locked out of trading."
+          },
+          "429": {
+            "content": {
+              "application/json": {
+                "example": {
+                  "code": "RATE_LIMIT_EXCEEDED",
+                  "message": "Rate limit exceeded. Please wait before retrying."
+                },
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorBody"
+                }
+              }
+            },
+            "description": "The throttle is empty. Wait the number of seconds in `Retry-After`. Then retry."
+          },
+          "451": {
+            "content": {
+              "application/json": {
+                "example": {
+                  "code": "ANONYMIZED_NETWORK",
+                  "message": "The request came over a VPN, a proxy, or a Tor exit."
+                },
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorBody"
+                }
+              }
+            },
+            "description": "Geolocation refused the request: an anonymized network, a restricted region, or, for a placement, no device geolocation in the last 3 days."
+          }
+        },
+        "security": [
+          {
+            "keyId": [],
+            "signature": [],
+            "timestamp": []
+          }
+        ],
+        "summary": "Get your taker rebate tier",
+        "tags": [
+          "Accounts"
+        ],
+        "x-codeSamples": [
+          {
+            "lang": "bash",
+            "source": "HOST=https://api.paper.novig.com\nKEY_ID=2c9a7e1d-5b3f-4e8a-a6d0-9f1b3c5e7a24\nPEM=novig-api-key-mgmt-1.pem\n\nREQ_PATH=\"/v3/account/taker-rebate\"\nQUERY=\"\"\nBODY=''\nTS=$(date +%s000)\nHASH=$(printf %s \"$BODY\" \\\n  | openssl dgst -sha256 -r | cut -d\" \" -f1)\n\n# openssl signs a file, not a pipe. base64 -A never wraps.\nprintf 'NOVIG-V3\\n%s\\nGET\\n%s\\n%s\\n%s' \\\n  \"$TS\" \"$REQ_PATH\" \"$QUERY\" \"$HASH\" > canon.bin\nSIG=$(openssl pkeyutl -sign -rawin -inkey \"$PEM\" \\\n  -in canon.bin | openssl base64 -A)\n\ncurl -s -X GET \"$HOST$REQ_PATH${QUERY:+?$QUERY}\" \\\n  -H \"Novig-Key-Id: $KEY_ID\" \\\n  -H \"Novig-Timestamp: $TS\" \\\n  -H \"Novig-Signature: $SIG\"\n"
+          },
+          {
+            "lang": "rust",
+            "source": "use base64::prelude::*;\nuse ed25519_dalek::pkcs8::DecodePrivateKey;\nuse ed25519_dalek::{Signer, SigningKey};\nuse reqwest::blocking::{Client, Request};\nuse reqwest::{Method, Url};\nuse sha2::{Digest, Sha256};\nuse std::time::{SystemTime, UNIX_EPOCH};\n\nconst HOST: &str = \"https://api.paper.novig.com\";\nconst KEY_ID: &str =\n    \"2c9a7e1d-5b3f-4e8a-a6d0-9f1b3c5e7a24\";\nconst PEM: &str = \"novig-api-key-mgmt-1.pem\";\n\nfn main() -> anyhow::Result<()> {\n    let key = Key::load(KEY_ID, PEM)?;\n    let client = Client::new();\n    let path = \"/v3/account/taker-rebate\";\n    let url = format!(\"{HOST}{path}\");\n    let req = client\n        .get(url)\n        .build()?\n        .sign(&key)?;\n    println!(\"{}\", client.execute(req)?.text()?);\n    Ok(())\n}\n\n/// An API key: the id the server looks up, and the\n/// private half that signs.\nstruct Key {\n    id: &'static str,\n    signer: SigningKey,\n}\n\nimpl Key {\n    fn load(id: &'static str, pem: &str) -> anyhow::Result<Self> {\n        let signer =\n            SigningKey::read_pkcs8_pem_file(pem)?;\n        Ok(Self { id, signer })\n    }\n}\n\n/// Signs a built request over the method, path, query and\n/// body it will send, so the two can never disagree.\ntrait Sign: Sized {\n    fn sign(self, key: &Key) -> anyhow::Result<Self>;\n}\n\nimpl Sign for Request {\n    fn sign(mut self, key: &Key) -> anyhow::Result<Self> {\n        let ts = SystemTime::now()\n            .duration_since(UNIX_EPOCH)?\n            .as_millis()\n            .to_string();\n        let body = self.body().and_then(|b| b.as_bytes());\n        let body = body.unwrap_or_default();\n        let canon = Canonical::new(\n            &ts,\n            self.method(),\n            self.url(),\n            body,\n        );\n        let sig = key.signer.sign(canon.0.as_bytes());\n        let sig = BASE64_STANDARD.encode(sig.to_bytes());\n        let headers = self.headers_mut();\n        headers.insert(\"Novig-Key-Id\", key.id.parse()?);\n        headers.insert(\"Novig-Timestamp\", ts.parse()?);\n        headers.insert(\"Novig-Signature\", sig.parse()?);\n        Ok(self)\n    }\n}\n\n/// The six NOVIG-V3 lines, joined by LF.\nstruct Canonical(String);\n\nimpl Canonical {\n    fn new(\n        ts: &str,\n        method: &Method,\n        url: &Url,\n        body: &[u8],\n    ) -> Self {\n        let query =\n            Query::from(url.query().unwrap_or(\"\"));\n        let hash = format!(\"{:x}\", Sha256::digest(body));\n        let method = method.as_str();\n        let path = url.path();\n        let lines = [\n            \"NOVIG-V3\", ts, method, path, &query.0, &hash,\n        ];\n        Self(lines.join(\"\\n\"))\n    }\n}\n\n/// Each part decoded and re-encoded, then sorted by\n/// name and value.\nstruct Query(String);\n\nimpl From<&str> for Query {\n    fn from(raw: &str) -> Self {\n        let mut pairs = raw\n            .split('&')\n            .filter(|pair| !pair.is_empty())\n            .map(|pair| {\n                pair.split_once('=').unwrap_or((pair, \"\"))\n            })\n            .map(|(k, v)| {\n                (Self::encode(k), Self::encode(v))\n            })\n            .collect::<Vec<_>>();\n        pairs.sort();\n        let pairs =\n            pairs.iter().map(|(k, v)| format!(\"{k}={v}\"));\n        Self(pairs.collect::<Vec<_>>().join(\"&\"))\n    }\n}\n\nimpl Query {\n    fn encode(part: &str) -> String {\n        Self::decode(part)\n            .iter()\n            .map(|&b| match b {\n                b'-' | b'.' | b'_' | b'~' => {\n                    (b as char).to_string()\n                }\n                _ if b.is_ascii_alphanumeric() => {\n                    (b as char).to_string()\n                }\n                _ => format!(\"%{b:02X}\"),\n            })\n            .collect()\n    }\n\n    /// Only `%XX` decodes. A bare `+` stays a `+`.\n    fn decode(part: &str) -> Vec<u8> {\n        let raw = part.as_bytes();\n        let mut out = Vec::with_capacity(raw.len());\n        let mut i = 0;\n        while i < raw.len() {\n            let escape =\n                raw.get(i + 1..i + 3).and_then(Self::hex);\n            match (raw[i], escape) {\n                (b'%', Some(byte)) => {\n                    out.push(byte);\n                    i += 3;\n                }\n                (byte, _) => {\n                    out.push(byte);\n                    i += 1;\n                }\n            }\n        }\n        out\n    }\n\n    fn hex(pair: &[u8]) -> Option<u8> {\n        let hi = (pair[0] as char).to_digit(16)?;\n        let lo = (pair[1] as char).to_digit(16)?;\n        Some((hi * 16 + lo) as u8)\n    }\n}\n"
+          },
+          {
+            "lang": "python",
+            "source": "import base64, hashlib, time, urllib.request\nfrom cryptography.hazmat.primitives.serialization import (\n    load_pem_private_key)\n\nHOST = \"https://api.paper.novig.com\"\nKEY_ID = \"2c9a7e1d-5b3f-4e8a-a6d0-9f1b3c5e7a24\"\nPEM = \"novig-api-key-mgmt-1.pem\"\n\npath = \"/v3/account/taker-rebate\"\nquery = \"\"\nbody = b\"\"\n\nts = str(int(time.time() * 1000))\ncanon = \"\\n\".join([\"NOVIG-V3\", ts, \"GET\", path, query,\n                   hashlib.sha256(body).hexdigest()])\nkey = load_pem_private_key(open(PEM, \"rb\").read(), None)\nheaders = {\n    \"Novig-Key-Id\": KEY_ID,\n    \"Novig-Timestamp\": ts,\n    \"Novig-Signature\": base64.b64encode(\n        key.sign(canon.encode())).decode(),\n}\nurl = f\"{HOST}{path}\"\nreq = urllib.request.Request(\n    url, data=body or None,\n    method=\"GET\", headers=headers)\nprint(urllib.request.urlopen(req).read().decode())\n"
+          },
+          {
+            "lang": "typescript",
+            "source": "import {\n  createHash, createPrivateKey, sign,\n} from \"node:crypto\";\nimport { readFileSync } from \"node:fs\";\n\nconst HOST = \"https://api.paper.novig.com\";\nconst KEY_ID = \"2c9a7e1d-5b3f-4e8a-a6d0-9f1b3c5e7a24\";\nconst PEM = \"novig-api-key-mgmt-1.pem\";\n\nconst path = \"/v3/account/taker-rebate\";\nconst query = \"\";\nconst body = \"\";\n\nconst ts = Date.now().toString();\nconst hash =\n  createHash(\"sha256\").update(body).digest(\"hex\");\nconst canon = [\n  \"NOVIG-V3\", ts, \"GET\", path, query, hash,\n].join(\"\\n\");\nconst key = createPrivateKey(readFileSync(PEM));\nconst headers: Record<string, string> = {\n  \"Novig-Key-Id\": KEY_ID,\n  \"Novig-Timestamp\": ts,\n  \"Novig-Signature\": sign(null, Buffer.from(canon), key)\n    .toString(\"base64\"),\n};\nconst url = `${HOST}${path}`;\nconst r = await fetch(url, {\n  method: \"GET\",\n  headers,\n});\nconsole.log(await r.text());\n"
           }
         ]
       }
