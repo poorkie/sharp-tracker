@@ -12021,5 +12021,83 @@
     "url": "https://polymarket.us/event/nba-tor-hou-2026-12-01"
    }
   }
+ },
+ {
+  "alerted_at": "2026-12-02T03:40:20.677108+00:00",
+  "cid": "0xc71393e861b75aa9f84025fcf27ad351d4c7b8adb493c76530647d21a388bf9e",
+  "delay_s": 175,
+  "elite_n": 97,
+  "elite_price": 0.28,
+  "elite_roi": 0.1174,
+  "elite_ts": "2026-12-02T03:37:25+00:00",
+  "elite_usd": 452.01,
+  "elite_wallets": [
+   "0xebe6d42fbbd15b89ef9af70e459dd05e20679278"
+  ],
+  "event_title": "Golden Knights vs. Kings",
+  "fill_price": 0.3,
+  "fill_usd_available": 3232.25,
+  "id": "0xc71393e8-1-1796182820",
+  "idx": 1,
+  "market_type": "moneyline",
+  "pick": "Kings",
+  "pnl_100": null,
+  "result": null,
+  "sport": "nhl",
+  "url": "https://polymarket.com/event/nhl-las-lak-2026-12-01",
+  "venues": {
+   "kalshi": {
+    "reason": "game not found open on Kalshi",
+    "status": "no_match"
+   },
+   "pmus": {
+    "reason": "404 Client Error: Not Found for url: https://gateway.polymarket.us/v1/events/slug/nhl-las-lak-2026-12-01",
+    "status": "not_listed"
+   }
+  }
+ },
+ {
+  "alerted_at": "2026-12-02T03:40:20.677108+00:00",
+  "cid": "0x7b8504ef0a4f69d35ccbebd127403869e2a571def4d0c43d548a16fcf6b50e89",
+  "delay_s": 67,
+  "elite_n": 97,
+  "elite_price": 0.6,
+  "elite_roi": 0.1174,
+  "elite_ts": "2026-12-02T03:39:13+00:00",
+  "elite_usd": 592.5,
+  "elite_wallets": [
+   "0xebe6d42fbbd15b89ef9af70e459dd05e20679278"
+  ],
+  "event_title": "Sabres vs. Oilers",
+  "fill_price": 0.4,
+  "fill_usd_available": 70.8,
+  "id": "0x7b8504ef-0-1796182820",
+  "idx": 0,
+  "market_type": "moneyline",
+  "pick": "Sabres",
+  "pnl_100": null,
+  "result": null,
+  "sport": "nhl",
+  "url": "https://polymarket.com/event/nhl-buf-edm-2026-12-01",
+  "venues": {
+   "kalshi": {
+    "ask": 0.4,
+    "ask_size": 100.48,
+    "fee": 0.0168,
+    "status": "ok",
+    "team": "Buffalo",
+    "ticker": "KXNHLGAME-26DEC01BUFEDM-BUF",
+    "url": "https://kalshi.com/markets/kxnhlgame"
+   },
+   "pmus": {
+    "ask": 0.34,
+    "market": "aec-nhl-buf-edm-2026-12-01",
+    "raw_ask": 0.34,
+    "raw_bid": 0.33,
+    "side": 0,
+    "status": "ok",
+    "url": "https://polymarket.us/event/nhl-buf-edm-2026-12-01"
+   }
+  }
  }
 ]
