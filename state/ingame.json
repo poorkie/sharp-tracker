@@ -11511,8 +11511,8 @@
   "idx": 1,
   "market_type": "moneyline",
   "pick": "Georgia Bulldogs",
-  "pnl_100": null,
-  "result": null,
+  "pnl_100": 88.68,
+  "result": "WIN",
   "sport": "cbb",
   "url": "https://polymarket.com/event/cbb-boscol-ga-2026-12-01",
   "venues": {
@@ -11520,6 +11520,7 @@
     "ask": 0.53,
     "ask_size": 2076.35,
     "fee": 0.0174,
+    "pnl_100": 82.68,
     "status": "ok",
     "team": "Georgia",
     "ticker": "KXNCAAMBGAME-26DEC01BCUGA-UGA",
@@ -11528,6 +11529,7 @@
    "pmus": {
     "ask": 0.53,
     "market": "aec-cbb-boscol-ga-2026-12-01",
+    "pnl_100": 88.68,
     "raw_ask": 0.48,
     "raw_bid": 0.47,
     "side": 1,
@@ -11754,6 +11756,84 @@
     "side": 1,
     "status": "ok",
     "url": "https://polymarket.us/event/cbb-woff-lasal-2026-12-01"
+   }
+  }
+ },
+ {
+  "alerted_at": "2026-12-02T02:20:20.204567+00:00",
+  "cid": "0x287e0189d2d920ec68d3c1d69164fa74ae7cfdcfaa1abdd139f5263459b0fef8",
+  "delay_s": 268,
+  "elite_n": 97,
+  "elite_price": 0.73,
+  "elite_roi": 0.1174,
+  "elite_ts": "2026-12-02T02:15:52+00:00",
+  "elite_usd": 730.0,
+  "elite_wallets": [
+   "0xebe6d42fbbd15b89ef9af70e459dd05e20679278"
+  ],
+  "event_title": "Flames vs. Red Wings",
+  "fill_price": 0.78,
+  "fill_usd_available": 5113.52,
+  "id": "0x287e0189-0-1796178020",
+  "idx": 0,
+  "market_type": "moneyline",
+  "pick": "Flames",
+  "pnl_100": null,
+  "result": null,
+  "sport": "nhl",
+  "url": "https://polymarket.com/event/nhl-cal-det-2026-12-01",
+  "venues": {
+   "kalshi": {
+    "reason": "game not found open on Kalshi",
+    "status": "no_match"
+   },
+   "pmus": {
+    "reason": "404 Client Error: Not Found for url: https://gateway.polymarket.us/v1/events/slug/nhl-cal-det-2026-12-01",
+    "status": "not_listed"
+   }
+  }
+ },
+ {
+  "alerted_at": "2026-12-02T02:20:20.204567+00:00",
+  "cid": "0xb669f4f4b98d8f25ce4b3a5cb91cc5ace465a92eaa89eaab6881b0473f949b1c",
+  "delay_s": 220,
+  "elite_n": 323,
+  "elite_price": 0.14,
+  "elite_roi": 0.1765,
+  "elite_ts": "2026-12-02T02:16:40+00:00",
+  "elite_usd": 509.27,
+  "elite_wallets": [
+   "0x72638c8d939fd0205925025b1183d8db4a360851"
+  ],
+  "event_title": "Hawks vs. Heat",
+  "fill_price": 0.23,
+  "fill_usd_available": 57.5,
+  "id": "0xb669f4f4-0-1796178020",
+  "idx": 0,
+  "market_type": "moneyline",
+  "pick": "Hawks",
+  "pnl_100": null,
+  "result": null,
+  "sport": "nba",
+  "url": "https://polymarket.com/event/nba-atl-mia-2026-12-01",
+  "venues": {
+   "kalshi": {
+    "ask": 0.24,
+    "ask_size": 47382.43,
+    "fee": 0.0128,
+    "status": "ok",
+    "team": "Atlanta",
+    "ticker": "KXNBAGAME-26DEC01ATLMIA-ATL",
+    "url": "https://kalshi.com/markets/kxnbagame"
+   },
+   "pmus": {
+    "ask": 0.24,
+    "market": "aec-nba-atl-mia-2026-12-01",
+    "raw_ask": 0.24,
+    "raw_bid": 0.23,
+    "side": 0,
+    "status": "ok",
+    "url": "https://polymarket.us/event/nba-atl-mia-2026-12-01"
    }
   }
  }
