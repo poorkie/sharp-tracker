@@ -11742,8 +11742,8 @@
   "idx": 1,
   "market_type": "moneyline",
   "pick": "La Salle Explorers",
-  "pnl_100": null,
-  "result": null,
+  "pnl_100": 17.65,
+  "result": "WIN",
   "sport": "cbb",
   "url": "https://polymarket.com/event/cbb-woff-lasal-2026-12-01",
   "venues": {
@@ -11751,6 +11751,7 @@
     "ask": 0.87,
     "ask_size": 227.19,
     "fee": 0.0079,
+    "pnl_100": 13.91,
     "status": "ok",
     "team": "La Salle",
     "ticker": "KXNCAAMBGAME-26DEC01WOFLAS-LAS",
@@ -11759,6 +11760,7 @@
    "pmus": {
     "ask": 0.88,
     "market": "aec-cbb-woff-lasal-2026-12-01",
+    "pnl_100": 13.64,
     "raw_ask": 0.14,
     "raw_bid": 0.12,
     "side": 1,
@@ -12077,8 +12079,8 @@
   "idx": 0,
   "market_type": "moneyline",
   "pick": "Sabres",
-  "pnl_100": null,
-  "result": null,
+  "pnl_100": -100.0,
+  "result": "LOSS",
   "sport": "nhl",
   "url": "https://polymarket.com/event/nhl-buf-edm-2026-12-01",
   "venues": {
@@ -12086,6 +12088,7 @@
     "ask": 0.4,
     "ask_size": 100.48,
     "fee": 0.0168,
+    "pnl_100": -100.0,
     "status": "ok",
     "team": "Buffalo",
     "ticker": "KXNHLGAME-26DEC01BUFEDM-BUF",
@@ -12094,6 +12097,7 @@
    "pmus": {
     "ask": 0.34,
     "market": "aec-nhl-buf-edm-2026-12-01",
+    "pnl_100": -100.0,
     "raw_ask": 0.34,
     "raw_bid": 0.33,
     "side": 0,
@@ -12143,6 +12147,45 @@
     "side": 0,
     "status": "ok",
     "url": "https://polymarket.us/event/cbb-tx-lou-2026-12-01"
+   }
+  }
+ },
+ {
+  "alerted_at": "2026-12-02T04:10:28.882218+00:00",
+  "cid": "0x0319021af79fa27269dc2726fdde1ea33b020e771c9f46717968a762f273678f",
+  "delay_s": 39,
+  "elite_n": 111,
+  "elite_price": 0.54,
+  "elite_roi": 0.3076,
+  "elite_ts": "2026-12-02T04:09:49+00:00",
+  "elite_usd": 533.78,
+  "elite_wallets": [
+   "0xdbdd45150249e229eb4ca8aa48a30dca21faa5de"
+  ],
+  "event_title": "Clippers vs. Suns",
+  "fill_price": 0.54,
+  "fill_usd_available": 577.96,
+  "id": "0x0319021a-0-1796184628",
+  "idx": 0,
+  "market_type": "moneyline",
+  "pick": "Clippers",
+  "pnl_100": null,
+  "result": null,
+  "sport": "nba",
+  "url": "https://polymarket.com/event/nba-lac-phx-2026-12-01",
+  "venues": {
+   "kalshi": {
+    "ask": 0.53,
+    "ask_size": 168.38,
+    "fee": 0.0174,
+    "status": "ok",
+    "team": "Los Angeles C",
+    "ticker": "KXNBAGAME-26DEC01LACPHX-LAC",
+    "url": "https://kalshi.com/markets/kxnbagame"
+   },
+   "pmus": {
+    "reason": "404 Client Error: Not Found for url: https://gateway.polymarket.us/v1/events/slug/nba-lac-phx-2026-12-01",
+    "status": "not_listed"
    }
   }
  }
