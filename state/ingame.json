@@ -12478,8 +12478,8 @@
   "idx": 0,
   "market_type": "child_moneyline",
   "pick": "Team Yandex (Map 1)",
-  "pnl_100": null,
-  "result": null,
+  "pnl_100": 20.48,
+  "result": "WIN",
   "sport": "dota2",
   "url": "https://polymarket.com/event/dota2-ty-huliga-2026-12-02",
   "venues": {
@@ -12487,6 +12487,7 @@
     "ask": 0.84,
     "ask_size": 375.33,
     "fee": 0.0094,
+    "pnl_100": 17.73,
     "status": "ok",
     "team": "Team Yandex",
     "ticker": "KXDOTA2MAP-26DEC020600HULTY-1-TY",
@@ -12604,8 +12605,8 @@
   "idx": 1,
   "market_type": "child_moneyline",
   "pick": "LEGION (Map 2)",
-  "pnl_100": null,
-  "result": null,
+  "pnl_100": -100.0,
+  "result": "LOSS",
   "sport": "dota2",
   "url": "https://polymarket.com/event/dota2-konca-legion1-2026-12-02",
   "venues": {
@@ -12613,6 +12614,7 @@
     "ask": 0.3,
     "ask_size": 2004.73,
     "fee": 0.0147,
+    "pnl_100": -100.0,
     "status": "ok",
     "team": "LEGION",
     "ticker": "KXDOTA2MAP-26DEC020600LEGKONCA-2-LEG",
@@ -12927,6 +12929,119 @@
    },
    "pmus": {
     "reason": "404 Client Error: Not Found for url: https://gateway.polymarket.us/v1/events/slug/dota2-1win-frogli-2026-12-02",
+    "status": "not_listed"
+   }
+  }
+ },
+ {
+  "alerted_at": "2026-12-02T15:20:31.485494+00:00",
+  "cid": "0xec93b9bf76e72a40a45149b44dc091eb25f0fb6747c413478facaa5c878af25a",
+  "delay_s": 45,
+  "elite_n": 316,
+  "elite_price": 0.41,
+  "elite_roi": 0.129,
+  "elite_ts": "2026-12-02T15:19:46+00:00",
+  "elite_usd": 2993.0,
+  "elite_wallets": [
+   "0xe7870d0e1bfc65a23e3d66caf00ca1b9129e5034"
+  ],
+  "event_title": "Angers: Jessika Ponchet vs Teodora Kostovic",
+  "fill_price": 0.6,
+  "fill_usd_available": 693.0,
+  "id": "0xec93b9bf-1-1796224831",
+  "idx": 1,
+  "market_type": "moneyline",
+  "pick": "Teodora Kostovic",
+  "pnl_100": null,
+  "result": null,
+  "sport": "wta",
+  "url": "https://polymarket.com/event/wta-ponchet-kostovi-2026-12-02",
+  "venues": {
+   "kalshi": {
+    "reason": "game not found open on Kalshi",
+    "status": "no_match"
+   },
+   "pmus": {
+    "reason": "404 Client Error: Not Found for url: https://gateway.polymarket.us/v1/events/slug/wta-ponchet-kostovi-2026-12-02",
+    "status": "not_listed"
+   }
+  }
+ },
+ {
+  "alerted_at": "2026-12-02T15:20:31.485494+00:00",
+  "cid": "0xb6ead2b6e2cbff78dde976d352b734fbb637478848ef66b75c248fbd52748147",
+  "delay_s": -12,
+  "elite_n": 532,
+  "elite_price": 0.7,
+  "elite_roi": 0.124,
+  "elite_ts": "2026-12-02T15:20:43+00:00",
+  "elite_usd": 9370.37,
+  "elite_wallets": [
+   "0x5b100dbef7ec223acf02717598789ef90b679659",
+   "0x87da2f16cf98af9b3e2f6ba6d9c4c470815b53d1"
+  ],
+  "event_title": "Dota 2: OG vs Team Tidebound (BO3) - DreamLeague Group Stage",
+  "fill_price": 0.71,
+  "fill_usd_available": 5399.51,
+  "id": "0xb6ead2b6-0-1796224831",
+  "idx": 0,
+  "market_type": "child_moneyline",
+  "pick": "OG (Map 1)",
+  "pnl_100": null,
+  "result": null,
+  "sport": "dota2",
+  "url": "https://polymarket.com/event/dota2-og-tt2-2026-12-02",
+  "venues": {
+   "kalshi": {
+    "ask": 0.7,
+    "ask_size": 97.0,
+    "fee": 0.0147,
+    "status": "ok",
+    "team": "OG",
+    "ticker": "KXDOTA2MAP-26DEC020930TTOG-1-OG",
+    "url": "https://kalshi.com/markets/kxdota2map"
+   },
+   "pmus": {
+    "reason": "404 Client Error: Not Found for url: https://gateway.polymarket.us/v1/events/slug/dota2-og-tt2-2026-12-02",
+    "status": "not_listed"
+   }
+  }
+ },
+ {
+  "alerted_at": "2026-12-02T15:20:31.485494+00:00",
+  "cid": "0x2ecddd62213c858842be1a6de5083fb5fceb188d67119c10e17e2cddf2804e1b",
+  "delay_s": -93,
+  "elite_n": 1491,
+  "elite_price": 0.465,
+  "elite_roi": 0.0886,
+  "elite_ts": "2026-12-02T15:22:04+00:00",
+  "elite_usd": 7512.53,
+  "elite_wallets": [
+   "0x87da2f16cf98af9b3e2f6ba6d9c4c470815b53d1"
+  ],
+  "event_title": "Dota 2: GamerLegion vs RISE (BO3) - DreamLeague Group Stage",
+  "fill_price": 0.41,
+  "fill_usd_available": 72.32,
+  "id": "0x2ecddd62-0-1796224831",
+  "idx": 0,
+  "market_type": "child_moneyline",
+  "pick": "GamerLegion (Map 1)",
+  "pnl_100": null,
+  "result": null,
+  "sport": "dota2",
+  "url": "https://polymarket.com/event/dota2-gl-rise1-2026-12-02",
+  "venues": {
+   "kalshi": {
+    "ask": 0.39,
+    "ask_size": 0.01,
+    "fee": 0.0167,
+    "status": "ok",
+    "team": "GamerLegion",
+    "ticker": "KXDOTA2MAP-26DEC020930RISEGL-1-GL",
+    "url": "https://kalshi.com/markets/kxdota2map"
+   },
+   "pmus": {
+    "reason": "404 Client Error: Not Found for url: https://gateway.polymarket.us/v1/events/slug/dota2-gl-rise1-2026-12-02",
     "status": "not_listed"
    }
   }
