@@ -1,5 +1,5 @@
 {
- "credits_remaining": 18299,
+ "credits_remaining": 18023,
  "dispersion": {
   "player_assists": 1.07,
   "player_pass_yds": 18.0,
@@ -13,26 +13,42 @@
  },
  "ladders": [
   {
-   "best_ev": 0.0701,
-   "game": "Memphis Grizzlies @ Detroit Pistons",
-   "main_line": 25.5,
-   "main_p": 0.4821,
-   "market": "player_points_rebounds_assists",
-   "mean": 25.86,
-   "player": "Ausar Thompson",
+   "best_ev": 0.1182,
+   "game": "Orlando Magic @ Dallas Mavericks",
+   "main_line": 24.5,
+   "main_p": 0.5146,
+   "market": "player_points",
+   "mean": 25.55,
+   "player": "Cooper Flagg",
    "rungs": [
     {
      "book": {
       "book": "draftkings",
-      "p": 0.7868,
-      "price": -369
+      "p": 0.9306,
+      "price": -1340
      },
-     "fair": 0.7665,
+     "fair": 0.9233,
      "kalshi": {
       "buy": false,
-      "cost": 0.8208,
-      "ev": -0.0661,
-      "size": 20.25
+      "cost": 0.9252,
+      "ev": -0.002,
+      "size": 0.92
+     },
+     "line": 14.5,
+     "x": 15
+    },
+    {
+     "book": {
+      "book": "betrivers",
+      "p": 0.7468,
+      "price": -295
+     },
+     "fair": 0.7532,
+     "kalshi": {
+      "buy": false,
+      "cost": 0.792,
+      "ev": -0.049,
+      "size": 39.78
      },
      "line": 19.5,
      "x": 20
@@ -40,61 +56,71 @@
     {
      "book": {
       "book": "draftkings",
-      "p": 0.5495,
-      "price": -122
+      "p": 0.5349,
+      "price": -115
      },
-     "fair": 0.5304,
+     "fair": 0.5148,
      "kalshi": {
       "buy": false,
-      "cost": 0.5772,
-      "ev": -0.0811,
-      "size": 14.0
+      "cost": 0.5474,
+      "ev": -0.0596,
+      "size": 189.74
      },
      "line": 24.5,
-     "novig": {
-      "buy": false,
-      "cost": 0.55,
-      "ev": -0.0357,
-      "size": 81.95
-     },
      "x": 25
     },
     {
      "book": {
-      "book": "fanduel",
-      "p": 0.303,
-      "price": 230
+      "book": "betrivers",
+      "p": 0.4717,
+      "price": 112
      },
-     "fair": 0.3062,
+     "fair": 0.4667,
+     "line": 25.5,
+     "novig": {
+      "buy": false,
+      "cost": 0.465,
+      "ev": 0.0037,
+      "size": 2.08
+     },
+     "x": 26
+    },
+    {
+     "book": {
+      "book": "draftkings",
+      "p": 0.3096,
+      "price": 223
+     },
+     "fair": 0.2939,
      "kalshi": {
       "buy": false,
       "cost": 0.3044,
-      "ev": 0.006,
-      "size": 4.06
+      "ev": -0.0345,
+      "size": 17.98
      },
      "line": 29.5,
      "x": 30
     },
     {
      "book": {
-      "book": "fanduel",
-      "p": 0.1429,
-      "price": 600
+      "book": "draftkings",
+      "p": 0.1488,
+      "price": 572
      },
-     "fair": 0.1498,
-     "line": 34.5,
-     "novig": {
+     "fair": 0.1425,
+     "kalshi": {
       "buy": true,
-      "cost": 0.14,
-      "ev": 0.0701,
-      "size": 31.5
+      "cost": 0.1274,
+      "ev": 0.1182,
+      "size": 32.64
      },
+     "line": 34.5,
      "x": 35
     }
    ],
    "sport": "nba",
-   "start": "2026-12-03T00:10:00Z",
-   "stat": "Pts+Reb+Ast"
+   "start": "2026-12-03T01:10:00Z",
+   "stat": "Points"
   }
  ],
  "scans": [
@@ -241,9 +267,22 @@
    "events": 0,
    "remaining": 18299,
    "sport": "nfl"
+  },
+  {
+   "at": "2026-12-02T16:31:43.385691+00:00",
+   "events": 11,
+   "remaining": 18023,
+   "sport": "nba"
+  },
+  {
+   "at": "2026-12-02T16:31:43.385691+00:00",
+   "events": 0,
+   "remaining": 18023,
+   "sport": "nfl"
   }
  ],
  "slots_done": {
-  "grade": "2026-12-02"
+  "grade": "2026-12-02",
+  "morning": "2026-12-02"
  }
 }

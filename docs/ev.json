@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-02T12:54:43.526966+00:00",
+ "updated": "2026-12-02T16:31:43.385691+00:00",
  "meta": {
-  "credits_remaining": 18299,
+  "credits_remaining": 18023,
   "dispersion": {
    "player_points": 2.74,
    "player_rebounds": 1.19,
@@ -16,87 +16,113 @@
   "ladders": [
    {
     "sport": "nba",
-    "game": "Memphis Grizzlies @ Detroit Pistons",
-    "start": "2026-12-03T00:10:00Z",
-    "player": "Ausar Thompson",
-    "market": "player_points_rebounds_assists",
-    "stat": "Pts+Reb+Ast",
-    "mean": 25.86,
-    "main_line": 25.5,
-    "main_p": 0.4821,
+    "game": "Orlando Magic @ Dallas Mavericks",
+    "start": "2026-12-03T01:10:00Z",
+    "player": "Cooper Flagg",
+    "market": "player_points",
+    "stat": "Points",
+    "mean": 25.55,
+    "main_line": 24.5,
+    "main_p": 0.5146,
     "rungs": [
+     {
+      "x": 15,
+      "line": 14.5,
+      "fair": 0.9233,
+      "book": {
+       "book": "draftkings",
+       "price": -1340,
+       "p": 0.9306
+      },
+      "kalshi": {
+       "cost": 0.9252,
+       "size": 0.92,
+       "ev": -0.002,
+       "buy": false
+      }
+     },
      {
       "x": 20,
       "line": 19.5,
-      "fair": 0.7665,
+      "fair": 0.7532,
       "book": {
-       "book": "draftkings",
-       "price": -369,
-       "p": 0.7868
+       "book": "betrivers",
+       "price": -295,
+       "p": 0.7468
       },
       "kalshi": {
-       "cost": 0.8208,
-       "size": 20.25,
-       "ev": -0.0661,
+       "cost": 0.792,
+       "size": 39.78,
+       "ev": -0.049,
        "buy": false
       }
      },
      {
       "x": 25,
       "line": 24.5,
-      "fair": 0.5304,
+      "fair": 0.5148,
       "book": {
        "book": "draftkings",
-       "price": -122,
-       "p": 0.5495
+       "price": -115,
+       "p": 0.5349
       },
       "kalshi": {
-       "cost": 0.5772,
-       "size": 14.0,
-       "ev": -0.0811,
+       "cost": 0.5474,
+       "size": 189.74,
+       "ev": -0.0596,
        "buy": false
+      }
+     },
+     {
+      "x": 26,
+      "line": 25.5,
+      "fair": 0.4667,
+      "book": {
+       "book": "betrivers",
+       "price": 112,
+       "p": 0.4717
       },
       "novig": {
-       "cost": 0.55,
-       "size": 81.95,
-       "ev": -0.0357,
+       "cost": 0.465,
+       "size": 2.08,
+       "ev": 0.0037,
        "buy": false
       }
      },
      {
       "x": 30,
       "line": 29.5,
-      "fair": 0.3062,
+      "fair": 0.2939,
       "book": {
-       "book": "fanduel",
-       "price": 230,
-       "p": 0.303
+       "book": "draftkings",
+       "price": 223,
+       "p": 0.3096
       },
       "kalshi": {
        "cost": 0.3044,
-       "size": 4.06,
-       "ev": 0.006,
+       "size": 17.98,
+       "ev": -0.0345,
        "buy": false
       }
      },
      {
       "x": 35,
       "line": 34.5,
-      "fair": 0.1498,
+      "fair": 0.1425,
       "book": {
-       "book": "fanduel",
-       "price": 600,
-       "p": 0.1429
+       "book": "draftkings",
+       "price": 572,
+       "p": 0.1488
       },
-      "novig": {
-       "cost": 0.14,
-       "size": 31.5,
-       "ev": 0.0701,
+      "kalshi": {
+       "cost": 0.1274,
+       "size": 32.64,
+       "ev": 0.1182,
        "buy": true
       }
      }
     ],
-    "best_ev": 0.0701
+    "best_ev": 0.1182
    }
   ],
   "scans": [
@@ -234,19 +260,32 @@
    },
    {
     "at": "2026-12-02T12:54:43.526966+00:00",
-    "sport": "nba",
+    "events": 10,
     "remaining": 18299,
-    "events": 10
+    "sport": "nba"
    },
    {
     "at": "2026-12-02T12:54:43.526966+00:00",
-    "sport": "nfl",
+    "events": 0,
     "remaining": 18299,
+    "sport": "nfl"
+   },
+   {
+    "at": "2026-12-02T16:31:43.385691+00:00",
+    "sport": "nba",
+    "remaining": 18023,
+    "events": 11
+   },
+   {
+    "at": "2026-12-02T16:31:43.385691+00:00",
+    "sport": "nfl",
+    "remaining": 18023,
     "events": 0
    }
   ],
   "slots_done": {
-   "grade": "2026-12-02"
+   "grade": "2026-12-02",
+   "morning": "2026-12-02"
   }
  },
  "record": {
@@ -257,94 +296,120 @@
   "expected_hit": 0.5229,
   "units": 0.22,
   "roi": 0.0269,
-  "pending": 3,
-  "moved_our_way_pp": -0.36,
+  "pending": 7,
+  "moved_our_way_pp": -0.39,
   "moved_n": 9
  },
  "ladders": [
   {
    "sport": "nba",
-   "game": "Memphis Grizzlies @ Detroit Pistons",
-   "start": "2026-12-03T00:10:00Z",
-   "player": "Ausar Thompson",
-   "market": "player_points_rebounds_assists",
-   "stat": "Pts+Reb+Ast",
-   "mean": 25.86,
-   "main_line": 25.5,
-   "main_p": 0.4821,
+   "game": "Orlando Magic @ Dallas Mavericks",
+   "start": "2026-12-03T01:10:00Z",
+   "player": "Cooper Flagg",
+   "market": "player_points",
+   "stat": "Points",
+   "mean": 25.55,
+   "main_line": 24.5,
+   "main_p": 0.5146,
    "rungs": [
+    {
+     "x": 15,
+     "line": 14.5,
+     "fair": 0.9233,
+     "book": {
+      "book": "draftkings",
+      "price": -1340,
+      "p": 0.9306
+     },
+     "kalshi": {
+      "cost": 0.9252,
+      "size": 0.92,
+      "ev": -0.002,
+      "buy": false
+     }
+    },
     {
      "x": 20,
      "line": 19.5,
-     "fair": 0.7665,
+     "fair": 0.7532,
      "book": {
-      "book": "draftkings",
-      "price": -369,
-      "p": 0.7868
+      "book": "betrivers",
+      "price": -295,
+      "p": 0.7468
      },
      "kalshi": {
-      "cost": 0.8208,
-      "size": 20.25,
-      "ev": -0.0661,
+      "cost": 0.792,
+      "size": 39.78,
+      "ev": -0.049,
       "buy": false
      }
     },
     {
      "x": 25,
      "line": 24.5,
-     "fair": 0.5304,
+     "fair": 0.5148,
      "book": {
       "book": "draftkings",
-      "price": -122,
-      "p": 0.5495
+      "price": -115,
+      "p": 0.5349
      },
      "kalshi": {
-      "cost": 0.5772,
-      "size": 14.0,
-      "ev": -0.0811,
+      "cost": 0.5474,
+      "size": 189.74,
+      "ev": -0.0596,
       "buy": false
+     }
+    },
+    {
+     "x": 26,
+     "line": 25.5,
+     "fair": 0.4667,
+     "book": {
+      "book": "betrivers",
+      "price": 112,
+      "p": 0.4717
      },
      "novig": {
-      "cost": 0.55,
-      "size": 81.95,
-      "ev": -0.0357,
+      "cost": 0.465,
+      "size": 2.08,
+      "ev": 0.0037,
       "buy": false
      }
     },
     {
      "x": 30,
      "line": 29.5,
-     "fair": 0.3062,
+     "fair": 0.2939,
      "book": {
-      "book": "fanduel",
-      "price": 230,
-      "p": 0.303
+      "book": "draftkings",
+      "price": 223,
+      "p": 0.3096
      },
      "kalshi": {
       "cost": 0.3044,
-      "size": 4.06,
-      "ev": 0.006,
+      "size": 17.98,
+      "ev": -0.0345,
       "buy": false
      }
     },
     {
      "x": 35,
      "line": 34.5,
-     "fair": 0.1498,
+     "fair": 0.1425,
      "book": {
-      "book": "fanduel",
-      "price": 600,
-      "p": 0.1429
+      "book": "draftkings",
+      "price": 572,
+      "p": 0.1488
      },
-     "novig": {
-      "cost": 0.14,
-      "size": 31.5,
-      "ev": 0.0701,
+     "kalshi": {
+      "cost": 0.1274,
+      "size": 32.64,
+      "ev": 0.1182,
       "buy": true
      }
     }
    ],
-   "best_ev": 0.0701
+   "best_ev": 0.1182
   }
  ],
  "by_grade": {
@@ -356,8 +421,8 @@
    "expected_hit": 0.5258,
    "units": 1.04,
    "roi": 1.04,
-   "pending": 1,
-   "moved_our_way_pp": -0.62,
+   "pending": 2,
+   "moved_our_way_pp": -0.77,
    "moved_n": 2
   },
   "B": {
@@ -368,7 +433,7 @@
    "expected_hit": 0.5225,
    "units": -0.82,
    "roi": -0.1179,
-   "pending": 2,
+   "pending": 5,
    "moved_our_way_pp": -0.28,
    "moved_n": 7
   }
@@ -394,8 +459,8 @@
    "expected_hit": 0.5131,
    "units": 0.37,
    "roi": 0.0617,
-   "pending": 1,
-   "moved_our_way_pp": -0.25,
+   "pending": 4,
+   "moved_our_way_pp": -0.29,
    "moved_n": 7
   },
   "rung": {
@@ -406,12 +471,24 @@
    "expected_hit": null,
    "units": 0,
    "roi": 0.0,
-   "pending": 2,
+   "pending": 3,
    "moved_our_way_pp": null,
    "moved_n": 0
   }
  },
  "by_app": {
+  "Kalshi": {
+   "n": 0,
+   "w": 0,
+   "l": 0,
+   "hit": null,
+   "expected_hit": null,
+   "units": 0,
+   "roi": 0.0,
+   "pending": 1,
+   "moved_our_way_pp": null,
+   "moved_n": 0
+  },
   "Novig": {
    "n": 2,
    "w": 1,
@@ -432,8 +509,8 @@
    "expected_hit": 0.4902,
    "units": 0.33,
    "roi": 0.0825,
-   "pending": 1,
-   "moved_our_way_pp": -0.17,
+   "pending": 4,
+   "moved_our_way_pp": -0.23,
    "moved_n": 5
   },
   "PrizePicks": {
@@ -470,8 +547,8 @@
    "expected_hit": 0.5229,
    "units": 0.22,
    "roi": 0.0269,
-   "pending": 3,
-   "moved_our_way_pp": -0.36,
+   "pending": 7,
+   "moved_our_way_pp": -0.39,
    "moved_n": 9
   }
  },
@@ -497,7 +574,7 @@
    "units": 1.37,
    "roi": 0.4567,
    "pending": 1,
-   "moved_our_way_pp": -0.39,
+   "moved_our_way_pp": -0.47,
    "moved_n": 4
   },
   "Points": {
@@ -508,7 +585,7 @@
    "expected_hit": 0.5173,
    "units": -2.0,
    "roi": -0.5,
-   "pending": 1,
+   "pending": 5,
    "moved_our_way_pp": -0.17,
    "moved_n": 4
   },
@@ -534,8 +611,8 @@
    "expected_hit": 0.5152,
    "units": 0.37,
    "roi": 0.0925,
-   "pending": 3,
-   "moved_our_way_pp": -0.31,
+   "pending": 4,
+   "moved_our_way_pp": -0.37,
    "moved_n": 5
   },
   "Under": {
@@ -546,7 +623,7 @@
    "expected_hit": 0.5306,
    "units": -0.15,
    "roi": -0.0387,
-   "pending": 0,
+   "pending": 3,
    "moved_our_way_pp": -0.42,
    "moved_n": 4
   }
@@ -646,6 +723,146 @@
    "why": "Sharp books put Kris Murray Over 7.5 Points at 47%, which works out to an average of about 7.89 tonight. That makes 7+ about a 56% chance. Novig sells 7+ at -100 (2.00x), worth about +12% per bet. Cheaper than the sportsbooks too (Williamhill_Us -150)."
   },
   {
+   "sport": "nba",
+   "event_id": "f329f72e7960849140f1eff6f520faec",
+   "game": "Orlando Magic @ Dallas Mavericks",
+   "start": "2026-12-03T01:10:00Z",
+   "player": "Cooper Flagg",
+   "market": "player_points",
+   "stat": "Points",
+   "line": 34.5,
+   "side": "Over",
+   "app": "kalshi",
+   "app_name": "Kalshi",
+   "price": 685,
+   "size_usd": 32.64,
+   "fair_p": 0.1425,
+   "fair_odds": "+602",
+   "kind": "rung",
+   "edge": 0.1182,
+   "grade": "B",
+   "rung": {
+    "need": 35,
+    "mean": 25.55,
+    "main_line": 24.5,
+    "main_p": 0.5146,
+    "book": {
+     "book": "draftkings",
+     "price": 572,
+     "p": 0.1488
+    }
+   },
+   "books": [
+    {
+     "book": "pinnacle",
+     "over": -129,
+     "under": -103,
+     "p": 0.5261
+    },
+    {
+     "book": "draftkings",
+     "over": -114,
+     "under": -112,
+     "p": 0.5021
+    },
+    {
+     "book": "bovada",
+     "over": -115,
+     "under": -115,
+     "p": 0.5
+    },
+    {
+     "book": "betonlineag",
+     "over": -115,
+     "under": -112,
+     "p": 0.5031
+    },
+    {
+     "book": "williamhill_us",
+     "over": -127,
+     "under": -107,
+     "p": 0.5198
+    }
+   ],
+   "id": "f329f72e79-Cooper Flagg-player_points-34.5-Over-kalshi-rung",
+   "found_at": "2026-12-02T16:31:43.385691+00:00",
+   "result": null,
+   "actual": null,
+   "form": {
+    "n": 9,
+    "avg": 22.8,
+    "avg5": 25.0,
+    "hits": 0,
+    "last": [
+     22.0,
+     28.0,
+     24.0,
+     34.0,
+     17.0
+    ]
+   },
+   "why": "Sharp books put Cooper Flagg Over 24.5 Points at 51%, which works out to an average of about 25.55 tonight. That makes 35+ about a 14% chance. Kalshi sells 35+ at +685 (7.85x, after Kalshi's fee), worth about +12% per bet. Cheaper than the sportsbooks too (Draftkings +572)."
+  },
+  {
+   "sport": "nba",
+   "event_id": "be2d10da3652e53c2cbb8a42c29a9e3e",
+   "game": "Sacramento Kings @ Phoenix Suns",
+   "start": "2026-12-03T02:10:00Z",
+   "player": "Maxime Raynaud",
+   "market": "player_points",
+   "stat": "Points",
+   "line": 7.5,
+   "side": "Under",
+   "app": "polymarket",
+   "app_name": "Polymarket",
+   "price": 108,
+   "fair_p": 0.5364,
+   "fair_odds": "-116",
+   "books": [
+    {
+     "book": "fanduel",
+     "over": 100,
+     "under": -132,
+     "p": 0.5323
+    },
+    {
+     "book": "betrivers",
+     "over": -110,
+     "under": -122,
+     "p": 0.512
+    },
+    {
+     "book": "bovada",
+     "over": 110,
+     "under": -145,
+     "p": 0.5541
+    },
+    {
+     "book": "betonlineag",
+     "over": 110,
+     "under": -143,
+     "p": 0.5527
+    },
+    {
+     "book": "williamhill_us",
+     "over": 102,
+     "under": -136,
+     "p": 0.5379
+    }
+   ],
+   "kind": "exchange",
+   "edge": 0.1158,
+   "grade": "A",
+   "id": "be2d10da36-Maxime Raynaud-player_points-7.5-Under-polymarket",
+   "found_at": "2026-12-02T16:31:43.385691+00:00",
+   "result": null,
+   "actual": null,
+   "form": {
+    "n": 0
+   },
+   "why": "Sharp books make Under 7.5 about 54% (Fanduel -132, Betrivers -122, Bovada -145). Polymarket pays +108 (2.08x), worth about +12% per bet at that chance."
+  },
+  {
    "actual": null,
    "app": "polymarket",
    "app_name": "Polymarket",
@@ -689,6 +906,8 @@
    ],
    "edge": 0.0853,
    "event_id": "4e780cd917acc3de4a557ee4e415de25",
+   "fair_now": 0.5728,
+   "fair_now_at": "2026-12-02T16:31:43.385691+00:00",
    "fair_odds": "-136",
    "fair_p": 0.5758,
    "form": {
@@ -718,84 +937,55 @@
    "sport": "nba",
    "start": "2026-12-03T01:10:00Z",
    "stat": "Assists",
-   "why": "Sharp books make Over 1.5 about 58% (Fanduel -148, Draftkings -166, Betmgm -185). Polymarket pays -113 (1.88x), worth about +9% per bet at that chance. Form: averaging 1 over his last 5 and 1.2 over 8; over 1.5 in 3 of 8.",
-   "fair_now": 0.5758,
-   "fair_now_at": "2026-12-02T12:54:43.526966+00:00"
+   "why": "Sharp books make Over 1.5 about 58% (Fanduel -148, Draftkings -166, Betmgm -185). Polymarket pays -113 (1.88x), worth about +9% per bet at that chance. Form: averaging 1 over his last 5 and 1.2 over 8; over 1.5 in 3 of 8."
   },
   {
-   "sport": "nba",
-   "event_id": "3b94066b7b4f0aebb4edf86db90eedfe",
-   "game": "Memphis Grizzlies @ Detroit Pistons",
-   "start": "2026-12-03T00:10:00Z",
-   "player": "Ausar Thompson",
-   "market": "player_points_rebounds_assists",
-   "stat": "Pts+Reb+Ast",
-   "line": 34.5,
-   "side": "Over",
+   "actual": null,
    "app": "novig",
    "app_name": "Novig",
-   "price": 614,
-   "size_usd": 31.5,
-   "fair_p": 0.1498,
-   "fair_odds": "+568",
-   "kind": "rung",
-   "edge": 0.0701,
-   "grade": "B",
-   "rung": {
-    "need": 35,
-    "mean": 25.86,
-    "main_line": 25.5,
-    "main_p": 0.4821,
-    "book": {
-     "book": "fanduel",
-     "price": 600,
-     "p": 0.1429
-    }
-   },
    "books": [
     {
      "book": "fanduel",
      "over": -102,
-     "under": -130,
-     "p": 0.4718
+     "p": 0.4718,
+     "under": -130
     },
     {
      "book": "betmgm",
      "over": -115,
-     "under": -115,
-     "p": 0.5
+     "p": 0.5,
+     "under": -115
     },
     {
      "book": "betrivers",
      "over": -108,
-     "under": -125,
-     "p": 0.4831
+     "p": 0.4831,
+     "under": -125
     },
     {
      "book": "bovada",
      "over": 100,
-     "under": -130,
-     "p": 0.4694
+     "p": 0.4694,
+     "under": -130
     },
     {
      "book": "betonlineag",
      "over": -109,
-     "under": -119,
-     "p": 0.4897
+     "p": 0.4897,
+     "under": -119
     },
     {
      "book": "fanatics",
      "over": -110,
-     "under": -120,
-     "p": 0.4899
+     "p": 0.4899,
+     "under": -120
     }
    ],
-   "id": "3b94066b7b-Ausar Thompson-player_points_rebounds_assists-34.5-Over-novig-rung",
-   "found_at": "2026-12-02T12:54:43.526966+00:00",
-   "result": null,
-   "actual": null,
+   "edge": 0.0701,
+   "event_id": "3b94066b7b4f0aebb4edf86db90eedfe",
+   "fair_odds": "+568",
+   "fair_p": 0.1498,
    "form": {
-    "n": 10,
     "avg": 26.4,
     "avg5": 24.8,
     "hits": 3,
@@ -805,9 +995,168 @@
      22.0,
      25.0,
      19.0
+    ],
+    "n": 10
+   },
+   "found_at": "2026-12-02T12:54:43.526966+00:00",
+   "game": "Memphis Grizzlies @ Detroit Pistons",
+   "grade": "B",
+   "id": "3b94066b7b-Ausar Thompson-player_points_rebounds_assists-34.5-Over-novig-rung",
+   "kind": "rung",
+   "line": 34.5,
+   "market": "player_points_rebounds_assists",
+   "player": "Ausar Thompson",
+   "price": 614,
+   "result": null,
+   "rung": {
+    "book": {
+     "book": "fanduel",
+     "p": 0.1429,
+     "price": 600
+    },
+    "main_line": 25.5,
+    "main_p": 0.4821,
+    "mean": 25.86,
+    "need": 35
+   },
+   "side": "Over",
+   "size_usd": 31.5,
+   "sport": "nba",
+   "start": "2026-12-03T00:10:00Z",
+   "stat": "Pts+Reb+Ast",
+   "why": "Sharp books put Ausar Thompson Over 25.5 Pts+Reb+Ast at 48%, which works out to an average of about 25.86 tonight. That makes 35+ about a 15% chance. Novig sells 35+ at +614 (7.14x), worth about +7% per bet. Cheaper than the sportsbooks too (Fanduel +600)."
+  },
+  {
+   "sport": "nba",
+   "event_id": "f2b7cc0c36071ee24feaa580d5eb84d5",
+   "game": "Los Angeles Lakers @ New Orleans Pelicans",
+   "start": "2026-12-03T01:10:00Z",
+   "player": "Zion Williamson",
+   "market": "player_points",
+   "stat": "Points",
+   "line": 21.5,
+   "side": "Under",
+   "app": "polymarket",
+   "app_name": "Polymarket",
+   "price": 122,
+   "fair_p": 0.4756,
+   "fair_odds": "+110",
+   "books": [
+    {
+     "book": "betrivers",
+     "over": -122,
+     "under": -110,
+     "p": 0.488
+    },
+    {
+     "book": "bovada",
+     "over": -135,
+     "under": 105,
+     "p": 0.4592
+    },
+    {
+     "book": "fanatics",
+     "over": -125,
+     "under": -105,
+     "p": 0.4797
+    }
+   ],
+   "kind": "exchange",
+   "edge": 0.0559,
+   "grade": "B",
+   "id": "f2b7cc0c36-Zion Williamson-player_points-21.5-Under-polymarket",
+   "found_at": "2026-12-02T16:31:43.385691+00:00",
+   "result": null,
+   "actual": null,
+   "form": {
+    "n": 9,
+    "avg": 24.6,
+    "avg5": 26.0,
+    "hits": 1,
+    "last": [
+     24.0,
+     22.0,
+     25.0,
+     25.0,
+     34.0
     ]
    },
-   "why": "Sharp books put Ausar Thompson Over 25.5 Pts+Reb+Ast at 48%, which works out to an average of about 25.86 tonight. That makes 35+ about a 15% chance. Novig sells 35+ at +614 (7.14x), worth about +7% per bet. Cheaper than the sportsbooks too (Fanduel +600)."
+   "why": "Sharp books make Under 21.5 about 48% (Betrivers -110, Bovada +105, Fanatics -105). Polymarket pays +122 (2.22x), worth about +6% per bet at that chance. Form: averaging 26 over his last 5 and 24.6 over 9; under 21.5 in 1 of 9."
+  },
+  {
+   "sport": "nba",
+   "event_id": "3b94066b7b4f0aebb4edf86db90eedfe",
+   "game": "Memphis Grizzlies @ Detroit Pistons",
+   "start": "2026-12-03T00:10:00Z",
+   "player": "Cedric Coward",
+   "market": "player_points",
+   "stat": "Points",
+   "line": 15.5,
+   "side": "Under",
+   "app": "polymarket",
+   "app_name": "Polymarket",
+   "price": 117,
+   "fair_p": 0.4827,
+   "fair_odds": "+107",
+   "books": [
+    {
+     "book": "pinnacle",
+     "over": -133,
+     "under": 101,
+     "p": 0.4657
+    },
+    {
+     "book": "fanduel",
+     "over": -128,
+     "under": -104,
+     "p": 0.4759
+    },
+    {
+     "book": "draftkings",
+     "over": -107,
+     "under": -120,
+     "p": 0.5134
+    },
+    {
+     "book": "bovada",
+     "over": -110,
+     "under": -120,
+     "p": 0.5101
+    },
+    {
+     "book": "betonlineag",
+     "over": -120,
+     "under": -108,
+     "p": 0.4877
+    },
+    {
+     "book": "williamhill_us",
+     "over": -130,
+     "under": -105,
+     "p": 0.4754
+    }
+   ],
+   "kind": "exchange",
+   "edge": 0.0475,
+   "grade": "B",
+   "id": "3b94066b7b-Cedric Coward-player_points-15.5-Under-polymarket",
+   "found_at": "2026-12-02T16:31:43.385691+00:00",
+   "result": null,
+   "actual": null,
+   "form": {
+    "n": 10,
+    "avg": 19.5,
+    "avg5": 18.4,
+    "hits": 1,
+    "last": [
+     16.0,
+     14.0,
+     22.0,
+     16.0,
+     24.0
+    ]
+   },
+   "why": "Sharp books make Under 15.5 about 48% (Pinnacle +101, Fanduel -104, Draftkings -120). Polymarket pays +117 (2.17x), worth about +5% per bet at that chance. Form: averaging 18.4 over his last 5 and 19.5 over 10; under 15.5 in 1 of 10."
   }
  ],
  "recent": [
