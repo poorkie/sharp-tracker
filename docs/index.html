@@ -130,6 +130,7 @@ footer{color:var(--dim);font-size:12px;margin-top:40px;border-top:1px solid var(
     <h2>Ladder check</h2>
     <p class="note">Kalshi and Novig sell "X+" ladders on one player (25+, 30+, 35+ points…). Each rung is its own bet. We take the sharp books' main line, work out the player's expected number tonight, and price <b>every rung</b>. <b>✅ Buy</b> = worth +6% or more after fees <i>and</i> cheaper than the sportsbooks' own price for that rung. Most ladders have only one or two good rungs. Buy those, not the whole ladder.</p>
     <div class="cards" id="ev-ladders"></div>
+    <h2>Record by grade</h2><div class="tw"><table id="ev-grade"></table></div>
     <h2>Record by type</h2><div class="tw"><table id="ev-kind"></table></div>
     <h2>Record by app</h2><div class="tw"><table id="ev-app"></table></div>
     <h2>Record by stat</h2><div class="tw"><table id="ev-stat"></table></div>
@@ -425,12 +426,14 @@ function renderEV() {
     || `<div class="empty"><b>No ladder rungs worth buying right now</b>Checked every Kalshi/Novig rung against the sharp books.</div>`;
   const head = `<tr><th></th><th>Record</th><th>Hit rate</th><th>Expected</th><th>Units</th><th>Moved our way</th><th>Pending</th></tr>`;
   const kindName = {dfs: "Pick'em (PrizePicks, Underdog, Pick6)", exchange: "Exchange props (Novig, Kalshi, Polymarket)", rung: "Ladder rungs"};
+  $("#ev-grade").innerHTML = head + ["A", "B"].map(g => evRow("Grade " + g, (EV.by_grade || {})[g] || {n: 0, w: 0, l: 0, units: 0, pending: 0})).join("");
   $("#ev-kind").innerHTML = head + Object.entries(EV.by_kind || {}).map(([k, s]) => evRow(kindName[k] || k, s)).join("");
   $("#ev-app").innerHTML = head + Object.entries(EV.by_app).map(([k, s]) => evRow(k, s)).join("");
   $("#ev-stat").innerHTML = head + Object.entries(EV.by_stat).map(([k, s]) => evRow(k, s)).join("") + Object.entries(EV.by_side).map(([k, s]) => evRow(k + "s", s)).join("");
-  $("#ev-recent").innerHTML = `<tr><th>Game</th><th>Player</th><th>Pick</th><th>App</th><th>Fair</th><th>Actual</th><th>Result</th></tr>` +
+  $("#ev-recent").innerHTML = `<tr><th>Game</th><th>Player</th><th>Pick</th><th>Grade</th><th>App</th><th>Price</th><th>Fair</th><th>Actual</th><th>Result</th></tr>` +
     EV.recent.map(e => `<tr><td>${new Date(e.start).toLocaleDateString([], {month: "short", day: "numeric"})} ${esc(e.sport.toUpperCase())}</td><td>${esc(e.player)}</td>
-     <td>${esc(e.side)} ${e.line} ${esc(e.stat)}</td><td>${esc(e.app_name)}</td><td>${(e.fair_p * 100).toFixed(0)}%</td><td>${e.actual ?? "–"}</td>
+     <td>${esc(e.side)} ${e.line} ${esc(e.stat)}</td><td><span class="pill ${e.grade === "A" ? "go" : "build"}">${e.grade}</span></td><td>${esc(e.app_name)}</td>
+     <td>${e.kind === "dfs" ? "std" : odds(e.price) + " · " + mult(e.price)}</td><td>${(e.fair_p * 100).toFixed(0)}%</td><td>${e.actual ?? "–"}</td>
      <td class="${e.result === "WIN" ? "pos" : e.result === "LOSS" ? "neg" : "mute"}">${esc(e.result)}</td></tr>`).join("");
 }
 

@@ -441,7 +441,7 @@ def site_data(book: list, now: datetime, meta: dict, ladders: list | None = None
     return {"updated": now.isoformat(), "meta": meta, "record": summary(book),
             "ladders": [l for l in (ladders or [])
                         if datetime.fromisoformat(l["start"].replace("Z", "+00:00")) > now],
-            "by_kind": grp("kind"), "by_app": grp("app_name"), "by_sport": grp("sport"), "by_stat": grp("stat"), "by_side": grp("side"),
+            "by_grade": grp("grade"), "by_kind": grp("kind"), "by_app": grp("app_name"), "by_sport": grp("sport"), "by_stat": grp("stat"), "by_side": grp("side"),
             "open": upcoming, "recent": recent,
             "rules": {"flex_be": FLEX_BE, "power2_be": POWER2_BE, "exch_min_ev": EXCH_MIN_EV}}
 
