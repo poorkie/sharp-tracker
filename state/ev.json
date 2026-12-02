@@ -660,6 +660,8 @@
   ],
   "edge": 0.0853,
   "event_id": "4e780cd917acc3de4a557ee4e415de25",
+  "fair_now": 0.5758,
+  "fair_now_at": "2026-12-02T12:54:43.526966+00:00",
   "fair_odds": "-136",
   "fair_p": 0.5758,
   "form": {
@@ -783,5 +785,92 @@
   "start": "2026-12-03T00:10:00Z",
   "stat": "Points",
   "why": "Sharp books put Kris Murray Over 7.5 Points at 47%, which works out to an average of about 7.89 tonight. That makes 7+ about a 56% chance. Novig sells 7+ at -100 (2.00x), worth about +12% per bet. Cheaper than the sportsbooks too (Williamhill_Us -150)."
+ },
+ {
+  "actual": null,
+  "app": "novig",
+  "app_name": "Novig",
+  "books": [
+   {
+    "book": "fanduel",
+    "over": -102,
+    "p": 0.4718,
+    "under": -130
+   },
+   {
+    "book": "betmgm",
+    "over": -115,
+    "p": 0.5,
+    "under": -115
+   },
+   {
+    "book": "betrivers",
+    "over": -108,
+    "p": 0.4831,
+    "under": -125
+   },
+   {
+    "book": "bovada",
+    "over": 100,
+    "p": 0.4694,
+    "under": -130
+   },
+   {
+    "book": "betonlineag",
+    "over": -109,
+    "p": 0.4897,
+    "under": -119
+   },
+   {
+    "book": "fanatics",
+    "over": -110,
+    "p": 0.4899,
+    "under": -120
+   }
+  ],
+  "edge": 0.0701,
+  "event_id": "3b94066b7b4f0aebb4edf86db90eedfe",
+  "fair_odds": "+568",
+  "fair_p": 0.1498,
+  "form": {
+   "avg": 26.4,
+   "avg5": 24.8,
+   "hits": 3,
+   "last": [
+    35.0,
+    23.0,
+    22.0,
+    25.0,
+    19.0
+   ],
+   "n": 10
+  },
+  "found_at": "2026-12-02T12:54:43.526966+00:00",
+  "game": "Memphis Grizzlies @ Detroit Pistons",
+  "grade": "B",
+  "id": "3b94066b7b-Ausar Thompson-player_points_rebounds_assists-34.5-Over-novig-rung",
+  "kind": "rung",
+  "line": 34.5,
+  "market": "player_points_rebounds_assists",
+  "player": "Ausar Thompson",
+  "price": 614,
+  "result": null,
+  "rung": {
+   "book": {
+    "book": "fanduel",
+    "p": 0.1429,
+    "price": 600
+   },
+   "main_line": 25.5,
+   "main_p": 0.4821,
+   "mean": 25.86,
+   "need": 35
+  },
+  "side": "Over",
+  "size_usd": 31.5,
+  "sport": "nba",
+  "start": "2026-12-03T00:10:00Z",
+  "stat": "Pts+Reb+Ast",
+  "why": "Sharp books put Ausar Thompson Over 25.5 Pts+Reb+Ast at 48%, which works out to an average of about 25.86 tonight. That makes 35+ about a 15% chance. Novig sells 35+ at +614 (7.14x), worth about +7% per bet. Cheaper than the sportsbooks too (Fanduel +600)."
  }
 ]

@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-02T12:50:29.529782+00:00",
+ "updated": "2026-12-02T12:54:43.526966+00:00",
  "meta": {
-  "credits_remaining": 18549,
+  "credits_remaining": 18299,
   "dispersion": {
    "player_points": 2.74,
    "player_rebounds": 1.19,
@@ -13,6 +13,92 @@
    "player_rush_yds": 12.0,
    "player_pass_yds": 18.0
   },
+  "ladders": [
+   {
+    "sport": "nba",
+    "game": "Memphis Grizzlies @ Detroit Pistons",
+    "start": "2026-12-03T00:10:00Z",
+    "player": "Ausar Thompson",
+    "market": "player_points_rebounds_assists",
+    "stat": "Pts+Reb+Ast",
+    "mean": 25.86,
+    "main_line": 25.5,
+    "main_p": 0.4821,
+    "rungs": [
+     {
+      "x": 20,
+      "line": 19.5,
+      "fair": 0.7665,
+      "book": {
+       "book": "draftkings",
+       "price": -369,
+       "p": 0.7868
+      },
+      "kalshi": {
+       "cost": 0.8208,
+       "size": 20.25,
+       "ev": -0.0661,
+       "buy": false
+      }
+     },
+     {
+      "x": 25,
+      "line": 24.5,
+      "fair": 0.5304,
+      "book": {
+       "book": "draftkings",
+       "price": -122,
+       "p": 0.5495
+      },
+      "kalshi": {
+       "cost": 0.5772,
+       "size": 14.0,
+       "ev": -0.0811,
+       "buy": false
+      },
+      "novig": {
+       "cost": 0.55,
+       "size": 81.95,
+       "ev": -0.0357,
+       "buy": false
+      }
+     },
+     {
+      "x": 30,
+      "line": 29.5,
+      "fair": 0.3062,
+      "book": {
+       "book": "fanduel",
+       "price": 230,
+       "p": 0.303
+      },
+      "kalshi": {
+       "cost": 0.3044,
+       "size": 4.06,
+       "ev": 0.006,
+       "buy": false
+      }
+     },
+     {
+      "x": 35,
+      "line": 34.5,
+      "fair": 0.1498,
+      "book": {
+       "book": "fanduel",
+       "price": 600,
+       "p": 0.1429
+      },
+      "novig": {
+       "cost": 0.14,
+       "size": 31.5,
+       "ev": 0.0701,
+       "buy": true
+      }
+     }
+    ],
+    "best_ev": 0.0701
+   }
+  ],
   "scans": [
    {
     "at": "2026-12-01T17:03:01.591197+00:00",
@@ -136,95 +222,27 @@
    },
    {
     "at": "2026-12-02T12:50:29.529782+00:00",
-    "sport": "nba",
+    "events": 10,
     "remaining": 18549,
-    "events": 10
+    "sport": "nba"
    },
    {
     "at": "2026-12-02T12:50:29.529782+00:00",
-    "sport": "nfl",
+    "events": 0,
     "remaining": 18549,
-    "events": 0
-   }
-  ],
-  "ladders": [
+    "sport": "nfl"
+   },
    {
+    "at": "2026-12-02T12:54:43.526966+00:00",
     "sport": "nba",
-    "game": "Memphis Grizzlies @ Detroit Pistons",
-    "start": "2026-12-03T00:10:00Z",
-    "player": "Kris Murray",
-    "market": "player_points",
-    "stat": "Points",
-    "mean": 7.89,
-    "main_line": 7.5,
-    "main_p": 0.4691,
-    "rungs": [
-     {
-      "x": 5,
-      "line": 4.5,
-      "fair": 0.7483,
-      "book": {
-       "book": "williamhill_us",
-       "price": -345,
-       "p": 0.7753
-      },
-      "kalshi": {
-       "cost": 0.7535,
-       "size": 500.24,
-       "ev": -0.0069,
-       "buy": false
-      }
-     },
-     {
-      "x": 7,
-      "line": 6.5,
-      "fair": 0.5596,
-      "book": {
-       "book": "williamhill_us",
-       "price": -150,
-       "p": 0.6
-      },
-      "novig": {
-       "cost": 0.5,
-       "size": 65.5,
-       "ev": 0.1191,
-       "buy": true
-      }
-     },
-     {
-      "x": 10,
-      "line": 9.5,
-      "fair": 0.3126,
-      "book": {
-       "book": "fanduel",
-       "price": 200,
-       "p": 0.3333
-      },
-      "kalshi": {
-       "cost": 0.3455,
-       "size": 8.25,
-       "ev": -0.0951,
-       "buy": false
-      }
-     },
-     {
-      "x": 15,
-      "line": 14.5,
-      "fair": 0.0901,
-      "book": {
-       "book": "fanduel",
-       "price": 900,
-       "p": 0.1
-      },
-      "kalshi": {
-       "cost": 0.1063,
-       "size": 2.5,
-       "ev": -0.1525,
-       "buy": false
-      }
-     }
-    ],
-    "best_ev": 0.1191
+    "remaining": 18299,
+    "events": 10
+   },
+   {
+    "at": "2026-12-02T12:54:43.526966+00:00",
+    "sport": "nfl",
+    "remaining": 18299,
+    "events": 0
    }
   ],
   "slots_done": {
@@ -239,90 +257,122 @@
   "expected_hit": 0.5229,
   "units": 0.22,
   "roi": 0.0269,
-  "pending": 2,
-  "moved_our_way_pp": -0.4,
-  "moved_n": 8
+  "pending": 3,
+  "moved_our_way_pp": -0.36,
+  "moved_n": 9
  },
  "ladders": [
   {
    "sport": "nba",
    "game": "Memphis Grizzlies @ Detroit Pistons",
    "start": "2026-12-03T00:10:00Z",
-   "player": "Kris Murray",
-   "market": "player_points",
-   "stat": "Points",
-   "mean": 7.89,
-   "main_line": 7.5,
-   "main_p": 0.4691,
+   "player": "Ausar Thompson",
+   "market": "player_points_rebounds_assists",
+   "stat": "Pts+Reb+Ast",
+   "mean": 25.86,
+   "main_line": 25.5,
+   "main_p": 0.4821,
    "rungs": [
     {
-     "x": 5,
-     "line": 4.5,
-     "fair": 0.7483,
+     "x": 20,
+     "line": 19.5,
+     "fair": 0.7665,
      "book": {
-      "book": "williamhill_us",
-      "price": -345,
-      "p": 0.7753
+      "book": "draftkings",
+      "price": -369,
+      "p": 0.7868
      },
      "kalshi": {
-      "cost": 0.7535,
-      "size": 500.24,
-      "ev": -0.0069,
+      "cost": 0.8208,
+      "size": 20.25,
+      "ev": -0.0661,
       "buy": false
      }
     },
     {
-     "x": 7,
-     "line": 6.5,
-     "fair": 0.5596,
+     "x": 25,
+     "line": 24.5,
+     "fair": 0.5304,
      "book": {
-      "book": "williamhill_us",
-      "price": -150,
-      "p": 0.6
+      "book": "draftkings",
+      "price": -122,
+      "p": 0.5495
+     },
+     "kalshi": {
+      "cost": 0.5772,
+      "size": 14.0,
+      "ev": -0.0811,
+      "buy": false
      },
      "novig": {
-      "cost": 0.5,
-      "size": 65.5,
-      "ev": 0.1191,
+      "cost": 0.55,
+      "size": 81.95,
+      "ev": -0.0357,
+      "buy": false
+     }
+    },
+    {
+     "x": 30,
+     "line": 29.5,
+     "fair": 0.3062,
+     "book": {
+      "book": "fanduel",
+      "price": 230,
+      "p": 0.303
+     },
+     "kalshi": {
+      "cost": 0.3044,
+      "size": 4.06,
+      "ev": 0.006,
+      "buy": false
+     }
+    },
+    {
+     "x": 35,
+     "line": 34.5,
+     "fair": 0.1498,
+     "book": {
+      "book": "fanduel",
+      "price": 600,
+      "p": 0.1429
+     },
+     "novig": {
+      "cost": 0.14,
+      "size": 31.5,
+      "ev": 0.0701,
       "buy": true
-     }
-    },
-    {
-     "x": 10,
-     "line": 9.5,
-     "fair": 0.3126,
-     "book": {
-      "book": "fanduel",
-      "price": 200,
-      "p": 0.3333
-     },
-     "kalshi": {
-      "cost": 0.3455,
-      "size": 8.25,
-      "ev": -0.0951,
-      "buy": false
-     }
-    },
-    {
-     "x": 15,
-     "line": 14.5,
-     "fair": 0.0901,
-     "book": {
-      "book": "fanduel",
-      "price": 900,
-      "p": 0.1
-     },
-     "kalshi": {
-      "cost": 0.1063,
-      "size": 2.5,
-      "ev": -0.1525,
-      "buy": false
      }
     }
    ],
-   "best_ev": 0.1191
+   "best_ev": 0.0701
   }
  ],
+ "by_grade": {
+  "A": {
+   "n": 1,
+   "w": 1,
+   "l": 0,
+   "hit": 1.0,
+   "expected_hit": 0.5258,
+   "units": 1.04,
+   "roi": 1.04,
+   "pending": 1,
+   "moved_our_way_pp": -0.62,
+   "moved_n": 2
+  },
+  "B": {
+   "n": 7,
+   "w": 3,
+   "l": 4,
+   "hit": 0.4286,
+   "expected_hit": 0.5225,
+   "units": -0.82,
+   "roi": -0.1179,
+   "pending": 2,
+   "moved_our_way_pp": -0.28,
+   "moved_n": 7
+  }
+ },
  "by_kind": {
   "dfs": {
    "n": 2,
@@ -345,8 +395,8 @@
    "units": 0.37,
    "roi": 0.0617,
    "pending": 1,
-   "moved_our_way_pp": -0.29,
-   "moved_n": 6
+   "moved_our_way_pp": -0.25,
+   "moved_n": 7
   },
   "rung": {
    "n": 0,
@@ -356,7 +406,7 @@
    "expected_hit": null,
    "units": 0,
    "roi": 0.0,
-   "pending": 1,
+   "pending": 2,
    "moved_our_way_pp": null,
    "moved_n": 0
   }
@@ -370,7 +420,7 @@
    "expected_hit": 0.5589,
    "units": 0.04,
    "roi": 0.02,
-   "pending": 1,
+   "pending": 2,
    "moved_our_way_pp": -0.45,
    "moved_n": 2
   },
@@ -383,8 +433,8 @@
    "units": 0.33,
    "roi": 0.0825,
    "pending": 1,
-   "moved_our_way_pp": -0.21,
-   "moved_n": 4
+   "moved_our_way_pp": -0.17,
+   "moved_n": 5
   },
   "PrizePicks": {
    "n": 1,
@@ -420,9 +470,9 @@
    "expected_hit": 0.5229,
    "units": 0.22,
    "roi": 0.0269,
-   "pending": 2,
-   "moved_our_way_pp": -0.4,
-   "moved_n": 8
+   "pending": 3,
+   "moved_our_way_pp": -0.36,
+   "moved_n": 9
   }
  },
  "by_stat": {
@@ -447,8 +497,8 @@
    "units": 1.37,
    "roi": 0.4567,
    "pending": 1,
-   "moved_our_way_pp": -0.52,
-   "moved_n": 3
+   "moved_our_way_pp": -0.39,
+   "moved_n": 4
   },
   "Points": {
    "n": 4,
@@ -461,6 +511,18 @@
    "pending": 1,
    "moved_our_way_pp": -0.17,
    "moved_n": 4
+  },
+  "Pts+Reb+Ast": {
+   "n": 0,
+   "w": 0,
+   "l": 0,
+   "hit": null,
+   "expected_hit": null,
+   "units": 0,
+   "roi": 0.0,
+   "pending": 1,
+   "moved_our_way_pp": null,
+   "moved_n": 0
   }
  },
  "by_side": {
@@ -472,9 +534,9 @@
    "expected_hit": 0.5152,
    "units": 0.37,
    "roi": 0.0925,
-   "pending": 2,
-   "moved_our_way_pp": -0.39,
-   "moved_n": 4
+   "pending": 3,
+   "moved_our_way_pp": -0.31,
+   "moved_n": 5
   },
   "Under": {
    "n": 4,
@@ -491,33 +553,203 @@
  },
  "open": [
   {
+   "actual": null,
+   "app": "novig",
+   "app_name": "Novig",
+   "books": [
+    {
+     "book": "fanduel",
+     "over": -102,
+     "p": 0.4718,
+     "under": -130
+    },
+    {
+     "book": "draftkings",
+     "over": 101,
+     "p": 0.469,
+     "under": -129
+    },
+    {
+     "book": "betmgm",
+     "over": 105,
+     "p": 0.4554,
+     "under": -140
+    },
+    {
+     "book": "betrivers",
+     "over": -108,
+     "p": 0.4831,
+     "under": -125
+    },
+    {
+     "book": "bovada",
+     "over": 100,
+     "p": 0.4694,
+     "under": -130
+    },
+    {
+     "book": "betonlineag",
+     "over": 103,
+     "p": 0.4632,
+     "under": -133
+    },
+    {
+     "book": "williamhill_us",
+     "over": -102,
+     "p": 0.4718,
+     "under": -130
+    }
+   ],
+   "edge": 0.1191,
+   "event_id": "3b94066b7b4f0aebb4edf86db90eedfe",
+   "fair_odds": "-127",
+   "fair_p": 0.5596,
+   "form": {
+    "avg": 6.0,
+    "avg5": 9.0,
+    "hits": 5,
+    "last": [
+     9.0,
+     8.0,
+     6.0,
+     15.0,
+     7.0
+    ],
+    "n": 10
+   },
+   "found_at": "2026-12-02T12:50:29.529782+00:00",
+   "game": "Memphis Grizzlies @ Detroit Pistons",
+   "grade": "B",
+   "id": "3b94066b7b-Kris Murray-player_points-6.5-Over-novig-rung",
+   "kind": "rung",
+   "line": 6.5,
+   "market": "player_points",
+   "player": "Kris Murray",
+   "price": -100,
+   "result": null,
+   "rung": {
+    "book": {
+     "book": "williamhill_us",
+     "p": 0.6,
+     "price": -150
+    },
+    "main_line": 7.5,
+    "main_p": 0.4691,
+    "mean": 7.89,
+    "need": 7
+   },
+   "side": "Over",
+   "size_usd": 65.5,
+   "sport": "nba",
+   "start": "2026-12-03T00:10:00Z",
+   "stat": "Points",
+   "why": "Sharp books put Kris Murray Over 7.5 Points at 47%, which works out to an average of about 7.89 tonight. That makes 7+ about a 56% chance. Novig sells 7+ at -100 (2.00x), worth about +12% per bet. Cheaper than the sportsbooks too (Williamhill_Us -150)."
+  },
+  {
+   "actual": null,
+   "app": "polymarket",
+   "app_name": "Polymarket",
+   "books": [
+    {
+     "book": "fanduel",
+     "over": -148,
+     "p": 0.5585,
+     "under": 112
+    },
+    {
+     "book": "draftkings",
+     "over": -166,
+     "p": 0.5841,
+     "under": 125
+    },
+    {
+     "book": "betmgm",
+     "over": -185,
+     "p": 0.604,
+     "under": 135
+    },
+    {
+     "book": "betrivers",
+     "over": -148,
+     "p": 0.5526,
+     "under": 107
+    },
+    {
+     "book": "bovada",
+     "over": -165,
+     "p": 0.5835,
+     "under": 125
+    },
+    {
+     "book": "betonlineag",
+     "over": -164,
+     "p": 0.5829,
+     "under": 125
+    }
+   ],
+   "edge": 0.0853,
+   "event_id": "4e780cd917acc3de4a557ee4e415de25",
+   "fair_odds": "-136",
+   "fair_p": 0.5758,
+   "form": {
+    "avg": 1.2,
+    "avg5": 1.0,
+    "hits": 3,
+    "last": [
+     1.0,
+     0.0,
+     2.0,
+     1.0,
+     1.0
+    ],
+    "n": 8
+   },
+   "found_at": "2026-12-02T12:50:29.529782+00:00",
+   "game": "New York Knicks @ Milwaukee Bucks",
+   "grade": "A",
+   "id": "4e780cd917-OG Anunoby-player_assists-1.5-Over-polymarket",
+   "kind": "exchange",
+   "line": 1.5,
+   "market": "player_assists",
+   "player": "OG Anunoby",
+   "price": -113,
+   "result": null,
+   "side": "Over",
+   "sport": "nba",
+   "start": "2026-12-03T01:10:00Z",
+   "stat": "Assists",
+   "why": "Sharp books make Over 1.5 about 58% (Fanduel -148, Draftkings -166, Betmgm -185). Polymarket pays -113 (1.88x), worth about +9% per bet at that chance. Form: averaging 1 over his last 5 and 1.2 over 8; over 1.5 in 3 of 8.",
+   "fair_now": 0.5758,
+   "fair_now_at": "2026-12-02T12:54:43.526966+00:00"
+  },
+  {
    "sport": "nba",
    "event_id": "3b94066b7b4f0aebb4edf86db90eedfe",
    "game": "Memphis Grizzlies @ Detroit Pistons",
    "start": "2026-12-03T00:10:00Z",
-   "player": "Kris Murray",
-   "market": "player_points",
-   "stat": "Points",
-   "line": 6.5,
+   "player": "Ausar Thompson",
+   "market": "player_points_rebounds_assists",
+   "stat": "Pts+Reb+Ast",
+   "line": 34.5,
    "side": "Over",
    "app": "novig",
    "app_name": "Novig",
-   "price": -100,
-   "size_usd": 65.5,
-   "fair_p": 0.5596,
-   "fair_odds": "-127",
+   "price": 614,
+   "size_usd": 31.5,
+   "fair_p": 0.1498,
+   "fair_odds": "+568",
    "kind": "rung",
-   "edge": 0.1191,
+   "edge": 0.0701,
    "grade": "B",
    "rung": {
-    "need": 7,
-    "mean": 7.89,
-    "main_line": 7.5,
-    "main_p": 0.4691,
+    "need": 35,
+    "mean": 25.86,
+    "main_line": 25.5,
+    "main_p": 0.4821,
     "book": {
-     "book": "williamhill_us",
-     "price": -150,
-     "p": 0.6
+     "book": "fanduel",
+     "price": 600,
+     "p": 0.1429
     }
    },
    "books": [
@@ -528,16 +760,10 @@
      "p": 0.4718
     },
     {
-     "book": "draftkings",
-     "over": 101,
-     "under": -129,
-     "p": 0.469
-    },
-    {
      "book": "betmgm",
-     "over": 105,
-     "under": -140,
-     "p": 0.4554
+     "over": -115,
+     "under": -115,
+     "p": 0.5
     },
     {
      "book": "betrivers",
@@ -553,110 +779,35 @@
     },
     {
      "book": "betonlineag",
-     "over": 103,
-     "under": -133,
-     "p": 0.4632
+     "over": -109,
+     "under": -119,
+     "p": 0.4897
     },
     {
-     "book": "williamhill_us",
-     "over": -102,
-     "under": -130,
-     "p": 0.4718
+     "book": "fanatics",
+     "over": -110,
+     "under": -120,
+     "p": 0.4899
     }
    ],
-   "id": "3b94066b7b-Kris Murray-player_points-6.5-Over-novig-rung",
-   "found_at": "2026-12-02T12:50:29.529782+00:00",
+   "id": "3b94066b7b-Ausar Thompson-player_points_rebounds_assists-34.5-Over-novig-rung",
+   "found_at": "2026-12-02T12:54:43.526966+00:00",
    "result": null,
    "actual": null,
    "form": {
     "n": 10,
-    "avg": 6.0,
-    "avg5": 9.0,
-    "hits": 5,
-    "last": [
-     9.0,
-     8.0,
-     6.0,
-     15.0,
-     7.0
-    ]
-   },
-   "why": "Sharp books put Kris Murray Over 7.5 Points at 47%, which works out to an average of about 7.89 tonight. That makes 7+ about a 56% chance. Novig sells 7+ at -100 (2.00x), worth about +12% per bet. Cheaper than the sportsbooks too (Williamhill_Us -150)."
-  },
-  {
-   "sport": "nba",
-   "event_id": "4e780cd917acc3de4a557ee4e415de25",
-   "game": "New York Knicks @ Milwaukee Bucks",
-   "start": "2026-12-03T01:10:00Z",
-   "player": "OG Anunoby",
-   "market": "player_assists",
-   "stat": "Assists",
-   "line": 1.5,
-   "side": "Over",
-   "app": "polymarket",
-   "app_name": "Polymarket",
-   "price": -113,
-   "fair_p": 0.5758,
-   "fair_odds": "-136",
-   "books": [
-    {
-     "book": "fanduel",
-     "over": -148,
-     "under": 112,
-     "p": 0.5585
-    },
-    {
-     "book": "draftkings",
-     "over": -166,
-     "under": 125,
-     "p": 0.5841
-    },
-    {
-     "book": "betmgm",
-     "over": -185,
-     "under": 135,
-     "p": 0.604
-    },
-    {
-     "book": "betrivers",
-     "over": -148,
-     "under": 107,
-     "p": 0.5526
-    },
-    {
-     "book": "bovada",
-     "over": -165,
-     "under": 125,
-     "p": 0.5835
-    },
-    {
-     "book": "betonlineag",
-     "over": -164,
-     "under": 125,
-     "p": 0.5829
-    }
-   ],
-   "kind": "exchange",
-   "edge": 0.0853,
-   "grade": "A",
-   "id": "4e780cd917-OG Anunoby-player_assists-1.5-Over-polymarket",
-   "found_at": "2026-12-02T12:50:29.529782+00:00",
-   "result": null,
-   "actual": null,
-   "form": {
-    "n": 8,
-    "avg": 1.2,
-    "avg5": 1.0,
+    "avg": 26.4,
+    "avg5": 24.8,
     "hits": 3,
     "last": [
-     1.0,
-     0.0,
-     2.0,
-     1.0,
-     1.0
+     35.0,
+     23.0,
+     22.0,
+     25.0,
+     19.0
     ]
    },
-   "why": "Sharp books make Over 1.5 about 58% (Fanduel -148, Draftkings -166, Betmgm -185). Polymarket pays -113 (1.88x), worth about +9% per bet at that chance. Form: averaging 1 over his last 5 and 1.2 over 8; over 1.5 in 3 of 8."
+   "why": "Sharp books put Ausar Thompson Over 25.5 Pts+Reb+Ast at 48%, which works out to an average of about 25.86 tonight. That makes 35+ about a 15% chance. Novig sells 35+ at +614 (7.14x), worth about +7% per bet. Cheaper than the sportsbooks too (Fanduel +600)."
   }
  ],
  "recent": [
