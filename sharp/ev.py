@@ -46,7 +46,9 @@ STAT_NAME = {"player_points": "Points", "player_rebounds": "Rebounds", "player_a
 SHARP = {"pinnacle": 3.0, "fanduel": 2.0, "draftkings": 1.5, "betmgm": 1.0, "betrivers": 0.75,
          "bovada": 0.75, "betonlineag": 0.75, "williamhill_us": 0.75, "espnbet": 0.75, "fanatics": 0.75}
 DFS = {"prizepicks": "PrizePicks", "underdog": "Underdog", "pick6": "DK Pick6"}
-EXCHANGE = {"novig": "Novig", "polymarket": "Polymarket", "kalshi": "Kalshi"}
+# "polymarket" in the Odds API is polymarket.com (international), which US
+# users can't bet, and Polymarket US has no player props, so it's left out.
+EXCHANGE = {"novig": "Novig", "kalshi": "Kalshi"}
 
 FLEX_BE = 0.542        # 5-6 pick flex break-even per leg
 POWER2_BE = 0.577      # 2-pick power play (3x) break-even per leg
