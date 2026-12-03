@@ -14444,10 +14444,11 @@
   "elite_price": 0.33,
   "elite_roi": 0.0886,
   "elite_ts": "2026-12-03T12:16:11+00:00",
-  "elite_usd": 3969.32,
+  "elite_usd": 4208.37,
   "elite_wallets": [
    "0x87da2f16cf98af9b3e2f6ba6d9c4c470815b53d1",
-   "0x5b100dbef7ec223acf02717598789ef90b679659"
+   "0x5b100dbef7ec223acf02717598789ef90b679659",
+   "0x80bac5c17aec3f5b3d0f01166b639cd453a02e78"
   ],
   "event_title": "Dota 2: PARIVISION vs RISE (BO3) - DreamLeague Group Stage",
   "fill_price": 0.28,
@@ -14513,6 +14514,81 @@
    },
    "pmus": {
     "reason": "404 Client Error: Not Found for url: https://gateway.polymarket.us/v1/events/slug/dota2-xtreme-ic-2026-12-03",
+    "status": "not_listed"
+   }
+  }
+ },
+ {
+  "alerted_at": "2026-12-03T12:30:21.733021+00:00",
+  "cid": "0x019205244a0e0ba5ad77d103acd389a1e0000000000000000000000000000000",
+  "delay_s": 439,
+  "elite_n": 337,
+  "elite_price": 0.72,
+  "elite_roi": 0.1355,
+  "elite_ts": "2026-12-03T12:23:02+00:00",
+  "elite_usd": 1054.62,
+  "elite_wallets": [
+   "0x40ce68f1564f3c751b12d88a393d8cc0651dbf90"
+  ],
+  "event_title": "Dota 2: Team Spirit vs Team Nemesis (BO3) - DreamLeague Group Stage",
+  "fill_price": 0.73,
+  "fill_usd_available": 4771.29,
+  "grade": "B",
+  "id": "0x01920524-0-1796301021",
+  "idx": 0,
+  "market_type": "child_moneyline",
+  "pick": "Team Spirit (Map 2)",
+  "pnl_100": null,
+  "result": null,
+  "sport": "dota2",
+  "url": "https://polymarket.com/event/dota2-ts8-nem-2026-12-03",
+  "venues": {
+   "kalshi": {
+    "ask": 0.72,
+    "ask_size": 145.22,
+    "fee": 0.0141,
+    "status": "ok",
+    "team": "Team Spirit",
+    "ticker": "KXDOTA2MAP-26DEC030600NEMTS-2-TS",
+    "url": "https://kalshi.com/markets/kxdota2map"
+   },
+   "pmus": {
+    "reason": "404 Client Error: Not Found for url: https://gateway.polymarket.us/v1/events/slug/dota2-ts8-nem-2026-12-03",
+    "status": "not_listed"
+   }
+  }
+ },
+ {
+  "alerted_at": "2026-12-03T12:30:21.733021+00:00",
+  "cid": "0x7ff4f4ab0b380dafa09abcc975287c9448975154fa3a18689188ff88a45e7a1c",
+  "delay_s": -14,
+  "elite_n": 32,
+  "elite_price": 0.86,
+  "elite_roi": 0.9854,
+  "elite_ts": "2026-12-03T12:30:35+00:00",
+  "elite_usd": 430.0,
+  "elite_wallets": [
+   "0x332a020cfab56b019b470ca47b63fda745d6c9a2"
+  ],
+  "event_title": "Trnava: Lui Maxted vs Vadym Ursu",
+  "fill_price": 0.85,
+  "fill_usd_available": 637.5,
+  "grade": "B",
+  "id": "0x7ff4f4ab-0-1796301021",
+  "idx": 0,
+  "market_type": "moneyline",
+  "pick": "Lui Maxted",
+  "pnl_100": null,
+  "result": null,
+  "sport": "atp",
+  "url": "https://polymarket.com/event/atp-maxted-ursu-2026-12-02",
+  "venues": {
+   "kalshi": {
+    "reason": "game not found open on Kalshi",
+    "status": "no_match"
+   },
+   "pmus": {
+    "reason": "404 Client Error: Not Found for url: https://gateway.polymarket.us/v1/events/slug/atp-maxted-ursu-2026-12-02",
     "status": "not_listed"
    }
   }
