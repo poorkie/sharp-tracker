@@ -13525,8 +13525,8 @@
   "idx": 0,
   "market_type": "moneyline",
   "pick": "Aurora",
-  "pnl_100": null,
-  "result": null,
+  "pnl_100": -100.0,
+  "result": "LOSS",
   "sport": "dota2",
   "url": "https://polymarket.com/event/dota2-aur1-playti-2026-12-02",
   "venues": {
@@ -13534,6 +13534,7 @@
     "ask": 0.94,
     "ask_size": 269.61,
     "fee": 0.0039,
+    "pnl_100": -100.0,
     "status": "ok",
     "team": "Aurora",
     "ticker": "KXDOTA2GAME-26DEC021300PLATAUR-AUR",
@@ -13830,6 +13831,86 @@
    },
    "pmus": {
     "reason": "404 Client Error: Not Found for url: https://gateway.polymarket.us/v1/events/slug/nba-nyk-mil-2026-12-02",
+    "status": "not_listed"
+   }
+  }
+ },
+ {
+  "alerted_at": "2026-12-03T02:00:24.662178+00:00",
+  "cid": "0xed698af1cb5f562e526e6d1978aa33a6bdc04b0bf58a6a3160445a6992cb83f0",
+  "delay_s": 471,
+  "elite_n": 335,
+  "elite_price": 0.88,
+  "elite_roi": 0.1501,
+  "elite_ts": "2026-12-03T01:52:33+00:00",
+  "elite_usd": 651.1,
+  "elite_wallets": [
+   "0xc29198ad764bd6adaf7bb971a3757a689ece5d74"
+  ],
+  "event_title": "Raptors vs. Spurs",
+  "fill_price": 0.89,
+  "fill_usd_available": 805.57,
+  "grade": "B",
+  "id": "0xed698af1-1-1796263224",
+  "idx": 1,
+  "market_type": "moneyline",
+  "pick": "Spurs",
+  "pnl_100": null,
+  "result": null,
+  "sport": "nba",
+  "url": "https://polymarket.com/event/nba-tor-sas-2026-12-02",
+  "venues": {
+   "kalshi": {
+    "ask": 0.89,
+    "ask_size": 19286.34,
+    "fee": 0.0069,
+    "status": "ok",
+    "team": "San Antonio",
+    "ticker": "KXNBAGAME-26DEC02TORSAS-SAS",
+    "url": "https://kalshi.com/markets/kxnbagame"
+   },
+   "pmus": {
+    "reason": "404 Client Error: Not Found for url: https://gateway.polymarket.us/v1/events/slug/nba-tor-sas-2026-12-02",
+    "status": "not_listed"
+   }
+  }
+ },
+ {
+  "alerted_at": "2026-12-03T02:00:24.662178+00:00",
+  "cid": "0x1be8bc61937518cd5b1bcf24db6b9c8f299d2dc84101910d839d049bd418c6aa",
+  "delay_s": 29,
+  "elite_n": 323,
+  "elite_price": 0.4144,
+  "elite_roi": 0.1765,
+  "elite_ts": "2026-12-03T01:59:55+00:00",
+  "elite_usd": 363.74,
+  "elite_wallets": [
+   "0x72638c8d939fd0205925025b1183d8db4a360851"
+  ],
+  "event_title": "Pacers vs. Hawks",
+  "fill_price": 0.47,
+  "fill_usd_available": 3226.0,
+  "grade": "B",
+  "id": "0x1be8bc61-0-1796263224",
+  "idx": 0,
+  "market_type": "moneyline",
+  "pick": "Pacers",
+  "pnl_100": null,
+  "result": null,
+  "sport": "nba",
+  "url": "https://polymarket.com/event/nba-ind-atl-2026-12-02",
+  "venues": {
+   "kalshi": {
+    "ask": 0.47,
+    "ask_size": 142544.85,
+    "fee": 0.0174,
+    "status": "ok",
+    "team": "Indiana",
+    "ticker": "KXNBAGAME-26DEC02INDATL-IND",
+    "url": "https://kalshi.com/markets/kxnbagame"
+   },
+   "pmus": {
+    "reason": "404 Client Error: Not Found for url: https://gateway.polymarket.us/v1/events/slug/nba-ind-atl-2026-12-02",
     "status": "not_listed"
    }
   }
