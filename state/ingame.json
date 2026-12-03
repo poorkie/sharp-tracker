@@ -14719,8 +14719,8 @@
   "idx": 1,
   "market_type": "child_moneyline",
   "pick": "1win (Map 1)",
-  "pnl_100": null,
-  "result": null,
+  "pnl_100": -100.0,
+  "result": "LOSS",
   "sport": "dota2",
   "url": "https://polymarket.com/event/dota2-navi-1win-2026-12-03",
   "venues": {
@@ -14728,6 +14728,7 @@
     "ask": 0.65,
     "ask_size": 136.0,
     "fee": 0.0159,
+    "pnl_100": -100.0,
     "status": "ok",
     "team": "1win",
     "ticker": "KXDOTA2MAP-26DEC0309301WINNAVI-1-1WIN",
@@ -14736,6 +14737,7 @@
    "pmus": {
     "ask": 0.63,
     "market": "astatc-dota2-navi-1win-2026-12-03-game1",
+    "pnl_100": -100.0,
     "raw_ask": 0.38,
     "raw_bid": 0.37,
     "side": 1,
@@ -15315,6 +15317,9 @@
   }
  },
  {
+  "a_at": "2026-12-03T20:10:17.644298+00:00",
+  "a_elites": 2,
+  "a_price": 0.15,
   "alerted_at": "2026-12-03T20:00:26.404897+00:00",
   "cid": "0x0130fb16b25eec1b20a1398646e177cc30000000000000000000000000000000",
   "delay_s": -77,
@@ -15322,14 +15327,15 @@
   "elite_price": 0.21,
   "elite_roi": 0.124,
   "elite_ts": "2026-12-03T20:01:43+00:00",
-  "elite_usd": 315.0,
+  "elite_usd": 2532.4,
   "elite_wallets": [
-   "0x5b100dbef7ec223acf02717598789ef90b679659"
+   "0x5b100dbef7ec223acf02717598789ef90b679659",
+   "0x87da2f16cf98af9b3e2f6ba6d9c4c470815b53d1"
   ],
   "event_title": "Dota 2: Team Yandex vs PlayTime (BO3) - DreamLeague Group Stage",
   "fill_price": 0.2,
   "fill_usd_available": 174.16,
-  "grade": "B",
+  "grade": "A",
   "id": "0x0130fb16-1-1796328026",
   "idx": 1,
   "market_type": "child_moneyline",
