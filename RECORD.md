@@ -1,6 +1,6 @@
 # Sharp Tracker: graded record
 
-Updated 2026-12-03 23:30 UTC. Every alert is logged at the price when it fired and graded automatically, losses included. CLV = price at game start minus alert price; consistently positive CLV is the strongest sign of real edge.
+Updated 2026-12-03 23:40 UTC. Every alert is logged at the price when it fired and graded automatically, losses included. CLV = price at game start minus alert price; consistently positive CLV is the strongest sign of real edge.
 
 ## Overall
 | | Record | Units ($100 = 1u) | ROI | Avg CLV | Beat close | Pending |
@@ -32,9 +32,9 @@ Updated 2026-12-03 23:30 UTC. Every alert is logged at the price when it fired a
 | 2026-12-03 21:20 | NBA | [Trail Blazers -10.5: Jazz vs. Trail Blazers](https://polymarket.com/event/nba-uta-por-2026-12-03) | 0.51 | 0.51 | – | 4 / $7,238 | pending |
 | 2026-12-03 21:10 | NFL | [Rams +2.5: Chiefs vs. Rams](https://polymarket.com/event/nfl-kc-la-2026-12-04) | 0.55 | 0.56 | – | 3 / $19,361 | pending |
 | 2026-12-03 20:30 | NHL | [Avalanche: Avalanche vs. Red Wings](https://polymarket.com/event/nhl-col-det-2026-12-03) | 0.56 | 0.56 | 56% | 3 / $6,797 | pending |
-| 2026-12-03 20:30 | NHL | [Rangers: Sharks vs. Rangers](https://polymarket.com/event/nhl-sj-nyr-2026-12-03) | 0.59 | 0.59 | 61% | 3 / $4,566 | pending |
+| 2026-12-03 20:30 | NHL | [Rangers: Sharks vs. Rangers](https://polymarket.com/event/nhl-sj-nyr-2026-12-03) | 0.59 | 0.58 | 61% | 4 / $8,445 | pending |
 | 2026-12-03 20:30 | NBA | [Cavaliers: Cavaliers vs. Bulls](https://polymarket.com/event/nba-cle-chi-2026-12-03) | 0.61 | 0.61 | 61% | 4 / $4,533 | pending |
-| 2026-12-03 20:30 | NHL | [Hurricanes -1.5: Blue Jackets vs. Hurricanes](https://polymarket.com/event/nhl-cbj-car-2026-12-03) | 0.51 | 0.51 | – | 3 / $4,528 | pending |
+| 2026-12-03 20:30 | NHL | [Hurricanes -1.5: Blue Jackets vs. Hurricanes](https://polymarket.com/event/nhl-cbj-car-2026-12-03) | 0.51 | 0.49 | – | 3 / $4,528 | pending |
 | 2026-12-03 00:50 | NHL | [Blues: Penguins vs. Blues](https://polymarket.com/event/nhl-pit-stl-2026-12-02) | 0.56 | 0.56 | 56% | 3 / $7,315 | LOSS (-100) |
 | 2026-12-03 00:20 | NBA | [Spurs: Raptors vs. Spurs](https://polymarket.com/event/nba-tor-sas-2026-12-02) | 0.89 | 0.90 | 88% | 3 / $2,996 | WIN (+13) |
 | 2026-12-03 00:00 | NBA | [Raptors +14.5: Raptors vs. Spurs](https://polymarket.com/event/nba-tor-sas-2026-12-02) | 0.43 | 0.45 | – | 4 / $2,511 | WIN (+130) |
