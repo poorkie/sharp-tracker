@@ -13771,8 +13771,8 @@
   "idx": 0,
   "market_type": "moneyline",
   "pick": "Nuggets",
-  "pnl_100": null,
-  "result": null,
+  "pnl_100": -100.0,
+  "result": "LOSS",
   "sport": "nba",
   "url": "https://polymarket.com/event/nba-den-phi-2026-12-02",
   "venues": {
@@ -13780,6 +13780,7 @@
     "ask": 0.46,
     "ask_size": 41329.55,
     "fee": 0.0174,
+    "pnl_100": -100.0,
     "status": "ok",
     "team": "Denver",
     "ticker": "KXNBAGAME-26DEC02DENPHI-DEN",
@@ -13788,6 +13789,7 @@
    "pmus": {
     "ask": 0.48,
     "market": "aec-nba-den-phi-2026-12-02",
+    "pnl_100": -100.0,
     "raw_ask": 0.48,
     "raw_bid": 0.47,
     "side": 0,
@@ -13960,6 +13962,46 @@
     "side": 1,
     "status": "ok",
     "url": "https://polymarket.us/event/nba-cha-bos-2026-12-02"
+   }
+  }
+ },
+ {
+  "alerted_at": "2026-12-03T02:40:32.933950+00:00",
+  "cid": "0x149fff8842223f0c5eaeaa82fbc00007b0b0511584142d76c94b6f3b2e68d02c",
+  "delay_s": -4,
+  "elite_n": 252,
+  "elite_price": 0.46,
+  "elite_roi": 0.3708,
+  "elite_ts": "2026-12-03T02:40:36+00:00",
+  "elite_usd": 520.16,
+  "elite_wallets": [
+   "0x32bb3f0f842da76d3c3bba7d6d76376334733c1a"
+  ],
+  "event_title": "Lakers vs. Pelicans",
+  "fill_price": 0.4,
+  "fill_usd_available": 830.78,
+  "grade": "B",
+  "id": "0x149fff88-1-1796265632",
+  "idx": 1,
+  "market_type": "moneyline",
+  "pick": "Pelicans",
+  "pnl_100": null,
+  "result": null,
+  "sport": "nba",
+  "url": "https://polymarket.com/event/nba-lal-nop-2026-12-02",
+  "venues": {
+   "kalshi": {
+    "ask": 0.36,
+    "ask_size": 8632.51,
+    "fee": 0.0161,
+    "status": "ok",
+    "team": "New Orleans",
+    "ticker": "KXNBAGAME-26DEC02LALNOP-NOP",
+    "url": "https://kalshi.com/markets/kxnbagame"
+   },
+   "pmus": {
+    "reason": "404 Client Error: Not Found for url: https://gateway.polymarket.us/v1/events/slug/nba-lal-nop-2026-12-02",
+    "status": "not_listed"
    }
   }
  }
