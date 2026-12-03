@@ -13636,8 +13636,8 @@
   "idx": 0,
   "market_type": "child_moneyline",
   "pick": "Aurora (Map 2)",
-  "pnl_100": null,
-  "result": null,
+  "pnl_100": 35.14,
+  "result": "WIN",
   "sport": "dota2",
   "url": "https://polymarket.com/event/dota2-aur1-playti-2026-12-02",
   "venues": {
@@ -13645,6 +13645,7 @@
     "ask": 0.75,
     "ask_size": 100.0,
     "fee": 0.0131,
+    "pnl_100": 31.04,
     "status": "ok",
     "team": "Aurora",
     "ticker": "KXDOTA2MAP-26DEC021300PLATAUR-2-AUR",
@@ -13884,9 +13885,10 @@
   "elite_price": 0.4144,
   "elite_roi": 0.1765,
   "elite_ts": "2026-12-03T01:59:55+00:00",
-  "elite_usd": 363.74,
+  "elite_usd": 781.74,
   "elite_wallets": [
-   "0x72638c8d939fd0205925025b1183d8db4a360851"
+   "0x72638c8d939fd0205925025b1183d8db4a360851",
+   "0xd6a3f0ec6c4a8ad680d580610c82ca57ff139489"
   ],
   "event_title": "Pacers vs. Hawks",
   "fill_price": 0.47,
@@ -13913,6 +13915,51 @@
    "pmus": {
     "reason": "404 Client Error: Not Found for url: https://gateway.polymarket.us/v1/events/slug/nba-ind-atl-2026-12-02",
     "status": "not_listed"
+   }
+  }
+ },
+ {
+  "alerted_at": "2026-12-03T02:30:20.583189+00:00",
+  "cid": "0x350d8e9336e6663d53f204cec9eb5259179673a369263257063ee398c1d250aa",
+  "delay_s": 458,
+  "elite_n": 323,
+  "elite_price": 0.7961,
+  "elite_roi": 0.1765,
+  "elite_ts": "2026-12-03T02:22:42+00:00",
+  "elite_usd": 17318.22,
+  "elite_wallets": [
+   "0x72638c8d939fd0205925025b1183d8db4a360851"
+  ],
+  "event_title": "Hornets vs. Celtics",
+  "fill_price": 0.84,
+  "fill_usd_available": 252.0,
+  "grade": "B",
+  "id": "0x350d8e93-1-1796265020",
+  "idx": 1,
+  "market_type": "moneyline",
+  "pick": "Celtics",
+  "pnl_100": null,
+  "result": null,
+  "sport": "nba",
+  "url": "https://polymarket.com/event/nba-cha-bos-2026-12-02",
+  "venues": {
+   "kalshi": {
+    "ask": 0.86,
+    "ask_size": 17641.51,
+    "fee": 0.0084,
+    "status": "ok",
+    "team": "Boston",
+    "ticker": "KXNBAGAME-26DEC02CHABOS-BOS",
+    "url": "https://kalshi.com/markets/kxnbagame"
+   },
+   "pmus": {
+    "ask": 0.89,
+    "market": "aec-nba-cha-bos-2026-12-02",
+    "raw_ask": 0.12,
+    "raw_bid": 0.11,
+    "side": 1,
+    "status": "ok",
+    "url": "https://polymarket.us/event/nba-cha-bos-2026-12-02"
    }
   }
  }
