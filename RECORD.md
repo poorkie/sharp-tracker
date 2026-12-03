@@ -1,18 +1,18 @@
 # Sharp Tracker: graded record
 
-Updated 2026-12-03 20:20 UTC. Every alert is logged at the price when it fired and graded automatically, losses included. CLV = price at game start minus alert price; consistently positive CLV is the strongest sign of real edge.
+Updated 2026-12-03 20:30 UTC. Every alert is logged at the price when it fired and graded automatically, losses included. CLV = price at game start minus alert price; consistently positive CLV is the strongest sign of real edge.
 
 ## Overall
 | | Record | Units ($100 = 1u) | ROI | Avg CLV | Beat close | Pending |
 |---|---|---|---|---|---|---|
-| All alerts | 66-68 | -8.11u | -6.1% | -0.2¢ | 37% | 0 |
+| All alerts | 66-68 | -8.11u | -6.1% | -0.2¢ | 37% | 4 |
 
 ## By signal
 | | Record | Units ($100 = 1u) | ROI | Avg CLV | Beat close | Pending |
 |---|---|---|---|---|---|---|
 | CONSENSUS | 5-5 | -1.90u | -19.0% | +0.4¢ | 30% | 0 |
 | ELITE | 9-12 | -5.00u | -23.8% | -0.6¢ | 29% | 0 |
-| ELITE_CONSENSUS | 52-51 | -1.21u | -1.2% | -0.2¢ | 39% | 0 |
+| ELITE_CONSENSUS | 52-51 | -1.21u | -1.2% | -0.2¢ | 39% | 4 |
 
 ## By sport
 | | Record | Units ($100 = 1u) | ROI | Avg CLV | Beat close | Pending |
@@ -21,14 +21,18 @@ Updated 2026-12-03 20:20 UTC. Every alert is logged at the price when it fired a
 | CBB | 0-1 | -1.00u | -100.0% | +0.0¢ | 0% | 0 |
 | CFB | 1-0 | +1.60u | +159.7% | +4.0¢ | 100% | 0 |
 | LOL | 1-0 | +1.67u | +166.7% | +1.0¢ | 100% | 0 |
-| NBA | 41-36 | +3.70u | +4.8% | -0.5¢ | 44% | 0 |
+| NBA | 41-36 | +3.70u | +4.8% | -0.5¢ | 44% | 1 |
 | NFL | 19-22 | -9.50u | -23.2% | -0.2¢ | 22% | 0 |
-| NHL | 1-9 | -8.06u | -80.6% | +0.3¢ | 30% | 0 |
+| NHL | 1-9 | -8.06u | -80.6% | +0.3¢ | 30% | 3 |
 | WTA | 1-0 | +1.53u | +153.2% | +0.0¢ | 0% | 0 |
 
 ## Last 50 alerts
 | Alerted (UTC) | Sport | Pick | Entry | Close | Books fair | Sharps | Result |
 |---|---|---|---|---|---|---|---|
+| 2026-12-03 20:30 | NHL | [Avalanche: Avalanche vs. Red Wings](https://polymarket.com/event/nhl-col-det-2026-12-03) | 0.56 | 0.56 | 56% | 3 / $6,797 | pending |
+| 2026-12-03 20:30 | NHL | [Rangers: Sharks vs. Rangers](https://polymarket.com/event/nhl-sj-nyr-2026-12-03) | 0.59 | 0.59 | 61% | 3 / $4,566 | pending |
+| 2026-12-03 20:30 | NBA | [Cavaliers: Cavaliers vs. Bulls](https://polymarket.com/event/nba-cle-chi-2026-12-03) | 0.61 | 0.61 | 61% | 4 / $4,533 | pending |
+| 2026-12-03 20:30 | NHL | [Hurricanes -1.5: Blue Jackets vs. Hurricanes](https://polymarket.com/event/nhl-cbj-car-2026-12-03) | 0.51 | 0.51 | – | 3 / $4,528 | pending |
 | 2026-12-03 00:50 | NHL | [Blues: Penguins vs. Blues](https://polymarket.com/event/nhl-pit-stl-2026-12-02) | 0.56 | 0.56 | 56% | 3 / $7,315 | LOSS (-100) |
 | 2026-12-03 00:20 | NBA | [Spurs: Raptors vs. Spurs](https://polymarket.com/event/nba-tor-sas-2026-12-02) | 0.89 | 0.90 | 88% | 3 / $2,996 | WIN (+13) |
 | 2026-12-03 00:00 | NBA | [Raptors +14.5: Raptors vs. Spurs](https://polymarket.com/event/nba-tor-sas-2026-12-02) | 0.43 | 0.45 | – | 4 / $2,511 | WIN (+130) |
@@ -75,7 +79,3 @@ Updated 2026-12-03 20:20 UTC. Every alert is logged at the price when it fired a
 | 2026-11-23 21:50 | NFL | [Bengals +3.5: Bengals vs. Commanders](https://polymarket.com/event/nfl-cin-was-2026-11-24) | 0.84 | 0.82 | – | 3 / $51,538 | WIN (+18) |
 | 2026-11-23 19:30 | NBA | [76ers -2.5: Trail Blazers vs. 76ers](https://polymarket.com/event/nba-por-phi-2026-11-23) | 0.49 | 0.43 | – | 3 / $4,534 | LOSS (-100) |
 | 2026-11-23 09:10 | NBA | [Spurs: Spurs vs. Kings](https://polymarket.com/event/nba-sas-sac-2026-11-23) | 0.80 | 0.72 | 80% | 3 / $3,160 | WIN (+26) |
-| 2026-11-23 01:10 | NFL | [49ers: Vikings vs. 49ers](https://polymarket.com/event/nfl-min-sf-2026-11-23) | 0.66 | 0.66 | 65% | 5 / $20,493 | WIN (+53) |
-| 2026-11-22 21:10 | NFL | [Jaguars -6.5: Jaguars vs. Giants](https://polymarket.com/event/nfl-jax-nyg-2026-11-22) | 0.49 | 0.49 | – | 4 / $36,609 | LOSS (-100) |
-| 2026-11-22 20:50 | NFL | [Under 46.5: Jaguars vs. Giants](https://polymarket.com/event/nfl-jax-nyg-2026-11-22) | 0.56 | 0.56 | – | 3 / $4,653 | WIN (+80) |
-| 2026-11-22 18:20 | NFL | [Jaguars: Jaguars vs. Giants](https://polymarket.com/event/nfl-jax-nyg-2026-11-22) | 0.71 | 0.72 | 71% | 3 / $19,960 | LOSS (-100) |
