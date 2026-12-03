@@ -14952,8 +14952,8 @@
   "idx": 1,
   "market_type": "child_moneyline",
   "pick": "1win (Map 2)",
-  "pnl_100": null,
-  "result": null,
+  "pnl_100": 75.44,
+  "result": "WIN",
   "sport": "dota2",
   "url": "https://polymarket.com/event/dota2-navi-1win-2026-12-03",
   "venues": {
@@ -14961,6 +14961,7 @@
     "ask": 0.59,
     "ask_size": 663.0,
     "fee": 0.0169,
+    "pnl_100": 64.77,
     "status": "ok",
     "team": "1win",
     "ticker": "KXDOTA2MAP-26DEC0309301WINNAVI-2-1WIN",
@@ -14969,6 +14970,7 @@
    "pmus": {
     "ask": 0.62,
     "market": "astatc-dota2-navi-1win-2026-12-03-game2",
+    "pnl_100": 61.29,
     "raw_ask": 0.39,
     "raw_bid": 0.38,
     "side": 1,
@@ -15356,6 +15358,118 @@
    },
    "pmus": {
     "reason": "404 Client Error: Not Found for url: https://gateway.polymarket.us/v1/events/slug/dota2-ty-playti-2026-12-03",
+    "status": "not_listed"
+   }
+  }
+ },
+ {
+  "alerted_at": "2026-12-03T20:40:20.065200+00:00",
+  "cid": "0x78465bb035e53ec36da23d4db630deb7d2b5e2a5896473f52da0e620e458dd7e",
+  "delay_s": 347,
+  "elite_n": 210,
+  "elite_price": 0.3399,
+  "elite_roi": 0.0754,
+  "elite_ts": "2026-12-03T20:34:33+00:00",
+  "elite_usd": 1672.14,
+  "elite_wallets": [
+   "0xa797d6bd8fe6e404bb4d8e4ab3d97c38336fdede"
+  ],
+  "event_title": "Tottenham Hotspur FC vs. Fulham FC",
+  "fill_price": 0.2,
+  "fill_usd_available": 5077.43,
+  "grade": "B",
+  "id": "0x78465bb0-0-1796330420",
+  "idx": 0,
+  "market_type": "moneyline",
+  "pick": "Yes",
+  "pnl_100": null,
+  "result": null,
+  "sport": "epl",
+  "url": "https://polymarket.com/event/epl-tot-ful-2026-12-03",
+  "venues": {
+   "kalshi": {
+    "reason": "Kalshi has no matching market type",
+    "status": "not_offered"
+   },
+   "pmus": {
+    "reason": "no match-winner market",
+    "status": "no_market"
+   }
+  }
+ },
+ {
+  "alerted_at": "2026-12-03T20:40:20.065200+00:00",
+  "cid": "0xc3b5fbbede7974202e7abd7fd909c09f9404dddc185964dd043a5d9f48688df4",
+  "delay_s": 236,
+  "elite_n": 58,
+  "elite_price": 0.52,
+  "elite_roi": 0.0719,
+  "elite_ts": "2026-12-03T20:36:24+00:00",
+  "elite_usd": 2209.69,
+  "elite_wallets": [
+   "0x7c1ee865a785de4c00ee90ed86a38489fb8bbab3",
+   "0x52d93dcf81444f793dda7fedc370f7a35101fb1a"
+  ],
+  "event_title": "Tottenham Hotspur FC vs. Fulham FC",
+  "fill_price": 0.47,
+  "fill_usd_available": 6269.86,
+  "grade": "B",
+  "id": "0xc3b5fbbe-1-1796330420",
+  "idx": 1,
+  "market_type": "moneyline",
+  "pick": "No",
+  "pnl_100": null,
+  "result": null,
+  "sport": "epl",
+  "url": "https://polymarket.com/event/epl-tot-ful-2026-12-03",
+  "venues": {
+   "kalshi": {
+    "reason": "Kalshi has no matching market type",
+    "status": "not_offered"
+   },
+   "pmus": {
+    "reason": "no match-winner market",
+    "status": "no_market"
+   }
+  }
+ },
+ {
+  "alerted_at": "2026-12-03T20:40:20.065200+00:00",
+  "cid": "0x0178eb24cebad68eba8b7596e68cd47d77000000000000000000000000000000",
+  "delay_s": -55,
+  "elite_n": 1497,
+  "elite_price": 0.5367,
+  "elite_roi": 0.086,
+  "elite_ts": "2026-12-03T20:41:15+00:00",
+  "elite_usd": 7359.52,
+  "elite_wallets": [
+   "0x87da2f16cf98af9b3e2f6ba6d9c4c470815b53d1",
+   "0x5b100dbef7ec223acf02717598789ef90b679659"
+  ],
+  "event_title": "Dota 2: Froglings vs Yellow Submarine (BO3) - DreamLeague Group Stage",
+  "fill_price": 0.59,
+  "fill_usd_available": 4858.01,
+  "grade": "B",
+  "id": "0x0178eb24-0-1796330420",
+  "idx": 0,
+  "market_type": "child_moneyline",
+  "pick": "Froglings (Map 2)",
+  "pnl_100": null,
+  "result": null,
+  "sport": "dota2",
+  "url": "https://polymarket.com/event/dota2-frogli-yes-2026-12-03",
+  "venues": {
+   "kalshi": {
+    "ask": 0.62,
+    "ask_size": 280.0,
+    "fee": 0.0165,
+    "status": "ok",
+    "team": "Froglings",
+    "ticker": "KXDOTA2MAP-26DEC031300YESFRO-2-FRO",
+    "url": "https://kalshi.com/markets/kxdota2map"
+   },
+   "pmus": {
+    "reason": "404 Client Error: Not Found for url: https://gateway.polymarket.us/v1/events/slug/dota2-frogli-yes-2026-12-03",
     "status": "not_listed"
    }
   }
