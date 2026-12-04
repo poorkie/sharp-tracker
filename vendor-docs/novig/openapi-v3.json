@@ -488,6 +488,10 @@
                           "format": "uuid",
                           "type": "string"
                         },
+                        "isWash": {
+                          "description": "Present and true when one trader owned both sides of the match. A wash\nmoves no position. Absent on a real fill.",
+                          "type": "boolean"
+                        },
                         "price": {
                           "description": "Fill price: a decimal string between 0 and 1. It can be better than `limit`.",
                           "type": "string"
@@ -1294,6 +1298,26 @@
         ],
         "type": "object"
       },
+      "EventGame": {
+        "description": "The game an event schedules: its home and away competitors. Match them to\neach outcome's `subjectId` to find a market's home side.",
+        "properties": {
+          "awayCompetitorId": {
+            "description": "ID of the away competitor.",
+            "format": "uuid",
+            "type": "string"
+          },
+          "homeCompetitorId": {
+            "description": "ID of the home competitor.",
+            "format": "uuid",
+            "type": "string"
+          }
+        },
+        "required": [
+          "homeCompetitorId",
+          "awayCompetitorId"
+        ],
+        "type": "object"
+      },
       "EventOrderTerms": {
         "description": "The order that a fill, cancel or reject event names, as it was placed.",
         "properties": {
@@ -1604,6 +1628,10 @@
             "description": "Event ID.",
             "format": "uuid",
             "type": "string"
+          },
+          "game": {
+            "$ref": "#/components/schemas/EventGame",
+            "description": "The event's game. Absent on an event that is not a game, such as a future."
           },
           "league": {
             "description": "A canonical name from `GET /v3/types/leagues`. Absent on an event with no league.",
@@ -2668,6 +2696,10 @@
                     "format": "uuid",
                     "type": "string"
                   },
+                  "isWash": {
+                    "description": "Present and true when one trader owned both sides of the match. A wash\nmoves no position. Absent on a real fill.",
+                    "type": "boolean"
+                  },
                   "price": {
                     "description": "Fill price: a decimal string between 0 and 1. It can be better than `limit`.",
                     "type": "string"
@@ -3073,6 +3105,10 @@
                       "description": "Event ID.",
                       "format": "uuid",
                       "type": "string"
+                    },
+                    "game": {
+                      "$ref": "#/components/schemas/EventGame",
+                      "description": "The event's game. Absent on an event that is not a game, such as a future."
                     },
                     "league": {
                       "description": "A canonical name from `GET /v3/types/leagues`. Absent on an event with no league.",

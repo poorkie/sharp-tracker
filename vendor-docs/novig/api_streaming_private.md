@@ -142,6 +142,10 @@ You can read each event on its own, without matching it to an earlier one.
 > `taker` is `true` when your order took liquidity and `false` when it rested.
 > It matches `taker` from `GET /v3/portfolio/fills`.
 >
+> `isWash: true` appears when you owned both sides of the match, from one account or two of your subaccounts.
+> A real fill has no `isWash`.
+> A wash moves no position, so no `positions` update follows it.
+>
 > `price` is the traded price. It can be better than `limit`, the order's limit price.
 >
 > `qty` is the size of this fill. `remaining` is what still rests after it.

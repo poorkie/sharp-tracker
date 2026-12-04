@@ -293,7 +293,9 @@ An event leaves the catalog when its last market closes. The event history route
 * [List event history](https://docs.novig.com/api-reference/history/list-event-history.md) pages through every event, newest first. It takes `limit` and `after`, like the catalog.
 * [Get an event from history](https://docs.novig.com/api-reference/history/get-an-event-from-history.md) returns one event by ID.
 
-A history market's `eventId` names its event here. Both routes spend the `history` throttle, and a larger page costs more.
+A history market's `eventId` names its event here. A game carries `game.homeCompetitorId` and `game.awayCompetitorId`, as in [Participants](#participants). Match them to each outcome's `subjectId` to find the home side of a market after it leaves the catalog.
+
+Both routes spend the `history` throttle, and a larger page costs more.
 
 ## Trade history
 
