@@ -1,6 +1,6 @@
 # Sharp Tracker: graded record
 
-Updated 2026-12-04 02:40 UTC. Every alert is logged at the price when it fired and graded automatically, losses included. CLV = price at game start minus alert price; consistently positive CLV is the strongest sign of real edge.
+Updated 2026-12-04 02:50 UTC. Every alert is logged at the price when it fired and graded automatically, losses included. CLV = price at game start minus alert price; consistently positive CLV is the strongest sign of real edge.
 
 ## Overall
 | | Record | Units ($100 = 1u) | ROI | Avg CLV | Beat close | Pending |
@@ -31,7 +31,7 @@ Updated 2026-12-04 02:40 UTC. Every alert is logged at the price when it fired a
 |---|---|---|---|---|---|---|---|
 | 2026-12-04 00:20 | NBA | [Cavaliers -5.5: Cavaliers vs. Bulls](https://polymarket.com/event/nba-cle-chi-2026-12-03) | 0.47 | 0.46 | – | 3 / $4,492 | pending |
 | 2026-12-03 23:50 | NHL | [Devils: Devils vs. Senators](https://polymarket.com/event/nhl-nj-ott-2026-12-03) | 0.41 | 0.41 | 43% | 3 / $3,497 | pending |
-| 2026-12-03 21:20 | NBA | [Trail Blazers -10.5: Jazz vs. Trail Blazers](https://polymarket.com/event/nba-uta-por-2026-12-03) | 0.51 | 0.49 | – | 4 / $7,238 | pending |
+| 2026-12-03 21:20 | NBA | [Trail Blazers -10.5: Jazz vs. Trail Blazers](https://polymarket.com/event/nba-uta-por-2026-12-03) | 0.51 | 0.51 | – | 4 / $7,238 | pending |
 | 2026-12-03 21:10 | NFL | [Rams +2.5: Chiefs vs. Rams](https://polymarket.com/event/nfl-kc-la-2026-12-04) | 0.55 | 0.56 | – | 3 / $19,361 | pending |
 | 2026-12-03 20:30 | NHL | [Avalanche: Avalanche vs. Red Wings](https://polymarket.com/event/nhl-col-det-2026-12-03) | 0.56 | 0.56 | 56% | 3 / $6,797 | pending |
 | 2026-12-03 20:30 | NHL | [Rangers: Sharks vs. Rangers](https://polymarket.com/event/nhl-sj-nyr-2026-12-03) | 0.59 | 0.58 | 61% | 4 / $8,445 | pending |
