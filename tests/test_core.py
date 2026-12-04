@@ -576,3 +576,13 @@ def test_venue_quotes_match_kalshi_and_pmus(monkeypatch):
     assert venues.quotes(m2, 1)["pmus"]["ask"] == 0.61
     assert venues.quotes(dict(m, sport="epl"), 0)["kalshi"]["status"] == "not_offered"
     assert venues.pnl_100(0.5, "WIN") == 100.0 and venues.pnl_100(0.5, "LOSS") == -100.0
+
+
+def test_grading_skips_near_zero_cost_positions_and_needs_stake():
+    from sharp import grading
+    rows = [{"condition_id": f"c{i}", "token_id": "t", "event_slug": f"nfl-a-b-2026-11-{i % 28 + 1:02d}",
+             "avg_price": 0.0202, "total_size": 1000, "status": "CLOSED", "realized_pnl": 979.8} for i in range(60)]
+    sports = LIVE_CFG["sports"]
+    assert grading.bets_from_positions(rows, sports, True) == []
+    real = [dict(r, avg_price=0.45) for r in rows]
+    assert len(grading.bets_from_positions(real, sports, True)) == 60

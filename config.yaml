@@ -48,6 +48,9 @@ grading:
   games_only: true
   # A wallet needs at least this many graded bets in a sport.
   min_bets: 25
+  # ...and at least this much money staked in that sport, so a few hundred
+  # dollars of tiny bets can't make someone "Elite".
+  min_staked: 1000
   # Shrinkage: every wallet starts as if it had this many bets at
   # prior_roi. Small samples get pulled hard toward that; a lucky
   # 8-2 run does not make someone sharp.

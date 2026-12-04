@@ -34,6 +34,9 @@ class Bet:
     won: bool
 
 
+MIN_AVG_PRICE = 0.03
+
+
 def bets_from_positions(rows: list[dict], sports: dict, games_only: bool) -> list[Bet]:
     """Turn v2 position rows (CLOSED + REDEEMABLE) into resolved bets."""
     seen: set[tuple] = set()
@@ -53,6 +56,12 @@ def bets_from_positions(rows: list[dict], sports: dict, games_only: bool) -> lis
         size = float(r.get("total_size") or 0)
         cost = size * avg or float(r.get("total_cost_usdc") or 0)
         if cost < 1 or not (0 < avg < 1):
+            continue
+        # Positions with a cost of 1-3c that "win" are almost never real bets:
+        # Polymarket records some received/converted shares at a near-zero
+        # cost (e.g. a wallet holding 100+ NFL "2H Spread" positions all at
+        # 2.02c, with no trades behind them). Skip them.
+        if avg < MIN_AVG_PRICE:
             continue
         status = (r.get("status") or "").upper()
         if status == "CLOSED":
@@ -101,7 +110,7 @@ def grade_bets(bets: list[Bet], sport: str, cfg: dict) -> Grade:
     hit = sum(x.won for x in b) / n if n else 0.0
     avg_p = sum(x.entry_price for x in b) / n if n else 0.0
     tier = "NONE"
-    if n >= cfg["min_bets"]:
+    if n >= cfg["min_bets"] and staked >= cfg.get("min_staked", 0):
         if shrunk >= cfg["elite"]["min_roi"] and t >= cfg["elite"]["min_t"]:
             tier = "ELITE"
         elif shrunk >= cfg["sharp"]["min_roi"] and t >= cfg["sharp"]["min_t"]:
