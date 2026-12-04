@@ -15635,8 +15635,8 @@
   "idx": 0,
   "market_type": "moneyline",
   "pick": "Panthers",
-  "pnl_100": null,
-  "result": null,
+  "pnl_100": 72.41,
+  "result": "WIN",
   "sport": "nhl",
   "url": "https://polymarket.com/event/nhl-fla-tor-2026-12-03",
   "venues": {
@@ -15644,6 +15644,7 @@
     "ask": 0.59,
     "ask_size": 2100.06,
     "fee": 0.0169,
+    "pnl_100": 64.77,
     "status": "ok",
     "team": "Florida",
     "ticker": "KXNHLGAME-26DEC03FLATOR-FLA",
@@ -15652,6 +15653,7 @@
    "pmus": {
     "ask": 0.59,
     "market": "aec-nhl-fla-tor-2026-12-03",
+    "pnl_100": 69.49,
     "raw_ask": 0.59,
     "raw_bid": 0.58,
     "side": 0,
@@ -15960,6 +15962,51 @@
    "pmus": {
     "reason": "404 Client Error: Not Found for url: https://gateway.polymarket.us/v1/events/slug/nhl-wsh-edm-2026-12-03",
     "status": "not_listed"
+   }
+  }
+ },
+ {
+  "alerted_at": "2026-12-04T03:00:24.761491+00:00",
+  "cid": "0xfca13e084146ec6a34b6c6e48e62813486e939e0b5b649ad063b42dbbfdd7431",
+  "delay_s": 119,
+  "elite_n": 97,
+  "elite_price": 0.89,
+  "elite_roi": 0.1174,
+  "elite_ts": "2026-12-04T02:58:25+00:00",
+  "elite_usd": 890.0,
+  "elite_wallets": [
+   "0xebe6d42fbbd15b89ef9af70e459dd05e20679278"
+  ],
+  "event_title": "Islanders vs. Flyers",
+  "fill_price": 0.94,
+  "fill_usd_available": 335.58,
+  "grade": "B",
+  "id": "0xfca13e08-0-1796353224",
+  "idx": 0,
+  "market_type": "moneyline",
+  "pick": "Islanders",
+  "pnl_100": null,
+  "result": null,
+  "sport": "nhl",
+  "url": "https://polymarket.com/event/nhl-nyi-phi-2026-12-03",
+  "venues": {
+   "kalshi": {
+    "ask": 0.93,
+    "ask_size": 699.39,
+    "fee": 0.0046,
+    "status": "ok",
+    "team": "New York I",
+    "ticker": "KXNHLGAME-26DEC03NYIPHI-NYI",
+    "url": "https://kalshi.com/markets/kxnhlgame"
+   },
+   "pmus": {
+    "ask": 0.93,
+    "market": "aec-nhl-nyi-phi-2026-12-03",
+    "raw_ask": 0.93,
+    "raw_bid": 0.92,
+    "side": 0,
+    "status": "ok",
+    "url": "https://polymarket.us/event/nhl-nyi-phi-2026-12-03"
    }
   }
  }
