@@ -143,6 +143,7 @@ footer{color:var(--dim);font-size:12px;margin-top:40px;border-top:1px solid var(
     <h2>By grade</h2>
     <p class="note"><b>Grade A</b> = Dota 2, LoL or tennis with 2+ Elites on the same side, or any sport with 3+, and the price still within 3¢ of the Elites'. Picks start as B and move up to A when the 2nd/3rd Elite joins; Grade A is graded at the price at that moment. Rules set Dec 2, 2026; only picks from then on count here. Phone alerts go out for Grade A only.</p>
     <div class="tw"><table id="ig-grade"></table></div>
+    <p class="note" id="ig-watcher"></p>
     <h2>Auto-bets on Kalshi</h2>
     <p class="note" id="ab-rules"></p>
     <div class="tw"><table id="ab-sum"></table></div>
@@ -346,6 +347,11 @@ function renderIngame() {
     if (v.status === "ok") return `<a href="${esc(v.url)}" target="_blank" rel="noopener" class="${v.ask + (v.fee || 0) <= e.fill_price ? "pos" : ""}">${cents(v.ask)}</a>${v.pnl_100 != null && e.result !== "VOID" ? ` <span class="${sign(v.pnl_100)}" style="font-size:11px">${v.pnl_100 > 0 ? "+" : ""}${Math.round(v.pnl_100)}</span>` : ""}`;
     return `<span class="mute" style="font-size:11px" title="${esc(v.reason || "")}">${esc({no_liquidity: "no offers", not_listed: "not listed", no_match: "not found", not_offered: "n/a", no_market: "n/a", error: "error"}[v.status] || v.status)}</span>`; };
   $("#ig-grade").innerHTML = gradeRows(ig.by_grade);
+  const Wt = ig.watcher || {};
+  if (Wt.alive_at) { const mins = Math.round((Date.now() - new Date(Wt.alive_at)) / 60000);
+    $("#ig-watcher").innerHTML = mins <= 75
+      ? `⚡ <b>Real-time watcher online</b>: checked in ${mins} min ago · ${Wt.live_markets} live markets · ${Wt.elite_wallets} Elite wallets · auto-bet: ${esc(Wt.autobet)} · phone alerts: ${Wt.alerts ? "on" : "off"}`
+      : `⚠️ <b>Real-time watcher hasn't checked in for ${mins} min.</b> Check the Railway logs.`; }
   const AB = ig.autobet || {}, C = AB.config || {};
   $("#ab-rules").innerHTML = !C.enabled ? "<b>Auto-betting is off.</b>" :
     `<b>${C.mode === "live" ? "🟢 LIVE: real bets" : "🟡 PRACTICE: no real orders, just what it would have bought at Kalshi's real price"}</b>. Bets only ${esc((C.sports || []).join(", ").toUpperCase())} picks with ${C.min_elites}+ Elites at ${Math.round((C.price_band || [0, 0])[0] * 100)}–${Math.round((C.price_band || [0, 0])[1] * 100)}¢, if Kalshi is at most 3¢ above the price the pick was logged at. $${C.stake_usd} per bet, stops for the day at $${C.daily_loss_limit} lost or at risk, or ${C.max_bets_per_day} bets. Fees included.`;

@@ -400,7 +400,7 @@ def main():
                    activity.feed(act_log, by_cid, grades, entity,
                                  {f"{e['condition_id']}:{e['outcome_index']}" for e in book},
                                  min_usd=cfg["min_trade_usd"]),
-                   {**ingame.site_data(ig_book), "autobet": {
+                   {**ingame.site_data(ig_book), "watcher": load("worker_status.json", {}), "autobet": {
                        "summary": autobet.summary(bets), "recent": bets[-60:][::-1],
                        "config": {k: (cfg.get("autobet") or {}).get(k) for k in
                                   ("enabled", "mode", "sports", "min_elites", "price_band", "stake_usd",

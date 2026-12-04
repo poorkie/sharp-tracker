@@ -145,6 +145,7 @@ class State:
         self.loops = self.trades_seen = self.elite_seen = 0
         self.bets: list = []
         self.kalshi = None
+        self.status_at = 0.0
 
     def refresh(self) -> None:
         now = datetime.now(timezone.utc)
@@ -176,6 +177,18 @@ class State:
         n_elite = sum(any(g.get("tier") == "ELITE" for g in v.values()) for v in self.grades.values())
         log.info("refreshed: %d live markets, %d Elite wallets, %d picks known (%d before)",
                  len(self.live), n_elite, len(self.book), len(seen))
+        if time.time() - self.status_at > 3600 and not DRY:
+            a = self.cfg.get("autobet") or {}
+            status = {"alive_at": now.isoformat(), "live_markets": len(self.live), "elite_wallets": n_elite,
+                      "autobet": (os.environ.get("AUTOBET_MODE") or a.get("mode", "practice")) if a.get("enabled") else "off",
+                      "kalshi_key": bool(self.kalshi), "alerts": bool(os.environ.get("NTFY_TOPIC"))}
+            try:
+                _, sha = gh_read("state/worker_status.json", {})
+                gh_write("state/worker_status.json", status, sha, "watcher check-in")
+                self.status_at = time.time()
+                log.info("GitHub save check: OK (token can save picks)")
+            except Exception as e:
+                log.error("GitHub save check FAILED: %s (check GITHUB_TOKEN: Contents read/write on %s)", e, REPO)
 
 
 def loop_once(st: State, channels: list[str]) -> list[dict]:
