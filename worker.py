@@ -179,7 +179,16 @@ class State:
                  len(self.live), n_elite, len(self.book), len(seen))
         if time.time() - self.status_at > 3600 and not DRY:
             a = self.cfg.get("autobet") or {}
+            bal = None
+            if self.kalshi:
+                try:
+                    bal = self.kalshi.balance()
+                    log.info("Kalshi key works: balance $%.2f", bal)
+                except Exception as e:
+                    bal = f"error: {str(e)[:150]}"
+                    log.error("Kalshi key check FAILED: %s", e)
             status = {"alive_at": now.isoformat(), "live_markets": len(self.live), "elite_wallets": n_elite,
+                      "kalshi_balance": bal,
                       "autobet": (os.environ.get("AUTOBET_MODE") or a.get("mode", "practice")) if a.get("enabled") else "off",
                       "kalshi_key": bool(self.kalshi), "alerts": bool(os.environ.get("NTFY_TOPIC"))}
             try:
