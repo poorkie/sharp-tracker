@@ -16236,8 +16236,8 @@
   "idx": 0,
   "market_type": "child_moneyline",
   "pick": "Natus Vincere (Map 1)",
-  "pnl_100": null,
-  "result": null,
+  "pnl_100": 156.41,
+  "result": "WIN",
   "sport": "dota2",
   "url": "https://polymarket.com/event/dota2-navi-ts8-2026-12-04",
   "venues": {
@@ -16245,6 +16245,7 @@
     "ask": 0.38,
     "ask_size": 358.0,
     "fee": 0.0165,
+    "pnl_100": 152.21,
     "status": "ok",
     "team": "Natus Vincere",
     "ticker": "KXDOTA2MAP-26DEC040600TSNAVI-1-NAVI",
@@ -17109,6 +17110,41 @@
     "side": 1,
     "status": "ok",
     "url": "https://polymarket.us/event/dota2-liquid-og-2026-12-04"
+   }
+  }
+ },
+ {
+  "alerted_at": "2026-12-04T16:30:20.511973+00:00",
+  "cid": "0x01c3bd3b2cd5d67d381b791b43dfcda7a9000000000000000000000000000000",
+  "delay_s": 353,
+  "elite_n": 1039,
+  "elite_price": 0.9144,
+  "elite_roi": 0.1324,
+  "elite_ts": "2026-12-04T16:24:27+00:00",
+  "elite_usd": 245.98,
+  "elite_wallets": [
+   "0x57b43e50ae399c3d859167abb80d9b7d7a8fda40"
+  ],
+  "event_title": "Hersonissos 5: Lorenzo Angelini vs Sergey Fomin",
+  "fill_price": 0.63,
+  "fill_usd_available": 68.04,
+  "grade": "B",
+  "id": "0x01c3bd3b-1-1796401820",
+  "idx": 1,
+  "market_type": "moneyline",
+  "pick": "Sergey Fomin",
+  "pnl_100": null,
+  "result": null,
+  "sport": "atp",
+  "url": "https://polymarket.com/event/atp-angelin-fomin-2026-12-05",
+  "venues": {
+   "kalshi": {
+    "reason": "game not found open on Kalshi",
+    "status": "no_match"
+   },
+   "pmus": {
+    "reason": "404 Client Error: Not Found for url: https://gateway.polymarket.us/v1/events/slug/atp-angelin-fomin-2026-12-05",
+    "status": "not_listed"
    }
   }
  }
