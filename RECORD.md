@@ -1,6 +1,6 @@
 # Sharp Tracker: graded record
 
-Updated 2026-12-04 22:00 UTC. Every alert is logged at the price when it fired and graded automatically, losses included. CLV = price at game start minus alert price; consistently positive CLV is the strongest sign of real edge.
+Updated 2026-12-04 22:10 UTC. Every alert is logged at the price when it fired and graded automatically, losses included. CLV = price at game start minus alert price; consistently positive CLV is the strongest sign of real edge.
 
 ## Overall
 | | Record | Units ($100 = 1u) | ROI | Avg CLV | Beat close | Pending |
@@ -31,7 +31,7 @@ Updated 2026-12-04 22:00 UTC. Every alert is logged at the price when it fired a
 | Alerted (UTC) | Sport | Pick | Entry | Close | Books fair | Sharps | Result |
 |---|---|---|---|---|---|---|---|
 | 2026-12-04 20:00 | ATP | [Felipe Meligeni Alves: Bogota 2: Nicolas Jarry vs Felipe Meligeni Alves](https://polymarket.com/event/atp-jarry-alves-2026-12-04) | 0.49 | 0.49 | – | 3 / $10,639 | pending |
-| 2026-12-04 16:30 | NBA | [Over 225.5: Spurs vs. Mavericks](https://polymarket.com/event/nba-sas-dal-2026-12-04) | 0.46 | 0.47 | – | 3 / $6,760 | pending |
+| 2026-12-04 16:30 | NBA | [Over 225.5: Spurs vs. Mavericks](https://polymarket.com/event/nba-sas-dal-2026-12-04) | 0.46 | 0.48 | – | 3 / $6,760 | pending |
 | 2026-12-04 13:40 | DOTA2 | [Team Nemesis: Dota 2: Team Nemesis vs LEGION (BO3) - DreamLeague Group Stage](https://polymarket.com/event/dota2-nem-legion1-2026-12-04) | 0.55 | 0.55 | – | 3 / $6,195 | LOSS (-100) |
 | 2026-12-04 00:20 | NBA | [Cavaliers -5.5: Cavaliers vs. Bulls](https://polymarket.com/event/nba-cle-chi-2026-12-03) | 0.47 | 0.46 | – | 3 / $4,492 | WIN (+111) |
 | 2026-12-03 23:50 | NHL | [Devils: Devils vs. Senators](https://polymarket.com/event/nhl-nj-ott-2026-12-03) | 0.41 | 0.41 | 43% | 3 / $3,497 | WIN (+141) |
