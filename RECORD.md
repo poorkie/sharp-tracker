@@ -1,23 +1,23 @@
 # Sharp Tracker: graded record
 
-Updated 2026-12-04 23:10 UTC. Every alert is logged at the price when it fired and graded automatically, losses included. CLV = price at game start minus alert price; consistently positive CLV is the strongest sign of real edge.
+Updated 2026-12-04 23:20 UTC. Every alert is logged at the price when it fired and graded automatically, losses included. CLV = price at game start minus alert price; consistently positive CLV is the strongest sign of real edge.
 
 ## Overall
 | | Record | Units ($100 = 1u) | ROI | Avg CLV | Beat close | Pending |
 |---|---|---|---|---|---|---|
-| All alerts | 71-72 | -7.52u | -5.3% | -0.2¢ | 36% | 3 |
+| All alerts | 71-72 | -7.52u | -5.3% | -0.2¢ | 35% | 2 |
 
 ## By signal
 | | Record | Units ($100 = 1u) | ROI | Avg CLV | Beat close | Pending |
 |---|---|---|---|---|---|---|
 | CONSENSUS | 5-5 | -1.90u | -19.0% | +0.4¢ | 30% | 0 |
 | ELITE | 9-12 | -5.00u | -23.8% | -0.6¢ | 29% | 0 |
-| ELITE_CONSENSUS | 57-55 | -0.62u | -0.5% | -0.2¢ | 38% | 3 |
+| ELITE_CONSENSUS | 57-55 | -0.62u | -0.5% | -0.2¢ | 37% | 2 |
 
 ## By sport
 | | Record | Units ($100 = 1u) | ROI | Avg CLV | Beat close | Pending |
 |---|---|---|---|---|---|---|
-| ATP | 2-0 | +1.94u | +97.0% | +1.8¢ | 50% | 1 |
+| ATP | 2-0 | +1.94u | +97.0% | +1.2¢ | 33% | 0 |
 | CBB | 0-1 | -1.00u | -100.0% | +0.0¢ | 0% | 0 |
 | CFB | 1-0 | +1.60u | +159.7% | +4.0¢ | 100% | 0 |
 | DOTA2 | 0-1 | -1.00u | -100.0% | +0.0¢ | 0% | 0 |
@@ -31,7 +31,7 @@ Updated 2026-12-04 23:10 UTC. Every alert is logged at the price when it fired a
 | Alerted (UTC) | Sport | Pick | Entry | Close | Books fair | Sharps | Result |
 |---|---|---|---|---|---|---|---|
 | 2026-12-04 22:40 | NBA | [Under 226.5: 76ers vs. Hawks](https://polymarket.com/event/nba-phi-atl-2026-12-04) | 0.51 | 0.52 | – | 3 / $2,550 | pending |
-| 2026-12-04 20:00 | ATP | [Felipe Meligeni Alves: Bogota 2: Nicolas Jarry vs Felipe Meligeni Alves](https://polymarket.com/event/atp-jarry-alves-2026-12-04) | 0.49 | 0.49 | – | 3 / $10,639 | pending |
+| 2026-12-04 20:00 | ATP | [Felipe Meligeni Alves: Bogota 2: Nicolas Jarry vs Felipe Meligeni Alves](https://polymarket.com/event/atp-jarry-alves-2026-12-04) | 0.49 | 0.49 | – | 3 / $10,639 | VOID (+0) |
 | 2026-12-04 16:30 | NBA | [Over 225.5: Spurs vs. Mavericks](https://polymarket.com/event/nba-sas-dal-2026-12-04) | 0.46 | 0.48 | – | 5 / $14,926 | pending |
 | 2026-12-04 13:40 | DOTA2 | [Team Nemesis: Dota 2: Team Nemesis vs LEGION (BO3) - DreamLeague Group Stage](https://polymarket.com/event/dota2-nem-legion1-2026-12-04) | 0.55 | 0.55 | – | 3 / $6,195 | LOSS (-100) |
 | 2026-12-04 00:20 | NBA | [Cavaliers -5.5: Cavaliers vs. Bulls](https://polymarket.com/event/nba-cle-chi-2026-12-03) | 0.47 | 0.46 | – | 3 / $4,492 | WIN (+111) |
