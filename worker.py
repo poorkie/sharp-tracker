@@ -248,6 +248,10 @@ def main() -> None:
              REPO, "set" if os.environ.get("NTFY_TOPIC") else "MISSING")
     if not TOKEN and not DRY:
         log.warning("GITHUB_TOKEN not set: picks can't be saved (set DRY_RUN=1 to silence)")
+    if channels:
+        notify.send(channels, "Sharper Sharp watcher started",
+                    "Phone alerts are working. Grade A in-game picks and auto-bets will show up here.",
+                    "https://sharpersharp.com/#ingame")
     st = State(cfg)
     started = time.time()
     total = 0
