@@ -166,8 +166,9 @@ def loop_once(st: State, channels: list[str]) -> list[dict]:
         e["source"] = "live"
         log.info("PICK %s %s @ %.2f (Elite %.2f, %ds after)", e["sport"], e["pick"],
                  e["fill_price"], e["elite_price"], e["delay_s"])
-        if channels:
+        if channels and e.get("grade", "B") in ig.get("alert_grades", ["A"]):
             title, body = ingame.format_alert(e)
+            title = f"Grade {e.get('grade', 'B')} · " + title
             notify.send(channels, title, body, e["url"])
     if new:
         save_live(new)
