@@ -188,7 +188,14 @@ class State:
                 self.status_at = time.time()
                 log.info("GitHub save check: OK (token can save picks)")
             except Exception as e:
-                log.error("GitHub save check FAILED: %s (check GITHUB_TOKEN: Contents read/write on %s)", e, REPO)
+                detail = ""
+                if isinstance(e, requests.HTTPError) and e.response is not None:
+                    try:
+                        detail = e.response.json().get("message", "")
+                    except Exception:
+                        detail = e.response.text[:120]
+                log.error("GitHub save check FAILED: %s | GitHub says: %s | token %s", e, detail,
+                          f"present ({len(TOKEN)} chars, starts {TOKEN[:11]}…)" if TOKEN else "MISSING in this deployment")
 
 
 def loop_once(st: State, channels: list[str]) -> list[dict]:
@@ -237,6 +244,8 @@ def main() -> None:
     logging.basicConfig(level=logging.INFO, format="%(asctime)s %(levelname)s %(name)s: %(message)s")
     cfg = yaml.safe_load((ROOT / "config.yaml").read_text())
     channels = ["ntfy"] if os.environ.get("NTFY_TOPIC") else []
+    log.info("GITHUB_TOKEN %s, GITHUB_REPO %s, NTFY_TOPIC %s", f"present ({len(TOKEN)} chars)" if TOKEN else "MISSING",
+             REPO, "set" if os.environ.get("NTFY_TOPIC") else "MISSING")
     if not TOKEN and not DRY:
         log.warning("GITHUB_TOKEN not set: picks can't be saved (set DRY_RUN=1 to silence)")
     st = State(cfg)
