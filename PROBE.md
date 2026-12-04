@@ -1,0 +1,11 @@
+145 positions
+2H spread (airdrop-like): 99 positions (1 open), settled 98: 98W 0L, staked $0, pnl $32,346, avg price 0.020
+any-other-score No: 41 positions (0 open), settled 41: 41W 0L, staked $0, pnl $2,179, avg price 0.977
+other: Ravens vs. Texans: O/U 54.5: 1 positions (0 open), settled 1: 1W 0L, staked $0, pnl $132, avg price 0.020
+other: Raiders vs. Browns: O/U 64.5: 1 positions (0 open), settled 1: 1W 0L, staked $0, pnl $132, avg price 0.020
+other: Commanders vs. Cardinals: O/U 52.5: 1 positions (0 open), settled 1: 1W 0L, staked $0, pnl $132, avg price 0.020
+other: Ravens vs. Texans: O/U 48.5: 1 positions (0 open), settled 1: 1W 0L, staked $0, pnl $132, avg price 0.020
+other: Saints vs. Bengals: O/U 48.5: 1 positions (0 open), settled 1: 1W 0L, staked $0, pnl $88, avg price 0.020
+first entry: 1794951080
+
+exact-score markets listed (37): ['Tottenham Hotspur FC 0 - 0 Fulham FC', 'Tottenham Hotspur FC 0 - 1 Fulham FC', 'Tottenham Hotspur FC 1 - 0 Fulham FC', 'Tottenham Hotspur FC 0 - 2 Fulham FC', 'Tottenham Hotspur FC 1 - 1 Fulham FC', 'Tottenham Hotspur FC 2 - 0 Fulham FC', 'Tottenham Hotspur FC 0 - 3 Fulham FC', 'Tottenham Hotspur FC 1 - 2 Fulham FC', 'Tottenham Hotspur FC 2 - 1 Fulham FC', 'Tottenham Hotspur FC 3 - 0 Fulham FC', 'Tottenham Hotspur FC 0 - 4 Fulham FC', 'Tottenham Hotspur FC 1 - 3 Fulham FC', 'Tottenham Hotspur FC 2 - 2 Fulham FC', 'Tottenham Hotspur FC 3 - 1 Fulham FC', 'Tottenham Hotspur FC 4 - 0 Fulham FC', 'Tottenham Hotspur FC 0 - 5 Fulham FC', 'Tottenham Hotspur FC 1 - 4 Fulham FC', 'Tottenham Hotspur FC 2 - 3 Fulham FC', 'Tottenham Hotspur FC 3 - 2 Fulham FC', 'Tottenham Hotspur FC 4 - 1 Fulham FC', 'Tottenham Hotspur FC 5 - 0 Fulham FC', 'Tottenham Hotspur FC 1 - 5 Fulham FC', 'Tottenham Hotspur FC 2 - 4 Fulham FC', 'Tottenham Hotspur FC 3 - 3 Fulham FC', 'Tottenham Hotspur FC 4 - 2 Fulham FC', 'Tottenham Hotspur FC 5 - 1 Fulham FC', 'Tottenham Hotspur FC 2 - 5 Fulham FC', 'Tottenham Hotspur FC 3 - 4 Fulham FC', 'Tottenham Hotspur FC 4 - 3 Fulham FC', 'Tottenham Hotspur FC 5 - 2 Fulham FC', 'Tottenham Hotspur FC 3 - 5 Fulham FC', 'Tottenham Hotspur FC 4 - 4 Fulham FC', 'Tottenham Hotspur FC 5 - 3 Fulham FC', 'Tottenham Hotspur FC 4 - 5 Fulham FC', 'Tottenham Hotspur FC 5 - 4 Fulham FC', 'Tottenham Hotspur FC 5 - 5 Fulham FC', 'Any Other Score']
