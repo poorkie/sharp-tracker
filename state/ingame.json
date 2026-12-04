@@ -15099,8 +15099,8 @@
   "idx": 0,
   "market_type": "child_moneyline",
   "pick": "LEGION (Map 1)",
-  "pnl_100": null,
-  "result": null,
+  "pnl_100": 127.27,
+  "result": "WIN",
   "sport": "dota2",
   "url": "https://polymarket.com/event/dota2-legion1-tt2-2026-12-03",
   "venues": {
@@ -15108,6 +15108,7 @@
     "ask": 0.45,
     "ask_size": 2237.0,
     "fee": 0.0173,
+    "pnl_100": 114.0,
     "status": "ok",
     "team": "LEGION",
     "ticker": "KXDOTA2MAP-26DEC031300TTLEG-1-LEG",
@@ -15603,6 +15604,51 @@
    "pmus": {
     "reason": "no match-winner market",
     "status": "no_market"
+   }
+  }
+ },
+ {
+  "alerted_at": "2026-12-04T00:10:17.582794+00:00",
+  "cid": "0xab9fb8ff43e9399e36e3f3b34b00a07db08c2f1954f49861079e0d27738e7d69",
+  "delay_s": 332,
+  "elite_n": 1145,
+  "elite_price": 0.59,
+  "elite_roi": 0.1574,
+  "elite_ts": "2026-12-04T00:04:45+00:00",
+  "elite_usd": 2891.0,
+  "elite_wallets": [
+   "0x3e04fbc51adb75418129f6ce2091ae633070564d"
+  ],
+  "event_title": "Panthers vs. Maple Leafs",
+  "fill_price": 0.58,
+  "fill_usd_available": 310.75,
+  "grade": "B",
+  "id": "0xab9fb8ff-0-1796343017",
+  "idx": 0,
+  "market_type": "moneyline",
+  "pick": "Panthers",
+  "pnl_100": null,
+  "result": null,
+  "sport": "nhl",
+  "url": "https://polymarket.com/event/nhl-fla-tor-2026-12-03",
+  "venues": {
+   "kalshi": {
+    "ask": 0.59,
+    "ask_size": 2100.06,
+    "fee": 0.0169,
+    "status": "ok",
+    "team": "Florida",
+    "ticker": "KXNHLGAME-26DEC03FLATOR-FLA",
+    "url": "https://kalshi.com/markets/kxnhlgame"
+   },
+   "pmus": {
+    "ask": 0.59,
+    "market": "aec-nhl-fla-tor-2026-12-03",
+    "raw_ask": 0.59,
+    "raw_bid": 0.58,
+    "side": 0,
+    "status": "ok",
+    "url": "https://polymarket.us/event/nhl-fla-tor-2026-12-03"
    }
   }
  }
