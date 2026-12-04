@@ -38,7 +38,8 @@ KALSHI_SERIES = {
     ("cbb", "moneyline"): "KXNCAAMBGAME", ("atp", "moneyline"): "KXATPMATCH",
     ("wta", "moneyline"): "KXWTAMATCH",
 }
-KALSHI_FEE_RATE = 0.07          # taker fee ~ 0.07 x P x (1-P) per $1 contract
+KALSHI_FEE_RATE = 0.07
+PMUS_FEE_RATE = 0.095          # taker fee ~ 0.07 x P x (1-P) per $1 contract
 
 _cache: dict[str, tuple[float, list]] = {}
 
@@ -101,7 +102,8 @@ def pmus_quote(m: dict, idx: int) -> dict:
            "url": f"https://polymarket.us/event/{slug}"}
     if not price or price >= 0.995:
         return {**rec, "status": "no_liquidity"}
-    return {**rec, "status": "ok", "ask": round(price, 4)}
+    # Polymarket US taker fee: 0.095 x p x (1-p) per $1 contract (under $10k/month volume)
+    return {**rec, "status": "ok", "ask": round(price, 4), "fee": round(PMUS_FEE_RATE * price * (1 - price), 4)}
 
 
 # ---------------- Kalshi ----------------
