@@ -6,6 +6,7 @@ import pytest
 from sharp import autobet
 
 CFG = {"autobet": {"enabled": True, "mode": "practice", "sports": ["dota2", "lol", "atp", "wta"], "min_elites": 3,
+                   "max_under_ref": 0.10,
                    "price_band": [0.35, 0.65], "max_over_ref": 0.03, "stake_usd": 5, "daily_loss_limit": 50,
                    "max_bets_per_day": 10}}
 NOW = datetime(2026, 12, 4, 14, 0, tzinfo=timezone.utc)
@@ -79,3 +80,8 @@ def test_signature_verifies():
                             padding.PSS(mgf=padding.MGF1(hashes.SHA256()), salt_length=padding.PSS.DIGEST_LENGTH),
                             hashes.SHA256())
     assert h["KALSHI-ACCESS-KEY"] == "kid"
+
+
+def test_skips_suspiciously_cheap_kalshi():
+    b = autobet.maybe_bet(pick(fill_price=0.54), MKT, CFG, [], None, NOW, q(0.38))
+    assert "possible mismatch" in b["skipped"] and not b["filled"]

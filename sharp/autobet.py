@@ -156,6 +156,13 @@ def maybe_bet(pick: dict, market: dict | None, cfg: dict, log_: list, client: "K
         entry["skipped"] = f"Kalshi price {ask:.2f} above limit {limit:.2f}"
         log_.append(entry)
         return entry
+    if ask < entry["ref_price"] - a.get("max_under_ref", 0.10):
+        # a much cheaper Kalshi price usually means a mismatch or a stale
+        # quote mid-game, not a gift: don't bet it
+        entry["skipped"] = (f"Kalshi {ask:.2f} is {100 * (entry['ref_price'] - ask):.0f}c below the logged price "
+                            f"{entry['ref_price']:.2f}: possible mismatch")
+        log_.append(entry)
+        return entry
     count = max(1, math.floor(a["stake_usd"] / limit))
     if mode != "live":
         avail = int(q.get("ask_size") or 0)
