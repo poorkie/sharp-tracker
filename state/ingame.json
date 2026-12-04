@@ -16465,6 +16465,9 @@
   }
  },
  {
+  "a_at": "2026-12-04T12:20:16.898370+00:00",
+  "a_elites": 2,
+  "a_price": 0.34,
   "alerted_at": "2026-12-04T12:10:19.442512+00:00",
   "cid": "0x0173a41f10e505d9cf8f31dbdb2f266c9f000000000000000000000000000000",
   "delay_s": 493,
@@ -16472,14 +16475,15 @@
   "elite_price": 0.38,
   "elite_roi": 0.2736,
   "elite_ts": "2026-12-04T12:02:06+00:00",
-  "elite_usd": 1173.43,
+  "elite_usd": 1903.44,
   "elite_wallets": [
-   "0xecc1a819084d80c7e53191eb2a59c1f6c2589717"
+   "0xecc1a819084d80c7e53191eb2a59c1f6c2589717",
+   "0x40ce68f1564f3c751b12d88a393d8cc0651dbf90"
   ],
   "event_title": "Dota 2: RISE vs Aurora (BO3) - DreamLeague Group Stage",
   "fill_price": 0.39,
   "fill_usd_available": 559.81,
-  "grade": "B",
+  "grade": "A",
   "id": "0x0173a41f-0-1796386219",
   "idx": 0,
   "market_type": "child_moneyline",
@@ -16500,6 +16504,87 @@
    },
    "pmus": {
     "reason": "404 Client Error: Not Found for url: https://gateway.polymarket.us/v1/events/slug/dota2-rise1-aur1-2026-12-04",
+    "status": "not_listed"
+   }
+  }
+ },
+ {
+  "alerted_at": "2026-12-04T12:20:16.898370+00:00",
+  "cid": "0x01616761d6ea33f4d0d17b6267813af158000000000000000000000000000000",
+  "delay_s": 300,
+  "elite_n": 276,
+  "elite_price": 0.4,
+  "elite_roi": 0.0724,
+  "elite_ts": "2026-12-04T12:15:16+00:00",
+  "elite_usd": 299.2,
+  "elite_wallets": [
+   "0x03d985ecd892054d9bebe5631f88c454505cf376"
+  ],
+  "event_title": "Dota 2: RISE vs Aurora (BO3) - DreamLeague Group Stage",
+  "fill_price": 0.47,
+  "fill_usd_available": 732.22,
+  "grade": "B",
+  "id": "0x01616761-1-1796386816",
+  "idx": 1,
+  "market_type": "moneyline",
+  "pick": "Aurora",
+  "pnl_100": null,
+  "result": null,
+  "sport": "dota2",
+  "url": "https://polymarket.com/event/dota2-rise1-aur1-2026-12-04",
+  "venues": {
+   "kalshi": {
+    "ask": 0.44,
+    "ask_size": 97.82,
+    "fee": 0.0172,
+    "status": "ok",
+    "team": "Aurora",
+    "ticker": "KXDOTA2GAME-26DEC040600AURRISE-AUR",
+    "url": "https://kalshi.com/markets/kxdota2game"
+   },
+   "pmus": {
+    "reason": "404 Client Error: Not Found for url: https://gateway.polymarket.us/v1/events/slug/dota2-rise1-aur1-2026-12-04",
+    "status": "not_listed"
+   }
+  }
+ },
+ {
+  "alerted_at": "2026-12-04T12:20:16.898370+00:00",
+  "cid": "0x015da4c724accd0c3604d4da8ec452e738000000000000000000000000000000",
+  "delay_s": 274,
+  "elite_n": 532,
+  "elite_price": 0.67,
+  "elite_roi": 0.124,
+  "elite_ts": "2026-12-04T12:15:42+00:00",
+  "elite_usd": 13967.52,
+  "elite_wallets": [
+   "0x5b100dbef7ec223acf02717598789ef90b679659",
+   "0xe16d3f2a5807999b358affd9445c3a09e45e5e30"
+  ],
+  "event_title": "Dota 2: Team Lynx vs HULIGANI (BO3) - DreamLeague Group Stage",
+  "fill_price": 0.71,
+  "fill_usd_available": 1441.9,
+  "grade": "B",
+  "id": "0x015da4c7-1-1796386816",
+  "idx": 1,
+  "market_type": "child_moneyline",
+  "pick": "HULIGANI (Map 2)",
+  "pnl_100": null,
+  "result": null,
+  "sport": "dota2",
+  "url": "https://polymarket.com/event/dota2-lynx-huliga-2026-12-04",
+  "venues": {
+   "kalshi": {
+    "ask": 0.7,
+    "ask_size": 184.0,
+    "fee": 0.0147,
+    "status": "ok",
+    "team": "HULIGANI",
+    "ticker": "KXDOTA2MAP-26DEC040600HULLYNX-2-HUL",
+    "url": "https://kalshi.com/markets/kxdota2map"
+   },
+   "pmus": {
+    "reason": "404 Client Error: Not Found for url: https://gateway.polymarket.us/v1/events/slug/dota2-lynx-huliga-2026-12-04",
     "status": "not_listed"
    }
   }
