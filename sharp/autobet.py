@@ -42,11 +42,24 @@ CT = ZoneInfo("America/Chicago")
 
 # ---------------- Kalshi client ----------------
 
+def clean_pem(pem: str) -> str:
+    """Rebuild a PEM key that lost its line breaks (pasted into a one-line box),
+    has literal \\n, quotes or stray spaces."""
+    import re
+    pem = pem.strip().strip('"').strip("'").replace("\\n", "\n")
+    m = re.search(r"-----BEGIN ([A-Z ]+)-----(.*?)-----END \1-----", pem, re.S)
+    if not m:
+        return pem
+    kind, body = m.group(1), re.sub(r"\s+", "", m.group(2))
+    lines = [body[i:i + 64] for i in range(0, len(body), 64)]
+    return f"-----BEGIN {kind}-----\n" + "\n".join(lines) + f"\n-----END {kind}-----\n"
+
+
 class Kalshi:
     def __init__(self, key_id: str, pem: str):
         from cryptography.hazmat.primitives import serialization
         self.key_id = key_id
-        self.key = serialization.load_pem_private_key(pem.replace("\\n", "\n").encode(), password=None)
+        self.key = serialization.load_pem_private_key(clean_pem(pem).encode(), password=None)
         self.s = requests.Session()
 
     @classmethod

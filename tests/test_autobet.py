@@ -85,3 +85,13 @@ def test_signature_verifies():
 def test_skips_suspiciously_cheap_kalshi():
     b = autobet.maybe_bet(pick(fill_price=0.54), MKT, CFG, [], None, NOW, q(0.38))
     assert "possible mismatch" in b["skipped"] and not b["filled"]
+
+
+def test_pem_survives_one_line_paste():
+    from cryptography.hazmat.primitives import serialization
+    from cryptography.hazmat.primitives.asymmetric import rsa
+    key = rsa.generate_private_key(public_exponent=65537, key_size=2048)
+    pem = key.private_bytes(serialization.Encoding.PEM, serialization.PrivateFormat.PKCS8,
+                            serialization.NoEncryption()).decode()
+    for variant in (pem, pem.replace("\n", " "), pem.replace("\n", "\\n"), '"' + pem.replace("\n", " ") + '"'):
+        assert autobet.Kalshi("kid", variant).key.private_numbers() == key.private_numbers()
