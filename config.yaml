@@ -191,3 +191,18 @@ ev:
   max_events: 20
   reserve_credits: 1500      # never spend the Odds API balance below this
   backfill_days: {nba: 21, nfl: 35}
+
+# Automatic betting on Kalshi (runs in the real-time watcher on Railway).
+# OFF SWITCH: set enabled: false and commit. Railway restarts within ~2 min.
+# mode: practice = never sends orders, logs what it would have bought.
+#       live     = real orders (needs KALSHI_KEY_ID + KALSHI_PRIVATE_KEY on Railway).
+autobet:
+  enabled: true
+  mode: practice
+  sports: [dota2, lol, atp, wta]
+  min_elites: 3                # 3+ Elite wallets on the same side
+  price_band: [0.35, 0.65]     # near coin flips only
+  max_over_ref: 0.03           # pay at most 3c above the price the pick was logged at
+  stake_usd: 5
+  daily_loss_limit: 50         # stop for the day (Central time) at this much lost or at risk
+  max_bets_per_day: 10

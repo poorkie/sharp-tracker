@@ -19,7 +19,7 @@ from collections import Counter
 
 import yaml
 
-from sharp import activity, api, clusters, grading, holders, ingame, ledger, markets, notify, odds, signals, site
+from sharp import autobet, activity, api, clusters, grading, holders, ingame, ledger, markets, notify, odds, signals, site
 
 ROOT = Path(__file__).parent
 STATE = ROOT / "state"
@@ -372,6 +372,7 @@ def main():
     if n:
         log.info("graded %d finished alerts", n)
 
+    bets = load("autobets.json", [])
     if not args.no_save:
         save("wallets.json", wallets)
         save("queue.json", queue)
@@ -384,6 +385,8 @@ def main():
         save("links.json", links)
         save("activity.json", act_log)
         save("ingame.json", ig_book)
+        if autobet.grade(bets, ig_book):
+            save("autobets.json", bets)
         (ROOT / "RECORD.md").write_text(ledger.render_record(book, now))
         live = site.live_board(
             flows, by_cid, grades, set(sent),
@@ -397,7 +400,11 @@ def main():
                    activity.feed(act_log, by_cid, grades, entity,
                                  {f"{e['condition_id']}:{e['outcome_index']}" for e in book},
                                  min_usd=cfg["min_trade_usd"]),
-                   ingame.site_data(ig_book))
+                   {**ingame.site_data(ig_book), "autobet": {
+                       "summary": autobet.summary(bets), "recent": bets[-60:][::-1],
+                       "config": {k: (cfg.get("autobet") or {}).get(k) for k in
+                                  ("enabled", "mode", "sports", "min_elites", "price_band", "stake_usd",
+                                   "daily_loss_limit", "max_bets_per_day")}}})
 
 
 if __name__ == "__main__":

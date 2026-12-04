@@ -37,7 +37,7 @@ from pathlib import Path
 import requests
 import yaml
 
-from sharp import api, ingame, markets, notify
+from sharp import api, autobet, ingame, markets, notify
 
 ROOT = Path(__file__).parent
 log = logging.getLogger("worker")
@@ -49,6 +49,7 @@ REFRESH_MIN = int(os.environ.get("REFRESH_MINUTES", "10"))
 DRY = os.environ.get("DRY_RUN") == "1"
 RUN_MIN = float(os.environ.get("RUN_MINUTES", "0"))
 LIVE_FILE = "state/live_picks.json"
+BET_FILE = "state/autobets.json"
 KEEP = 1000
 
 
@@ -97,6 +98,23 @@ def gh_write(path: str, data, sha: str | None, msg: str) -> str | None:
     return r.json()["content"]["sha"]
 
 
+def save_bets(entries: list[dict]) -> None:
+    """Append auto-bet log entries to state/autobets.json (keeps grading done by the scan)."""
+    if DRY or not entries:
+        return
+    for attempt in range(4):
+        try:
+            cur, sha = gh_read(BET_FILE, [])
+            have = {e["pick_id"] for e in cur}
+            cur.extend(e for e in entries if e["pick_id"] not in have)
+            gh_write(BET_FILE, cur[-3000:], sha, f"auto-bet {entries[-1].get('pick', '')}")
+            return
+        except requests.HTTPError as e:
+            log.warning("save bets failed (%s), retry %d", e, attempt + 1)
+            time.sleep(2 + attempt * 3)
+    log.error("could not save %d auto-bet entries", len(entries))
+
+
 def save_live(new: list[dict]) -> None:
     """Append new picks to state/live_picks.json (retry on a race)."""
     if DRY:
@@ -125,6 +143,8 @@ class State:
         self.book: list = []          # scan picks + live picks, for conflict checks
         self.loaded_at = 0.0
         self.loops = self.trades_seen = self.elite_seen = 0
+        self.bets: list = []
+        self.kalshi = None
 
     def refresh(self) -> None:
         now = datetime.now(timezone.utc)
@@ -138,6 +158,17 @@ class State:
         for e in self.book:
             merged.setdefault(e["id"], e)
         self.book = list(merged.values())
+        bets, _ = gh_read(BET_FILE, [])
+        have = {b["pick_id"] for b in bets}
+        self.bets = bets + [b for b in self.bets if b["pick_id"] not in have]
+        if self.kalshi is None:
+            try:
+                self.kalshi = autobet.Kalshi.from_env()
+            except Exception as e:
+                log.error("Kalshi key could not be loaded: %s", e)
+        a = self.cfg.get("autobet") or {}
+        log.info("auto-bet: %s, mode %s, Kalshi key %s", "on" if a.get("enabled") else "off",
+                 os.environ.get("AUTOBET_MODE") or a.get("mode", "practice"), "loaded" if self.kalshi else "not set")
         live_list: list = []
         markets.upcoming_markets(self.cfg, now, live_list)
         self.live = {m["condition_id"]: m for m in live_list}
@@ -161,7 +192,21 @@ def loop_once(st: State, channels: list[str]) -> list[dict]:
     st.loops += 1
     st.trades_seen = len(trades)
     st.elite_seen += len(fresh)
+    before = {e["id"]: len(e.get("elite_wallets") or []) for e in st.book}
     new = ingame.record(st.book, fresh, st.live, now, cfg)
+    # auto-bet: new picks, or picks another Elite just joined
+    grew = [e for e in st.book if e["id"] in before and len(e.get("elite_wallets") or []) > before[e["id"]]]
+    placed = []
+    for e in {x["id"]: x for x in new + grew}.values():
+        b = autobet.maybe_bet(e, st.live.get(e["cid"]), cfg, st.bets, st.kalshi, now)
+        if b:
+            placed.append(b)
+            if b.get("filled") and channels:
+                verb = "Practice bet" if b["mode"] != "live" else "BET PLACED"
+                notify.send(channels, f"{verb}: {e['pick']}",
+                            f"{b['filled']} contracts @ {b.get('avg_price')} on Kalshi (limit {b.get('limit')}), "
+                            f"{b['elites']} Elites. {e.get('event_title', '')}", e["url"])
+    save_bets(placed)
     for e in new:
         e["source"] = "live"
         log.info("PICK %s %s @ %.2f (Elite %.2f, %ds after)", e["sport"], e["pick"],
