@@ -64,7 +64,7 @@ def test_live_order_and_grade(monkeypatch):
     s = autobet.summary(log)["live"]
     assert s["w"] == 1 and s["pnl"] == 4.17
     no_key = autobet.maybe_bet(pick(id="p9"), MKT, CFG, [], None, NOW, q())
-    assert no_key["skipped"] == "live mode but no Kalshi key set"
+    assert no_key["mode"] == "practice" and no_key["filled"] == 9      # no key yet: practices
 
 
 def test_signature_verifies():

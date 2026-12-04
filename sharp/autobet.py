@@ -131,6 +131,8 @@ def maybe_bet(pick: dict, market: dict | None, cfg: dict, log_: list, client: "K
         return None
     now = now or datetime.now(timezone.utc)
     mode = os.environ.get("AUTOBET_MODE") or a.get("mode", "practice")
+    if mode == "live" and client is None:
+        mode = "practice"              # live is on but no Kalshi key yet: keep practicing
     entry = {"pick_id": pick["id"], "at": now.isoformat(), "day": today_ct(now), "mode": mode,
              "sport": pick["sport"], "pick": pick["pick"], "event": pick.get("event_title"),
              "ref_price": ref_price(pick), "elites": len(pick["elite_wallets"]), "filled": 0,
@@ -170,10 +172,6 @@ def maybe_bet(pick: dict, market: dict | None, cfg: dict, log_: list, client: "K
         entry.update({"filled": filled, "avg_price": ask, "cost": round(filled * ask, 2),
                       "fees": round(filled * 0.07 * ask * (1 - ask), 2), "practice": True})
         log.info("PRACTICE bet %s: %d @ %.2f (limit %.2f)", pick["pick"], filled, ask, limit)
-        log_.append(entry)
-        return entry
-    if client is None:
-        entry["skipped"] = "live mode but no Kalshi key set"
         log_.append(entry)
         return entry
     cid = hashlib.sha1(pick["id"].encode()).hexdigest()[:24]
