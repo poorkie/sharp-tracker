@@ -1,18 +1,18 @@
 # Sharp Tracker: graded record
 
-Updated 2026-12-04 23:30 UTC. Every alert is logged at the price when it fired and graded automatically, losses included. CLV = price at game start minus alert price; consistently positive CLV is the strongest sign of real edge.
+Updated 2026-12-04 23:40 UTC. Every alert is logged at the price when it fired and graded automatically, losses included. CLV = price at game start minus alert price; consistently positive CLV is the strongest sign of real edge.
 
 ## Overall
 | | Record | Units ($100 = 1u) | ROI | Avg CLV | Beat close | Pending |
 |---|---|---|---|---|---|---|
-| All alerts | 71-72 | -7.52u | -5.3% | -0.2¢ | 35% | 2 |
+| All alerts | 71-72 | -7.52u | -5.3% | -0.2¢ | 35% | 3 |
 
 ## By signal
 | | Record | Units ($100 = 1u) | ROI | Avg CLV | Beat close | Pending |
 |---|---|---|---|---|---|---|
 | CONSENSUS | 5-5 | -1.90u | -19.0% | +0.4¢ | 30% | 0 |
 | ELITE | 9-12 | -5.00u | -23.8% | -0.6¢ | 29% | 0 |
-| ELITE_CONSENSUS | 57-55 | -0.62u | -0.5% | -0.2¢ | 37% | 2 |
+| ELITE_CONSENSUS | 57-55 | -0.62u | -0.5% | -0.2¢ | 37% | 3 |
 
 ## By sport
 | | Record | Units ($100 = 1u) | ROI | Avg CLV | Beat close | Pending |
@@ -24,13 +24,14 @@ Updated 2026-12-04 23:30 UTC. Every alert is logged at the price when it fired a
 | LOL | 1-0 | +1.67u | +166.7% | +1.0¢ | 100% | 0 |
 | NBA | 43-37 | +4.44u | +5.5% | -0.5¢ | 44% | 2 |
 | NFL | 19-23 | -10.50u | -25.0% | -0.1¢ | 24% | 0 |
-| NHL | 4-10 | -6.20u | -44.3% | +0.0¢ | 21% | 0 |
+| NHL | 4-10 | -6.20u | -44.3% | +0.0¢ | 21% | 1 |
 | WTA | 1-0 | +1.53u | +153.2% | +0.0¢ | 0% | 0 |
 
 ## Last 50 alerts
 | Alerted (UTC) | Sport | Pick | Entry | Close | Books fair | Sharps | Result |
 |---|---|---|---|---|---|---|---|
-| 2026-12-04 22:40 | NBA | [Under 226.5: 76ers vs. Hawks](https://polymarket.com/event/nba-phi-atl-2026-12-04) | 0.51 | 0.52 | – | 3 / $2,550 | pending |
+| 2026-12-04 23:40 | NHL | [Islanders: Sharks vs. Islanders](https://polymarket.com/event/nhl-sj-nyi-2026-12-04) | 0.58 | 0.58 | 59% | 4 / $7,354 | pending |
+| 2026-12-04 22:40 | NBA | [Under 226.5: 76ers vs. Hawks](https://polymarket.com/event/nba-phi-atl-2026-12-04) | 0.51 | 0.53 | – | 3 / $2,550 | pending |
 | 2026-12-04 20:00 | ATP | [Felipe Meligeni Alves: Bogota 2: Nicolas Jarry vs Felipe Meligeni Alves](https://polymarket.com/event/atp-jarry-alves-2026-12-04) | 0.49 | 0.49 | – | 3 / $10,639 | VOID (+0) |
 | 2026-12-04 16:30 | NBA | [Over 225.5: Spurs vs. Mavericks](https://polymarket.com/event/nba-sas-dal-2026-12-04) | 0.46 | 0.48 | – | 5 / $14,926 | pending |
 | 2026-12-04 13:40 | DOTA2 | [Team Nemesis: Dota 2: Team Nemesis vs LEGION (BO3) - DreamLeague Group Stage](https://polymarket.com/event/dota2-nem-legion1-2026-12-04) | 0.55 | 0.55 | – | 3 / $6,195 | LOSS (-100) |
@@ -79,4 +80,3 @@ Updated 2026-12-04 23:30 UTC. Every alert is logged at the price when it fired a
 | 2026-11-27 02:40 | NBA | [Pacers: 76ers vs. Pacers](https://polymarket.com/event/nba-phi-ind-2026-11-27) | 0.41 | 0.39 | 42% | 3 / $3,126 | LOSS (-100) |
 | 2026-11-26 21:10 | NFL | [Cowboys: Eagles vs. Cowboys](https://polymarket.com/event/nfl-phi-dal-2026-11-26) | 0.80 | 0.80 | 79% | 3 / $20,610 | LOSS (-100) |
 | 2026-11-26 19:20 | CBB | [Georgetown Hoyas: Georgetown Hoyas vs. Texas Longhorns](https://polymarket.com/event/cbb-george-tx-2026-11-26) | 0.24 | 0.24 | 24% | 3 / $2,573 | LOSS (-100) |
-| 2026-11-26 00:00 | NFL | [Lions: Bears vs. Lions](https://polymarket.com/event/nfl-chi-det-2026-11-26) | 0.47 | 0.49 | 48% | 4 / $7,021 | LOSS (-100) |
