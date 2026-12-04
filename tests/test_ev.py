@@ -169,3 +169,17 @@ def test_pmus_verify_needs_real_size(monkeypatch):
     out = ev.pmus_verify([dict(pk)], pause=0)
     assert len(out) == 1 and out[0]["size_usd"] == 50.0 and out[0]["edge"] > 0.1
     assert ev.pmus_verify([{**pk, "app": "novig"}], pause=0)[0]["app"] == "novig"
+
+
+def test_novig_joins_fair_price_but_not_for_its_own_picks():
+    e = _event()                                    # sharp books: Over ~57%
+    key = ("donovan mitchell", "player_points", 26.5)
+    deep = {key: [{"Over": (0.66, 500.0), "Under": (0.36, 400.0)}]}      # Novig says Over ~65%
+    base = [p for p in ev.find([e], NOW, novig={}) if p["app"] == "prizepicks"][0]["fair_p"]
+    withn = [p for p in ev.find([e], NOW, novig=deep) if p["app"] == "prizepicks"][0]
+    assert withn["fair_p"] > base and any(b["book"] == "novig" for b in withn["books"])
+    thin = {key: [{"Over": (0.66, 50.0), "Under": (0.36, 400.0)}]}       # < $100 on one side: ignored
+    assert [p for p in ev.find([e], NOW, novig=thin) if p["app"] == "prizepicks"][0]["fair_p"] == base
+    cheap = {key: [{"Over": (0.50, 500.0), "Under": (0.52, 400.0)}]}     # Novig's own Over at 50c
+    nv = [p for p in ev.find([e], NOW, novig=cheap) if p["app"] == "novig"][0]
+    assert nv["fair_p"] == base and not any(b["book"] == "novig" for b in nv["books"])

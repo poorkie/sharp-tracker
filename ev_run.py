@@ -132,7 +132,7 @@ def main():
                         q["buy"], q["thin"] = False, True
             lads[:] = [l for l in lads if any((r.get(a) or {}).get("buy") for r in l["rungs"]
                                                for a in ("kalshi", "novig", "pmus"))]
-            new = ev.record(book, found, events, now, stats_fn=lambda pk: espn.form(logs, pk))
+            new = ev.record(book, found, events, now, stats_fn=lambda pk: espn.form(logs, pk), novig=novig)
             alert(new, cfg)
             log.info("%s: %d games, %d +EV legs, %d new; %s credits left",
                      sport, info["events"], len(found), len(new), info["remaining"])

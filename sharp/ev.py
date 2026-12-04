@@ -43,8 +43,13 @@ STAT_NAME = {"player_points": "Points", "player_rebounds": "Rebounds", "player_a
              "player_reception_yds": "Rec Yds", "player_receptions": "Receptions"}
 
 # sharp books and how much each counts toward the fair price
-SHARP = {"pinnacle": 3.0, "fanduel": 2.0, "draftkings": 1.5, "betmgm": 1.0, "betrivers": 0.75,
-         "bovada": 0.75, "betonlineag": 0.75, "williamhill_us": 0.75, "espnbet": 0.75, "fanatics": 0.75}
+SHARP = {"pinnacle": 3.0, "fanduel": 2.5, "draftkings": 0.75, "betmgm": 0.75, "betrivers": 0.5,
+         "bovada": 0.5, "betonlineag": 0.5, "williamhill_us": 0.5, "espnbet": 0.5, "fanatics": 0.5}
+# Pinnacle and FanDuel move first on props; DraftKings rarely does (it limits sharp
+# bettors), so it counts little. Novig's own order book joins the sharp side
+# when real money is posted on both sides (see novig_fair).
+NOVIG_WEIGHT = 2.0
+NOVIG_SHARP_MIN_USD = 100
 DFS = {"prizepicks": "PrizePicks", "underdog": "Underdog", "pick6": "DK Pick6"}
 # "polymarket" in the Odds API is polymarket.com (international), which US
 # users can't bet. Polymarket US props come from its own public API (pmus_book).
@@ -368,9 +373,21 @@ def offers(event: dict) -> dict:
     return table
 
 
-def fair_over(books: dict) -> tuple[float, list] | None:
+def novig_fair(novig: dict | None, player: str, mk: str, line: float, start: str) -> list:
+    """Novig as a sharp source: both sides offered with $100+ each and a tight
+    spread. Returns [(book, weight, p_over, over_odds, under_odds)] or []."""
+    if not novig:
+        return []
+    nb = at(novig, (_pname(player), mk, line), start)
+    o, u = nb.get("Over"), nb.get("Under")
+    if not o or not u or min(o[1], u[1]) < NOVIG_SHARP_MIN_USD or o[0] + u[0] - 1 > 0.05:
+        return []
+    return [("novig", NOVIG_WEIGHT, o[0] / (o[0] + u[0]), _american(o[0]), _american(u[0]))]
+
+
+def fair_over(books: dict, extra: list | None = None) -> tuple[float, list] | None:
     """Weighted no-vig chance of the Over from the sharp books at this line."""
-    used = []
+    used = list(extra or [])
     for bk, w in SHARP.items():
         s = books.get(bk) or {}
         if "Over" in s and "Under" in s and -1000 < s["Over"] < 1000 and -1000 < s["Under"] < 1000:
@@ -389,12 +406,19 @@ def find(events: list[dict], now: datetime, novig: dict | None = None, kalshi: d
         start = ev.get("commence_time")
         game = f"{ev.get('away_team')} @ {ev.get('home_team')}"
         for (player, mk, line), books in offers(ev).items():
-            fo = fair_over(books)
+            fo = fair_over(books, novig_fair(novig, player, mk, line, start))
             if not fo:
                 continue
-            p_over, used = fo
-            for side, p in (("Over", p_over), ("Under", 1 - p_over)):
+            fo_ex = fair_over(books)              # without Novig, for judging Novig's own price
+            for side in ("Over", "Under"):
                 for app, label in {**DFS, **EXCHANGE}.items():
+                    if app == "novig":
+                        if not fo_ex:
+                            continue
+                        p_over, used = fo_ex
+                    else:
+                        p_over, used = fo
+                    p = p_over if side == "Over" else 1 - p_over
                     two = books.get(app) or {}
                     price = two.get(side)
                     size = None
@@ -461,21 +485,22 @@ def find(events: list[dict], now: datetime, novig: dict | None = None, kalshi: d
     return picks
 
 
-def latest_fair(events: list[dict]) -> dict:
+def latest_fair(events: list[dict], novig: dict | None = None) -> dict:
     """{(event_id, player, market, line): fair Over chance} for line-movement checks."""
     out = {}
     for ev in events:
         for (player, mk, line), books in offers(ev).items():
-            fo = fair_over(books)
+            fo = fair_over(books, novig_fair(novig, player, mk, line, ev.get("commence_time")))
             if fo:
                 out[(ev["id"], player, mk, line)] = fo[0]
     return out
 
 
-def record(book: list, found: list[dict], events: list[dict], now: datetime, stats_fn=None) -> list[dict]:
+def record(book: list, found: list[dict], events: list[dict], now: datetime, stats_fn=None,
+           novig: dict | None = None) -> list[dict]:
     """Add new picks (first price seen) and refresh fair chance on open ones."""
     have = {e["id"]: e for e in book}
-    fresh = latest_fair(events)
+    fresh = latest_fair(events, novig)
     for e in book:
         if e.get("result") is None:
             q = fresh.get((e["event_id"], e["player"], e["market"], e["line"]))
@@ -577,7 +602,7 @@ def write_up(e: dict) -> str:
     if e.get("kind") == "rung":
         from .ladder import write_up as rung_write_up
         return rung_write_up(e)
-    books = sorted(e["books"], key=lambda b: -SHARP.get(b["book"], 0))[:3]
+    books = sorted(e["books"], key=lambda b: -SHARP.get(b["book"], NOVIG_WEIGHT if b["book"] == "novig" else 0))[:3]
     bl = ", ".join(f"{b['book'].replace('ag', '').title()} {b['over'] if e['side'] == 'Over' else b['under']:+d}"
                    for b in books)
     s = f"Sharp books make {e['side']} {e['line']:g} about {e['fair_p']:.0%} ({bl}). "
