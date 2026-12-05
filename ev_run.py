@@ -15,7 +15,7 @@ from pathlib import Path
 
 import yaml
 
-from sharp import espn, ev, ladder, notify
+from sharp import espn, ev, ladder, notify, scorers
 
 ROOT = Path(__file__).parent
 log = logging.getLogger("ev")
@@ -61,6 +61,39 @@ def alert(new: list[dict], cfg: dict) -> None:
         body = f"{px} | fair {e['fair_p']:.0%} | {e['game']}, {start.strftime('%H:%M')} UTC\n\n{ev.write_up(e)}"
         notify.send(["ntfy"], title, body, "https://sharpersharp.com/#ev")
         e["alerted"] = True
+
+
+def run_scorers(cfg: dict, now: datetime, key: str | None, scan: bool) -> None:
+    """First TD / anytime TD / first basket: grade, scan (if due), write docs/scorers.json.
+    Website only; never alerts, never bets. A failure here never stops the props scan."""
+    sc = cfg.get("scorers") or {}
+    if sc.get("enabled") is False:
+        return
+    try:
+        book = load("scorers.json", [])
+        state = load("scorers_meta.json", {})
+        log.info("scorers: graded %d", scorers.grade(book, now))
+        boards = state.setdefault("boards", {})
+        for sport in (sc.get("sports") or list(scorers.SPORTS)) if scan else []:
+            try:
+                events, info = scorers.fetch(sport, key, now, sc.get("hours_ahead", cfg.get("hours_ahead", 14)),
+                                             cfg.get("reserve_credits", 300), cfg.get("max_events", 20))
+            except ev.Budget as e:
+                log.error("odds api refused (scorers): %s", e)
+                break
+            picks, board = scorers.analyze(events)
+            new = scorers.record(book, picks, board, now)
+            boards[sport] = board
+            state.setdefault("scanned_at", {})[sport] = now.isoformat()
+            state["credits_remaining"] = info["remaining"]
+            log.info("scorers %s: %d games, %d value bets, %d new; %s credits left",
+                     sport, info["events"], len(picks), len(new), info["remaining"])
+        save("scorers.json", book)
+        save("scorers_meta.json", state)
+        meta = {k: v for k, v in state.items() if k != "boards"}
+        (ROOT / "docs" / "scorers.json").write_text(json.dumps(scorers.site_data(book, boards, now, meta), indent=1))
+    except Exception:
+        log.exception("scorers failed")
 
 
 def main():
@@ -136,6 +169,8 @@ def main():
             alert(new, cfg)
             log.info("%s: %d games, %d +EV legs, %d new; %s credits left",
                      sport, info["events"], len(found), len(new), info["remaining"])
+
+    run_scorers(cfg, now, key, scan=not args.grade and not args.closing and bool(key))
 
     if args.auto:
         meta.setdefault("slots_done", {})[slot] = now.astimezone(ZoneInfo("America/Chicago")).date().isoformat()
