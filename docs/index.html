@@ -476,9 +476,9 @@ function renderEV() {
   $("#ev-kind").innerHTML = head + Object.entries(EV.by_kind || {}).map(([k, s]) => evRow(kindName[k] || k, s)).join("");
   $("#ev-app").innerHTML = head + Object.entries(EV.by_app).map(([k, s]) => evRow(k, s)).join("");
   $("#ev-stat").innerHTML = head + Object.entries(EV.by_stat).map(([k, s]) => evRow(k, s)).join("") + Object.entries(EV.by_side).map(([k, s]) => evRow(k + "s", s)).join("");
-  $("#ev-recent").innerHTML = `<tr><th>Game</th><th>Player</th><th>Pick</th><th>Grade</th><th>App</th><th>Price</th><th>Fair</th><th>Actual</th><th>Result</th></tr>` +
+  $("#ev-recent").innerHTML = `<tr><th>Game</th><th>Player</th><th>Pick</th><th>Type</th><th>Grade</th><th>App</th><th>Price</th><th>Fair</th><th>Actual</th><th>Result</th></tr>` +
     EV.recent.map(e => `<tr><td>${new Date(e.start).toLocaleDateString([], {month: "short", day: "numeric"})} ${esc(e.sport.toUpperCase())}</td><td>${esc(e.player)}</td>
-     <td>${esc(e.side)} ${e.line} ${esc(e.stat)}</td><td><span class="pill ${e.grade === "A" ? "go" : "build"}">${e.grade}</span></td><td>${esc(e.app_name)}</td>
+     <td>${esc(e.side)} ${e.line} ${esc(e.stat)}</td><td>${e.kind === "rung" ? "<b>Ladder</b>" : e.kind === "dfs" ? "Pick'em" : "Main line"}</td><td><span class="pill ${e.grade === "A" ? "go" : "build"}">${e.grade}</span></td><td>${esc(e.app_name)}</td>
      <td>${e.kind === "dfs" ? "std" : odds(e.price) + " · " + mult(e.price)}</td><td>${(e.fair_p * 100).toFixed(0)}%</td><td>${e.actual ?? "–"}</td>
      <td class="${e.result === "WIN" ? "pos" : e.result === "LOSS" ? "neg" : "mute"}">${esc(e.result)}</td></tr>`).join("");
 }
