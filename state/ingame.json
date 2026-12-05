@@ -19404,9 +19404,9 @@
   "idx": 1,
   "market_type": "moneyline",
   "pick": "Karmine Corp",
-  "pnl_100": null,
+  "pnl_100": 88.68,
   "replaced_scan_fill": 0.53,
-  "result": null,
+  "result": "WIN",
   "source": "live",
   "sport": "lol",
   "url": "https://polymarket.com/event/lol-t1-kc-2026-12-05",
@@ -19415,6 +19415,7 @@
     "ask": 0.54,
     "ask_size": 375.91,
     "fee": 0.0174,
+    "pnl_100": 79.4,
     "status": "ok",
     "team": "Karmine Corp",
     "ticker": "KXLOLGAME-26DEC051200KCT1-KC",
@@ -19569,10 +19570,11 @@
   "elite_price": 0.4774,
   "elite_roi": 0.0843,
   "elite_ts": "2026-12-05T18:00:08+00:00",
-  "elite_usd": 4724.58,
+  "elite_usd": 5658.63,
   "elite_wallets": [
    "0xe16d3f2a5807999b358affd9445c3a09e45e5e30",
-   "0x87da2f16cf98af9b3e2f6ba6d9c4c470815b53d1"
+   "0x87da2f16cf98af9b3e2f6ba6d9c4c470815b53d1",
+   "0x5b100dbef7ec223acf02717598789ef90b679659"
   ],
   "event_title": "Dota 2: Yellow Submarine vs CyberHero (BO3) - DreamLeague Group Stage",
   "fill_price": 0.47,
@@ -20217,6 +20219,42 @@
     "side": 0,
     "status": "ok",
     "url": "https://polymarket.us/event/cbb-tcu-nd-2026-12-05"
+   }
+  }
+ },
+ {
+  "alerted_at": "2026-12-05T20:43:59.872441+00:00",
+  "cid": "0x3bd45f537d1c5631287189711755190add0578fc0a24a9facc77d8fcc5245c40",
+  "delay_s": 70,
+  "elite_n": 210,
+  "elite_price": 0.76,
+  "elite_roi": 0.0754,
+  "elite_ts": "2026-12-05T20:42:49+00:00",
+  "elite_usd": 513.07,
+  "elite_wallets": [
+   "0xa797d6bd8fe6e404bb4d8e4ab3d97c38336fdede"
+  ],
+  "event_title": "Brentford FC vs. Manchester City FC",
+  "fill_price": 0.87,
+  "fill_usd_available": 26.1,
+  "grade": "B",
+  "id": "0x3bd45f53-1-1796503439",
+  "idx": 1,
+  "market_type": "moneyline",
+  "pick": "No",
+  "pnl_100": null,
+  "result": null,
+  "source": "live",
+  "sport": "epl",
+  "url": "https://polymarket.com/event/epl-bre-mac-2026-12-05",
+  "venues": {
+   "kalshi": {
+    "reason": "Kalshi has no matching market type",
+    "status": "not_offered"
+   },
+   "pmus": {
+    "reason": "404 Client Error: Not Found for url: https://gateway.polymarket.us/v1/events/slug/epl-bre-mac-2026-12-05",
+    "status": "not_listed"
    }
   }
  }
