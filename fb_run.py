@@ -30,7 +30,16 @@ def main():
         n = firstbasket.collect(games, now)
         gp.write_text(json.dumps(games, separators=(",", ":"), sort_keys=True))
         log.info("collected %d new games (%d total)", n, len(games))
-    bt = firstbasket.backtest(games)
+    if args.backfill and games and all(p.get("fga") is None for g in list(games.values())[:20] for p in g["players"].values()):
+        log.info("old game records without shot volume: reloading the season")
+        games = {}
+        firstbasket.collect(games, now)
+        gp.write_text(json.dumps(games, separators=(",", ":"), sort_keys=True))
+    runs = {k: firstbasket.backtest(games, k_shrink=k) for k in (4, 10, 25, 1000)}
+    for k, r in runs.items():
+        log.info("shrink %s: %s", k, json.dumps({x: y for x, y in r.items() if x != "calibration"}))
+    best = max(runs, key=lambda k: runs[k]["improvement"] or -1)
+    bt = {**runs[best], "k_shrink": best, "variants": {str(k): r["improvement"] for k, r in runs.items()}}
     bt["at"] = now.isoformat()
     (ROOT / "state" / "fb_backtest.json").write_text(json.dumps(bt, indent=1))
     log.info("backtest: %s", json.dumps({k: v for k, v in bt.items() if k != "calibration"}))

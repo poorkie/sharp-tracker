@@ -71,7 +71,8 @@ def first_basket_model(state: dict, now: datetime):
     if len(games) < 60:
         log.info("first basket model: only %d games, not used yet", len(games))
         return None
-    m = firstbasket.Model(list(games.values()))
+    bt = load("fb_backtest.json", {}) or {}
+    m = firstbasket.Model(list(games.values()), bt.get("k_shrink", 10))
     state["fb_model"] = {"games": len(games), "added": added, "q": round(m.q, 4), "bench": round(m.bench, 4),
                          "fit_at": now.isoformat()}
     log.info("first basket model: %d games (+%d), tip-winner scores first %.1f%%", len(games), added, 100 * m.q)
@@ -98,7 +99,12 @@ def run_scorers(cfg: dict, now: datetime, key: str | None, scan: bool) -> None:
                 log.error("odds api refused (scorers): %s", e)
                 break
             model_fn = first_basket_model(state, now) if sport == "nba" and sc.get("first_basket_model", True) else None
-            picks, board = scorers.analyze(events, model_fn, sc.get("model_weight", scorers.MODEL_WEIGHT))
+            w = sc.get("model_weight", scorers.MODEL_WEIGHT)
+            imp = (state.get("fb_backtest") or {}).get("improvement")
+            if sport == "nba" and (imp is None or imp < 0.01):
+                w = 0.0          # model hasn't shown it predicts better than an even split: show it, don't use it
+            state["fb_weight"] = w if sport == "nba" else state.get("fb_weight")
+            picks, board = scorers.analyze(events, model_fn, w)
             new = scorers.record(book, picks, board, now)
             boards[sport] = board
             state.setdefault("scanned_at", {})[sport] = now.isoformat()

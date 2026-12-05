@@ -57,12 +57,21 @@ def opening(body: dict) -> dict | None:
     players = {}
     for t in (body.get("boxscore") or {}).get("players", []):
         tid = str(t["team"]["id"])
-        for a in (t.get("statistics") or [{}])[0].get("athletes", []):
+        st0 = (t.get("statistics") or [{}])[0]
+        labels = [str(x).upper() for x in (st0.get("labels") or st0.get("names") or [])]
+        for a in st0.get("athletes", []):
             if a.get("didNotPlay"):
                 continue
             ath = a.get("athlete") or {}
+            box = dict(zip(labels, a.get("stats") or []))
+            fga = mins = None
+            try:
+                fga = int(str(box.get("FG", "")).split("-")[1])
+                mins = float(box.get("MIN"))
+            except (IndexError, ValueError, TypeError):
+                pass
             players[str(ath.get("id"))] = {"name": ath.get("displayName"), "team": tid, "starter": bool(a.get("starter")),
-                                          "pos": (ath.get("position") or {}).get("abbreviation")}
+                                          "pos": (ath.get("position") or {}).get("abbreviation"), "fga": fga, "min": mins}
     plays = body.get("plays") or []
     if len(teams) != 2 or not players or not plays:
         return None
@@ -144,8 +153,9 @@ def _sig(x: float) -> float:
 class Model:
     """Fit on a list of game openings (only games before the one being predicted)."""
 
-    def __init__(self, games: list[dict]):
+    def __init__(self, games: list[dict], k_shrink: float = 10):
         self.n_games = len(games)
+        self.k_shrink = k_shrink
         self.jump = defaultdict(lambda: [0, 0])                 # pid -> [wins, jumps]
         jump_team = defaultdict(lambda: defaultdict(int))       # team -> pid -> jumps
         q_hit = q_n = bench = fg_games = 0
@@ -153,6 +163,7 @@ class Model:
         self.att = defaultdict(int)                             # pid -> first-N tries (as a starter)
         self.mk = defaultdict(int)                              # pid -> makes on those tries
         self.gs = defaultdict(int)                              # pid -> games started (in data)
+        self.fga = defaultdict(float)                           # pid -> full-game FGA in his starts
         self.recent = defaultdict(list)                         # team -> [(date, [starters])]
         self.name = {}
         self.team_of = {}
@@ -167,6 +178,7 @@ class Model:
                 self.team_of[pid] = p["team"]
                 if p["starter"]:
                     self.gs[pid] += 1
+                    self.fga[pid] += p.get("fga") or 0
             for tid in g["teams"]:
                 self.recent[tid].append((g["date"], [pid for pid, p in g["players"].items()
                                                      if p["team"] == tid and p["starter"]]))
@@ -229,10 +241,16 @@ class Model:
         return [p for p, _ in sorted(cnt.items(), key=lambda x: -x[1])[:5]]
 
     def share(self, pid: str) -> float:
-        """Unnormalized weight of a starter scoring his team's first field goal:
-        opening tries per start x make rate on them, both shrunk toward average."""
-        k = 4                                     # games of prior; a starter averages 0.6 of the first 3 tries
-        att_rate = (self.att.get(pid, 0) + 0.6 * k) / (self.gs.get(pid, 0) + k)
+        """Unnormalized weight of a starter scoring his team's first field goal.
+        Opening tries per start, shrunk toward what his full-game shot volume
+        says (a 20-shot starter gets more of the first looks than an 8-shot one),
+        times his make rate on opening shots (shrunk toward average)."""
+        gs = self.gs.get(pid, 0)
+        vol = self.fga.get(pid, 0) / gs if gs else 0.0
+        prior = FIRST_N * (vol / 13.0) / 5 * 1.0 if vol else 0.6     # ~13 FGA = an average starter
+        prior = min(max(prior, 0.15), 1.6)
+        k = self.k_shrink
+        att_rate = (self.att.get(pid, 0) + prior * k) / (gs + k)
         fg = (self.mk.get(pid, 0) + 8 * self.fg) / (self.att.get(pid, 0) + 8)
         return att_rate * fg
 
@@ -256,7 +274,7 @@ class Model:
 
 # ---------------- backtest ----------------
 
-def backtest(games: dict, warmup: int = 120) -> dict:
+def backtest(games: dict, warmup: int = 120, k_shrink: float = 10) -> dict:
     """Walk forward through the season: predict each game from earlier games only,
     with the starters who actually started. Scored on the first field goal."""
     gl = sorted(games.values(), key=lambda g: g["date"])
@@ -266,7 +284,7 @@ def backtest(games: dict, warmup: int = 120) -> dict:
     seen, ll_m, ll_u, n, tip_n, tip_hit, buckets = [], 0.0, 0.0, 0, 0, 0, defaultdict(lambda: [0.0, 0, 0])
     for day in sorted(by_day):
         if len(seen) >= warmup:
-            m = Model(seen)
+            m = Model(seen, k_shrink)
             for g in by_day[day]:
                 ff = _first_fg(g)
                 tids = list(g["teams"])
