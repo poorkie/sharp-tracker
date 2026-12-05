@@ -51,5 +51,31 @@
   "result": null,
   "skipped": "Kalshi 0.18 is 44c below the logged price 0.62: possible mismatch",
   "sport": "lol"
+ },
+ {
+  "at": "2026-12-05T16:44:55.666095+00:00",
+  "cost": 0.0,
+  "day": "2026-12-05",
+  "elites": 4,
+  "event": "Dota 2: Team Spirit vs LGD Gaming (BO3) - DreamLeague Group Stage",
+  "fees": 0.0,
+  "filled": 0,
+  "kalshi": {
+   "ask": 0.57,
+   "ask_size": 1965.23,
+   "fee": 0.0172,
+   "reason": null,
+   "status": "ok",
+   "ticker": "KXDOTA2MAP-26DEC050930LGDTS-2-TS"
+  },
+  "limit": 0.61,
+  "mode": "live",
+  "pick": "Team Spirit (Map 2)",
+  "pick_id": "0x01b52048-0-1796487563",
+  "pnl": null,
+  "ref_price": 0.58,
+  "result": null,
+  "skipped": "order error: kalshi POST /portfolio/orders: 410 {\"error\":{\"code\":\"deprecated_v1_order_endpoint\",\"message\":\"Please switch to the V2 endpoints\",\"details\":\"https://docs.kalshi.com/api-reference/orders/create-order-v2",
+  "sport": "dota2"
  }
 ]
