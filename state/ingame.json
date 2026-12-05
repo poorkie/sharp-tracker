@@ -18764,8 +18764,8 @@
   "idx": 0,
   "market_type": "child_moneyline",
   "pick": "Team Yandex (Map 1)",
-  "pnl_100": null,
-  "result": null,
+  "pnl_100": 44.93,
+  "result": "WIN",
   "source": "live",
   "sport": "dota2",
   "url": "https://polymarket.com/event/dota2-ty-navi-2026-12-05",
@@ -18774,6 +18774,7 @@
     "ask": 0.68,
     "ask_size": 43.81,
     "fee": 0.0152,
+    "pnl_100": 43.84,
     "status": "ok",
     "team": "Team Yandex",
     "ticker": "KXDOTA2MAP-26DEC050930NAVITY-1-TY",
@@ -18783,6 +18784,7 @@
     "ask": 0.65,
     "fee": 0.0216,
     "market": "astatc-dota2-ty-navi-2026-12-05-game1",
+    "pnl_100": 48.9,
     "raw_ask": 0.65,
     "raw_bid": 0.64,
     "side": 0,
@@ -19278,8 +19280,8 @@
   "idx": 0,
   "market_type": "moneyline",
   "pick": "France",
-  "pnl_100": null,
-  "result": null,
+  "pnl_100": 58.73,
+  "result": "WIN",
   "source": "live",
   "sport": "lol",
   "url": "https://polymarket.com/event/lol-fra-esp1-2026-12-05",
@@ -19288,6 +19290,7 @@
     "ask": 0.65,
     "ask_size": 2.52,
     "fee": 0.0159,
+    "pnl_100": 50.17,
     "status": "ok",
     "team": "France",
     "ticker": "KXLOLGAME-26DEC051100ESPFRA-FRA",
@@ -19914,9 +19917,11 @@
   "elite_price": 0.45,
   "elite_roi": 0.1921,
   "elite_ts": "2026-12-05T19:06:16+00:00",
-  "elite_usd": 1080.0,
+  "elite_usd": 17728.56,
   "elite_wallets": [
-   "0x80bac5c17aec3f5b3d0f01166b639cd453a02e78"
+   "0x80bac5c17aec3f5b3d0f01166b639cd453a02e78",
+   "0xeebb46fe81e5195f4b34f207a44d4d2b7a890b96",
+   "0xe16d3f2a5807999b358affd9445c3a09e45e5e30"
   ],
   "event_title": "Dota 2: Yellow Submarine vs CyberHero (BO3) - DreamLeague Group Stage",
   "fill_price": 0.45,
@@ -19985,6 +19990,47 @@
    },
    "pmus": {
     "reason": "404 Client Error: Not Found for url: https://gateway.polymarket.us/v1/events/slug/nhl-cbj-nsh-2026-12-05",
+    "status": "not_listed"
+   }
+  }
+ },
+ {
+  "alerted_at": "2026-12-05T19:22:45.520234+00:00",
+  "cid": "0x011ab792623489a9103fa804a3ebbd837a000000000000000000000000000000",
+  "delay_s": 239,
+  "elite_n": 2226,
+  "elite_price": 0.7475,
+  "elite_roi": 0.0843,
+  "elite_ts": "2026-12-05T19:18:46+00:00",
+  "elite_usd": 10552.58,
+  "elite_wallets": [
+   "0xe16d3f2a5807999b358affd9445c3a09e45e5e30"
+  ],
+  "event_title": "Dota 2: DO KONCA vs Inner Circle (BO3) - DreamLeague Group Stage",
+  "fill_price": 0.79,
+  "fill_usd_available": 120.7,
+  "grade": "B",
+  "id": "0x011ab792-0-1796498565",
+  "idx": 0,
+  "market_type": "child_moneyline",
+  "pick": "DO KONCA (Map 2)",
+  "pnl_100": null,
+  "result": null,
+  "source": "live",
+  "sport": "dota2",
+  "url": "https://polymarket.com/event/dota2-konca-ic-2026-12-05",
+  "venues": {
+   "kalshi": {
+    "ask": 0.8,
+    "ask_size": 871.0,
+    "fee": 0.0112,
+    "status": "ok",
+    "team": "DO KONCA",
+    "ticker": "KXDOTA2MAP-26DEC051300ICKONCA-2-KONCA",
+    "url": "https://kalshi.com/markets/kxdota2map"
+   },
+   "pmus": {
+    "reason": "404 Client Error: Not Found for url: https://gateway.polymarket.us/v1/events/slug/dota2-konca-ic-2026-12-05",
     "status": "not_listed"
    }
   }
