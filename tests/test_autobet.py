@@ -95,3 +95,36 @@ def test_pem_survives_one_line_paste():
                             serialization.NoEncryption()).decode()
     for variant in (pem, pem.replace("\n", " "), pem.replace("\n", "\\n"), '"' + pem.replace("\n", " ") + '"'):
         assert autobet.Kalshi("kid", variant).key.private_numbers() == key.private_numbers()
+
+
+def test_worker_counts_late_elites_on_existing_pick(monkeypatch):
+    import worker
+    from sharp import ingame
+    cfg = {"ingame": {"max_delay_minutes": 15, "min_usd": 200, "live_max_delay_s": 300},
+           "autobet": dict(CFG["autobet"], mode="practice")}
+    now = datetime(2026, 12, 5, 11, 55, tzinfo=timezone.utc)
+    existing = {"id": "p1", "cid": "c1", "idx": 0, "elite_wallets": ["w1"], "sport": "dota2", "pick": "Aurora (Map 2)",
+                "elite_price": 0.51, "fill_price": 0.51, "result": None, "url": "u", "event_title": "e"}
+    late = [{"w": f"w{i}", "cid": "c1", "idx": 0, "ts_last": int(now.timestamp()) - 400, "usd": 300,
+             "elite_price": 0.5, "grade": {}} for i in (2, 3)]
+    stale_new = [{"w": "w9", "cid": "c2", "idx": 0, "ts_last": int(now.timestamp()) - 400, "usd": 300,
+                  "elite_price": 0.5, "grade": {}}]
+    seen = {}
+    monkeypatch.setattr(api_mod := __import__("sharp.api", fromlist=["x"]), "trades_for_conditions", lambda *a, **k: [])
+    monkeypatch.setattr(ingame, "detect", lambda *a, **k: late + stale_new)
+
+    def fake_record(book, sigs, live, now_, cfg_):
+        seen["sigs"] = sigs
+        for s_ in sigs:
+            if s_["cid"] == "c1":
+                book[0]["elite_wallets"].append(s_["w"])
+        return []
+    monkeypatch.setattr(ingame, "record", fake_record)
+    bets = []
+    monkeypatch.setattr(autobet, "maybe_bet", lambda e, m, c, l, k, n: bets.append(e["id"]) or None)
+    monkeypatch.setattr(worker, "save_bets", lambda x: None)
+    st = worker.State(cfg)
+    st.book, st.live = [existing], {"c1": {"sport": "dota2"}, "c2": {"sport": "dota2"}}
+    worker.loop_once(st, [])
+    assert [s_["w"] for s_ in seen["sigs"]] == ["w2", "w3"]        # late joiners kept, stale new bet dropped
+    assert bets == ["p1"]                                            # grew 1 -> 3 Elites: auto-bet checked

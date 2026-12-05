@@ -217,7 +217,13 @@ def loop_once(st: State, channels: list[str]) -> list[dict]:
     trades = api.trades_for_conditions(list(st.live), ig["min_usd"] / 4, since, max_rows=5000)
     sigs = ingame.detect(trades, st.live, st.grades, {}, st.book, now, cfg)
     # only act on fresh bets: older ones were (or will be) handled by the scan
-    fresh = [s for s in sigs if int(now.timestamp()) - s["ts_last"] <= ig.get("live_max_delay_s", 120)]
+    # Polymarket's trade feed runs ~1-2 min behind. New picks: act on bets up to
+    # live_max_delay_s old (older ones are left to the 10-minute scan). Elites
+    # joining a pick we already have: always count them, so the 2nd/3rd Elite
+    # can upgrade the pick (and trigger an auto-bet) here, not only in the scan.
+    have = {(e["cid"], e["idx"]) for e in st.book}
+    fresh = [s for s in sigs if (s["cid"], s["idx"]) in have
+             or int(now.timestamp()) - s["ts_last"] <= ig.get("live_max_delay_s", 300)]
     st.loops += 1
     st.trades_seen = len(trades)
     st.elite_seen += len(fresh)
@@ -225,11 +231,12 @@ def loop_once(st: State, channels: list[str]) -> list[dict]:
     new = ingame.record(st.book, fresh, st.live, now, cfg)
     # auto-bet: new picks, or picks another Elite just joined
     grew = [e for e in st.book if e["id"] in before and len(e.get("elite_wallets") or []) > before[e["id"]]]
-    placed = []
+    placed, bet_of = [], {}
     for e in {x["id"]: x for x in new + grew}.values():
         b = autobet.maybe_bet(e, st.live.get(e["cid"]), cfg, st.bets, st.kalshi, now)
         if b:
             placed.append(b)
+            bet_of[e["id"]] = b
             if b.get("filled") and channels:
                 verb = "Practice bet" if b["mode"] != "live" else "BET PLACED"
                 notify.send(channels, f"{verb}: {e['pick']}",
@@ -242,7 +249,14 @@ def loop_once(st: State, channels: list[str]) -> list[dict]:
                  e["fill_price"], e["elite_price"], e["delay_s"])
         if channels and e.get("grade", "B") in ig.get("alert_grades", ["A"]):
             title, body = ingame.format_alert(e)
-            title = f"Grade {e.get('grade', 'B')} · " + title
+            b = bet_of.get(e["id"]) or next((x for x in st.bets if x["pick_id"] == e["id"]), None)
+            if b and b.get("filled"):
+                body += f"\n✅ Auto-bet: {b['filled']} @ {b.get('avg_price')} on Kalshi ({b['mode']})"
+            elif b and b.get("skipped"):
+                body += f"\n⏸ Auto-bet skipped: {b['skipped']}"
+            else:
+                why = autobet.eligible(e, cfg) if (cfg.get("autobet") or {}).get("enabled") else "auto-bet is off"
+                body += f"\n⏸ No auto-bet: {why or 'checking Kalshi'}"
             notify.send(channels, title, body, e["url"])
     if new:
         save_live(new)
@@ -257,10 +271,6 @@ def main() -> None:
              REPO, "set" if os.environ.get("NTFY_TOPIC") else "MISSING")
     if not TOKEN and not DRY:
         log.warning("GITHUB_TOKEN not set: picks can't be saved (set DRY_RUN=1 to silence)")
-    if channels:
-        notify.send(channels, "Sharper Sharp watcher started",
-                    "Phone alerts are working. Grade A in-game picks and auto-bets will show up here.",
-                    "https://sharpersharp.com/#ingame")
     st = State(cfg)
     started = time.time()
     total = 0
