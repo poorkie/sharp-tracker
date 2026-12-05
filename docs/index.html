@@ -77,6 +77,7 @@ summary::-webkit-details-marker{display:none}
 .tier.SHARP{background:#1b3a4f;color:var(--blue)}
 .mute{color:var(--mute)}
 table{width:100%;border-collapse:collapse;font:13px var(--mono)}
+th.srt{cursor:pointer;user-select:none}th.srt:hover{color:var(--fg,#fff)}th .ar{opacity:.8}
 th{font:600 11px var(--mono);color:var(--mute);text-transform:uppercase;letter-spacing:.07em;text-align:left;padding:8px 10px;border-bottom:1px solid var(--line);white-space:nowrap}
 td{padding:9px 10px;border-bottom:1px solid var(--line);white-space:nowrap}
 td.pk{white-space:normal;font-family:var(--sans);min-width:220px}
@@ -477,7 +478,7 @@ function renderEV() {
   $("#ev-app").innerHTML = head + Object.entries(EV.by_app).map(([k, s]) => evRow(k, s)).join("");
   $("#ev-stat").innerHTML = head + Object.entries(EV.by_stat).map(([k, s]) => evRow(k, s)).join("") + Object.entries(EV.by_side).map(([k, s]) => evRow(k + "s", s)).join("");
   $("#ev-recent").innerHTML = `<tr><th>Game</th><th>Player</th><th>Pick</th><th>Type</th><th>Grade</th><th>App</th><th>Price</th><th>Fair</th><th>Actual</th><th>Result</th></tr>` +
-    EV.recent.map(e => `<tr><td>${new Date(e.start).toLocaleDateString([], {month: "short", day: "numeric"})} ${esc(e.sport.toUpperCase())}</td><td>${esc(e.player)}</td>
+    EV.recent.map(e => `<tr><td data-sort="${Date.parse(e.start) || 0}">${new Date(e.start).toLocaleDateString([], {month: "short", day: "numeric"})} ${esc(e.sport.toUpperCase())}</td><td>${esc(e.player)}</td>
      <td>${esc(e.side)} ${e.line} ${esc(e.stat)}</td><td>${e.kind === "rung" ? "<b>Ladder</b>" : e.kind === "dfs" ? "Pick'em" : "Main line"}</td><td><span class="pill ${e.grade === "A" ? "go" : "build"}">${e.grade}</span></td><td>${esc(e.app_name)}</td>
      <td>${e.kind === "dfs" ? "std" : odds(e.price) + " · " + mult(e.price)}</td><td>${(e.fair_p * 100).toFixed(0)}%</td><td>${e.actual ?? "–"}</td>
      <td class="${e.result === "WIN" ? "pos" : e.result === "LOSS" ? "neg" : "mute"}">${esc(e.result)}</td></tr>`).join("");
@@ -511,6 +512,58 @@ async function load() {
   renderLive(); renderIngame(); renderRecord(); renderActivity(); renderSharps();
 }
 load();
+
+// click any column header to sort; click again to flip. Sort sticks through auto-refresh.
+const MON = {Jan:1,Feb:2,Mar:3,Apr:4,May:5,Jun:6,Jul:7,Aug:8,Sep:9,Oct:10,Nov:11,Dec:12};
+function sortKey(td) {
+  if (!td) return null;
+  if (td.dataset.sort !== undefined) return parseFloat(td.dataset.sort);
+  const t = td.textContent.trim();
+  if (!t || t === "–" || t === "-") return null;
+  const d = t.match(/^(Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec) (\d{1,2})(?:,? (\d{1,2}):(\d{2}) ?([AP]M)?)?/i);
+  if (d) { let h = +(d[3] || 0) % 12 + (/pm/i.test(d[5] || "") ? 12 : 0); return MON[d[1][0].toUpperCase() + d[1].slice(1, 3).toLowerCase()] * 1e4 + +d[2] * 100 + h + (+(d[4] || 0)) / 60; }
+  const n = t.replace(/[,$¢%x]/g, "").match(/^[+-]?\d*\.?\d+/);
+  if (n && /^[+\-$\d.]/.test(t)) return parseFloat(n[0]) * (t.startsWith("-$") ? -1 : 1);
+  return t.toLowerCase();
+}
+const SORT = {};
+function applySort(tb) {
+  const st = SORT[tb.id]; if (!st) return;
+  const rows = [...tb.rows].filter(r => !r.querySelector("th") && !r.querySelector("td[colspan]"));
+  if (rows.length < 2) return;
+  const parent = rows[0].parentNode;
+  rows.sort((a, b) => {
+    const x = sortKey(a.cells[st.col]), y = sortKey(b.cells[st.col]);
+    if (x === null || x === y) return y === null && x !== null ? -1 : x === null && y !== null ? 1 : 0;
+    const nx = typeof x === "number", ny = typeof y === "number";
+    if (nx !== ny) return nx ? -1 : 1;   // text like "std" goes after numbers
+    return st.dir * (nx ? x - y : String(x).localeCompare(String(y)));
+  });
+  tb._sorting = true;
+  rows.forEach(r => parent.appendChild(r));
+  [...tb.querySelectorAll("th")].forEach((h, i) => {
+    h.querySelector(".ar")?.remove();
+    if (i === st.col) h.insertAdjacentHTML("beforeend", `<span class="ar"> ${st.dir > 0 ? "▲" : "▼"}</span>`);
+  });
+  setTimeout(() => tb._sorting = false);
+}
+function markSortable(tb) {
+  if (!tb.id) return;
+  tb.querySelectorAll("tr:first-child th").forEach(h => h.classList.add("srt"));
+  applySort(tb);
+}
+document.addEventListener("click", ev => {
+  const h = ev.target.closest("th"); const tb = h && h.closest("table");
+  if (!tb || !tb.id || h.parentNode !== tb.rows[0]) return;
+  const col = [...h.parentNode.children].indexOf(h);
+  const st = SORT[tb.id];
+  SORT[tb.id] = {col, dir: st && st.col === col ? -st.dir : (typeof sortKey(tb.rows[1]?.cells[col]) === "number" ? -1 : 1)};
+  applySort(tb);
+});
+document.querySelectorAll("table[id]").forEach(tb => {
+  new MutationObserver(() => { if (!tb._sorting) markSortable(tb); }).observe(tb, {childList: true, subtree: true});
+  markSortable(tb);
+});
 setInterval(load, 120000);
 </script>
 </body>
