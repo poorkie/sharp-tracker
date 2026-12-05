@@ -1,0 +1,44 @@
+name: first-basket
+# First basket model: collects NBA openings from ESPN play-by-play and fits
+# the model. Manual runs; the daily build also runs from the props scan.
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "probe | backfill | backtest"
+        default: backfill
+permissions:
+  contents: write
+concurrency:
+  group: first-basket
+  cancel-in-progress: false
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Probe
+        if: inputs.mode == 'probe'
+        run: python tools/espn_probe.py
+      - name: Backfill / backtest
+        if: inputs.mode != 'probe'
+        run: python fb_run.py --${{ inputs.mode }}
+      - name: Save
+        if: inputs.mode != 'probe'
+        run: |
+          git config user.name "sharp-tracker-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add state/fb_games.json state/fb_backtest.json docs/scorers.json 2>/dev/null || true
+          git diff --cached --quiet && exit 0
+          git commit -m "first basket $(date -u +%FT%TZ)"
+          for i in 1 2 3 4 5; do
+            git pull --rebase -X ours --quiet && git push && exit 0
+            sleep 10
+          done
+          exit 1
