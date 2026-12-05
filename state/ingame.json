@@ -19866,9 +19866,10 @@
   "elite_price": 0.62,
   "elite_roi": 0.1263,
   "elite_ts": "2026-12-05T18:33:29+00:00",
-  "elite_usd": 3100.0,
+  "elite_usd": 6428.9,
   "elite_wallets": [
-   "0xecc1a819084d80c7e53191eb2a59c1f6c2589717"
+   "0xecc1a819084d80c7e53191eb2a59c1f6c2589717",
+   "0x80bac5c17aec3f5b3d0f01166b639cd453a02e78"
   ],
   "event_title": "Dota 2: PARIVISION vs 1win (BO3) - DreamLeague Group Stage",
   "fill_price": 0.62,
@@ -19902,6 +19903,87 @@
     "side": 0,
     "status": "ok",
     "url": "https://polymarket.us/event/dota2-pari-1win-2026-12-05"
+   }
+  }
+ },
+ {
+  "alerted_at": "2026-12-05T19:07:32.634204+00:00",
+  "cid": "0x0171d3134b82ff8b6d9f48ebb649e6e82a000000000000000000000000000000",
+  "delay_s": 76,
+  "elite_n": 1025,
+  "elite_price": 0.45,
+  "elite_roi": 0.1921,
+  "elite_ts": "2026-12-05T19:06:16+00:00",
+  "elite_usd": 1080.0,
+  "elite_wallets": [
+   "0x80bac5c17aec3f5b3d0f01166b639cd453a02e78"
+  ],
+  "event_title": "Dota 2: Yellow Submarine vs CyberHero (BO3) - DreamLeague Group Stage",
+  "fill_price": 0.45,
+  "fill_usd_available": 1219.92,
+  "grade": "B",
+  "id": "0x0171d313-1-1796497652",
+  "idx": 1,
+  "market_type": "child_moneyline",
+  "pick": "CyberHero (Map 2)",
+  "pnl_100": null,
+  "result": null,
+  "source": "live",
+  "sport": "dota2",
+  "url": "https://polymarket.com/event/dota2-yes-ch1-2026-12-05",
+  "venues": {
+   "kalshi": {
+    "ask": 0.46,
+    "ask_size": 181.0,
+    "fee": 0.0174,
+    "status": "ok",
+    "team": "CyberHero",
+    "ticker": "KXDOTA2MAP-26DEC051300CHYES-2-CH",
+    "url": "https://kalshi.com/markets/kxdota2map"
+   },
+   "pmus": {
+    "reason": "404 Client Error: Not Found for url: https://gateway.polymarket.us/v1/events/slug/dota2-yes-ch1-2026-12-05",
+    "status": "not_listed"
+   }
+  }
+ },
+ {
+  "alerted_at": "2026-12-05T19:10:20.007152+00:00",
+  "cid": "0xeef85a277572bef45841990c3b555a61f218f7b4d013b0bc8a1f9036f5c9becf",
+  "delay_s": 49,
+  "elite_n": 97,
+  "elite_price": 0.47,
+  "elite_roi": 0.1174,
+  "elite_ts": "2026-12-05T19:09:31+00:00",
+  "elite_usd": 255.72,
+  "elite_wallets": [
+   "0xebe6d42fbbd15b89ef9af70e459dd05e20679278"
+  ],
+  "event_title": "Blue Jackets vs. Predators",
+  "fill_price": 0.34,
+  "fill_usd_available": 2311.43,
+  "grade": "B",
+  "id": "0xeef85a27-0-1796497820",
+  "idx": 0,
+  "market_type": "moneyline",
+  "pick": "Blue Jackets",
+  "pnl_100": null,
+  "result": null,
+  "sport": "nhl",
+  "url": "https://polymarket.com/event/nhl-cbj-nsh-2026-12-05",
+  "venues": {
+   "kalshi": {
+    "ask": 0.34,
+    "ask_size": 8494.0,
+    "fee": 0.0157,
+    "status": "ok",
+    "team": "Columbus",
+    "ticker": "KXNHLGAME-26DEC05CBJNSH-CBJ",
+    "url": "https://kalshi.com/markets/kxnhlgame"
+   },
+   "pmus": {
+    "reason": "404 Client Error: Not Found for url: https://gateway.polymarket.us/v1/events/slug/nhl-cbj-nsh-2026-12-05",
+    "status": "not_listed"
    }
   }
  }
