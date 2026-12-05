@@ -19603,9 +19603,10 @@
   "elite_price": 0.65,
   "elite_roi": 0.1921,
   "elite_ts": "2026-12-05T18:01:11+00:00",
-  "elite_usd": 219.7,
+  "elite_usd": 2501.8,
   "elite_wallets": [
-   "0x80bac5c17aec3f5b3d0f01166b639cd453a02e78"
+   "0x80bac5c17aec3f5b3d0f01166b639cd453a02e78",
+   "0xecc1a819084d80c7e53191eb2a59c1f6c2589717"
   ],
   "event_title": "Dota 2: PARIVISION vs 1win (BO3) - DreamLeague Group Stage",
   "fill_price": 0.67,
@@ -19774,34 +19775,37 @@
   }
  },
  {
-  "alerted_at": "2026-12-05T18:20:16.716844+00:00",
+  "alerted_at": "2026-12-05T18:21:46.577813+00:00",
   "cid": "0x01abd5c0ee23c846a136724de47e4bab78000000000000000000000000000000",
-  "delay_s": 8,
+  "delay_s": 98,
   "elite_n": 313,
   "elite_price": 0.54,
   "elite_roi": 0.1933,
   "elite_ts": "2026-12-05T18:20:08+00:00",
-  "elite_usd": 445.26,
+  "elite_usd": 17445.26,
   "elite_wallets": [
-   "0xeebb46fe81e5195f4b34f207a44d4d2b7a890b96"
+   "0xeebb46fe81e5195f4b34f207a44d4d2b7a890b96",
+   "0xe16d3f2a5807999b358affd9445c3a09e45e5e30"
   ],
   "event_title": "Dota 2: GamerLegion vs Froglings (BO3) - DreamLeague Group Stage",
-  "fill_price": 0.62,
-  "fill_usd_available": 293.26,
+  "fill_price": 0.59,
+  "fill_usd_available": 0.25,
   "grade": "B",
-  "id": "0x01abd5c0-0-1796494816",
+  "id": "0x01abd5c0-0-1796494906",
   "idx": 0,
   "market_type": "child_moneyline",
   "pick": "GamerLegion (Map 1)",
   "pnl_100": null,
+  "replaced_scan_fill": 0.62,
   "result": null,
+  "source": "live",
   "sport": "dota2",
   "url": "https://polymarket.com/event/dota2-gl-frogli-2026-12-05",
   "venues": {
    "kalshi": {
-    "ask": 0.63,
-    "ask_size": 46.0,
-    "fee": 0.0163,
+    "ask": 0.62,
+    "ask_size": 144.0,
+    "fee": 0.0165,
     "status": "ok",
     "team": "GamerLegion",
     "ticker": "KXDOTA2MAP-26DEC051300FROGL-1-GL",
@@ -19809,6 +19813,47 @@
    },
    "pmus": {
     "reason": "404 Client Error: Not Found for url: https://gateway.polymarket.us/v1/events/slug/dota2-gl-frogli-2026-12-05",
+    "status": "not_listed"
+   }
+  }
+ },
+ {
+  "alerted_at": "2026-12-05T18:27:02.315960+00:00",
+  "cid": "0xe3914df425bc5eb80b1d7c531a79011265b087adcb91027ecddb88a227139d58",
+  "delay_s": 144,
+  "elite_n": 863,
+  "elite_price": 0.29,
+  "elite_roi": 0.1099,
+  "elite_ts": "2026-12-05T18:24:38+00:00",
+  "elite_usd": 435.0,
+  "elite_wallets": [
+   "0x8d9f8127677a6c64219b1ba5ecd126043551787a"
+  ],
+  "event_title": "LoL: T1 vs G2 Esports (BO1) - Red Bull League of Its Own Group Stage",
+  "fill_price": 0.45,
+  "fill_usd_available": 6.52,
+  "grade": "B",
+  "id": "0xe3914df4-1-1796495222",
+  "idx": 1,
+  "market_type": "moneyline",
+  "pick": "G2 Esports",
+  "pnl_100": null,
+  "result": null,
+  "source": "live",
+  "sport": "lol",
+  "url": "https://polymarket.com/event/lol-t1-g2-2026-12-05",
+  "venues": {
+   "kalshi": {
+    "ask": 0.44,
+    "ask_size": 22.0,
+    "fee": 0.0172,
+    "status": "ok",
+    "team": "G2 Esports",
+    "ticker": "KXLOLGAME-26DEC051300G2T1-G2",
+    "url": "https://kalshi.com/markets/kxlolgame"
+   },
+   "pmus": {
+    "reason": "404 Client Error: Not Found for url: https://gateway.polymarket.us/v1/events/slug/lol-t1-g2-2026-12-05",
     "status": "not_listed"
    }
   }
