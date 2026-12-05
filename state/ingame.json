@@ -18591,9 +18591,9 @@
   "idx": 0,
   "market_type": "child_moneyline",
   "pick": "Team Liquid (Map 2)",
-  "pnl_100": null,
+  "pnl_100": 25.0,
   "replaced_scan_fill": 0.82,
-  "result": null,
+  "result": "WIN",
   "source": "live",
   "sport": "dota2",
   "url": "https://polymarket.com/event/dota2-liquid-legion1-2026-12-05",
@@ -18602,6 +18602,7 @@
     "ask": 0.81,
     "ask_size": 210.0,
     "fee": 0.0108,
+    "pnl_100": 21.83,
     "status": "ok",
     "team": "Team Liquid",
     "ticker": "KXDOTA2MAP-26DEC050600LEGLIQUID-2-LIQUID",
@@ -19365,6 +19366,46 @@
    },
    "pmus": {
     "reason": "404 Client Error: Not Found for url: https://gateway.polymarket.us/v1/events/slug/epl-mun-cov-2026-12-05",
+    "status": "not_listed"
+   }
+  }
+ },
+ {
+  "alerted_at": "2026-12-05T16:49:59.709112+00:00",
+  "cid": "0xea188fa62a383e974097df8523d1e744f498d6cb1dd39d317ba7c6f0a63724bf",
+  "delay_s": 166,
+  "elite_n": 55,
+  "elite_price": 0.51,
+  "elite_roi": 0.4531,
+  "elite_ts": "2026-12-05T16:47:13+00:00",
+  "elite_usd": 255.0,
+  "elite_wallets": [
+   "0x8082b5033b12f15f601f4d3e41e69d1a3af470f0"
+  ],
+  "event_title": "LoL: T1 vs Karmine Corp (BO1) - Red Bull League of Its Own Group Stage",
+  "fill_price": 0.53,
+  "fill_usd_available": 174.04,
+  "grade": "B",
+  "id": "0xea188fa6-1-1796489399",
+  "idx": 1,
+  "market_type": "moneyline",
+  "pick": "Karmine Corp",
+  "pnl_100": null,
+  "result": null,
+  "sport": "lol",
+  "url": "https://polymarket.com/event/lol-t1-kc-2026-12-05",
+  "venues": {
+   "kalshi": {
+    "ask": 0.54,
+    "ask_size": 13.87,
+    "fee": 0.0174,
+    "status": "ok",
+    "team": "Karmine Corp",
+    "ticker": "KXLOLGAME-26DEC051200KCT1-KC",
+    "url": "https://kalshi.com/markets/kxlolgame"
+   },
+   "pmus": {
+    "reason": "404 Client Error: Not Found for url: https://gateway.polymarket.us/v1/events/slug/lol-t1-kc-2026-12-05",
     "status": "not_listed"
    }
   }
