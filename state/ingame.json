@@ -18941,8 +18941,8 @@
   "idx": 0,
   "market_type": "moneyline",
   "pick": "G2 Esports",
-  "pnl_100": null,
-  "result": null,
+  "pnl_100": -100.0,
+  "result": "LOSS",
   "source": "live",
   "sport": "lol",
   "url": "https://polymarket.com/event/lol-g2-mkoi-2026-12-05",
@@ -18951,6 +18951,7 @@
     "ask": 0.62,
     "ask_size": 251.9,
     "fee": 0.0165,
+    "pnl_100": -100.0,
     "status": "ok",
     "team": "G2 Esports",
     "ticker": "KXLOLGAME-26DEC051000MKOIG2-G2",
@@ -19723,34 +19724,38 @@
   }
  },
  {
-  "alerted_at": "2026-12-05T18:10:18.832575+00:00",
+  "alerted_at": "2026-12-05T18:11:39.093898+00:00",
   "cid": "0x0123544f09e235cf305ed22454e1af856a000000000000000000000000000000",
-  "delay_s": -145,
+  "delay_s": 40,
   "elite_n": 1497,
-  "elite_price": 0.4358,
+  "elite_price": 0.4276,
   "elite_roi": 0.086,
-  "elite_ts": "2026-12-05T18:12:43+00:00",
-  "elite_usd": 3764.94,
+  "elite_ts": "2026-12-05T18:10:59+00:00",
+  "elite_usd": 28627.07,
   "elite_wallets": [
-   "0x87da2f16cf98af9b3e2f6ba6d9c4c470815b53d1"
+   "0x87da2f16cf98af9b3e2f6ba6d9c4c470815b53d1",
+   "0x5b100dbef7ec223acf02717598789ef90b679659",
+   "0xe16d3f2a5807999b358affd9445c3a09e45e5e30"
   ],
   "event_title": "Dota 2: PARIVISION vs 1win (BO3) - DreamLeague Group Stage",
-  "fill_price": 0.46,
-  "fill_usd_available": 57.52,
+  "fill_price": 0.43,
+  "fill_usd_available": 8.6,
   "grade": "B",
-  "id": "0x0123544f-1-1796494218",
+  "id": "0x0123544f-1-1796494299",
   "idx": 1,
   "market_type": "child_moneyline",
   "pick": "1win (Map 1)",
   "pnl_100": null,
+  "replaced_scan_fill": 0.46,
   "result": null,
+  "source": "live",
   "sport": "dota2",
   "url": "https://polymarket.com/event/dota2-pari-1win-2026-12-05",
   "venues": {
    "kalshi": {
-    "ask": 0.47,
-    "ask_size": 2989.0,
-    "fee": 0.0174,
+    "ask": 0.43,
+    "ask_size": 243.0,
+    "fee": 0.0172,
     "status": "ok",
     "team": "1win",
     "ticker": "KXDOTA2MAP-26DEC0513001WINPARI-1-1WIN",
@@ -19760,11 +19765,51 @@
     "ask": 0.42,
     "fee": 0.0231,
     "market": "astatc-dota2-pari-1win-2026-12-05-game1",
-    "raw_ask": 0.59,
+    "raw_ask": 0.6,
     "raw_bid": 0.58,
     "side": 1,
     "status": "ok",
     "url": "https://polymarket.us/event/dota2-pari-1win-2026-12-05"
+   }
+  }
+ },
+ {
+  "alerted_at": "2026-12-05T18:20:16.716844+00:00",
+  "cid": "0x01abd5c0ee23c846a136724de47e4bab78000000000000000000000000000000",
+  "delay_s": 8,
+  "elite_n": 313,
+  "elite_price": 0.54,
+  "elite_roi": 0.1933,
+  "elite_ts": "2026-12-05T18:20:08+00:00",
+  "elite_usd": 445.26,
+  "elite_wallets": [
+   "0xeebb46fe81e5195f4b34f207a44d4d2b7a890b96"
+  ],
+  "event_title": "Dota 2: GamerLegion vs Froglings (BO3) - DreamLeague Group Stage",
+  "fill_price": 0.62,
+  "fill_usd_available": 293.26,
+  "grade": "B",
+  "id": "0x01abd5c0-0-1796494816",
+  "idx": 0,
+  "market_type": "child_moneyline",
+  "pick": "GamerLegion (Map 1)",
+  "pnl_100": null,
+  "result": null,
+  "sport": "dota2",
+  "url": "https://polymarket.com/event/dota2-gl-frogli-2026-12-05",
+  "venues": {
+   "kalshi": {
+    "ask": 0.63,
+    "ask_size": 46.0,
+    "fee": 0.0163,
+    "status": "ok",
+    "team": "GamerLegion",
+    "ticker": "KXDOTA2MAP-26DEC051300FROGL-1-GL",
+    "url": "https://kalshi.com/markets/kxdota2map"
+   },
+   "pmus": {
+    "reason": "404 Client Error: Not Found for url: https://gateway.polymarket.us/v1/events/slug/dota2-gl-frogli-2026-12-05",
+    "status": "not_listed"
    }
   }
  }
