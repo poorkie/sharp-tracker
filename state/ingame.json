@@ -18471,6 +18471,9 @@
   }
  },
  {
+  "a_at": "2026-12-05T12:20:18.399305+00:00",
+  "a_elites": 2,
+  "a_price": 0.5,
   "alerted_at": "2026-12-05T11:50:51.066176+00:00",
   "cid": "0x01bfc4b3f37953e1b6ebcaf1932b817093000000000000000000000000000000",
   "delay_s": 104,
@@ -18478,14 +18481,18 @@
   "elite_price": 0.51,
   "elite_roi": 0.2055,
   "elite_ts": "2026-12-05T11:49:07+00:00",
-  "elite_usd": 980.72,
+  "elite_usd": 19816.84,
   "elite_wallets": [
-   "0xf7c2664cb29240811d6a89dd3960ebbc03a79b8d"
+   "0xf7c2664cb29240811d6a89dd3960ebbc03a79b8d",
+   "0x40ce68f1564f3c751b12d88a393d8cc0651dbf90",
+   "0x5b100dbef7ec223acf02717598789ef90b679659",
+   "0x80bac5c17aec3f5b3d0f01166b639cd453a02e78",
+   "0x87da2f16cf98af9b3e2f6ba6d9c4c470815b53d1"
   ],
   "event_title": "Dota 2: OG vs Aurora (BO3) - DreamLeague Group Stage",
   "fill_price": 0.51,
   "fill_usd_available": 533.76,
-  "grade": "B",
+  "grade": "A",
   "id": "0x01bfc4b3-1-1796471451",
   "idx": 1,
   "market_type": "child_moneyline",
@@ -18609,9 +18616,10 @@
   "elite_price": 0.42,
   "elite_roi": 0.1495,
   "elite_ts": "2026-12-05T12:03:50+00:00",
-  "elite_usd": 607.32,
+  "elite_usd": 2607.32,
   "elite_wallets": [
-   "0x40ce68f1564f3c751b12d88a393d8cc0651dbf90"
+   "0x40ce68f1564f3c751b12d88a393d8cc0651dbf90",
+   "0xe16d3f2a5807999b358affd9445c3a09e45e5e30"
   ],
   "event_title": "Dota 2: RISE vs HULIGANI (BO3) - DreamLeague Group Stage",
   "fill_price": 0.58,
@@ -18637,6 +18645,46 @@
    },
    "pmus": {
     "reason": "404 Client Error: Not Found for url: https://gateway.polymarket.us/v1/events/slug/dota2-rise1-huliga-2026-12-05",
+    "status": "not_listed"
+   }
+  }
+ },
+ {
+  "alerted_at": "2026-12-05T12:20:18.399305+00:00",
+  "cid": "0x0189637559752acf9dc943b06a6f621de6000000000000000000000000000000",
+  "delay_s": 134,
+  "elite_n": 2226,
+  "elite_price": 0.7065,
+  "elite_roi": 0.0843,
+  "elite_ts": "2026-12-05T12:18:04+00:00",
+  "elite_usd": 2000.0,
+  "elite_wallets": [
+   "0xe16d3f2a5807999b358affd9445c3a09e45e5e30"
+  ],
+  "event_title": "Dota 2: PlayTime vs Xtreme Gaming (BO3) - DreamLeague Group Stage",
+  "fill_price": 0.82,
+  "fill_usd_available": 417.01,
+  "grade": "B",
+  "id": "0x01896375-1-1796473218",
+  "idx": 1,
+  "market_type": "child_moneyline",
+  "pick": "Xtreme Gaming (Map 2)",
+  "pnl_100": null,
+  "result": null,
+  "sport": "dota2",
+  "url": "https://polymarket.com/event/dota2-playti-xtreme-2026-12-05",
+  "venues": {
+   "kalshi": {
+    "ask": 0.82,
+    "ask_size": 692.51,
+    "fee": 0.0103,
+    "status": "ok",
+    "team": "Xtreme Gaming",
+    "ticker": "KXDOTA2MAP-26DEC050600XTREMEPLAT-2-XTREME",
+    "url": "https://kalshi.com/markets/kxdota2map"
+   },
+   "pmus": {
+    "reason": "404 Client Error: Not Found for url: https://gateway.polymarket.us/v1/events/slug/dota2-playti-xtreme-2026-12-05",
     "status": "not_listed"
    }
   }
