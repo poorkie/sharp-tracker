@@ -106,7 +106,10 @@ def save_bets(entries: list[dict]) -> None:
         try:
             cur, sha = gh_read(BET_FILE, [])
             have = {e["pick_id"] for e in cur}
-            cur.extend(e for e in entries if e["pick_id"] not in have)
+            add = [e for e in entries if e["pick_id"] not in have]
+            if not add:
+                return
+            cur.extend(add)
             gh_write(BET_FILE, cur[-3000:], sha, f"auto-bet {entries[-1].get('pick', '')}")
             return
         except requests.HTTPError as e:
@@ -123,8 +126,19 @@ def save_live(new: list[dict]) -> None:
     for attempt in range(4):
         try:
             cur, sha = gh_read(LIVE_FILE, [])
-            ids = {e["id"] for e in cur}
-            cur.extend(e for e in new if e["id"] not in ids)
+            by_id = {e["id"]: i for i, e in enumerate(cur)}
+            changed = False
+            for e in new:
+                i = by_id.get(e["id"])
+                if i is None:
+                    cur.append(e)
+                    changed = True
+                elif len(e.get("elite_wallets") or []) > len(cur[i].get("elite_wallets") or []) \
+                        or (e.get("grade") == "A" and cur[i].get("grade") != "A"):
+                    cur[i] = e
+                    changed = True
+            if not changed:
+                return
             gh_write(LIVE_FILE, cur[-KEEP:], sha, f"live pick {new[-1]['pick']}")
             return
         except requests.HTTPError as e:
@@ -146,6 +160,7 @@ class State:
         self.bets: list = []
         self.kalshi = None
         self.status_at = 0.0
+        self.alerted: set = set()
 
     def refresh(self) -> None:
         now = datetime.now(timezone.utc)
@@ -154,11 +169,18 @@ class State:
         scan_book = gh_raw("state/ingame.json", [])
         live_book, _ = gh_read(LIVE_FILE, [])
         seen = {(e["cid"], e["idx"]) for e in self.book}
-        merged = {e["id"]: e for e in scan_book + live_book}
+        def better(a, b):
+            ka = (a.get("grade") == "A", len(a.get("elite_wallets") or []), a.get("result") is not None)
+            kb = (b.get("grade") == "A", len(b.get("elite_wallets") or []), b.get("result") is not None)
+            return a if ka >= kb else b
+        merged = {}
+        for e in scan_book + live_book:
+            merged[e["id"]] = better(merged[e["id"]], e) if e["id"] in merged else e
         # keep picks made since the last refresh that GitHub doesn't show yet
         for e in self.book:
-            merged.setdefault(e["id"], e)
+            merged[e["id"]] = better(merged[e["id"]], e) if e["id"] in merged else e
         self.book = list(merged.values())
+        self.alerted |= {e["id"] for e in self.book if e.get("grade") == "A"}
         bets, _ = gh_read(BET_FILE, [])
         have = {b["pick_id"] for b in bets}
         self.bets = bets + [b for b in self.bets if b["pick_id"] not in have]
@@ -192,10 +214,20 @@ class State:
                       "autobet": (os.environ.get("AUTOBET_MODE") or a.get("mode", "practice")) if a.get("enabled") else "off",
                       "kalshi_key": bool(self.kalshi), "alerts": bool(os.environ.get("NTFY_TOPIC"))}
             try:
-                _, sha = gh_read("state/worker_status.json", {})
+                prev, sha = gh_read("state/worker_status.json", {})
+                try:
+                    age = (now - datetime.fromisoformat(prev.get("alive_at"))).total_seconds()
+                except Exception:
+                    age = 1e9
+                same = all(prev.get(k) == status.get(k) for k in ("autobet", "kalshi_key", "alerts"))
+                if age < 3600 and same:
+                    self.status_at = time.time() - (3600 - age)      # next check-in on schedule
+                    raise StopIteration
                 gh_write("state/worker_status.json", status, sha, "watcher check-in")
                 self.status_at = time.time()
                 log.info("GitHub save check: OK (token can save picks)")
+            except StopIteration:
+                pass
             except Exception as e:
                 detail = ""
                 if isinstance(e, requests.HTTPError) and e.response is not None:
@@ -247,7 +279,8 @@ def loop_once(st: State, channels: list[str]) -> list[dict]:
         e["source"] = "live"
         log.info("PICK %s %s @ %.2f (Elite %.2f, %ds after)", e["sport"], e["pick"],
                  e["fill_price"], e["elite_price"], e["delay_s"])
-        if channels and e.get("grade", "B") in ig.get("alert_grades", ["A"]):
+        if channels and e.get("grade", "B") in ig.get("alert_grades", ["A"]) and e["id"] not in st.alerted:
+            st.alerted.add(e["id"])
             title, body = ingame.format_alert(e)
             b = bet_of.get(e["id"]) or next((x for x in st.bets if x["pick_id"] == e["id"]), None)
             if b and b.get("filled"):

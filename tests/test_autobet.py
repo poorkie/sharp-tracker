@@ -54,8 +54,7 @@ def test_live_order_and_grade(monkeypatch):
     class FakeKalshi:
         def buy_yes_ioc(self, ticker, count, limit, cid):
             assert ticker == "KXDOTA2MAP-X-2-A" and count == 9 and limit == 0.54
-            return {"order_id": "o1", "status": "executed", "fill_count_fp": "9.00",
-                    "taker_fill_cost_dollars": "4.6800", "taker_fees_dollars": "0.1500"}
+            return {"order_id": "o1", "filled": 9.0, "avg_price": 0.52, "cost": 4.68, "fees": 0.15, "remaining": 0.0}
     monkeypatch.setenv("AUTOBET_MODE", "live")
     log = []
     b = autobet.maybe_bet(pick(), MKT, CFG, log, FakeKalshi(), NOW, q())
@@ -128,3 +127,29 @@ def test_worker_counts_late_elites_on_existing_pick(monkeypatch):
     worker.loop_once(st, [])
     assert [s_["w"] for s_ in seen["sigs"]] == ["w2", "w3"]        # late joiners kept, stale new bet dropped
     assert bets == ["p1"]                                            # grew 1 -> 3 Elites: auto-bet checked
+
+
+def test_v2_order_request_and_parse(monkeypatch):
+    from cryptography.hazmat.primitives import serialization
+    from cryptography.hazmat.primitives.asymmetric import rsa
+    key = rsa.generate_private_key(public_exponent=65537, key_size=2048)
+    pem = key.private_bytes(serialization.Encoding.PEM, serialization.PrivateFormat.PKCS8,
+                            serialization.NoEncryption()).decode()
+    k = autobet.Kalshi("kid", pem)
+    sent = {}
+
+    class R:
+        status_code = 201
+        def json(self):
+            return {"order_id": "o9", "fill_count": "2.00", "remaining_count": "0.00",
+                    "average_fill_price": "0.5100", "average_fee_paid": "0.0175", "ts_ms": 1}
+    def req(method, url, headers, json, timeout):
+        sent.update(method=method, url=url, body=json, headers=headers)
+        return R()
+    monkeypatch.setattr(k.s, "request", req)
+    o = k.buy_yes_ioc("KXDOTA2MAP-X-2-A", 2, 0.53, "cid1")
+    assert sent["url"].endswith("/trade-api/v2/portfolio/events/orders") and sent["method"] == "POST"
+    assert sent["body"] == {"ticker": "KXDOTA2MAP-X-2-A", "side": "bid", "count": "2.00", "price": "0.5300",
+                            "time_in_force": "immediate_or_cancel", "self_trade_prevention_type": "taker_at_cross",
+                            "client_order_id": "cid1"}
+    assert o == {"order_id": "o9", "filled": 2.0, "avg_price": 0.51, "cost": 1.02, "fees": 0.04, "remaining": 0.0}

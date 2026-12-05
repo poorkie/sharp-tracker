@@ -36,6 +36,7 @@ from . import venues
 
 log = logging.getLogger(__name__)
 BASE = "https://api.elections.kalshi.com"
+BASE_V2 = "https://external-api.kalshi.com"     # V2 docs' production host (fallback)
 PREFIX = "/trade-api/v2"
 CT = ZoneInfo("America/Chicago")
 
@@ -82,20 +83,34 @@ class Kalshi:
 
     def call(self, method: str, path: str, body: dict | None = None) -> dict:
         full = PREFIX + path
-        r = self.s.request(method, BASE + full, headers=self._headers(method, full), json=body, timeout=20)
-        if r.status_code >= 400:
-            raise RuntimeError(f"kalshi {method} {path}: {r.status_code} {r.text[:300]}")
-        return r.json()
+        last = None
+        for base in (BASE, BASE_V2):
+            r = self.s.request(method, base + full, headers=self._headers(method, full), json=body, timeout=20)
+            if r.status_code == 404 and base != BASE_V2:
+                last = r
+                continue
+            if r.status_code >= 400:
+                raise RuntimeError(f"kalshi {method} {path}: {r.status_code} {r.text[:300]}")
+            return r.json()
+        raise RuntimeError(f"kalshi {method} {path}: 404 {last.text[:200] if last is not None else ''}")
 
     def balance(self) -> float:
         b = self.call("GET", "/portfolio/balance")
         return float(b.get("balance_dollars") or (b.get("balance") or 0) / 100)
 
     def buy_yes_ioc(self, ticker: str, count: int, limit: float, client_id: str) -> dict:
-        body = {"ticker": ticker, "side": "yes", "action": "buy", "type": "limit", "count": count,
-                "yes_price_dollars": f"{limit:.4f}", "time_in_force": "immediate_or_cancel",
+        """V2 order: side 'bid' = buy YES; fills now or cancels (never rests).
+        Returns {order_id, filled, cost, fees, avg_price}."""
+        body = {"ticker": ticker, "side": "bid", "count": f"{count:.2f}", "price": f"{limit:.4f}",
+                "time_in_force": "immediate_or_cancel", "self_trade_prevention_type": "taker_at_cross",
                 "client_order_id": client_id}
-        return self.call("POST", "/portfolio/orders", body).get("order") or {}
+        o = self.call("POST", "/portfolio/events/orders", body)
+        filled = float(o.get("fill_count") or 0)
+        avg = float(o.get("average_fill_price") or 0)
+        fee = float(o.get("average_fee_paid") or 0)
+        return {"order_id": o.get("order_id"), "filled": filled, "avg_price": round(avg, 4) if filled else None,
+                "cost": round(filled * avg, 2), "fees": round(filled * fee, 2),
+                "remaining": float(o.get("remaining_count") or 0)}
 
 
 # ---------------- rules ----------------
@@ -194,12 +209,9 @@ def maybe_bet(pick: dict, market: dict | None, cfg: dict, log_: list, client: "K
         entry["skipped"] = f"order error: {str(e)[:200]}"
         log_.append(entry)
         return entry
-    filled = int(float(o.get("fill_count_fp") or o.get("fill_count") or 0))
-    cost = float(o.get("taker_fill_cost_dollars") or 0) + float(o.get("maker_fill_cost_dollars") or 0)
-    fees = float(o.get("taker_fees_dollars") or 0) + float(o.get("maker_fees_dollars") or 0)
-    entry.update({"order_id": o.get("order_id"), "status": o.get("status"), "filled": filled,
-                  "cost": round(cost, 2), "fees": round(fees, 2),
-                  "avg_price": round(cost / filled, 4) if filled else None})
+    filled = int(round(o["filled"]))
+    entry.update({"order_id": o.get("order_id"), "filled": filled, "cost": o["cost"], "fees": o["fees"],
+                  "avg_price": o["avg_price"], "status": "filled" if filled else "not filled (no offers at limit)"})
     log.info("LIVE bet %s: %d/%d filled @ %s (limit %.2f)", pick["pick"], filled, count, entry["avg_price"], limit)
     log_.append(entry)
     return entry
