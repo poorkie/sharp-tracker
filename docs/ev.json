@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-05T16:32:44.342574+00:00",
+ "updated": "2026-12-05T22:11:53.785529+00:00",
  "meta": {
-  "credits_remaining": 16458,
+  "credits_remaining": 16407,
   "dispersion": {
    "player_points": 2.95,
    "player_rebounds": 1.23,
@@ -16,56 +16,1290 @@
   "ladders": [
    {
     "sport": "nba",
-    "game": "Boston Celtics @ Detroit Pistons",
-    "start": "2026-12-06T00:40:00Z",
-    "player": "Ausar Thompson",
-    "market": "player_points",
-    "stat": "Points",
-    "mean": 11.36,
-    "main_line": 10.5,
-    "main_p": 0.5033,
+    "game": "Memphis Grizzlies @ Portland Trail Blazers",
+    "start": "2026-12-06T03:10:00Z",
+    "player": "Cam Spencer",
+    "market": "player_points_rebounds_assists",
+    "stat": "Pts+Reb+Ast",
+    "mean": 21.9,
+    "main_line": 21.5,
+    "main_p": 0.4801,
     "rungs": [
      {
       "x": 10,
       "line": 9.5,
-      "fair": 0.5765,
+      "fair": 0.9641,
+      "book": null,
+      "pmus": {
+       "cost": 0.9008,
+       "size": null,
+       "ev": 0.0703,
+       "buy": false,
+       "thin": true
+      }
+     },
+     {
+      "x": 15,
+      "line": 14.5,
+      "fair": 0.8242,
       "book": {
-       "book": "draftkings",
-       "price": -173,
-       "p": 0.6337
+       "book": "betrivers",
+       "price": -500,
+       "p": 0.8333
       },
       "kalshi": {
-       "cost": 0.5971,
-       "size": 1046.9,
-       "ev": -0.0344,
+       "cost": 0.8399,
+       "size": 85.49,
+       "ev": -0.0188,
        "buy": false
       },
       "pmus": {
-       "cost": 0.6264,
+       "cost": 0.8362,
        "size": null,
-       "ev": -0.0796,
+       "ev": -0.0144,
+       "buy": false
+      }
+     },
+     {
+      "x": 20,
+      "line": 19.5,
+      "fair": 0.5831,
+      "book": {
+       "book": "fanduel",
+       "price": -154,
+       "p": 0.6063
+      },
+      "kalshi": {
+       "cost": 0.5872,
+       "size": 809.31,
+       "ev": -0.007,
+       "buy": false
+      },
+      "pmus": {
+       "cost": 0.6068,
+       "size": null,
+       "ev": -0.039,
+       "buy": false
+      }
+     },
+     {
+      "x": 25,
+      "line": 24.5,
+      "fair": 0.3386,
+      "book": {
+       "book": "fanduel",
+       "price": 194,
+       "p": 0.3401
+      },
+      "kalshi": {
+       "cost": 0.3557,
+       "size": 9.86,
+       "ev": -0.0481,
+       "buy": false
+      },
+      "pmus": {
+       "cost": 0.3335,
+       "size": null,
+       "ev": 0.0153,
+       "buy": false
+      }
+     },
+     {
+      "x": 30,
+      "line": 29.5,
+      "fair": 0.1648,
+      "book": {
+       "book": "fanduel",
+       "price": 550,
+       "p": 0.1538
+      },
+      "pmus": {
+       "cost": 0.1855,
+       "size": null,
+       "ev": -0.1116,
+       "buy": false
+      }
+     },
+     {
+      "x": 35,
+      "line": 34.5,
+      "fair": 0.0691,
+      "book": {
+       "book": "betmgm",
+       "price": 1250,
+       "p": 0.0741
+      },
+      "pmus": {
+       "cost": 0.0332,
+       "size": null,
+       "ev": 1.0813,
+       "buy": false,
+       "thin": true
+      }
+     }
+    ],
+    "best_ev": 1.0813
+   },
+   {
+    "sport": "nba",
+    "game": "Memphis Grizzlies @ Portland Trail Blazers",
+    "start": "2026-12-06T03:10:00Z",
+    "player": "Ja Morant",
+    "market": "player_assists",
+    "stat": "Assists",
+    "mean": 7.17,
+    "main_line": 7.5,
+    "main_p": 0.426,
+    "rungs": [
+     {
+      "x": 4,
+      "line": 3.5,
+      "fair": 0.9188,
+      "book": {
+       "book": "williamhill_us",
+       "price": -1200,
+       "p": 0.9231
+      },
+      "kalshi": {
+       "cost": 0.9252,
+       "size": 23.0,
+       "ev": -0.0069,
+       "buy": false
+      },
+      "pmus": {
+       "cost": 0.8916,
+       "size": null,
+       "ev": 0.0306,
+       "buy": false
+      }
+     },
+     {
+      "x": 6,
+      "line": 5.5,
+      "fair": 0.7103,
+      "book": {
+       "book": "draftkings",
+       "price": -248,
+       "p": 0.7126
+      },
+      "kalshi": {
+       "cost": 0.6952,
+       "size": 241.4,
+       "ev": 0.0218,
+       "buy": false
+      },
+      "pmus": {
+       "cost": 0.6847,
+       "size": null,
+       "ev": 0.0374,
+       "buy": false
+      }
+     },
+     {
+      "x": 8,
+      "line": 7.5,
+      "fair": 0.4256,
+      "book": {
+       "book": "draftkings",
+       "price": 133,
+       "p": 0.4292
+      },
+      "kalshi": {
+       "cost": 0.4269,
+       "size": 198.85,
+       "ev": -0.0031,
+       "buy": false
+      },
+      "pmus": {
+       "cost": 0.4264,
+       "size": null,
+       "ev": -0.0019,
+       "buy": false
+      }
+     },
+     {
+      "x": 10,
+      "line": 9.5,
+      "fair": 0.1945,
+      "book": {
+       "book": "betmgm",
+       "price": 400,
+       "p": 0.2
+      },
+      "kalshi": {
+       "cost": 0.2216,
+       "size": 10.39,
+       "ev": -0.1224,
+       "buy": false
+      },
+      "pmus": {
+       "cost": 0.1855,
+       "size": null,
+       "ev": 0.0484,
+       "buy": false
+      }
+     },
+     {
+      "x": 12,
+      "line": 11.5,
+      "fair": 0.0688,
+      "book": {
+       "book": "draftkings",
+       "price": 1120,
+       "p": 0.082
+      },
+      "pmus": {
+       "cost": 0.0332,
+       "size": null,
+       "ev": 1.0721,
+       "buy": false,
+       "thin": true
+      }
+     }
+    ],
+    "best_ev": 1.0721
+   },
+   {
+    "sport": "nba",
+    "game": "Memphis Grizzlies @ Portland Trail Blazers",
+    "start": "2026-12-06T03:10:00Z",
+    "player": "Toumani Camara",
+    "market": "player_rebounds",
+    "stat": "Rebounds",
+    "mean": 5.25,
+    "main_line": 5.5,
+    "main_p": 0.4237,
+    "rungs": [
+     {
+      "x": 2,
+      "line": 1.5,
+      "fair": 0.9533,
+      "book": null,
+      "kalshi": {
+       "cost": 0.9627,
+       "size": 61.44,
+       "ev": -0.0098,
+       "buy": false
+      },
+      "pmus": {
+       "cost": 0.9462,
+       "size": null,
+       "ev": 0.0075,
+       "buy": false
+      }
+     },
+     {
+      "x": 4,
+      "line": 3.5,
+      "fair": 0.7385,
+      "book": {
+       "book": "draftkings",
+       "price": -299,
+       "p": 0.7494
+      },
+      "kalshi": {
+       "cost": 0.7438,
+       "size": 15.33,
+       "ev": -0.0071,
+       "buy": false
+      },
+      "pmus": {
+       "cost": 0.7326,
+       "size": null,
+       "ev": 0.008,
+       "buy": false
+      }
+     },
+     {
+      "x": 6,
+      "line": 5.5,
+      "fair": 0.4229,
+      "book": {
+       "book": "fanduel",
+       "price": 128,
+       "p": 0.4386
+      },
+      "kalshi": {
+       "cost": 0.4371,
+       "size": 7.14,
+       "ev": -0.0324,
+       "buy": false
+      },
+      "pmus": {
+       "cost": 0.4468,
+       "size": null,
+       "ev": -0.0534,
+       "buy": false
+      }
+     },
+     {
+      "x": 8,
+      "line": 7.5,
+      "fair": 0.1803,
+      "book": {
+       "book": "fanduel",
+       "price": 430,
+       "p": 0.1887
+      },
+      "kalshi": {
+       "cost": 0.1799,
+       "size": 8.5,
+       "ev": 0.0025,
+       "buy": false
+      },
+      "pmus": {
+       "cost": 0.1748,
+       "size": null,
+       "ev": 0.0317,
+       "buy": false
+      }
+     },
+     {
+      "x": 10,
+      "line": 9.5,
+      "fair": 0.0596,
+      "book": {
+       "book": "betmgm",
+       "price": 1200,
+       "p": 0.0769
+      },
+      "pmus": {
+       "cost": 0.0332,
+       "size": null,
+       "ev": 0.7966,
+       "buy": false,
+       "thin": true
+      }
+     }
+    ],
+    "best_ev": 0.7966
+   },
+   {
+    "sport": "nba",
+    "game": "Memphis Grizzlies @ Portland Trail Blazers",
+    "start": "2026-12-06T03:10:00Z",
+    "player": "Sidy Cissoko",
+    "market": "player_points_rebounds_assists",
+    "stat": "Pts+Reb+Ast",
+    "mean": 14.66,
+    "main_line": 13.5,
+    "main_p": 0.523,
+    "rungs": [
+     {
+      "x": 10,
+      "line": 9.5,
+      "fair": 0.7762,
+      "book": {
+       "book": "draftkings",
+       "price": -466,
+       "p": 0.8233
+      },
+      "kalshi": {
+       "cost": 0.8016,
+       "size": 46.61,
+       "ev": -0.0317,
+       "buy": false
+      },
+      "pmus": {
+       "cost": 0.7517,
+       "size": null,
+       "ev": 0.0326,
+       "buy": false
+      }
+     },
+     {
+      "x": 14,
+      "line": 13.5,
+      "fair": 0.5233,
+      "book": {
+       "book": "draftkings",
+       "price": -130,
+       "p": 0.5652
+      },
+      "novig": {
+       "cost": 0.575,
+       "size": 129.37,
+       "ev": -0.09,
        "buy": false
       }
      },
      {
       "x": 15,
       "line": 14.5,
-      "fair": 0.2595,
+      "fair": 0.4608,
       "book": {
-       "book": "fanduel",
-       "price": 300,
-       "p": 0.25
+       "book": "draftkings",
+       "price": 100,
+       "p": 0.5
       },
       "kalshi": {
-       "cost": 0.2631,
-       "size": 22.25,
-       "ev": -0.0138,
+       "cost": 0.5075,
+       "size": 53.9,
+       "ev": -0.0921,
+       "buy": false
+      },
+      "pmus": {
+       "cost": 0.5075,
+       "size": null,
+       "ev": -0.0921,
+       "buy": false
+      }
+     },
+     {
+      "x": 20,
+      "line": 19.5,
+      "fair": 0.2103,
+      "book": {
+       "book": "betmgm",
+       "price": 380,
+       "p": 0.2083
+      },
+      "kalshi": {
+       "cost": 0.2735,
+       "size": 5.2,
+       "ev": -0.231,
        "buy": false
       },
       "pmus": {
        "cost": 0.2389,
        "size": null,
-       "ev": 0.0861,
+       "ev": -0.1196,
+       "buy": false
+      }
+     },
+     {
+      "x": 25,
+      "line": 24.5,
+      "fair": 0.0784,
+      "book": {
+       "book": "betmgm",
+       "price": 1200,
+       "p": 0.0769
+      },
+      "pmus": {
+       "cost": 0.0442,
+       "size": null,
+       "ev": 0.7728,
+       "buy": false,
+       "thin": true
+      }
+     }
+    ],
+    "best_ev": 0.7728
+   },
+   {
+    "sport": "nba",
+    "game": "Memphis Grizzlies @ Portland Trail Blazers",
+    "start": "2026-12-06T03:10:00Z",
+    "player": "Deni Avdija",
+    "market": "player_points_rebounds_assists",
+    "stat": "Pts+Reb+Ast",
+    "mean": 41.28,
+    "main_line": 40.5,
+    "main_p": 0.4994,
+    "rungs": [
+     {
+      "x": 30,
+      "line": 29.5,
+      "fair": 0.8649,
+      "book": {
+       "book": "draftkings",
+       "price": -870,
+       "p": 0.8969
+      },
+      "pmus": {
+       "cost": 0.8548,
+       "size": null,
+       "ev": 0.0119,
+       "buy": false
+      }
+     },
+     {
+      "x": 35,
+      "line": 34.5,
+      "fair": 0.7181,
+      "book": {
+       "book": "draftkings",
+       "price": -311,
+       "p": 0.7567
+      },
+      "kalshi": {
+       "cost": 0.7244,
+       "size": 1009.9,
+       "ev": -0.0087,
+       "buy": false
+      },
+      "pmus": {
+       "cost": 0.7039,
+       "size": null,
+       "ev": 0.0202,
+       "buy": false
+      }
+     },
+     {
+      "x": 40,
+      "line": 39.5,
+      "fair": 0.5365,
+      "book": {
+       "book": "draftkings",
+       "price": -131,
+       "p": 0.5671
+      },
+      "kalshi": {
+       "cost": 0.5474,
+       "size": 87.45,
+       "ev": -0.0199,
+       "buy": false
+      },
+      "pmus": {
+       "cost": 0.5475,
+       "size": null,
+       "ev": -0.0201,
+       "buy": false
+      }
+     },
+     {
+      "x": 45,
+      "line": 44.5,
+      "fair": 0.3589,
+      "book": {
+       "book": "fanduel",
+       "price": 174,
+       "p": 0.365
+      },
+      "kalshi": {
+       "cost": 0.3352,
+       "size": 37.44,
+       "ev": 0.0708,
+       "buy": true
+      },
+      "pmus": {
+       "cost": 0.3439,
+       "size": null,
+       "ev": 0.0437,
+       "buy": false
+      }
+     },
+     {
+      "x": 50,
+      "line": 49.5,
+      "fair": 0.2157,
+      "book": {
+       "book": "fanduel",
+       "price": 390,
+       "p": 0.2041
+      },
+      "pmus": {
+       "cost": 0.1855,
+       "size": null,
+       "ev": 0.1626,
+       "buy": false,
+       "thin": true
+      }
+     },
+     {
+      "x": 55,
+      "line": 54.5,
+      "fair": 0.1172,
+      "book": {
+       "book": "betmgm",
+       "price": 825,
+       "p": 0.1081
+      },
+      "pmus": {
+       "cost": 0.0662,
+       "size": null,
+       "ev": 0.7704,
+       "buy": false,
+       "thin": true
+      }
+     }
+    ],
+    "best_ev": 0.7704
+   },
+   {
+    "sport": "nba",
+    "game": "Memphis Grizzlies @ Portland Trail Blazers",
+    "start": "2026-12-06T03:10:00Z",
+    "player": "Toumani Camara",
+    "market": "player_points",
+    "stat": "Points",
+    "mean": 13.53,
+    "main_line": 12.5,
+    "main_p": 0.5143,
+    "rungs": [
+     {
+      "x": 10,
+      "line": 9.5,
+      "fair": 0.7144,
+      "book": {
+       "book": "draftkings",
+       "price": -286,
+       "p": 0.7409
+      },
+      "kalshi": {
+       "cost": 0.7631,
+       "size": 37.5,
+       "ev": -0.0638,
+       "buy": false
+      },
+      "pmus": {
+       "cost": 0.7326,
+       "size": null,
+       "ev": -0.0248,
+       "buy": false
+      }
+     },
+     {
+      "x": 15,
+      "line": 14.5,
+      "fair": 0.3898,
+      "book": {
+       "book": "draftkings",
+       "price": 136,
+       "p": 0.4237
+      },
+      "kalshi": {
+       "cost": 0.4269,
+       "size": 368.59,
+       "ev": -0.087,
+       "buy": false
+      },
+      "pmus": {
+       "cost": 0.4468,
+       "size": null,
+       "ev": -0.1276,
+       "buy": false
+      }
+     },
+     {
+      "x": 20,
+      "line": 19.5,
+      "fair": 0.1646,
+      "book": {
+       "book": "draftkings",
+       "price": 445,
+       "p": 0.1835
+      },
+      "kalshi": {
+       "cost": 0.2008,
+       "size": 2.28,
+       "ev": -0.1801,
+       "buy": false
+      },
+      "pmus": {
+       "cost": 0.1748,
+       "size": null,
+       "ev": -0.0581,
+       "buy": false
+      }
+     },
+     {
+      "x": 25,
+      "line": 24.5,
+      "fair": 0.0575,
+      "book": {
+       "book": "draftkings",
+       "price": 1380,
+       "p": 0.0676
+      },
+      "pmus": {
+       "cost": 0.0332,
+       "size": null,
+       "ev": 0.7315,
+       "buy": false,
+       "thin": true
+      }
+     }
+    ],
+    "best_ev": 0.7315
+   },
+   {
+    "sport": "nba",
+    "game": "Memphis Grizzlies @ Portland Trail Blazers",
+    "start": "2026-12-06T03:10:00Z",
+    "player": "Ja Morant",
+    "market": "player_points_rebounds_assists",
+    "stat": "Pts+Reb+Ast",
+    "mean": 31.04,
+    "main_line": 30.5,
+    "main_p": 0.4891,
+    "rungs": [
+     {
+      "x": 20,
+      "line": 19.5,
+      "fair": 0.9007,
+      "book": {
+       "book": "draftkings",
+       "price": -1260,
+       "p": 0.9265
+      },
+      "pmus": {
+       "cost": 0.919,
+       "size": null,
+       "ev": -0.0199,
+       "buy": false
+      }
+     },
+     {
+      "x": 25,
+      "line": 24.5,
+      "fair": 0.742,
+      "book": {
+       "book": "betmgm",
+       "price": -325,
+       "p": 0.7647
+      },
+      "kalshi": {
+       "cost": 0.7535,
+       "size": 1206.2,
+       "ev": -0.0153,
+       "buy": false
+      },
+      "pmus": {
+       "cost": 0.7422,
+       "size": null,
+       "ev": -0.0003,
+       "buy": false
+      }
+     },
+     {
+      "x": 30,
+      "line": 29.5,
+      "fair": 0.532,
+      "book": {
+       "book": "betmgm",
+       "price": 100,
+       "p": 0.5
+      },
+      "kalshi": {
+       "cost": 0.5375,
+       "size": 56.16,
+       "ev": -0.0103,
+       "buy": false
+      },
+      "pmus": {
+       "cost": 0.5375,
+       "size": null,
+       "ev": -0.0103,
+       "buy": false
+      }
+     },
+     {
+      "x": 35,
+      "line": 34.5,
+      "fair": 0.3306,
+      "book": {
+       "book": "betmgm",
+       "price": 275,
+       "p": 0.2667
+      },
+      "kalshi": {
+       "cost": 0.3352,
+       "size": 19.52,
+       "ev": -0.0138,
+       "buy": false
+      },
+      "pmus": {
+       "cost": 0.3126,
+       "size": null,
+       "ev": 0.0575,
+       "buy": false
+      }
+     },
+     {
+      "x": 40,
+      "line": 39.5,
+      "fair": 0.1797,
+      "book": {
+       "book": "betmgm",
+       "price": 700,
+       "p": 0.125
+      },
+      "pmus": {
+       "cost": 0.1099,
+       "size": null,
+       "ev": 0.6351,
+       "buy": false,
+       "thin": true
+      }
+     },
+     {
+      "x": 50,
+      "line": 49.5,
+      "fair": 0.0375,
+      "book": {
+       "book": "draftkings",
+       "price": 2300,
+       "p": 0.0417
+      },
+      "novig": {
+       "cost": 0.05,
+       "size": 25.0,
+       "ev": -0.2493,
+       "buy": false
+      }
+     }
+    ],
+    "best_ev": 0.6351
+   },
+   {
+    "sport": "nba",
+    "game": "Memphis Grizzlies @ Portland Trail Blazers",
+    "start": "2026-12-06T03:10:00Z",
+    "player": "Cam Spencer",
+    "market": "player_points",
+    "stat": "Points",
+    "mean": 13.2,
+    "main_line": 12.5,
+    "main_p": 0.4926,
+    "rungs": [
+     {
+      "x": 10,
+      "line": 9.5,
+      "fair": 0.6955,
+      "book": {
+       "book": "betrivers",
+       "price": -250,
+       "p": 0.7143
+      },
+      "kalshi": {
+       "cost": 0.7147,
+       "size": 1873.9,
+       "ev": -0.0268,
+       "buy": false
+      },
+      "pmus": {
+       "cost": 0.7231,
+       "size": null,
+       "ev": -0.0381,
+       "buy": false
+      }
+     },
+     {
+      "x": 15,
+      "line": 14.5,
+      "fair": 0.3693,
+      "book": {
+       "book": "fanduel",
+       "price": 164,
+       "p": 0.3788
+      },
+      "kalshi": {
+       "cost": 0.3965,
+       "size": 52.44,
+       "ev": -0.0685,
+       "buy": false
+      },
+      "pmus": {
+       "cost": 0.3956,
+       "size": null,
+       "ev": -0.0664,
+       "buy": false
+      }
+     },
+     {
+      "x": 20,
+      "line": 19.5,
+      "fair": 0.152,
+      "book": {
+       "book": "fanduel",
+       "price": 540,
+       "p": 0.1562
+      },
+      "kalshi": {
+       "cost": 0.1589,
+       "size": 5.1,
+       "ev": -0.0437,
+       "buy": false
+      },
+      "pmus": {
+       "cost": 0.1532,
+       "size": null,
+       "ev": -0.0081,
+       "buy": false
+      }
+     },
+     {
+      "x": 25,
+      "line": 24.5,
+      "fair": 0.0518,
+      "book": {
+       "book": "fanduel",
+       "price": 1500,
+       "p": 0.0625
+      },
+      "pmus": {
+       "cost": 0.0332,
+       "size": null,
+       "ev": 0.56,
+       "buy": false,
+       "thin": true
+      }
+     }
+    ],
+    "best_ev": 0.56
+   },
+   {
+    "sport": "nba",
+    "game": "Boston Celtics @ Detroit Pistons",
+    "start": "2026-12-06T00:40:00Z",
+    "player": "Paul Reed Jr",
+    "market": "player_points",
+    "stat": "Points",
+    "mean": 10.39,
+    "main_line": 9.5,
+    "main_p": 0.5057,
+    "rungs": [
+     {
+      "x": 5,
+      "line": 4.5,
+      "fair": 0.874,
+      "book": {
+       "book": "fanduel",
+       "price": -710,
+       "p": 0.8765
+      },
+      "kalshi": {
+       "cost": 0.8589,
+       "size": 1955.0,
+       "ev": 0.0176,
+       "buy": false
+      },
+      "pmus": {
+       "cost": 0.8732,
+       "size": null,
+       "ev": 0.0009,
+       "buy": false
+      }
+     },
+     {
+      "x": 10,
+      "line": 9.5,
+      "fair": 0.506,
+      "book": {
+       "book": "fanduel",
+       "price": -106,
+       "p": 0.5146
+      },
+      "kalshi": {
+       "cost": 0.5175,
+       "size": 1576.0,
+       "ev": -0.0223,
+       "buy": false
+      },
+      "pmus": {
+       "cost": 0.5375,
+       "size": null,
+       "ev": -0.0586,
+       "buy": false
+      }
+     },
+     {
+      "x": 15,
+      "line": 14.5,
+      "fair": 0.2066,
+      "book": {
+       "book": "fanduel",
+       "price": 460,
+       "p": 0.1786
+      },
+      "kalshi": {
+       "cost": 0.1903,
+       "size": 9.0,
+       "ev": 0.0854,
+       "buy": false
+      },
+      "pmus": {
+       "cost": 0.1962,
+       "size": null,
+       "ev": 0.0528,
+       "buy": false
+      }
+     },
+     {
+      "x": 20,
+      "line": 19.5,
+      "fair": 0.0666,
+      "book": {
+       "book": "fanduel",
+       "price": 1500,
+       "p": 0.0625
+      },
+      "kalshi": {
+       "cost": 0.0639,
+       "size": 2.52,
+       "ev": 0.0426,
+       "buy": false
+      },
+      "pmus": {
+       "cost": 0.0442,
+       "size": null,
+       "ev": 0.5073,
+       "buy": false,
+       "thin": true
+      }
+     }
+    ],
+    "best_ev": 0.5073
+   },
+   {
+    "sport": "nba",
+    "game": "Memphis Grizzlies @ Portland Trail Blazers",
+    "start": "2026-12-06T03:10:00Z",
+    "player": "Donovan Clingan",
+    "market": "player_points_rebounds_assists",
+    "stat": "Pts+Reb+Ast",
+    "mean": 28.3,
+    "main_line": 28.5,
+    "main_p": 0.4559,
+    "rungs": [
+     {
+      "x": 20,
+      "line": 19.5,
+      "fair": 0.8368,
+      "book": {
+       "book": "draftkings",
+       "price": -780,
+       "p": 0.8864
+      },
+      "kalshi": {
+       "cost": 0.8779,
+       "size": 1794.81,
+       "ev": -0.0468,
+       "buy": false
+      },
+      "pmus": {
+       "cost": 0.8548,
+       "size": null,
+       "ev": -0.0211,
+       "buy": false
+      }
+     },
+     {
+      "x": 25,
+      "line": 24.5,
+      "fair": 0.6359,
+      "book": {
+       "book": "draftkings",
+       "price": -239,
+       "p": 0.705
+      },
+      "kalshi": {
+       "cost": 0.6659,
+       "size": 1006.2,
+       "ev": -0.0451,
+       "buy": false
+      },
+      "pmus": {
+       "cost": 0.6556,
+       "size": null,
+       "ev": -0.0301,
+       "buy": false
+      }
+     },
+     {
+      "x": 30,
+      "line": 29.5,
+      "fair": 0.4132,
+      "book": {
+       "book": "betmgm",
+       "price": 125,
+       "p": 0.4444
+      },
+      "kalshi": {
+       "cost": 0.4472,
+       "size": 8.6,
+       "ev": -0.076,
+       "buy": false
+      },
+      "pmus": {
+       "cost": 0.457,
+       "size": null,
+       "ev": -0.0958,
+       "buy": false
+      }
+     },
+     {
+      "x": 35,
+      "line": 34.5,
+      "fair": 0.2312,
+      "book": {
+       "book": "betmgm",
+       "price": 340,
+       "p": 0.2273
+      },
+      "kalshi": {
+       "cost": 0.2528,
+       "size": 18.0,
+       "ev": -0.0856,
+       "buy": false
+      },
+      "pmus": {
+       "cost": 0.2282,
+       "size": null,
+       "ev": 0.013,
+       "buy": false
+      }
+     },
+     {
+      "x": 40,
+      "line": 39.5,
+      "fair": 0.113,
+      "book": {
+       "book": "betmgm",
+       "price": 900,
+       "p": 0.1
+      },
+      "pmus": {
+       "cost": 0.0881,
+       "size": null,
+       "ev": 0.2829,
+       "buy": false,
+       "thin": true
+      }
+     },
+     {
+      "x": 45,
+      "line": 44.5,
+      "fair": 0.0491,
+      "book": {
+       "book": "betmgm",
+       "price": 1750,
+       "p": 0.0541
+      },
+      "pmus": {
+       "cost": 0.0332,
+       "size": null,
+       "ev": 0.4798,
+       "buy": false,
+       "thin": true
+      }
+     }
+    ],
+    "best_ev": 0.4798
+   },
+   {
+    "sport": "nba",
+    "game": "Memphis Grizzlies @ Portland Trail Blazers",
+    "start": "2026-12-06T03:10:00Z",
+    "player": "Donovan Clingan",
+    "market": "player_points",
+    "stat": "Points",
+    "mean": 13.79,
+    "main_line": 13.5,
+    "main_p": 0.4668,
+    "rungs": [
+     {
+      "x": 5,
+      "line": 4.5,
+      "fair": 0.9598,
+      "book": {
+       "book": "fanduel",
+       "price": -6000,
+       "p": 0.9836
+      },
+      "pmus": {
+       "cost": 0.919,
+       "size": null,
+       "ev": 0.0443,
+       "buy": false
+      }
+     },
+     {
+      "x": 10,
+      "line": 9.5,
+      "fair": 0.7287,
+      "book": {
+       "book": "betmgm",
+       "price": -275,
+       "p": 0.7333
+      },
+      "kalshi": {
+       "cost": 0.705,
+       "size": 3.45,
+       "ev": 0.0337,
+       "buy": false
+      },
+      "pmus": {
+       "cost": 0.6943,
+       "size": null,
+       "ev": 0.0496,
+       "buy": false
+      }
+     },
+     {
+      "x": 15,
+      "line": 14.5,
+      "fair": 0.4059,
+      "book": {
+       "book": "betmgm",
+       "price": 160,
+       "p": 0.3846
+      },
+      "kalshi": {
+       "cost": 0.3965,
+       "size": 820.04,
+       "ev": 0.0237,
+       "buy": false
+      },
+      "pmus": {
+       "cost": 0.3956,
+       "size": null,
+       "ev": 0.0261,
+       "buy": false
+      }
+     },
+     {
+      "x": 20,
+      "line": 19.5,
+      "fair": 0.175,
+      "book": {
+       "book": "betmgm",
+       "price": 575,
+       "p": 0.1481
+      },
+      "kalshi": {
+       "cost": 0.1694,
+       "size": 5.92,
+       "ev": 0.0331,
+       "buy": false
+      },
+      "pmus": {
+       "cost": 0.1208,
+       "size": null,
+       "ev": 0.4488,
+       "buy": false,
+       "thin": true
+      }
+     }
+    ],
+    "best_ev": 0.4488
+   },
+   {
+    "sport": "nba",
+    "game": "Boston Celtics @ Detroit Pistons",
+    "start": "2026-12-06T00:40:00Z",
+    "player": "Paul George",
+    "market": "player_points_rebounds_assists",
+    "stat": "Pts+Reb+Ast",
+    "mean": 27.17,
+    "main_line": 26.5,
+    "main_p": 0.4942,
+    "rungs": [
+     {
+      "x": 15,
+      "line": 14.5,
+      "fair": 0.9428,
+      "book": {
+       "book": "draftkings",
+       "price": -2900,
+       "p": 0.9667
+      },
+      "pmus": {
+       "cost": 0.8732,
+       "size": null,
+       "ev": 0.0797,
        "buy": false,
        "thin": true
       }
@@ -73,117 +1307,842 @@
      {
       "x": 20,
       "line": 19.5,
-      "fair": 0.0914,
+      "fair": 0.8028,
       "book": {
-       "book": "fanduel",
-       "price": 1200,
-       "p": 0.0769
+       "book": "betrivers",
+       "price": -530,
+       "p": 0.8413
       },
       "kalshi": {
-       "cost": 0.0746,
-       "size": 7.35,
-       "ev": 0.2248,
+       "cost": 0.8303,
+       "size": 176.3,
+       "ev": -0.0331,
        "buy": false
       },
       "pmus": {
-       "cost": 0.0662,
+       "cost": 0.8269,
        "size": null,
-       "ev": 0.3802,
-       "buy": false,
-       "thin": true
+       "ev": -0.0291,
+       "buy": false
       }
      },
      {
       "x": 25,
       "line": 24.5,
-      "fair": 0.0271,
+      "fair": 0.5867,
       "book": {
-       "book": "draftkings",
-       "price": 2800,
-       "p": 0.0345
+       "book": "fanduel",
+       "price": -166,
+       "p": 0.6241
+      },
+      "kalshi": {
+       "cost": 0.6168,
+       "size": 1860.6,
+       "ev": -0.0489,
+       "buy": false
       },
       "pmus": {
-       "cost": 0.0332,
+       "cost": 0.6166,
        "size": null,
-       "ev": -0.184,
+       "ev": -0.0485,
        "buy": false
+      }
+     },
+     {
+      "x": 30,
+      "line": 29.5,
+      "fair": 0.3645,
+      "book": {
+       "book": "fanduel",
+       "price": 164,
+       "p": 0.3788
+      },
+      "kalshi": {
+       "cost": 0.3863,
+       "size": 395.7,
+       "ev": -0.0565,
+       "buy": false
+      },
+      "pmus": {
+       "cost": 0.3647,
+       "size": null,
+       "ev": -0.0007,
+       "buy": false
+      }
+     },
+     {
+      "x": 35,
+      "line": 34.5,
+      "fair": 0.1946,
+      "book": {
+       "book": "betmgm",
+       "price": 425,
+       "p": 0.1905
+      },
+      "pmus": {
+       "cost": 0.1962,
+       "size": null,
+       "ev": -0.0082,
+       "buy": false
+      }
+     },
+     {
+      "x": 40,
+      "line": 39.5,
+      "fair": 0.0909,
+      "book": {
+       "book": "betmgm",
+       "price": 1050,
+       "p": 0.087
+      },
+      "pmus": {
+       "cost": 0.0662,
+       "size": null,
+       "ev": 0.3726,
+       "buy": false,
+       "thin": true
       }
      }
     ],
-    "best_ev": 0.3802
+    "best_ev": 0.3726
    },
    {
     "sport": "nba",
     "game": "Boston Celtics @ Detroit Pistons",
     "start": "2026-12-06T00:40:00Z",
-    "player": "Duncan Robinson",
-    "market": "player_rebounds",
-    "stat": "Rebounds",
-    "mean": 2.25,
-    "main_line": 2.5,
-    "main_p": 0.3834,
+    "player": "Daniss Jenkins",
+    "market": "player_points_rebounds_assists",
+    "stat": "Pts+Reb+Ast",
+    "mean": 24.01,
+    "main_line": 23.5,
+    "main_p": 0.4861,
     "rungs": [
      {
-      "x": 2,
-      "line": 1.5,
-      "fair": 0.6266,
+      "x": 15,
+      "line": 14.5,
+      "fair": 0.8847,
       "book": {
-       "book": "betrivers",
-       "price": -190,
-       "p": 0.6552
+       "book": "draftkings",
+       "price": -1260,
+       "p": 0.9265
+      },
+      "pmus": {
+       "cost": 0.9372,
+       "size": null,
+       "ev": -0.056,
+       "buy": false
+      }
+     },
+     {
+      "x": 20,
+      "line": 19.5,
+      "fair": 0.6826,
+      "book": {
+       "book": "draftkings",
+       "price": -270,
+       "p": 0.7297
       },
       "kalshi": {
-       "cost": 0.6463,
-       "size": 3.15,
-       "ev": -0.0305,
+       "cost": 0.7147,
+       "size": 1260.0,
+       "ev": -0.045,
        "buy": false
       },
       "pmus": {
-       "cost": 0.6653,
+       "cost": 0.7231,
        "size": null,
-       "ev": -0.0582,
+       "ev": -0.0561,
+       "buy": false
+      }
+     },
+     {
+      "x": 25,
+      "line": 24.5,
+      "fair": 0.4387,
+      "book": {
+       "book": "fanduel",
+       "price": 116,
+       "p": 0.463
+      },
+      "kalshi": {
+       "cost": 0.4673,
+       "size": 40.34,
+       "ev": -0.0612,
+       "buy": false
+      },
+      "pmus": {
+       "cost": 0.457,
+       "size": null,
+       "ev": -0.0401,
+       "buy": false
+      }
+     },
+     {
+      "x": 30,
+      "line": 29.5,
+      "fair": 0.237,
+      "book": {
+       "book": "draftkings",
+       "price": 313,
+       "p": 0.2421
+      },
+      "kalshi": {
+       "cost": 0.2528,
+       "size": 1.26,
+       "ev": -0.0625,
+       "buy": false
+      },
+      "pmus": {
+       "cost": 0.2282,
+       "size": null,
+       "ev": 0.0386,
+       "buy": false
+      }
+     },
+     {
+      "x": 35,
+      "line": 34.5,
+      "fair": 0.11,
+      "book": {
+       "book": "draftkings",
+       "price": 830,
+       "p": 0.1075
+      },
+      "pmus": {
+       "cost": 0.1099,
+       "size": null,
+       "ev": 0.0007,
+       "buy": false
+      }
+     },
+     {
+      "x": 40,
+      "line": 39.5,
+      "fair": 0.0448,
+      "book": {
+       "book": "draftkings",
+       "price": 1940,
+       "p": 0.049
+      },
+      "pmus": {
+       "cost": 0.0332,
+       "size": null,
+       "ev": 0.3505,
+       "buy": false,
+       "thin": true
+      }
+     }
+    ],
+    "best_ev": 0.3505
+   },
+   {
+    "sport": "nba",
+    "game": "Memphis Grizzlies @ Portland Trail Blazers",
+    "start": "2026-12-06T03:10:00Z",
+    "player": "Deni Avdija",
+    "market": "player_points",
+    "stat": "Points",
+    "mean": 27.0,
+    "main_line": 26.5,
+    "main_p": 0.4856,
+    "rungs": [
+     {
+      "x": 15,
+      "line": 14.5,
+      "fair": 0.9384,
+      "book": {
+       "book": "fanduel",
+       "price": -4000,
+       "p": 0.9756
+      },
+      "pmus": {
+       "cost": 0.9732,
+       "size": null,
+       "ev": -0.0357,
+       "buy": false
+      }
+     },
+     {
+      "x": 20,
+      "line": 19.5,
+      "fair": 0.7943,
+      "book": {
+       "book": "draftkings",
+       "price": -462,
+       "p": 0.8221
+      },
+      "kalshi": {
+       "cost": 0.8112,
+       "size": 40.0,
+       "ev": -0.0208,
+       "buy": false
+      },
+      "pmus": {
+       "cost": 0.7895,
+       "size": null,
+       "ev": 0.0061,
+       "buy": false
+      }
+     },
+     {
+      "x": 25,
+      "line": 24.5,
+      "fair": 0.5774,
+      "book": {
+       "book": "draftkings",
+       "price": -155,
+       "p": 0.6078
+      },
+      "kalshi": {
+       "cost": 0.5474,
+       "size": 287.26,
+       "ev": 0.0547,
+       "buy": false
+      },
+      "pmus": {
+       "cost": 0.5574,
+       "size": null,
+       "ev": 0.0358,
+       "buy": false
+      }
+     },
+     {
+      "x": 30,
+      "line": 29.5,
+      "fair": 0.3578,
+      "book": {
+       "book": "fanduel",
+       "price": 180,
+       "p": 0.3571
+      },
+      "kalshi": {
+       "cost": 0.3352,
+       "size": 61.12,
+       "ev": 0.0674,
+       "buy": true
+      },
+      "pmus": {
+       "cost": 0.3231,
+       "size": null,
+       "ev": 0.1073,
+       "buy": false,
+       "thin": true
+      }
+     },
+     {
+      "x": 35,
+      "line": 34.5,
+      "fair": 0.1913,
+      "book": {
+       "book": "fanduel",
+       "price": 450,
+       "p": 0.1818
+      },
+      "kalshi": {
+       "cost": 0.1589,
+       "size": 0.75,
+       "ev": 0.2036,
+       "buy": false
+      },
+      "pmus": {
+       "cost": 0.1424,
+       "size": null,
+       "ev": 0.3431,
+       "buy": false,
+       "thin": true
+      }
+     },
+     {
+      "x": 40,
+      "line": 39.5,
+      "fair": 0.0898,
+      "book": {
+       "book": "fanduel",
+       "price": 1100,
+       "p": 0.0833
+      },
+      "pmus": {
+       "cost": 0.0772,
+       "size": null,
+       "ev": 0.1627,
+       "buy": false,
+       "thin": true
+      }
+     }
+    ],
+    "best_ev": 0.3431
+   },
+   {
+    "sport": "nba",
+    "game": "Boston Celtics @ Detroit Pistons",
+    "start": "2026-12-06T00:40:00Z",
+    "player": "Ausar Thompson",
+    "market": "player_points_rebounds_assists",
+    "stat": "Pts+Reb+Ast",
+    "mean": 23.69,
+    "main_line": 22.5,
+    "main_p": 0.5193,
+    "rungs": [
+     {
+      "x": 15,
+      "line": 14.5,
+      "fair": 0.8768,
+      "book": {
+       "book": "draftkings",
+       "price": -1040,
+       "p": 0.9123
+      },
+      "pmus": {
+       "cost": 0.8455,
+       "size": null,
+       "ev": 0.037,
+       "buy": false
+      }
+     },
+     {
+      "x": 20,
+      "line": 19.5,
+      "fair": 0.6684,
+      "book": {
+       "book": "draftkings",
+       "price": -245,
+       "p": 0.7101
+      },
+      "kalshi": {
+       "cost": 0.7147,
+       "size": 1360.8,
+       "ev": -0.0648,
+       "buy": false
+      },
+      "pmus": {
+       "cost": 0.6847,
+       "size": null,
+       "ev": -0.0239,
+       "buy": false
+      }
+     },
+     {
+      "x": 25,
+      "line": 24.5,
+      "fair": 0.4233,
+      "book": {
+       "book": "fanduel",
+       "price": 128,
+       "p": 0.4386
+      },
+      "kalshi": {
+       "cost": 0.4472,
+       "size": 67.51,
+       "ev": -0.0534,
+       "buy": false
+      },
+      "pmus": {
+       "cost": 0.457,
+       "size": null,
+       "ev": -0.0737,
+       "buy": false
+      }
+     },
+     {
+      "x": 30,
+      "line": 29.5,
+      "fair": 0.2252,
+      "book": {
+       "book": "fanduel",
+       "price": 360,
+       "p": 0.2174
+      },
+      "kalshi": {
+       "cost": 0.232,
+       "size": 9.46,
+       "ev": -0.0291,
+       "buy": false
+      },
+      "pmus": {
+       "cost": 0.2282,
+       "size": null,
+       "ev": -0.0129,
+       "buy": false
+      }
+     },
+     {
+      "x": 35,
+      "line": 34.5,
+      "fair": 0.103,
+      "book": {
+       "book": "fanduel",
+       "price": 920,
+       "p": 0.098
+      },
+      "pmus": {
+       "cost": 0.0772,
+       "size": null,
+       "ev": 0.3338,
+       "buy": false,
+       "thin": true
+      }
+     }
+    ],
+    "best_ev": 0.3338
+   },
+   {
+    "sport": "nba",
+    "game": "Boston Celtics @ Detroit Pistons",
+    "start": "2026-12-06T00:40:00Z",
+    "player": "Jayson Tatum",
+    "market": "player_points_rebounds_assists",
+    "stat": "Pts+Reb+Ast",
+    "mean": 41.35,
+    "main_line": 40.5,
+    "main_p": 0.5019,
+    "rungs": [
+     {
+      "x": 30,
+      "line": 29.5,
+      "fair": 0.8664,
+      "book": {
+       "book": "draftkings",
+       "price": -1100,
+       "p": 0.9167
+      },
+      "pmus": {
+       "cost": 0.8824,
+       "size": null,
+       "ev": -0.0182,
+       "buy": false
+      }
+     },
+     {
+      "x": 35,
+      "line": 34.5,
+      "fair": 0.7203,
+      "book": {
+       "book": "draftkings",
+       "price": -343,
+       "p": 0.7743
+      },
+      "kalshi": {
+       "cost": 0.7535,
+       "size": 1877.38,
+       "ev": -0.044,
+       "buy": false
+      },
+      "pmus": {
+       "cost": 0.7517,
+       "size": null,
+       "ev": -0.0418,
+       "buy": false
+      }
+     },
+     {
+      "x": 40,
+      "line": 39.5,
+      "fair": 0.5391,
+      "book": {
+       "book": "draftkings",
+       "price": -137,
+       "p": 0.5781
+      },
+      "kalshi": {
+       "cost": 0.5574,
+       "size": 1171.69,
+       "ev": -0.0329,
+       "buy": false
+      },
+      "pmus": {
+       "cost": 0.5574,
+       "size": null,
+       "ev": -0.0329,
+       "buy": false
+      }
+     },
+     {
+      "x": 45,
+      "line": 44.5,
+      "fair": 0.3613,
+      "book": {
+       "book": "draftkings",
+       "price": 168,
+       "p": 0.3731
+      },
+      "kalshi": {
+       "cost": 0.3659,
+       "size": 0.35,
+       "ev": -0.0125,
+       "buy": false
+      },
+      "pmus": {
+       "cost": 0.3439,
+       "size": null,
+       "ev": 0.0507,
+       "buy": false
+      }
+     },
+     {
+      "x": 50,
+      "line": 49.5,
+      "fair": 0.2175,
+      "book": {
+       "book": "draftkings",
+       "price": 392,
+       "p": 0.2033
+      },
+      "pmus": {
+       "cost": 0.2176,
+       "size": null,
+       "ev": -0.0003,
+       "buy": false
+      }
+     },
+     {
+      "x": 55,
+      "line": 54.5,
+      "fair": 0.1185,
+      "book": {
+       "book": "draftkings",
+       "price": 860,
+       "p": 0.1042
+      },
+      "pmus": {
+       "cost": 0.1208,
+       "size": null,
+       "ev": -0.0194,
+       "buy": false
+      }
+     },
+     {
+      "x": 60,
+      "line": 59.5,
+      "fair": 0.0588,
+      "book": {
+       "book": "draftkings",
+       "price": 1700,
+       "p": 0.0556
+      },
+      "pmus": {
+       "cost": 0.0442,
+       "size": null,
+       "ev": 0.3308,
+       "buy": false,
+       "thin": true
+      }
+     }
+    ],
+    "best_ev": 0.3308
+   },
+   {
+    "sport": "nba",
+    "game": "Boston Celtics @ Detroit Pistons",
+    "start": "2026-12-06T00:40:00Z",
+    "player": "Derrick White",
+    "market": "player_points_rebounds_assists",
+    "stat": "Pts+Reb+Ast",
+    "mean": 20.11,
+    "main_line": 19.5,
+    "main_p": 0.4904,
+    "rungs": [
+     {
+      "x": 15,
+      "line": 14.5,
+      "fair": 0.7562,
+      "book": {
+       "book": "fanduel",
+       "price": -420,
+       "p": 0.8077
+      },
+      "kalshi": {
+       "cost": 0.8016,
+       "size": 5050.2,
+       "ev": -0.0566,
+       "buy": false
+      },
+      "pmus": {
+       "cost": 0.7989,
+       "size": null,
+       "ev": -0.0534,
+       "buy": false
+      }
+     },
+     {
+      "x": 20,
+      "line": 19.5,
+      "fair": 0.4902,
+      "book": {
+       "book": "fanduel",
+       "price": -106,
+       "p": 0.5146
+      },
+      "kalshi": {
+       "cost": 0.5275,
+       "size": 79.05,
+       "ev": -0.0707,
+       "buy": false
+      },
+      "pmus": {
+       "cost": 0.5375,
+       "size": null,
+       "ev": -0.088,
+       "buy": false
+      }
+     },
+     {
+      "x": 25,
+      "line": 24.5,
+      "fair": 0.2586,
+      "book": {
+       "book": "betmgm",
+       "price": 300,
+       "p": 0.25
+      },
+      "kalshi": {
+       "cost": 0.2631,
+       "size": 37.5,
+       "ev": -0.0172,
+       "buy": false
+      },
+      "pmus": {
+       "cost": 0.2601,
+       "size": null,
+       "ev": -0.0058,
+       "buy": false
+      }
+     },
+     {
+      "x": 30,
+      "line": 29.5,
+      "fair": 0.1144,
+      "book": {
+       "book": "betmgm",
+       "price": 850,
+       "p": 0.1053
+      },
+      "pmus": {
+       "cost": 0.0881,
+       "size": null,
+       "ev": 0.2988,
+       "buy": false,
+       "thin": true
+      }
+     }
+    ],
+    "best_ev": 0.2988
+   },
+   {
+    "sport": "nba",
+    "game": "Memphis Grizzlies @ Portland Trail Blazers",
+    "start": "2026-12-06T03:10:00Z",
+    "player": "Deni Avdija",
+    "market": "player_threes",
+    "stat": "3-Pointers",
+    "mean": 1.96,
+    "main_line": 1.5,
+    "main_p": 0.5716,
+    "rungs": [
+     {
+      "x": 1,
+      "line": 0.5,
+      "fair": 0.8469,
+      "book": {
+       "book": "williamhill_us",
+       "price": -625,
+       "p": 0.8621
+      },
+      "kalshi": {
+       "cost": 0.8684,
+       "size": 43.0,
+       "ev": -0.0247,
+       "buy": false
+      },
+      "pmus": {
+       "cost": 0.8548,
+       "size": null,
+       "ev": -0.0092,
+       "buy": false
+      }
+     },
+     {
+      "x": 2,
+      "line": 1.5,
+      "fair": 0.5716,
+      "book": {
+       "book": "fanduel",
+       "price": -142,
+       "p": 0.5868
+      },
+      "kalshi": {
+       "cost": 0.6069,
+       "size": 157.53,
+       "ev": -0.0581,
+       "buy": false
+      },
+      "pmus": {
+       "cost": 0.6166,
+       "size": null,
+       "ev": -0.0729,
+       "buy": false
+      }
+     },
+     {
+      "x": 3,
+      "line": 2.5,
+      "fair": 0.3128,
+      "book": {
+       "book": "fanduel",
+       "price": 230,
+       "p": 0.303
+      },
+      "kalshi": {
+       "cost": 0.3352,
+       "size": 98.24,
+       "ev": -0.0669,
+       "buy": false
+      },
+      "pmus": {
+       "cost": 0.3439,
+       "size": null,
+       "ev": -0.0905,
        "buy": false
       }
      },
      {
       "x": 4,
       "line": 3.5,
-      "fair": 0.2045,
+      "fair": 0.1434,
       "book": {
        "book": "fanduel",
-       "price": 400,
-       "p": 0.2
+       "price": 600,
+       "p": 0.1429
       },
       "kalshi": {
-       "cost": 0.2008,
-       "size": 0.95,
-       "ev": 0.0183,
+       "cost": 0.1484,
+       "size": 3.5,
+       "ev": -0.0338,
        "buy": false
       },
       "pmus": {
-       "cost": 0.2069,
+       "cost": 0.1532,
        "size": null,
-       "ev": -0.0117,
+       "ev": -0.0641,
        "buy": false
       }
      },
      {
-      "x": 6,
-      "line": 5.5,
-      "fair": 0.0426,
+      "x": 5,
+      "line": 4.5,
+      "fair": 0.0567,
       "book": {
-       "book": "draftkings",
-       "price": 1720,
-       "p": 0.0549
+       "book": "fanduel",
+       "price": 1500,
+       "p": 0.0625
       },
       "kalshi": {
-       "cost": 0.0852,
-       "size": 2.0,
-       "ev": -0.4998,
+       "cost": 0.0639,
+       "size": 1.5,
+       "ev": -0.1122,
        "buy": false
       },
       "pmus": {
-       "cost": 0.0332,
+       "cost": 0.0442,
        "size": null,
        "ev": 0.2836,
        "buy": false,
@@ -195,354 +2154,1043 @@
    },
    {
     "sport": "nba",
-    "game": "Boston Celtics @ Detroit Pistons",
-    "start": "2026-12-06T00:40:00Z",
-    "player": "Paul Reed Jr",
+    "game": "Memphis Grizzlies @ Portland Trail Blazers",
+    "start": "2026-12-06T03:10:00Z",
+    "player": "Ja Morant",
     "market": "player_points",
     "stat": "Points",
-    "mean": 10.46,
-    "main_line": 9.5,
-    "main_p": 0.5113,
+    "mean": 20.22,
+    "main_line": 19.5,
+    "main_p": 0.495,
     "rungs": [
-     {
-      "x": 5,
-      "line": 4.5,
-      "fair": 0.8767,
-      "book": {
-       "book": "fanduel",
-       "price": -730,
-       "p": 0.8795
-      },
-      "kalshi": {
-       "cost": 0.8779,
-       "size": 43.5,
-       "ev": -0.0013,
-       "buy": false
-      },
-      "pmus": {
-       "cost": 0.8732,
-       "size": null,
-       "ev": 0.0041,
-       "buy": false
-      }
-     },
      {
       "x": 10,
       "line": 9.5,
-      "fair": 0.5112,
+      "fair": 0.9406,
       "book": {
-       "book": "fanduel",
-       "price": -108,
-       "p": 0.5192
+       "book": "betmgm",
+       "price": -2000,
+       "p": 0.9524
       },
       "kalshi": {
-       "cost": 0.5375,
-       "size": 78.0,
-       "ev": -0.0489,
+       "cost": 0.9252,
+       "size": 25.76,
+       "ev": 0.0166,
        "buy": false
       },
       "pmus": {
-       "cost": 0.5275,
+       "cost": 0.9099,
        "size": null,
-       "ev": -0.0309,
+       "ev": 0.0337,
        "buy": false
       }
      },
      {
       "x": 15,
       "line": 14.5,
-      "fair": 0.2102,
+      "fair": 0.7579,
       "book": {
-       "book": "fanduel",
-       "price": 440,
-       "p": 0.1852
+       "book": "betmgm",
+       "price": -350,
+       "p": 0.7778
       },
       "kalshi": {
-       "cost": 0.1903,
-       "size": 18.0,
-       "ev": 0.1046,
-       "buy": false
-      },
-      "pmus": {
-       "cost": 0.1855,
-       "size": null,
-       "ev": 0.1332,
-       "buy": false
-      }
-     },
-     {
-      "x": 20,
-      "line": 19.5,
-      "fair": 0.0682,
-      "book": {
-       "book": "fanduel",
-       "price": 1500,
-       "p": 0.0625
-      },
-      "kalshi": {
-       "cost": 0.0639,
-       "size": 1.26,
-       "ev": 0.068,
-       "buy": false
-      },
-      "pmus": {
-       "cost": 0.0552,
-       "size": null,
-       "ev": 0.2363,
-       "buy": false,
-       "thin": true
-      }
-     }
-    ],
-    "best_ev": 0.2363
-   },
-   {
-    "sport": "nba",
-    "game": "Boston Celtics @ Detroit Pistons",
-    "start": "2026-12-06T00:40:00Z",
-    "player": "Daniss Jenkins",
-    "market": "player_points_rebounds_assists",
-    "stat": "Pts+Reb+Ast",
-    "mean": 24.66,
-    "main_line": 23.5,
-    "main_p": 0.5176,
-    "rungs": [
-     {
-      "x": 15,
-      "line": 14.5,
-      "fair": 0.8995,
-      "book": {
-       "book": "draftkings",
-       "price": -1180,
-       "p": 0.9219
-      },
-      "pmus": {
-       "cost": 0.9552,
-       "size": null,
-       "ev": -0.0583,
-       "buy": false
-      }
-     },
-     {
-      "x": 20,
-      "line": 19.5,
-      "fair": 0.7103,
-      "book": {
-       "book": "draftkings",
-       "price": -273,
-       "p": 0.7319
-      },
-      "kalshi": {
-       "cost": 0.7438,
-       "size": 18.25,
-       "ev": -0.0451,
+       "cost": 0.7535,
+       "size": 2.22,
+       "ev": 0.0058,
        "buy": false
       },
       "pmus": {
        "cost": 0.7326,
        "size": null,
-       "ev": -0.0305,
+       "ev": 0.0345,
+       "buy": false
+      }
+     },
+     {
+      "x": 20,
+      "line": 19.5,
+      "fair": 0.4951,
+      "book": {
+       "book": "betmgm",
+       "price": 105,
+       "p": 0.4878
+      },
+      "kalshi": {
+       "cost": 0.5075,
+       "size": 5.88,
+       "ev": -0.0245,
+       "buy": false
+      },
+      "pmus": {
+       "cost": 0.5175,
+       "size": null,
+       "ev": -0.0433,
        "buy": false
       }
      },
      {
       "x": 25,
       "line": 24.5,
-      "fair": 0.4698,
+      "fair": 0.2646,
       "book": {
-       "book": "draftkings",
-       "price": 111,
-       "p": 0.4739
+       "book": "betmgm",
+       "price": 310,
+       "p": 0.2439
       },
       "kalshi": {
-       "cost": 0.4874,
-       "size": 697.95,
-       "ev": -0.0361,
+       "cost": 0.2528,
+       "size": 2.16,
+       "ev": 0.0467,
        "buy": false
       },
       "pmus": {
-       "cost": 0.4772,
+       "cost": 0.2495,
        "size": null,
-       "ev": -0.0155,
+       "ev": 0.0605,
        "buy": false
       }
      },
      {
       "x": 30,
       "line": 29.5,
-      "fair": 0.2616,
+      "fair": 0.1192,
       "book": {
-       "book": "draftkings",
-       "price": 316,
-       "p": 0.2404
+       "book": "betmgm",
+       "price": 875,
+       "p": 0.1026
       },
       "kalshi": {
-       "cost": 0.2735,
-       "size": 6.5,
-       "ev": -0.0434,
+       "cost": 0.1169,
+       "size": 2.75,
+       "ev": 0.0197,
        "buy": false
       },
       "pmus": {
-       "cost": 0.2706,
+       "cost": 0.099,
        "size": null,
-       "ev": -0.0331,
+       "ev": 0.2041,
+       "buy": false,
+       "thin": true
+      }
+     }
+    ],
+    "best_ev": 0.2041
+   },
+   {
+    "sport": "nba",
+    "game": "Boston Celtics @ Detroit Pistons",
+    "start": "2026-12-06T00:40:00Z",
+    "player": "Jayson Tatum",
+    "market": "player_points",
+    "stat": "Points",
+    "mean": 26.4,
+    "main_line": 25.5,
+    "main_p": 0.5041,
+    "rungs": [
+     {
+      "x": 15,
+      "line": 14.5,
+      "fair": 0.9295,
+      "book": {
+       "book": "fanduel",
+       "price": -3000,
+       "p": 0.9677
+      },
+      "pmus": {
+       "cost": 0.9552,
+       "size": null,
+       "ev": -0.0269,
+       "buy": false
+      }
+     },
+     {
+      "x": 20,
+      "line": 19.5,
+      "fair": 0.774,
+      "book": {
+       "book": "draftkings",
+       "price": -419,
+       "p": 0.8073
+      },
+      "kalshi": {
+       "cost": 0.8112,
+       "size": 12.8,
+       "ev": -0.0458,
+       "buy": false
+      },
+      "pmus": {
+       "cost": 0.8082,
+       "size": null,
+       "ev": -0.0423,
+       "buy": false
+      }
+     },
+     {
+      "x": 25,
+      "line": 24.5,
+      "fair": 0.5503,
+      "book": {
+       "book": "fanduel",
+       "price": -140,
+       "p": 0.5833
+      },
+      "kalshi": {
+       "cost": 0.5872,
+       "size": 3177.25,
+       "ev": -0.0629,
+       "buy": false
+      },
+      "pmus": {
+       "cost": 0.5871,
+       "size": null,
+       "ev": -0.0627,
+       "buy": false
+      }
+     },
+     {
+      "x": 30,
+      "line": 29.5,
+      "fair": 0.3327,
+      "book": {
+       "book": "fanduel",
+       "price": 200,
+       "p": 0.3333
+      },
+      "kalshi": {
+       "cost": 0.3455,
+       "size": 0.99,
+       "ev": -0.0371,
+       "buy": false
+      },
+      "pmus": {
+       "cost": 0.3439,
+       "size": null,
+       "ev": -0.0326,
        "buy": false
       }
      },
      {
       "x": 35,
       "line": 34.5,
-      "fair": 0.1251,
+      "fair": 0.1734,
       "book": {
        "book": "draftkings",
-       "price": 870,
-       "p": 0.1031
+       "price": 477,
+       "p": 0.1733
+      },
+      "kalshi": {
+       "cost": 0.1589,
+       "size": 12.3,
+       "ev": 0.0915,
+       "buy": true
       },
       "pmus": {
-       "cost": 0.1424,
+       "cost": 0.1532,
        "size": null,
-       "ev": -0.1214,
-       "buy": false
+       "ev": 0.1321,
+       "buy": true
       }
      },
      {
       "x": 40,
       "line": 39.5,
-      "fair": 0.0525,
+      "fair": 0.0794,
       "book": {
        "book": "draftkings",
-       "price": 1960,
-       "p": 0.0485
+       "price": 1160,
+       "p": 0.0794
       },
       "pmus": {
-       "cost": 0.0442,
+       "cost": 0.0662,
        "size": null,
-       "ev": 0.1876,
+       "ev": 0.1999,
        "buy": false,
        "thin": true
       }
      }
     ],
-    "best_ev": 0.1876
+    "best_ev": 0.1999
    },
    {
     "sport": "nba",
     "game": "Boston Celtics @ Detroit Pistons",
     "start": "2026-12-06T00:40:00Z",
-    "player": "Isaiah Joe",
+    "player": "Kevin Huerter",
     "market": "player_points",
     "stat": "Points",
-    "mean": 15.9,
-    "main_line": 15.5,
-    "main_p": 0.4756,
+    "mean": 8.95,
+    "main_line": 8.5,
+    "main_p": 0.4713,
     "rungs": [
      {
-      "x": 10,
-      "line": 9.5,
-      "fair": 0.8268,
+      "x": 5,
+      "line": 4.5,
+      "fair": 0.8048,
       "book": {
-       "book": "draftkings",
-       "price": -463,
-       "p": 0.8224
+       "book": "fanduel",
+       "price": -500,
+       "p": 0.8333
       },
       "kalshi": {
-       "cost": 0.8208,
-       "size": 81.0,
-       "ev": 0.0073,
+       "cost": 0.8016,
+       "size": 57.67,
+       "ev": 0.0039,
        "buy": false
       },
       "pmus": {
        "cost": 0.8176,
        "size": null,
-       "ev": 0.0113,
+       "ev": -0.0157,
+       "buy": false
+      }
+     },
+     {
+      "x": 10,
+      "line": 9.5,
+      "fair": 0.3956,
+      "book": {
+       "book": "fanduel",
+       "price": 140,
+       "p": 0.4167
+      },
+      "kalshi": {
+       "cost": 0.4371,
+       "size": 42.0,
+       "ev": -0.095,
+       "buy": false
+      },
+      "pmus": {
+       "cost": 0.4468,
+       "size": null,
+       "ev": -0.1147,
        "buy": false
       }
      },
      {
       "x": 15,
       "line": 14.5,
-      "fair": 0.5354,
+      "fair": 0.1378,
       "book": {
        "book": "fanduel",
-       "price": -115,
-       "p": 0.5349
+       "price": 600,
+       "p": 0.1429
       },
       "kalshi": {
-       "cost": 0.5673,
-       "size": 55.0,
-       "ev": -0.0562,
+       "cost": 0.1484,
+       "size": 14.0,
+       "ev": -0.0712,
        "buy": false
       },
       "pmus": {
-       "cost": 0.5673,
+       "cost": 0.1532,
        "size": null,
-       "ev": -0.0562,
+       "ev": -0.1003,
        "buy": false
       }
      },
      {
       "x": 20,
       "line": 19.5,
-      "fair": 0.2697,
+      "fair": 0.0387,
       "book": {
-       "book": "fanduel",
-       "price": 265,
-       "p": 0.274
+       "book": "draftkings",
+       "price": 1860,
+       "p": 0.051
       },
       "kalshi": {
-       "cost": 0.2838,
-       "size": 31.86,
-       "ev": -0.0498,
+       "cost": 0.0533,
+       "size": 1.0,
+       "ev": -0.2732,
        "buy": false
       },
       "pmus": {
-       "cost": 0.2812,
+       "cost": 0.0332,
        "size": null,
-       "ev": -0.041,
+       "ev": 0.1668,
+       "buy": false,
+       "thin": true
+      }
+     }
+    ],
+    "best_ev": 0.1668
+   },
+   {
+    "sport": "nba",
+    "game": "Boston Celtics @ Detroit Pistons",
+    "start": "2026-12-06T00:40:00Z",
+    "player": "Duncan Robinson",
+    "market": "player_points",
+    "stat": "Points",
+    "mean": 13.16,
+    "main_line": 12.5,
+    "main_p": 0.4898,
+    "rungs": [
+     {
+      "x": 10,
+      "line": 9.5,
+      "fair": 0.6932,
+      "book": {
+       "book": "betmgm",
+       "price": -235,
+       "p": 0.7015
+      },
+      "kalshi": {
+       "cost": 0.7147,
+       "size": 0.7,
+       "ev": -0.0301,
+       "buy": false
+      },
+      "pmus": {
+       "cost": 0.7231,
+       "size": null,
+       "ev": -0.0414,
+       "buy": false
+      }
+     },
+     {
+      "x": 15,
+      "line": 14.5,
+      "fair": 0.3669,
+      "book": {
+       "book": "betmgm",
+       "price": 160,
+       "p": 0.3846
+      },
+      "kalshi": {
+       "cost": 0.3965,
+       "size": 38.0,
+       "ev": -0.0747,
+       "buy": false
+      },
+      "pmus": {
+       "cost": 0.3956,
+       "size": null,
+       "ev": -0.0726,
+       "buy": false
+      }
+     },
+     {
+      "x": 20,
+      "line": 19.5,
+      "fair": 0.1505,
+      "book": {
+       "book": "williamhill_us",
+       "price": 500,
+       "p": 0.1667
+      },
+      "kalshi": {
+       "cost": 0.1589,
+       "size": 8.1,
+       "ev": -0.0532,
+       "buy": false
+      },
+      "pmus": {
+       "cost": 0.164,
+       "size": null,
+       "ev": -0.0826,
        "buy": false
       }
      },
      {
       "x": 25,
       "line": 24.5,
-      "fair": 0.111,
+      "fair": 0.0511,
+      "book": {
+       "book": "williamhill_us",
+       "price": 1400,
+       "p": 0.0667
+      },
+      "pmus": {
+       "cost": 0.0442,
+       "size": null,
+       "ev": 0.1568,
+       "buy": false,
+       "thin": true
+      }
+     },
+     {
+      "x": 30,
+      "line": 29.5,
+      "fair": 0.0151,
       "book": {
        "book": "fanduel",
-       "price": 750,
-       "p": 0.1176
+       "price": 3500,
+       "p": 0.0278
+      },
+      "pmus": {
+       "cost": 0.0442,
+       "size": null,
+       "ev": -0.6581,
+       "buy": false
+      }
+     }
+    ],
+    "best_ev": 0.1568
+   },
+   {
+    "sport": "nba",
+    "game": "Boston Celtics @ Detroit Pistons",
+    "start": "2026-12-06T00:40:00Z",
+    "player": "Paul Reed Jr",
+    "market": "player_points_rebounds_assists",
+    "stat": "Pts+Reb+Ast",
+    "mean": 18.93,
+    "main_line": 18.5,
+    "main_p": 0.4802,
+    "rungs": [
+     {
+      "x": 15,
+      "line": 14.5,
+      "fair": 0.7028,
+      "book": {
+       "book": "fanduel",
+       "price": -250,
+       "p": 0.7143
       },
       "kalshi": {
-       "cost": 0.1274,
-       "size": 4.08,
-       "ev": -0.1288,
+       "cost": 0.6952,
+       "size": 1106.1,
+       "ev": 0.0109,
        "buy": false
       },
       "pmus": {
-       "cost": 0.1099,
+       "cost": 0.6943,
        "size": null,
-       "ev": 0.0099,
+       "ev": 0.0122,
+       "buy": false
+      }
+     },
+     {
+      "x": 20,
+      "line": 19.5,
+      "fair": 0.4269,
+      "book": {
+       "book": "fanduel",
+       "price": 142,
+       "p": 0.4132
+      },
+      "kalshi": {
+       "cost": 0.4168,
+       "size": 70.8,
+       "ev": 0.0241,
+       "buy": false
+      },
+      "pmus": {
+       "cost": 0.4162,
+       "size": null,
+       "ev": 0.0256,
+       "buy": false
+      }
+     },
+     {
+      "x": 25,
+      "line": 24.5,
+      "fair": 0.2103,
+      "book": {
+       "book": "fanduel",
+       "price": 410,
+       "p": 0.1961
+      },
+      "kalshi": {
+       "cost": 0.2008,
+       "size": 4.75,
+       "ev": 0.0473,
+       "buy": false
+      },
+      "pmus": {
+       "cost": 0.1855,
+       "size": null,
+       "ev": 0.1337,
+       "buy": false,
+       "thin": true
+      }
+     },
+     {
+      "x": 30,
+      "line": 29.5,
+      "fair": 0.0871,
+      "book": {
+       "book": "williamhill_us",
+       "price": 1000,
+       "p": 0.0909
+      },
+      "pmus": {
+       "cost": 0.0772,
+       "size": null,
+       "ev": 0.1283,
+       "buy": false,
+       "thin": true
+      }
+     }
+    ],
+    "best_ev": 0.1337
+   },
+   {
+    "sport": "nba",
+    "game": "Boston Celtics @ Detroit Pistons",
+    "start": "2026-12-06T00:40:00Z",
+    "player": "Daniss Jenkins",
+    "market": "player_points",
+    "stat": "Points",
+    "mean": 14.97,
+    "main_line": 14.5,
+    "main_p": 0.4789,
+    "rungs": [
+     {
+      "x": 10,
+      "line": 9.5,
+      "fair": 0.7875,
+      "book": {
+       "book": "draftkings",
+       "price": -425,
+       "p": 0.8095
+      },
+      "kalshi": {
+       "cost": 0.8016,
+       "size": 220.41,
+       "ev": -0.0175,
+       "buy": false
+      },
+      "pmus": {
+       "cost": 0.7801,
+       "size": null,
+       "ev": 0.0095,
+       "buy": false
+      }
+     },
+     {
+      "x": 15,
+      "line": 14.5,
+      "fair": 0.479,
+      "book": {
+       "book": "fanduel",
+       "price": 102,
+       "p": 0.495
+      },
+      "kalshi": {
+       "cost": 0.5075,
+       "size": 2575.46,
+       "ev": -0.0561,
+       "buy": false
+      },
+      "pmus": {
+       "cost": 0.5075,
+       "size": null,
+       "ev": -0.0561,
+       "buy": false
+      }
+     },
+     {
+      "x": 20,
+      "line": 19.5,
+      "fair": 0.2258,
+      "book": {
+       "book": "draftkings",
+       "price": 330,
+       "p": 0.2326
+      },
+      "kalshi": {
+       "cost": 0.232,
+       "size": 303.8,
+       "ev": -0.0266,
+       "buy": false
+      },
+      "pmus": {
+       "cost": 0.2601,
+       "size": null,
+       "ev": -0.1318,
+       "buy": false
+      }
+     },
+     {
+      "x": 25,
+      "line": 24.5,
+      "fair": 0.0873,
+      "book": {
+       "book": "draftkings",
+       "price": 1020,
+       "p": 0.0893
+      },
+      "kalshi": {
+       "cost": 0.0957,
+       "size": 10.53,
+       "ev": -0.0879,
+       "buy": false
+      },
+      "pmus": {
+       "cost": 0.0772,
+       "size": null,
+       "ev": 0.1306,
+       "buy": false,
+       "thin": true
+      }
+     }
+    ],
+    "best_ev": 0.1306
+   },
+   {
+    "sport": "nba",
+    "game": "Boston Celtics @ Detroit Pistons",
+    "start": "2026-12-06T00:40:00Z",
+    "player": "Isaiah Joe",
+    "market": "player_rebounds",
+    "stat": "Rebounds",
+    "mean": 3.4,
+    "main_line": 3.5,
+    "main_p": 0.4326,
+    "rungs": [
+     {
+      "x": 2,
+      "line": 1.5,
+      "fair": 0.8235,
+      "book": {
+       "book": "betrivers",
+       "price": -530,
+       "p": 0.8413
+      },
+      "kalshi": {
+       "cost": 0.8399,
+       "size": 41.5,
+       "ev": -0.0195,
+       "buy": false
+      },
+      "pmus": {
+       "cost": 0.8362,
+       "size": null,
+       "ev": -0.0151,
+       "buy": false
+      }
+     },
+     {
+      "x": 4,
+      "line": 3.5,
+      "fair": 0.4323,
+      "book": {
+       "book": "betrivers",
+       "price": 128,
+       "p": 0.4386
+      },
+      "kalshi": {
+       "cost": 0.4472,
+       "size": 37.41,
+       "ev": -0.0333,
+       "buy": false
+      },
+      "pmus": {
+       "cost": 0.457,
+       "size": null,
+       "ev": -0.054,
+       "buy": false
+      }
+     },
+     {
+      "x": 6,
+      "line": 5.5,
+      "fair": 0.1492,
+      "book": {
+       "book": "draftkings",
+       "price": 493,
+       "p": 0.1686
+      },
+      "kalshi": {
+       "cost": 0.1694,
+       "size": 5.6,
+       "ev": -0.1191,
+       "buy": false
+      },
+      "pmus": {
+       "cost": 0.1532,
+       "size": null,
+       "ev": -0.0259,
+       "buy": false
+      }
+     },
+     {
+      "x": 8,
+      "line": 7.5,
+      "fair": 0.0372,
+      "book": {
+       "book": "draftkings",
+       "price": 1800,
+       "p": 0.0526
+      },
+      "kalshi": {
+       "cost": 0.0639,
+       "size": 2.1,
+       "ev": -0.4171,
+       "buy": false
+      },
+      "pmus": {
+       "cost": 0.0332,
+       "size": null,
+       "ev": 0.1218,
+       "buy": false,
+       "thin": true
+      }
+     }
+    ],
+    "best_ev": 0.1218
+   },
+   {
+    "sport": "nba",
+    "game": "Memphis Grizzlies @ Portland Trail Blazers",
+    "start": "2026-12-06T03:10:00Z",
+    "player": "Ty Jerome",
+    "market": "player_points",
+    "stat": "Points",
+    "mean": 21.26,
+    "main_line": 20.5,
+    "main_p": 0.4975,
+    "rungs": [
+     {
+      "x": 15,
+      "line": 14.5,
+      "fair": 0.7987,
+      "book": {
+       "book": "fanduel",
+       "price": -400,
+       "p": 0.8
+      },
+      "kalshi": {
+       "cost": 0.8208,
+       "size": 3203.55,
+       "ev": -0.027,
+       "buy": false
+      },
+      "pmus": {
+       "cost": 0.8176,
+       "size": null,
+       "ev": -0.0232,
+       "buy": false
+      }
+     },
+     {
+      "x": 20,
+      "line": 19.5,
+      "fair": 0.5491,
+      "book": {
+       "book": "fanduel",
+       "price": -122,
+       "p": 0.5495
+      },
+      "kalshi": {
+       "cost": 0.5772,
+       "size": 36.4,
+       "ev": -0.0487,
+       "buy": false
+      },
+      "pmus": {
+       "cost": 0.5871,
+       "size": null,
+       "ev": -0.0648,
+       "buy": false
+      }
+     },
+     {
+      "x": 25,
+      "line": 24.5,
+      "fair": 0.3102,
+      "book": {
+       "book": "fanduel",
+       "price": 230,
+       "p": 0.303
+      },
+      "kalshi": {
+       "cost": 0.3352,
+       "size": 33.6,
+       "ev": -0.0747,
+       "buy": false
+      },
+      "pmus": {
+       "cost": 0.3335,
+       "size": null,
+       "ev": -0.07,
        "buy": false
       }
      },
      {
       "x": 30,
       "line": 29.5,
-      "fair": 0.039,
+      "fair": 0.1476,
+      "book": {
+       "book": "fanduel",
+       "price": 600,
+       "p": 0.1429
+      },
+      "kalshi": {
+       "cost": 0.1484,
+       "size": 2.52,
+       "ev": -0.0056,
+       "buy": false
+      },
+      "pmus": {
+       "cost": 0.1316,
+       "size": null,
+       "ev": 0.1213,
+       "buy": false,
+       "thin": true
+      }
+     },
+     {
+      "x": 35,
+      "line": 34.5,
+      "fair": 0.0608,
+      "book": {
+       "book": "fanduel",
+       "price": 1400,
+       "p": 0.0667
+      },
+      "pmus": {
+       "cost": 0.0772,
+       "size": null,
+       "ev": -0.2122,
+       "buy": false
+      }
+     }
+    ],
+    "best_ev": 0.1213
+   },
+   {
+    "sport": "nba",
+    "game": "Boston Celtics @ Detroit Pistons",
+    "start": "2026-12-06T00:40:00Z",
+    "player": "Paul George",
+    "market": "player_points",
+    "stat": "Points",
+    "mean": 18.77,
+    "main_line": 17.5,
+    "main_p": 0.5252,
+    "rungs": [
+     {
+      "x": 10,
+      "line": 9.5,
+      "fair": 0.9131,
       "book": {
        "book": "draftkings",
-       "price": 1740,
-       "p": 0.0543
+       "price": -1100,
+       "p": 0.9167
+      },
+      "kalshi": {
+       "cost": 0.9157,
+       "size": 6831.43,
+       "ev": -0.0028,
+       "buy": false
+      },
+      "pmus": {
+       "cost": 0.9008,
+       "size": null,
+       "ev": 0.0137,
+       "buy": false
+      }
+     },
+     {
+      "x": 15,
+      "line": 14.5,
+      "fair": 0.6923,
+      "book": {
+       "book": "draftkings",
+       "price": -247,
+       "p": 0.7118
+      },
+      "kalshi": {
+       "cost": 0.705,
+       "size": 3091.14,
+       "ev": -0.0181,
+       "buy": false
+      },
+      "pmus": {
+       "cost": 0.7039,
+       "size": null,
+       "ev": -0.0165,
+       "buy": false
+      }
+     },
+     {
+      "x": 20,
+      "line": 19.5,
+      "fair": 0.418,
+      "book": {
+       "book": "fanduel",
+       "price": 140,
+       "p": 0.4167
+      },
+      "kalshi": {
+       "cost": 0.4269,
+       "size": 405.91,
+       "ev": -0.0208,
+       "buy": false
+      },
+      "pmus": {
+       "cost": 0.4264,
+       "size": null,
+       "ev": -0.0197,
+       "buy": false
+      }
+     },
+     {
+      "x": 25,
+      "line": 24.5,
+      "fair": 0.2058,
+      "book": {
+       "book": "fanduel",
+       "price": 400,
+       "p": 0.2
+      },
+      "kalshi": {
+       "cost": 0.2112,
+       "size": 9.45,
+       "ev": -0.0256,
+       "buy": false
+      },
+      "pmus": {
+       "cost": 0.2069,
+       "size": null,
+       "ev": -0.0053,
+       "buy": false
+      }
+     },
+     {
+      "x": 30,
+      "line": 29.5,
+      "fair": 0.0856,
+      "book": {
+       "book": "fanduel",
+       "price": 1060,
+       "p": 0.0862
+      },
+      "pmus": {
+       "cost": 0.0772,
+       "size": null,
+       "ev": 0.1094,
+       "buy": false,
+       "thin": true
+      }
+     },
+     {
+      "x": 35,
+      "line": 34.5,
+      "fair": 0.0311,
+      "book": {
+       "book": "draftkings",
+       "price": 2400,
+       "p": 0.04
+      },
+      "novig": {
+       "cost": 0.09,
+       "size": 45.0,
+       "ev": -0.6543,
+       "buy": false
       },
       "pmus": {
        "cost": 0.0332,
        "size": null,
-       "ev": 0.1758,
-       "buy": false,
-       "thin": true
+       "ev": -0.0629,
+       "buy": false
       }
      }
     ],
-    "best_ev": 0.1758
+    "best_ev": 0.1094
    },
    {
     "sport": "nba",
@@ -551,393 +3199,79 @@
     "player": "Mitchell Robinson",
     "market": "player_points",
     "stat": "Points",
-    "mean": 5.35,
+    "mean": 5.21,
     "main_line": 4.5,
-    "main_p": 0.5049,
+    "main_p": 0.4893,
     "rungs": [
      {
       "x": 5,
       "line": 4.5,
-      "fair": 0.505,
+      "fair": 0.4898,
       "book": {
        "book": "draftkings",
-       "price": 101,
-       "p": 0.4975
+       "price": 105,
+       "p": 0.4878
       },
       "kalshi": {
-       "cost": 0.5275,
-       "size": 1497.87,
-       "ev": -0.0426,
-       "buy": false
-      },
-      "pmus": {
-       "cost": 0.5375,
-       "size": null,
-       "ev": -0.0604,
-       "buy": false
-      }
-     },
-     {
-      "x": 10,
-      "line": 9.5,
-      "fair": 0.1406,
-      "book": {
-       "book": "draftkings",
-       "price": 630,
-       "p": 0.137
-      },
-      "kalshi": {
-       "cost": 0.1379,
-       "size": 3.25,
-       "ev": 0.0198,
-       "buy": false
-      },
-      "pmus": {
-       "cost": 0.1208,
-       "size": null,
-       "ev": 0.1641,
-       "buy": false,
-       "thin": true
-      }
-     },
-     {
-      "x": 15,
-      "line": 14.5,
-      "fair": 0.0307,
-      "book": {
-       "book": "draftkings",
-       "price": 2800,
-       "p": 0.0345
-      },
-      "kalshi": {
-       "cost": 0.0639,
-       "size": 1.5,
-       "ev": -0.5202,
-       "buy": false
-      }
-     }
-    ],
-    "best_ev": 0.1641
-   },
-   {
-    "sport": "nba",
-    "game": "Memphis Grizzlies @ Portland Trail Blazers",
-    "start": "2026-12-06T03:10:00Z",
-    "player": "Donovan Clingan",
-    "market": "player_points",
-    "stat": "Points",
-    "mean": 13.17,
-    "main_line": 12.5,
-    "main_p": 0.491,
-    "rungs": [
-     {
-      "x": 10,
-      "line": 9.5,
-      "fair": 0.6938,
-      "book": {
-       "book": "betmgm",
-       "price": -235,
-       "p": 0.7015
-      },
-      "kalshi": {
-       "cost": 0.7438,
-       "size": 128.71,
-       "ev": -0.0673,
-       "buy": false
-      },
-      "pmus": {
-       "cost": 0.6943,
-       "size": null,
-       "ev": -0.0008,
-       "buy": false
-      }
-     },
-     {
-      "x": 15,
-      "line": 14.5,
-      "fair": 0.3675,
-      "book": {
-       "book": "betmgm",
-       "price": 190,
-       "p": 0.3448
-      },
-      "kalshi": {
-       "cost": 0.3863,
-       "size": 15.17,
-       "ev": -0.0487,
-       "buy": false
-      },
-      "pmus": {
-       "cost": 0.375,
-       "size": null,
-       "ev": -0.02,
-       "buy": false
-      }
-     },
-     {
-      "x": 20,
-      "line": 19.5,
-      "fair": 0.1508,
-      "book": {
-       "book": "betmgm",
-       "price": 700,
-       "p": 0.125
-      },
-      "kalshi": {
-       "cost": 0.1484,
-       "size": 3.64,
-       "ev": 0.0164,
-       "buy": false
-      },
-      "pmus": {
-       "cost": 0.1316,
-       "size": null,
-       "ev": 0.1461,
-       "buy": false
-      }
-     },
-     {
-      "x": 25,
-      "line": 24.5,
-      "fair": 0.0513,
-      "book": {
-       "book": "betmgm",
-       "price": 1850,
-       "p": 0.0513
-      },
-      "pmus": {
-       "cost": 0.0442,
-       "size": null,
-       "ev": 0.1605,
-       "buy": false,
-       "thin": true
-      }
-     }
-    ],
-    "best_ev": 0.1605
-   },
-   {
-    "sport": "nba",
-    "game": "Memphis Grizzlies @ Portland Trail Blazers",
-    "start": "2026-12-06T03:10:00Z",
-    "player": "Sidy Cissoko",
-    "market": "player_rebounds",
-    "stat": "Rebounds",
-    "mean": 3.7,
-    "main_line": 3.5,
-    "main_p": 0.4902,
-    "rungs": [
-     {
-      "x": 2,
-      "line": 1.5,
-      "fair": 0.8566,
-      "book": {
-       "book": "betrivers",
-       "price": -770,
-       "p": 0.8851
-      },
-      "kalshi": {
-       "cost": 0.9157,
-       "size": 22.75,
-       "ev": -0.0646,
-       "buy": false
-      },
-      "pmus": {
-       "cost": 0.8824,
-       "size": null,
-       "ev": -0.0293,
-       "buy": false
-      }
-     },
-     {
-      "x": 4,
-      "line": 3.5,
-      "fair": 0.4907,
-      "book": {
-       "book": "draftkings",
-       "price": -108,
-       "p": 0.5192
-      },
-      "kalshi": {
-       "cost": 0.5175,
-       "size": 12.5,
-       "ev": -0.0517,
+       "cost": 0.5075,
+       "size": 2.94,
+       "ev": -0.0349,
        "buy": false
       },
       "pmus": {
        "cost": 0.5075,
        "size": null,
-       "ev": -0.0331,
+       "ev": -0.0349,
        "buy": false
       }
      },
      {
-      "x": 6,
-      "line": 5.5,
-      "fair": 0.1878,
-      "book": {
-       "book": "fanduel",
-       "price": 390,
-       "p": 0.2041
-      },
-      "kalshi": {
-       "cost": 0.2112,
-       "size": 5.0,
-       "ev": -0.1109,
-       "buy": false
-      },
-      "pmus": {
-       "cost": 0.164,
-       "size": null,
-       "ev": 0.145,
-       "buy": false,
-       "thin": true
-      }
-     },
-     {
-      "x": 8,
-      "line": 7.5,
-      "fair": 0.052,
-      "book": {
-       "book": "fanduel",
-       "price": 1300,
-       "p": 0.0714
-      },
-      "kalshi": {
-       "cost": 0.0746,
-       "size": 1.75,
-       "ev": -0.3031,
-       "buy": false
-      },
-      "pmus": {
-       "cost": 0.0662,
-       "size": null,
-       "ev": -0.2147,
-       "buy": false
-      }
-     }
-    ],
-    "best_ev": 0.145
-   },
-   {
-    "sport": "nba",
-    "game": "Memphis Grizzlies @ Portland Trail Blazers",
-    "start": "2026-12-06T03:10:00Z",
-    "player": "Deni Avdija",
-    "market": "player_points",
-    "stat": "Points",
-    "mean": 26.42,
-    "main_line": 25.5,
-    "main_p": 0.5048,
-    "rungs": [
-     {
-      "x": 20,
-      "line": 19.5,
-      "fair": 0.7747,
-      "book": {
-       "book": "betrivers",
-       "price": -400,
-       "p": 0.8
-      },
-      "kalshi": {
-       "cost": 0.8016,
-       "size": 4.74,
-       "ev": -0.0335,
-       "buy": false
-      },
-      "pmus": {
-       "cost": 0.8082,
-       "size": null,
-       "ev": -0.0414,
-       "buy": false
-      }
-     },
-     {
-      "x": 25,
-      "line": 24.5,
-      "fair": 0.5512,
-      "book": {
-       "book": "betmgm",
-       "price": -145,
-       "p": 0.5918
-      },
-      "kalshi": {
-       "cost": 0.5872,
-       "size": 9.69,
-       "ev": -0.0613,
-       "buy": false
-      },
-      "pmus": {
-       "cost": 0.5871,
-       "size": null,
-       "ev": -0.0612,
-       "buy": false
-      }
-     },
-     {
-      "x": 30,
-      "line": 29.5,
-      "fair": 0.3335,
-      "book": {
-       "book": "fanduel",
-       "price": 200,
-       "p": 0.3333
-      },
-      "kalshi": {
-       "cost": 0.3659,
-       "size": 36.05,
-       "ev": -0.0885,
-       "buy": false
-      },
-      "pmus": {
-       "cost": 0.3126,
-       "size": null,
-       "ev": 0.0669,
-       "buy": false,
-       "thin": true
-      }
-     },
-     {
-      "x": 35,
-      "line": 34.5,
-      "fair": 0.174,
-      "book": {
-       "book": "fanduel",
-       "price": 480,
-       "p": 0.1724
-      },
-      "kalshi": {
-       "cost": 0.2008,
-       "size": 38.0,
-       "ev": -0.1334,
-       "buy": false
-      },
-      "pmus": {
-       "cost": 0.1532,
-       "size": null,
-       "ev": 0.1359,
-       "buy": false,
-       "thin": true
-      }
-     },
-     {
-      "x": 40,
-      "line": 39.5,
-      "fair": 0.0798,
+      "x": 10,
+      "line": 9.5,
+      "fair": 0.1327,
       "book": {
        "book": "draftkings",
-       "price": 1120,
-       "p": 0.082
+       "price": 670,
+       "p": 0.1299
+      },
+      "kalshi": {
+       "cost": 0.1379,
+       "size": 13.0,
+       "ev": -0.0376,
+       "buy": false
       },
       "pmus": {
-       "cost": 0.0881,
+       "cost": 0.1208,
        "size": null,
-       "ev": -0.0947,
+       "ev": 0.0986,
+       "buy": false,
+       "thin": true
+      }
+     },
+     {
+      "x": 15,
+      "line": 14.5,
+      "fair": 0.0283,
+      "book": {
+       "book": "draftkings",
+       "price": 2900,
+       "p": 0.0333
+      },
+      "kalshi": {
+       "cost": 0.0533,
+       "size": 1.55,
+       "ev": -0.4682,
+       "buy": false
+      },
+      "pmus": {
+       "cost": 0.0332,
+       "size": null,
+       "ev": -0.1462,
        "buy": false
       }
      }
     ],
-    "best_ev": 0.1359
+    "best_ev": 0.0986
    },
    {
     "sport": "nba",
@@ -946,522 +3280,505 @@
     "player": "Kris Murray",
     "market": "player_points",
     "stat": "Points",
-    "mean": 7.63,
+    "mean": 7.55,
     "main_line": 6.5,
-    "main_p": 0.5285,
+    "main_p": 0.5214,
     "rungs": [
      {
       "x": 5,
       "line": 4.5,
-      "fair": 0.7169,
+      "fair": 0.7108,
       "book": {
        "book": "fanduel",
        "price": -305,
        "p": 0.7531
       },
       "kalshi": {
-       "cost": 0.7631,
-       "size": 23.25,
-       "ev": -0.0605,
+       "cost": 0.7244,
+       "size": 22.01,
+       "ev": -0.0188,
        "buy": false
       },
       "pmus": {
-       "cost": 0.7231,
+       "cost": 0.7135,
        "size": null,
-       "ev": -0.0085,
+       "ev": -0.0038,
        "buy": false
       }
      },
      {
       "x": 10,
       "line": 9.5,
-      "fair": 0.2943,
+      "fair": 0.2883,
       "book": {
        "book": "fanduel",
-       "price": 230,
-       "p": 0.303
+       "price": 235,
+       "p": 0.2985
       },
       "kalshi": {
-       "cost": 0.325,
-       "size": 25.42,
-       "ev": -0.0946,
+       "cost": 0.3147,
+       "size": 30.0,
+       "ev": -0.0839,
        "buy": false
       },
       "pmus": {
-       "cost": 0.3022,
+       "cost": 0.2917,
        "size": null,
-       "ev": -0.0263,
+       "ev": -0.0117,
        "buy": false
       }
      },
      {
       "x": 15,
       "line": 14.5,
-      "fair": 0.0874,
+      "fair": 0.0848,
       "book": {
-       "book": "fanduel",
+       "book": "draftkings",
        "price": 1060,
        "p": 0.0862
       },
       "kalshi": {
-       "cost": 0.0957,
-       "size": 2.25,
-       "ev": -0.0866,
+       "cost": 0.0852,
+       "size": 5.92,
+       "ev": -0.005,
        "buy": false
       },
       "pmus": {
        "cost": 0.0772,
        "size": null,
-       "ev": 0.1323,
-       "buy": false,
-       "thin": true
+       "ev": 0.0982,
+       "buy": true
       }
      },
      {
       "x": 20,
       "line": 19.5,
-      "fair": 0.0215,
+      "fair": 0.0207,
       "book": {
-       "book": "draftkings",
-       "price": 2900,
-       "p": 0.0333
+       "book": "betmgm",
+       "price": 2200,
+       "p": 0.0435
       },
       "pmus": {
-       "cost": 0.0881,
+       "cost": 0.0772,
        "size": null,
-       "ev": -0.7561,
+       "ev": -0.7324,
        "buy": false
       }
      }
     ],
-    "best_ev": 0.1323
+    "best_ev": 0.0982
    },
    {
     "sport": "nba",
-    "game": "Boston Celtics @ Detroit Pistons",
-    "start": "2026-12-06T00:40:00Z",
-    "player": "Isaiah Joe",
-    "market": "player_rebounds",
-    "stat": "Rebounds",
-    "mean": 3.39,
-    "main_line": 3.5,
-    "main_p": 0.4307,
+    "game": "Memphis Grizzlies @ Portland Trail Blazers",
+    "start": "2026-12-06T03:10:00Z",
+    "player": "Isaiah Stewart",
+    "market": "player_points",
+    "stat": "Points",
+    "mean": 9.5,
+    "main_line": 8.5,
+    "main_p": 0.5149,
     "rungs": [
      {
-      "x": 2,
-      "line": 1.5,
-      "fair": 0.8223,
+      "x": 5,
+      "line": 4.5,
+      "fair": 0.8342,
       "book": {
-       "book": "betrivers",
-       "price": -625,
-       "p": 0.8621
+       "book": "fanduel",
+       "price": -550,
+       "p": 0.8462
       },
       "kalshi": {
-       "cost": 0.8779,
-       "size": 21.75,
-       "ev": -0.0633,
+       "cost": 0.8303,
+       "size": 39.36,
+       "ev": 0.0047,
        "buy": false
       },
       "pmus": {
-       "cost": 0.8362,
+       "cost": 0.7989,
        "size": null,
-       "ev": -0.0166,
+       "ev": 0.0442,
        "buy": false
       }
      },
      {
-      "x": 4,
-      "line": 3.5,
-      "fair": 0.4303,
+      "x": 10,
+      "line": 9.5,
+      "fair": 0.4382,
       "book": {
-       "book": "draftkings",
-       "price": 119,
-       "p": 0.4566
+       "book": "fanduel",
+       "price": 116,
+       "p": 0.463
       },
       "kalshi": {
-       "cost": 0.4572,
-       "size": 42.24,
-       "ev": -0.0588,
+       "cost": 0.4673,
+       "size": 95.68,
+       "ev": -0.0623,
        "buy": false
       },
       "pmus": {
-       "cost": 0.4468,
+       "cost": 0.4772,
        "size": null,
-       "ev": -0.0369,
+       "ev": -0.0818,
        "buy": false
       }
      },
      {
-      "x": 6,
-      "line": 5.5,
-      "fair": 0.148,
+      "x": 15,
+      "line": 14.5,
+      "fair": 0.1625,
       "book": {
-       "book": "draftkings",
-       "price": 532,
-       "p": 0.1582
+       "book": "fanduel",
+       "price": 480,
+       "p": 0.1724
       },
       "kalshi": {
        "cost": 0.1799,
-       "size": 4.25,
-       "ev": -0.1772,
+       "size": 17.0,
+       "ev": -0.0966,
        "buy": false
       },
       "pmus": {
-       "cost": 0.1424,
+       "cost": 0.164,
        "size": null,
-       "ev": 0.0394,
+       "ev": -0.009,
        "buy": false
       }
      },
      {
-      "x": 8,
-      "line": 7.5,
-      "fair": 0.0368,
+      "x": 20,
+      "line": 19.5,
+      "fair": 0.0482,
       "book": {
-       "book": "draftkings",
-       "price": 1840,
-       "p": 0.0515
+       "book": "fanduel",
+       "price": 1500,
+       "p": 0.0625
       },
       "kalshi": {
        "cost": 0.0639,
-       "size": 1.5,
-       "ev": -0.424,
+       "size": 0.72,
+       "ev": -0.2458,
        "buy": false
       },
       "pmus": {
-       "cost": 0.0332,
+       "cost": 0.0442,
        "size": null,
-       "ev": 0.1087,
+       "ev": 0.0903,
        "buy": false,
        "thin": true
       }
      }
     ],
-    "best_ev": 0.1087
+    "best_ev": 0.0903
    },
    {
     "sport": "nba",
     "game": "Boston Celtics @ Detroit Pistons",
     "start": "2026-12-06T00:40:00Z",
-    "player": "Payton Pritchard",
+    "player": "Duncan Robinson",
     "market": "player_rebounds",
     "stat": "Rebounds",
-    "mean": 3.04,
+    "mean": 2.31,
     "main_line": 2.5,
-    "main_p": 0.5611,
+    "main_p": 0.3977,
     "rungs": [
      {
       "x": 2,
       "line": 1.5,
-      "fair": 0.775,
+      "fair": 0.6401,
       "book": {
        "book": "betrivers",
-       "price": -420,
-       "p": 0.8077
+       "price": -190,
+       "p": 0.6552
       },
       "kalshi": {
-       "cost": 0.8303,
-       "size": 44.28,
-       "ev": -0.0666,
+       "cost": 0.6561,
+       "size": 1175.04,
+       "ev": -0.0243,
        "buy": false
       },
       "pmus": {
-       "cost": 0.7895,
+       "cost": 0.6653,
        "size": null,
-       "ev": -0.0184,
+       "ev": -0.0378,
        "buy": false
       }
      },
      {
       "x": 4,
       "line": 3.5,
-      "fair": 0.3601,
+      "fair": 0.2157,
       "book": {
        "book": "fanduel",
-       "price": 168,
-       "p": 0.3731
+       "price": 350,
+       "p": 0.2222
       },
       "kalshi": {
-       "cost": 0.3863,
-       "size": 13.69,
-       "ev": -0.0679,
-       "buy": false
+       "cost": 0.2008,
+       "size": 234.46,
+       "ev": 0.074,
+       "buy": true
       },
       "pmus": {
-       "cost": 0.375,
+       "cost": 0.2069,
        "size": null,
-       "ev": -0.0398,
+       "ev": 0.0423,
        "buy": false
       }
      },
      {
       "x": 6,
       "line": 5.5,
-      "fair": 0.1083,
+      "fair": 0.0464,
+      "book": {
+       "book": "draftkings",
+       "price": 1620,
+       "p": 0.0581
+      },
+      "kalshi": {
+       "cost": 0.0639,
+       "size": 55.5,
+       "ev": -0.274,
+       "buy": false
+      },
+      "pmus": {
+       "cost": 0.0552,
+       "size": null,
+       "ev": -0.1596,
+       "buy": false
+      }
+     }
+    ],
+    "best_ev": 0.074
+   },
+   {
+    "sport": "nba",
+    "game": "Memphis Grizzlies @ Portland Trail Blazers",
+    "start": "2026-12-06T03:10:00Z",
+    "player": "Scoot Henderson",
+    "market": "player_points",
+    "stat": "Points",
+    "mean": 16.34,
+    "main_line": 15.5,
+    "main_p": 0.5015,
+    "rungs": [
+     {
+      "x": 10,
+      "line": 9.5,
+      "fair": 0.8433,
+      "book": {
+       "book": "betrivers",
+       "price": -530,
+       "p": 0.8413
+      },
+      "kalshi": {
+       "cost": 0.8016,
+       "size": 3.95,
+       "ev": 0.052,
+       "buy": false
+      },
+      "pmus": {
+       "cost": 0.7895,
+       "size": null,
+       "ev": 0.0682,
+       "buy": false,
+       "thin": true
+      }
+     },
+     {
+      "x": 15,
+      "line": 14.5,
+      "fair": 0.5614,
+      "book": {
+       "book": "fanduel",
+       "price": -146,
+       "p": 0.5935
+      },
+      "kalshi": {
+       "cost": 0.5872,
+       "size": 1648.44,
+       "ev": -0.044,
+       "buy": false
+      },
+      "pmus": {
+       "cost": 0.5871,
+       "size": null,
+       "ev": -0.0438,
+       "buy": false
+      }
+     },
+     {
+      "x": 20,
+      "line": 19.5,
+      "fair": 0.2914,
+      "book": {
+       "book": "fanduel",
+       "price": 240,
+       "p": 0.2941
+      },
+      "kalshi": {
+       "cost": 0.3044,
+       "size": 1265.89,
+       "ev": -0.0428,
+       "buy": false
+      },
+      "pmus": {
+       "cost": 0.3022,
+       "size": null,
+       "ev": -0.0358,
+       "buy": false
+      }
+     },
+     {
+      "x": 25,
+      "line": 24.5,
+      "fair": 0.1234,
       "book": {
        "book": "fanduel",
        "price": 800,
        "p": 0.1111
       },
       "kalshi": {
-       "cost": 0.1063,
-       "size": 0.5,
-       "ev": 0.0191,
+       "cost": 0.1169,
+       "size": 149.05,
+       "ev": 0.0559,
        "buy": false
-      },
-      "pmus": {
-       "cost": 0.099,
-       "size": null,
-       "ev": 0.0942,
-       "buy": false,
-       "thin": true
-      }
-     }
-    ],
-    "best_ev": 0.0942
-   },
-   {
-    "sport": "nba",
-    "game": "Boston Celtics @ Detroit Pistons",
-    "start": "2026-12-06T00:40:00Z",
-    "player": "Ausar Thompson",
-    "market": "player_points_rebounds_assists",
-    "stat": "Pts+Reb+Ast",
-    "mean": 24.65,
-    "main_line": 23.5,
-    "main_p": 0.517,
-    "rungs": [
-     {
-      "x": 15,
-      "line": 14.5,
-      "fair": 0.8993,
-      "book": {
-       "book": "draftkings",
-       "price": -1320,
-       "p": 0.9296
-      },
-      "pmus": {
-       "cost": 0.9642,
-       "size": null,
-       "ev": -0.0673,
-       "buy": false
-      }
-     },
-     {
-      "x": 20,
-      "line": 19.5,
-      "fair": 0.7099,
-      "book": {
-       "book": "draftkings",
-       "price": -297,
-       "p": 0.7481
-      },
-      "kalshi": {
-       "cost": 0.7535,
-       "size": 18.5,
-       "ev": -0.0579,
-       "buy": false
-      },
-      "pmus": {
-       "cost": 0.7231,
-       "size": null,
-       "ev": -0.0183,
-       "buy": false
-      }
-     },
-     {
-      "x": 25,
-      "line": 24.5,
-      "fair": 0.4693,
-      "book": {
-       "book": "fanduel",
-       "price": 102,
-       "p": 0.495
-      },
-      "kalshi": {
-       "cost": 0.4774,
-       "size": 155.48,
-       "ev": -0.0169,
-       "buy": false
-      },
-      "pmus": {
-       "cost": 0.4671,
-       "size": null,
-       "ev": 0.0048,
-       "buy": false
-      }
-     },
-     {
-      "x": 30,
-      "line": 29.5,
-      "fair": 0.2613,
-      "book": {
-       "book": "fanduel",
-       "price": 300,
-       "p": 0.25
-      },
-      "kalshi": {
-       "cost": 0.2631,
-       "size": 7.25,
-       "ev": -0.007,
-       "buy": false
-      },
-      "pmus": {
-       "cost": 0.2389,
-       "size": null,
-       "ev": 0.0936,
-       "buy": false,
-       "thin": true
-      }
-     },
-     {
-      "x": 35,
-      "line": 34.5,
-      "fair": 0.1249,
-      "book": {
-       "book": "betmgm",
-       "price": 900,
-       "p": 0.1
       },
       "pmus": {
        "cost": 0.1208,
        "size": null,
-       "ev": 0.0337,
-       "buy": false
-      }
-     },
-     {
-      "x": 40,
-      "line": 39.5,
-      "fair": 0.0524,
-      "book": {
-       "book": "betmgm",
-       "price": 1900,
-       "p": 0.05
-      },
-      "pmus": {
-       "cost": 0.0552,
-       "size": null,
-       "ev": -0.0513,
+       "ev": 0.0218,
        "buy": false
       }
      }
     ],
-    "best_ev": 0.0936
+    "best_ev": 0.0682
    },
    {
     "sport": "nba",
     "game": "Memphis Grizzlies @ Portland Trail Blazers",
     "start": "2026-12-06T03:10:00Z",
-    "player": "Toumani Camara",
-    "market": "player_points_rebounds_assists",
-    "stat": "Pts+Reb+Ast",
-    "mean": 19.79,
-    "main_line": 19.5,
-    "main_p": 0.4733,
+    "player": "Cedric Coward",
+    "market": "player_threes",
+    "stat": "3-Pointers",
+    "mean": 2.21,
+    "main_line": 2.5,
+    "main_p": 0.377,
     "rungs": [
      {
-      "x": 15,
-      "line": 14.5,
-      "fair": 0.7424,
+      "x": 1,
+      "line": 0.5,
+      "fair": 0.8795,
       "book": {
-       "book": "draftkings",
-       "price": -357,
-       "p": 0.7812
+       "book": "betrivers",
+       "price": -910,
+       "p": 0.901
       },
       "kalshi": {
-       "cost": 0.792,
-       "size": 24.18,
-       "ev": -0.0626,
+       "cost": 0.8874,
+       "size": 21.12,
+       "ev": -0.0089,
        "buy": false
       },
       "pmus": {
-       "cost": 0.7517,
+       "cost": 0.8732,
        "size": null,
-       "ev": -0.0124,
+       "ev": 0.0072,
        "buy": false
       }
      },
      {
-      "x": 20,
-      "line": 19.5,
-      "fair": 0.4731,
+      "x": 2,
+      "line": 1.5,
+      "fair": 0.6352,
       "book": {
-       "book": "draftkings",
-       "price": -102,
-       "p": 0.505
+       "book": "betrivers",
+       "price": -195,
+       "p": 0.661
       },
       "kalshi": {
-       "cost": 0.5075,
-       "size": 24.99,
-       "ev": -0.0677,
+       "cost": 0.6463,
+       "size": 20.16,
+       "ev": -0.0172,
        "buy": false
       },
       "pmus": {
-       "cost": 0.5075,
+       "cost": 0.6556,
        "size": null,
-       "ev": -0.0677,
+       "ev": -0.0311,
        "buy": false
       }
      },
      {
-      "x": 25,
-      "line": 24.5,
-      "fair": 0.2451,
+      "x": 3,
+      "line": 2.5,
+      "fair": 0.3774,
+      "book": {
+       "book": "fanduel",
+       "price": 148,
+       "p": 0.4032
+      },
+      "kalshi": {
+       "cost": 0.4168,
+       "size": 16.0,
+       "ev": -0.0944,
+       "buy": false
+      },
+      "pmus": {
+       "cost": 0.4059,
+       "size": null,
+       "ev": -0.0701,
+       "buy": false
+      }
+     },
+     {
+      "x": 4,
+      "line": 3.5,
+      "fair": 0.1891,
       "book": {
        "book": "williamhill_us",
-       "price": 295,
-       "p": 0.2532
+       "price": 380,
+       "p": 0.2083
       },
       "kalshi": {
-       "cost": 0.2735,
-       "size": 5.2,
-       "ev": -0.1039,
+       "cost": 0.2008,
+       "size": 6.84,
+       "ev": -0.0585,
        "buy": false
       },
       "pmus": {
-       "cost": 0.2282,
+       "cost": 0.2176,
        "size": null,
-       "ev": 0.074,
-       "buy": false,
-       "thin": true
+       "ev": -0.1312,
+       "buy": false
       }
      },
      {
-      "x": 30,
-      "line": 29.5,
-      "fair": 0.1065,
+      "x": 5,
+      "line": 4.5,
+      "fair": 0.0819,
       "book": {
        "book": "draftkings",
-       "price": 830,
-       "p": 0.1075
+       "price": 870,
+       "p": 0.1031
+      },
+      "kalshi": {
+       "cost": 0.1063,
+       "size": 2.5,
+       "ev": -0.2296,
+       "buy": false
       },
       "pmus": {
-       "cost": 0.099,
+       "cost": 0.0772,
        "size": null,
-       "ev": 0.0762,
+       "ev": 0.0608,
        "buy": false,
        "thin": true
-      }
-     },
-     {
-      "x": 35,
-      "line": 34.5,
-      "fair": 0.0401,
-      "book": {
-       "book": "draftkings",
-       "price": 1960,
-       "p": 0.0485
-      },
-      "novig": {
-       "cost": 0.05,
-       "size": 30.0,
-       "ev": -0.1975,
-       "buy": false
       }
      }
     ],
-    "best_ev": 0.0762
+    "best_ev": 0.0608
    }
   ],
   "scans": [
@@ -1731,14 +4048,26 @@
    },
    {
     "at": "2026-12-05T16:32:44.342574+00:00",
-    "sport": "nba",
+    "events": 2,
     "remaining": 16458,
-    "events": 2
+    "sport": "nba"
    },
    {
     "at": "2026-12-05T16:32:44.342574+00:00",
-    "sport": "nfl",
+    "events": 0,
     "remaining": 16458,
+    "sport": "nfl"
+   },
+   {
+    "at": "2026-12-05T22:11:53.785529+00:00",
+    "sport": "nba",
+    "remaining": 16407,
+    "events": 2
+   },
+   {
+    "at": "2026-12-05T22:11:53.785529+00:00",
+    "sport": "nfl",
+    "remaining": 16407,
     "events": 0
    }
   ],
@@ -1746,7 +4075,7 @@
    "closing": "2026-12-04",
    "grade": "2026-12-05",
    "morning": "2026-12-05",
-   "pretip": "2026-12-04"
+   "pretip": "2026-12-05"
   }
  },
  "record": {
@@ -1757,63 +4086,1297 @@
   "expected_hit": 0.4697,
   "units": 19.81,
   "roi": 0.3195,
-  "pending": 0,
+  "pending": 6,
   "moved_our_way_pp": -1.35,
   "moved_n": 7
  },
  "ladders": [
   {
    "sport": "nba",
-   "game": "Boston Celtics @ Detroit Pistons",
-   "start": "2026-12-06T00:40:00Z",
-   "player": "Ausar Thompson",
-   "market": "player_points",
-   "stat": "Points",
-   "mean": 11.36,
-   "main_line": 10.5,
-   "main_p": 0.5033,
+   "game": "Memphis Grizzlies @ Portland Trail Blazers",
+   "start": "2026-12-06T03:10:00Z",
+   "player": "Cam Spencer",
+   "market": "player_points_rebounds_assists",
+   "stat": "Pts+Reb+Ast",
+   "mean": 21.9,
+   "main_line": 21.5,
+   "main_p": 0.4801,
    "rungs": [
     {
      "x": 10,
      "line": 9.5,
-     "fair": 0.5765,
+     "fair": 0.9641,
+     "book": null,
+     "pmus": {
+      "cost": 0.9008,
+      "size": null,
+      "ev": 0.0703,
+      "buy": false,
+      "thin": true
+     }
+    },
+    {
+     "x": 15,
+     "line": 14.5,
+     "fair": 0.8242,
      "book": {
-      "book": "draftkings",
-      "price": -173,
-      "p": 0.6337
+      "book": "betrivers",
+      "price": -500,
+      "p": 0.8333
      },
      "kalshi": {
-      "cost": 0.5971,
-      "size": 1046.9,
-      "ev": -0.0344,
+      "cost": 0.8399,
+      "size": 85.49,
+      "ev": -0.0188,
       "buy": false
      },
      "pmus": {
-      "cost": 0.6264,
+      "cost": 0.8362,
       "size": null,
-      "ev": -0.0796,
+      "ev": -0.0144,
+      "buy": false
+     }
+    },
+    {
+     "x": 20,
+     "line": 19.5,
+     "fair": 0.5831,
+     "book": {
+      "book": "fanduel",
+      "price": -154,
+      "p": 0.6063
+     },
+     "kalshi": {
+      "cost": 0.5872,
+      "size": 809.31,
+      "ev": -0.007,
+      "buy": false
+     },
+     "pmus": {
+      "cost": 0.6068,
+      "size": null,
+      "ev": -0.039,
+      "buy": false
+     }
+    },
+    {
+     "x": 25,
+     "line": 24.5,
+     "fair": 0.3386,
+     "book": {
+      "book": "fanduel",
+      "price": 194,
+      "p": 0.3401
+     },
+     "kalshi": {
+      "cost": 0.3557,
+      "size": 9.86,
+      "ev": -0.0481,
+      "buy": false
+     },
+     "pmus": {
+      "cost": 0.3335,
+      "size": null,
+      "ev": 0.0153,
+      "buy": false
+     }
+    },
+    {
+     "x": 30,
+     "line": 29.5,
+     "fair": 0.1648,
+     "book": {
+      "book": "fanduel",
+      "price": 550,
+      "p": 0.1538
+     },
+     "pmus": {
+      "cost": 0.1855,
+      "size": null,
+      "ev": -0.1116,
+      "buy": false
+     }
+    },
+    {
+     "x": 35,
+     "line": 34.5,
+     "fair": 0.0691,
+     "book": {
+      "book": "betmgm",
+      "price": 1250,
+      "p": 0.0741
+     },
+     "pmus": {
+      "cost": 0.0332,
+      "size": null,
+      "ev": 1.0813,
+      "buy": false,
+      "thin": true
+     }
+    }
+   ],
+   "best_ev": 1.0813
+  },
+  {
+   "sport": "nba",
+   "game": "Memphis Grizzlies @ Portland Trail Blazers",
+   "start": "2026-12-06T03:10:00Z",
+   "player": "Ja Morant",
+   "market": "player_assists",
+   "stat": "Assists",
+   "mean": 7.17,
+   "main_line": 7.5,
+   "main_p": 0.426,
+   "rungs": [
+    {
+     "x": 4,
+     "line": 3.5,
+     "fair": 0.9188,
+     "book": {
+      "book": "williamhill_us",
+      "price": -1200,
+      "p": 0.9231
+     },
+     "kalshi": {
+      "cost": 0.9252,
+      "size": 23.0,
+      "ev": -0.0069,
+      "buy": false
+     },
+     "pmus": {
+      "cost": 0.8916,
+      "size": null,
+      "ev": 0.0306,
+      "buy": false
+     }
+    },
+    {
+     "x": 6,
+     "line": 5.5,
+     "fair": 0.7103,
+     "book": {
+      "book": "draftkings",
+      "price": -248,
+      "p": 0.7126
+     },
+     "kalshi": {
+      "cost": 0.6952,
+      "size": 241.4,
+      "ev": 0.0218,
+      "buy": false
+     },
+     "pmus": {
+      "cost": 0.6847,
+      "size": null,
+      "ev": 0.0374,
+      "buy": false
+     }
+    },
+    {
+     "x": 8,
+     "line": 7.5,
+     "fair": 0.4256,
+     "book": {
+      "book": "draftkings",
+      "price": 133,
+      "p": 0.4292
+     },
+     "kalshi": {
+      "cost": 0.4269,
+      "size": 198.85,
+      "ev": -0.0031,
+      "buy": false
+     },
+     "pmus": {
+      "cost": 0.4264,
+      "size": null,
+      "ev": -0.0019,
+      "buy": false
+     }
+    },
+    {
+     "x": 10,
+     "line": 9.5,
+     "fair": 0.1945,
+     "book": {
+      "book": "betmgm",
+      "price": 400,
+      "p": 0.2
+     },
+     "kalshi": {
+      "cost": 0.2216,
+      "size": 10.39,
+      "ev": -0.1224,
+      "buy": false
+     },
+     "pmus": {
+      "cost": 0.1855,
+      "size": null,
+      "ev": 0.0484,
+      "buy": false
+     }
+    },
+    {
+     "x": 12,
+     "line": 11.5,
+     "fair": 0.0688,
+     "book": {
+      "book": "draftkings",
+      "price": 1120,
+      "p": 0.082
+     },
+     "pmus": {
+      "cost": 0.0332,
+      "size": null,
+      "ev": 1.0721,
+      "buy": false,
+      "thin": true
+     }
+    }
+   ],
+   "best_ev": 1.0721
+  },
+  {
+   "sport": "nba",
+   "game": "Memphis Grizzlies @ Portland Trail Blazers",
+   "start": "2026-12-06T03:10:00Z",
+   "player": "Toumani Camara",
+   "market": "player_rebounds",
+   "stat": "Rebounds",
+   "mean": 5.25,
+   "main_line": 5.5,
+   "main_p": 0.4237,
+   "rungs": [
+    {
+     "x": 2,
+     "line": 1.5,
+     "fair": 0.9533,
+     "book": null,
+     "kalshi": {
+      "cost": 0.9627,
+      "size": 61.44,
+      "ev": -0.0098,
+      "buy": false
+     },
+     "pmus": {
+      "cost": 0.9462,
+      "size": null,
+      "ev": 0.0075,
+      "buy": false
+     }
+    },
+    {
+     "x": 4,
+     "line": 3.5,
+     "fair": 0.7385,
+     "book": {
+      "book": "draftkings",
+      "price": -299,
+      "p": 0.7494
+     },
+     "kalshi": {
+      "cost": 0.7438,
+      "size": 15.33,
+      "ev": -0.0071,
+      "buy": false
+     },
+     "pmus": {
+      "cost": 0.7326,
+      "size": null,
+      "ev": 0.008,
+      "buy": false
+     }
+    },
+    {
+     "x": 6,
+     "line": 5.5,
+     "fair": 0.4229,
+     "book": {
+      "book": "fanduel",
+      "price": 128,
+      "p": 0.4386
+     },
+     "kalshi": {
+      "cost": 0.4371,
+      "size": 7.14,
+      "ev": -0.0324,
+      "buy": false
+     },
+     "pmus": {
+      "cost": 0.4468,
+      "size": null,
+      "ev": -0.0534,
+      "buy": false
+     }
+    },
+    {
+     "x": 8,
+     "line": 7.5,
+     "fair": 0.1803,
+     "book": {
+      "book": "fanduel",
+      "price": 430,
+      "p": 0.1887
+     },
+     "kalshi": {
+      "cost": 0.1799,
+      "size": 8.5,
+      "ev": 0.0025,
+      "buy": false
+     },
+     "pmus": {
+      "cost": 0.1748,
+      "size": null,
+      "ev": 0.0317,
+      "buy": false
+     }
+    },
+    {
+     "x": 10,
+     "line": 9.5,
+     "fair": 0.0596,
+     "book": {
+      "book": "betmgm",
+      "price": 1200,
+      "p": 0.0769
+     },
+     "pmus": {
+      "cost": 0.0332,
+      "size": null,
+      "ev": 0.7966,
+      "buy": false,
+      "thin": true
+     }
+    }
+   ],
+   "best_ev": 0.7966
+  },
+  {
+   "sport": "nba",
+   "game": "Memphis Grizzlies @ Portland Trail Blazers",
+   "start": "2026-12-06T03:10:00Z",
+   "player": "Sidy Cissoko",
+   "market": "player_points_rebounds_assists",
+   "stat": "Pts+Reb+Ast",
+   "mean": 14.66,
+   "main_line": 13.5,
+   "main_p": 0.523,
+   "rungs": [
+    {
+     "x": 10,
+     "line": 9.5,
+     "fair": 0.7762,
+     "book": {
+      "book": "draftkings",
+      "price": -466,
+      "p": 0.8233
+     },
+     "kalshi": {
+      "cost": 0.8016,
+      "size": 46.61,
+      "ev": -0.0317,
+      "buy": false
+     },
+     "pmus": {
+      "cost": 0.7517,
+      "size": null,
+      "ev": 0.0326,
+      "buy": false
+     }
+    },
+    {
+     "x": 14,
+     "line": 13.5,
+     "fair": 0.5233,
+     "book": {
+      "book": "draftkings",
+      "price": -130,
+      "p": 0.5652
+     },
+     "novig": {
+      "cost": 0.575,
+      "size": 129.37,
+      "ev": -0.09,
       "buy": false
      }
     },
     {
      "x": 15,
      "line": 14.5,
-     "fair": 0.2595,
+     "fair": 0.4608,
      "book": {
-      "book": "fanduel",
-      "price": 300,
-      "p": 0.25
+      "book": "draftkings",
+      "price": 100,
+      "p": 0.5
      },
      "kalshi": {
-      "cost": 0.2631,
-      "size": 22.25,
-      "ev": -0.0138,
+      "cost": 0.5075,
+      "size": 53.9,
+      "ev": -0.0921,
+      "buy": false
+     },
+     "pmus": {
+      "cost": 0.5075,
+      "size": null,
+      "ev": -0.0921,
+      "buy": false
+     }
+    },
+    {
+     "x": 20,
+     "line": 19.5,
+     "fair": 0.2103,
+     "book": {
+      "book": "betmgm",
+      "price": 380,
+      "p": 0.2083
+     },
+     "kalshi": {
+      "cost": 0.2735,
+      "size": 5.2,
+      "ev": -0.231,
       "buy": false
      },
      "pmus": {
       "cost": 0.2389,
       "size": null,
-      "ev": 0.0861,
+      "ev": -0.1196,
+      "buy": false
+     }
+    },
+    {
+     "x": 25,
+     "line": 24.5,
+     "fair": 0.0784,
+     "book": {
+      "book": "betmgm",
+      "price": 1200,
+      "p": 0.0769
+     },
+     "pmus": {
+      "cost": 0.0442,
+      "size": null,
+      "ev": 0.7728,
+      "buy": false,
+      "thin": true
+     }
+    }
+   ],
+   "best_ev": 0.7728
+  },
+  {
+   "sport": "nba",
+   "game": "Memphis Grizzlies @ Portland Trail Blazers",
+   "start": "2026-12-06T03:10:00Z",
+   "player": "Deni Avdija",
+   "market": "player_points_rebounds_assists",
+   "stat": "Pts+Reb+Ast",
+   "mean": 41.28,
+   "main_line": 40.5,
+   "main_p": 0.4994,
+   "rungs": [
+    {
+     "x": 30,
+     "line": 29.5,
+     "fair": 0.8649,
+     "book": {
+      "book": "draftkings",
+      "price": -870,
+      "p": 0.8969
+     },
+     "pmus": {
+      "cost": 0.8548,
+      "size": null,
+      "ev": 0.0119,
+      "buy": false
+     }
+    },
+    {
+     "x": 35,
+     "line": 34.5,
+     "fair": 0.7181,
+     "book": {
+      "book": "draftkings",
+      "price": -311,
+      "p": 0.7567
+     },
+     "kalshi": {
+      "cost": 0.7244,
+      "size": 1009.9,
+      "ev": -0.0087,
+      "buy": false
+     },
+     "pmus": {
+      "cost": 0.7039,
+      "size": null,
+      "ev": 0.0202,
+      "buy": false
+     }
+    },
+    {
+     "x": 40,
+     "line": 39.5,
+     "fair": 0.5365,
+     "book": {
+      "book": "draftkings",
+      "price": -131,
+      "p": 0.5671
+     },
+     "kalshi": {
+      "cost": 0.5474,
+      "size": 87.45,
+      "ev": -0.0199,
+      "buy": false
+     },
+     "pmus": {
+      "cost": 0.5475,
+      "size": null,
+      "ev": -0.0201,
+      "buy": false
+     }
+    },
+    {
+     "x": 45,
+     "line": 44.5,
+     "fair": 0.3589,
+     "book": {
+      "book": "fanduel",
+      "price": 174,
+      "p": 0.365
+     },
+     "kalshi": {
+      "cost": 0.3352,
+      "size": 37.44,
+      "ev": 0.0708,
+      "buy": true
+     },
+     "pmus": {
+      "cost": 0.3439,
+      "size": null,
+      "ev": 0.0437,
+      "buy": false
+     }
+    },
+    {
+     "x": 50,
+     "line": 49.5,
+     "fair": 0.2157,
+     "book": {
+      "book": "fanduel",
+      "price": 390,
+      "p": 0.2041
+     },
+     "pmus": {
+      "cost": 0.1855,
+      "size": null,
+      "ev": 0.1626,
+      "buy": false,
+      "thin": true
+     }
+    },
+    {
+     "x": 55,
+     "line": 54.5,
+     "fair": 0.1172,
+     "book": {
+      "book": "betmgm",
+      "price": 825,
+      "p": 0.1081
+     },
+     "pmus": {
+      "cost": 0.0662,
+      "size": null,
+      "ev": 0.7704,
+      "buy": false,
+      "thin": true
+     }
+    }
+   ],
+   "best_ev": 0.7704
+  },
+  {
+   "sport": "nba",
+   "game": "Memphis Grizzlies @ Portland Trail Blazers",
+   "start": "2026-12-06T03:10:00Z",
+   "player": "Toumani Camara",
+   "market": "player_points",
+   "stat": "Points",
+   "mean": 13.53,
+   "main_line": 12.5,
+   "main_p": 0.5143,
+   "rungs": [
+    {
+     "x": 10,
+     "line": 9.5,
+     "fair": 0.7144,
+     "book": {
+      "book": "draftkings",
+      "price": -286,
+      "p": 0.7409
+     },
+     "kalshi": {
+      "cost": 0.7631,
+      "size": 37.5,
+      "ev": -0.0638,
+      "buy": false
+     },
+     "pmus": {
+      "cost": 0.7326,
+      "size": null,
+      "ev": -0.0248,
+      "buy": false
+     }
+    },
+    {
+     "x": 15,
+     "line": 14.5,
+     "fair": 0.3898,
+     "book": {
+      "book": "draftkings",
+      "price": 136,
+      "p": 0.4237
+     },
+     "kalshi": {
+      "cost": 0.4269,
+      "size": 368.59,
+      "ev": -0.087,
+      "buy": false
+     },
+     "pmus": {
+      "cost": 0.4468,
+      "size": null,
+      "ev": -0.1276,
+      "buy": false
+     }
+    },
+    {
+     "x": 20,
+     "line": 19.5,
+     "fair": 0.1646,
+     "book": {
+      "book": "draftkings",
+      "price": 445,
+      "p": 0.1835
+     },
+     "kalshi": {
+      "cost": 0.2008,
+      "size": 2.28,
+      "ev": -0.1801,
+      "buy": false
+     },
+     "pmus": {
+      "cost": 0.1748,
+      "size": null,
+      "ev": -0.0581,
+      "buy": false
+     }
+    },
+    {
+     "x": 25,
+     "line": 24.5,
+     "fair": 0.0575,
+     "book": {
+      "book": "draftkings",
+      "price": 1380,
+      "p": 0.0676
+     },
+     "pmus": {
+      "cost": 0.0332,
+      "size": null,
+      "ev": 0.7315,
+      "buy": false,
+      "thin": true
+     }
+    }
+   ],
+   "best_ev": 0.7315
+  },
+  {
+   "sport": "nba",
+   "game": "Memphis Grizzlies @ Portland Trail Blazers",
+   "start": "2026-12-06T03:10:00Z",
+   "player": "Ja Morant",
+   "market": "player_points_rebounds_assists",
+   "stat": "Pts+Reb+Ast",
+   "mean": 31.04,
+   "main_line": 30.5,
+   "main_p": 0.4891,
+   "rungs": [
+    {
+     "x": 20,
+     "line": 19.5,
+     "fair": 0.9007,
+     "book": {
+      "book": "draftkings",
+      "price": -1260,
+      "p": 0.9265
+     },
+     "pmus": {
+      "cost": 0.919,
+      "size": null,
+      "ev": -0.0199,
+      "buy": false
+     }
+    },
+    {
+     "x": 25,
+     "line": 24.5,
+     "fair": 0.742,
+     "book": {
+      "book": "betmgm",
+      "price": -325,
+      "p": 0.7647
+     },
+     "kalshi": {
+      "cost": 0.7535,
+      "size": 1206.2,
+      "ev": -0.0153,
+      "buy": false
+     },
+     "pmus": {
+      "cost": 0.7422,
+      "size": null,
+      "ev": -0.0003,
+      "buy": false
+     }
+    },
+    {
+     "x": 30,
+     "line": 29.5,
+     "fair": 0.532,
+     "book": {
+      "book": "betmgm",
+      "price": 100,
+      "p": 0.5
+     },
+     "kalshi": {
+      "cost": 0.5375,
+      "size": 56.16,
+      "ev": -0.0103,
+      "buy": false
+     },
+     "pmus": {
+      "cost": 0.5375,
+      "size": null,
+      "ev": -0.0103,
+      "buy": false
+     }
+    },
+    {
+     "x": 35,
+     "line": 34.5,
+     "fair": 0.3306,
+     "book": {
+      "book": "betmgm",
+      "price": 275,
+      "p": 0.2667
+     },
+     "kalshi": {
+      "cost": 0.3352,
+      "size": 19.52,
+      "ev": -0.0138,
+      "buy": false
+     },
+     "pmus": {
+      "cost": 0.3126,
+      "size": null,
+      "ev": 0.0575,
+      "buy": false
+     }
+    },
+    {
+     "x": 40,
+     "line": 39.5,
+     "fair": 0.1797,
+     "book": {
+      "book": "betmgm",
+      "price": 700,
+      "p": 0.125
+     },
+     "pmus": {
+      "cost": 0.1099,
+      "size": null,
+      "ev": 0.6351,
+      "buy": false,
+      "thin": true
+     }
+    },
+    {
+     "x": 50,
+     "line": 49.5,
+     "fair": 0.0375,
+     "book": {
+      "book": "draftkings",
+      "price": 2300,
+      "p": 0.0417
+     },
+     "novig": {
+      "cost": 0.05,
+      "size": 25.0,
+      "ev": -0.2493,
+      "buy": false
+     }
+    }
+   ],
+   "best_ev": 0.6351
+  },
+  {
+   "sport": "nba",
+   "game": "Memphis Grizzlies @ Portland Trail Blazers",
+   "start": "2026-12-06T03:10:00Z",
+   "player": "Cam Spencer",
+   "market": "player_points",
+   "stat": "Points",
+   "mean": 13.2,
+   "main_line": 12.5,
+   "main_p": 0.4926,
+   "rungs": [
+    {
+     "x": 10,
+     "line": 9.5,
+     "fair": 0.6955,
+     "book": {
+      "book": "betrivers",
+      "price": -250,
+      "p": 0.7143
+     },
+     "kalshi": {
+      "cost": 0.7147,
+      "size": 1873.9,
+      "ev": -0.0268,
+      "buy": false
+     },
+     "pmus": {
+      "cost": 0.7231,
+      "size": null,
+      "ev": -0.0381,
+      "buy": false
+     }
+    },
+    {
+     "x": 15,
+     "line": 14.5,
+     "fair": 0.3693,
+     "book": {
+      "book": "fanduel",
+      "price": 164,
+      "p": 0.3788
+     },
+     "kalshi": {
+      "cost": 0.3965,
+      "size": 52.44,
+      "ev": -0.0685,
+      "buy": false
+     },
+     "pmus": {
+      "cost": 0.3956,
+      "size": null,
+      "ev": -0.0664,
+      "buy": false
+     }
+    },
+    {
+     "x": 20,
+     "line": 19.5,
+     "fair": 0.152,
+     "book": {
+      "book": "fanduel",
+      "price": 540,
+      "p": 0.1562
+     },
+     "kalshi": {
+      "cost": 0.1589,
+      "size": 5.1,
+      "ev": -0.0437,
+      "buy": false
+     },
+     "pmus": {
+      "cost": 0.1532,
+      "size": null,
+      "ev": -0.0081,
+      "buy": false
+     }
+    },
+    {
+     "x": 25,
+     "line": 24.5,
+     "fair": 0.0518,
+     "book": {
+      "book": "fanduel",
+      "price": 1500,
+      "p": 0.0625
+     },
+     "pmus": {
+      "cost": 0.0332,
+      "size": null,
+      "ev": 0.56,
+      "buy": false,
+      "thin": true
+     }
+    }
+   ],
+   "best_ev": 0.56
+  },
+  {
+   "sport": "nba",
+   "game": "Boston Celtics @ Detroit Pistons",
+   "start": "2026-12-06T00:40:00Z",
+   "player": "Paul Reed Jr",
+   "market": "player_points",
+   "stat": "Points",
+   "mean": 10.39,
+   "main_line": 9.5,
+   "main_p": 0.5057,
+   "rungs": [
+    {
+     "x": 5,
+     "line": 4.5,
+     "fair": 0.874,
+     "book": {
+      "book": "fanduel",
+      "price": -710,
+      "p": 0.8765
+     },
+     "kalshi": {
+      "cost": 0.8589,
+      "size": 1955.0,
+      "ev": 0.0176,
+      "buy": false
+     },
+     "pmus": {
+      "cost": 0.8732,
+      "size": null,
+      "ev": 0.0009,
+      "buy": false
+     }
+    },
+    {
+     "x": 10,
+     "line": 9.5,
+     "fair": 0.506,
+     "book": {
+      "book": "fanduel",
+      "price": -106,
+      "p": 0.5146
+     },
+     "kalshi": {
+      "cost": 0.5175,
+      "size": 1576.0,
+      "ev": -0.0223,
+      "buy": false
+     },
+     "pmus": {
+      "cost": 0.5375,
+      "size": null,
+      "ev": -0.0586,
+      "buy": false
+     }
+    },
+    {
+     "x": 15,
+     "line": 14.5,
+     "fair": 0.2066,
+     "book": {
+      "book": "fanduel",
+      "price": 460,
+      "p": 0.1786
+     },
+     "kalshi": {
+      "cost": 0.1903,
+      "size": 9.0,
+      "ev": 0.0854,
+      "buy": false
+     },
+     "pmus": {
+      "cost": 0.1962,
+      "size": null,
+      "ev": 0.0528,
+      "buy": false
+     }
+    },
+    {
+     "x": 20,
+     "line": 19.5,
+     "fair": 0.0666,
+     "book": {
+      "book": "fanduel",
+      "price": 1500,
+      "p": 0.0625
+     },
+     "kalshi": {
+      "cost": 0.0639,
+      "size": 2.52,
+      "ev": 0.0426,
+      "buy": false
+     },
+     "pmus": {
+      "cost": 0.0442,
+      "size": null,
+      "ev": 0.5073,
+      "buy": false,
+      "thin": true
+     }
+    }
+   ],
+   "best_ev": 0.5073
+  },
+  {
+   "sport": "nba",
+   "game": "Memphis Grizzlies @ Portland Trail Blazers",
+   "start": "2026-12-06T03:10:00Z",
+   "player": "Donovan Clingan",
+   "market": "player_points_rebounds_assists",
+   "stat": "Pts+Reb+Ast",
+   "mean": 28.3,
+   "main_line": 28.5,
+   "main_p": 0.4559,
+   "rungs": [
+    {
+     "x": 20,
+     "line": 19.5,
+     "fair": 0.8368,
+     "book": {
+      "book": "draftkings",
+      "price": -780,
+      "p": 0.8864
+     },
+     "kalshi": {
+      "cost": 0.8779,
+      "size": 1794.81,
+      "ev": -0.0468,
+      "buy": false
+     },
+     "pmus": {
+      "cost": 0.8548,
+      "size": null,
+      "ev": -0.0211,
+      "buy": false
+     }
+    },
+    {
+     "x": 25,
+     "line": 24.5,
+     "fair": 0.6359,
+     "book": {
+      "book": "draftkings",
+      "price": -239,
+      "p": 0.705
+     },
+     "kalshi": {
+      "cost": 0.6659,
+      "size": 1006.2,
+      "ev": -0.0451,
+      "buy": false
+     },
+     "pmus": {
+      "cost": 0.6556,
+      "size": null,
+      "ev": -0.0301,
+      "buy": false
+     }
+    },
+    {
+     "x": 30,
+     "line": 29.5,
+     "fair": 0.4132,
+     "book": {
+      "book": "betmgm",
+      "price": 125,
+      "p": 0.4444
+     },
+     "kalshi": {
+      "cost": 0.4472,
+      "size": 8.6,
+      "ev": -0.076,
+      "buy": false
+     },
+     "pmus": {
+      "cost": 0.457,
+      "size": null,
+      "ev": -0.0958,
+      "buy": false
+     }
+    },
+    {
+     "x": 35,
+     "line": 34.5,
+     "fair": 0.2312,
+     "book": {
+      "book": "betmgm",
+      "price": 340,
+      "p": 0.2273
+     },
+     "kalshi": {
+      "cost": 0.2528,
+      "size": 18.0,
+      "ev": -0.0856,
+      "buy": false
+     },
+     "pmus": {
+      "cost": 0.2282,
+      "size": null,
+      "ev": 0.013,
+      "buy": false
+     }
+    },
+    {
+     "x": 40,
+     "line": 39.5,
+     "fair": 0.113,
+     "book": {
+      "book": "betmgm",
+      "price": 900,
+      "p": 0.1
+     },
+     "pmus": {
+      "cost": 0.0881,
+      "size": null,
+      "ev": 0.2829,
+      "buy": false,
+      "thin": true
+     }
+    },
+    {
+     "x": 45,
+     "line": 44.5,
+     "fair": 0.0491,
+     "book": {
+      "book": "betmgm",
+      "price": 1750,
+      "p": 0.0541
+     },
+     "pmus": {
+      "cost": 0.0332,
+      "size": null,
+      "ev": 0.4798,
+      "buy": false,
+      "thin": true
+     }
+    }
+   ],
+   "best_ev": 0.4798
+  },
+  {
+   "sport": "nba",
+   "game": "Memphis Grizzlies @ Portland Trail Blazers",
+   "start": "2026-12-06T03:10:00Z",
+   "player": "Donovan Clingan",
+   "market": "player_points",
+   "stat": "Points",
+   "mean": 13.79,
+   "main_line": 13.5,
+   "main_p": 0.4668,
+   "rungs": [
+    {
+     "x": 5,
+     "line": 4.5,
+     "fair": 0.9598,
+     "book": {
+      "book": "fanduel",
+      "price": -6000,
+      "p": 0.9836
+     },
+     "pmus": {
+      "cost": 0.919,
+      "size": null,
+      "ev": 0.0443,
+      "buy": false
+     }
+    },
+    {
+     "x": 10,
+     "line": 9.5,
+     "fair": 0.7287,
+     "book": {
+      "book": "betmgm",
+      "price": -275,
+      "p": 0.7333
+     },
+     "kalshi": {
+      "cost": 0.705,
+      "size": 3.45,
+      "ev": 0.0337,
+      "buy": false
+     },
+     "pmus": {
+      "cost": 0.6943,
+      "size": null,
+      "ev": 0.0496,
+      "buy": false
+     }
+    },
+    {
+     "x": 15,
+     "line": 14.5,
+     "fair": 0.4059,
+     "book": {
+      "book": "betmgm",
+      "price": 160,
+      "p": 0.3846
+     },
+     "kalshi": {
+      "cost": 0.3965,
+      "size": 820.04,
+      "ev": 0.0237,
+      "buy": false
+     },
+     "pmus": {
+      "cost": 0.3956,
+      "size": null,
+      "ev": 0.0261,
+      "buy": false
+     }
+    },
+    {
+     "x": 20,
+     "line": 19.5,
+     "fair": 0.175,
+     "book": {
+      "book": "betmgm",
+      "price": 575,
+      "p": 0.1481
+     },
+     "kalshi": {
+      "cost": 0.1694,
+      "size": 5.92,
+      "ev": 0.0331,
+      "buy": false
+     },
+     "pmus": {
+      "cost": 0.1208,
+      "size": null,
+      "ev": 0.4488,
+      "buy": false,
+      "thin": true
+     }
+    }
+   ],
+   "best_ev": 0.4488
+  },
+  {
+   "sport": "nba",
+   "game": "Boston Celtics @ Detroit Pistons",
+   "start": "2026-12-06T00:40:00Z",
+   "player": "Paul George",
+   "market": "player_points_rebounds_assists",
+   "stat": "Pts+Reb+Ast",
+   "mean": 27.17,
+   "main_line": 26.5,
+   "main_p": 0.4942,
+   "rungs": [
+    {
+     "x": 15,
+     "line": 14.5,
+     "fair": 0.9428,
+     "book": {
+      "book": "draftkings",
+      "price": -2900,
+      "p": 0.9667
+     },
+     "pmus": {
+      "cost": 0.8732,
+      "size": null,
+      "ev": 0.0797,
       "buy": false,
       "thin": true
      }
@@ -1821,117 +5384,842 @@
     {
      "x": 20,
      "line": 19.5,
-     "fair": 0.0914,
+     "fair": 0.8028,
      "book": {
-      "book": "fanduel",
-      "price": 1200,
-      "p": 0.0769
+      "book": "betrivers",
+      "price": -530,
+      "p": 0.8413
      },
      "kalshi": {
-      "cost": 0.0746,
-      "size": 7.35,
-      "ev": 0.2248,
+      "cost": 0.8303,
+      "size": 176.3,
+      "ev": -0.0331,
       "buy": false
      },
      "pmus": {
-      "cost": 0.0662,
+      "cost": 0.8269,
       "size": null,
-      "ev": 0.3802,
-      "buy": false,
-      "thin": true
+      "ev": -0.0291,
+      "buy": false
      }
     },
     {
      "x": 25,
      "line": 24.5,
-     "fair": 0.0271,
+     "fair": 0.5867,
      "book": {
-      "book": "draftkings",
-      "price": 2800,
-      "p": 0.0345
+      "book": "fanduel",
+      "price": -166,
+      "p": 0.6241
+     },
+     "kalshi": {
+      "cost": 0.6168,
+      "size": 1860.6,
+      "ev": -0.0489,
+      "buy": false
      },
      "pmus": {
-      "cost": 0.0332,
+      "cost": 0.6166,
       "size": null,
-      "ev": -0.184,
+      "ev": -0.0485,
       "buy": false
+     }
+    },
+    {
+     "x": 30,
+     "line": 29.5,
+     "fair": 0.3645,
+     "book": {
+      "book": "fanduel",
+      "price": 164,
+      "p": 0.3788
+     },
+     "kalshi": {
+      "cost": 0.3863,
+      "size": 395.7,
+      "ev": -0.0565,
+      "buy": false
+     },
+     "pmus": {
+      "cost": 0.3647,
+      "size": null,
+      "ev": -0.0007,
+      "buy": false
+     }
+    },
+    {
+     "x": 35,
+     "line": 34.5,
+     "fair": 0.1946,
+     "book": {
+      "book": "betmgm",
+      "price": 425,
+      "p": 0.1905
+     },
+     "pmus": {
+      "cost": 0.1962,
+      "size": null,
+      "ev": -0.0082,
+      "buy": false
+     }
+    },
+    {
+     "x": 40,
+     "line": 39.5,
+     "fair": 0.0909,
+     "book": {
+      "book": "betmgm",
+      "price": 1050,
+      "p": 0.087
+     },
+     "pmus": {
+      "cost": 0.0662,
+      "size": null,
+      "ev": 0.3726,
+      "buy": false,
+      "thin": true
      }
     }
    ],
-   "best_ev": 0.3802
+   "best_ev": 0.3726
   },
   {
    "sport": "nba",
    "game": "Boston Celtics @ Detroit Pistons",
    "start": "2026-12-06T00:40:00Z",
-   "player": "Duncan Robinson",
-   "market": "player_rebounds",
-   "stat": "Rebounds",
-   "mean": 2.25,
-   "main_line": 2.5,
-   "main_p": 0.3834,
+   "player": "Daniss Jenkins",
+   "market": "player_points_rebounds_assists",
+   "stat": "Pts+Reb+Ast",
+   "mean": 24.01,
+   "main_line": 23.5,
+   "main_p": 0.4861,
    "rungs": [
     {
-     "x": 2,
-     "line": 1.5,
-     "fair": 0.6266,
+     "x": 15,
+     "line": 14.5,
+     "fair": 0.8847,
      "book": {
-      "book": "betrivers",
-      "price": -190,
-      "p": 0.6552
+      "book": "draftkings",
+      "price": -1260,
+      "p": 0.9265
+     },
+     "pmus": {
+      "cost": 0.9372,
+      "size": null,
+      "ev": -0.056,
+      "buy": false
+     }
+    },
+    {
+     "x": 20,
+     "line": 19.5,
+     "fair": 0.6826,
+     "book": {
+      "book": "draftkings",
+      "price": -270,
+      "p": 0.7297
      },
      "kalshi": {
-      "cost": 0.6463,
-      "size": 3.15,
-      "ev": -0.0305,
+      "cost": 0.7147,
+      "size": 1260.0,
+      "ev": -0.045,
       "buy": false
      },
      "pmus": {
-      "cost": 0.6653,
+      "cost": 0.7231,
       "size": null,
-      "ev": -0.0582,
+      "ev": -0.0561,
+      "buy": false
+     }
+    },
+    {
+     "x": 25,
+     "line": 24.5,
+     "fair": 0.4387,
+     "book": {
+      "book": "fanduel",
+      "price": 116,
+      "p": 0.463
+     },
+     "kalshi": {
+      "cost": 0.4673,
+      "size": 40.34,
+      "ev": -0.0612,
+      "buy": false
+     },
+     "pmus": {
+      "cost": 0.457,
+      "size": null,
+      "ev": -0.0401,
+      "buy": false
+     }
+    },
+    {
+     "x": 30,
+     "line": 29.5,
+     "fair": 0.237,
+     "book": {
+      "book": "draftkings",
+      "price": 313,
+      "p": 0.2421
+     },
+     "kalshi": {
+      "cost": 0.2528,
+      "size": 1.26,
+      "ev": -0.0625,
+      "buy": false
+     },
+     "pmus": {
+      "cost": 0.2282,
+      "size": null,
+      "ev": 0.0386,
+      "buy": false
+     }
+    },
+    {
+     "x": 35,
+     "line": 34.5,
+     "fair": 0.11,
+     "book": {
+      "book": "draftkings",
+      "price": 830,
+      "p": 0.1075
+     },
+     "pmus": {
+      "cost": 0.1099,
+      "size": null,
+      "ev": 0.0007,
+      "buy": false
+     }
+    },
+    {
+     "x": 40,
+     "line": 39.5,
+     "fair": 0.0448,
+     "book": {
+      "book": "draftkings",
+      "price": 1940,
+      "p": 0.049
+     },
+     "pmus": {
+      "cost": 0.0332,
+      "size": null,
+      "ev": 0.3505,
+      "buy": false,
+      "thin": true
+     }
+    }
+   ],
+   "best_ev": 0.3505
+  },
+  {
+   "sport": "nba",
+   "game": "Memphis Grizzlies @ Portland Trail Blazers",
+   "start": "2026-12-06T03:10:00Z",
+   "player": "Deni Avdija",
+   "market": "player_points",
+   "stat": "Points",
+   "mean": 27.0,
+   "main_line": 26.5,
+   "main_p": 0.4856,
+   "rungs": [
+    {
+     "x": 15,
+     "line": 14.5,
+     "fair": 0.9384,
+     "book": {
+      "book": "fanduel",
+      "price": -4000,
+      "p": 0.9756
+     },
+     "pmus": {
+      "cost": 0.9732,
+      "size": null,
+      "ev": -0.0357,
+      "buy": false
+     }
+    },
+    {
+     "x": 20,
+     "line": 19.5,
+     "fair": 0.7943,
+     "book": {
+      "book": "draftkings",
+      "price": -462,
+      "p": 0.8221
+     },
+     "kalshi": {
+      "cost": 0.8112,
+      "size": 40.0,
+      "ev": -0.0208,
+      "buy": false
+     },
+     "pmus": {
+      "cost": 0.7895,
+      "size": null,
+      "ev": 0.0061,
+      "buy": false
+     }
+    },
+    {
+     "x": 25,
+     "line": 24.5,
+     "fair": 0.5774,
+     "book": {
+      "book": "draftkings",
+      "price": -155,
+      "p": 0.6078
+     },
+     "kalshi": {
+      "cost": 0.5474,
+      "size": 287.26,
+      "ev": 0.0547,
+      "buy": false
+     },
+     "pmus": {
+      "cost": 0.5574,
+      "size": null,
+      "ev": 0.0358,
+      "buy": false
+     }
+    },
+    {
+     "x": 30,
+     "line": 29.5,
+     "fair": 0.3578,
+     "book": {
+      "book": "fanduel",
+      "price": 180,
+      "p": 0.3571
+     },
+     "kalshi": {
+      "cost": 0.3352,
+      "size": 61.12,
+      "ev": 0.0674,
+      "buy": true
+     },
+     "pmus": {
+      "cost": 0.3231,
+      "size": null,
+      "ev": 0.1073,
+      "buy": false,
+      "thin": true
+     }
+    },
+    {
+     "x": 35,
+     "line": 34.5,
+     "fair": 0.1913,
+     "book": {
+      "book": "fanduel",
+      "price": 450,
+      "p": 0.1818
+     },
+     "kalshi": {
+      "cost": 0.1589,
+      "size": 0.75,
+      "ev": 0.2036,
+      "buy": false
+     },
+     "pmus": {
+      "cost": 0.1424,
+      "size": null,
+      "ev": 0.3431,
+      "buy": false,
+      "thin": true
+     }
+    },
+    {
+     "x": 40,
+     "line": 39.5,
+     "fair": 0.0898,
+     "book": {
+      "book": "fanduel",
+      "price": 1100,
+      "p": 0.0833
+     },
+     "pmus": {
+      "cost": 0.0772,
+      "size": null,
+      "ev": 0.1627,
+      "buy": false,
+      "thin": true
+     }
+    }
+   ],
+   "best_ev": 0.3431
+  },
+  {
+   "sport": "nba",
+   "game": "Boston Celtics @ Detroit Pistons",
+   "start": "2026-12-06T00:40:00Z",
+   "player": "Ausar Thompson",
+   "market": "player_points_rebounds_assists",
+   "stat": "Pts+Reb+Ast",
+   "mean": 23.69,
+   "main_line": 22.5,
+   "main_p": 0.5193,
+   "rungs": [
+    {
+     "x": 15,
+     "line": 14.5,
+     "fair": 0.8768,
+     "book": {
+      "book": "draftkings",
+      "price": -1040,
+      "p": 0.9123
+     },
+     "pmus": {
+      "cost": 0.8455,
+      "size": null,
+      "ev": 0.037,
+      "buy": false
+     }
+    },
+    {
+     "x": 20,
+     "line": 19.5,
+     "fair": 0.6684,
+     "book": {
+      "book": "draftkings",
+      "price": -245,
+      "p": 0.7101
+     },
+     "kalshi": {
+      "cost": 0.7147,
+      "size": 1360.8,
+      "ev": -0.0648,
+      "buy": false
+     },
+     "pmus": {
+      "cost": 0.6847,
+      "size": null,
+      "ev": -0.0239,
+      "buy": false
+     }
+    },
+    {
+     "x": 25,
+     "line": 24.5,
+     "fair": 0.4233,
+     "book": {
+      "book": "fanduel",
+      "price": 128,
+      "p": 0.4386
+     },
+     "kalshi": {
+      "cost": 0.4472,
+      "size": 67.51,
+      "ev": -0.0534,
+      "buy": false
+     },
+     "pmus": {
+      "cost": 0.457,
+      "size": null,
+      "ev": -0.0737,
+      "buy": false
+     }
+    },
+    {
+     "x": 30,
+     "line": 29.5,
+     "fair": 0.2252,
+     "book": {
+      "book": "fanduel",
+      "price": 360,
+      "p": 0.2174
+     },
+     "kalshi": {
+      "cost": 0.232,
+      "size": 9.46,
+      "ev": -0.0291,
+      "buy": false
+     },
+     "pmus": {
+      "cost": 0.2282,
+      "size": null,
+      "ev": -0.0129,
+      "buy": false
+     }
+    },
+    {
+     "x": 35,
+     "line": 34.5,
+     "fair": 0.103,
+     "book": {
+      "book": "fanduel",
+      "price": 920,
+      "p": 0.098
+     },
+     "pmus": {
+      "cost": 0.0772,
+      "size": null,
+      "ev": 0.3338,
+      "buy": false,
+      "thin": true
+     }
+    }
+   ],
+   "best_ev": 0.3338
+  },
+  {
+   "sport": "nba",
+   "game": "Boston Celtics @ Detroit Pistons",
+   "start": "2026-12-06T00:40:00Z",
+   "player": "Jayson Tatum",
+   "market": "player_points_rebounds_assists",
+   "stat": "Pts+Reb+Ast",
+   "mean": 41.35,
+   "main_line": 40.5,
+   "main_p": 0.5019,
+   "rungs": [
+    {
+     "x": 30,
+     "line": 29.5,
+     "fair": 0.8664,
+     "book": {
+      "book": "draftkings",
+      "price": -1100,
+      "p": 0.9167
+     },
+     "pmus": {
+      "cost": 0.8824,
+      "size": null,
+      "ev": -0.0182,
+      "buy": false
+     }
+    },
+    {
+     "x": 35,
+     "line": 34.5,
+     "fair": 0.7203,
+     "book": {
+      "book": "draftkings",
+      "price": -343,
+      "p": 0.7743
+     },
+     "kalshi": {
+      "cost": 0.7535,
+      "size": 1877.38,
+      "ev": -0.044,
+      "buy": false
+     },
+     "pmus": {
+      "cost": 0.7517,
+      "size": null,
+      "ev": -0.0418,
+      "buy": false
+     }
+    },
+    {
+     "x": 40,
+     "line": 39.5,
+     "fair": 0.5391,
+     "book": {
+      "book": "draftkings",
+      "price": -137,
+      "p": 0.5781
+     },
+     "kalshi": {
+      "cost": 0.5574,
+      "size": 1171.69,
+      "ev": -0.0329,
+      "buy": false
+     },
+     "pmus": {
+      "cost": 0.5574,
+      "size": null,
+      "ev": -0.0329,
+      "buy": false
+     }
+    },
+    {
+     "x": 45,
+     "line": 44.5,
+     "fair": 0.3613,
+     "book": {
+      "book": "draftkings",
+      "price": 168,
+      "p": 0.3731
+     },
+     "kalshi": {
+      "cost": 0.3659,
+      "size": 0.35,
+      "ev": -0.0125,
+      "buy": false
+     },
+     "pmus": {
+      "cost": 0.3439,
+      "size": null,
+      "ev": 0.0507,
+      "buy": false
+     }
+    },
+    {
+     "x": 50,
+     "line": 49.5,
+     "fair": 0.2175,
+     "book": {
+      "book": "draftkings",
+      "price": 392,
+      "p": 0.2033
+     },
+     "pmus": {
+      "cost": 0.2176,
+      "size": null,
+      "ev": -0.0003,
+      "buy": false
+     }
+    },
+    {
+     "x": 55,
+     "line": 54.5,
+     "fair": 0.1185,
+     "book": {
+      "book": "draftkings",
+      "price": 860,
+      "p": 0.1042
+     },
+     "pmus": {
+      "cost": 0.1208,
+      "size": null,
+      "ev": -0.0194,
+      "buy": false
+     }
+    },
+    {
+     "x": 60,
+     "line": 59.5,
+     "fair": 0.0588,
+     "book": {
+      "book": "draftkings",
+      "price": 1700,
+      "p": 0.0556
+     },
+     "pmus": {
+      "cost": 0.0442,
+      "size": null,
+      "ev": 0.3308,
+      "buy": false,
+      "thin": true
+     }
+    }
+   ],
+   "best_ev": 0.3308
+  },
+  {
+   "sport": "nba",
+   "game": "Boston Celtics @ Detroit Pistons",
+   "start": "2026-12-06T00:40:00Z",
+   "player": "Derrick White",
+   "market": "player_points_rebounds_assists",
+   "stat": "Pts+Reb+Ast",
+   "mean": 20.11,
+   "main_line": 19.5,
+   "main_p": 0.4904,
+   "rungs": [
+    {
+     "x": 15,
+     "line": 14.5,
+     "fair": 0.7562,
+     "book": {
+      "book": "fanduel",
+      "price": -420,
+      "p": 0.8077
+     },
+     "kalshi": {
+      "cost": 0.8016,
+      "size": 5050.2,
+      "ev": -0.0566,
+      "buy": false
+     },
+     "pmus": {
+      "cost": 0.7989,
+      "size": null,
+      "ev": -0.0534,
+      "buy": false
+     }
+    },
+    {
+     "x": 20,
+     "line": 19.5,
+     "fair": 0.4902,
+     "book": {
+      "book": "fanduel",
+      "price": -106,
+      "p": 0.5146
+     },
+     "kalshi": {
+      "cost": 0.5275,
+      "size": 79.05,
+      "ev": -0.0707,
+      "buy": false
+     },
+     "pmus": {
+      "cost": 0.5375,
+      "size": null,
+      "ev": -0.088,
+      "buy": false
+     }
+    },
+    {
+     "x": 25,
+     "line": 24.5,
+     "fair": 0.2586,
+     "book": {
+      "book": "betmgm",
+      "price": 300,
+      "p": 0.25
+     },
+     "kalshi": {
+      "cost": 0.2631,
+      "size": 37.5,
+      "ev": -0.0172,
+      "buy": false
+     },
+     "pmus": {
+      "cost": 0.2601,
+      "size": null,
+      "ev": -0.0058,
+      "buy": false
+     }
+    },
+    {
+     "x": 30,
+     "line": 29.5,
+     "fair": 0.1144,
+     "book": {
+      "book": "betmgm",
+      "price": 850,
+      "p": 0.1053
+     },
+     "pmus": {
+      "cost": 0.0881,
+      "size": null,
+      "ev": 0.2988,
+      "buy": false,
+      "thin": true
+     }
+    }
+   ],
+   "best_ev": 0.2988
+  },
+  {
+   "sport": "nba",
+   "game": "Memphis Grizzlies @ Portland Trail Blazers",
+   "start": "2026-12-06T03:10:00Z",
+   "player": "Deni Avdija",
+   "market": "player_threes",
+   "stat": "3-Pointers",
+   "mean": 1.96,
+   "main_line": 1.5,
+   "main_p": 0.5716,
+   "rungs": [
+    {
+     "x": 1,
+     "line": 0.5,
+     "fair": 0.8469,
+     "book": {
+      "book": "williamhill_us",
+      "price": -625,
+      "p": 0.8621
+     },
+     "kalshi": {
+      "cost": 0.8684,
+      "size": 43.0,
+      "ev": -0.0247,
+      "buy": false
+     },
+     "pmus": {
+      "cost": 0.8548,
+      "size": null,
+      "ev": -0.0092,
+      "buy": false
+     }
+    },
+    {
+     "x": 2,
+     "line": 1.5,
+     "fair": 0.5716,
+     "book": {
+      "book": "fanduel",
+      "price": -142,
+      "p": 0.5868
+     },
+     "kalshi": {
+      "cost": 0.6069,
+      "size": 157.53,
+      "ev": -0.0581,
+      "buy": false
+     },
+     "pmus": {
+      "cost": 0.6166,
+      "size": null,
+      "ev": -0.0729,
+      "buy": false
+     }
+    },
+    {
+     "x": 3,
+     "line": 2.5,
+     "fair": 0.3128,
+     "book": {
+      "book": "fanduel",
+      "price": 230,
+      "p": 0.303
+     },
+     "kalshi": {
+      "cost": 0.3352,
+      "size": 98.24,
+      "ev": -0.0669,
+      "buy": false
+     },
+     "pmus": {
+      "cost": 0.3439,
+      "size": null,
+      "ev": -0.0905,
       "buy": false
      }
     },
     {
      "x": 4,
      "line": 3.5,
-     "fair": 0.2045,
+     "fair": 0.1434,
      "book": {
       "book": "fanduel",
-      "price": 400,
-      "p": 0.2
+      "price": 600,
+      "p": 0.1429
      },
      "kalshi": {
-      "cost": 0.2008,
-      "size": 0.95,
-      "ev": 0.0183,
+      "cost": 0.1484,
+      "size": 3.5,
+      "ev": -0.0338,
       "buy": false
      },
      "pmus": {
-      "cost": 0.2069,
+      "cost": 0.1532,
       "size": null,
-      "ev": -0.0117,
+      "ev": -0.0641,
       "buy": false
      }
     },
     {
-     "x": 6,
-     "line": 5.5,
-     "fair": 0.0426,
+     "x": 5,
+     "line": 4.5,
+     "fair": 0.0567,
      "book": {
-      "book": "draftkings",
-      "price": 1720,
-      "p": 0.0549
+      "book": "fanduel",
+      "price": 1500,
+      "p": 0.0625
      },
      "kalshi": {
-      "cost": 0.0852,
-      "size": 2.0,
-      "ev": -0.4998,
+      "cost": 0.0639,
+      "size": 1.5,
+      "ev": -0.1122,
       "buy": false
      },
      "pmus": {
-      "cost": 0.0332,
+      "cost": 0.0442,
       "size": null,
       "ev": 0.2836,
       "buy": false,
@@ -1943,354 +6231,1043 @@
   },
   {
    "sport": "nba",
-   "game": "Boston Celtics @ Detroit Pistons",
-   "start": "2026-12-06T00:40:00Z",
-   "player": "Paul Reed Jr",
+   "game": "Memphis Grizzlies @ Portland Trail Blazers",
+   "start": "2026-12-06T03:10:00Z",
+   "player": "Ja Morant",
    "market": "player_points",
    "stat": "Points",
-   "mean": 10.46,
-   "main_line": 9.5,
-   "main_p": 0.5113,
+   "mean": 20.22,
+   "main_line": 19.5,
+   "main_p": 0.495,
    "rungs": [
-    {
-     "x": 5,
-     "line": 4.5,
-     "fair": 0.8767,
-     "book": {
-      "book": "fanduel",
-      "price": -730,
-      "p": 0.8795
-     },
-     "kalshi": {
-      "cost": 0.8779,
-      "size": 43.5,
-      "ev": -0.0013,
-      "buy": false
-     },
-     "pmus": {
-      "cost": 0.8732,
-      "size": null,
-      "ev": 0.0041,
-      "buy": false
-     }
-    },
     {
      "x": 10,
      "line": 9.5,
-     "fair": 0.5112,
+     "fair": 0.9406,
      "book": {
-      "book": "fanduel",
-      "price": -108,
-      "p": 0.5192
+      "book": "betmgm",
+      "price": -2000,
+      "p": 0.9524
      },
      "kalshi": {
-      "cost": 0.5375,
-      "size": 78.0,
-      "ev": -0.0489,
+      "cost": 0.9252,
+      "size": 25.76,
+      "ev": 0.0166,
       "buy": false
      },
      "pmus": {
-      "cost": 0.5275,
+      "cost": 0.9099,
       "size": null,
-      "ev": -0.0309,
+      "ev": 0.0337,
       "buy": false
      }
     },
     {
      "x": 15,
      "line": 14.5,
-     "fair": 0.2102,
+     "fair": 0.7579,
      "book": {
-      "book": "fanduel",
-      "price": 440,
-      "p": 0.1852
+      "book": "betmgm",
+      "price": -350,
+      "p": 0.7778
      },
      "kalshi": {
-      "cost": 0.1903,
-      "size": 18.0,
-      "ev": 0.1046,
-      "buy": false
-     },
-     "pmus": {
-      "cost": 0.1855,
-      "size": null,
-      "ev": 0.1332,
-      "buy": false
-     }
-    },
-    {
-     "x": 20,
-     "line": 19.5,
-     "fair": 0.0682,
-     "book": {
-      "book": "fanduel",
-      "price": 1500,
-      "p": 0.0625
-     },
-     "kalshi": {
-      "cost": 0.0639,
-      "size": 1.26,
-      "ev": 0.068,
-      "buy": false
-     },
-     "pmus": {
-      "cost": 0.0552,
-      "size": null,
-      "ev": 0.2363,
-      "buy": false,
-      "thin": true
-     }
-    }
-   ],
-   "best_ev": 0.2363
-  },
-  {
-   "sport": "nba",
-   "game": "Boston Celtics @ Detroit Pistons",
-   "start": "2026-12-06T00:40:00Z",
-   "player": "Daniss Jenkins",
-   "market": "player_points_rebounds_assists",
-   "stat": "Pts+Reb+Ast",
-   "mean": 24.66,
-   "main_line": 23.5,
-   "main_p": 0.5176,
-   "rungs": [
-    {
-     "x": 15,
-     "line": 14.5,
-     "fair": 0.8995,
-     "book": {
-      "book": "draftkings",
-      "price": -1180,
-      "p": 0.9219
-     },
-     "pmus": {
-      "cost": 0.9552,
-      "size": null,
-      "ev": -0.0583,
-      "buy": false
-     }
-    },
-    {
-     "x": 20,
-     "line": 19.5,
-     "fair": 0.7103,
-     "book": {
-      "book": "draftkings",
-      "price": -273,
-      "p": 0.7319
-     },
-     "kalshi": {
-      "cost": 0.7438,
-      "size": 18.25,
-      "ev": -0.0451,
+      "cost": 0.7535,
+      "size": 2.22,
+      "ev": 0.0058,
       "buy": false
      },
      "pmus": {
       "cost": 0.7326,
       "size": null,
-      "ev": -0.0305,
+      "ev": 0.0345,
+      "buy": false
+     }
+    },
+    {
+     "x": 20,
+     "line": 19.5,
+     "fair": 0.4951,
+     "book": {
+      "book": "betmgm",
+      "price": 105,
+      "p": 0.4878
+     },
+     "kalshi": {
+      "cost": 0.5075,
+      "size": 5.88,
+      "ev": -0.0245,
+      "buy": false
+     },
+     "pmus": {
+      "cost": 0.5175,
+      "size": null,
+      "ev": -0.0433,
       "buy": false
      }
     },
     {
      "x": 25,
      "line": 24.5,
-     "fair": 0.4698,
+     "fair": 0.2646,
      "book": {
-      "book": "draftkings",
-      "price": 111,
-      "p": 0.4739
+      "book": "betmgm",
+      "price": 310,
+      "p": 0.2439
      },
      "kalshi": {
-      "cost": 0.4874,
-      "size": 697.95,
-      "ev": -0.0361,
+      "cost": 0.2528,
+      "size": 2.16,
+      "ev": 0.0467,
       "buy": false
      },
      "pmus": {
-      "cost": 0.4772,
+      "cost": 0.2495,
       "size": null,
-      "ev": -0.0155,
+      "ev": 0.0605,
       "buy": false
      }
     },
     {
      "x": 30,
      "line": 29.5,
-     "fair": 0.2616,
+     "fair": 0.1192,
      "book": {
-      "book": "draftkings",
-      "price": 316,
-      "p": 0.2404
+      "book": "betmgm",
+      "price": 875,
+      "p": 0.1026
      },
      "kalshi": {
-      "cost": 0.2735,
-      "size": 6.5,
-      "ev": -0.0434,
+      "cost": 0.1169,
+      "size": 2.75,
+      "ev": 0.0197,
       "buy": false
      },
      "pmus": {
-      "cost": 0.2706,
+      "cost": 0.099,
       "size": null,
-      "ev": -0.0331,
+      "ev": 0.2041,
+      "buy": false,
+      "thin": true
+     }
+    }
+   ],
+   "best_ev": 0.2041
+  },
+  {
+   "sport": "nba",
+   "game": "Boston Celtics @ Detroit Pistons",
+   "start": "2026-12-06T00:40:00Z",
+   "player": "Jayson Tatum",
+   "market": "player_points",
+   "stat": "Points",
+   "mean": 26.4,
+   "main_line": 25.5,
+   "main_p": 0.5041,
+   "rungs": [
+    {
+     "x": 15,
+     "line": 14.5,
+     "fair": 0.9295,
+     "book": {
+      "book": "fanduel",
+      "price": -3000,
+      "p": 0.9677
+     },
+     "pmus": {
+      "cost": 0.9552,
+      "size": null,
+      "ev": -0.0269,
+      "buy": false
+     }
+    },
+    {
+     "x": 20,
+     "line": 19.5,
+     "fair": 0.774,
+     "book": {
+      "book": "draftkings",
+      "price": -419,
+      "p": 0.8073
+     },
+     "kalshi": {
+      "cost": 0.8112,
+      "size": 12.8,
+      "ev": -0.0458,
+      "buy": false
+     },
+     "pmus": {
+      "cost": 0.8082,
+      "size": null,
+      "ev": -0.0423,
+      "buy": false
+     }
+    },
+    {
+     "x": 25,
+     "line": 24.5,
+     "fair": 0.5503,
+     "book": {
+      "book": "fanduel",
+      "price": -140,
+      "p": 0.5833
+     },
+     "kalshi": {
+      "cost": 0.5872,
+      "size": 3177.25,
+      "ev": -0.0629,
+      "buy": false
+     },
+     "pmus": {
+      "cost": 0.5871,
+      "size": null,
+      "ev": -0.0627,
+      "buy": false
+     }
+    },
+    {
+     "x": 30,
+     "line": 29.5,
+     "fair": 0.3327,
+     "book": {
+      "book": "fanduel",
+      "price": 200,
+      "p": 0.3333
+     },
+     "kalshi": {
+      "cost": 0.3455,
+      "size": 0.99,
+      "ev": -0.0371,
+      "buy": false
+     },
+     "pmus": {
+      "cost": 0.3439,
+      "size": null,
+      "ev": -0.0326,
       "buy": false
      }
     },
     {
      "x": 35,
      "line": 34.5,
-     "fair": 0.1251,
+     "fair": 0.1734,
      "book": {
       "book": "draftkings",
-      "price": 870,
-      "p": 0.1031
+      "price": 477,
+      "p": 0.1733
+     },
+     "kalshi": {
+      "cost": 0.1589,
+      "size": 12.3,
+      "ev": 0.0915,
+      "buy": true
      },
      "pmus": {
-      "cost": 0.1424,
+      "cost": 0.1532,
       "size": null,
-      "ev": -0.1214,
-      "buy": false
+      "ev": 0.1321,
+      "buy": true
      }
     },
     {
      "x": 40,
      "line": 39.5,
-     "fair": 0.0525,
+     "fair": 0.0794,
      "book": {
       "book": "draftkings",
-      "price": 1960,
-      "p": 0.0485
+      "price": 1160,
+      "p": 0.0794
      },
      "pmus": {
-      "cost": 0.0442,
+      "cost": 0.0662,
       "size": null,
-      "ev": 0.1876,
+      "ev": 0.1999,
       "buy": false,
       "thin": true
      }
     }
    ],
-   "best_ev": 0.1876
+   "best_ev": 0.1999
   },
   {
    "sport": "nba",
    "game": "Boston Celtics @ Detroit Pistons",
    "start": "2026-12-06T00:40:00Z",
-   "player": "Isaiah Joe",
+   "player": "Kevin Huerter",
    "market": "player_points",
    "stat": "Points",
-   "mean": 15.9,
-   "main_line": 15.5,
-   "main_p": 0.4756,
+   "mean": 8.95,
+   "main_line": 8.5,
+   "main_p": 0.4713,
    "rungs": [
     {
-     "x": 10,
-     "line": 9.5,
-     "fair": 0.8268,
+     "x": 5,
+     "line": 4.5,
+     "fair": 0.8048,
      "book": {
-      "book": "draftkings",
-      "price": -463,
-      "p": 0.8224
+      "book": "fanduel",
+      "price": -500,
+      "p": 0.8333
      },
      "kalshi": {
-      "cost": 0.8208,
-      "size": 81.0,
-      "ev": 0.0073,
+      "cost": 0.8016,
+      "size": 57.67,
+      "ev": 0.0039,
       "buy": false
      },
      "pmus": {
       "cost": 0.8176,
       "size": null,
-      "ev": 0.0113,
+      "ev": -0.0157,
+      "buy": false
+     }
+    },
+    {
+     "x": 10,
+     "line": 9.5,
+     "fair": 0.3956,
+     "book": {
+      "book": "fanduel",
+      "price": 140,
+      "p": 0.4167
+     },
+     "kalshi": {
+      "cost": 0.4371,
+      "size": 42.0,
+      "ev": -0.095,
+      "buy": false
+     },
+     "pmus": {
+      "cost": 0.4468,
+      "size": null,
+      "ev": -0.1147,
       "buy": false
      }
     },
     {
      "x": 15,
      "line": 14.5,
-     "fair": 0.5354,
+     "fair": 0.1378,
      "book": {
       "book": "fanduel",
-      "price": -115,
-      "p": 0.5349
+      "price": 600,
+      "p": 0.1429
      },
      "kalshi": {
-      "cost": 0.5673,
-      "size": 55.0,
-      "ev": -0.0562,
+      "cost": 0.1484,
+      "size": 14.0,
+      "ev": -0.0712,
       "buy": false
      },
      "pmus": {
-      "cost": 0.5673,
+      "cost": 0.1532,
       "size": null,
-      "ev": -0.0562,
+      "ev": -0.1003,
       "buy": false
      }
     },
     {
      "x": 20,
      "line": 19.5,
-     "fair": 0.2697,
+     "fair": 0.0387,
      "book": {
-      "book": "fanduel",
-      "price": 265,
-      "p": 0.274
+      "book": "draftkings",
+      "price": 1860,
+      "p": 0.051
      },
      "kalshi": {
-      "cost": 0.2838,
-      "size": 31.86,
-      "ev": -0.0498,
+      "cost": 0.0533,
+      "size": 1.0,
+      "ev": -0.2732,
       "buy": false
      },
      "pmus": {
-      "cost": 0.2812,
+      "cost": 0.0332,
       "size": null,
-      "ev": -0.041,
+      "ev": 0.1668,
+      "buy": false,
+      "thin": true
+     }
+    }
+   ],
+   "best_ev": 0.1668
+  },
+  {
+   "sport": "nba",
+   "game": "Boston Celtics @ Detroit Pistons",
+   "start": "2026-12-06T00:40:00Z",
+   "player": "Duncan Robinson",
+   "market": "player_points",
+   "stat": "Points",
+   "mean": 13.16,
+   "main_line": 12.5,
+   "main_p": 0.4898,
+   "rungs": [
+    {
+     "x": 10,
+     "line": 9.5,
+     "fair": 0.6932,
+     "book": {
+      "book": "betmgm",
+      "price": -235,
+      "p": 0.7015
+     },
+     "kalshi": {
+      "cost": 0.7147,
+      "size": 0.7,
+      "ev": -0.0301,
+      "buy": false
+     },
+     "pmus": {
+      "cost": 0.7231,
+      "size": null,
+      "ev": -0.0414,
+      "buy": false
+     }
+    },
+    {
+     "x": 15,
+     "line": 14.5,
+     "fair": 0.3669,
+     "book": {
+      "book": "betmgm",
+      "price": 160,
+      "p": 0.3846
+     },
+     "kalshi": {
+      "cost": 0.3965,
+      "size": 38.0,
+      "ev": -0.0747,
+      "buy": false
+     },
+     "pmus": {
+      "cost": 0.3956,
+      "size": null,
+      "ev": -0.0726,
+      "buy": false
+     }
+    },
+    {
+     "x": 20,
+     "line": 19.5,
+     "fair": 0.1505,
+     "book": {
+      "book": "williamhill_us",
+      "price": 500,
+      "p": 0.1667
+     },
+     "kalshi": {
+      "cost": 0.1589,
+      "size": 8.1,
+      "ev": -0.0532,
+      "buy": false
+     },
+     "pmus": {
+      "cost": 0.164,
+      "size": null,
+      "ev": -0.0826,
       "buy": false
      }
     },
     {
      "x": 25,
      "line": 24.5,
-     "fair": 0.111,
+     "fair": 0.0511,
+     "book": {
+      "book": "williamhill_us",
+      "price": 1400,
+      "p": 0.0667
+     },
+     "pmus": {
+      "cost": 0.0442,
+      "size": null,
+      "ev": 0.1568,
+      "buy": false,
+      "thin": true
+     }
+    },
+    {
+     "x": 30,
+     "line": 29.5,
+     "fair": 0.0151,
      "book": {
       "book": "fanduel",
-      "price": 750,
-      "p": 0.1176
+      "price": 3500,
+      "p": 0.0278
+     },
+     "pmus": {
+      "cost": 0.0442,
+      "size": null,
+      "ev": -0.6581,
+      "buy": false
+     }
+    }
+   ],
+   "best_ev": 0.1568
+  },
+  {
+   "sport": "nba",
+   "game": "Boston Celtics @ Detroit Pistons",
+   "start": "2026-12-06T00:40:00Z",
+   "player": "Paul Reed Jr",
+   "market": "player_points_rebounds_assists",
+   "stat": "Pts+Reb+Ast",
+   "mean": 18.93,
+   "main_line": 18.5,
+   "main_p": 0.4802,
+   "rungs": [
+    {
+     "x": 15,
+     "line": 14.5,
+     "fair": 0.7028,
+     "book": {
+      "book": "fanduel",
+      "price": -250,
+      "p": 0.7143
      },
      "kalshi": {
-      "cost": 0.1274,
-      "size": 4.08,
-      "ev": -0.1288,
+      "cost": 0.6952,
+      "size": 1106.1,
+      "ev": 0.0109,
       "buy": false
      },
      "pmus": {
-      "cost": 0.1099,
+      "cost": 0.6943,
       "size": null,
-      "ev": 0.0099,
+      "ev": 0.0122,
+      "buy": false
+     }
+    },
+    {
+     "x": 20,
+     "line": 19.5,
+     "fair": 0.4269,
+     "book": {
+      "book": "fanduel",
+      "price": 142,
+      "p": 0.4132
+     },
+     "kalshi": {
+      "cost": 0.4168,
+      "size": 70.8,
+      "ev": 0.0241,
+      "buy": false
+     },
+     "pmus": {
+      "cost": 0.4162,
+      "size": null,
+      "ev": 0.0256,
+      "buy": false
+     }
+    },
+    {
+     "x": 25,
+     "line": 24.5,
+     "fair": 0.2103,
+     "book": {
+      "book": "fanduel",
+      "price": 410,
+      "p": 0.1961
+     },
+     "kalshi": {
+      "cost": 0.2008,
+      "size": 4.75,
+      "ev": 0.0473,
+      "buy": false
+     },
+     "pmus": {
+      "cost": 0.1855,
+      "size": null,
+      "ev": 0.1337,
+      "buy": false,
+      "thin": true
+     }
+    },
+    {
+     "x": 30,
+     "line": 29.5,
+     "fair": 0.0871,
+     "book": {
+      "book": "williamhill_us",
+      "price": 1000,
+      "p": 0.0909
+     },
+     "pmus": {
+      "cost": 0.0772,
+      "size": null,
+      "ev": 0.1283,
+      "buy": false,
+      "thin": true
+     }
+    }
+   ],
+   "best_ev": 0.1337
+  },
+  {
+   "sport": "nba",
+   "game": "Boston Celtics @ Detroit Pistons",
+   "start": "2026-12-06T00:40:00Z",
+   "player": "Daniss Jenkins",
+   "market": "player_points",
+   "stat": "Points",
+   "mean": 14.97,
+   "main_line": 14.5,
+   "main_p": 0.4789,
+   "rungs": [
+    {
+     "x": 10,
+     "line": 9.5,
+     "fair": 0.7875,
+     "book": {
+      "book": "draftkings",
+      "price": -425,
+      "p": 0.8095
+     },
+     "kalshi": {
+      "cost": 0.8016,
+      "size": 220.41,
+      "ev": -0.0175,
+      "buy": false
+     },
+     "pmus": {
+      "cost": 0.7801,
+      "size": null,
+      "ev": 0.0095,
+      "buy": false
+     }
+    },
+    {
+     "x": 15,
+     "line": 14.5,
+     "fair": 0.479,
+     "book": {
+      "book": "fanduel",
+      "price": 102,
+      "p": 0.495
+     },
+     "kalshi": {
+      "cost": 0.5075,
+      "size": 2575.46,
+      "ev": -0.0561,
+      "buy": false
+     },
+     "pmus": {
+      "cost": 0.5075,
+      "size": null,
+      "ev": -0.0561,
+      "buy": false
+     }
+    },
+    {
+     "x": 20,
+     "line": 19.5,
+     "fair": 0.2258,
+     "book": {
+      "book": "draftkings",
+      "price": 330,
+      "p": 0.2326
+     },
+     "kalshi": {
+      "cost": 0.232,
+      "size": 303.8,
+      "ev": -0.0266,
+      "buy": false
+     },
+     "pmus": {
+      "cost": 0.2601,
+      "size": null,
+      "ev": -0.1318,
+      "buy": false
+     }
+    },
+    {
+     "x": 25,
+     "line": 24.5,
+     "fair": 0.0873,
+     "book": {
+      "book": "draftkings",
+      "price": 1020,
+      "p": 0.0893
+     },
+     "kalshi": {
+      "cost": 0.0957,
+      "size": 10.53,
+      "ev": -0.0879,
+      "buy": false
+     },
+     "pmus": {
+      "cost": 0.0772,
+      "size": null,
+      "ev": 0.1306,
+      "buy": false,
+      "thin": true
+     }
+    }
+   ],
+   "best_ev": 0.1306
+  },
+  {
+   "sport": "nba",
+   "game": "Boston Celtics @ Detroit Pistons",
+   "start": "2026-12-06T00:40:00Z",
+   "player": "Isaiah Joe",
+   "market": "player_rebounds",
+   "stat": "Rebounds",
+   "mean": 3.4,
+   "main_line": 3.5,
+   "main_p": 0.4326,
+   "rungs": [
+    {
+     "x": 2,
+     "line": 1.5,
+     "fair": 0.8235,
+     "book": {
+      "book": "betrivers",
+      "price": -530,
+      "p": 0.8413
+     },
+     "kalshi": {
+      "cost": 0.8399,
+      "size": 41.5,
+      "ev": -0.0195,
+      "buy": false
+     },
+     "pmus": {
+      "cost": 0.8362,
+      "size": null,
+      "ev": -0.0151,
+      "buy": false
+     }
+    },
+    {
+     "x": 4,
+     "line": 3.5,
+     "fair": 0.4323,
+     "book": {
+      "book": "betrivers",
+      "price": 128,
+      "p": 0.4386
+     },
+     "kalshi": {
+      "cost": 0.4472,
+      "size": 37.41,
+      "ev": -0.0333,
+      "buy": false
+     },
+     "pmus": {
+      "cost": 0.457,
+      "size": null,
+      "ev": -0.054,
+      "buy": false
+     }
+    },
+    {
+     "x": 6,
+     "line": 5.5,
+     "fair": 0.1492,
+     "book": {
+      "book": "draftkings",
+      "price": 493,
+      "p": 0.1686
+     },
+     "kalshi": {
+      "cost": 0.1694,
+      "size": 5.6,
+      "ev": -0.1191,
+      "buy": false
+     },
+     "pmus": {
+      "cost": 0.1532,
+      "size": null,
+      "ev": -0.0259,
+      "buy": false
+     }
+    },
+    {
+     "x": 8,
+     "line": 7.5,
+     "fair": 0.0372,
+     "book": {
+      "book": "draftkings",
+      "price": 1800,
+      "p": 0.0526
+     },
+     "kalshi": {
+      "cost": 0.0639,
+      "size": 2.1,
+      "ev": -0.4171,
+      "buy": false
+     },
+     "pmus": {
+      "cost": 0.0332,
+      "size": null,
+      "ev": 0.1218,
+      "buy": false,
+      "thin": true
+     }
+    }
+   ],
+   "best_ev": 0.1218
+  },
+  {
+   "sport": "nba",
+   "game": "Memphis Grizzlies @ Portland Trail Blazers",
+   "start": "2026-12-06T03:10:00Z",
+   "player": "Ty Jerome",
+   "market": "player_points",
+   "stat": "Points",
+   "mean": 21.26,
+   "main_line": 20.5,
+   "main_p": 0.4975,
+   "rungs": [
+    {
+     "x": 15,
+     "line": 14.5,
+     "fair": 0.7987,
+     "book": {
+      "book": "fanduel",
+      "price": -400,
+      "p": 0.8
+     },
+     "kalshi": {
+      "cost": 0.8208,
+      "size": 3203.55,
+      "ev": -0.027,
+      "buy": false
+     },
+     "pmus": {
+      "cost": 0.8176,
+      "size": null,
+      "ev": -0.0232,
+      "buy": false
+     }
+    },
+    {
+     "x": 20,
+     "line": 19.5,
+     "fair": 0.5491,
+     "book": {
+      "book": "fanduel",
+      "price": -122,
+      "p": 0.5495
+     },
+     "kalshi": {
+      "cost": 0.5772,
+      "size": 36.4,
+      "ev": -0.0487,
+      "buy": false
+     },
+     "pmus": {
+      "cost": 0.5871,
+      "size": null,
+      "ev": -0.0648,
+      "buy": false
+     }
+    },
+    {
+     "x": 25,
+     "line": 24.5,
+     "fair": 0.3102,
+     "book": {
+      "book": "fanduel",
+      "price": 230,
+      "p": 0.303
+     },
+     "kalshi": {
+      "cost": 0.3352,
+      "size": 33.6,
+      "ev": -0.0747,
+      "buy": false
+     },
+     "pmus": {
+      "cost": 0.3335,
+      "size": null,
+      "ev": -0.07,
       "buy": false
      }
     },
     {
      "x": 30,
      "line": 29.5,
-     "fair": 0.039,
+     "fair": 0.1476,
+     "book": {
+      "book": "fanduel",
+      "price": 600,
+      "p": 0.1429
+     },
+     "kalshi": {
+      "cost": 0.1484,
+      "size": 2.52,
+      "ev": -0.0056,
+      "buy": false
+     },
+     "pmus": {
+      "cost": 0.1316,
+      "size": null,
+      "ev": 0.1213,
+      "buy": false,
+      "thin": true
+     }
+    },
+    {
+     "x": 35,
+     "line": 34.5,
+     "fair": 0.0608,
+     "book": {
+      "book": "fanduel",
+      "price": 1400,
+      "p": 0.0667
+     },
+     "pmus": {
+      "cost": 0.0772,
+      "size": null,
+      "ev": -0.2122,
+      "buy": false
+     }
+    }
+   ],
+   "best_ev": 0.1213
+  },
+  {
+   "sport": "nba",
+   "game": "Boston Celtics @ Detroit Pistons",
+   "start": "2026-12-06T00:40:00Z",
+   "player": "Paul George",
+   "market": "player_points",
+   "stat": "Points",
+   "mean": 18.77,
+   "main_line": 17.5,
+   "main_p": 0.5252,
+   "rungs": [
+    {
+     "x": 10,
+     "line": 9.5,
+     "fair": 0.9131,
      "book": {
       "book": "draftkings",
-      "price": 1740,
-      "p": 0.0543
+      "price": -1100,
+      "p": 0.9167
+     },
+     "kalshi": {
+      "cost": 0.9157,
+      "size": 6831.43,
+      "ev": -0.0028,
+      "buy": false
+     },
+     "pmus": {
+      "cost": 0.9008,
+      "size": null,
+      "ev": 0.0137,
+      "buy": false
+     }
+    },
+    {
+     "x": 15,
+     "line": 14.5,
+     "fair": 0.6923,
+     "book": {
+      "book": "draftkings",
+      "price": -247,
+      "p": 0.7118
+     },
+     "kalshi": {
+      "cost": 0.705,
+      "size": 3091.14,
+      "ev": -0.0181,
+      "buy": false
+     },
+     "pmus": {
+      "cost": 0.7039,
+      "size": null,
+      "ev": -0.0165,
+      "buy": false
+     }
+    },
+    {
+     "x": 20,
+     "line": 19.5,
+     "fair": 0.418,
+     "book": {
+      "book": "fanduel",
+      "price": 140,
+      "p": 0.4167
+     },
+     "kalshi": {
+      "cost": 0.4269,
+      "size": 405.91,
+      "ev": -0.0208,
+      "buy": false
+     },
+     "pmus": {
+      "cost": 0.4264,
+      "size": null,
+      "ev": -0.0197,
+      "buy": false
+     }
+    },
+    {
+     "x": 25,
+     "line": 24.5,
+     "fair": 0.2058,
+     "book": {
+      "book": "fanduel",
+      "price": 400,
+      "p": 0.2
+     },
+     "kalshi": {
+      "cost": 0.2112,
+      "size": 9.45,
+      "ev": -0.0256,
+      "buy": false
+     },
+     "pmus": {
+      "cost": 0.2069,
+      "size": null,
+      "ev": -0.0053,
+      "buy": false
+     }
+    },
+    {
+     "x": 30,
+     "line": 29.5,
+     "fair": 0.0856,
+     "book": {
+      "book": "fanduel",
+      "price": 1060,
+      "p": 0.0862
+     },
+     "pmus": {
+      "cost": 0.0772,
+      "size": null,
+      "ev": 0.1094,
+      "buy": false,
+      "thin": true
+     }
+    },
+    {
+     "x": 35,
+     "line": 34.5,
+     "fair": 0.0311,
+     "book": {
+      "book": "draftkings",
+      "price": 2400,
+      "p": 0.04
+     },
+     "novig": {
+      "cost": 0.09,
+      "size": 45.0,
+      "ev": -0.6543,
+      "buy": false
      },
      "pmus": {
       "cost": 0.0332,
       "size": null,
-      "ev": 0.1758,
-      "buy": false,
-      "thin": true
+      "ev": -0.0629,
+      "buy": false
      }
     }
    ],
-   "best_ev": 0.1758
+   "best_ev": 0.1094
   },
   {
    "sport": "nba",
@@ -2299,393 +7276,79 @@
    "player": "Mitchell Robinson",
    "market": "player_points",
    "stat": "Points",
-   "mean": 5.35,
+   "mean": 5.21,
    "main_line": 4.5,
-   "main_p": 0.5049,
+   "main_p": 0.4893,
    "rungs": [
     {
      "x": 5,
      "line": 4.5,
-     "fair": 0.505,
+     "fair": 0.4898,
      "book": {
       "book": "draftkings",
-      "price": 101,
-      "p": 0.4975
+      "price": 105,
+      "p": 0.4878
      },
      "kalshi": {
-      "cost": 0.5275,
-      "size": 1497.87,
-      "ev": -0.0426,
-      "buy": false
-     },
-     "pmus": {
-      "cost": 0.5375,
-      "size": null,
-      "ev": -0.0604,
-      "buy": false
-     }
-    },
-    {
-     "x": 10,
-     "line": 9.5,
-     "fair": 0.1406,
-     "book": {
-      "book": "draftkings",
-      "price": 630,
-      "p": 0.137
-     },
-     "kalshi": {
-      "cost": 0.1379,
-      "size": 3.25,
-      "ev": 0.0198,
-      "buy": false
-     },
-     "pmus": {
-      "cost": 0.1208,
-      "size": null,
-      "ev": 0.1641,
-      "buy": false,
-      "thin": true
-     }
-    },
-    {
-     "x": 15,
-     "line": 14.5,
-     "fair": 0.0307,
-     "book": {
-      "book": "draftkings",
-      "price": 2800,
-      "p": 0.0345
-     },
-     "kalshi": {
-      "cost": 0.0639,
-      "size": 1.5,
-      "ev": -0.5202,
-      "buy": false
-     }
-    }
-   ],
-   "best_ev": 0.1641
-  },
-  {
-   "sport": "nba",
-   "game": "Memphis Grizzlies @ Portland Trail Blazers",
-   "start": "2026-12-06T03:10:00Z",
-   "player": "Donovan Clingan",
-   "market": "player_points",
-   "stat": "Points",
-   "mean": 13.17,
-   "main_line": 12.5,
-   "main_p": 0.491,
-   "rungs": [
-    {
-     "x": 10,
-     "line": 9.5,
-     "fair": 0.6938,
-     "book": {
-      "book": "betmgm",
-      "price": -235,
-      "p": 0.7015
-     },
-     "kalshi": {
-      "cost": 0.7438,
-      "size": 128.71,
-      "ev": -0.0673,
-      "buy": false
-     },
-     "pmus": {
-      "cost": 0.6943,
-      "size": null,
-      "ev": -0.0008,
-      "buy": false
-     }
-    },
-    {
-     "x": 15,
-     "line": 14.5,
-     "fair": 0.3675,
-     "book": {
-      "book": "betmgm",
-      "price": 190,
-      "p": 0.3448
-     },
-     "kalshi": {
-      "cost": 0.3863,
-      "size": 15.17,
-      "ev": -0.0487,
-      "buy": false
-     },
-     "pmus": {
-      "cost": 0.375,
-      "size": null,
-      "ev": -0.02,
-      "buy": false
-     }
-    },
-    {
-     "x": 20,
-     "line": 19.5,
-     "fair": 0.1508,
-     "book": {
-      "book": "betmgm",
-      "price": 700,
-      "p": 0.125
-     },
-     "kalshi": {
-      "cost": 0.1484,
-      "size": 3.64,
-      "ev": 0.0164,
-      "buy": false
-     },
-     "pmus": {
-      "cost": 0.1316,
-      "size": null,
-      "ev": 0.1461,
-      "buy": false
-     }
-    },
-    {
-     "x": 25,
-     "line": 24.5,
-     "fair": 0.0513,
-     "book": {
-      "book": "betmgm",
-      "price": 1850,
-      "p": 0.0513
-     },
-     "pmus": {
-      "cost": 0.0442,
-      "size": null,
-      "ev": 0.1605,
-      "buy": false,
-      "thin": true
-     }
-    }
-   ],
-   "best_ev": 0.1605
-  },
-  {
-   "sport": "nba",
-   "game": "Memphis Grizzlies @ Portland Trail Blazers",
-   "start": "2026-12-06T03:10:00Z",
-   "player": "Sidy Cissoko",
-   "market": "player_rebounds",
-   "stat": "Rebounds",
-   "mean": 3.7,
-   "main_line": 3.5,
-   "main_p": 0.4902,
-   "rungs": [
-    {
-     "x": 2,
-     "line": 1.5,
-     "fair": 0.8566,
-     "book": {
-      "book": "betrivers",
-      "price": -770,
-      "p": 0.8851
-     },
-     "kalshi": {
-      "cost": 0.9157,
-      "size": 22.75,
-      "ev": -0.0646,
-      "buy": false
-     },
-     "pmus": {
-      "cost": 0.8824,
-      "size": null,
-      "ev": -0.0293,
-      "buy": false
-     }
-    },
-    {
-     "x": 4,
-     "line": 3.5,
-     "fair": 0.4907,
-     "book": {
-      "book": "draftkings",
-      "price": -108,
-      "p": 0.5192
-     },
-     "kalshi": {
-      "cost": 0.5175,
-      "size": 12.5,
-      "ev": -0.0517,
+      "cost": 0.5075,
+      "size": 2.94,
+      "ev": -0.0349,
       "buy": false
      },
      "pmus": {
       "cost": 0.5075,
       "size": null,
-      "ev": -0.0331,
+      "ev": -0.0349,
       "buy": false
      }
     },
     {
-     "x": 6,
-     "line": 5.5,
-     "fair": 0.1878,
-     "book": {
-      "book": "fanduel",
-      "price": 390,
-      "p": 0.2041
-     },
-     "kalshi": {
-      "cost": 0.2112,
-      "size": 5.0,
-      "ev": -0.1109,
-      "buy": false
-     },
-     "pmus": {
-      "cost": 0.164,
-      "size": null,
-      "ev": 0.145,
-      "buy": false,
-      "thin": true
-     }
-    },
-    {
-     "x": 8,
-     "line": 7.5,
-     "fair": 0.052,
-     "book": {
-      "book": "fanduel",
-      "price": 1300,
-      "p": 0.0714
-     },
-     "kalshi": {
-      "cost": 0.0746,
-      "size": 1.75,
-      "ev": -0.3031,
-      "buy": false
-     },
-     "pmus": {
-      "cost": 0.0662,
-      "size": null,
-      "ev": -0.2147,
-      "buy": false
-     }
-    }
-   ],
-   "best_ev": 0.145
-  },
-  {
-   "sport": "nba",
-   "game": "Memphis Grizzlies @ Portland Trail Blazers",
-   "start": "2026-12-06T03:10:00Z",
-   "player": "Deni Avdija",
-   "market": "player_points",
-   "stat": "Points",
-   "mean": 26.42,
-   "main_line": 25.5,
-   "main_p": 0.5048,
-   "rungs": [
-    {
-     "x": 20,
-     "line": 19.5,
-     "fair": 0.7747,
-     "book": {
-      "book": "betrivers",
-      "price": -400,
-      "p": 0.8
-     },
-     "kalshi": {
-      "cost": 0.8016,
-      "size": 4.74,
-      "ev": -0.0335,
-      "buy": false
-     },
-     "pmus": {
-      "cost": 0.8082,
-      "size": null,
-      "ev": -0.0414,
-      "buy": false
-     }
-    },
-    {
-     "x": 25,
-     "line": 24.5,
-     "fair": 0.5512,
-     "book": {
-      "book": "betmgm",
-      "price": -145,
-      "p": 0.5918
-     },
-     "kalshi": {
-      "cost": 0.5872,
-      "size": 9.69,
-      "ev": -0.0613,
-      "buy": false
-     },
-     "pmus": {
-      "cost": 0.5871,
-      "size": null,
-      "ev": -0.0612,
-      "buy": false
-     }
-    },
-    {
-     "x": 30,
-     "line": 29.5,
-     "fair": 0.3335,
-     "book": {
-      "book": "fanduel",
-      "price": 200,
-      "p": 0.3333
-     },
-     "kalshi": {
-      "cost": 0.3659,
-      "size": 36.05,
-      "ev": -0.0885,
-      "buy": false
-     },
-     "pmus": {
-      "cost": 0.3126,
-      "size": null,
-      "ev": 0.0669,
-      "buy": false,
-      "thin": true
-     }
-    },
-    {
-     "x": 35,
-     "line": 34.5,
-     "fair": 0.174,
-     "book": {
-      "book": "fanduel",
-      "price": 480,
-      "p": 0.1724
-     },
-     "kalshi": {
-      "cost": 0.2008,
-      "size": 38.0,
-      "ev": -0.1334,
-      "buy": false
-     },
-     "pmus": {
-      "cost": 0.1532,
-      "size": null,
-      "ev": 0.1359,
-      "buy": false,
-      "thin": true
-     }
-    },
-    {
-     "x": 40,
-     "line": 39.5,
-     "fair": 0.0798,
+     "x": 10,
+     "line": 9.5,
+     "fair": 0.1327,
      "book": {
       "book": "draftkings",
-      "price": 1120,
-      "p": 0.082
+      "price": 670,
+      "p": 0.1299
+     },
+     "kalshi": {
+      "cost": 0.1379,
+      "size": 13.0,
+      "ev": -0.0376,
+      "buy": false
      },
      "pmus": {
-      "cost": 0.0881,
+      "cost": 0.1208,
       "size": null,
-      "ev": -0.0947,
+      "ev": 0.0986,
+      "buy": false,
+      "thin": true
+     }
+    },
+    {
+     "x": 15,
+     "line": 14.5,
+     "fair": 0.0283,
+     "book": {
+      "book": "draftkings",
+      "price": 2900,
+      "p": 0.0333
+     },
+     "kalshi": {
+      "cost": 0.0533,
+      "size": 1.55,
+      "ev": -0.4682,
+      "buy": false
+     },
+     "pmus": {
+      "cost": 0.0332,
+      "size": null,
+      "ev": -0.1462,
       "buy": false
      }
     }
    ],
-   "best_ev": 0.1359
+   "best_ev": 0.0986
   },
   {
    "sport": "nba",
@@ -2694,522 +7357,505 @@
    "player": "Kris Murray",
    "market": "player_points",
    "stat": "Points",
-   "mean": 7.63,
+   "mean": 7.55,
    "main_line": 6.5,
-   "main_p": 0.5285,
+   "main_p": 0.5214,
    "rungs": [
     {
      "x": 5,
      "line": 4.5,
-     "fair": 0.7169,
+     "fair": 0.7108,
      "book": {
       "book": "fanduel",
       "price": -305,
       "p": 0.7531
      },
      "kalshi": {
-      "cost": 0.7631,
-      "size": 23.25,
-      "ev": -0.0605,
+      "cost": 0.7244,
+      "size": 22.01,
+      "ev": -0.0188,
       "buy": false
      },
      "pmus": {
-      "cost": 0.7231,
+      "cost": 0.7135,
       "size": null,
-      "ev": -0.0085,
+      "ev": -0.0038,
       "buy": false
      }
     },
     {
      "x": 10,
      "line": 9.5,
-     "fair": 0.2943,
+     "fair": 0.2883,
      "book": {
       "book": "fanduel",
-      "price": 230,
-      "p": 0.303
+      "price": 235,
+      "p": 0.2985
      },
      "kalshi": {
-      "cost": 0.325,
-      "size": 25.42,
-      "ev": -0.0946,
+      "cost": 0.3147,
+      "size": 30.0,
+      "ev": -0.0839,
       "buy": false
      },
      "pmus": {
-      "cost": 0.3022,
+      "cost": 0.2917,
       "size": null,
-      "ev": -0.0263,
+      "ev": -0.0117,
       "buy": false
      }
     },
     {
      "x": 15,
      "line": 14.5,
-     "fair": 0.0874,
+     "fair": 0.0848,
      "book": {
-      "book": "fanduel",
+      "book": "draftkings",
       "price": 1060,
       "p": 0.0862
      },
      "kalshi": {
-      "cost": 0.0957,
-      "size": 2.25,
-      "ev": -0.0866,
+      "cost": 0.0852,
+      "size": 5.92,
+      "ev": -0.005,
       "buy": false
      },
      "pmus": {
       "cost": 0.0772,
       "size": null,
-      "ev": 0.1323,
-      "buy": false,
-      "thin": true
+      "ev": 0.0982,
+      "buy": true
      }
     },
     {
      "x": 20,
      "line": 19.5,
-     "fair": 0.0215,
+     "fair": 0.0207,
      "book": {
-      "book": "draftkings",
-      "price": 2900,
-      "p": 0.0333
+      "book": "betmgm",
+      "price": 2200,
+      "p": 0.0435
      },
      "pmus": {
-      "cost": 0.0881,
+      "cost": 0.0772,
       "size": null,
-      "ev": -0.7561,
+      "ev": -0.7324,
       "buy": false
      }
     }
    ],
-   "best_ev": 0.1323
+   "best_ev": 0.0982
   },
   {
    "sport": "nba",
-   "game": "Boston Celtics @ Detroit Pistons",
-   "start": "2026-12-06T00:40:00Z",
-   "player": "Isaiah Joe",
-   "market": "player_rebounds",
-   "stat": "Rebounds",
-   "mean": 3.39,
-   "main_line": 3.5,
-   "main_p": 0.4307,
+   "game": "Memphis Grizzlies @ Portland Trail Blazers",
+   "start": "2026-12-06T03:10:00Z",
+   "player": "Isaiah Stewart",
+   "market": "player_points",
+   "stat": "Points",
+   "mean": 9.5,
+   "main_line": 8.5,
+   "main_p": 0.5149,
    "rungs": [
     {
-     "x": 2,
-     "line": 1.5,
-     "fair": 0.8223,
+     "x": 5,
+     "line": 4.5,
+     "fair": 0.8342,
      "book": {
-      "book": "betrivers",
-      "price": -625,
-      "p": 0.8621
+      "book": "fanduel",
+      "price": -550,
+      "p": 0.8462
      },
      "kalshi": {
-      "cost": 0.8779,
-      "size": 21.75,
-      "ev": -0.0633,
+      "cost": 0.8303,
+      "size": 39.36,
+      "ev": 0.0047,
       "buy": false
      },
      "pmus": {
-      "cost": 0.8362,
+      "cost": 0.7989,
       "size": null,
-      "ev": -0.0166,
+      "ev": 0.0442,
       "buy": false
      }
     },
     {
-     "x": 4,
-     "line": 3.5,
-     "fair": 0.4303,
+     "x": 10,
+     "line": 9.5,
+     "fair": 0.4382,
      "book": {
-      "book": "draftkings",
-      "price": 119,
-      "p": 0.4566
+      "book": "fanduel",
+      "price": 116,
+      "p": 0.463
      },
      "kalshi": {
-      "cost": 0.4572,
-      "size": 42.24,
-      "ev": -0.0588,
+      "cost": 0.4673,
+      "size": 95.68,
+      "ev": -0.0623,
       "buy": false
      },
      "pmus": {
-      "cost": 0.4468,
+      "cost": 0.4772,
       "size": null,
-      "ev": -0.0369,
+      "ev": -0.0818,
       "buy": false
      }
     },
     {
-     "x": 6,
-     "line": 5.5,
-     "fair": 0.148,
+     "x": 15,
+     "line": 14.5,
+     "fair": 0.1625,
      "book": {
-      "book": "draftkings",
-      "price": 532,
-      "p": 0.1582
+      "book": "fanduel",
+      "price": 480,
+      "p": 0.1724
      },
      "kalshi": {
       "cost": 0.1799,
-      "size": 4.25,
-      "ev": -0.1772,
+      "size": 17.0,
+      "ev": -0.0966,
       "buy": false
      },
      "pmus": {
-      "cost": 0.1424,
+      "cost": 0.164,
       "size": null,
-      "ev": 0.0394,
+      "ev": -0.009,
       "buy": false
      }
     },
     {
-     "x": 8,
-     "line": 7.5,
-     "fair": 0.0368,
+     "x": 20,
+     "line": 19.5,
+     "fair": 0.0482,
      "book": {
-      "book": "draftkings",
-      "price": 1840,
-      "p": 0.0515
+      "book": "fanduel",
+      "price": 1500,
+      "p": 0.0625
      },
      "kalshi": {
       "cost": 0.0639,
-      "size": 1.5,
-      "ev": -0.424,
+      "size": 0.72,
+      "ev": -0.2458,
       "buy": false
      },
      "pmus": {
-      "cost": 0.0332,
+      "cost": 0.0442,
       "size": null,
-      "ev": 0.1087,
+      "ev": 0.0903,
       "buy": false,
       "thin": true
      }
     }
    ],
-   "best_ev": 0.1087
+   "best_ev": 0.0903
   },
   {
    "sport": "nba",
    "game": "Boston Celtics @ Detroit Pistons",
    "start": "2026-12-06T00:40:00Z",
-   "player": "Payton Pritchard",
+   "player": "Duncan Robinson",
    "market": "player_rebounds",
    "stat": "Rebounds",
-   "mean": 3.04,
+   "mean": 2.31,
    "main_line": 2.5,
-   "main_p": 0.5611,
+   "main_p": 0.3977,
    "rungs": [
     {
      "x": 2,
      "line": 1.5,
-     "fair": 0.775,
+     "fair": 0.6401,
      "book": {
       "book": "betrivers",
-      "price": -420,
-      "p": 0.8077
+      "price": -190,
+      "p": 0.6552
      },
      "kalshi": {
-      "cost": 0.8303,
-      "size": 44.28,
-      "ev": -0.0666,
+      "cost": 0.6561,
+      "size": 1175.04,
+      "ev": -0.0243,
       "buy": false
      },
      "pmus": {
-      "cost": 0.7895,
+      "cost": 0.6653,
       "size": null,
-      "ev": -0.0184,
+      "ev": -0.0378,
       "buy": false
      }
     },
     {
      "x": 4,
      "line": 3.5,
-     "fair": 0.3601,
+     "fair": 0.2157,
      "book": {
       "book": "fanduel",
-      "price": 168,
-      "p": 0.3731
+      "price": 350,
+      "p": 0.2222
      },
      "kalshi": {
-      "cost": 0.3863,
-      "size": 13.69,
-      "ev": -0.0679,
-      "buy": false
+      "cost": 0.2008,
+      "size": 234.46,
+      "ev": 0.074,
+      "buy": true
      },
      "pmus": {
-      "cost": 0.375,
+      "cost": 0.2069,
       "size": null,
-      "ev": -0.0398,
+      "ev": 0.0423,
       "buy": false
      }
     },
     {
      "x": 6,
      "line": 5.5,
-     "fair": 0.1083,
+     "fair": 0.0464,
+     "book": {
+      "book": "draftkings",
+      "price": 1620,
+      "p": 0.0581
+     },
+     "kalshi": {
+      "cost": 0.0639,
+      "size": 55.5,
+      "ev": -0.274,
+      "buy": false
+     },
+     "pmus": {
+      "cost": 0.0552,
+      "size": null,
+      "ev": -0.1596,
+      "buy": false
+     }
+    }
+   ],
+   "best_ev": 0.074
+  },
+  {
+   "sport": "nba",
+   "game": "Memphis Grizzlies @ Portland Trail Blazers",
+   "start": "2026-12-06T03:10:00Z",
+   "player": "Scoot Henderson",
+   "market": "player_points",
+   "stat": "Points",
+   "mean": 16.34,
+   "main_line": 15.5,
+   "main_p": 0.5015,
+   "rungs": [
+    {
+     "x": 10,
+     "line": 9.5,
+     "fair": 0.8433,
+     "book": {
+      "book": "betrivers",
+      "price": -530,
+      "p": 0.8413
+     },
+     "kalshi": {
+      "cost": 0.8016,
+      "size": 3.95,
+      "ev": 0.052,
+      "buy": false
+     },
+     "pmus": {
+      "cost": 0.7895,
+      "size": null,
+      "ev": 0.0682,
+      "buy": false,
+      "thin": true
+     }
+    },
+    {
+     "x": 15,
+     "line": 14.5,
+     "fair": 0.5614,
+     "book": {
+      "book": "fanduel",
+      "price": -146,
+      "p": 0.5935
+     },
+     "kalshi": {
+      "cost": 0.5872,
+      "size": 1648.44,
+      "ev": -0.044,
+      "buy": false
+     },
+     "pmus": {
+      "cost": 0.5871,
+      "size": null,
+      "ev": -0.0438,
+      "buy": false
+     }
+    },
+    {
+     "x": 20,
+     "line": 19.5,
+     "fair": 0.2914,
+     "book": {
+      "book": "fanduel",
+      "price": 240,
+      "p": 0.2941
+     },
+     "kalshi": {
+      "cost": 0.3044,
+      "size": 1265.89,
+      "ev": -0.0428,
+      "buy": false
+     },
+     "pmus": {
+      "cost": 0.3022,
+      "size": null,
+      "ev": -0.0358,
+      "buy": false
+     }
+    },
+    {
+     "x": 25,
+     "line": 24.5,
+     "fair": 0.1234,
      "book": {
       "book": "fanduel",
       "price": 800,
       "p": 0.1111
      },
      "kalshi": {
-      "cost": 0.1063,
-      "size": 0.5,
-      "ev": 0.0191,
+      "cost": 0.1169,
+      "size": 149.05,
+      "ev": 0.0559,
       "buy": false
-     },
-     "pmus": {
-      "cost": 0.099,
-      "size": null,
-      "ev": 0.0942,
-      "buy": false,
-      "thin": true
-     }
-    }
-   ],
-   "best_ev": 0.0942
-  },
-  {
-   "sport": "nba",
-   "game": "Boston Celtics @ Detroit Pistons",
-   "start": "2026-12-06T00:40:00Z",
-   "player": "Ausar Thompson",
-   "market": "player_points_rebounds_assists",
-   "stat": "Pts+Reb+Ast",
-   "mean": 24.65,
-   "main_line": 23.5,
-   "main_p": 0.517,
-   "rungs": [
-    {
-     "x": 15,
-     "line": 14.5,
-     "fair": 0.8993,
-     "book": {
-      "book": "draftkings",
-      "price": -1320,
-      "p": 0.9296
-     },
-     "pmus": {
-      "cost": 0.9642,
-      "size": null,
-      "ev": -0.0673,
-      "buy": false
-     }
-    },
-    {
-     "x": 20,
-     "line": 19.5,
-     "fair": 0.7099,
-     "book": {
-      "book": "draftkings",
-      "price": -297,
-      "p": 0.7481
-     },
-     "kalshi": {
-      "cost": 0.7535,
-      "size": 18.5,
-      "ev": -0.0579,
-      "buy": false
-     },
-     "pmus": {
-      "cost": 0.7231,
-      "size": null,
-      "ev": -0.0183,
-      "buy": false
-     }
-    },
-    {
-     "x": 25,
-     "line": 24.5,
-     "fair": 0.4693,
-     "book": {
-      "book": "fanduel",
-      "price": 102,
-      "p": 0.495
-     },
-     "kalshi": {
-      "cost": 0.4774,
-      "size": 155.48,
-      "ev": -0.0169,
-      "buy": false
-     },
-     "pmus": {
-      "cost": 0.4671,
-      "size": null,
-      "ev": 0.0048,
-      "buy": false
-     }
-    },
-    {
-     "x": 30,
-     "line": 29.5,
-     "fair": 0.2613,
-     "book": {
-      "book": "fanduel",
-      "price": 300,
-      "p": 0.25
-     },
-     "kalshi": {
-      "cost": 0.2631,
-      "size": 7.25,
-      "ev": -0.007,
-      "buy": false
-     },
-     "pmus": {
-      "cost": 0.2389,
-      "size": null,
-      "ev": 0.0936,
-      "buy": false,
-      "thin": true
-     }
-    },
-    {
-     "x": 35,
-     "line": 34.5,
-     "fair": 0.1249,
-     "book": {
-      "book": "betmgm",
-      "price": 900,
-      "p": 0.1
      },
      "pmus": {
       "cost": 0.1208,
       "size": null,
-      "ev": 0.0337,
-      "buy": false
-     }
-    },
-    {
-     "x": 40,
-     "line": 39.5,
-     "fair": 0.0524,
-     "book": {
-      "book": "betmgm",
-      "price": 1900,
-      "p": 0.05
-     },
-     "pmus": {
-      "cost": 0.0552,
-      "size": null,
-      "ev": -0.0513,
+      "ev": 0.0218,
       "buy": false
      }
     }
    ],
-   "best_ev": 0.0936
+   "best_ev": 0.0682
   },
   {
    "sport": "nba",
    "game": "Memphis Grizzlies @ Portland Trail Blazers",
    "start": "2026-12-06T03:10:00Z",
-   "player": "Toumani Camara",
-   "market": "player_points_rebounds_assists",
-   "stat": "Pts+Reb+Ast",
-   "mean": 19.79,
-   "main_line": 19.5,
-   "main_p": 0.4733,
+   "player": "Cedric Coward",
+   "market": "player_threes",
+   "stat": "3-Pointers",
+   "mean": 2.21,
+   "main_line": 2.5,
+   "main_p": 0.377,
    "rungs": [
     {
-     "x": 15,
-     "line": 14.5,
-     "fair": 0.7424,
+     "x": 1,
+     "line": 0.5,
+     "fair": 0.8795,
      "book": {
-      "book": "draftkings",
-      "price": -357,
-      "p": 0.7812
+      "book": "betrivers",
+      "price": -910,
+      "p": 0.901
      },
      "kalshi": {
-      "cost": 0.792,
-      "size": 24.18,
-      "ev": -0.0626,
+      "cost": 0.8874,
+      "size": 21.12,
+      "ev": -0.0089,
       "buy": false
      },
      "pmus": {
-      "cost": 0.7517,
+      "cost": 0.8732,
       "size": null,
-      "ev": -0.0124,
+      "ev": 0.0072,
       "buy": false
      }
     },
     {
-     "x": 20,
-     "line": 19.5,
-     "fair": 0.4731,
+     "x": 2,
+     "line": 1.5,
+     "fair": 0.6352,
      "book": {
-      "book": "draftkings",
-      "price": -102,
-      "p": 0.505
+      "book": "betrivers",
+      "price": -195,
+      "p": 0.661
      },
      "kalshi": {
-      "cost": 0.5075,
-      "size": 24.99,
-      "ev": -0.0677,
+      "cost": 0.6463,
+      "size": 20.16,
+      "ev": -0.0172,
       "buy": false
      },
      "pmus": {
-      "cost": 0.5075,
+      "cost": 0.6556,
       "size": null,
-      "ev": -0.0677,
+      "ev": -0.0311,
       "buy": false
      }
     },
     {
-     "x": 25,
-     "line": 24.5,
-     "fair": 0.2451,
+     "x": 3,
+     "line": 2.5,
+     "fair": 0.3774,
+     "book": {
+      "book": "fanduel",
+      "price": 148,
+      "p": 0.4032
+     },
+     "kalshi": {
+      "cost": 0.4168,
+      "size": 16.0,
+      "ev": -0.0944,
+      "buy": false
+     },
+     "pmus": {
+      "cost": 0.4059,
+      "size": null,
+      "ev": -0.0701,
+      "buy": false
+     }
+    },
+    {
+     "x": 4,
+     "line": 3.5,
+     "fair": 0.1891,
      "book": {
       "book": "williamhill_us",
-      "price": 295,
-      "p": 0.2532
+      "price": 380,
+      "p": 0.2083
      },
      "kalshi": {
-      "cost": 0.2735,
-      "size": 5.2,
-      "ev": -0.1039,
+      "cost": 0.2008,
+      "size": 6.84,
+      "ev": -0.0585,
       "buy": false
      },
      "pmus": {
-      "cost": 0.2282,
+      "cost": 0.2176,
       "size": null,
-      "ev": 0.074,
-      "buy": false,
-      "thin": true
+      "ev": -0.1312,
+      "buy": false
      }
     },
     {
-     "x": 30,
-     "line": 29.5,
-     "fair": 0.1065,
+     "x": 5,
+     "line": 4.5,
+     "fair": 0.0819,
      "book": {
       "book": "draftkings",
-      "price": 830,
-      "p": 0.1075
+      "price": 870,
+      "p": 0.1031
+     },
+     "kalshi": {
+      "cost": 0.1063,
+      "size": 2.5,
+      "ev": -0.2296,
+      "buy": false
      },
      "pmus": {
-      "cost": 0.099,
+      "cost": 0.0772,
       "size": null,
-      "ev": 0.0762,
+      "ev": 0.0608,
       "buy": false,
       "thin": true
-     }
-    },
-    {
-     "x": 35,
-     "line": 34.5,
-     "fair": 0.0401,
-     "book": {
-      "book": "draftkings",
-      "price": 1960,
-      "p": 0.0485
-     },
-     "novig": {
-      "cost": 0.05,
-      "size": 30.0,
-      "ev": -0.1975,
-      "buy": false
      }
     }
    ],
-   "best_ev": 0.0762
+   "best_ev": 0.0608
   }
  ],
  "by_grade": {
@@ -3233,7 +7879,7 @@
    "expected_hit": 0.5188,
    "units": 25.77,
    "roi": 0.4772,
-   "pending": 0,
+   "pending": 6,
    "moved_our_way_pp": -1.36,
    "moved_n": 6
   }
@@ -3271,7 +7917,7 @@
    "expected_hit": 0.4619,
    "units": 19.18,
    "roi": 0.3551,
-   "pending": 0,
+   "pending": 6,
    "moved_our_way_pp": -3.69,
    "moved_n": 2
   }
@@ -3297,7 +7943,7 @@
    "expected_hit": 0.663,
    "units": 12.03,
    "roi": 0.3879,
-   "pending": 0,
+   "pending": 4,
    "moved_our_way_pp": null,
    "moved_n": 0
   },
@@ -3321,7 +7967,7 @@
    "expected_hit": 0.1135,
    "units": 13.55,
    "roi": 0.7132,
-   "pending": 0,
+   "pending": 2,
    "moved_our_way_pp": null,
    "moved_n": 0
   },
@@ -3359,7 +8005,7 @@
    "expected_hit": 0.2497,
    "units": 17.67,
    "roi": 0.4774,
-   "pending": 0,
+   "pending": 6,
    "moved_our_way_pp": -1.35,
    "moved_n": 7
   },
@@ -3409,7 +8055,7 @@
    "expected_hit": 0.2364,
    "units": 12.4,
    "roi": 0.5636,
-   "pending": 0,
+   "pending": 4,
    "moved_our_way_pp": -1.89,
    "moved_n": 4
   },
@@ -3421,7 +8067,7 @@
    "expected_hit": 0.1208,
    "units": 3.63,
    "roi": 0.4537,
-   "pending": 0,
+   "pending": 1,
    "moved_our_way_pp": null,
    "moved_n": 0
   },
@@ -3433,7 +8079,7 @@
    "expected_hit": 0.2441,
    "units": 0.4,
    "roi": 0.2,
-   "pending": 0,
+   "pending": 1,
    "moved_our_way_pp": null,
    "moved_n": 0
   },
@@ -3483,7 +8129,7 @@
    "expected_hit": 0.466,
    "units": 19.57,
    "roi": 0.3373,
-   "pending": 0,
+   "pending": 6,
    "moved_our_way_pp": -1.59,
    "moved_n": 5
   },
@@ -3500,7 +8146,539 @@
    "moved_n": 2
   }
  },
- "open": [],
+ "open": [
+  {
+   "sport": "nba",
+   "event_id": "660e53501179ad96e6e960f9b259529e",
+   "game": "Boston Celtics @ Detroit Pistons",
+   "start": "2026-12-06T00:40:00Z",
+   "player": "Jayson Tatum",
+   "market": "player_points",
+   "stat": "Points",
+   "line": 34.5,
+   "side": "Over",
+   "app": "pmus",
+   "app_name": "Polymarket US",
+   "price": 553,
+   "size_usd": 74.93,
+   "fair_p": 0.1734,
+   "fair_odds": "+477",
+   "kind": "rung",
+   "edge": 0.1315,
+   "grade": "B",
+   "rung": {
+    "need": 35,
+    "mean": 26.4,
+    "main_line": 25.5,
+    "main_p": 0.5041,
+    "book": {
+     "book": "draftkings",
+     "price": 477,
+     "p": 0.1733
+    }
+   },
+   "books": [
+    {
+     "book": "pinnacle",
+     "over": -117,
+     "under": -113,
+     "p": 0.504
+    },
+    {
+     "book": "fanduel",
+     "over": -115,
+     "under": -111,
+     "p": 0.5042
+    },
+    {
+     "book": "draftkings",
+     "over": -115,
+     "under": -110,
+     "p": 0.5052
+    },
+    {
+     "book": "bovada",
+     "over": -120,
+     "under": -110,
+     "p": 0.5101
+    },
+    {
+     "book": "betonlineag",
+     "over": -115,
+     "under": -112,
+     "p": 0.5031
+    },
+    {
+     "book": "williamhill_us",
+     "over": -113,
+     "under": -115,
+     "p": 0.498
+    }
+   ],
+   "id": "660e535011-Jayson Tatum-player_points-34.5-Over-pmus-rung",
+   "pm_market": "astatc-nba-bos-det-2026-12-05-pts-jaytat-gte35",
+   "url": "https://polymarket.us/event/nba-bos-det-2026-12-05",
+   "found_at": "2026-12-05T22:11:53.785529+00:00",
+   "result": null,
+   "actual": null,
+   "form": {
+    "n": 10,
+    "avg": 25.4,
+    "avg5": 24.6,
+    "hits": 1,
+    "last": [
+     41.0,
+     20.0,
+     23.0,
+     22.0,
+     17.0
+    ]
+   },
+   "why": "Sharp books put Jayson Tatum Over 25.5 Points at 50%, which works out to an average of about 26.4 tonight. That makes 35+ about a 17% chance. Polymarket US sells 35+ at +553 (6.53x, after Polymarket US's fee), worth about +13% per bet. Cheaper than the sportsbooks too (Draftkings +477)."
+  },
+  {
+   "sport": "nba",
+   "event_id": "c831f17ecf92e2899770e70dd077daad",
+   "game": "Memphis Grizzlies @ Portland Trail Blazers",
+   "start": "2026-12-06T03:10:00Z",
+   "player": "Kris Murray",
+   "market": "player_points",
+   "stat": "Points",
+   "line": 14.5,
+   "side": "Over",
+   "app": "pmus",
+   "app_name": "Polymarket US",
+   "price": 1196,
+   "size_usd": 69.57,
+   "fair_p": 0.0848,
+   "fair_odds": "+1080",
+   "kind": "rung",
+   "edge": 0.099,
+   "grade": "B",
+   "rung": {
+    "need": 15,
+    "mean": 7.55,
+    "main_line": 6.5,
+    "main_p": 0.5214,
+    "book": {
+     "book": "draftkings",
+     "price": 1060,
+     "p": 0.0862
+    }
+   },
+   "books": [
+    {
+     "book": "pinnacle",
+     "over": -127,
+     "under": -104,
+     "p": 0.5232
+    },
+    {
+     "book": "fanduel",
+     "over": -128,
+     "under": -104,
+     "p": 0.5241
+    },
+    {
+     "book": "draftkings",
+     "over": -125,
+     "under": -102,
+     "p": 0.5239
+    },
+    {
+     "book": "betmgm",
+     "over": -120,
+     "under": -110,
+     "p": 0.5101
+    },
+    {
+     "book": "betrivers",
+     "over": -118,
+     "under": -114,
+     "p": 0.504
+    },
+    {
+     "book": "bovada",
+     "over": -125,
+     "under": -105,
+     "p": 0.5203
+    },
+    {
+     "book": "betonlineag",
+     "over": -123,
+     "under": -104,
+     "p": 0.5197
+    },
+    {
+     "book": "williamhill_us",
+     "over": -132,
+     "under": -102,
+     "p": 0.5298
+    }
+   ],
+   "id": "c831f17ecf-Kris Murray-player_points-14.5-Over-pmus-rung",
+   "pm_market": "astatc-nba-mem-por-2026-12-05-pts-krimur-gte15",
+   "url": "https://polymarket.us/event/nba-mem-por-2026-12-05",
+   "found_at": "2026-12-05T22:11:53.785529+00:00",
+   "result": null,
+   "actual": null,
+   "form": {
+    "n": 10,
+    "avg": 6.0,
+    "avg5": 7.8,
+    "hits": 1,
+    "last": [
+     8.0,
+     6.0,
+     15.0,
+     7.0,
+     3.0
+    ]
+   },
+   "why": "Sharp books put Kris Murray Over 6.5 Points at 52%, which works out to an average of about 7.55 tonight. That makes 15+ about a 8% chance. Polymarket US sells 15+ at +1196 (12.96x, after Polymarket US's fee), worth about +10% per bet. Cheaper than the sportsbooks too (Draftkings +1060)."
+  },
+  {
+   "sport": "nba",
+   "event_id": "660e53501179ad96e6e960f9b259529e",
+   "game": "Boston Celtics @ Detroit Pistons",
+   "start": "2026-12-06T00:40:00Z",
+   "player": "Jayson Tatum",
+   "market": "player_points",
+   "stat": "Points",
+   "line": 34.5,
+   "side": "Over",
+   "app": "kalshi",
+   "app_name": "Kalshi",
+   "price": 529,
+   "size_usd": 12.3,
+   "fair_p": 0.1734,
+   "fair_odds": "+477",
+   "kind": "rung",
+   "edge": 0.0915,
+   "grade": "B",
+   "rung": {
+    "need": 35,
+    "mean": 26.4,
+    "main_line": 25.5,
+    "main_p": 0.5041,
+    "book": {
+     "book": "draftkings",
+     "price": 477,
+     "p": 0.1733
+    }
+   },
+   "books": [
+    {
+     "book": "pinnacle",
+     "over": -117,
+     "under": -113,
+     "p": 0.504
+    },
+    {
+     "book": "fanduel",
+     "over": -115,
+     "under": -111,
+     "p": 0.5042
+    },
+    {
+     "book": "draftkings",
+     "over": -115,
+     "under": -110,
+     "p": 0.5052
+    },
+    {
+     "book": "bovada",
+     "over": -120,
+     "under": -110,
+     "p": 0.5101
+    },
+    {
+     "book": "betonlineag",
+     "over": -115,
+     "under": -112,
+     "p": 0.5031
+    },
+    {
+     "book": "williamhill_us",
+     "over": -113,
+     "under": -115,
+     "p": 0.498
+    }
+   ],
+   "id": "660e535011-Jayson Tatum-player_points-34.5-Over-kalshi-rung",
+   "found_at": "2026-12-05T22:11:53.785529+00:00",
+   "result": null,
+   "actual": null,
+   "form": {
+    "n": 10,
+    "avg": 25.4,
+    "avg5": 24.6,
+    "hits": 1,
+    "last": [
+     41.0,
+     20.0,
+     23.0,
+     22.0,
+     17.0
+    ]
+   },
+   "why": "Sharp books put Jayson Tatum Over 25.5 Points at 50%, which works out to an average of about 26.4 tonight. That makes 35+ about a 17% chance. Kalshi sells 35+ at +529 (6.29x, after Kalshi's fee), worth about +9% per bet. Cheaper than the sportsbooks too (Draftkings +477)."
+  },
+  {
+   "sport": "nba",
+   "event_id": "660e53501179ad96e6e960f9b259529e",
+   "game": "Boston Celtics @ Detroit Pistons",
+   "start": "2026-12-06T00:40:00Z",
+   "player": "Duncan Robinson",
+   "market": "player_rebounds",
+   "stat": "Rebounds",
+   "line": 3.5,
+   "side": "Over",
+   "app": "kalshi",
+   "app_name": "Kalshi",
+   "price": 398,
+   "size_usd": 234.46,
+   "fair_p": 0.2157,
+   "fair_odds": "+364",
+   "kind": "rung",
+   "edge": 0.074,
+   "grade": "B",
+   "rung": {
+    "need": 4,
+    "mean": 2.31,
+    "main_line": 2.5,
+    "main_p": 0.3977,
+    "book": {
+     "book": "fanduel",
+     "price": 350,
+     "p": 0.2222
+    }
+   },
+   "books": [
+    {
+     "book": "draftkings",
+     "over": 134,
+     "under": -178,
+     "p": 0.4003
+    },
+    {
+     "book": "bovada",
+     "over": 135,
+     "under": -180,
+     "p": 0.3983
+    },
+    {
+     "book": "betonlineag",
+     "over": 139,
+     "under": -182,
+     "p": 0.3933
+    }
+   ],
+   "id": "660e535011-Duncan Robinson-player_rebounds-3.5-Over-kalshi-rung",
+   "found_at": "2026-12-05T22:11:53.785529+00:00",
+   "result": null,
+   "actual": null,
+   "form": {
+    "n": 4,
+    "avg": 1.8,
+    "avg5": 1.8,
+    "hits": 0,
+    "last": [
+     3.0,
+     1.0,
+     2.0,
+     1.0
+    ]
+   },
+   "why": "Sharp books put Duncan Robinson Over 2.5 Rebounds at 40%, which works out to an average of about 2.31 tonight. That makes 4+ about a 22% chance. Kalshi sells 4+ at +398 (4.98x, after Kalshi's fee), worth about +7% per bet. Cheaper than the sportsbooks too (Fanduel +350)."
+  },
+  {
+   "sport": "nba",
+   "event_id": "c831f17ecf92e2899770e70dd077daad",
+   "game": "Memphis Grizzlies @ Portland Trail Blazers",
+   "start": "2026-12-06T03:10:00Z",
+   "player": "Deni Avdija",
+   "market": "player_points_rebounds_assists",
+   "stat": "Pts+Reb+Ast",
+   "line": 44.5,
+   "side": "Over",
+   "app": "kalshi",
+   "app_name": "Kalshi",
+   "price": 198,
+   "size_usd": 37.44,
+   "fair_p": 0.3589,
+   "fair_odds": "+179",
+   "kind": "rung",
+   "edge": 0.0708,
+   "grade": "B",
+   "rung": {
+    "need": 45,
+    "mean": 41.28,
+    "main_line": 40.5,
+    "main_p": 0.4994,
+    "book": {
+     "book": "fanduel",
+     "price": 174,
+     "p": 0.365
+    }
+   },
+   "books": [
+    {
+     "book": "pinnacle",
+     "over": -115,
+     "under": -115,
+     "p": 0.5
+    },
+    {
+     "book": "fanduel",
+     "over": -114,
+     "under": -114,
+     "p": 0.5
+    },
+    {
+     "book": "draftkings",
+     "over": -111,
+     "under": -119,
+     "p": 0.4919
+    },
+    {
+     "book": "betmgm",
+     "over": -120,
+     "under": -110,
+     "p": 0.5101
+    },
+    {
+     "book": "betrivers",
+     "over": -117,
+     "under": -115,
+     "p": 0.502
+    },
+    {
+     "book": "bovada",
+     "over": -110,
+     "under": -120,
+     "p": 0.4899
+    },
+    {
+     "book": "betonlineag",
+     "over": -111,
+     "under": -116,
+     "p": 0.4948
+    }
+   ],
+   "id": "c831f17ecf-Deni Avdija-player_points_rebounds_assists-44.5-Over-kalshi-rung",
+   "found_at": "2026-12-05T22:11:53.785529+00:00",
+   "result": null,
+   "actual": null,
+   "form": {
+    "n": 10,
+    "avg": 38.8,
+    "avg5": 38.6,
+    "hits": 2,
+    "last": [
+     52.0,
+     40.0,
+     14.0,
+     42.0,
+     45.0
+    ]
+   },
+   "why": "Sharp books put Deni Avdija Over 40.5 Pts+Reb+Ast at 50%, which works out to an average of about 41.28 tonight. That makes 45+ about a 36% chance. Kalshi sells 45+ at +198 (2.98x, after Kalshi's fee), worth about +7% per bet. Cheaper than the sportsbooks too (Fanduel +174)."
+  },
+  {
+   "sport": "nba",
+   "event_id": "c831f17ecf92e2899770e70dd077daad",
+   "game": "Memphis Grizzlies @ Portland Trail Blazers",
+   "start": "2026-12-06T03:10:00Z",
+   "player": "Deni Avdija",
+   "market": "player_points",
+   "stat": "Points",
+   "line": 29.5,
+   "side": "Over",
+   "app": "kalshi",
+   "app_name": "Kalshi",
+   "price": 198,
+   "size_usd": 61.12,
+   "fair_p": 0.3578,
+   "fair_odds": "+180",
+   "kind": "rung",
+   "edge": 0.0674,
+   "grade": "B",
+   "rung": {
+    "need": 30,
+    "mean": 27.0,
+    "main_line": 26.5,
+    "main_p": 0.4856,
+    "book": {
+     "book": "fanduel",
+     "price": 180,
+     "p": 0.3571
+    }
+   },
+   "books": [
+    {
+     "book": "pinnacle",
+     "over": -113,
+     "under": -117,
+     "p": 0.496
+    },
+    {
+     "book": "fanduel",
+     "over": -102,
+     "under": -130,
+     "p": 0.4718
+    },
+    {
+     "book": "draftkings",
+     "over": -107,
+     "under": -119,
+     "p": 0.4875
+    },
+    {
+     "book": "betrivers",
+     "over": -110,
+     "under": -122,
+     "p": 0.488
+    },
+    {
+     "book": "bovada",
+     "over": -110,
+     "under": -120,
+     "p": 0.4899
+    },
+    {
+     "book": "betonlineag",
+     "over": -108,
+     "under": -120,
+     "p": 0.4877
+    },
+    {
+     "book": "williamhill_us",
+     "over": -107,
+     "under": -127,
+     "p": 0.4802
+    }
+   ],
+   "id": "c831f17ecf-Deni Avdija-player_points-29.5-Over-kalshi-rung",
+   "found_at": "2026-12-05T22:11:53.785529+00:00",
+   "result": null,
+   "actual": null,
+   "form": {
+    "n": 10,
+    "avg": 25.3,
+    "avg5": 22.6,
+    "hits": 3,
+    "last": [
+     33.0,
+     26.0,
+     7.0,
+     20.0,
+     27.0
+    ]
+   },
+   "why": "Sharp books put Deni Avdija Over 26.5 Points at 49%, which works out to an average of about 27 tonight. That makes 30+ about a 36% chance. Kalshi sells 30+ at +198 (2.98x, after Kalshi's fee), worth about +7% per bet. Cheaper than the sportsbooks too (Fanduel +180)."
+  }
+ ],
  "recent": [
   {
    "actual": 40.0,
