@@ -17394,8 +17394,8 @@
   "idx": 1,
   "market_type": "child_moneyline",
   "pick": "LGD Gaming (Map 1)",
-  "pnl_100": null,
-  "result": null,
+  "pnl_100": 38.89,
+  "result": "WIN",
   "sport": "dota2",
   "url": "https://polymarket.com/event/dota2-yes-lgd-2026-12-04",
   "venues": {
@@ -17403,6 +17403,7 @@
     "ask": 0.73,
     "ask_size": 1716.48,
     "fee": 0.0138,
+    "pnl_100": 34.44,
     "status": "ok",
     "team": "LGD Gaming",
     "ticker": "KXDOTA2MAP-26DEC041300LGDYES-1-LGD",
@@ -17412,6 +17413,7 @@
     "ask": 0.74,
     "fee": 0.0183,
     "market": "astatc-dota2-yes-lgd-2026-12-04-game1",
+    "pnl_100": 31.87,
     "raw_ask": 0.27,
     "raw_bid": 0.26,
     "side": 1,
@@ -17444,8 +17446,8 @@
   "idx": 1,
   "market_type": "child_moneyline",
   "pick": "Froglings (Map 1)",
-  "pnl_100": null,
-  "result": null,
+  "pnl_100": -100.0,
+  "result": "LOSS",
   "sport": "dota2",
   "url": "https://polymarket.com/event/dota2-tt2-frogli-2026-12-04",
   "venues": {
@@ -17453,6 +17455,7 @@
     "ask": 0.36,
     "ask_size": 264.0,
     "fee": 0.0161,
+    "pnl_100": -100.0,
     "status": "ok",
     "team": "Froglings",
     "ticker": "KXDOTA2MAP-26DEC041300FROTT-1-FRO",
@@ -17623,8 +17626,8 @@
   "idx": 1,
   "market_type": "child_moneyline",
   "pick": "Team Resilience (Map 2)",
-  "pnl_100": null,
-  "result": null,
+  "pnl_100": 61.29,
+  "result": "WIN",
   "sport": "dota2",
   "url": "https://polymarket.com/event/dota2-ic-tr7-2026-12-04",
   "venues": {
@@ -17632,6 +17635,7 @@
     "ask": 0.61,
     "ask_size": 75.0,
     "fee": 0.0167,
+    "pnl_100": 59.57,
     "status": "ok",
     "team": "Team Resilience",
     "ticker": "KXDOTA2MAP-26DEC041300RESIC-2-RES",
@@ -17872,6 +17876,52 @@
     "side": 1,
     "status": "ok",
     "url": "https://polymarket.us/event/dota2-yes-lgd-2026-12-04"
+   }
+  }
+ },
+ {
+  "alerted_at": "2026-12-05T00:00:24.725188+00:00",
+  "cid": "0xcec5af1c47b55701f76d81659ecfb8e10b069b9a6c9ccb128f8dd6dacbceb251",
+  "delay_s": -73,
+  "elite_n": 486,
+  "elite_price": 0.48,
+  "elite_roi": 0.1645,
+  "elite_ts": "2026-12-05T00:01:37+00:00",
+  "elite_usd": 6960.0,
+  "elite_wallets": [
+   "0x9c76cdb43fb46454da005fbc82047a64a18ec926"
+  ],
+  "event_title": "76ers vs. Hawks",
+  "fill_price": 0.48,
+  "fill_usd_available": 151718.7,
+  "grade": "B",
+  "id": "0xcec5af1c-1-1796428824",
+  "idx": 1,
+  "market_type": "moneyline",
+  "pick": "Hawks",
+  "pnl_100": null,
+  "result": null,
+  "sport": "nba",
+  "url": "https://polymarket.com/event/nba-phi-atl-2026-12-04",
+  "venues": {
+   "kalshi": {
+    "ask": 0.48,
+    "ask_size": 621323.89,
+    "fee": 0.0175,
+    "status": "ok",
+    "team": "Atlanta",
+    "ticker": "KXNBAGAME-26DEC04PHIATL-ATL",
+    "url": "https://kalshi.com/markets/kxnbagame"
+   },
+   "pmus": {
+    "ask": 0.48,
+    "fee": 0.0237,
+    "market": "aec-nba-phi-atl-2026-12-04",
+    "raw_ask": 0.53,
+    "raw_bid": 0.52,
+    "side": 1,
+    "status": "ok",
+    "url": "https://polymarket.us/event/nba-phi-atl-2026-12-04"
    }
   }
  }
