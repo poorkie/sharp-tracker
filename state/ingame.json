@@ -19413,12 +19413,12 @@
   }
  },
  {
-  "a_at": "2026-12-05T17:00:34.088100+00:00",
+  "a_at": "2026-12-05T17:00:37.768355+00:00",
   "a_elites": 2,
-  "a_price": 0.27,
-  "alerted_at": "2026-12-05T17:00:34.088100+00:00",
+  "a_price": 0.3,
+  "alerted_at": "2026-12-05T17:00:37.768355+00:00",
   "cid": "0x0135bd36362b1d98a2fdb25fabac2c8549000000000000000000000000000000",
-  "delay_s": 282,
+  "delay_s": 285,
   "elite_n": 426,
   "elite_price": 0.29,
   "elite_roi": 0.2055,
@@ -19429,22 +19429,24 @@
    "0xe16d3f2a5807999b358affd9445c3a09e45e5e30"
   ],
   "event_title": "Dota 2: Team Resilience vs Team Lynx (BO3) - DreamLeague Group Stage",
-  "fill_price": 0.27,
-  "fill_usd_available": 65.03,
+  "fill_price": 0.3,
+  "fill_usd_available": 451.0,
   "grade": "A",
-  "id": "0x0135bd36-1-1796490034",
+  "id": "0x0135bd36-1-1796490037",
   "idx": 1,
   "market_type": "moneyline",
   "pick": "Team Lynx",
   "pnl_100": null,
+  "replaced_scan_fill": 0.27,
   "result": null,
+  "source": "live",
   "sport": "dota2",
   "url": "https://polymarket.com/event/dota2-tr7-lynx-2026-12-05",
   "venues": {
    "kalshi": {
-    "ask": 0.28,
-    "ask_size": 1849.0,
-    "fee": 0.0141,
+    "ask": 0.31,
+    "ask_size": 1761.0,
+    "fee": 0.015,
     "status": "ok",
     "team": "Team Lynx",
     "ticker": "KXDOTA2GAME-26DEC050930LYNXRES-LYNX",
@@ -19452,6 +19454,46 @@
    },
    "pmus": {
     "reason": "404 Client Error: Not Found for url: https://gateway.polymarket.us/v1/events/slug/dota2-tr7-lynx-2026-12-05",
+    "status": "not_listed"
+   }
+  }
+ },
+ {
+  "alerted_at": "2026-12-05T17:10:25.878151+00:00",
+  "cid": "0xf5e7b371e71f62641c81ce995538f9e3dbbcc0b64a49f69697b543726381da5a",
+  "delay_s": -9,
+  "elite_n": 151,
+  "elite_price": 0.3793,
+  "elite_roi": 0.0907,
+  "elite_ts": "2026-12-05T17:10:34+00:00",
+  "elite_usd": 322.06,
+  "elite_wallets": [
+   "0x72638c8d939fd0205925025b1183d8db4a360851"
+  ],
+  "event_title": "Michigan Wolverines vs. Louisville Cardinals",
+  "fill_price": 0.39,
+  "fill_usd_available": 922.35,
+  "grade": "B",
+  "id": "0xf5e7b371-0-1796490625",
+  "idx": 0,
+  "market_type": "moneyline",
+  "pick": "Michigan Wolverines",
+  "pnl_100": null,
+  "result": null,
+  "sport": "cbb",
+  "url": "https://polymarket.com/event/cbb-mich-lou-2026-12-05",
+  "venues": {
+   "kalshi": {
+    "ask": 0.39,
+    "ask_size": 126.02,
+    "fee": 0.0167,
+    "status": "ok",
+    "team": "Michigan",
+    "ticker": "KXNCAAMBGAME-26DEC05LOUMICH-MICH",
+    "url": "https://kalshi.com/markets/kxncaambgame"
+   },
+   "pmus": {
+    "reason": "404 Client Error: Not Found for url: https://gateway.polymarket.us/v1/events/slug/cbb-mich-lou-2026-12-05",
     "status": "not_listed"
    }
   }
