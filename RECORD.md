@@ -1,6 +1,6 @@
 # Sharp Tracker: graded record
 
-Updated 2026-12-05 01:20 UTC. Every alert is logged at the price when it fired and graded automatically, losses included. CLV = price at game start minus alert price; consistently positive CLV is the strongest sign of real edge.
+Updated 2026-12-05 01:30 UTC. Every alert is logged at the price when it fired and graded automatically, losses included. CLV = price at game start minus alert price; consistently positive CLV is the strongest sign of real edge.
 
 ## Overall
 | | Record | Units ($100 = 1u) | ROI | Avg CLV | Beat close | Pending |
@@ -30,7 +30,7 @@ Updated 2026-12-05 01:20 UTC. Every alert is logged at the price when it fired a
 ## Last 50 alerts
 | Alerted (UTC) | Sport | Pick | Entry | Close | Books fair | Sharps | Result |
 |---|---|---|---|---|---|---|---|
-| 2026-12-05 01:00 | NHL | [Sabres: Sabres vs. Canucks](https://polymarket.com/event/nhl-buf-van-2026-12-04) | 0.62 | 0.62 | 63% | 3 / $4,813 | pending |
+| 2026-12-05 01:00 | NHL | [Sabres: Sabres vs. Canucks](https://polymarket.com/event/nhl-buf-van-2026-12-04) | 0.62 | 0.62 | 63% | 3 / $7,937 | pending |
 | 2026-12-04 23:40 | NHL | [Islanders: Sharks vs. Islanders](https://polymarket.com/event/nhl-sj-nyi-2026-12-04) | 0.58 | 0.57 | 59% | 4 / $7,354 | pending |
 | 2026-12-04 22:40 | NBA | [Under 226.5: 76ers vs. Hawks](https://polymarket.com/event/nba-phi-atl-2026-12-04) | 0.51 | 0.53 | – | 3 / $2,550 | pending |
 | 2026-12-04 20:00 | ATP | [Felipe Meligeni Alves: Bogota 2: Nicolas Jarry vs Felipe Meligeni Alves](https://polymarket.com/event/atp-jarry-alves-2026-12-04) | 0.49 | 0.49 | – | 3 / $10,639 | VOID (+0) |
