@@ -153,3 +153,17 @@ def test_v2_order_request_and_parse(monkeypatch):
                             "time_in_force": "immediate_or_cancel", "self_trade_prevention_type": "taker_at_cross",
                             "client_order_id": "cid1"}
     assert o == {"order_id": "o9", "filled": 2.0, "avg_price": 0.51, "cost": 1.02, "fees": 0.04, "remaining": 0.0}
+
+
+def test_problem_alert_cooldown(monkeypatch):
+    import worker
+    sent = []
+    monkeypatch.setattr(worker, "DRY", True)
+    monkeypatch.setattr(worker.notify, "send", lambda ch, t, b, u: sent.append(t))
+    worker._CHANNELS[:] = ["ntfy"]
+    worker._last_problem.clear()
+    worker.problem("Kalshi order", "410 gone")
+    worker.problem("Kalshi order", "410 gone again")          # within the hour: no second alert
+    worker.problem("GitHub token", "401")
+    assert sent == ["⚠️ Watcher problem: Kalshi order", "⚠️ Watcher problem: GitHub token"]
+    worker._CHANNELS[:] = []

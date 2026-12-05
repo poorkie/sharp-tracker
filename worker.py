@@ -115,7 +115,7 @@ def save_bets(entries: list[dict]) -> None:
         except requests.HTTPError as e:
             log.warning("save bets failed (%s), retry %d", e, attempt + 1)
             time.sleep(2 + attempt * 3)
-    log.error("could not save %d auto-bet entries", len(entries))
+    problem("saving auto-bets", f"could not save {len(entries)} auto-bet entries to GitHub")
 
 
 def save_live(new: list[dict]) -> None:
@@ -144,7 +144,37 @@ def save_live(new: list[dict]) -> None:
         except requests.HTTPError as e:
             log.warning("save failed (%s), retry %d", e, attempt + 1)
             time.sleep(2 + attempt * 3)
-    log.error("could not save %d live picks", len(new))
+    problem("saving picks", f"could not save {len(new)} live picks to GitHub")
+
+
+# ---------------- problem alerts ----------------
+
+_CHANNELS: list[str] = []
+_last_problem: dict[str, float] = {}
+ERR_FILE = "state/worker_errors.json"
+
+
+def problem(kind: str, msg: str, cooldown: float = 3600) -> None:
+    """Phone alert + error log for something that needs a look. Same kind of
+    problem alerts at most once an hour."""
+    log.error("PROBLEM %s: %s", kind, msg)
+    if time.time() - _last_problem.get(kind, 0) < cooldown:
+        return
+    _last_problem[kind] = time.time()
+    if _CHANNELS:
+        try:
+            notify.send(_CHANNELS, f"⚠️ Watcher problem: {kind}",
+                        f"{msg[:400]}\n\nTell Claude: \"check the watcher errors\"", "https://sharpersharp.com/#ingame")
+        except Exception:
+            pass
+    if DRY:
+        return
+    try:
+        cur, sha = gh_read(ERR_FILE, [])
+        cur.append({"at": datetime.now(timezone.utc).isoformat(), "kind": kind, "msg": msg[:1000]})
+        gh_write(ERR_FILE, cur[-300:], sha, f"watcher problem: {kind}")
+    except Exception as e:
+        log.error("could not save problem log: %s", e)
 
 
 # ---------------- main loop ----------------
@@ -188,7 +218,7 @@ class State:
             try:
                 self.kalshi = autobet.Kalshi.from_env()
             except Exception as e:
-                log.error("Kalshi key could not be loaded: %s", e)
+                problem("Kalshi key", f"Kalshi key could not be loaded: {e}")
         a = self.cfg.get("autobet") or {}
         log.info("auto-bet: %s, mode %s, Kalshi key %s", "on" if a.get("enabled") else "off",
                  os.environ.get("AUTOBET_MODE") or a.get("mode", "practice"), "loaded" if self.kalshi else "not set")
@@ -208,7 +238,7 @@ class State:
                     log.info("Kalshi key works: balance $%.2f", bal)
                 except Exception as e:
                     bal = f"error: {str(e)[:150]}"
-                    log.error("Kalshi key check FAILED: %s", e)
+                    problem("Kalshi key", f"Kalshi key check failed: {e}")
             status = {"alive_at": now.isoformat(), "live_markets": len(self.live), "elite_wallets": n_elite,
                       "kalshi_balance": bal,
                       "autobet": (os.environ.get("AUTOBET_MODE") or a.get("mode", "practice")) if a.get("enabled") else "off",
@@ -235,8 +265,8 @@ class State:
                         detail = e.response.json().get("message", "")
                     except Exception:
                         detail = e.response.text[:120]
-                log.error("GitHub save check FAILED: %s | GitHub says: %s | token %s", e, detail,
-                          f"present ({len(TOKEN)} chars, starts {TOKEN[:11]}…)" if TOKEN else "MISSING in this deployment")
+                problem("GitHub token", f"GitHub save check failed: {e} | GitHub says: {detail} | token "
+                        + (f"present ({len(TOKEN)} chars)" if TOKEN else "MISSING in this deployment"))
 
 
 def loop_once(st: State, channels: list[str]) -> list[dict]:
@@ -269,6 +299,8 @@ def loop_once(st: State, channels: list[str]) -> list[dict]:
         if b:
             placed.append(b)
             bet_of[e["id"]] = b
+            if (b.get("skipped") or "").startswith("order error"):
+                problem("Kalshi order", f"{e['pick']}: {b['skipped']}", cooldown=600)
             if b.get("filled") and channels:
                 verb = "Practice bet" if b["mode"] != "live" else "BET PLACED"
                 notify.send(channels, f"{verb}: {e['pick']}",
@@ -300,6 +332,7 @@ def main() -> None:
     logging.basicConfig(level=logging.INFO, format="%(asctime)s %(levelname)s %(name)s: %(message)s")
     cfg = yaml.safe_load((ROOT / "config.yaml").read_text())
     channels = ["ntfy"] if os.environ.get("NTFY_TOPIC") else []
+    _CHANNELS[:] = channels
     log.info("GITHUB_TOKEN %s, GITHUB_REPO %s, NTFY_TOPIC %s", f"present ({len(TOKEN)} chars)" if TOKEN else "MISSING",
              REPO, "set" if os.environ.get("NTFY_TOPIC") else "MISSING")
     if not TOKEN and not DRY:
@@ -320,8 +353,13 @@ def main() -> None:
             took = time.time() - t0
         except Exception as e:
             log.exception("loop error: %s", e)
+            st.errors_in_row = getattr(st, "errors_in_row", 0) + 1
+            if st.errors_in_row >= 5:
+                problem("crash loop", f"{st.errors_in_row} errors in a row; last: {type(e).__name__}: {e}")
             took = 0
             time.sleep(20)
+            continue
+        st.errors_in_row = 0
         if RUN_MIN and time.time() - started > RUN_MIN * 60:
             log.info("RUN_MINUTES reached; %d picks this run", total)
             return
