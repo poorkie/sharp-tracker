@@ -19371,9 +19371,9 @@
   }
  },
  {
-  "alerted_at": "2026-12-05T16:49:59.709112+00:00",
+  "alerted_at": "2026-12-05T16:50:31.825514+00:00",
   "cid": "0xea188fa62a383e974097df8523d1e744f498d6cb1dd39d317ba7c6f0a63724bf",
-  "delay_s": 166,
+  "delay_s": 198,
   "elite_n": 55,
   "elite_price": 0.51,
   "elite_roi": 0.4531,
@@ -19384,20 +19384,22 @@
   ],
   "event_title": "LoL: T1 vs Karmine Corp (BO1) - Red Bull League of Its Own Group Stage",
   "fill_price": 0.53,
-  "fill_usd_available": 174.04,
+  "fill_usd_available": 180.34,
   "grade": "B",
-  "id": "0xea188fa6-1-1796489399",
+  "id": "0xea188fa6-1-1796489431",
   "idx": 1,
   "market_type": "moneyline",
   "pick": "Karmine Corp",
   "pnl_100": null,
+  "replaced_scan_fill": 0.53,
   "result": null,
+  "source": "live",
   "sport": "lol",
   "url": "https://polymarket.com/event/lol-t1-kc-2026-12-05",
   "venues": {
    "kalshi": {
     "ask": 0.54,
-    "ask_size": 13.87,
+    "ask_size": 375.91,
     "fee": 0.0174,
     "status": "ok",
     "team": "Karmine Corp",
@@ -19406,6 +19408,50 @@
    },
    "pmus": {
     "reason": "404 Client Error: Not Found for url: https://gateway.polymarket.us/v1/events/slug/lol-t1-kc-2026-12-05",
+    "status": "not_listed"
+   }
+  }
+ },
+ {
+  "a_at": "2026-12-05T17:00:34.088100+00:00",
+  "a_elites": 2,
+  "a_price": 0.27,
+  "alerted_at": "2026-12-05T17:00:34.088100+00:00",
+  "cid": "0x0135bd36362b1d98a2fdb25fabac2c8549000000000000000000000000000000",
+  "delay_s": 282,
+  "elite_n": 426,
+  "elite_price": 0.29,
+  "elite_roi": 0.2055,
+  "elite_ts": "2026-12-05T16:55:52+00:00",
+  "elite_usd": 5371.3,
+  "elite_wallets": [
+   "0xf7c2664cb29240811d6a89dd3960ebbc03a79b8d",
+   "0xe16d3f2a5807999b358affd9445c3a09e45e5e30"
+  ],
+  "event_title": "Dota 2: Team Resilience vs Team Lynx (BO3) - DreamLeague Group Stage",
+  "fill_price": 0.27,
+  "fill_usd_available": 65.03,
+  "grade": "A",
+  "id": "0x0135bd36-1-1796490034",
+  "idx": 1,
+  "market_type": "moneyline",
+  "pick": "Team Lynx",
+  "pnl_100": null,
+  "result": null,
+  "sport": "dota2",
+  "url": "https://polymarket.com/event/dota2-tr7-lynx-2026-12-05",
+  "venues": {
+   "kalshi": {
+    "ask": 0.28,
+    "ask_size": 1849.0,
+    "fee": 0.0141,
+    "status": "ok",
+    "team": "Team Lynx",
+    "ticker": "KXDOTA2GAME-26DEC050930LYNXRES-LYNX",
+    "url": "https://kalshi.com/markets/kxdota2game"
+   },
+   "pmus": {
+    "reason": "404 Client Error: Not Found for url: https://gateway.polymarket.us/v1/events/slug/dota2-tr7-lynx-2026-12-05",
     "status": "not_listed"
    }
   }
