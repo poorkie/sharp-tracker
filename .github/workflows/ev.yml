@@ -39,7 +39,7 @@ jobs:
         run: |
           git config user.name "sharp-tracker-bot"
           git config user.email "actions@users.noreply.github.com"
-          git add state/ev.json state/ev_logs.json state/ev_meta.json docs/ev.json
+          git add state/ev.json state/ev_logs.json state/ev_meta.json docs/ev.json state/scorers.json state/scorers_meta.json docs/scorers.json
           git diff --cached --quiet && exit 0
           git commit -m "ev $(date -u +%FT%TZ)"
           for i in 1 2 3 4 5; do
