@@ -186,8 +186,12 @@ def _fair(est: list, skip: str | None = None) -> tuple[float, int] | None:
     return sum(w * q for _, w, q in use) / sum(w for _, w, _ in use), len(use)
 
 
-def analyze(events: list[dict]) -> tuple[list[dict], list[dict]]:
-    """(picks, board). Board = each game's players with fair chances and best prices."""
+MODEL_WEIGHT = 0.5          # first basket: fair = this x model + rest x books
+
+
+def analyze(events: list[dict], model_fn=None, model_weight: float = MODEL_WEIGHT) -> tuple[list[dict], list[dict]]:
+    """(picks, board). Board = each game's players with fair chances and best prices.
+    model_fn(event, [player names]) -> {"players": {name: P}, ...} or None (first basket model)."""
     picks, board = [], []
     for ev in events:
         sport = ev.get("sport", "nfl")
@@ -195,14 +199,23 @@ def analyze(events: list[dict]) -> tuple[list[dict], list[dict]]:
         game = f"{ev.get('away_team')} @ {ev.get('home_team')}"
         q = quotes(ev)
         rows: dict = {}
+        model = None
+        if model_fn and "player_first_basket" in q:
+            try:
+                model = model_fn(ev, [p for p in q["player_first_basket"] if _is_player(p)])
+            except Exception as ex:
+                log.warning("first basket model %s: %s", game, ex)
         for mk in SPORTS[sport]["markets"]:
             est = field_estimates(q.get(mk, {}), mk) if mk in FIELD else anytime_estimates(q.get(mk, {}))
+            mp = (model or {}).get("players", {}) if mk == "player_first_basket" else {}
             for player, e in est.items():
                 if not _is_player(player):
                     continue
                 f = _fair(e)
                 if not f:
                     continue
+                m_p = mp.get(player)
+                blend = (lambda books: model_weight * m_p + (1 - model_weight) * books) if m_p is not None else (lambda b: b)
                 best = None
                 for b, s in (q.get(mk, {}).get(player) or {}).items():
                     if "Yes" not in s or b in NOT_BETTABLE:
@@ -210,11 +223,15 @@ def analyze(events: list[dict]) -> tuple[list[dict], list[dict]]:
                     fx = _fair(e, skip=b)
                     if not fx:
                         continue
-                    evv = fx[0] / _cost(b, s["Yes"]) - 1
+                    fb_ = blend(fx[0])
+                    evv = fb_ / _cost(b, s["Yes"]) - 1
                     if best is None or evv > best["ev"]:
                         best = {"book": b, "book_name": BOOK_NAME.get(b, b), "price": s["Yes"],
-                                "ev": round(evv, 4), "fair_ex": round(fx[0], 4), "n": fx[1]}
-                rows.setdefault(player, {"player": player})[mk] = {"fair": round(f[0], 4), "n": f[1], "best": best}
+                                "ev": round(evv, 4), "fair_ex": round(fb_, 4), "books_ex": round(fx[0], 4), "n": fx[1]}
+                cell = {"fair": round(blend(f[0]), 4), "n": f[1], "best": best}
+                if m_p is not None:
+                    cell.update({"model": m_p, "books": round(f[0], 4)})
+                rows.setdefault(player, {"player": player})[mk] = cell
                 r = RULES[mk]
                 if best and f[0] >= r["min_fair"] and best["price"] <= r["max_price"] and r["B"] <= best["ev"] <= r["max_ev"]:
                     picks.append({
@@ -222,6 +239,7 @@ def analyze(events: list[dict]) -> tuple[list[dict], list[dict]]:
                         "start": start, "player": player, "market": mk, "stat": NAMES[mk], "book": best["book"],
                         "book_name": best["book_name"], "price": best["price"], "fair_p": best["fair_ex"],
                         "fair_odds": prob_to_american(best["fair_ex"]), "edge": best["ev"], "sources": best["n"],
+                        "model_p": m_p, "books_p": best["books_ex"],
                         "grade": "A" if best["ev"] >= r["A"] else "B",
                         "quotes": {BOOK_NAME.get(b, b): s.get("Yes") for b, s in (q.get(mk, {}).get(player) or {}).items()
                                    if s.get("Yes") is not None}})
@@ -229,7 +247,10 @@ def analyze(events: list[dict]) -> tuple[list[dict], list[dict]]:
         top = sorted(rows.values(), key=lambda r: -max((r.get(m) or {}).get("fair", 0) for m in (lead,)))
         top = [r for r in top if r.get(lead)][:14] or top[:14]
         if top:
-            board.append({"event_id": ev["id"], "sport": sport, "game": game, "start": start, "players": top})
+            g_ = {"event_id": ev["id"], "sport": sport, "game": game, "start": start, "players": top}
+            if model:
+                g_["model"] = {k: v for k, v in model.items() if k != "players"}
+            board.append(g_)
     board.sort(key=lambda g: g["start"])
     return picks, board
 

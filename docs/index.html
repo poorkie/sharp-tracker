@@ -165,7 +165,8 @@ footer{color:var(--dim);font-size:12px;margin-top:40px;border-top:1px solid var(
 
   <section id="tab-firstbasket" class="hide">
     <div class="stats" id="firstbasket-stats"></div>
-    <p class="note"><b>How this works.</b> Twice a day we pull first basket prices from every US book. Each book&#39;s board is scaled to add up to 100% to remove its cut, and the fair chance is the books&#39; consensus (sharp books count most). A bet shows up when one book pays <b>+8%</b> or more over what the other books say (Grade A: +15%). Rules differ: <b>DraftKings and BetMGM</b> count field goals only (&quot;first field goal&quot;), FanDuel and others count a free throw too, and each bet is graded by its own book&#39;s rule. Website only: nothing here is bet automatically.</p>
+    <p class="note" id="firstbasket-model" style="margin-bottom:10px"></p>
+    <p class="note"><b>How this works.</b> Twice a day we pull first basket prices from every US book. Each book&#39;s board is scaled to add up to 100% to remove its cut, and the books&#39; consensus (sharp books count most) is blended 50/50 with our own model (tip-off, who shoots first, how often it goes in). A bet shows up when one book pays <b>+8%</b> or more over that blended fair chance (Grade A: +15%). Rules differ: <b>DraftKings and BetMGM</b> count field goals only (&quot;first field goal&quot;), FanDuel and others count a free throw too, and each bet is graded by its own book&#39;s rule. Website only: nothing here is bet automatically.</p>
     <h2>Worth betting</h2>
     <div class="cards" id="firstbasket-open"></div>
     <h2>Every game</h2>
@@ -524,7 +525,8 @@ let SC = null;
 function scBest(c) {
   if (!c) return `<td class="mute">–</td><td class="mute">–</td><td class="mute">–</td>`;
   const b = c.best;
-  return `<td>${(c.fair * 100).toFixed(1)}%<div class="mute" style="font-size:11px">${amer(c.fair)}</div></td>
+  const mb = c.model != null ? `<div class="mute" style="font-size:11px">model ${(c.model * 100).toFixed(1)}% · books ${(c.books * 100).toFixed(1)}%</div>` : "";
+  return `<td>${(c.fair * 100).toFixed(1)}%<div class="mute" style="font-size:11px">${amer(c.fair)}</div>${mb}</td>
     <td>${b ? `${esc(b.book_name)} <b>${odds(b.price)}</b>` : `<span class="mute">–</span>`}</td>
     <td class="${b ? sign(b.ev) : "mute"}" data-sort="${b ? b.ev : -9}">${b ? pct(b.ev, 0) : "–"}</td>`;
 }
@@ -561,15 +563,19 @@ function renderScorers(sport, tab, cols) {
     <div class="pick" style="margin-top:10px"><span class="team" style="font-size:24px">${esc(e.player)}</span></div>
     <div class="pick"><span class="px">${esc(e.stat)}</span><span class="pill ${e.grade === "A" ? "go" : "build"}">Grade ${e.grade}</span></div>
     <div class="books" style="margin-top:10px"><span><b>${esc(e.book_name)} ${odds(e.price)}</b> · ${dec.toFixed(2)}x</span>
-      <span>Fair ${(e.fair_p * 100).toFixed(1)}% (${esc(e.fair_odds)}) from ${e.sources} other books</span>
+      <span>Fair ${(e.fair_p * 100).toFixed(1)}% (${esc(e.fair_odds)})${e.model_p != null ? ` = model ${(e.model_p * 100).toFixed(1)}% + books ${(e.books_p * 100).toFixed(1)}%` : ` from ${e.sources} other books`}</span>
       <span class="pos">+${(e.edge * 100).toFixed(1)}% EV</span>
       ${e.fair_now != null ? `<span class="${sign(e.fair_now - e.fair_p)}">fair now ${(e.fair_now * 100).toFixed(1)}%</span>` : ""}</div>
     <div class="books" style="margin-top:6px"><span class="pos">Worth it at <b>${amer(cap)}</b> or longer. Shorter than that: skip.</span></div>
     <div class="why">All books: ${qs}</div></div>`; }).join("")
     || `<div class="empty"><b>Nothing worth betting right now</b>No book is paying enough over the other books' fair price. The full board is below.</div>`;
+  if (tab === "firstbasket") { const bt = (SC.meta || {}).fb_backtest, fm = (SC.meta || {}).fb_model;
+    $("#firstbasket-model").innerHTML = bt && bt.games ? `<b>Model check (this season, ${bt.games} games, each predicted only from earlier games):</b> ${bt.improvement > 0 ? "beats" : "does <b>not</b> beat"} an even split of the starters by ${pct(bt.improvement)} on log loss; picks the tip winner ${pct(bt.tip_picks_right, 0).replace("+", "")} of the time. ${fm ? `Fit on ${fm.games} games; the team that wins the tip makes the first field goal ${Math.round(fm.q * 100)}% of the time.` : ""} Fair price = 50% model + 50% books until the model proves itself on real bets.`
+      : `The model needs this season's games loaded first; until then the fair price is the books only.`; }
   const head = `<tr><th>Player</th>` + cols.map(([, l]) => `<th>${l} fair</th><th>Best price</th><th>EV</th>`).join("") + `</tr>`;
   $(`#${tab}-board`).innerHTML = S.board.map(g => `<div class="card" style="margin-bottom:12px">
     <div class="top"><span><span class="sport">${esc(g.sport.toUpperCase())}</span> ${esc(g.game)}</span><span>${when(g.start)}</span></div>
+    ${g.model && cols[0][0] === "player_first_basket" ? `<div class="mute" style="font-size:12px;margin-top:6px">Model: ${Object.entries(g.model.jumpers || {}).map(([t, j]) => esc(j) + " jumps for " + esc(t)).join(", ")}. ${esc(g.game.split(" @ ")[1])} gets the tip ${Math.round(g.model.tip_home * 100)}%, scores first ${Math.round(g.model.home_first * 100)}%. Assumes starters: ${Object.entries(g.model.starters || {}).map(([t, p]) => esc(t) + ": " + p.map(esc).join(", ")).join(" | ")}. Check the real lineup ~30 min before tip.</div>` : ""}
     <div class="tw"><table style="margin-top:8px">${head}${g.players.map(p => `<tr><td><b>${esc(p.player)}</b></td>${cols.map(([m]) => scBest(p[m])).join("")}</tr>`).join("")}</table></div></div>`).join("")
     || `<div class="empty"><b>No games on the board</b>Games show up here once books post prices, usually the morning of.</div>`;
   const rh = `<tr><th></th><th>Record</th><th>Expected wins</th><th>Units</th><th>ROI</th><th>Pending</th></tr>`;

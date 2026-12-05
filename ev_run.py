@@ -15,7 +15,7 @@ from pathlib import Path
 
 import yaml
 
-from sharp import espn, ev, ladder, notify, scorers
+from sharp import espn, ev, firstbasket, ladder, notify, scorers
 
 ROOT = Path(__file__).parent
 log = logging.getLogger("ev")
@@ -63,6 +63,21 @@ def alert(new: list[dict], cfg: dict) -> None:
         e["alerted"] = True
 
 
+def first_basket_model(state: dict, now: datetime):
+    """Update the season's game openings from ESPN and fit the first basket model."""
+    games = load("fb_games.json", {})
+    added = firstbasket.collect(games, now, days=4 if games else None)
+    (ROOT / "state" / "fb_games.json").write_text(json.dumps(games, separators=(",", ":"), sort_keys=True))
+    if len(games) < 60:
+        log.info("first basket model: only %d games, not used yet", len(games))
+        return None
+    m = firstbasket.Model(list(games.values()))
+    state["fb_model"] = {"games": len(games), "added": added, "q": round(m.q, 4), "bench": round(m.bench, 4),
+                         "fit_at": now.isoformat()}
+    log.info("first basket model: %d games (+%d), tip-winner scores first %.1f%%", len(games), added, 100 * m.q)
+    return lambda ev_, players: firstbasket.for_event(m, ev_.get("home_team", ""), ev_.get("away_team", ""), players)
+
+
 def run_scorers(cfg: dict, now: datetime, key: str | None, scan: bool) -> None:
     """First TD / anytime TD / first basket: grade, scan (if due), write docs/scorers.json.
     Website only; never alerts, never bets. A failure here never stops the props scan."""
@@ -74,6 +89,7 @@ def run_scorers(cfg: dict, now: datetime, key: str | None, scan: bool) -> None:
         state = load("scorers_meta.json", {})
         log.info("scorers: graded %d", scorers.grade(book, now))
         boards = state.setdefault("boards", {})
+        state["fb_backtest"] = load("fb_backtest.json", None)
         for sport in (sc.get("sports") or list(scorers.SPORTS)) if scan else []:
             try:
                 events, info = scorers.fetch(sport, key, now, sc.get("hours_ahead", cfg.get("hours_ahead", 14)),
@@ -81,7 +97,8 @@ def run_scorers(cfg: dict, now: datetime, key: str | None, scan: bool) -> None:
             except ev.Budget as e:
                 log.error("odds api refused (scorers): %s", e)
                 break
-            picks, board = scorers.analyze(events)
+            model_fn = first_basket_model(state, now) if sport == "nba" and sc.get("first_basket_model", True) else None
+            picks, board = scorers.analyze(events, model_fn, sc.get("model_weight", scorers.MODEL_WEIGHT))
             new = scorers.record(book, picks, board, now)
             boards[sport] = board
             state.setdefault("scanned_at", {})[sport] = now.isoformat()
