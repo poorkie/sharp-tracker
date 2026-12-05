@@ -1,47 +1,60 @@
 {
  "games": 206,
- "log_loss_model": 2.3072,
+ "log_loss_model": 2.3101,
  "log_loss_even_split": 2.3108,
- "improvement": 0.0015,
+ "improvement": 0.0003,
  "tip_picks_right": 0.5637,
  "tip_games": 204,
  "calibration": [
   {
    "bucket": "0-5%",
-   "predicted": 0.0435,
-   "actual": 0.0619,
-   "n": 113
+   "predicted": 0.0392,
+   "actual": 0.0546,
+   "n": 183
   },
   {
    "bucket": "5-10%",
-   "predicted": 0.0775,
-   "actual": 0.0873,
-   "n": 1008
+   "predicted": 0.0773,
+   "actual": 0.0901,
+   "n": 966
   },
   {
    "bucket": "10-15%",
-   "predicted": 0.1196,
-   "actual": 0.112,
-   "n": 786
+   "predicted": 0.1203,
+   "actual": 0.1108,
+   "n": 695
   },
   {
    "bucket": "15-20%",
-   "predicted": 0.1686,
-   "actual": 0.1575,
-   "n": 127
+   "predicted": 0.1694,
+   "actual": 0.1374,
+   "n": 182
   },
   {
    "bucket": "20-25%",
-   "predicted": 0.2205,
-   "actual": 0.125,
-   "n": 24
+   "predicted": 0.2291,
+   "actual": 0.2308,
+   "n": 26
   },
   {
    "bucket": "25-30%",
-   "predicted": 0.2689,
+   "predicted": 0.2617,
+   "actual": 0.1429,
+   "n": 7
+  },
+  {
+   "bucket": "30-35%",
+   "predicted": 0.3011,
    "actual": 0.0,
-   "n": 2
+   "n": 1
   }
  ],
- "at": "2026-12-05T23:38:54.955613+00:00"
+ "k_shrink": 10,
+ "variants": {
+  "4": -0.0019,
+  "10": 0.0003,
+  "25": -0.0008,
+  "1000": -0.007
+ },
+ "at": "2026-12-05T23:42:47.241868+00:00"
 }
