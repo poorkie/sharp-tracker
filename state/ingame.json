@@ -18313,9 +18313,10 @@
   "elite_price": 0.4411,
   "elite_roi": 0.0843,
   "elite_ts": "2026-12-05T11:09:22+00:00",
-  "elite_usd": 2000.0,
+  "elite_usd": 2283.62,
   "elite_wallets": [
-   "0xe16d3f2a5807999b358affd9445c3a09e45e5e30"
+   "0xe16d3f2a5807999b358affd9445c3a09e45e5e30",
+   "0x03d985ecd892054d9bebe5631f88c454505cf376"
   ],
   "event_title": "Dota 2: RISE vs HULIGANI (BO3) - DreamLeague Group Stage",
   "fill_price": 0.46,
@@ -18470,9 +18471,9 @@
   }
  },
  {
-  "alerted_at": "2026-12-05T11:50:16.559561+00:00",
+  "alerted_at": "2026-12-05T11:50:51.066176+00:00",
   "cid": "0x01bfc4b3f37953e1b6ebcaf1932b817093000000000000000000000000000000",
-  "delay_s": 69,
+  "delay_s": 104,
   "elite_n": 426,
   "elite_price": 0.51,
   "elite_roi": 0.2055,
@@ -18483,20 +18484,22 @@
   ],
   "event_title": "Dota 2: OG vs Aurora (BO3) - DreamLeague Group Stage",
   "fill_price": 0.51,
-  "fill_usd_available": 1013.16,
+  "fill_usd_available": 533.76,
   "grade": "B",
-  "id": "0x01bfc4b3-1-1796471416",
+  "id": "0x01bfc4b3-1-1796471451",
   "idx": 1,
   "market_type": "child_moneyline",
   "pick": "Aurora (Map 2)",
   "pnl_100": null,
+  "replaced_scan_fill": 0.51,
   "result": null,
+  "source": "live",
   "sport": "dota2",
   "url": "https://polymarket.com/event/dota2-og-aur1-2026-12-05",
   "venues": {
    "kalshi": {
     "ask": 0.51,
-    "ask_size": 201.0,
+    "ask_size": 191.0,
     "fee": 0.0175,
     "status": "ok",
     "team": "Aurora",
@@ -18510,9 +18513,9 @@
   }
  },
  {
-  "alerted_at": "2026-12-05T11:50:16.559561+00:00",
+  "alerted_at": "2026-12-05T11:50:51.066176+00:00",
   "cid": "0x017b40e69b6f4f23dcdab9de511f580056000000000000000000000000000000",
-  "delay_s": -31,
+  "delay_s": 4,
   "elite_n": 2226,
   "elite_price": 0.14,
   "elite_roi": 0.0843,
@@ -18523,20 +18526,22 @@
   ],
   "event_title": "Dota 2: PlayTime vs Xtreme Gaming (BO3) - DreamLeague Group Stage",
   "fill_price": 0.15,
-  "fill_usd_available": 3865.27,
+  "fill_usd_available": 3865.56,
   "grade": "B",
-  "id": "0x017b40e6-0-1796471416",
+  "id": "0x017b40e6-0-1796471451",
   "idx": 0,
   "market_type": "moneyline",
   "pick": "PlayTime",
   "pnl_100": null,
+  "replaced_scan_fill": 0.15,
   "result": null,
+  "source": "live",
   "sport": "dota2",
   "url": "https://polymarket.com/event/dota2-playti-xtreme-2026-12-05",
   "venues": {
    "kalshi": {
     "ask": 0.14,
-    "ask_size": 3321.27,
+    "ask_size": 4660.95,
     "fee": 0.0084,
     "status": "ok",
     "team": "PlayTime",
@@ -18545,6 +18550,46 @@
    },
    "pmus": {
     "reason": "404 Client Error: Not Found for url: https://gateway.polymarket.us/v1/events/slug/dota2-playti-xtreme-2026-12-05",
+    "status": "not_listed"
+   }
+  }
+ },
+ {
+  "alerted_at": "2026-12-05T12:00:23.045122+00:00",
+  "cid": "0x01ae746b7ad7be55595cc7bdfdf3ade96e000000000000000000000000000000",
+  "delay_s": 145,
+  "elite_n": 1025,
+  "elite_price": 0.82,
+  "elite_roi": 0.1921,
+  "elite_ts": "2026-12-05T11:57:58+00:00",
+  "elite_usd": 262.54,
+  "elite_wallets": [
+   "0x80bac5c17aec3f5b3d0f01166b639cd453a02e78"
+  ],
+  "event_title": "Dota 2: Team Liquid vs LEGION (BO3) - DreamLeague Group Stage",
+  "fill_price": 0.82,
+  "fill_usd_available": 1052.66,
+  "grade": "B",
+  "id": "0x01ae746b-0-1796472023",
+  "idx": 0,
+  "market_type": "child_moneyline",
+  "pick": "Team Liquid (Map 2)",
+  "pnl_100": null,
+  "result": null,
+  "sport": "dota2",
+  "url": "https://polymarket.com/event/dota2-liquid-legion1-2026-12-05",
+  "venues": {
+   "kalshi": {
+    "ask": 0.82,
+    "ask_size": 35.0,
+    "fee": 0.0103,
+    "status": "ok",
+    "team": "Team Liquid",
+    "ticker": "KXDOTA2MAP-26DEC050600LEGLIQUID-2-LIQUID",
+    "url": "https://kalshi.com/markets/kxdota2map"
+   },
+   "pmus": {
+    "reason": "404 Client Error: Not Found for url: https://gateway.polymarket.us/v1/events/slug/dota2-liquid-legion1-2026-12-05",
     "status": "not_listed"
    }
   }
