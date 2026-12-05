@@ -191,6 +191,11 @@ ev:
   max_events: 20
   reserve_credits: 1500      # never spend the Odds API balance below this
   backfill_days: {nba: 21, nfl: 35}
+  # First TD / anytime TD (NFL) and first basket (NBA): website tabs only,
+  # no alerts, no auto-betting. Same daily slots as the props scan.
+  scorers:
+    enabled: true
+    sports: [nfl, nba]
 
 # Automatic betting on Kalshi (runs in the real-time watcher on Railway).
 # OFF SWITCH: set enabled: false and commit. Railway restarts within ~2 min.
