@@ -1046,5 +1046,93 @@
     "url": "https://polymarket.us/event/dota2-ty-navi-2026-12-05"
    }
   }
+ },
+ {
+  "alerted_at": "2026-12-05T15:18:07.785332+00:00",
+  "cid": "0x01e5d6c3dfd14075e9cc660840317b8807000000000000000000000000000000",
+  "delay_s": 83,
+  "elite_n": 276,
+  "elite_price": 0.3955,
+  "elite_roi": 0.0724,
+  "elite_ts": "2026-12-05T15:16:44+00:00",
+  "elite_usd": 214.35,
+  "elite_wallets": [
+   "0x03d985ecd892054d9bebe5631f88c454505cf376"
+  ],
+  "event_title": "Dota 2: Team Nemesis vs Team Tidebound (BO3) - DreamLeague Group Stage",
+  "fill_price": 0.35,
+  "fill_usd_available": 1.75,
+  "grade": "B",
+  "id": "0x01e5d6c3-1-1796483887",
+  "idx": 1,
+  "market_type": "moneyline",
+  "pick": "Team Tidebound",
+  "pnl_100": null,
+  "result": null,
+  "source": "live",
+  "sport": "dota2",
+  "url": "https://polymarket.com/event/dota2-nem-tt2-2026-12-05",
+  "venues": {
+   "kalshi": {
+    "ask": 0.38,
+    "ask_size": 28.64,
+    "fee": 0.0165,
+    "status": "ok",
+    "team": "Team Tidebound",
+    "ticker": "KXDOTA2GAME-26DEC050930TTNEM-TT",
+    "url": "https://kalshi.com/markets/kxdota2game"
+   },
+   "pmus": {
+    "reason": "404 Client Error: Not Found for url: https://gateway.polymarket.us/v1/events/slug/dota2-nem-tt2-2026-12-05",
+    "status": "not_listed"
+   }
+  }
+ },
+ {
+  "alerted_at": "2026-12-05T15:18:07.785332+00:00",
+  "cid": "0x0124e910a425e875eaf20c06cdfcf3e6f5000000000000000000000000000000",
+  "delay_s": 8,
+  "elite_n": 139,
+  "elite_price": 0.67,
+  "elite_roi": 0.1263,
+  "elite_ts": "2026-12-05T15:17:59+00:00",
+  "elite_usd": 280.99,
+  "elite_wallets": [
+   "0xecc1a819084d80c7e53191eb2a59c1f6c2589717"
+  ],
+  "event_title": "Dota 2: Team Yandex vs Natus Vincere (BO3) - DreamLeague Group Stage",
+  "fill_price": 0.68,
+  "fill_usd_available": 620.2,
+  "grade": "B",
+  "id": "0x0124e910-0-1796483887",
+  "idx": 0,
+  "market_type": "child_moneyline",
+  "pick": "Team Yandex (Map 2)",
+  "pnl_100": null,
+  "result": null,
+  "source": "live",
+  "sport": "dota2",
+  "url": "https://polymarket.com/event/dota2-ty-navi-2026-12-05",
+  "venues": {
+   "kalshi": {
+    "ask": 0.68,
+    "ask_size": 1117.4,
+    "fee": 0.0152,
+    "status": "ok",
+    "team": "Team Yandex",
+    "ticker": "KXDOTA2MAP-26DEC050930NAVITY-2-TY",
+    "url": "https://kalshi.com/markets/kxdota2map"
+   },
+   "pmus": {
+    "ask": 0.69,
+    "fee": 0.0203,
+    "market": "astatc-dota2-ty-navi-2026-12-05-game2",
+    "raw_ask": 0.69,
+    "raw_bid": 0.68,
+    "side": 0,
+    "status": "ok",
+    "url": "https://polymarket.us/event/dota2-ty-navi-2026-12-05"
+   }
+  }
  }
 ]
