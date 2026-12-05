@@ -17912,8 +17912,8 @@
   "idx": 1,
   "market_type": "moneyline",
   "pick": "Hawks",
-  "pnl_100": null,
-  "result": null,
+  "pnl_100": 108.33,
+  "result": "WIN",
   "sport": "nba",
   "url": "https://polymarket.com/event/nba-phi-atl-2026-12-04",
   "venues": {
@@ -17921,6 +17921,7 @@
     "ask": 0.48,
     "ask_size": 621323.89,
     "fee": 0.0175,
+    "pnl_100": 101.01,
     "status": "ok",
     "team": "Atlanta",
     "ticker": "KXNBAGAME-26DEC04PHIATL-ATL",
@@ -17930,6 +17931,7 @@
     "ask": 0.48,
     "fee": 0.0237,
     "market": "aec-nba-phi-atl-2026-12-04",
+    "pnl_100": 98.53,
     "raw_ask": 0.53,
     "raw_bid": 0.52,
     "side": 1,
@@ -18158,6 +18160,52 @@
     "side": 0,
     "status": "ok",
     "url": "https://polymarket.us/event/nhl-buf-van-2026-12-04"
+   }
+  }
+ },
+ {
+  "alerted_at": "2026-12-05T03:00:25.404254+00:00",
+  "cid": "0xd0a2a6aac0374d1476e7a11de6f727fcfb855ccaf9f9e7004bacada49d4e2386",
+  "delay_s": -21,
+  "elite_n": 1145,
+  "elite_price": 0.66,
+  "elite_roi": 0.1574,
+  "elite_ts": "2026-12-05T03:00:46+00:00",
+  "elite_usd": 3300.0,
+  "elite_wallets": [
+   "0x3e04fbc51adb75418129f6ce2091ae633070564d"
+  ],
+  "event_title": "Kraken vs. Ducks",
+  "fill_price": 0.67,
+  "fill_usd_available": 44947.82,
+  "grade": "B",
+  "id": "0xd0a2a6aa-1-1796439625",
+  "idx": 1,
+  "market_type": "moneyline",
+  "pick": "Ducks",
+  "pnl_100": null,
+  "result": null,
+  "sport": "nhl",
+  "url": "https://polymarket.com/event/nhl-sea-ana-2026-12-04",
+  "venues": {
+   "kalshi": {
+    "ask": 0.67,
+    "ask_size": 37891.49,
+    "fee": 0.0155,
+    "status": "ok",
+    "team": "Anaheim",
+    "ticker": "KXNHLGAME-26DEC04SEAANA-ANA",
+    "url": "https://kalshi.com/markets/kxnhlgame"
+   },
+   "pmus": {
+    "ask": 0.67,
+    "fee": 0.021,
+    "market": "aec-nhl-sea-ana-2026-12-04",
+    "raw_ask": 0.34,
+    "raw_bid": 0.33,
+    "side": 1,
+    "status": "ok",
+    "url": "https://polymarket.us/event/nhl-sea-ana-2026-12-04"
    }
   }
  }
