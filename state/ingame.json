@@ -19256,9 +19256,10 @@
   "elite_price": 0.57,
   "elite_roi": 0.0977,
   "elite_ts": "2026-12-05T16:06:49+00:00",
-  "elite_usd": 3000.0,
+  "elite_usd": 3406.33,
   "elite_wallets": [
-   "0xf49614e63fb15383d4a9b717a1be03ad2410fe79"
+   "0xf49614e63fb15383d4a9b717a1be03ad2410fe79",
+   "0x8082b5033b12f15f601f4d3e41e69d1a3af470f0"
   ],
   "event_title": "LoL: France vs Spain (BO1) - Red Bull League of Its Own Group Stage",
   "fill_price": 0.63,
@@ -19285,6 +19286,47 @@
    },
    "pmus": {
     "reason": "404 Client Error: Not Found for url: https://gateway.polymarket.us/v1/events/slug/lol-fra-esp1-2026-12-05",
+    "status": "not_listed"
+   }
+  }
+ },
+ {
+  "alerted_at": "2026-12-05T16:19:23.973160+00:00",
+  "cid": "0x01b520480b9a39d8835689c9206ffed2c4000000000000000000000000000000",
+  "delay_s": 19,
+  "elite_n": 1025,
+  "elite_price": 0.64,
+  "elite_roi": 0.1921,
+  "elite_ts": "2026-12-05T16:19:04+00:00",
+  "elite_usd": 355.56,
+  "elite_wallets": [
+   "0x80bac5c17aec3f5b3d0f01166b639cd453a02e78"
+  ],
+  "event_title": "Dota 2: Team Spirit vs LGD Gaming (BO3) - DreamLeague Group Stage",
+  "fill_price": 0.66,
+  "fill_usd_available": 640.38,
+  "grade": "B",
+  "id": "0x01b52048-0-1796487563",
+  "idx": 0,
+  "market_type": "child_moneyline",
+  "pick": "Team Spirit (Map 2)",
+  "pnl_100": null,
+  "result": null,
+  "source": "live",
+  "sport": "dota2",
+  "url": "https://polymarket.com/event/dota2-ts8-lgd-2026-12-05",
+  "venues": {
+   "kalshi": {
+    "ask": 0.65,
+    "ask_size": 447.45,
+    "fee": 0.0159,
+    "status": "ok",
+    "team": "Team Spirit",
+    "ticker": "KXDOTA2MAP-26DEC050930LGDTS-2-TS",
+    "url": "https://kalshi.com/markets/kxdota2map"
+   },
+   "pmus": {
+    "reason": "404 Client Error: Not Found for url: https://gateway.polymarket.us/v1/events/slug/dota2-ts8-lgd-2026-12-05",
     "status": "not_listed"
    }
   }
