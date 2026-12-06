@@ -1,38 +1,46 @@
-- KXNFLDRAFTDT | Pro Football Defensive Tackle Drafted
-- KXNCAAFDRAFTDECLARE | Players to Declare for the NFL Draft
-- KXNFLNEXTTD | Pro Football Next TD scorer
-- KXNFLDSTTD | Pro Football D/ST Touchdown
-- KXNFLSHORTESTTD | Pro Football Shortest Touchdown
-- KXNFLTEAMTD | Pro Football Team Touchdowns
-- KXNFLFIRSTTD | Pro Football First Touchdown
-- KXNFLSEASONPASSTDS | Passing Touchdowns
-- KXNFLLONGESTPLAY | NFL Longest Touchdown
-- KXLEADERNFLRUSHTDS | NFL leader rushing TDs
-- KXLEADERNFLRTDS | NFL leader receiving TDs
 - KXNFLDRAFTDB | Pro Football Defensive Back Drafted
-- KXNFLPASSTDS | Pro Football player Passing Touchdowns
-- KXNFLTOTALTD | Pro Football Total Touchdowns
-- KXNFLCAREERPASSTDS | NFL Career Passing Touchdowns
+- KXNFLTEAM1STDOWNS | Pro Football Team 1st Downs
 - KXNFL1HTD | 1st Half Touchdown
-- KXNFLFIRSTTDTEAM | Pro Football First Team to Score a Touchdown
-- KXNFLCAREERRSHTDS | NFL Career Rushing Touchdowns
-- KXNFLFIRSTTDTIME | Pro Football First Touchdown Time
+- KXNCAAFDRAFTDECLARE | Players to Declare for the NFL Draft
+- KXNFLPASSTDS | Pro Football player Passing Touchdowns
 - KXNFLTD | Pro Football Touchdowns
+- KXNFLSEASONRECTD | Receiving Touchdowns
+- KXNFLFIRSTTDTIME | Pro Football First Touchdown Time
+- KXNFLTOTALTD | Pro Football Total Touchdowns
+- KXNFLCAREERRSHTDS | NFL Career Rushing Touchdowns
+- KXNFLSEASONRSHTD | Rushing Touchdowns
+- KXLEADERNFLRTDS | NFL leader receiving TDs
+- KXNFLDRAFTDT | Pro Football Defensive Tackle Drafted
+- KXNFLLONGESTPLAY | NFL Longest Touchdown
+- KXNFLLONGESTTD | Pro Football Longest Touchdown
+- KXNFLPASSTDSPROT | Passing Touchdowns Protected
+- KXLEADERNFLRUSHTDS | NFL leader rushing TDs
+- KXNFL2TD | Pro Football Multiple Touchdowns
+- KXNFLFIRSTTDTEAM | Pro Football First Team to Score a Touchdown
 - KXNFLTEAMFIRSTTD | Pro Football First Touchdown
 - KXNFLTDPROT | Pro Football Touchdowns Protected
-- KXNFL2HTD | 2nd Half Touchdowns
-- KXNFLGAMETD | Pro Football Touchdowns
-- KXNFLPASSTDSPROT | Passing Touchdowns Protected
-- KXNFLSEASONRECTD | Receiving Touchdowns
-- KXNFL2TD | Pro Football Multiple Touchdowns
 - KXLEADERNFLPTDS | NFL leader passing TDs
-- KXNFLLONGESTTD | Pro Football Longest Touchdown
+- KXNFLSHORTESTTD | Pro Football Shortest Touchdown
+- KXNFLGAMETD | Pro Football Touchdowns
+- KXNFLSEASONPASSTDS | Passing Touchdowns
+- KXNFLCAREERPASSTDS | NFL Career Passing Touchdowns
 - KXNFLANYTD | Pro Football Anytime Touchdown
-- KXNFLSEASONRSHTD | Rushing Touchdowns
-- KXNFLTEAM1STDOWNS | Pro Football Team 1st Downs
+- KXNFLFIRSTTD | Pro Football First Touchdown
+- KXNFLDSTTD | Pro Football D/ST Touchdown
+- KXNFLTEAMTD | Pro Football Team Touchdowns
+- KXNFLNEXTTD | Pro Football Next TD scorer
+- KXNFL2HTD | 2nd Half Touchdowns
 
-KXNFLDRAFTDT: settled sample 0, cursor False
+KXNFLTD: settled sample 3, cursor True
+{"can_close_early": true, "close_time": "2026-12-04T04:07:50Z", "created_time": "2026-12-04T02:10:38.276745Z", "custom_strike": {"football_player": "be19a0f6-b160-4838-bd9b-acc2f249fb50", "football_team": "422d5fd7-ad18-4c96-902d-6f7c50e4660f"}, "early_close_condition": "This market will close and expire early if the event occurs.", "event_ticker": "KXNFLTD-26DEC03KCLAR", "exchange_index": 0, "expected_expiration_time": "2026-12-04T07:15:00Z", "expiration_value": "1 touchdown", "floor_strike": 2.5, "last_price_dollars": "0.0300", "latest_expiration_time": "2026-12-06T01:15:00Z", "market_type": "binary", "no_ask_dollars": "1.0000", "no_bid_dollars": "0.0000", "no_sub_title": "Max Klare: 3+", "notional_value_dollars": "1.0000", "occurrence_datetime": "2026-12-04T04:15:00Z", "open_interest_fp": "2560.01", "open_time": "2026-12-04T02:13:00Z", "previous_price_dollars": "0.0300", "previous_yes_ask_dollars": "1.0000", "previous_yes_bid_dollars": "0.0000", "price_level_structure": "linear_cent", "price_ranges": [{"end": "1.0000", "start": "0.0000", "step": "0.0100"}], "primary_participant_key": "football_player", "result": "no", "rules_primary": "If Max Klare scores at least 3+ touchdowns in the Kansas City vs Los Angeles R Pro Football game originally scheduled for Dec 3, 2026, then the market resolves to Yes.", "rules_secondary": "The following market refers to Max Klare in the Kansas City vs Los Angeles R Pro Football game originally scheduled for Dec 3, 2026. If Max Klare is active but never takes a snap, the market settles to the fair market price before game start. Once Max Klare takes at least one snap, even if nullified by penalty, the market settles based on touchdowns scored. Touchdowns scored on fake punts or field goals by the offensive team do not count as a special teams touchdown.\n\nKalshi is not affiliated, associated, authorized, endorsed by, or in any way officially connected with the Governing League. All trademarks, logos, and brand names are the property of their respective owners.", "settlement_bounds_type": "default", "settlement_timer_seconds": 60, "settlement_ts": "2026-12-04T04:09:54.463615Z", "settlement_value_dollars": "0.0000", "status": "finalized", "strike_type": "greater", "ticker": "KXNFLTD-26DEC03KCLAR-LARMKLARE86-3", "title": "Max Klare: 3+ touchdowns", "updated_time": "2026-12-04T04:09:54.642691Z", "volume_24h_fp": "0.00", "volume_fp": "2566.01", "yes_ask_dollars": "1.0000", "yes_ask_size_fp": "0.00", "yes_bid_dollars": "0.0000
+EVENT: {"category": "Sports", "collateral_return_type": "", "event_ticker": "KXNFLTD-26DEC03KCLAR", "exchange_index": 0, "last_updated_ts": "2026-12-04T03:45:35.346282Z", "mutually_exclusive": false, "product_metadata": {"competition": "Pro Football", "competition_scope": "Anytime Touchdowns"}, "series_ticker": "KXNFLTD", "settlement_sources": [{"name": "the Governing League", "url": "https://www.nfl.com/"}], "strike_period": "", "sub_title": "KC vs LAR (Dec 3)", "title": "Kansas City vs Los Angeles R: Touchdowns"}
+GET /series/KXNFLTD/markets/KXNFLTD-26DEC03KCLAR-LARMKLARE86-3/candlesticks -> 200 {"candlesticks":[{"end_period_ts":1796353200,"open_interest_fp":"101.46","price":{"close_dollars":"0.0700","high_dollars":"0.0700","low_dollars":"0.0100","mean_dollars":"0.0509","open_dollars":"0.0500"},"volume_fp":"101.46","yes_ask":{"close_dollars":"0.0900","high_dollars":"0.9900","low_dollars":"0.0100","open_dollars":"0.9900"},"yes_bid":{"close_dollars":"0.0000","high_dollars":"0.0100","low_dollars":"0.0000","open_dollars":"0.0000"}},{"end_period_ts":1796356800,"open_interest_fp":"2554.08","price":{"close_dollars":"0.0200","high_dollars":"0.1200","low_dollars":"0.0100","mean_dollars":"0.0194","open_dollars":"0.1100","previous_dollars":"0.0700"},"volume_fp":"2458.62","yes_ask":{"close_dollars":"0.0300","high_dollars":"0.1400","low_dollars":"0.0100","open_dollars":"0.0900"},"yes_bid":{"close_dollars":"0.0000","high_dollars":"0.0100","low_dollars":"0.0000","open_dollars":"0.0000"}}],"tic
+GET /markets/candlesticks -> 200 {"markets":[{"candlesticks":[{"end_period_ts":1796353200,"open_interest_fp":"101.46","price":{"close_dollars":"0.0700","high_dollars":"0.0700","low_dollars":"0.0100","mean_dollars":"0.0509","open_dollars":"0.0500"},"volume_fp":"101.46","yes_ask":{"close_dollars":"0.0900","high_dollars":"0.9900","low_dollars":"0.0100","open_dollars":"0.9900"},"yes_bid":{"close_dollars":"0.0000","high_dollars":"0.0100","low_dollars":"0.0000","open_dollars":"0.0000"}},{"end_period_ts":1796356800,"open_interest_fp":"2554.08","price":{"close_dollars":"0.0200","high_dollars":"0.1200","low_dollars":"0.0100","mean_dollars":"0.0194","open_dollars":"0.1100","previous_dollars":"0.0700"},"volume_fp":"2458.62","yes_ask":{"close_dollars":"0.0300","high_dollars":"0.1400","low_dollars":"0.0100","open_dollars":"0.0900"},"yes_bid":{"close_dollars":"0.0000","high_dollars":"0.0100","low_dollars":"0.0000","open_dollars":"0.0
 
-KXNCAAFDRAFTDECLARE: settled sample 0, cursor False
+KXNFLTDPROT: settled sample 3, cursor True
+{"can_close_early": true, "close_time": "2026-12-04T04:09:54Z", "created_time": "2026-12-02T19:09:39.907166Z", "custom_strike": {"football_player": "75455abb-6293-4c53-a53d-957d19018659", "football_team": "422d5fd7-ad18-4c96-902d-6f7c50e4660f"}, "early_close_condition": "This market will close and expire early if the event occurs.", "event_ticker": "KXNFLTDPROT-26DEC03KCLAR", "exchange_index": 0, "expected_expiration_time": "2026-12-04T07:15:00Z", "expiration_value": "0", "floor_strike": 1.5, "last_price_dollars": "0.0300", "latest_expiration_time": "2026-12-06T01:15:00Z", "market_type": "binary", "no_ask_dollars": "1.0000", "no_bid_dollars": "0.0000", "no_sub_title": "Tyler Higbee: 2+", "notional_value_dollars": "1.0000", "occurrence_datetime": "2026-12-04T04:15:00Z", "open_interest_fp": "9603.84", "open_time": "2026-12-02T19:19:00Z", "previous_price_dollars": "0.0300", "previous_yes_ask_dollars": "1.0000", "previous_yes_bid_dollars": "0.0000", "price_level_structure": "linear_cent", "price_ranges": [{"end": "1.0000", "start": "0.0000", "step": "0.0100"}], "primary_participant_key": "football_player", "result": "no", "rules_primary": "If Tyler Higbee records 2+ touchdowns in the Kansas City vs Los Angeles R Pro Football game originally scheduled for Dec 3, 2026, then the market resolves to Yes.", "rules_secondary": "This Contract is designated as protected. If the individual player participates in at least one play during the first half of the game but does not participate in any play after the conclusion of the first half, including any overtime period, this Contract resolves to the fair price prior to the opening kickoff of the game unless the player records the required number of touchdowns, in which case this Contract settles based on actual statistics. If the player participates in at least one play after the conclusion of the first half, this Contract settles based on actual statistics, regardless of first-half participation. Injury, an injury designation, or being ruled out is not required for protection.\n\nParticipation in a play nullified by penalty counts. Lining up for a play stopped by a penalty before the snap, without participating in a subsequent play, does not count. A player who never participates remains subject to the fair price non-participation rule. The protected designation applies only to full-game contracts with an above or at-least payout criterion. This event uses at least full game touchdowns including overtime. Passing touchd
+EVENT: {"category": "Sports", "collateral_return_type": "", "event_ticker": "KXNFLTDPROT-26DEC03KCLAR", "exchange_index": 0, "last_updated_ts": "2026-12-02T19:09:44.956947Z", "mutually_exclusive": false, "product_metadata": {"competition": "Pro Football", "competition_scope": "Anytime Touchdowns (Protected)"}, "series_ticker": "KXNFLTDPROT", "settlement_sources": [{"name": "ESPN", "url": "https://espn.com"}, {"name": "the Governing League", "url": "https://www.nfl.com/"}], "strike_period": "", "sub_title": "KC vs LAR (Dec 3)", "title": "Kansas City vs Los Angeles R: Touchdowns"}
+GET /series/KXNFLTDPROT/markets/KXNFLTDPROT-26DEC03KCLAR-LARTHIGBEE89-2/candlesticks -> 200 {"candlesticks":[{"end_period_ts":1796241600,"open_interest_fp":"0.00","price":{},"volume_fp":"0.00","yes_ask":{"close_dollars":"0.1000","high_dollars":"1.0000","low_dollars":"0.1000","open_dollars":"1.0000"},"yes_bid":{"close_dollars":"0.0100","high_dollars":"0.0100","low_dollars":"0.0100","open_dollars":"0.0100"}},{"end_period_ts":1796245200,"open_interest_fp":"0.00","price":{},"volume_fp":"0.00","yes_ask":{"close_dollars":"0.0500","high_dollars":"0.1000","low_dollars":"0.0500","open_dollars":"0.1000"},"yes_bid":{"close_dollars":"0.0200","high_dollars":"0.0200","low_dollars":"0.0100","open_dollars":"0.0100"}},{"end_period_ts":1796252400,"open_interest_fp":"0.00","price":{},"volume_fp":"0.00","yes_ask":{"close_dollars":"0.0500","high_dollars":"0.0500","low_dollars":"0.0500","open_dollars":"0.0500"},"yes_bid":{"close_dollars":"0.0100","high_dollars":"0.0200","low_dollars":"0.0100","open_
+GET /markets/candlesticks -> 200 {"markets":[{"candlesticks":[{"end_period_ts":1796241600,"open_interest_fp":"0.00","price":{},"volume_fp":"0.00","yes_ask":{"close_dollars":"0.1000","high_dollars":"1.0000","low_dollars":"0.1000","open_dollars":"1.0000"},"yes_bid":{"close_dollars":"0.0100","high_dollars":"0.0100","low_dollars":"0.0100","open_dollars":"0.0100"}},{"end_period_ts":1796245200,"open_interest_fp":"0.00","price":{},"volume_fp":"0.00","yes_ask":{"close_dollars":"0.0500","high_dollars":"0.1000","low_dollars":"0.0500","open_dollars":"0.1000"},"yes_bid":{"close_dollars":"0.0200","high_dollars":"0.0200","low_dollars":"0.0100","open_dollars":"0.0100"}},{"end_period_ts":1796252400,"open_interest_fp":"0.00","price":{},"volume_fp":"0.00","yes_ask":{"close_dollars":"0.0500","high_dollars":"0.0500","low_dollars":"0.0500","open_dollars":"0.0500"},"yes_bid":{"close_dollars":"0.0100","high_dollars":"0.0200","low_dollars":"0.
 
-KXNFLNEXTTD: settled sample 0, cursor False
+KXNFLANYTD: settled sample 0, cursor False
