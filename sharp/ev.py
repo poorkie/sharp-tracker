@@ -34,16 +34,20 @@ SPORTS = {
             "markets": ["player_points", "player_rebounds", "player_assists", "player_threes",
                         "player_points_rebounds_assists"]},
     "nfl": {"key": "americanfootball_nfl",
-            "markets": ["player_pass_yds", "player_rush_yds", "player_reception_yds", "player_receptions"]},
+            "markets": ["player_pass_yds", "player_rush_yds", "player_reception_yds", "player_receptions",
+                        "player_anytime_td"]},
 }
 REGIONS = "us,us_dfs,us_ex,eu"
 STAT_NAME = {"player_points": "Points", "player_rebounds": "Rebounds", "player_assists": "Assists",
              "player_threes": "3-Pointers", "player_points_rebounds_assists": "Pts+Reb+Ast",
              "player_pass_yds": "Pass Yds", "player_rush_yds": "Rush Yds",
-             "player_reception_yds": "Rec Yds", "player_receptions": "Receptions"}
+             "player_reception_yds": "Rec Yds", "player_receptions": "Receptions",
+             "player_anytime_td": "Anytime TD"}
+YES_NO = {"player_anytime_td"}        # Yes/No markets: Yes = Over 0.5, No = Under 0.5
+NO_ALT = {"player_anytime_td"}        # no *_alternate market for these
 
 # sharp books and how much each counts toward the fair price
-SHARP = {"pinnacle": 3.0, "fanduel": 2.5, "draftkings": 0.75, "betmgm": 0.75, "betrivers": 0.5,
+SHARP = {"pinnacle": 3.0, "circasports": 2.5, "fanduel": 2.5, "draftkings": 0.75, "betmgm": 0.75, "betrivers": 0.5,
          "bovada": 0.5, "betonlineag": 0.5, "williamhill_us": 0.5, "espnbet": 0.5, "fanatics": 0.5}
 # Pinnacle and FanDuel move first on props; DraftKings rarely does (it limits sharp
 # bettors), so it counts little. Novig's own order book joins the sharp side
@@ -103,12 +107,13 @@ def fetch(sport: str, api_key: str, now: datetime, hours: float, reserve: int,
         remaining = int(hdr.get("x-requests-remaining") or remaining - cost)
         body["sport"] = sport
         # sportsbooks' alternate lines (one region: cheap) for the ladder check
-        alt_cost = len(cfg["markets"])
+        alt_mk = [m for m in cfg["markets"] if m not in NO_ALT]
+        alt_cost = len(alt_mk)
         if alt and remaining - alt_cost >= reserve:
             try:
                 alt, hdr = _get(f"{ODDS}/sports/{cfg['key']}/events/{e['id']}/odds", {
                     "apiKey": api_key, "regions": "us",
-                    "markets": ",".join(m + "_alternate" for m in cfg["markets"]), "oddsFormat": "american"})
+                    "markets": ",".join(m + "_alternate" for m in alt_mk), "oddsFormat": "american"})
                 body["alt_bookmakers"] = alt.get("bookmakers", [])
                 remaining = int(hdr.get("x-requests-remaining") or remaining - alt_cost)
             except requests.HTTPError as ex:
@@ -177,7 +182,8 @@ KALSHI_SERIES = {   # "X+" markets: Yes = Over (X - 0.5), No = Under
     "player_assists": ["KXNBAAST", "KXNBAASTPROT"], "player_threes": ["KXNBA3PT", "KXNBA3PTPROT"],
     "player_points_rebounds_assists": ["KXNBAPRA", "KXNBAPRAPROT"],
     "player_pass_yds": ["KXNFLPASSYDS"], "player_rush_yds": ["KXNFLRSHYDS"],
-    "player_reception_yds": ["KXNFLRECYDS"], "player_receptions": ["KXNFLREC"]}
+    "player_reception_yds": ["KXNFLRECYDS"], "player_receptions": ["KXNFLREC"],
+    "player_anytime_td": ["KXNFLTD", "KXNFLTDPROT"]}
 KALSHI_FEE = 0.07          # taker fee ~ 0.07 x P x (1-P) per $1 contract
 
 
@@ -233,7 +239,7 @@ PMUS_STATS = [("combined points, rebounds and assists", "player_points_rebounds_
               ("three-point", "player_threes"), ("rebound", "player_rebounds"), ("assist", "player_assists"),
               ("passing yards", "player_pass_yds"), ("rushing yards", "player_rush_yds"),
               ("receiving yards", "player_reception_yds"), ("reception", "player_receptions"),
-              ("points", "player_points")]
+              ("touchdown", "player_anytime_td"), ("points", "player_points")]
 
 
 def pmus_book(sports=("nba", "nfl"), now: datetime | None = None, hours: float = 30) -> dict:
@@ -271,7 +277,7 @@ def pmus_book(sports=("nba", "nfl"), now: datetime | None = None, hours: float =
             if m.get("marketType") != "props" or m.get("closed") or not m.get("active", True):
                 continue
             q = m.get("question") or ""
-            g = re.match(r"Will (.+?) record at least (\d+) (.+?) in ", q)
+            g = re.match(r"Will (.+?) (?:record|score) at least (\d+) (.+?) in ", q)
             if not g:
                 continue
             stat = g.group(3).lower()
@@ -365,11 +371,14 @@ def offers(event: dict) -> dict:
         for m in bk.get("markets", []):
             if m["key"] not in STAT_NAME:          # skip *_alternate (demons/goblins)
                 continue
+            yn = m["key"] in YES_NO
             for o in m.get("outcomes", []):
-                if o.get("name") not in ("Over", "Under") or o.get("point") is None:
+                name = {"Yes": "Over", "No": "Under"}.get(o.get("name")) if yn else o.get("name")
+                point = 0.5 if yn else o.get("point")
+                if name not in ("Over", "Under") or point is None:
                     continue
-                k = (o.get("description", ""), m["key"], float(o["point"]))
-                table.setdefault(k, {}).setdefault(bk["key"], {})[o["name"]] = o["price"]
+                k = (o.get("description", ""), m["key"], float(point))
+                table.setdefault(k, {}).setdefault(bk["key"], {})[name] = o["price"]
     return table
 
 
@@ -385,14 +394,17 @@ def novig_fair(novig: dict | None, player: str, mk: str, line: float, start: str
     return [("novig", NOVIG_WEIGHT, o[0] / (o[0] + u[0]), _american(o[0]), _american(u[0]))]
 
 
-def fair_over(books: dict, extra: list | None = None) -> tuple[float, list] | None:
+def fair_over(books: dict, extra: list | None = None, yes_no: bool = False) -> tuple[float, list] | None:
     """Weighted no-vig chance of the Over from the sharp books at this line."""
     used = list(extra or [])
     for bk, w in SHARP.items():
         s = books.get(bk) or {}
         if "Over" in s and "Under" in s and -1000 < s["Over"] < 1000 and -1000 < s["Under"] < 1000:
             used.append((bk, w, _devig(s["Over"], s["Under"]), s["Over"], s["Under"]))
-    if len(used) < MIN_BOOKS and not (len(used) >= 2 and any(u[0] == "pinnacle" for u in used)):
+    # enough sharp support: 3+ books, Pinnacle + 1 more, or (Yes/No props where only the
+    # sharpest books price both sides) total weight of 3 (e.g. Pinnacle alone, Circa + Novig)
+    if len(used) < MIN_BOOKS and not (len(used) >= 2 and any(u[0] == "pinnacle" for u in used)) \
+            and not (yes_no and sum(u[1] for u in used) >= 3):
         return None
     p = sum(w * q for _, w, q, _, _ in used) / sum(w for _, w, _, _, _ in used)
     return p, used
@@ -406,10 +418,11 @@ def find(events: list[dict], now: datetime, novig: dict | None = None, kalshi: d
         start = ev.get("commence_time")
         game = f"{ev.get('away_team')} @ {ev.get('home_team')}"
         for (player, mk, line), books in offers(ev).items():
-            fo = fair_over(books, novig_fair(novig, player, mk, line, start))
+            yn = mk in YES_NO
+            fo = fair_over(books, novig_fair(novig, player, mk, line, start), yes_no=yn)
             if not fo:
                 continue
-            fo_ex = fair_over(books)              # without Novig, for judging Novig's own price
+            fo_ex = fair_over(books, yes_no=yn)              # without Novig, for judging Novig's own price
             for side in ("Over", "Under"):
                 for app, label in {**DFS, **EXCHANGE}.items():
                     if app == "novig":
@@ -435,7 +448,7 @@ def find(events: list[dict], now: datetime, novig: dict | None = None, kalshi: d
                             continue
                         price, size = _american(nb[0]), None
                         two = {"url": pb.get("url"), "slug": pb.get("market")}
-                    elif app == "novig" and novig is not None:
+                    elif app == "novig" and novig is not None and mk in NOVIG_TYPES.values():
                         nb = at(novig, (_pname(player), mk, line), start).get(side)
                         if not nb or nb[0] <= 0.02 or nb[0] >= 0.98:
                             continue
@@ -490,7 +503,7 @@ def latest_fair(events: list[dict], novig: dict | None = None) -> dict:
     out = {}
     for ev in events:
         for (player, mk, line), books in offers(ev).items():
-            fo = fair_over(books, novig_fair(novig, player, mk, line, ev.get("commence_time")))
+            fo = fair_over(books, novig_fair(novig, player, mk, line, ev.get("commence_time")), yes_no=mk in YES_NO)
             if fo:
                 out[(ev["id"], player, mk, line)] = fo[0]
     return out
@@ -605,7 +618,11 @@ def write_up(e: dict) -> str:
     books = sorted(e["books"], key=lambda b: -SHARP.get(b["book"], NOVIG_WEIGHT if b["book"] == "novig" else 0))[:3]
     bl = ", ".join(f"{b['book'].replace('ag', '').title()} {b['over'] if e['side'] == 'Over' else b['under']:+d}"
                    for b in books)
-    s = f"Sharp books make {e['side']} {e['line']:g} about {e['fair_p']:.0%} ({bl}). "
+    if e["market"] in YES_NO:
+        what = "him scoring a TD" if e["side"] == "Over" else "him NOT scoring a TD"
+        s = f"Sharp books make {what} about {e['fair_p']:.0%} ({bl}). "
+    else:
+        s = f"Sharp books make {e['side']} {e['line']:g} about {e['fair_p']:.0%} ({bl}). "
     if e["kind"] == "dfs":
         s += (f"On {e['app_name']} it's a standard pick, which only needs ~{FLEX_BE:.0%} to pay in a 5-6 pick flex"
               + (f" and clears the {POWER2_BE:.0%} for a 2-pick power play." if e["fair_p"] >= POWER2_BE else "."))
@@ -617,6 +634,8 @@ def write_up(e: dict) -> str:
     f = e.get("form") or {}
     if f.get("n"):
         s += (f" Form: averaging {f['avg5']:g} over his last {min(5, f['n'])} and {f['avg']:g} over {f['n']}; "
-              f"{'over' if e['side'] == 'Over' else 'under'} {e['line']:g} in {f['hits']} of {f['n']}.")
+              + (f"scored in {f['hits']} of {f['n']}." if e["market"] in YES_NO and e["side"] == "Over" else
+                 f"no TD in {f['hits']} of {f['n']}." if e["market"] in YES_NO else
+                 f"{'over' if e['side'] == 'Over' else 'under'} {e['line']:g} in {f['hits']} of {f['n']}."))
     return s
 

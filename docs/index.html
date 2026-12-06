@@ -473,6 +473,7 @@ function evRow(name, s) {
    <td class="${sign(s.units)}">${s.n ? (s.units >= 0 ? "+" : "") + s.units.toFixed(2) + "u" : "–"}</td>
    <td class="${sign(s.moved_our_way_pp || 0)}">${s.moved_our_way_pp != null ? (s.moved_our_way_pp >= 0 ? "+" : "") + s.moved_our_way_pp.toFixed(1) + " pts" : "–"}</td><td>${s.pending}</td></tr>`;
 }
+const pickText = e => e.market === "player_anytime_td" ? (e.side === "Over" ? "Anytime TD: Yes" : "Anytime TD: No") : `${e.side} ${e.line} ${e.stat}`;
 function renderEV() {
   if (!EV) { $("#ev-open").innerHTML = `<div class="empty"><b>No props scan yet</b>The first scan runs late morning and again before the evening games.</div>`; return; }
   const r = EV.record;
@@ -489,7 +490,7 @@ function renderEV() {
   $("#ev-open").innerHTML = open.map(e => `<div class="card ${e.grade === "A" ? "alerted" : ""}">
     <div class="top"><span><span class="sport">${esc(e.sport.toUpperCase())}</span> ${esc(e.game)}</span><span>${new Date(e.start).toLocaleString([], {weekday: "short", hour: "numeric", minute: "2-digit"})}</span></div>
     <div class="pick" style="margin-top:10px"><span class="team" style="font-size:24px">${esc(e.player)}</span></div>
-    <div class="pick"><span class="px">${esc(e.side)} ${e.line} ${esc(e.stat)}</span><span class="pill ${e.grade === "A" ? "go" : "build"}">${e.kind === "rung" ? "Ladder rung · " : ""}Grade ${e.grade}</span></div>
+    <div class="pick"><span class="px">${esc(pickText(e))}</span><span class="pill ${e.grade === "A" ? "go" : "build"}">${e.kind === "rung" ? "Ladder rung · " : ""}Grade ${e.grade}</span></div>
     <div class="books" style="margin-top:10px"><span>${e.url ? `<a href="${esc(e.url)}" target="_blank" rel="noopener">${esc(e.app_name)}</a>` : esc(e.app_name)} ${e.kind === "dfs" ? "standard pick" : odds(e.price) + " · " + mult(e.price)}${e.size_usd ? ` <span class="mute">($${Math.round(e.size_usd)} available)</span>` : ""}</span>
       <span>Fair ${(e.fair_p * 100).toFixed(1)}% (${esc(e.fair_odds)} · ${mult(e.fair_odds)})</span>
       <span class="pos">${e.kind === "dfs" ? "+" + (e.edge * 100).toFixed(1) + " pts vs 54.2%" : "+" + (e.edge * 100).toFixed(1) + "% EV"}</span>

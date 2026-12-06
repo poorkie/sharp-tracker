@@ -28,7 +28,8 @@ GRADE_A_EV = 0.15
 MIN_SIZE = 10
 DEFAULT_RATIO = {"player_points": 1.9, "player_rebounds": 1.25, "player_assists": 1.3, "player_threes": 1.15,
                  "player_points_rebounds_assists": 2.0, "player_receptions": 1.1, "player_reception_yds": 14.0,
-                 "player_rush_yds": 12.0, "player_pass_yds": 18.0}
+                 "player_rush_yds": 12.0, "player_pass_yds": 18.0,
+                 "player_anytime_td": 1.0}
 ALT_BOOKS = ("fanduel", "draftkings", "betmgm", "williamhill_us", "espnbet", "betrivers")
 
 

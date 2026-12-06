@@ -80,11 +80,15 @@ def box(sport: str, game_id: str) -> dict[str, dict]:
                         p["player_pass_yds"] = _num(st.get("YDS"))
                     elif cname == "rushing":
                         p["player_rush_yds"] = _num(st.get("YDS"))
+                        p["_rush_td"] = _num(st.get("TD")) or 0.0
                     elif cname == "receiving":
                         p["player_reception_yds"] = _num(st.get("YDS"))
                         p["player_receptions"] = _num(st.get("REC"))
+                        p["_rec_td"] = _num(st.get("TD")) or 0.0
     if sport == "nfl":       # appeared in the box: missing categories are zero
         for p in players.values():
+            # anytime TD = rushing + receiving TDs (passing TDs don't count)
+            p["player_anytime_td"] = p.pop("_rush_td", 0.0) + p.pop("_rec_td", 0.0)
             for k in ("player_pass_yds", "player_rush_yds", "player_reception_yds", "player_receptions"):
                 p.setdefault(k, 0.0)
     return {k: v for k, v in players.items() if v}

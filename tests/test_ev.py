@@ -183,3 +183,56 @@ def test_novig_joins_fair_price_but_not_for_its_own_picks():
     cheap = {key: [{"Over": (0.50, 500.0), "Under": (0.52, 400.0)}]}     # Novig's own Over at 50c
     nv = [p for p in ev.find([e], NOW, novig=cheap) if p["app"] == "novig"][0]
     assert nv["fair_p"] == base and not any(b["book"] == "novig" for b in nv["books"])
+
+
+def _td_event(pin=(140, -170), circa=(145, -175), fd_yes=150):
+    def mk(key, yes, no):
+        outs = [{"name": "Yes", "description": "Bijan Robinson", "price": yes}]
+        if no is not None:
+            outs.append({"name": "No", "description": "Bijan Robinson", "price": no})
+        return {"key": key, "markets": [{"key": "player_anytime_td", "outcomes": outs}]}
+    books = [mk("pinnacle", *pin), mk("circasports", *circa), mk("fanduel", fd_yes, None)]
+    return {"id": "nflevt123456", "sport": "nfl", "commence_time": "2026-12-06T18:00:00Z",
+            "home_team": "Atlanta Falcons", "away_team": "Tampa Bay Buccaneers", "bookmakers": books}
+
+
+def test_td_yes_no_maps_to_over_under():
+    t = ev.offers(_td_event())
+    k = ("Bijan Robinson", "player_anytime_td", 0.5)
+    assert t[k]["pinnacle"] == {"Over": 140, "Under": -170}
+    assert t[k]["fanduel"] == {"Over": 150}            # Yes-only: not used for the fair price
+
+
+def test_td_fair_needs_sharp_two_sided():
+    books = ev.offers(_td_event())[("Bijan Robinson", "player_anytime_td", 0.5)]
+    only_pin = {"pinnacle": books["pinnacle"], "fanduel": books["fanduel"]}
+    assert ev.fair_over(only_pin, yes_no=True)          # Pinnacle alone is enough for Yes/No
+    assert ev.fair_over(only_pin) is None               # but not for normal props
+    assert ev.fair_over({"fanduel": books["fanduel"]}, yes_no=True) is None
+
+
+def test_td_kalshi_pick_and_writeup():
+    e = _td_event()
+    when = datetime(2026, 12, 6, 18, 0, tzinfo=timezone.utc).timestamp()
+    kalshi = {(ev._pname("Bijan Robinson"), "player_anytime_td", 0.5):
+              [{"Over": (0.36, 200.0), "protected": True, "ticker": "KXNFLTD-X", "when": when}]}
+    picks = [p for p in ev.find([e], NOW, kalshi=kalshi) if p["app"] == "kalshi"]
+    assert len(picks) == 1 and picks[0]["side"] == "Over" and picks[0]["kind"] == "exchange"
+    assert 0.38 < picks[0]["fair_p"] < 0.41
+    assert "scoring a TD" in ev.write_up(picks[0])
+
+
+def test_espn_td_sum(monkeypatch):
+    body = {"boxscore": {"players": [{"statistics": [
+        {"name": "rushing", "labels": ["CAR", "YDS", "TD"],
+         "athletes": [{"athlete": {"displayName": "Bijan Robinson"}, "stats": ["18", "92", "1"]}]},
+        {"name": "receiving", "labels": ["REC", "YDS", "TD"],
+         "athletes": [{"athlete": {"displayName": "Bijan Robinson"}, "stats": ["4", "31", "1"]},
+                      {"athlete": {"displayName": "Drake London"}, "stats": ["6", "77", "0"]}]},
+        {"name": "passing", "labels": ["C/ATT", "YDS", "TD"],
+         "athletes": [{"athlete": {"displayName": "Kirk Cousins"}, "stats": ["20/30", "250", "2"]}]}]}]}}
+    monkeypatch.setattr(espn, "_get", lambda url, params=None: body)
+    b = espn.box("nfl", "1")
+    assert b[espn.norm("Bijan Robinson")]["player_anytime_td"] == 2
+    assert b[espn.norm("Drake London")]["player_anytime_td"] == 0
+    assert b[espn.norm("Kirk Cousins")]["player_anytime_td"] == 0   # passing TDs don't count
