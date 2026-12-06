@@ -7532,6 +7532,14 @@
   ],
   "id": "0x20e33907-1-1796567418",
   "kind": "ELITE_CONSENSUS",
+  "lock": {
+   "at": "2026-12-06T23:50:21.555956+00:00",
+   "late": false,
+   "price": 0.515,
+   "reason": "Polymarket 3\u00a2 above books' fair price",
+   "rule": 2,
+   "verdict": "PASS"
+  },
   "market_type": "moneyline",
   "max_prob": 0.4949,
   "n_people": 3,
@@ -7693,6 +7701,14 @@
   ],
   "id": "0xb2b679f5-1-1796586019",
   "kind": "ELITE_CONSENSUS",
+  "lock": {
+   "at": "2026-12-06T23:50:21.555956+00:00",
+   "late": false,
+   "price": 0.525,
+   "reason": "Elite money left",
+   "rule": 2,
+   "verdict": "PASS"
+  },
   "market_type": "moneyline",
   "max_prob": 0.54,
   "n_people": 3,
@@ -7902,7 +7918,7 @@
     "prob": 0.726
    }
   ],
-  "close_price": 0.675,
+  "close_price": 0.655,
   "clv": null,
   "condition_id": "0x57b16da4164a980877870161d6ca08e47ebf25493352bc39d582bd9299fc9105",
   "entry_price": 0.685,
@@ -7912,6 +7928,14 @@
   "grade_why": [],
   "id": "0x57b16da4-1-1796596223",
   "kind": "ELITE_CONSENSUS",
+  "lock": {
+   "at": "2026-12-06T23:50:21.555956+00:00",
+   "late": false,
+   "price": 0.655,
+   "reason": "Elite still in",
+   "rule": 2,
+   "verdict": "PLAY"
+  },
   "market_type": "moneyline",
   "max_prob": 0.726,
   "n_people": 4,
@@ -8057,5 +8081,40 @@
   "sharp_usd": 7925.85,
   "sport": "nba",
   "url": "https://polymarket.com/event/nba-orl-cle-2026-12-06"
+ },
+ {
+  "alerted_at": "2026-12-06T23:50:21.555956+00:00",
+  "book_fair": null,
+  "books": [],
+  "close_price": 0.435,
+  "clv": null,
+  "condition_id": "0x9b976d01a28d468c3cddc0b27da3808acf8c448cf3d3c3a786ab2730b3861f2d",
+  "entry_price": 0.435,
+  "event_title": "Clippers vs. Timberwolves",
+  "game_start": "2026-12-07T00:00:00+00:00",
+  "grade": "A",
+  "grade_why": [],
+  "id": "0x9b976d01-1-1796601021",
+  "kind": "ELITE_CONSENSUS",
+  "lock": {
+   "at": "2026-12-06T23:50:21.555956+00:00",
+   "late": false,
+   "price": 0.435,
+   "reason": "Elite still in",
+   "rule": 2,
+   "verdict": "PLAY"
+  },
+  "market_type": "totals",
+  "max_prob": 0.492,
+  "n_people": 4,
+  "n_wallets": 6,
+  "outcome": "Under 216.5",
+  "outcome_index": 1,
+  "pnl_100": null,
+  "question": "Clippers vs. Timberwolves: O/U 216.5",
+  "result": null,
+  "sharp_usd": 3246.85,
+  "sport": "nba",
+  "url": "https://polymarket.com/event/nba-lac-min-2026-12-06"
  }
 ]
