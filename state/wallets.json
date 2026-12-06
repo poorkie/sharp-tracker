@@ -137419,8 +137419,22 @@
   }
  },
  "0x589d5244ee7412ba71e7413e6c0522593cd0624b": {
-  "graded_at": "2026-11-29T06:50:18.326728+00:00",
-  "grades": {}
+  "graded_at": "2026-12-06T07:00:30.702324+00:00",
+  "grades": {
+   "epl": {
+    "avg_price": 0.48,
+    "hit_edge": -0.48,
+    "hit_rate": 0.0,
+    "n": 1,
+    "pnl": -11067.54,
+    "roi": -1.0,
+    "shrunk_roi": -0.0537,
+    "sport": "epl",
+    "staked": 11067.54,
+    "t_stat": 0.0,
+    "tier": "NONE"
+   }
+  }
  },
  "0x58aa47a2e3e0396f8c09259d87990db12e56a481": {
   "graded_at": "2026-12-03T19:40:18.892074+00:00",
@@ -243995,32 +244009,45 @@
   }
  },
  "0x9cc46b6936edf9476fac69d8562b442ce7fb27a3": {
-  "graded_at": "2026-11-29T07:00:30.512068+00:00",
+  "graded_at": "2026-12-06T07:00:30.702324+00:00",
   "grades": {
    "dota2": {
-    "avg_price": 0.42,
-    "hit_edge": -0.42,
+    "avg_price": 0.465,
+    "hit_edge": -0.465,
     "hit_rate": 0.0,
-    "n": 1,
-    "pnl": -440.82,
-    "roi": -1.029,
-    "shrunk_roi": -0.0544,
+    "n": 3,
+    "pnl": -1063.56,
+    "roi": -1.0022,
+    "shrunk_roi": -0.0978,
     "sport": "dota2",
-    "staked": 428.4,
+    "staked": 1061.26,
+    "t_stat": -43.73,
+    "tier": "NONE"
+   },
+   "epl": {
+    "avg_price": 0.895,
+    "hit_edge": 0.105,
+    "hit_rate": 1.0,
+    "n": 1,
+    "pnl": 372.49,
+    "roi": 0.1175,
+    "shrunk_roi": -0.0264,
+    "sport": "epl",
+    "staked": 3171.17,
     "t_stat": 0.0,
     "tier": "NONE"
    },
    "nba": {
-    "avg_price": 0.57,
-    "hit_edge": -0.57,
-    "hit_rate": 0.0,
-    "n": 1,
-    "pnl": -681.24,
-    "roi": -1.0215,
-    "shrunk_roi": -0.0542,
+    "avg_price": 0.494,
+    "hit_edge": 0.006,
+    "hit_rate": 0.5,
+    "n": 4,
+    "pnl": -334.74,
+    "roi": -0.1929,
+    "shrunk_roi": -0.0448,
     "sport": "nba",
-    "staked": 666.9,
-    "t_stat": 0.0,
+    "staked": 1735.66,
+    "t_stat": -0.01,
     "tier": "NONE"
    },
    "nfl": {
@@ -244037,16 +244064,16 @@
     "tier": "NONE"
    },
    "nhl": {
-    "avg_price": 0.515,
-    "hit_edge": 0.485,
-    "hit_rate": 1.0,
-    "n": 1,
-    "pnl": 572.66,
-    "roi": 0.9398,
+    "avg_price": 0.529,
+    "hit_edge": 0.138,
+    "hit_rate": 0.667,
+    "n": 3,
+    "pnl": 534.27,
+    "roi": 0.3101,
     "shrunk_roi": -0.0063,
     "sport": "nhl",
-    "staked": 609.32,
-    "t_stat": 0.0,
+    "staked": 1722.89,
+    "t_stat": 0.24,
     "tier": "NONE"
    }
   }
