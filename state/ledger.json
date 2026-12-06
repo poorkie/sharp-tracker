@@ -7424,7 +7424,7 @@
   "book_fair": null,
   "books": [],
   "close_price": 0.495,
-  "clv": null,
+  "clv": 0.0,
   "condition_id": "0xb56f87870d55f5fe7c025c3b1953361bb91f69d79ab22dff3e19556c0b1b7bf3",
   "entry_price": 0.495,
   "event_title": "Lions vs. Falcons",
@@ -7436,6 +7436,7 @@
   "lock": {
    "at": "2026-12-06T17:50:17.766846+00:00",
    "late": false,
+   "pnl_100": 102.02,
    "price": 0.495,
    "reason": "Elite still in",
    "rule": 2,
@@ -7447,9 +7448,9 @@
   "n_wallets": 3,
   "outcome": "Lions -6.5",
   "outcome_index": 0,
-  "pnl_100": null,
+  "pnl_100": 102.02,
   "question": "Spread: Lions (-6.5)",
-  "result": null,
+  "result": "WIN",
   "sharp_usd": 3468.05,
   "sport": "nfl",
   "url": "https://polymarket.com/event/nfl-det-atl-2026-12-06"
@@ -7576,7 +7577,7 @@
   "book_fair": null,
   "books": [],
   "close_price": 0.475,
-  "clv": null,
+  "clv": 0.0,
   "condition_id": "0x68f2c839197fc58277e701036983ee3685846d122cbdece4ae0b1324f2f5b53d",
   "entry_price": 0.475,
   "event_title": "49ers vs. Giants",
@@ -7588,6 +7589,7 @@
   "lock": {
    "at": "2026-12-06T17:50:17.766846+00:00",
    "late": false,
+   "pnl_100": 110.53,
    "price": 0.475,
    "reason": "Elite still in",
    "rule": 2,
@@ -7599,9 +7601,9 @@
   "n_wallets": 3,
   "outcome": "49ers -7.5",
   "outcome_index": 0,
-  "pnl_100": null,
+  "pnl_100": 110.53,
   "question": "Spread: 49ers (-7.5)",
-  "result": null,
+  "result": "WIN",
   "sharp_usd": 7245.27,
   "sport": "nfl",
   "url": "https://polymarket.com/event/nfl-sf-nyg-2026-12-06"
@@ -7730,5 +7732,93 @@
   "sharp_usd": 11455.13,
   "sport": "nfl",
   "url": "https://polymarket.com/event/nfl-mia-den-2026-12-06"
+ },
+ {
+  "alerted_at": "2026-12-06T21:30:27.798595+00:00",
+  "book_fair": 0.5923,
+  "books": [
+   {
+    "book": "Circa Sports",
+    "price": -153,
+    "prob": 0.6047
+   },
+   {
+    "book": "MyBookie.ag",
+    "price": -155,
+    "prob": 0.6078
+   },
+   {
+    "book": "BetRivers",
+    "price": -159,
+    "prob": 0.6139
+   },
+   {
+    "book": "Bovada",
+    "price": -160,
+    "prob": 0.6154
+   },
+   {
+    "book": "BetMGM",
+    "price": -160,
+    "prob": 0.6154
+   },
+   {
+    "book": "BetUS",
+    "price": -160,
+    "prob": 0.6154
+   },
+   {
+    "book": "DraftKings",
+    "price": -162,
+    "prob": 0.6183
+   },
+   {
+    "book": "FanDuel",
+    "price": -162,
+    "prob": 0.6183
+   },
+   {
+    "book": "LowVig.ag",
+    "price": -163,
+    "prob": 0.6198
+   },
+   {
+    "book": "BetOnline.ag",
+    "price": -163,
+    "prob": 0.6198
+   },
+   {
+    "book": "Fanatics",
+    "price": -165,
+    "prob": 0.6226
+   },
+   {
+    "book": "Caesars",
+    "price": -165,
+    "prob": 0.6226
+   }
+  ],
+  "close_price": 0.565,
+  "clv": null,
+  "condition_id": "0xd94911a234b891fb67d75b1d100b051f71a605a424ba8bf8d113caac6e6ee700",
+  "entry_price": 0.565,
+  "event_title": "Predators vs. Blues",
+  "game_start": "2026-12-06T22:00:00+00:00",
+  "grade": "A",
+  "grade_why": [],
+  "id": "0xd94911a2-1-1796592627",
+  "kind": "ELITE_CONSENSUS",
+  "market_type": "moneyline",
+  "max_prob": 0.6134,
+  "n_people": 4,
+  "n_wallets": 4,
+  "outcome": "Blues",
+  "outcome_index": 1,
+  "pnl_100": null,
+  "question": "Predators vs. Blues",
+  "result": null,
+  "sharp_usd": 6846.12,
+  "sport": "nhl",
+  "url": "https://polymarket.com/event/nhl-nsh-stl-2026-12-06"
  }
 ]
