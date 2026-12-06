@@ -21577,48 +21577,97 @@
   }
  },
  {
-  "alerted_at": "2026-12-06T15:50:18.356651+00:00",
+  "alerted_at": "2026-12-06T15:50:43.213105+00:00",
   "cid": "0x0171795fa1ea55729734dc9d459d50690c000000000000000000000000000000",
-  "delay_s": -15,
+  "delay_s": 10,
   "elite_n": 1025,
   "elite_price": 0.3331,
   "elite_roi": 0.1921,
   "elite_ts": "2026-12-06T15:50:33+00:00",
-  "elite_usd": 432.48,
+  "elite_usd": 2432.48,
   "elite_wallets": [
-   "0x80bac5c17aec3f5b3d0f01166b639cd453a02e78"
+   "0x80bac5c17aec3f5b3d0f01166b639cd453a02e78",
+   "0xe16d3f2a5807999b358affd9445c3a09e45e5e30"
   ],
   "event_title": "Dota 2: OG vs 1win (BO3) - DreamLeague Group Stage",
-  "fill_price": 0.29,
-  "fill_usd_available": 917.12,
+  "fill_price": 0.3,
+  "fill_usd_available": 130.26,
   "grade": "B",
-  "id": "0x0171795f-0-1796572218",
+  "id": "0x0171795f-0-1796572243",
   "idx": 0,
   "market_type": "child_moneyline",
   "pick": "OG (Map 2)",
   "pnl_100": null,
+  "replaced_scan_fill": 0.29,
   "result": null,
+  "source": "live",
   "sport": "dota2",
   "url": "https://polymarket.com/event/dota2-og-1win-2026-12-06",
   "venues": {
    "kalshi": {
-    "ask": 0.3,
-    "ask_size": 190.0,
-    "fee": 0.0147,
+    "ask": 0.32,
+    "ask_size": 414.0,
+    "fee": 0.0152,
     "status": "ok",
     "team": "OG",
     "ticker": "KXDOTA2MAP-26DEC0609301WINOG-2-OG",
     "url": "https://kalshi.com/markets/kxdota2map"
    },
    "pmus": {
-    "ask": 0.33,
-    "fee": 0.021,
+    "ask": 0.37,
+    "fee": 0.0221,
     "market": "astatc-dota2-og-1win-2026-12-06-game2",
-    "raw_ask": 0.33,
-    "raw_bid": 0.27,
+    "raw_ask": 0.37,
+    "raw_bid": 0.36,
     "side": 0,
     "status": "ok",
     "url": "https://polymarket.us/event/dota2-og-1win-2026-12-06"
+   }
+  }
+ },
+ {
+  "a_at": "2026-12-06T16:00:23.645687+00:00",
+  "a_elites": 2,
+  "a_price": 0.66,
+  "alerted_at": "2026-12-06T15:55:47.415323+00:00",
+  "cid": "0x015c469eced90c0591321a1bf7870748fb000000000000000000000000000000",
+  "delay_s": 181,
+  "elite_n": 532,
+  "elite_price": 0.72,
+  "elite_roi": 0.124,
+  "elite_ts": "2026-12-06T15:52:46+00:00",
+  "elite_usd": 36542.4,
+  "elite_wallets": [
+   "0x5b100dbef7ec223acf02717598789ef90b679659",
+   "0x87da2f16cf98af9b3e2f6ba6d9c4c470815b53d1",
+   "0xe16d3f2a5807999b358affd9445c3a09e45e5e30"
+  ],
+  "event_title": "Dota 2: PARIVISION vs Aurora (BO3) - DreamLeague Group Stage",
+  "fill_price": 0.67,
+  "fill_usd_available": 7909.14,
+  "grade": "A",
+  "id": "0x015c469e-0-1796572547",
+  "idx": 0,
+  "market_type": "child_moneyline",
+  "pick": "PARIVISION (Map 2)",
+  "pnl_100": null,
+  "result": null,
+  "source": "live",
+  "sport": "dota2",
+  "url": "https://polymarket.com/event/dota2-pari-aur1-2026-12-06",
+  "venues": {
+   "kalshi": {
+    "ask": 0.68,
+    "ask_size": 215.0,
+    "fee": 0.0152,
+    "status": "ok",
+    "team": "PARIVISION",
+    "ticker": "KXDOTA2MAP-26DEC060930AURPARI-2-PARI",
+    "url": "https://kalshi.com/markets/kxdota2map"
+   },
+   "pmus": {
+    "reason": "404 Client Error: Not Found for url: https://gateway.polymarket.us/v1/events/slug/dota2-pari-aur1-2026-12-06",
+    "status": "not_listed"
    }
   }
  }
