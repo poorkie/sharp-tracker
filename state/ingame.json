@@ -20089,8 +20089,8 @@
   "idx": 0,
   "market_type": "child_moneyline",
   "pick": "GamerLegion (Map 2)",
-  "pnl_100": null,
-  "result": null,
+  "pnl_100": 49.25,
+  "result": "WIN",
   "source": "live",
   "sport": "dota2",
   "url": "https://polymarket.com/event/dota2-gl-frogli-2026-12-05",
@@ -20099,6 +20099,7 @@
     "ask": 0.66,
     "ask_size": 25.0,
     "fee": 0.0157,
+    "pnl_100": 47.99,
     "status": "ok",
     "team": "GamerLegion",
     "ticker": "KXDOTA2MAP-26DEC051300FROGL-2-GL",
@@ -20511,6 +20512,54 @@
     "side": 0,
     "status": "ok",
     "url": "https://polymarket.us/event/cbb-smu-depaul-2026-12-05"
+   }
+  }
+ },
+ {
+  "alerted_at": "2026-12-06T00:34:50.892868+00:00",
+  "cid": "0x2476e198ad79d4f8b6ce9c1ff6556ee50eb865a55dbe50fd102d9e39cd5d45fa",
+  "delay_s": 98,
+  "elite_n": 25,
+  "elite_price": 0.63,
+  "elite_roi": 0.1595,
+  "elite_ts": "2026-12-06T00:33:12+00:00",
+  "elite_usd": 17702.45,
+  "elite_wallets": [
+   "0xaacac528e8af87ca25809824b384e169b558f5d5",
+   "0xd6a3f0ec6c4a8ad680d580610c82ca57ff139489"
+  ],
+  "event_title": "Celtics vs. Pistons",
+  "fill_price": 0.62,
+  "fill_usd_available": 6036.49,
+  "grade": "B",
+  "id": "0x2476e198-0-1796517290",
+  "idx": 0,
+  "market_type": "moneyline",
+  "pick": "Celtics",
+  "pnl_100": null,
+  "result": null,
+  "source": "live",
+  "sport": "nba",
+  "url": "https://polymarket.com/event/nba-bos-det-2026-12-05",
+  "venues": {
+   "kalshi": {
+    "ask": 0.63,
+    "ask_size": 414221.78,
+    "fee": 0.0163,
+    "status": "ok",
+    "team": "Boston",
+    "ticker": "KXNBAGAME-26DEC05BOSDET-BOS",
+    "url": "https://kalshi.com/markets/kxnbagame"
+   },
+   "pmus": {
+    "ask": 0.63,
+    "fee": 0.0221,
+    "market": "aec-nba-bos-det-2026-12-05",
+    "raw_ask": 0.63,
+    "raw_bid": 0.62,
+    "side": 0,
+    "status": "ok",
+    "url": "https://polymarket.us/event/nba-bos-det-2026-12-05"
    }
   }
  }
