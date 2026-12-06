@@ -1,6 +1,6 @@
 # Sharp Tracker: graded record
 
-Updated 2026-12-06 21:40 UTC. Every alert is logged at the price when it fired and graded automatically, losses included. CLV = price at game start minus alert price; consistently positive CLV is the strongest sign of real edge.
+Updated 2026-12-06 21:50 UTC. Every alert is logged at the price when it fired and graded automatically, losses included. CLV = price at game start minus alert price; consistently positive CLV is the strongest sign of real edge.
 
 ## Overall
 | | Record | Units ($100 = 1u) | ROI | Avg CLV | Beat close | Pending |
@@ -30,7 +30,7 @@ Updated 2026-12-06 21:40 UTC. Every alert is logged at the price when it fired a
 ## Last 50 alerts
 | Alerted (UTC) | Sport | Pick | Entry | Close | Books fair | Sharps | Result |
 |---|---|---|---|---|---|---|---|
-| 2026-12-06 21:30 | NHL | [Blues: Predators vs. Blues](https://polymarket.com/event/nhl-nsh-stl-2026-12-06) | 0.56 | 0.56 | 59% | 4 / $6,846 | pending |
+| 2026-12-06 21:30 | NHL | [Blues: Predators vs. Blues](https://polymarket.com/event/nhl-nsh-stl-2026-12-06) | 0.56 | 0.54 | 59% | 4 / $6,846 | pending |
 | 2026-12-06 20:10 | NFL | [Broncos -17.5: Dolphins vs. Broncos](https://polymarket.com/event/nfl-mia-den-2026-12-06) | 0.47 | 0.47 | – | 3 / $11,455 | pending |
 | 2026-12-06 19:40 | NHL | [Canadiens: Senators vs. Canadiens](https://polymarket.com/event/nhl-ott-mon-2026-12-06) | 0.54 | 0.54 | 52% | 3 / $3,968 | pending |
 | 2026-12-06 16:40 | NFL | [49ers -7.5: 49ers vs. Giants](https://polymarket.com/event/nfl-sf-nyg-2026-12-06) | 0.47 | 0.47 | – | 3 / $7,245 | WIN (+111) |
