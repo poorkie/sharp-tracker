@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T00:51:49.885474+00:00",
+ "updated": "2026-12-06T10:01:42.697802+00:00",
  "meta": {
   "credits_remaining": 16239,
   "fb_backtest": {
@@ -117,37 +117,40 @@
  },
  "nba": {
   "record": {
-   "n": 0,
+   "n": 1,
    "w": 0,
-   "l": 0,
-   "units": 0,
-   "roi": 0.0,
-   "expected_w": 0,
-   "pending": 1
+   "l": 1,
+   "units": -1.0,
+   "roi": -1.0,
+   "expected_w": 0.08,
+   "pending": 0
   },
   "by_market": {
    "First Basket": {
-    "n": 0,
+    "n": 1,
     "w": 0,
-    "l": 0,
-    "units": 0,
-    "roi": 0.0,
-    "expected_w": 0,
-    "pending": 1
+    "l": 1,
+    "units": -1.0,
+    "roi": -1.0,
+    "expected_w": 0.08,
+    "pending": 0
    }
   },
   "by_book": {
    "BetMGM": {
-    "n": 0,
+    "n": 1,
     "w": 0,
-    "l": 0,
-    "units": 0,
-    "roi": 0.0,
-    "expected_w": 0,
-    "pending": 1
+    "l": 1,
+    "units": -1.0,
+    "roi": -1.0,
+    "expected_w": 0.08,
+    "pending": 0
    }
   },
-  "open": [
+  "open": [],
+  "board": [],
+  "scanned_at": "2026-12-05T23:45:29.872646+00:00",
+  "recent": [
    {
     "book": "betmgm",
     "book_name": "BetMGM",
@@ -173,228 +176,12 @@
      "FanDuel": 1000,
      "Fanatics": 900
     },
-    "result": null,
+    "result": "LOSS",
     "sources": 6,
     "sport": "nba",
     "start": "2026-12-06T03:10:00Z",
     "stat": "First Basket"
    }
-  ],
-  "board": [
-   {
-    "event_id": "c831f17ecf92e2899770e70dd077daad",
-    "game": "Memphis Grizzlies @ Portland Trail Blazers",
-    "model": {
-     "home_first": 0.5273,
-     "jumpers": {
-      "Memphis Grizzlies": "Zach Edey",
-      "Portland Trail Blazers": "Donovan Clingan"
-     },
-     "starters": {
-      "Memphis Grizzlies": [
-       "Cedric Coward",
-       "Jaylen Wells",
-       "Zach Edey",
-       "Ty Jerome",
-       "Kris Murray"
-      ],
-      "Portland Trail Blazers": [
-       "Toumani Camara",
-       "Sidy Cissoko",
-       "Donovan Clingan",
-       "Deni Avdija",
-       "Ja Morant"
-      ]
-     },
-     "tip_home": 0.6164
-    },
-    "players": [
-     {
-      "player": "Ty Jerome",
-      "player_first_basket": {
-       "best": {
-        "book": "draftkings",
-        "book_name": "DraftKings",
-        "books_ex": 0.1431,
-        "ev": -0.0515,
-        "fair_ex": 0.1431,
-        "n": 6,
-        "price": 563
-       },
-       "books": 0.1411,
-       "fair": 0.1411,
-       "model": 0.1002,
-       "n": 7
-      }
-     },
-     {
-      "player": "Deni Avdija",
-      "player_first_basket": {
-       "best": {
-        "book": "fanduel",
-        "book_name": "FanDuel",
-        "books_ex": 0.1275,
-        "ev": -0.1074,
-        "fair_ex": 0.1275,
-        "n": 6,
-        "price": 600
-       },
-       "books": 0.1257,
-       "fair": 0.1257,
-       "model": 0.1789,
-       "n": 7
-      }
-     },
-     {
-      "player": "Zach Edey",
-      "player_first_basket": {
-       "best": {
-        "book": "betmgm",
-        "book_name": "BetMGM",
-        "books_ex": 0.1066,
-        "ev": -0.0943,
-        "fair_ex": 0.1066,
-        "n": 6,
-        "price": 750
-       },
-       "books": 0.1054,
-       "fair": 0.1054,
-       "model": 0.1165,
-       "n": 7
-      }
-     },
-     {
-      "player": "Ja Morant",
-      "player_first_basket": {
-       "best": {
-        "book": "fanduel",
-        "book_name": "FanDuel",
-        "books_ex": 0.1066,
-        "ev": -0.0936,
-        "fair_ex": 0.1066,
-        "n": 6,
-        "price": 750
-       },
-       "books": 0.1045,
-       "fair": 0.1045,
-       "model": 0.1229,
-       "n": 7
-      }
-     },
-     {
-      "player": "Cedric Coward",
-      "player_first_basket": {
-       "best": {
-        "book": "draftkings",
-        "book_name": "DraftKings",
-        "books_ex": 0.1042,
-        "ev": 0.0216,
-        "fair_ex": 0.1042,
-        "n": 6,
-        "price": 880
-       },
-       "books": 0.102,
-       "fair": 0.102,
-       "model": 0.1049,
-       "n": 7
-      }
-     },
-     {
-      "player": "Donovan Clingan",
-      "player_first_basket": {
-       "best": {
-        "book": "fanduel",
-        "book_name": "FanDuel",
-        "books_ex": 0.095,
-        "ev": -0.0974,
-        "fair_ex": 0.095,
-        "n": 6,
-        "price": 850
-       },
-       "books": 0.0932,
-       "fair": 0.0932,
-       "model": 0.0965,
-       "n": 7
-      }
-     },
-     {
-      "player": "Jaylen Wells",
-      "player_first_basket": {
-       "best": {
-        "book": "fanduel",
-        "book_name": "FanDuel",
-        "books_ex": 0.0933,
-        "ev": 0.0267,
-        "fair_ex": 0.0933,
-        "n": 6,
-        "price": 1000
-       },
-       "books": 0.0871,
-       "fair": 0.0871,
-       "model": 0.0823,
-       "n": 7
-      }
-     },
-     {
-      "player": "Toumani Camara",
-      "player_first_basket": {
-       "best": {
-        "book": "draftkings",
-        "book_name": "DraftKings",
-        "books_ex": 0.083,
-        "ev": -0.0702,
-        "fair_ex": 0.083,
-        "n": 6,
-        "price": 1020
-       },
-       "books": 0.0821,
-       "fair": 0.0821,
-       "model": 0.0778,
-       "n": 7
-      }
-     },
-     {
-      "player": "Sidy Cissoko",
-      "player_first_basket": {
-       "best": {
-        "book": "draftkings",
-        "book_name": "DraftKings",
-        "books_ex": 0.0818,
-        "ev": 0.0637,
-        "fair_ex": 0.0818,
-        "n": 6,
-        "price": 1200
-       },
-       "books": 0.0797,
-       "fair": 0.0797,
-       "model": 0.0483,
-       "n": 7
-      }
-     },
-     {
-      "player": "Kris Murray",
-      "player_first_basket": {
-       "best": {
-        "book": "betmgm",
-        "book_name": "BetMGM",
-        "books_ex": 0.082,
-        "ev": 0.1487,
-        "fair_ex": 0.082,
-        "n": 6,
-        "price": 1300
-       },
-       "books": 0.0792,
-       "fair": 0.0792,
-       "model": 0.0663,
-       "n": 7
-      }
-     }
-    ],
-    "sport": "nba",
-    "start": "2026-12-06T03:10:00Z"
-   }
-  ],
-  "scanned_at": "2026-12-05T23:45:29.872646+00:00",
-  "recent": []
+  ]
  }
 }
