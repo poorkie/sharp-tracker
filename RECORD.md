@@ -1,6 +1,6 @@
 # Sharp Tracker: graded record
 
-Updated 2026-12-06 23:30 UTC. Every alert is logged at the price when it fired and graded automatically, losses included. CLV = price at game start minus alert price; consistently positive CLV is the strongest sign of real edge.
+Updated 2026-12-06 23:40 UTC. Every alert is logged at the price when it fired and graded automatically, losses included. CLV = price at game start minus alert price; consistently positive CLV is the strongest sign of real edge.
 
 ## Overall
 | | Record | Units ($100 = 1u) | ROI | Avg CLV | Beat close | Pending |
@@ -31,7 +31,7 @@ Updated 2026-12-06 23:30 UTC. Every alert is logged at the price when it fired a
 | Alerted (UTC) | Sport | Pick | Entry | Close | Books fair | Sharps | Result |
 |---|---|---|---|---|---|---|---|
 | 2026-12-06 22:40 | NBA | [Cavaliers +2.5: Magic vs. Cavaliers](https://polymarket.com/event/nba-orl-cle-2026-12-06) | 0.58 | 0.58 | – | 3 / $7,926 | pending |
-| 2026-12-06 22:30 | NBA | [Timberwolves: Clippers vs. Timberwolves](https://polymarket.com/event/nba-lac-min-2026-12-06) | 0.69 | 0.69 | 69% | 4 / $8,433 | pending |
+| 2026-12-06 22:30 | NBA | [Timberwolves: Clippers vs. Timberwolves](https://polymarket.com/event/nba-lac-min-2026-12-06) | 0.69 | 0.68 | 69% | 4 / $8,433 | pending |
 | 2026-12-06 22:30 | NBA | [Knicks: Wizards vs. Knicks](https://polymarket.com/event/nba-was-nyk-2026-12-06) | 0.77 | 0.77 | 76% | 3 / $2,918 | pending |
 | 2026-12-06 21:30 | NHL | [Blues: Predators vs. Blues](https://polymarket.com/event/nhl-nsh-stl-2026-12-06) | 0.56 | 0.54 | 59% | 4 / $6,846 | pending |
 | 2026-12-06 20:10 | NFL | [Broncos -17.5: Dolphins vs. Broncos](https://polymarket.com/event/nfl-mia-den-2026-12-06) | 0.47 | 0.47 | – | 3 / $11,455 | pending |
