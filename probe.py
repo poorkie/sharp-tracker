@@ -5,7 +5,7 @@ out = []; p = out.append
 ser = requests.get(f"{K}/series", params={"category": "Sports"}, timeout=30).json().get("series") or []
 td = [x for x in ser if re.search(r"touchdown|TD", x.get("title", "") + x["ticker"], re.I) and "NFL" in (x.get("title", "") + x["ticker"]).upper()]
 for x in td: p(f"- {x['ticker']} | {x['title']}")
-for x in td[:3]:
+for x in [y for y in td if y["ticker"] in ("KXNFLANYTD", "KXNFLTD", "KXNFLTDPROT")]:
     r = requests.get(f"{K}/markets", params={"series_ticker": x["ticker"], "status": "settled", "limit": 3}, timeout=30).json()
     ms = r.get("markets") or []
     p(f"\n{x['ticker']}: settled sample {len(ms)}, cursor {bool(r.get('cursor'))}")
