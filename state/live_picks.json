@@ -2547,6 +2547,9 @@
   }
  },
  {
+  "a_at": "2026-12-06T11:10:35.552553+00:00",
+  "a_elites": 2,
+  "a_price": 0.6,
   "alerted_at": "2026-12-06T11:05:31.421339+00:00",
   "cid": "0x012a54bb32831a9656bf4db40e0ac8b1de000000000000000000000000000000",
   "delay_s": 71,
@@ -2554,14 +2557,15 @@
   "elite_price": 0.58,
   "elite_roi": 0.0843,
   "elite_ts": "2026-12-06T11:04:20+00:00",
-  "elite_usd": 5371.33,
+  "elite_usd": 5677.42,
   "elite_wallets": [
-   "0xe16d3f2a5807999b358affd9445c3a09e45e5e30"
+   "0xe16d3f2a5807999b358affd9445c3a09e45e5e30",
+   "0x80bac5c17aec3f5b3d0f01166b639cd453a02e78"
   ],
   "event_title": "Dota 2: Natus Vincere vs Xtreme Gaming (BO3) - DreamLeague Group Stage",
   "fill_price": 0.6,
   "fill_usd_available": 37.68,
-  "grade": "B",
+  "grade": "A",
   "id": "0x012a54bb-0-1796555131",
   "idx": 0,
   "market_type": "child_moneyline",
@@ -2590,6 +2594,98 @@
     "side": 0,
     "status": "ok",
     "url": "https://polymarket.us/event/dota2-navi-xtreme-2026-12-06"
+   }
+  }
+ },
+ {
+  "a_at": "2026-12-06T11:10:35.552553+00:00",
+  "a_elites": 2,
+  "a_price": 0.65,
+  "alerted_at": "2026-12-06T11:10:35.552553+00:00",
+  "cid": "0x01de4185d6788b94b7393c70ee73f71364000000000000000000000000000000",
+  "delay_s": 239,
+  "elite_n": 532,
+  "elite_price": 0.63,
+  "elite_roi": 0.124,
+  "elite_ts": "2026-12-06T11:06:36+00:00",
+  "elite_usd": 19119.87,
+  "elite_wallets": [
+   "0x5b100dbef7ec223acf02717598789ef90b679659",
+   "0xe16d3f2a5807999b358affd9445c3a09e45e5e30"
+  ],
+  "event_title": "Dota 2: Team Liquid vs Team Yandex (BO3) - DreamLeague Group Stage",
+  "fill_price": 0.65,
+  "fill_usd_available": 2646.65,
+  "grade": "A",
+  "id": "0x01de4185-1-1796555435",
+  "idx": 1,
+  "market_type": "child_moneyline",
+  "pick": "Team Yandex (Map 1)",
+  "pnl_100": null,
+  "result": null,
+  "source": "live",
+  "sport": "dota2",
+  "url": "https://polymarket.com/event/dota2-liquid-ty-2026-12-06",
+  "venues": {
+   "kalshi": {
+    "ask": 0.68,
+    "ask_size": 1053.01,
+    "fee": 0.0152,
+    "status": "ok",
+    "team": "Team Yandex",
+    "ticker": "KXDOTA2MAP-26DEC060600TYLIQUID-1-TY",
+    "url": "https://kalshi.com/markets/kxdota2map"
+   },
+   "pmus": {
+    "ask": 0.67,
+    "fee": 0.021,
+    "market": "astatc-dota2-liquid-ty-2026-12-06-game1",
+    "raw_ask": 0.37,
+    "raw_bid": 0.33,
+    "side": 1,
+    "status": "ok",
+    "url": "https://polymarket.us/event/dota2-liquid-ty-2026-12-06"
+   }
+  }
+ },
+ {
+  "alerted_at": "2026-12-06T11:10:35.552553+00:00",
+  "cid": "0x018aa856ce7bab92df5be7f6ea010acf72000000000000000000000000000000",
+  "delay_s": 138,
+  "elite_n": 2226,
+  "elite_price": 0.5997,
+  "elite_roi": 0.0843,
+  "elite_ts": "2026-12-06T11:08:17+00:00",
+  "elite_usd": 2000.0,
+  "elite_wallets": [
+   "0xe16d3f2a5807999b358affd9445c3a09e45e5e30"
+  ],
+  "event_title": "Dota 2: RISE vs Team Tidebound (BO3) - DreamLeague Group Stage",
+  "fill_price": 0.59,
+  "fill_usd_available": 5599.72,
+  "grade": "B",
+  "id": "0x018aa856-0-1796555435",
+  "idx": 0,
+  "market_type": "child_moneyline",
+  "pick": "RISE (Map 1)",
+  "pnl_100": null,
+  "result": null,
+  "source": "live",
+  "sport": "dota2",
+  "url": "https://polymarket.com/event/dota2-rise1-tt2-2026-12-06",
+  "venues": {
+   "kalshi": {
+    "ask": 0.6,
+    "ask_size": 75.0,
+    "fee": 0.0168,
+    "status": "ok",
+    "team": "RISE",
+    "ticker": "KXDOTA2MAP-26DEC060600TTRISE-1-RISE",
+    "url": "https://kalshi.com/markets/kxdota2map"
+   },
+   "pmus": {
+    "reason": "404 Client Error: Not Found for url: https://gateway.polymarket.us/v1/events/slug/dota2-rise1-tt2-2026-12-06",
+    "status": "not_listed"
    }
   }
  }
