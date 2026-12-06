@@ -1,6 +1,7 @@
 {
- "credits_remaining": 15723,
+ "credits_remaining": 15451,
  "dispersion": {
+  "player_anytime_td": 1.0,
   "player_assists": 1.08,
   "player_pass_yds": 18.0,
   "player_points": 2.91,
@@ -13,109 +14,125 @@
  },
  "ladders": [
   {
-   "best_ev": 1.7532,
+   "best_ev": 1.9204,
    "game": "Orlando Magic @ Cleveland Cavaliers",
-   "main_line": 34.5,
-   "main_p": 0.5071,
+   "main_line": 35.5,
+   "main_p": 0.481,
    "market": "player_points_rebounds_assists",
-   "mean": 35.48,
+   "mean": 35.82,
    "player": "Donovan Mitchell",
    "rungs": [
     {
      "book": {
-      "book": "betrivers",
-      "p": 0.726,
-      "price": -265
+      "book": "draftkings",
+      "p": 0.8765,
+      "price": -710
      },
-     "fair": 0.7052,
+     "fair": 0.8739,
+     "line": 24.5,
+     "pmus": {
+      "buy": false,
+      "cost": 0.8082,
+      "ev": 0.0813,
+      "size": null,
+      "thin": true
+     },
+     "x": 25
+    },
+    {
+     "book": {
+      "book": "draftkings",
+      "p": 0.7214,
+      "price": -259
+     },
+     "fair": 0.7168,
      "kalshi": {
       "buy": false,
-      "cost": 0.7728,
-      "ev": -0.0875,
-      "size": 19.0
+      "cost": 0.7438,
+      "ev": -0.0363,
+      "size": 1679.0
      },
      "line": 29.5,
      "pmus": {
       "buy": false,
       "cost": 0.7422,
-      "ev": -0.0499,
+      "ev": -0.0342,
       "size": null
      },
      "x": 30
     },
     {
      "book": {
-      "book": "fanduel",
-      "p": 0.5305,
-      "price": -113
+      "book": "draftkings",
+      "p": 0.5169,
+      "price": -107
      },
-     "fair": 0.5072,
+     "fair": 0.5207,
      "kalshi": {
       "buy": false,
-      "cost": 0.5474,
-      "ev": -0.0734,
-      "size": 13.25
+      "cost": 0.5375,
+      "ev": -0.0312,
+      "size": 1196.0
      },
      "line": 34.5,
      "pmus": {
       "buy": false,
-      "cost": 0.5275,
-      "ev": -0.0384,
+      "cost": 0.5475,
+      "ev": -0.0489,
       "size": null
      },
      "x": 35
     },
     {
      "book": {
-      "book": "fanduel",
-      "p": 0.3125,
-      "price": 220
+      "book": "draftkings",
+      "p": 0.3106,
+      "price": 222
      },
-     "fair": 0.3217,
+     "fair": 0.3338,
      "kalshi": {
       "buy": false,
-      "cost": 0.325,
-      "ev": -0.0101,
-      "size": 7.75
+      "cost": 0.3352,
+      "ev": -0.0041,
+      "size": 576.0
      },
      "line": 39.5,
      "pmus": {
       "buy": false,
-      "cost": 0.3022,
-      "ev": 0.0645,
-      "size": null,
-      "thin": true
+      "cost": 0.3231,
+      "ev": 0.0332,
+      "size": null
      },
      "x": 40
     },
     {
      "book": {
-      "book": "fanduel",
-      "p": 0.1613,
-      "price": 520
+      "book": "draftkings",
+      "p": 0.1656,
+      "price": 504
      },
-     "fair": 0.1811,
+     "fair": 0.19,
      "line": 44.5,
      "pmus": {
       "buy": false,
       "cost": 0.1962,
-      "ev": -0.077,
+      "ev": -0.0317,
       "size": null
      },
      "x": 45
     },
     {
      "book": {
-      "book": "fanduel",
-      "p": 0.0769,
-      "price": 1200
+      "book": "draftkings",
+      "p": 0.0833,
+      "price": 1100
      },
-     "fair": 0.0914,
+     "fair": 0.097,
      "line": 49.5,
      "pmus": {
       "buy": false,
       "cost": 0.0332,
-      "ev": 1.7532,
+      "ev": 1.9204,
       "size": null
      },
      "x": 50
@@ -126,48 +143,268 @@
    "stat": "Pts+Reb+Ast"
   },
   {
-   "best_ev": 1.3546,
-   "game": "Phoenix Suns @ Houston Rockets",
-   "main_line": 25.5,
+   "best_ev": 1.6128,
+   "game": "Los Angeles Clippers @ Minnesota Timberwolves",
+   "main_line": 27.5,
    "main_p": 0.5046,
-   "market": "player_points",
-   "mean": 26.4,
-   "player": "Devin Booker",
+   "market": "player_points_rebounds_assists",
+   "mean": 28.4,
+   "player": "Darius Garland",
    "rungs": [
     {
      "book": {
       "book": "draftkings",
-      "p": 0.9324,
-      "price": -1380
+      "p": 0.863,
+      "price": -630
      },
-     "fair": 0.9309,
+     "fair": 0.8391,
+     "kalshi": {
+      "buy": false,
+      "cost": 0.8494,
+      "ev": -0.0121,
+      "size": 1932.0
+     },
+     "line": 19.5,
+     "pmus": {
+      "buy": false,
+      "cost": 0.8362,
+      "ev": 0.0035,
+      "size": null
+     },
+     "x": 20
+    },
+    {
+     "book": {
+      "book": "betrivers",
+      "p": 0.6667,
+      "price": -200
+     },
+     "fair": 0.6397,
+     "kalshi": {
+      "buy": false,
+      "cost": 0.6463,
+      "ev": -0.0101,
+      "size": 1137.15
+     },
+     "line": 24.5,
+     "pmus": {
+      "buy": false,
+      "cost": 0.6556,
+      "ev": -0.0242,
+      "size": null
+     },
+     "x": 25
+    },
+    {
+     "book": {
+      "book": "betmgm",
+      "p": 0.4348,
+      "price": 130
+     },
+     "fair": 0.4176,
+     "kalshi": {
+      "buy": false,
+      "cost": 0.4168,
+      "ev": 0.0019,
+      "size": 720.0
+     },
+     "line": 29.5,
+     "pmus": {
+      "buy": false,
+      "cost": 0.4366,
+      "ev": -0.0436,
+      "size": null
+     },
+     "x": 30
+    },
+    {
+     "book": {
+      "book": "betmgm",
+      "p": 0.2273,
+      "price": 340
+     },
+     "fair": 0.2348,
+     "kalshi": {
+      "buy": false,
+      "cost": 0.232,
+      "ev": 0.0121,
+      "size": 412.28
+     },
+     "line": 34.5,
+     "pmus": {
+      "buy": false,
+      "cost": 0.2389,
+      "ev": -0.0171,
+      "size": null
+     },
+     "x": 35
+    },
+    {
+     "book": {
+      "book": "betmgm",
+      "p": 0.1081,
+      "price": 825
+     },
+     "fair": 0.1155,
+     "line": 39.5,
+     "pmus": {
+      "buy": false,
+      "cost": 0.0442,
+      "ev": 1.6128,
+      "size": null
+     },
+     "x": 40
+    },
+    {
+     "book": {
+      "book": "williamhill_us",
+      "p": 0.0541,
+      "price": 1750
+     },
+     "fair": 0.0505,
+     "line": 44.5,
+     "pmus": {
+      "buy": false,
+      "cost": 0.0442,
+      "ev": 0.1428,
+      "size": null,
+      "thin": true
+     },
+     "x": 45
+    }
+   ],
+   "sport": "nba",
+   "start": "2026-12-07T00:10:00Z",
+   "stat": "Pts+Reb+Ast"
+  },
+  {
+   "best_ev": 1.4894,
+   "game": "Orlando Magic @ Cleveland Cavaliers",
+   "main_line": 1.5,
+   "main_p": 0.5653,
+   "market": "player_assists",
+   "mean": 1.93,
+   "player": "Jarrett Allen",
+   "rungs": [
+    {
+     "book": {
+      "book": "draftkings",
+      "p": 0.6047,
+      "price": -153
+     },
+     "fair": 0.5647,
+     "line": 1.5,
+     "pmus": {
+      "buy": false,
+      "cost": 0.6264,
+      "ev": -0.0985,
+      "size": null
+     },
+     "x": 2
+    },
+    {
+     "book": {
+      "book": "draftkings",
+      "p": 0.161,
+      "price": 521
+     },
+     "fair": 0.1374,
+     "line": 3.5,
+     "pmus": {
+      "buy": false,
+      "cost": 0.0552,
+      "ev": 1.4894,
+      "size": null,
+      "thin": true
+     },
+     "x": 4
+    },
+    {
+     "book": {
+      "book": "draftkings",
+      "p": 0.0385,
+      "price": 2500
+     },
+     "fair": 0.0182,
+     "line": 5.5,
+     "pmus": {
+      "buy": false,
+      "cost": 0.0332,
+      "ev": -0.4521,
+      "size": null
+     },
+     "x": 6
+    }
+   ],
+   "sport": "nba",
+   "start": "2026-12-06T23:10:00Z",
+   "stat": "Assists"
+  },
+  {
+   "best_ev": 1.2211,
+   "game": "Washington Wizards @ New York Knicks",
+   "main_line": 21.5,
+   "main_p": 0.492,
+   "market": "player_points",
+   "mean": 22.14,
+   "player": "Anthony Davis",
+   "rungs": [
+    {
+     "book": {
+      "book": "fanduel",
+      "p": 0.9859,
+      "price": -7000
+     },
+     "fair": 0.966,
+     "line": 9.5,
+     "pmus": {
+      "buy": false,
+      "cost": 0.9642,
+      "ev": 0.0019,
+      "size": null
+     },
+     "x": 10
+    },
+    {
+     "book": {
+      "book": "draftkings",
+      "p": 0.8478,
+      "price": -557
+     },
+     "fair": 0.8311,
+     "kalshi": {
+      "buy": false,
+      "cost": 0.8494,
+      "ev": -0.0216,
+      "size": 149.69
+     },
      "line": 14.5,
      "pmus": {
       "buy": false,
-      "cost": 0.9732,
-      "ev": -0.0434,
+      "cost": 0.8362,
+      "ev": -0.0061,
       "size": null
      },
      "x": 15
     },
     {
      "book": {
-      "book": "betrivers",
-      "p": 0.7701,
-      "price": -335
+      "book": "draftkings",
+      "p": 0.6139,
+      "price": -159
      },
-     "fair": 0.776,
+     "fair": 0.5944,
      "kalshi": {
       "buy": false,
-      "cost": 0.792,
-      "ev": -0.0202,
-      "size": 1808.62
+      "cost": 0.6168,
+      "ev": -0.0363,
+      "size": 2790.6
      },
      "line": 19.5,
      "pmus": {
       "buy": false,
-      "cost": 0.7895,
-      "ev": -0.0171,
+      "cost": 0.6166,
+      "ev": -0.036,
       "size": null
      },
      "x": 20
@@ -175,43 +412,43 @@
     {
      "book": {
       "book": "draftkings",
-      "p": 0.5726,
-      "price": -134
+      "p": 0.3571,
+      "price": 180
      },
-     "fair": 0.5512,
+     "fair": 0.35,
      "kalshi": {
       "buy": false,
-      "cost": 0.5673,
-      "ev": -0.0283,
-      "size": 61.6
+      "cost": 0.3557,
+      "ev": -0.0161,
+      "size": 14.62
      },
      "line": 24.5,
      "pmus": {
       "buy": false,
-      "cost": 0.5574,
-      "ev": -0.0111,
+      "cost": 0.3647,
+      "ev": -0.0404,
       "size": null
      },
      "x": 25
     },
     {
      "book": {
-      "book": "betrivers",
-      "p": 0.3333,
-      "price": 200
+      "book": "draftkings",
+      "p": 0.1718,
+      "price": 482
      },
-     "fair": 0.3322,
+     "fair": 0.173,
      "kalshi": {
-      "buy": false,
-      "cost": 0.3455,
-      "ev": -0.0386,
-      "size": 1303.5
+      "buy": true,
+      "cost": 0.1589,
+      "ev": 0.0887,
+      "size": 424.35
      },
      "line": 29.5,
      "pmus": {
-      "buy": false,
-      "cost": 0.3439,
-      "ev": -0.0341,
+      "buy": true,
+      "cost": 0.1532,
+      "ev": 0.1292,
       "size": null
      },
      "x": 30
@@ -219,54 +456,296 @@
     {
      "book": {
       "book": "draftkings",
-      "p": 0.1786,
-      "price": 460
+      "p": 0.0714,
+      "price": 1300
      },
-     "fair": 0.1721,
+     "fair": 0.0737,
+     "line": 34.5,
+     "pmus": {
+      "buy": false,
+      "cost": 0.0332,
+      "ev": 1.2211,
+      "size": null,
+      "thin": true
+     },
+     "x": 35
+    }
+   ],
+   "sport": "nba",
+   "start": "2026-12-06T23:10:00Z",
+   "stat": "Points"
+  },
+  {
+   "best_ev": 1.2026,
+   "game": "Washington Wizards @ New York Knicks",
+   "main_line": 33.5,
+   "main_p": 0.498,
+   "market": "player_points_rebounds_assists",
+   "mean": 34.25,
+   "player": "Anthony Davis",
+   "rungs": [
+    {
+     "book": {
+      "book": "draftkings",
+      "p": 0.8571,
+      "price": -600
+     },
+     "fair": 0.8378,
+     "line": 24.5,
+     "pmus": {
+      "buy": false,
+      "cost": 0.8732,
+      "ev": -0.0405,
+      "size": null
+     },
+     "x": 25
+    },
+    {
+     "book": {
+      "book": "draftkings",
+      "p": 0.6885,
+      "price": -221
+     },
+     "fair": 0.6609,
      "kalshi": {
       "buy": false,
-      "cost": 0.1903,
-      "ev": -0.0955,
-      "size": 4.5
+      "cost": 0.6952,
+      "ev": -0.0494,
+      "size": 1224.0
+     },
+     "line": 29.5,
+     "pmus": {
+      "buy": false,
+      "cost": 0.6847,
+      "ev": -0.0348,
+      "size": null
+     },
+     "x": 30
+    },
+    {
+     "book": {
+      "book": "fanduel",
+      "p": 0.4854,
+      "price": 106
+     },
+     "fair": 0.458,
+     "kalshi": {
+      "buy": false,
+      "cost": 0.4874,
+      "ev": -0.0603,
+      "size": 923.08
      },
      "line": 34.5,
      "pmus": {
       "buy": false,
-      "cost": 0.164,
-      "ev": 0.0496,
+      "cost": 0.4873,
+      "ev": -0.0601,
       "size": null
      },
      "x": 35
     },
     {
      "book": {
-      "book": "draftkings",
-      "p": 0.0833,
-      "price": 1100
+      "book": "fanduel",
+      "p": 0.2941,
+      "price": 240
      },
-     "fair": 0.0782,
+     "fair": 0.2791,
+     "kalshi": {
+      "buy": false,
+      "cost": 0.2838,
+      "ev": -0.0166,
+      "size": 6.75
+     },
      "line": 39.5,
      "pmus": {
       "buy": false,
+      "cost": 0.2917,
+      "ev": -0.0433,
+      "size": null
+     },
+     "x": 40
+    },
+    {
+     "book": {
+      "book": "fanduel",
+      "p": 0.1515,
+      "price": 560
+     },
+     "fair": 0.1508,
+     "line": 44.5,
+     "pmus": {
+      "buy": false,
+      "cost": 0.164,
+      "ev": -0.0804,
+      "size": null
+     },
+     "x": 45
+    },
+    {
+     "book": {
+      "book": "fanduel",
+      "p": 0.0714,
+      "price": 1300
+     },
+     "fair": 0.0731,
+     "line": 49.5,
+     "pmus": {
+      "buy": false,
       "cost": 0.0332,
-      "ev": 1.3546,
+      "ev": 1.2026,
       "size": null,
       "thin": true
      },
-     "x": 40
+     "x": 50
     }
    ],
    "sport": "nba",
-   "start": "2026-12-06T20:40:00Z",
-   "stat": "Points"
+   "start": "2026-12-06T23:10:00Z",
+   "stat": "Pts+Reb+Ast"
   },
   {
-   "best_ev": 1.2679,
+   "best_ev": 1.064,
+   "game": "Orlando Magic @ Cleveland Cavaliers",
+   "main_line": 37.5,
+   "main_p": 0.4898,
+   "market": "player_points_rebounds_assists",
+   "mean": 38.03,
+   "player": "Franz Wagner",
+   "rungs": [
+    {
+     "book": {
+      "book": "draftkings",
+      "p": 0.8285,
+      "price": -483
+     },
+     "fair": 0.7856,
+     "kalshi": {
+      "buy": false,
+      "cost": 0.8303,
+      "ev": -0.0539,
+      "size": 1895.84
+     },
+     "line": 29.5,
+     "pmus": {
+      "buy": false,
+      "cost": 0.8269,
+      "ev": -0.05,
+      "size": null
+     },
+     "x": 30
+    },
+    {
+     "book": {
+      "book": "draftkings",
+      "p": 0.6441,
+      "price": -181
+     },
+     "fair": 0.6057,
+     "kalshi": {
+      "buy": false,
+      "cost": 0.6463,
+      "ev": -0.0628,
+      "size": 1134.0
+     },
+     "line": 34.5,
+     "pmus": {
+      "buy": false,
+      "cost": 0.6362,
+      "ev": -0.0479,
+      "size": null
+     },
+     "x": 35
+    },
+    {
+     "book": {
+      "book": "fanduel",
+      "p": 0.431,
+      "price": 132
+     },
+     "fair": 0.415,
+     "kalshi": {
+      "buy": false,
+      "cost": 0.4269,
+      "ev": -0.0278,
+      "size": 295.2
+     },
+     "line": 39.5,
+     "pmus": {
+      "buy": false,
+      "cost": 0.4366,
+      "ev": -0.0494,
+      "size": null
+     },
+     "x": 40
+    },
+    {
+     "book": {
+      "book": "fanduel",
+      "p": 0.2439,
+      "price": 310
+     },
+     "fair": 0.2531,
+     "kalshi": {
+      "buy": false,
+      "cost": 0.2528,
+      "ev": 0.0012,
+      "size": 6.0
+     },
+     "line": 44.5,
+     "pmus": {
+      "buy": false,
+      "cost": 0.2495,
+      "ev": 0.0145,
+      "size": null
+     },
+     "x": 45
+    },
+    {
+     "book": {
+      "book": "fanduel",
+      "p": 0.125,
+      "price": 700
+     },
+     "fair": 0.1384,
+     "line": 49.5,
+     "pmus": {
+      "buy": false,
+      "cost": 0.1424,
+      "ev": -0.028,
+      "size": null
+     },
+     "x": 50
+    },
+    {
+     "book": {
+      "book": "williamhill_us",
+      "p": 0.0625,
+      "price": 1500
+     },
+     "fair": 0.0685,
+     "line": 54.5,
+     "pmus": {
+      "buy": false,
+      "cost": 0.0332,
+      "ev": 1.064,
+      "size": null,
+      "thin": true
+     },
+     "x": 55
+    }
+   ],
+   "sport": "nba",
+   "start": "2026-12-06T23:10:00Z",
+   "stat": "Pts+Reb+Ast"
+  },
+  {
+   "best_ev": 0.9969,
    "game": "Los Angeles Lakers @ Oklahoma City Thunder",
-   "main_line": 21.5,
-   "main_p": 0.4964,
+   "main_line": 20.5,
+   "main_p": 0.5198,
    "market": "player_points",
-   "mean": 22.23,
+   "mean": 21.69,
    "player": "Austin Reaves",
    "rungs": [
     {
@@ -275,12 +754,12 @@
       "p": 0.9804,
       "price": -5000
      },
-     "fair": 0.9669,
+     "fair": 0.9614,
      "line": 9.5,
      "pmus": {
       "buy": false,
       "cost": 0.9732,
-      "ev": -0.0065,
+      "ev": -0.0122,
       "size": null
      },
      "x": 10
@@ -288,43 +767,43 @@
     {
      "book": {
       "book": "draftkings",
-      "p": 0.8538,
-      "price": -584
+      "p": 0.84,
+      "price": -525
      },
-     "fair": 0.834,
+     "fair": 0.816,
      "kalshi": {
       "buy": false,
-      "cost": 0.8589,
-      "ev": -0.029,
-      "size": 13.6
+      "cost": 0.8494,
+      "ev": -0.0393,
+      "size": 7678.63
      },
      "line": 14.5,
      "pmus": {
       "buy": false,
       "cost": 0.8455,
-      "ev": -0.0136,
+      "ev": -0.0349,
       "size": null
      },
      "x": 15
     },
     {
      "book": {
-      "book": "fanduel",
-      "p": 0.6,
-      "price": -150
+      "book": "draftkings",
+      "p": 0.6016,
+      "price": -151
      },
-     "fair": 0.5989,
+     "fair": 0.572,
      "kalshi": {
       "buy": false,
-      "cost": 0.6168,
-      "ev": -0.0291,
-      "size": 1320.0
+      "cost": 0.5971,
+      "ev": -0.0421,
+      "size": 1690.12
      },
      "line": 19.5,
      "pmus": {
       "buy": false,
-      "cost": 0.6166,
-      "ev": -0.0288,
+      "cost": 0.6068,
+      "ev": -0.0574,
       "size": null
      },
      "x": 20
@@ -332,37 +811,21 @@
     {
      "book": {
       "book": "fanduel",
-      "p": 0.5495,
-      "price": -122
-     },
-     "fair": 0.5474,
-     "line": 20.5,
-     "novig": {
-      "buy": false,
-      "cost": 0.555,
-      "ev": -0.0138,
-      "size": 11.1
-     },
-     "x": 21
-    },
-    {
-     "book": {
-      "book": "fanduel",
       "p": 0.3333,
       "price": 200
      },
-     "fair": 0.3542,
+     "fair": 0.3291,
      "kalshi": {
       "buy": false,
-      "cost": 0.3557,
-      "ev": -0.0043,
-      "size": 67.32
+      "cost": 0.3455,
+      "ev": -0.0474,
+      "size": 46.86
      },
      "line": 24.5,
      "pmus": {
       "buy": false,
-      "cost": 0.3543,
-      "ev": -0.0004,
+      "cost": 0.3439,
+      "ev": -0.0429,
       "size": null
      },
      "x": 25
@@ -373,18 +836,18 @@
       "p": 0.1515,
       "price": 560
      },
-     "fair": 0.1759,
+     "fair": 0.159,
      "kalshi": {
       "buy": false,
       "cost": 0.1589,
-      "ev": 0.1068,
-      "size": 3.9
+      "ev": 0.0007,
+      "size": 2.7
      },
      "line": 29.5,
      "pmus": {
       "buy": false,
       "cost": 0.164,
-      "ev": 0.0724,
+      "ev": -0.0304,
       "size": null
      },
      "x": 30
@@ -395,12 +858,12 @@
       "p": 0.0667,
       "price": 1400
      },
-     "fair": 0.0753,
+     "fair": 0.0663,
      "line": 34.5,
      "pmus": {
       "buy": false,
       "cost": 0.0332,
-      "ev": 1.2679,
+      "ev": 0.9969,
       "size": null,
       "thin": true
      },
@@ -412,550 +875,54 @@
    "stat": "Points"
   },
   {
-   "best_ev": 1.1512,
-   "game": "Orlando Magic @ Cleveland Cavaliers",
-   "main_line": 37.5,
-   "main_p": 0.4985,
-   "market": "player_points_rebounds_assists",
-   "mean": 38.26,
-   "player": "Franz Wagner",
-   "rungs": [
-    {
-     "book": {
-      "book": "draftkings",
-      "p": 0.8201,
-      "price": -456
-     },
-     "fair": 0.792,
-     "kalshi": {
-      "buy": false,
-      "cost": 0.8303,
-      "ev": -0.0461,
-      "size": 21.32
-     },
-     "line": 29.5,
-     "pmus": {
-      "buy": false,
-      "cost": 0.8362,
-      "ev": -0.0528,
-      "size": null
-     },
-     "x": 30
-    },
-    {
-     "book": {
-      "book": "draftkings",
-      "p": 0.639,
-      "price": -177
-     },
-     "fair": 0.6142,
-     "kalshi": {
-      "buy": false,
-      "cost": 0.6757,
-      "ev": -0.0909,
-      "size": 1.32
-     },
-     "line": 34.5,
-     "pmus": {
-      "buy": false,
-      "cost": 0.6556,
-      "ev": -0.0631,
-      "size": null
-     },
-     "x": 35
-    },
-    {
-     "book": {
-      "book": "betmgm",
-      "p": 0.4167,
-      "price": 140
-     },
-     "fair": 0.4236,
-     "kalshi": {
-      "buy": false,
-      "cost": 0.4472,
-      "ev": -0.0527,
-      "size": 1.29
-     },
-     "line": 39.5,
-     "pmus": {
-      "buy": false,
-      "cost": 0.457,
-      "ev": -0.073,
-      "size": null
-     },
-     "x": 40
-    },
-    {
-     "book": {
-      "book": "betmgm",
-      "p": 0.2309,
-      "price": 333
-     },
-     "fair": 0.2602,
-     "kalshi": {
-      "buy": false,
-      "cost": 0.2735,
-      "ev": -0.0488,
-      "size": 6.5
-     },
-     "line": 44.5,
-     "pmus": {
-      "buy": false,
-      "cost": 0.2495,
-      "ev": 0.0427,
-      "size": null
-     },
-     "x": 45
-    },
-    {
-     "book": {
-      "book": "betmgm",
-      "p": 0.1176,
-      "price": 750
-     },
-     "fair": 0.1433,
-     "line": 49.5,
-     "pmus": {
-      "buy": false,
-      "cost": 0.1424,
-      "ev": 0.0061,
-      "size": null
-     },
-     "x": 50
-    },
-    {
-     "book": {
-      "book": "fanduel",
-      "p": 0.0667,
-      "price": 1400
-     },
-     "fair": 0.0714,
-     "line": 54.5,
-     "pmus": {
-      "buy": false,
-      "cost": 0.0332,
-      "ev": 1.1512,
-      "size": null,
-      "thin": true
-     },
-     "x": 55
-    }
-   ],
-   "sport": "nba",
-   "start": "2026-12-06T23:10:00Z",
-   "stat": "Pts+Reb+Ast"
-  },
-  {
-   "best_ev": 1.0594,
-   "game": "Phoenix Suns @ Houston Rockets",
-   "main_line": 17.5,
-   "main_p": 0.4795,
-   "market": "player_points",
-   "mean": 17.94,
-   "player": "Amen Thompson",
-   "rungs": [
-    {
-     "book": {
-      "book": "betrivers",
-      "p": 0.9259,
-      "price": -1250
-     },
-     "fair": 0.8948,
-     "kalshi": {
-      "buy": false,
-      "cost": 0.9063,
-      "ev": -0.0127,
-      "size": 61.2
-     },
-     "line": 9.5,
-     "pmus": {
-      "buy": false,
-      "cost": 0.9099,
-      "ev": -0.0166,
-      "size": null
-     },
-     "x": 10
-    },
-    {
-     "book": {
-      "book": "betmgm",
-      "p": 0.6875,
-      "price": -220
-     },
-     "fair": 0.6519,
-     "kalshi": {
-      "buy": false,
-      "cost": 0.6952,
-      "ev": -0.0623,
-      "size": 51.0
-     },
-     "line": 14.5,
-     "pmus": {
-      "buy": false,
-      "cost": 0.6847,
-      "ev": -0.0479,
-      "size": null
-     },
-     "x": 15
-    },
-    {
-     "book": {
-      "book": "betmgm",
-      "p": 0.3774,
-      "price": 165
-     },
-     "fair": 0.3738,
-     "kalshi": {
-      "buy": false,
-      "cost": 0.3863,
-      "ev": -0.0324,
-      "size": 37.0
-     },
-     "line": 19.5,
-     "pmus": {
-      "buy": false,
-      "cost": 0.3956,
-      "ev": -0.0552,
-      "size": null
-     },
-     "x": 20
-    },
-    {
-     "book": {
-      "book": "betmgm",
-      "p": 0.16,
-      "price": 525
-     },
-     "fair": 0.174,
-     "kalshi": {
-      "buy": false,
-      "cost": 0.1694,
-      "ev": 0.0269,
-      "size": 4.48
-     },
-     "line": 24.5,
-     "pmus": {
-      "buy": false,
-      "cost": 0.1532,
-      "ev": 0.1355,
-      "size": null,
-      "thin": true
-     },
-     "x": 25
-    },
-    {
-     "book": {
-      "book": "draftkings",
-      "p": 0.0617,
-      "price": 1520
-     },
-     "fair": 0.0684,
-     "line": 29.5,
-     "pmus": {
-      "buy": false,
-      "cost": 0.0332,
-      "ev": 1.0594,
-      "size": null,
-      "thin": true
-     },
-     "x": 30
-    }
-   ],
-   "sport": "nba",
-   "start": "2026-12-06T20:40:00Z",
-   "stat": "Points"
-  },
-  {
-   "best_ev": 0.6976,
-   "game": "Los Angeles Lakers @ Oklahoma City Thunder",
-   "main_line": 32.5,
-   "main_p": 0.483,
-   "market": "player_points",
-   "mean": 32.89,
-   "player": "Luka Doncic",
-   "rungs": [
-    {
-     "book": {
-      "book": "draftkings",
-      "p": 0.8124,
-      "price": -433
-     },
-     "fair": 0.8003,
-     "line": 24.5,
-     "pmus": {
-      "buy": false,
-      "cost": 0.8362,
-      "ev": -0.0429,
-      "size": null
-     },
-     "x": 25
-    },
-    {
-     "book": {
-      "book": "draftkings",
-      "p": 0.6283,
-      "price": -169
-     },
-     "fair": 0.6079,
-     "line": 29.5,
-     "pmus": {
-      "buy": false,
-      "cost": 0.6459,
-      "ev": -0.0588,
-      "size": null
-     },
-     "x": 30
-    },
-    {
-     "book": {
-      "book": "draftkings",
-      "p": 0.5434,
-      "price": -119
-     },
-     "fair": 0.5244,
-     "line": 31.5,
-     "novig": {
-      "buy": false,
-      "cost": 0.53,
-      "ev": -0.0106,
-      "size": 257.59
-     },
-     "x": 32
-    },
-    {
-     "book": {
-      "book": "fanduel",
-      "p": 0.4098,
-      "price": 144
-     },
-     "fair": 0.4035,
-     "line": 34.5,
-     "pmus": {
-      "buy": false,
-      "cost": 0.4162,
-      "ev": -0.0306,
-      "size": null
-     },
-     "x": 35
-    },
-    {
-     "book": {
-      "book": "fanduel",
-      "p": 0.2381,
-      "price": 320
-     },
-     "fair": 0.235,
-     "line": 39.5,
-     "pmus": {
-      "buy": false,
-      "cost": 0.2282,
-      "ev": 0.0297,
-      "size": null
-     },
-     "x": 40
-    },
-    {
-     "book": {
-      "book": "fanduel",
-      "p": 0.1176,
-      "price": 750
-     },
-     "fair": 0.1214,
-     "line": 44.5,
-     "pmus": {
-      "buy": false,
-      "cost": 0.1316,
-      "ev": -0.0775,
-      "size": null
-     },
-     "x": 45
-    },
-    {
-     "book": {
-      "book": "draftkings",
-      "p": 0.0641,
-      "price": 1460
-     },
-     "fair": 0.0564,
-     "line": 49.5,
-     "pmus": {
-      "buy": false,
-      "cost": 0.0332,
-      "ev": 0.6976,
-      "size": null,
-      "thin": true
-     },
-     "x": 50
-    }
-   ],
-   "sport": "nba",
-   "start": "2026-12-07T00:10:00Z",
-   "stat": "Points"
-  },
-  {
-   "best_ev": 0.6698,
-   "game": "Phoenix Suns @ Houston Rockets",
-   "main_line": 36.5,
-   "main_p": 0.4844,
-   "market": "player_points_rebounds_assists",
-   "mean": 36.9,
-   "player": "Alperen Sengun",
-   "rungs": [
-    {
-     "book": {
-      "book": "draftkings",
-      "p": 0.902,
-      "price": -920
-     },
-     "fair": 0.8949,
-     "line": 24.5,
-     "pmus": {
-      "buy": false,
-      "cost": 0.7422,
-      "ev": 0.2058,
-      "size": null,
-      "thin": true
-     },
-     "x": 25
-    },
-    {
-     "book": {
-      "book": "draftkings",
-      "p": 0.7685,
-      "price": -332
-     },
-     "fair": 0.7519,
-     "kalshi": {
-      "buy": false,
-      "cost": 0.792,
-      "ev": -0.0506,
-      "size": 43.68
-     },
-     "line": 29.5,
-     "pmus": {
-      "buy": false,
-      "cost": 0.7706,
-      "ev": -0.0242,
-      "size": null
-     },
-     "x": 30
-    },
-    {
-     "book": {
-      "book": "draftkings",
-      "p": 0.5781,
-      "price": -137
-     },
-     "fair": 0.5629,
-     "kalshi": {
-      "buy": false,
-      "cost": 0.5971,
-      "ev": -0.0572,
-      "size": 49.88
-     },
-     "line": 34.5,
-     "pmus": {
-      "buy": false,
-      "cost": 0.5871,
-      "ev": -0.0412,
-      "size": null
-     },
-     "x": 35
-    },
-    {
-     "book": {
-      "book": "betmgm",
-      "p": 0.3704,
-      "price": 170
-     },
-     "fair": 0.3731,
-     "kalshi": {
-      "buy": false,
-      "cost": 0.3761,
-      "ev": -0.008,
-      "size": 14.76
-     },
-     "line": 39.5,
-     "pmus": {
-      "buy": false,
-      "cost": 0.375,
-      "ev": -0.0051,
-      "size": null
-     },
-     "x": 40
-    },
-    {
-     "book": {
-      "book": "betmgm",
-      "p": 0.1905,
-      "price": 425
-     },
-     "fair": 0.2197,
-     "line": 44.5,
-     "pmus": {
-      "buy": false,
-      "cost": 0.1316,
-      "ev": 0.6698,
-      "size": null,
-      "thin": true
-     },
-     "x": 45
-    }
-   ],
-   "sport": "nba",
-   "start": "2026-12-06T20:40:00Z",
-   "stat": "Pts+Reb+Ast"
-  },
-  {
-   "best_ev": 0.6591,
+   "best_ev": 0.7759,
    "game": "Orlando Magic @ Cleveland Cavaliers",
    "main_line": 20.5,
-   "main_p": 0.4826,
+   "main_p": 0.4966,
    "market": "player_points_rebounds_assists",
-   "mean": 20.96,
+   "mean": 21.23,
    "player": "Jalen Suggs",
    "rungs": [
     {
      "book": {
-      "book": "betrivers",
-      "p": 0.7753,
-      "price": -345
+      "book": "fanduel",
+      "p": 0.8246,
+      "price": -470
      },
-     "fair": 0.79,
+     "fair": 0.8001,
      "kalshi": {
       "buy": false,
-      "cost": 0.8208,
-      "ev": -0.0376,
-      "size": 4033.8
+      "cost": 0.8016,
+      "ev": -0.0019,
+      "size": 1817.0
      },
      "line": 14.5,
      "pmus": {
       "buy": false,
       "cost": 0.8082,
-      "ev": -0.0226,
+      "ev": -0.01,
       "size": null
      },
      "x": 15
     },
     {
      "book": {
-      "book": "betrivers",
-      "p": 0.5238,
-      "price": -110
+      "book": "fanduel",
+      "p": 0.5556,
+      "price": -125
      },
-     "fair": 0.5348,
+     "fair": 0.5488,
      "kalshi": {
       "buy": false,
-      "cost": 0.5574,
-      "ev": -0.0405,
-      "size": 13.5
+      "cost": 0.5474,
+      "ev": 0.0025,
+      "size": 954.0
      },
      "line": 19.5,
      "pmus": {
       "buy": false,
-      "cost": 0.5871,
-      "ev": -0.0891,
+      "cost": 0.5673,
+      "ev": -0.0326,
       "size": null
      },
      "x": 20
@@ -966,18 +933,18 @@
       "p": 0.2941,
       "price": 240
      },
-     "fair": 0.2959,
+     "fair": 0.308,
      "kalshi": {
       "buy": false,
-      "cost": 0.3044,
-      "ev": -0.0279,
-      "size": 7.25
+      "cost": 0.2941,
+      "ev": 0.0474,
+      "size": 7.0
      },
      "line": 24.5,
      "pmus": {
       "buy": false,
       "cost": 0.3126,
-      "ev": -0.0534,
+      "ev": -0.0146,
       "size": null
      },
      "x": 25
@@ -985,31 +952,31 @@
     {
      "book": {
       "book": "fanduel",
-      "p": 0.125,
-      "price": 700
+      "p": 0.1351,
+      "price": 640
      },
-     "fair": 0.1374,
+     "fair": 0.145,
      "line": 29.5,
      "pmus": {
       "buy": false,
       "cost": 0.1424,
-      "ev": -0.0354,
+      "ev": 0.0185,
       "size": null
      },
      "x": 30
     },
     {
      "book": {
-      "book": "fanduel",
-      "p": 0.0556,
-      "price": 1700
+      "book": "draftkings",
+      "p": 0.0617,
+      "price": 1520
      },
-     "fair": 0.0551,
+     "fair": 0.059,
      "line": 34.5,
      "pmus": {
       "buy": false,
       "cost": 0.0332,
-      "ev": 0.6591,
+      "ev": 0.7759,
       "size": null,
       "thin": true
      },
@@ -1021,287 +988,173 @@
    "stat": "Pts+Reb+Ast"
   },
   {
-   "best_ev": 0.5884,
-   "game": "Phoenix Suns @ Houston Rockets",
-   "main_line": 19.5,
-   "main_p": 0.5245,
-   "market": "player_points",
-   "mean": 20.77,
-   "player": "Alperen Sengun",
-   "rungs": [
-    {
-     "book": {
-      "book": "draftkings",
-      "p": 0.951,
-      "price": -1940
-     },
-     "fair": 0.95,
-     "kalshi": {
-      "buy": false,
-      "cost": 0.9533,
-      "ev": -0.0034,
-      "size": 80.75
-     },
-     "line": 9.5,
-     "pmus": {
-      "buy": false,
-      "cost": 0.9462,
-      "ev": 0.004,
-      "size": null
-     },
-     "x": 10
-    },
-    {
-     "book": {
-      "book": "draftkings",
-      "p": 0.7863,
-      "price": -368
-     },
-     "fair": 0.7821,
-     "kalshi": {
-      "buy": false,
-      "cost": 0.8016,
-      "ev": -0.0243,
-      "size": 4164.88
-     },
-     "line": 14.5,
-     "pmus": {
-      "buy": false,
-      "cost": 0.7989,
-      "ev": -0.021,
-      "size": null
-     },
-     "x": 15
-    },
-    {
-     "book": {
-      "book": "draftkings",
-      "p": 0.5349,
-      "price": -115
-     },
-     "fair": 0.5247,
-     "kalshi": {
-      "buy": false,
-      "cost": 0.5574,
-      "ev": -0.0587,
-      "size": 32.4
-     },
-     "line": 19.5,
-     "pmus": {
-      "buy": false,
-      "cost": 0.5673,
-      "ev": -0.0751,
-      "size": null
-     },
-     "x": 20
-    },
-    {
-     "book": {
-      "book": "fanduel",
-      "p": 0.2778,
-      "price": 260
-     },
-     "fair": 0.2877,
-     "kalshi": {
-      "buy": false,
-      "cost": 0.2838,
-      "ev": 0.0136,
-      "size": 1.35
-     },
-     "line": 24.5,
-     "pmus": {
-      "buy": false,
-      "cost": 0.2812,
-      "ev": 0.023,
-      "size": null
-     },
-     "x": 25
-    },
-    {
-     "book": {
-      "book": "fanduel",
-      "p": 0.1111,
-      "price": 800
-     },
-     "fair": 0.1324,
-     "kalshi": {
-      "buy": false,
-      "cost": 0.1169,
-      "ev": 0.1329,
-      "size": 4.29
-     },
-     "line": 29.5,
-     "pmus": {
-      "buy": false,
-      "cost": 0.099,
-      "ev": 0.3377,
-      "size": null,
-      "thin": true
-     },
-     "x": 30
-    },
-    {
-     "book": {
-      "book": "fanduel",
-      "p": 0.0556,
-      "price": 1700
-     },
-     "fair": 0.0527,
-     "line": 34.5,
-     "pmus": {
-      "buy": false,
-      "cost": 0.0332,
-      "ev": 0.5884,
-      "size": null,
-      "thin": true
-     },
-     "x": 35
-    }
-   ],
-   "sport": "nba",
-   "start": "2026-12-06T20:40:00Z",
-   "stat": "Points"
-  },
-  {
-   "best_ev": 0.5544,
+   "best_ev": 0.7754,
    "game": "Washington Wizards @ New York Knicks",
-   "main_line": 5.5,
-   "main_p": 0.4376,
-   "market": "player_assists",
-   "mean": 5.32,
-   "player": "Josh Hart",
+   "main_line": 9.5,
+   "main_p": 0.5051,
+   "market": "player_rebounds",
+   "mean": 9.79,
+   "player": "Anthony Davis",
    "rungs": [
     {
      "book": {
       "book": "fanduel",
-      "p": 0.9859,
-      "price": -7000
+      "p": 0.9167,
+      "price": -1100
      },
-     "fair": 0.9645,
-     "line": 1.5,
-     "pmus": {
-      "buy": false,
-      "cost": 0.9642,
-      "ev": 0.0003,
-      "size": null
-     },
-     "x": 2
-    },
-    {
-     "book": {
-      "book": "betrivers",
-      "p": 0.7701,
-      "price": -335
-     },
-     "fair": 0.766,
+     "fair": 0.903,
      "kalshi": {
       "buy": false,
-      "cost": 0.8112,
-      "ev": -0.0557,
-      "size": 44.0
-     },
-     "line": 3.5,
-     "pmus": {
-      "buy": false,
-      "cost": 0.7706,
-      "ev": -0.0059,
-      "size": null
-     },
-     "x": 4
-    },
-    {
-     "book": {
-      "book": "betrivers",
-      "p": 0.4545,
-      "price": 120
-     },
-     "fair": 0.4378,
-     "kalshi": {
-      "buy": false,
-      "cost": 0.4472,
-      "ev": -0.021,
-      "size": 83.42
+      "cost": 0.9157,
+      "ev": -0.0139,
+      "size": 23.66
      },
      "line": 5.5,
      "pmus": {
       "buy": false,
-      "cost": 0.457,
-      "ev": -0.042,
+      "cost": 0.9008,
+      "ev": 0.0025,
       "size": null
      },
      "x": 6
     },
     {
      "book": {
-      "book": "williamhill_us",
-      "p": 0.2083,
-      "price": 380
+      "book": "fanduel",
+      "p": 0.7368,
+      "price": -280
      },
-     "fair": 0.1763,
+     "fair": 0.7337,
      "kalshi": {
       "buy": false,
-      "cost": 0.2112,
-      "ev": -0.1654,
-      "size": 72.8
+      "cost": 0.7535,
+      "ev": -0.0263,
+      "size": 27.38
      },
      "line": 7.5,
      "pmus": {
       "buy": false,
-      "cost": 0.2176,
-      "ev": -0.19,
+      "cost": 0.7326,
+      "ev": 0.0014,
       "size": null
      },
      "x": 8
     },
     {
      "book": {
-      "book": "betmgm",
-      "p": 0.0769,
-      "price": 1200
+      "book": "fanduel",
+      "p": 0.5349,
+      "price": -115
      },
-     "fair": 0.0516,
+     "fair": 0.5056,
+     "kalshi": {
+      "buy": false,
+      "cost": 0.5375,
+      "ev": -0.0594,
+      "size": 2421.12
+     },
      "line": 9.5,
      "pmus": {
       "buy": false,
+      "cost": 0.5275,
+      "ev": -0.0416,
+      "size": null
+     },
+     "x": 10
+    },
+    {
+     "book": {
+      "book": "fanduel",
+      "p": 0.3125,
+      "price": 220
+     },
+     "fair": 0.292,
+     "kalshi": {
+      "buy": false,
+      "cost": 0.325,
+      "ev": -0.1016,
+      "size": 0.31
+     },
+     "line": 11.5,
+     "pmus": {
+      "buy": false,
+      "cost": 0.3231,
+      "ev": -0.0963,
+      "size": null
+     },
+     "x": 12
+    },
+    {
+     "book": {
+      "book": "fanduel",
+      "p": 0.1613,
+      "price": 520
+     },
+     "fair": 0.142,
+     "kalshi": {
+      "buy": false,
+      "cost": 0.1694,
+      "ev": -0.1615,
+      "size": 8.96
+     },
+     "line": 13.5,
+     "pmus": {
+      "buy": false,
+      "cost": 0.164,
+      "ev": -0.1339,
+      "size": null
+     },
+     "x": 14
+    },
+    {
+     "book": {
+      "book": "fanduel",
+      "p": 0.0769,
+      "price": 1200
+     },
+     "fair": 0.0589,
+     "line": 15.5,
+     "pmus": {
+      "buy": false,
       "cost": 0.0332,
-      "ev": 0.5544,
+      "ev": 0.7754,
       "size": null,
       "thin": true
      },
-     "x": 10
+     "x": 16
     }
    ],
    "sport": "nba",
    "start": "2026-12-06T23:10:00Z",
-   "stat": "Assists"
+   "stat": "Rebounds"
   },
   {
-   "best_ev": 0.4617,
-   "game": "Phoenix Suns @ Houston Rockets",
+   "best_ev": 0.7492,
+   "game": "Washington Wizards @ New York Knicks",
    "main_line": 6.5,
-   "main_p": 0.5044,
+   "main_p": 0.5372,
    "market": "player_assists",
-   "mean": 6.73,
-   "player": "Alperen Sengun",
+   "mean": 6.95,
+   "player": "Jalen Brunson",
    "rungs": [
     {
      "book": {
       "book": "draftkings",
-      "p": 0.8876,
-      "price": -790
+      "p": 0.9359,
+      "price": -1460
      },
-     "fair": 0.8941,
+     "fair": 0.9072,
      "kalshi": {
       "buy": false,
-      "cost": 0.8969,
-      "ev": -0.0031,
-      "size": 10.68
+      "cost": 0.9157,
+      "ev": -0.0093,
+      "size": 44.59
      },
      "line": 3.5,
      "pmus": {
       "buy": false,
-      "cost": 0.8824,
-      "ev": 0.0133,
+      "cost": 0.9008,
+      "ev": 0.0071,
       "size": null
      },
      "x": 4
@@ -1309,81 +1162,81 @@
     {
      "book": {
       "book": "draftkings",
-      "p": 0.6644,
-      "price": -198
+      "p": 0.7159,
+      "price": -252
      },
-     "fair": 0.6544,
+     "fair": 0.6832,
      "kalshi": {
       "buy": false,
-      "cost": 0.6757,
-      "ev": -0.0316,
-      "size": 48.84
+      "cost": 0.705,
+      "ev": -0.031,
+      "size": 173.19
      },
      "line": 5.5,
      "pmus": {
       "buy": false,
-      "cost": 0.6556,
-      "ev": -0.0019,
+      "cost": 0.6943,
+      "ev": -0.016,
       "size": null
      },
      "x": 6
     },
     {
      "book": {
-      "book": "fanduel",
-      "p": 0.3876,
-      "price": 158
+      "book": "draftkings",
+      "p": 0.4219,
+      "price": 137
      },
-     "fair": 0.3626,
+     "fair": 0.394,
      "kalshi": {
       "buy": false,
-      "cost": 0.4067,
-      "ev": -0.1085,
-      "size": 15.21
+      "cost": 0.4168,
+      "ev": -0.0546,
+      "size": 58.4
      },
      "line": 7.5,
      "pmus": {
       "buy": false,
-      "cost": 0.3956,
-      "ev": -0.0835,
+      "cost": 0.4059,
+      "ev": -0.0292,
       "size": null
      },
      "x": 8
     },
     {
      "book": {
-      "book": "betmgm",
-      "p": 0.1818,
-      "price": 450
+      "book": "draftkings",
+      "p": 0.1887,
+      "price": 430
      },
-     "fair": 0.1512,
+     "fair": 0.1722,
      "kalshi": {
       "buy": false,
-      "cost": 0.1903,
-      "ev": -0.2053,
-      "size": 10.8
+      "cost": 0.2008,
+      "ev": -0.1424,
+      "size": 4.75
      },
      "line": 9.5,
      "pmus": {
       "buy": false,
       "cost": 0.1748,
-      "ev": -0.1348,
+      "ev": -0.0148,
       "size": null
      },
      "x": 10
     },
     {
      "book": {
-      "book": "fanduel",
+      "book": "draftkings",
       "p": 0.0769,
       "price": 1200
      },
-     "fair": 0.0485,
+     "fair": 0.0581,
      "line": 11.5,
      "pmus": {
       "buy": false,
       "cost": 0.0332,
-      "ev": 0.4617,
+      "ev": 0.7492,
       "size": null,
       "thin": true
      },
@@ -1391,30 +1244,171 @@
     }
    ],
    "sport": "nba",
-   "start": "2026-12-06T20:40:00Z",
+   "start": "2026-12-06T23:10:00Z",
    "stat": "Assists"
   },
   {
-   "best_ev": 0.4559,
-   "game": "Phoenix Suns @ Houston Rockets",
-   "main_line": 34.5,
-   "main_p": 0.4785,
-   "market": "player_points_rebounds_assists",
-   "mean": 34.76,
-   "player": "Devin Booker",
+   "best_ev": 0.6511,
+   "game": "Orlando Magic @ Cleveland Cavaliers",
+   "main_line": 24.5,
+   "main_p": 0.4764,
+   "market": "player_points",
+   "mean": 24.8,
+   "player": "Franz Wagner",
    "rungs": [
     {
      "book": {
-      "book": "betrivers",
-      "p": 0.8551,
-      "price": -590
+      "book": "betmgm",
+      "p": 0.9231,
+      "price": -1200
      },
-     "fair": 0.8503,
+     "fair": 0.9017,
+     "kalshi": {
+      "buy": false,
+      "cost": 0.9157,
+      "ev": -0.0153,
+      "size": 4.55
+     },
+     "line": 14.5,
+     "pmus": {
+      "buy": false,
+      "cost": 0.9099,
+      "ev": -0.0091,
+      "size": null
+     },
+     "x": 15
+    },
+    {
+     "book": {
+      "book": "draftkings",
+      "p": 0.7608,
+      "price": -318
+     },
+     "fair": 0.7152,
+     "kalshi": {
+      "buy": false,
+      "cost": 0.7631,
+      "ev": -0.0628,
+      "size": 55.14
+     },
+     "line": 19.5,
+     "pmus": {
+      "buy": false,
+      "cost": 0.7517,
+      "ev": -0.0486,
+      "size": null
+     },
+     "x": 20
+    },
+    {
+     "book": {
+      "book": "fanduel",
+      "p": 0.5,
+      "price": 100
+     },
+     "fair": 0.4763,
+     "kalshi": {
+      "buy": false,
+      "cost": 0.5075,
+      "ev": -0.0616,
+      "size": 1258.33
+     },
      "line": 24.5,
      "pmus": {
       "buy": false,
-      "cost": 0.6847,
-      "ev": 0.2419,
+      "cost": 0.5075,
+      "ev": -0.0616,
+      "size": null
+     },
+     "x": 25
+    },
+    {
+     "book": {
+      "book": "fanduel",
+      "p": 0.2632,
+      "price": 280
+     },
+     "fair": 0.2675,
+     "kalshi": {
+      "buy": false,
+      "cost": 0.2735,
+      "ev": -0.0218,
+      "size": 8.06
+     },
+     "line": 29.5,
+     "pmus": {
+      "buy": false,
+      "cost": 0.2706,
+      "ev": -0.0113,
+      "size": null
+     },
+     "x": 30
+    },
+    {
+     "book": {
+      "book": "fanduel",
+      "p": 0.1111,
+      "price": 800
+     },
+     "fair": 0.1292,
+     "kalshi": {
+      "buy": false,
+      "cost": 0.1169,
+      "ev": 0.1053,
+      "size": 2.75
+     },
+     "line": 34.5,
+     "pmus": {
+      "buy": false,
+      "cost": 0.1316,
+      "ev": -0.0181,
+      "size": null
+     },
+     "x": 35
+    },
+    {
+     "book": {
+      "book": "fanduel",
+      "p": 0.0556,
+      "price": 1700
+     },
+     "fair": 0.0548,
+     "line": 39.5,
+     "pmus": {
+      "buy": false,
+      "cost": 0.0332,
+      "ev": 0.6511,
+      "size": null,
+      "thin": true
+     },
+     "x": 40
+    }
+   ],
+   "sport": "nba",
+   "start": "2026-12-06T23:10:00Z",
+   "stat": "Points"
+  },
+  {
+   "best_ev": 0.5833,
+   "game": "Sacramento Kings @ Denver Nuggets",
+   "main_line": 35.5,
+   "main_p": 0.4992,
+   "market": "player_points_rebounds_assists",
+   "mean": 36.28,
+   "player": "Darius Acuff Jr.",
+   "rungs": [
+    {
+     "book": {
+      "book": "draftkings",
+      "p": 0.901,
+      "price": -910
+     },
+     "fair": 0.8832,
+     "line": 24.5,
+     "pmus": {
+      "buy": false,
+      "cost": 0.8082,
+      "ev": 0.0929,
       "size": null,
       "thin": true
      },
@@ -1422,22 +1416,135 @@
     },
     {
      "book": {
-      "book": "betrivers",
-      "p": 0.6825,
-      "price": -215
+      "book": "fanduel",
+      "p": 0.7619,
+      "price": -320
      },
-     "fair": 0.6796,
+     "fair": 0.7321,
      "kalshi": {
       "buy": false,
-      "cost": 0.7244,
-      "ev": -0.0618,
-      "size": 17.75
+      "cost": 0.7631,
+      "ev": -0.0406,
+      "size": 65.25
      },
      "line": 29.5,
      "pmus": {
       "buy": false,
-      "cost": 0.6847,
-      "ev": -0.0074,
+      "cost": 0.7517,
+      "ev": -0.0261,
+      "size": null
+     },
+     "x": 30
+    },
+    {
+     "book": {
+      "book": "fanduel",
+      "p": 0.5614,
+      "price": -128
+     },
+     "fair": 0.5388,
+     "kalshi": {
+      "buy": false,
+      "cost": 0.5673,
+      "ev": -0.0502,
+      "size": 48.4
+     },
+     "line": 34.5,
+     "pmus": {
+      "buy": false,
+      "cost": 0.5475,
+      "ev": -0.0159,
+      "size": null
+     },
+     "x": 35
+    },
+    {
+     "book": {
+      "book": "fanduel",
+      "p": 0.3546,
+      "price": 182
+     },
+     "fair": 0.3504,
+     "kalshi": {
+      "buy": false,
+      "cost": 0.3761,
+      "ev": -0.0683,
+      "size": 36.0
+     },
+     "line": 39.5,
+     "pmus": {
+      "buy": false,
+      "cost": 0.3647,
+      "ev": -0.0392,
+      "size": null
+     },
+     "x": 40
+    },
+    {
+     "book": {
+      "book": "fanduel",
+      "p": 0.1887,
+      "price": 430
+     },
+     "fair": 0.2024,
+     "kalshi": {
+      "buy": false,
+      "cost": 0.2112,
+      "ev": -0.0417,
+      "size": 40.0
+     },
+     "line": 44.5,
+     "pmus": {
+      "buy": false,
+      "cost": 0.2389,
+      "ev": -0.1528,
+      "size": null
+     },
+     "x": 45
+    },
+    {
+     "book": {
+      "book": "fanduel",
+      "p": 0.1,
+      "price": 900
+     },
+     "fair": 0.1048,
+     "line": 49.5,
+     "pmus": {
+      "buy": false,
+      "cost": 0.0662,
+      "ev": 0.5833,
+      "size": null,
+      "thin": true
+     },
+     "x": 50
+    }
+   ],
+   "sport": "nba",
+   "start": "2026-12-07T02:10:00Z",
+   "stat": "Pts+Reb+Ast"
+  },
+  {
+   "best_ev": 0.5248,
+   "game": "Los Angeles Lakers @ Oklahoma City Thunder",
+   "main_line": 41.5,
+   "main_p": 0.4958,
+   "market": "player_points_rebounds_assists",
+   "mean": 42.18,
+   "player": "Shai Gilgeous-Alexander",
+   "rungs": [
+    {
+     "book": {
+      "book": "draftkings",
+      "p": 0.9254,
+      "price": -1240
+     },
+     "fair": 0.8819,
+     "line": 29.5,
+     "pmus": {
+      "buy": false,
+      "cost": 0.9281,
+      "ev": -0.0498,
       "size": null
      },
      "x": 30
@@ -1445,59 +1552,65 @@
     {
      "book": {
       "book": "betrivers",
-      "p": 0.4762,
-      "price": 110
+      "p": 0.7895,
+      "price": -375
      },
-     "fair": 0.4785,
+     "fair": 0.7451,
      "kalshi": {
       "buy": false,
-      "cost": 0.5175,
-      "ev": -0.0754,
-      "size": 108.5
+      "cost": 0.7824,
+      "ev": -0.0477,
+      "size": 6066.06
      },
      "line": 34.5,
      "pmus": {
       "buy": false,
-      "cost": 0.4974,
-      "ev": -0.038,
+      "cost": 0.7801,
+      "ev": -0.0448,
       "size": null
      },
      "x": 35
     },
     {
      "book": {
-      "book": "betrivers",
-      "p": 0.2985,
-      "price": 235
+      "book": "draftkings",
+      "p": 0.6047,
+      "price": -153
      },
-     "fair": 0.2965,
+     "fair": 0.569,
      "kalshi": {
       "buy": false,
-      "cost": 0.3147,
-      "ev": -0.0578,
-      "size": 0.9
+      "cost": 0.5971,
+      "ev": -0.047,
+      "size": 1044.0
      },
      "line": 39.5,
      "pmus": {
       "buy": false,
-      "cost": 0.2812,
-      "ev": 0.0544,
+      "cost": 0.597,
+      "ev": -0.0469,
       "size": null
      },
      "x": 40
     },
     {
      "book": {
-      "book": "betmgm",
-      "p": 0.1667,
-      "price": 500
+      "book": "draftkings",
+      "p": 0.3953,
+      "price": 153
      },
-     "fair": 0.163,
+     "fair": 0.3902,
+     "kalshi": {
+      "buy": false,
+      "cost": 0.4067,
+      "ev": -0.0406,
+      "size": 1044.81
+     },
      "line": 44.5,
      "pmus": {
       "buy": false,
-      "cost": 0.1962,
-      "ev": -0.1693,
+      "cost": 0.4162,
+      "ev": -0.0625,
       "size": null
      },
      "x": 45
@@ -1505,68 +1618,106 @@
     {
      "book": {
       "book": "draftkings",
-      "p": 0.082,
-      "price": 1120
+      "p": 0.2237,
+      "price": 347
      },
-     "fair": 0.0804,
+     "fair": 0.2407,
+     "kalshi": {
+      "buy": false,
+      "cost": 0.232,
+      "ev": 0.0374,
+      "size": 10.56
+     },
      "line": 49.5,
      "pmus": {
       "buy": false,
-      "cost": 0.0552,
-      "ev": 0.4559,
-      "size": null,
-      "thin": true
+      "cost": 0.2389,
+      "ev": 0.0074,
+      "size": null
      },
      "x": 50
     },
     {
      "book": {
       "book": "draftkings",
-      "p": 0.0435,
-      "price": 2200
+      "p": 0.1136,
+      "price": 780
      },
-     "fair": 0.036,
+     "fair": 0.1343,
      "line": 54.5,
      "pmus": {
       "buy": false,
-      "cost": 0.0442,
-      "ev": -0.1865,
-      "size": null
+      "cost": 0.0881,
+      "ev": 0.5248,
+      "size": null,
+      "thin": true
      },
      "x": 55
+    },
+    {
+     "book": {
+      "book": "draftkings",
+      "p": 0.0602,
+      "price": 1560
+     },
+     "fair": 0.0684,
+     "line": 59.5,
+     "pmus": {
+      "buy": false,
+      "cost": 0.0772,
+      "ev": -0.1142,
+      "size": null
+     },
+     "x": 60
     }
    ],
    "sport": "nba",
-   "start": "2026-12-06T20:40:00Z",
+   "start": "2026-12-07T00:10:00Z",
    "stat": "Pts+Reb+Ast"
   },
   {
-   "best_ev": 0.4284,
+   "best_ev": 0.4844,
    "game": "Milwaukee Bucks @ Utah Jazz",
    "main_line": 30.5,
-   "main_p": 0.5081,
+   "main_p": 0.5171,
    "market": "player_points_rebounds_assists",
-   "mean": 31.49,
+   "mean": 31.7,
    "player": "Keyonte George",
    "rungs": [
+    {
+     "book": {
+      "book": "draftkings",
+      "p": 0.9505,
+      "price": -1920
+     },
+     "fair": 0.9122,
+     "line": 19.5,
+     "pmus": {
+      "buy": false,
+      "cost": 0.9372,
+      "ev": -0.0267,
+      "size": null
+     },
+     "x": 20
+    },
     {
      "book": {
       "book": "betrivers",
       "p": 0.7826,
       "price": -360
      },
-     "fair": 0.7569,
+     "fair": 0.7639,
      "kalshi": {
       "buy": false,
-      "cost": 0.8016,
-      "ev": -0.0558,
-      "size": 19.75
+      "cost": 0.8112,
+      "ev": -0.0584,
+      "size": 116.8
      },
      "line": 24.5,
      "pmus": {
       "buy": false,
-      "cost": 0.7989,
-      "ev": -0.0526,
+      "cost": 0.8269,
+      "ev": -0.0762,
       "size": null
      },
      "x": 25
@@ -1577,18 +1728,18 @@
       "p": 0.5781,
       "price": -137
      },
-     "fair": 0.5508,
+     "fair": 0.5596,
      "kalshi": {
       "buy": false,
-      "cost": 0.5772,
-      "ev": -0.0458,
-      "size": 7.84
+      "cost": 0.972,
+      "ev": -0.4243,
+      "size": 53.35
      },
      "line": 29.5,
      "pmus": {
       "buy": false,
-      "cost": 0.5673,
-      "ev": -0.0291,
+      "cost": 0.6166,
+      "ev": -0.0925,
       "size": null
      },
      "x": 30
@@ -1596,75 +1747,60 @@
     {
      "book": {
       "book": "fanduel",
-      "p": 0.4464,
-      "price": 124
+      "p": 0.365,
+      "price": 174
      },
-     "fair": 0.4252,
-     "line": 32.5,
-     "novig": {
-      "buy": false,
-      "cost": 0.465,
-      "ev": -0.0855,
-      "size": 2.32
-     },
-     "x": 33
-    },
-    {
-     "book": {
-      "book": "fanduel",
-      "p": 0.3546,
-      "price": 182
-     },
-     "fair": 0.3481,
+     "fair": 0.3563,
      "kalshi": {
       "buy": false,
-      "cost": 0.3659,
-      "ev": -0.0486,
-      "size": 11.55
+      "cost": 0.5075,
+      "ev": -0.2979,
+      "size": 49.0
      },
      "line": 34.5,
      "pmus": {
       "buy": false,
-      "cost": 0.3853,
-      "ev": -0.0965,
+      "cost": 0.3956,
+      "ev": -0.0993,
       "size": null
      },
      "x": 35
     },
     {
      "book": {
-      "book": "draftkings",
-      "p": 0.1835,
-      "price": 445
+      "book": "fanduel",
+      "p": 0.1961,
+      "price": 410
      },
-     "fair": 0.1927,
+     "fair": 0.1987,
      "kalshi": {
       "buy": false,
       "cost": 0.1903,
-      "ev": 0.0124,
-      "size": 4.5
+      "ev": 0.0441,
+      "size": 10.8
      },
      "line": 39.5,
      "pmus": {
       "buy": false,
       "cost": 0.1855,
-      "ev": 0.0386,
-      "size": null
+      "ev": 0.0711,
+      "size": null,
+      "thin": true
      },
      "x": 40
     },
     {
      "book": {
-      "book": "draftkings",
-      "p": 0.0893,
-      "price": 1020
+      "book": "williamhill_us",
+      "p": 0.0952,
+      "price": 950
      },
-     "fair": 0.0946,
+     "fair": 0.0983,
      "line": 44.5,
      "pmus": {
       "buy": false,
       "cost": 0.0662,
-      "ev": 0.4284,
+      "ev": 0.4844,
       "size": null,
       "thin": true
      },
@@ -1672,301 +1808,117 @@
     }
    ],
    "sport": "nba",
-   "start": "2026-12-06T22:10:00Z",
+   "start": "2026-12-06T22:12:00Z",
    "stat": "Pts+Reb+Ast"
   },
   {
-   "best_ev": 0.3777,
-   "game": "Phoenix Suns @ Houston Rockets",
-   "main_line": 20.5,
-   "main_p": 0.5034,
-   "market": "player_points_rebounds_assists",
-   "mean": 21.36,
-   "player": "Fred VanVleet",
+   "best_ev": 0.438,
+   "game": "Los Angeles Clippers @ Minnesota Timberwolves",
+   "main_line": 2.5,
+   "main_p": 0.4579,
+   "market": "player_rebounds",
+   "mean": 2.56,
+   "player": "Darius Garland",
    "rungs": [
     {
      "book": {
-      "book": "betrivers",
-      "p": 0.8276,
-      "price": -480
+      "book": "fanduel",
+      "p": 0.7436,
+      "price": -290
      },
-     "fair": 0.8048,
+     "fair": 0.6937,
      "kalshi": {
       "buy": false,
-      "cost": 0.8399,
-      "ev": -0.0418,
-      "size": 20.75
+      "cost": 0.7244,
+      "ev": -0.0424,
+      "size": 25.56
      },
-     "line": 14.5,
-     "pmus": {
-      "buy": false,
-      "cost": 0.8362,
-      "ev": -0.0375,
-      "size": null
-     },
-     "x": 15
-    },
-    {
-     "book": {
-      "book": "draftkings",
-      "p": 0.5968,
-      "price": -148
-     },
-     "fair": 0.5555,
-     "kalshi": {
-      "buy": false,
-      "cost": 0.5971,
-      "ev": -0.0697,
-      "size": 3.48
-     },
-     "line": 19.5,
-     "pmus": {
-      "buy": false,
-      "cost": 0.5673,
-      "ev": -0.0209,
-      "size": null
-     },
-     "x": 20
-    },
-    {
-     "book": {
-      "book": "betmgm",
-      "p": 0.3125,
-      "price": 220
-     },
-     "fair": 0.3139,
-     "kalshi": {
-      "buy": false,
-      "cost": 0.325,
-      "ev": -0.0341,
-      "size": 7.75
-     },
-     "line": 24.5,
-     "pmus": {
-      "buy": false,
-      "cost": 0.3335,
-      "ev": -0.0587,
-      "size": null
-     },
-     "x": 25
-    },
-    {
-     "book": {
-      "book": "betmgm",
-      "p": 0.1379,
-      "price": 625
-     },
-     "fair": 0.1488,
-     "line": 29.5,
-     "pmus": {
-      "buy": false,
-      "cost": 0.1532,
-      "ev": -0.0286,
-      "size": null
-     },
-     "x": 30
-    },
-    {
-     "book": {
-      "book": "betmgm",
-      "p": 0.0625,
-      "price": 1500
-     },
-     "fair": 0.0609,
-     "line": 34.5,
-     "pmus": {
-      "buy": false,
-      "cost": 0.0442,
-      "ev": 0.3777,
-      "size": null,
-      "thin": true
-     },
-     "x": 35
-    }
-   ],
-   "sport": "nba",
-   "start": "2026-12-06T20:40:00Z",
-   "stat": "Pts+Reb+Ast"
-  },
-  {
-   "best_ev": 0.3051,
-   "game": "Orlando Magic @ Cleveland Cavaliers",
-   "main_line": 24.5,
-   "main_p": 0.4868,
-   "market": "player_points",
-   "mean": 25.02,
-   "player": "Franz Wagner",
-   "rungs": [
-    {
-     "book": {
-      "book": "draftkings",
-      "p": 0.918,
-      "price": -1120
-     },
-     "fair": 0.9062,
-     "kalshi": {
-      "buy": false,
-      "cost": 0.9157,
-      "ev": -0.0104,
-      "size": 415.87
-     },
-     "line": 14.5,
-     "pmus": {
-      "buy": false,
-      "cost": 0.9099,
-      "ev": -0.0041,
-      "size": null
-     },
-     "x": 15
-    },
-    {
-     "book": {
-      "book": "draftkings",
-      "p": 0.7382,
-      "price": -282
-     },
-     "fair": 0.7241,
-     "kalshi": {
-      "buy": false,
-      "cost": 0.7631,
-      "ev": -0.0511,
-      "size": 59.25
-     },
-     "line": 19.5,
-     "pmus": {
-      "buy": false,
-      "cost": 0.7517,
-      "ev": -0.0368,
-      "size": null
-     },
-     "x": 20
-    },
-    {
-     "book": {
-      "book": "draftkings",
-      "p": 0.495,
-      "price": 102
-     },
-     "fair": 0.4867,
-     "kalshi": {
-      "buy": false,
-      "cost": 0.5275,
-      "ev": -0.0773,
-      "size": 8.16
-     },
-     "line": 24.5,
-     "pmus": {
-      "buy": false,
-      "cost": 0.5275,
-      "ev": -0.0773,
-      "size": null
-     },
-     "x": 25
-    },
-    {
-     "book": {
-      "book": "betmgm",
-      "p": 0.2632,
-      "price": 280
-     },
-     "fair": 0.2761,
-     "kalshi": {
-      "buy": false,
-      "cost": 0.2941,
-      "ev": -0.0611,
-      "size": 8.68
-     },
-     "line": 29.5,
-     "pmus": {
-      "buy": false,
-      "cost": 0.2706,
-      "ev": 0.0205,
-      "size": null
-     },
-     "x": 30
-    },
-    {
-     "book": {
-      "book": "betmgm",
-      "p": 0.1212,
-      "price": 725
-     },
-     "fair": 0.1347,
-     "line": 34.5,
-     "pmus": {
-      "buy": false,
-      "cost": 0.1316,
-      "ev": 0.0235,
-      "size": null
-     },
-     "x": 35
-    },
-    {
-     "book": {
-      "book": "betmgm",
-      "p": 0.0588,
-      "price": 1600
-     },
-     "fair": 0.0577,
-     "line": 39.5,
-     "pmus": {
-      "buy": false,
-      "cost": 0.0442,
-      "ev": 0.3051,
-      "size": null,
-      "thin": true
-     },
-     "x": 40
-    }
-   ],
-   "sport": "nba",
-   "start": "2026-12-06T23:10:00Z",
-   "stat": "Points"
-  },
-  {
-   "best_ev": 0.2911,
-   "game": "Phoenix Suns @ Houston Rockets",
-   "main_line": 10.5,
-   "main_p": 0.5028,
-   "market": "player_points",
-   "mean": 11.34,
-   "player": "Collin Gillespie",
-   "rungs": [
-    {
-     "book": {
-      "book": "williamhill_us",
-      "p": 0.9091,
-      "price": -1000
-     },
-     "fair": 0.9088,
-     "line": 4.5,
+     "line": 1.5,
      "pmus": {
       "buy": false,
       "cost": 0.7039,
-      "ev": 0.2911,
-      "size": null,
-      "thin": true
+      "ev": -0.0146,
+      "size": null
      },
-     "x": 5
+     "x": 2
+    },
+    {
+     "book": {
+      "book": "fanduel",
+      "p": 0.2703,
+      "price": 270
+     },
+     "fair": 0.2635,
+     "kalshi": {
+      "buy": false,
+      "cost": 0.2735,
+      "ev": -0.0365,
+      "size": 6.5
+     },
+     "line": 3.5,
+     "pmus": {
+      "buy": false,
+      "cost": 0.2917,
+      "ev": -0.0967,
+      "size": null
+     },
+     "x": 4
     },
     {
      "book": {
       "book": "draftkings",
-      "p": 0.5745,
-      "price": -135
+      "p": 0.0735,
+      "price": 1260
      },
-     "fair": 0.5766,
+     "fair": 0.0636,
      "kalshi": {
       "buy": false,
-      "cost": 0.5971,
-      "ev": -0.0344,
-      "size": 3.48
+      "cost": 0.0746,
+      "ev": -0.148,
+      "size": 1.75
+     },
+     "line": 5.5,
+     "pmus": {
+      "buy": false,
+      "cost": 0.0442,
+      "ev": 0.438,
+      "size": null,
+      "thin": true
+     },
+     "x": 6
+    }
+   ],
+   "sport": "nba",
+   "start": "2026-12-07T00:10:00Z",
+   "stat": "Rebounds"
+  },
+  {
+   "best_ev": 0.3711,
+   "game": "Los Angeles Lakers @ Oklahoma City Thunder",
+   "main_line": 14.5,
+   "main_p": 0.4931,
+   "market": "player_points_rebounds_assists",
+   "mean": 15.18,
+   "player": "Kenrich Williams",
+   "rungs": [
+    {
+     "book": {
+      "book": "draftkings",
+      "p": 0.8208,
+      "price": -458
+     },
+     "fair": 0.7995,
+     "kalshi": {
+      "buy": false,
+      "cost": 0.8112,
+      "ev": -0.0144,
+      "size": 1488.0
      },
      "line": 9.5,
      "pmus": {
       "buy": false,
-      "cost": 0.5871,
-      "ev": -0.018,
+      "cost": 0.7895,
+      "ev": 0.0127,
       "size": null
      },
      "x": 10
@@ -1974,43 +1926,43 @@
     {
      "book": {
       "book": "draftkings",
-      "p": 0.2674,
-      "price": 274
+      "p": 0.5238,
+      "price": -110
      },
-     "fair": 0.2576,
+     "fair": 0.4929,
      "kalshi": {
       "buy": false,
-      "cost": 0.2631,
-      "ev": -0.0209,
-      "size": 12.5
+      "cost": 0.5175,
+      "ev": -0.0476,
+      "size": 58.0
      },
      "line": 14.5,
      "pmus": {
       "buy": false,
-      "cost": 0.2601,
-      "ev": -0.0096,
+      "cost": 0.5175,
+      "ev": -0.0476,
       "size": null
      },
      "x": 15
     },
     {
      "book": {
-      "book": "draftkings",
-      "p": 0.1031,
-      "price": 870
+      "book": "williamhill_us",
+      "p": 0.25,
+      "price": 300
      },
-     "fair": 0.0896,
+     "fair": 0.2343,
      "kalshi": {
       "buy": false,
-      "cost": 0.1274,
-      "ev": -0.2966,
-      "size": 4.2
+      "cost": 0.2528,
+      "ev": -0.0733,
+      "size": 8.4
      },
      "line": 19.5,
      "pmus": {
       "buy": false,
-      "cost": 0.099,
-      "ev": -0.0948,
+      "cost": 0.2495,
+      "ev": -0.061,
       "size": null
      },
      "x": 20
@@ -2018,137 +1970,533 @@
     {
      "book": {
       "book": "draftkings",
-      "p": 0.0417,
-      "price": 2300
+      "p": 0.1,
+      "price": 900
      },
-     "fair": 0.0261,
+     "fair": 0.0908,
      "line": 24.5,
      "pmus": {
       "buy": false,
-      "cost": 0.0332,
-      "ev": -0.2125,
-      "size": null
+      "cost": 0.0662,
+      "ev": 0.3711,
+      "size": null,
+      "thin": true
      },
      "x": 25
     }
    ],
    "sport": "nba",
-   "start": "2026-12-06T20:40:00Z",
-   "stat": "Points"
+   "start": "2026-12-07T00:10:00Z",
+   "stat": "Pts+Reb+Ast"
   },
   {
-   "best_ev": 0.2725,
-   "game": "Sacramento Kings @ Denver Nuggets",
-   "main_line": 36.5,
-   "main_p": 0.5138,
+   "best_ev": 0.3688,
+   "game": "Orlando Magic @ Cleveland Cavaliers",
+   "main_line": 13.5,
+   "main_p": 0.4664,
    "market": "player_points_rebounds_assists",
-   "mean": 37.66,
-   "player": "Darius Acuff Jr.",
+   "mean": 13.77,
+   "player": "Sam Merrill",
    "rungs": [
     {
      "book": {
-      "book": "draftkings",
-      "p": 0.9206,
-      "price": -1160
+      "book": "betrivers",
+      "p": 0.7468,
+      "price": -295
      },
-     "fair": 0.9079,
+     "fair": 0.7302,
+     "kalshi": {
+      "buy": false,
+      "cost": 0.7728,
+      "ev": -0.0551,
+      "size": 1368.0
+     },
+     "line": 9.5,
+     "pmus": {
+      "buy": false,
+      "cost": 0.7039,
+      "ev": 0.0373,
+      "size": null
+     },
+     "x": 10
+    },
+    {
+     "book": {
+      "book": "williamhill_us",
+      "p": 0.3984,
+      "price": 151
+     },
+     "fair": 0.4049,
+     "kalshi": {
+      "buy": false,
+      "cost": 0.4673,
+      "ev": -0.1335,
+      "size": 810.0
+     },
+     "line": 14.5,
+     "pmus": {
+      "buy": false,
+      "cost": 0.4162,
+      "ev": -0.0272,
+      "size": null
+     },
+     "x": 15
+    },
+    {
+     "book": {
+      "book": "williamhill_us",
+      "p": 0.1667,
+      "price": 500
+     },
+     "fair": 0.1727,
+     "kalshi": {
+      "buy": false,
+      "cost": 0.2112,
+      "ev": -0.1821,
+      "size": 1.2
+     },
+     "line": 19.5,
+     "pmus": {
+      "buy": false,
+      "cost": 0.1748,
+      "ev": -0.0118,
+      "size": null
+     },
+     "x": 20
+    },
+    {
+     "book": {
+      "book": "williamhill_us",
+      "p": 0.0714,
+      "price": 1300
+     },
+     "fair": 0.0605,
      "line": 24.5,
      "pmus": {
       "buy": false,
-      "cost": 0.7135,
-      "ev": 0.2725,
+      "cost": 0.0442,
+      "ev": 0.3688,
       "size": null,
       "thin": true
+     },
+     "x": 25
+    }
+   ],
+   "sport": "nba",
+   "start": "2026-12-06T23:10:00Z",
+   "stat": "Pts+Reb+Ast"
+  },
+  {
+   "best_ev": 0.3556,
+   "game": "Washington Wizards @ New York Knicks",
+   "main_line": 10.5,
+   "main_p": 0.4624,
+   "market": "player_points",
+   "mean": 10.78,
+   "player": "Josh Hart",
+   "rungs": [
+    {
+     "book": {
+      "book": "williamhill_us",
+      "p": 0.9091,
+      "price": -1000
+     },
+     "fair": 0.8905,
+     "kalshi": {
+      "buy": false,
+      "cost": 0.8684,
+      "ev": 0.0255,
+      "size": 43.0
+     },
+     "line": 4.5,
+     "pmus": {
+      "buy": false,
+      "cost": 0.8548,
+      "ev": 0.0418,
+      "size": null
+     },
+     "x": 5
+    },
+    {
+     "book": {
+      "book": "fanduel",
+      "p": 0.5652,
+      "price": -130
+     },
+     "fair": 0.5361,
+     "kalshi": {
+      "buy": false,
+      "cost": 0.5673,
+      "ev": -0.0551,
+      "size": 110.55
+     },
+     "line": 9.5,
+     "pmus": {
+      "buy": false,
+      "cost": 0.5574,
+      "ev": -0.0383,
+      "size": null
+     },
+     "x": 10
+    },
+    {
+     "book": {
+      "book": "draftkings",
+      "p": 0.505,
+      "price": -102
+     },
+     "fair": 0.4624,
+     "line": 10.5,
+     "novig": {
+      "buy": false,
+      "cost": 0.475,
+      "ev": -0.0266,
+      "size": 7.12
+     },
+     "x": 11
+    },
+    {
+     "book": {
+      "book": "fanduel",
+      "p": 0.2222,
+      "price": 350
+     },
+     "fair": 0.2264,
+     "kalshi": {
+      "buy": false,
+      "cost": 0.232,
+      "ev": -0.0241,
+      "size": 23.1
+     },
+     "line": 14.5,
+     "pmus": {
+      "buy": false,
+      "cost": 0.2069,
+      "ev": 0.0942,
+      "size": null,
+      "thin": true
+     },
+     "x": 15
+    },
+    {
+     "book": {
+      "book": "fanduel",
+      "p": 0.0714,
+      "price": 1300
+     },
+     "fair": 0.0748,
+     "kalshi": {
+      "buy": false,
+      "cost": 0.0746,
+      "ev": 0.0031,
+      "size": 2.45
+     },
+     "line": 19.5,
+     "pmus": {
+      "buy": false,
+      "cost": 0.0552,
+      "ev": 0.3556,
+      "size": null,
+      "thin": true
+     },
+     "x": 20
+    }
+   ],
+   "sport": "nba",
+   "start": "2026-12-06T23:10:00Z",
+   "stat": "Points"
+  },
+  {
+   "best_ev": 0.3518,
+   "game": "Milwaukee Bucks @ Utah Jazz",
+   "main_line": 8.5,
+   "main_p": 0.5056,
+   "market": "player_points",
+   "mean": 9.37,
+   "player": "Jaxson Hayes",
+   "rungs": [
+    {
+     "book": {
+      "book": "fanduel",
+      "p": 0.8551,
+      "price": -590
+     },
+     "fair": 0.8298,
+     "kalshi": {
+      "buy": false,
+      "cost": 0.8208,
+      "ev": 0.0109,
+      "size": 1782.0
+     },
+     "line": 4.5,
+     "pmus": {
+      "buy": false,
+      "cost": 0.8176,
+      "ev": 0.0149,
+      "size": null
+     },
+     "x": 5
+    },
+    {
+     "book": {
+      "book": "betmgm",
+      "p": 0.4444,
+      "price": 125
+     },
+     "fair": 0.4287,
+     "kalshi": {
+      "buy": false,
+      "cost": 0.4572,
+      "ev": -0.0624,
+      "size": 58.96
+     },
+     "line": 9.5,
+     "pmus": {
+      "buy": false,
+      "cost": 0.4671,
+      "ev": -0.0823,
+      "size": null
+     },
+     "x": 10
+    },
+    {
+     "book": {
+      "book": "betmgm",
+      "p": 0.1429,
+      "price": 600
+     },
+     "fair": 0.1554,
+     "kalshi": {
+      "buy": false,
+      "cost": 0.1799,
+      "ev": -0.1363,
+      "size": 606.73
+     },
+     "line": 14.5,
+     "pmus": {
+      "buy": false,
+      "cost": 0.164,
+      "ev": -0.0526,
+      "size": null
+     },
+     "x": 15
+    },
+    {
+     "book": {
+      "book": "draftkings",
+      "p": 0.0476,
+      "price": 2000
+     },
+     "fair": 0.0449,
+     "kalshi": {
+      "buy": false,
+      "cost": 0.0533,
+      "ev": -0.158,
+      "size": 1.25
+     },
+     "line": 19.5,
+     "pmus": {
+      "buy": false,
+      "cost": 0.0332,
+      "ev": 0.3518,
+      "size": null,
+      "thin": true
+     },
+     "x": 20
+    }
+   ],
+   "sport": "nba",
+   "start": "2026-12-06T22:12:00Z",
+   "stat": "Points"
+  },
+  {
+   "best_ev": 0.3429,
+   "game": "Sacramento Kings @ Denver Nuggets",
+   "main_line": 19.5,
+   "main_p": 0.4974,
+   "market": "player_points_rebounds_assists",
+   "mean": 20.25,
+   "player": "Aaron Gordon",
+   "rungs": [
+    {
+     "book": {
+      "book": "betrivers",
+      "p": 0.8077,
+      "price": -420
+     },
+     "fair": 0.7616,
+     "kalshi": {
+      "buy": false,
+      "cost": 0.7824,
+      "ev": -0.0266,
+      "size": 3064.6
+     },
+     "line": 14.5,
+     "pmus": {
+      "buy": false,
+      "cost": 0.7706,
+      "ev": -0.0116,
+      "size": null
+     },
+     "x": 15
+    },
+    {
+     "book": {
+      "book": "betmgm",
+      "p": 0.5238,
+      "price": -110
+     },
+     "fair": 0.4975,
+     "kalshi": {
+      "buy": false,
+      "cost": 0.5275,
+      "ev": -0.0569,
+      "size": 135.15
+     },
+     "line": 19.5,
+     "pmus": {
+      "buy": false,
+      "cost": 0.5075,
+      "ev": -0.0197,
+      "size": null
+     },
+     "x": 20
+    },
+    {
+     "book": {
+      "book": "betmgm",
+      "p": 0.25,
+      "price": 300
+     },
+     "fair": 0.2648,
+     "kalshi": {
+      "buy": false,
+      "cost": 0.2838,
+      "ev": -0.067,
+      "size": 13.5
+     },
+     "line": 24.5,
+     "pmus": {
+      "buy": false,
+      "cost": 0.2706,
+      "ev": -0.0214,
+      "size": null
      },
      "x": 25
     },
     {
      "book": {
-      "book": "draftkings",
-      "p": 0.7959,
-      "price": -390
+      "book": "betmgm",
+      "p": 0.1,
+      "price": 900
      },
-     "fair": 0.7749,
+     "fair": 0.1183,
+     "line": 29.5,
+     "pmus": {
+      "buy": false,
+      "cost": 0.0881,
+      "ev": 0.3429,
+      "size": null,
+      "thin": true
+     },
+     "x": 30
+    }
+   ],
+   "sport": "nba",
+   "start": "2026-12-07T02:10:00Z",
+   "stat": "Pts+Reb+Ast"
+  },
+  {
+   "best_ev": 0.3395,
+   "game": "Los Angeles Lakers @ Oklahoma City Thunder",
+   "main_line": 25.5,
+   "main_p": 0.4885,
+   "market": "player_points_rebounds_assists",
+   "mean": 26.05,
+   "player": "Walker Kessler",
+   "rungs": [
+    {
+     "book": {
+      "book": "draftkings",
+      "p": 0.9565,
+      "price": -2200
+     },
+     "fair": 0.9256,
+     "line": 14.5,
+     "pmus": {
+      "buy": false,
+      "cost": 0.8455,
+      "ev": 0.0948,
+      "size": null,
+      "thin": true
+     },
+     "x": 15
+    },
+    {
+     "book": {
+      "book": "draftkings",
+      "p": 0.8134,
+      "price": -436
+     },
+     "fair": 0.764,
      "kalshi": {
       "buy": false,
-      "cost": 0.8016,
-      "ev": -0.0333,
-      "size": 67.15
+      "cost": 0.7824,
+      "ev": -0.0236,
+      "size": 1386.0
+     },
+     "line": 19.5,
+     "pmus": {
+      "buy": false,
+      "cost": 0.7895,
+      "ev": -0.0323,
+      "size": null
+     },
+     "x": 20
+    },
+    {
+     "book": {
+      "book": "fanduel",
+      "p": 0.5763,
+      "price": -136
+     },
+     "fair": 0.5353,
+     "kalshi": {
+      "buy": false,
+      "cost": 0.5474,
+      "ev": -0.0221,
+      "size": 954.0
+     },
+     "line": 24.5,
+     "pmus": {
+      "buy": false,
+      "cost": 0.5475,
+      "ev": -0.0223,
+      "size": null
+     },
+     "x": 25
+    },
+    {
+     "book": {
+      "book": "fanduel",
+      "p": 0.3077,
+      "price": 225
+     },
+     "fair": 0.3175,
+     "kalshi": {
+      "buy": false,
+      "cost": 0.3147,
+      "ev": 0.0089,
+      "size": 558.9
      },
      "line": 29.5,
      "pmus": {
       "buy": false,
-      "cost": 0.7801,
-      "ev": -0.0067,
+      "cost": 0.3335,
+      "ev": -0.048,
       "size": null
      },
      "x": 30
-    },
-    {
-     "book": {
-      "book": "draftkings",
-      "p": 0.6296,
-      "price": -170
-     },
-     "fair": 0.5919,
-     "kalshi": {
-      "buy": false,
-      "cost": 0.6267,
-      "ev": -0.0555,
-      "size": 15.25
-     },
-     "line": 34.5,
-     "pmus": {
-      "buy": false,
-      "cost": 0.5871,
-      "ev": 0.0082,
-      "size": null
-     },
-     "x": 35
-    },
-    {
-     "book": {
-      "book": "fanduel",
-      "p": 0.4237,
-      "price": 136
-     },
-     "fair": 0.4012,
-     "kalshi": {
-      "buy": false,
-      "cost": 0.4371,
-      "ev": -0.0821,
-      "size": 26.46
-     },
-     "line": 39.5,
-     "pmus": {
-      "buy": false,
-      "cost": 0.4162,
-      "ev": -0.036,
-      "size": null
-     },
-     "x": 40
-    },
-    {
-     "book": {
-      "book": "fanduel",
-      "p": 0.2564,
-      "price": 290
-     },
-     "fair": 0.2419,
-     "kalshi": {
-      "buy": false,
-      "cost": 0.2735,
-      "ev": -0.1154,
-      "size": 6.5
-     },
-     "line": 44.5,
-     "pmus": {
-      "buy": false,
-      "cost": 0.2601,
-      "ev": -0.0698,
-      "size": null
-     },
-     "x": 45
     },
     {
      "book": {
@@ -2156,13 +2504,176 @@
       "p": 0.137,
       "price": 630
      },
-     "fair": 0.1308,
+     "fair": 0.1618,
+     "line": 34.5,
+     "pmus": {
+      "buy": false,
+      "cost": 0.1208,
+      "ev": 0.3395,
+      "size": null,
+      "thin": true
+     },
+     "x": 35
+    },
+    {
+     "book": {
+      "book": "draftkings",
+      "p": 0.0769,
+      "price": 1200
+     },
+     "fair": 0.0723,
+     "line": 39.5,
+     "pmus": {
+      "buy": false,
+      "cost": 0.0881,
+      "ev": -0.1799,
+      "size": null
+     },
+     "x": 40
+    }
+   ],
+   "sport": "nba",
+   "start": "2026-12-07T00:10:00Z",
+   "stat": "Pts+Reb+Ast"
+  },
+  {
+   "best_ev": 0.3104,
+   "game": "Sacramento Kings @ Denver Nuggets",
+   "main_line": 30.5,
+   "main_p": 0.5161,
+   "market": "player_points_rebounds_assists",
+   "mean": 31.68,
+   "player": "Domantas Sabonis",
+   "rungs": [
+    {
+     "book": {
+      "book": "draftkings",
+      "p": 0.9296,
+      "price": -1320
+     },
+     "fair": 0.9118,
+     "line": 19.5,
+     "pmus": {
+      "buy": false,
+      "cost": 0.8176,
+      "ev": 0.1153,
+      "size": null,
+      "thin": true
+     },
+     "x": 20
+    },
+    {
+     "book": {
+      "book": "draftkings",
+      "p": 0.7908,
+      "price": -378
+     },
+     "fair": 0.7632,
+     "kalshi": {
+      "buy": false,
+      "cost": 0.7824,
+      "ev": -0.0245,
+      "size": 2543.31
+     },
+     "line": 24.5,
+     "pmus": {
+      "buy": false,
+      "cost": 0.7895,
+      "ev": -0.0333,
+      "size": null
+     },
+     "x": 25
+    },
+    {
+     "book": {
+      "book": "draftkings",
+      "p": 0.5885,
+      "price": -143
+     },
+     "fair": 0.5587,
+     "kalshi": {
+      "buy": false,
+      "cost": 0.5971,
+      "ev": -0.0643,
+      "size": 71.77
+     },
+     "line": 29.5,
+     "pmus": {
+      "buy": false,
+      "cost": 0.597,
+      "ev": -0.0641,
+      "size": null
+     },
+     "x": 30
+    },
+    {
+     "book": {
+      "book": "betmgm",
+      "p": 0.3571,
+      "price": 180
+     },
+     "fair": 0.3555,
+     "kalshi": {
+      "buy": false,
+      "cost": 0.3659,
+      "ev": -0.0283,
+      "size": 2.45
+     },
+     "line": 34.5,
+     "pmus": {
+      "buy": false,
+      "cost": 0.3853,
+      "ev": -0.0772,
+      "size": null
+     },
+     "x": 35
+    },
+    {
+     "book": {
+      "book": "betmgm",
+      "p": 0.1818,
+      "price": 450
+     },
+     "fair": 0.1981,
+     "line": 39.5,
+     "pmus": {
+      "buy": false,
+      "cost": 0.2069,
+      "ev": -0.0425,
+      "size": null
+     },
+     "x": 40
+    },
+    {
+     "book": {
+      "book": "betmgm",
+      "p": 0.087,
+      "price": 1050
+     },
+     "fair": 0.0979,
+     "line": 44.5,
+     "pmus": {
+      "buy": false,
+      "cost": 0.1099,
+      "ev": -0.1091,
+      "size": null
+     },
+     "x": 45
+    },
+    {
+     "book": {
+      "book": "draftkings",
+      "p": 0.0543,
+      "price": 1740
+     },
+     "fair": 0.0435,
      "line": 49.5,
      "pmus": {
       "buy": false,
-      "cost": 0.164,
-      "ev": -0.2023,
-      "size": null
+      "cost": 0.0332,
+      "ev": 0.3104,
+      "size": null,
+      "thin": true
      },
      "x": 50
     }
@@ -2172,32 +2683,798 @@
    "stat": "Pts+Reb+Ast"
   },
   {
-   "best_ev": 0.2356,
-   "game": "Los Angeles Lakers @ Oklahoma City Thunder",
-   "main_line": 21.5,
-   "main_p": 0.5178,
-   "market": "player_points_rebounds_assists",
-   "mean": 22.65,
-   "player": "Isaiah Hartenstein",
+   "best_ev": 0.3097,
+   "game": "Los Angeles Clippers @ Minnesota Timberwolves",
+   "main_line": 5.5,
+   "main_p": 0.4626,
+   "market": "player_rebounds",
+   "mean": 5.5,
+   "player": "Joan Beringer",
    "rungs": [
     {
      "book": {
-      "book": "betrivers",
-      "p": 0.8773,
-      "price": -715
+      "book": "williamhill_us",
+      "p": 0.9524,
+      "price": -2000
      },
-     "fair": 0.8475,
+     "fair": 0.9618,
      "kalshi": {
       "buy": false,
-      "cost": 0.8969,
-      "ev": -0.0551,
-      "size": 22.25
+      "cost": 0.9627,
+      "ev": -0.0009,
+      "size": 38.4
+     },
+     "line": 1.5,
+     "pmus": {
+      "buy": false,
+      "cost": 0.9281,
+      "ev": 0.0363,
+      "size": null
+     },
+     "x": 2
+    },
+    {
+     "book": {
+      "book": "draftkings",
+      "p": 0.759,
+      "price": -315
+     },
+     "fair": 0.7696,
+     "kalshi": {
+      "buy": false,
+      "cost": 0.7728,
+      "ev": -0.0042,
+      "size": 76.0
+     },
+     "line": 3.5,
+     "pmus": {
+      "buy": false,
+      "cost": 0.7706,
+      "ev": -0.0013,
+      "size": null
+     },
+     "x": 4
+    },
+    {
+     "book": {
+      "book": "fanduel",
+      "p": 0.4808,
+      "price": 108
+     },
+     "fair": 0.4624,
+     "kalshi": {
+      "buy": false,
+      "cost": 0.4874,
+      "ev": -0.0512,
+      "size": 4.7
+     },
+     "line": 5.5,
+     "pmus": {
+      "buy": false,
+      "cost": 0.5075,
+      "ev": -0.0888,
+      "size": null
+     },
+     "x": 6
+    },
+    {
+     "book": {
+      "book": "draftkings",
+      "p": 0.2545,
+      "price": 293
+     },
+     "fair": 0.2078,
+     "kalshi": {
+      "buy": false,
+      "cost": 0.2838,
+      "ev": -0.2679,
+      "size": 86.4
+     },
+     "line": 7.5,
+     "pmus": {
+      "buy": false,
+      "cost": 0.2601,
+      "ev": -0.2012,
+      "size": null
+     },
+     "x": 8
+    },
+    {
+     "book": {
+      "book": "draftkings",
+      "p": 0.122,
+      "price": 720
+     },
+     "fair": 0.0723,
+     "line": 9.5,
+     "pmus": {
+      "buy": false,
+      "cost": 0.0552,
+      "ev": 0.3097,
+      "size": null,
+      "thin": true
+     },
+     "x": 10
+    }
+   ],
+   "sport": "nba",
+   "start": "2026-12-07T00:10:00Z",
+   "stat": "Rebounds"
+  },
+  {
+   "best_ev": 0.3036,
+   "game": "Washington Wizards @ New York Knicks",
+   "main_line": 21.5,
+   "main_p": 0.5117,
+   "market": "player_points",
+   "mean": 22.53,
+   "player": "Karl-Anthony Towns",
+   "rungs": [
+    {
+     "book": {
+      "book": "fanduel",
+      "p": 0.9901,
+      "price": -10000
+     },
+     "fair": 0.9696,
+     "line": 9.5,
+     "pmus": {
+      "buy": false,
+      "cost": 0.9642,
+      "ev": 0.0056,
+      "size": null
+     },
+     "x": 10
+    },
+    {
+     "book": {
+      "book": "draftkings",
+      "p": 0.8649,
+      "price": -640
+     },
+     "fair": 0.8434,
+     "kalshi": {
+      "buy": false,
+      "cost": 0.8589,
+      "ev": -0.0181,
+      "size": 42.5
      },
      "line": 14.5,
      "pmus": {
       "buy": false,
-      "cost": 0.8732,
-      "ev": -0.0295,
+      "cost": 0.8176,
+      "ev": 0.0315,
+      "size": null
+     },
+     "x": 15
+    },
+    {
+     "book": {
+      "book": "betrivers",
+      "p": 0.639,
+      "price": -177
+     },
+     "fair": 0.6135,
+     "kalshi": {
+      "buy": false,
+      "cost": 0.6463,
+      "ev": -0.0508,
+      "size": 4659.42
+     },
+     "line": 19.5,
+     "pmus": {
+      "buy": false,
+      "cost": 0.6068,
+      "ev": 0.011,
+      "size": null
+     },
+     "x": 20
+    },
+    {
+     "book": {
+      "book": "fanduel",
+      "p": 0.3817,
+      "price": 162
+     },
+     "fair": 0.3682,
+     "kalshi": {
+      "buy": false,
+      "cost": 0.3761,
+      "ev": -0.021,
+      "size": 2249.17
+     },
+     "line": 24.5,
+     "pmus": {
+      "buy": false,
+      "cost": 0.3439,
+      "ev": 0.0707,
+      "size": null,
+      "thin": true
+     },
+     "x": 25
+    },
+    {
+     "book": {
+      "book": "fanduel",
+      "p": 0.1852,
+      "price": 440
+     },
+     "fair": 0.1856,
+     "kalshi": {
+      "buy": false,
+      "cost": 0.1903,
+      "ev": -0.0246,
+      "size": 545.58
+     },
+     "line": 29.5,
+     "pmus": {
+      "buy": false,
+      "cost": 0.1424,
+      "ev": 0.3036,
+      "size": null,
+      "thin": true
+     },
+     "x": 30
+    },
+    {
+     "book": {
+      "book": "fanduel",
+      "p": 0.0833,
+      "price": 1100
+     },
+     "fair": 0.0806,
+     "line": 34.5,
+     "pmus": {
+      "buy": false,
+      "cost": 0.0772,
+      "ev": 0.0445,
+      "size": null
+     },
+     "x": 35
+    }
+   ],
+   "sport": "nba",
+   "start": "2026-12-06T23:10:00Z",
+   "stat": "Points"
+  },
+  {
+   "best_ev": 0.2928,
+   "game": "Sacramento Kings @ Denver Nuggets",
+   "main_line": 13.5,
+   "main_p": 0.5409,
+   "market": "player_points",
+   "mean": 14.95,
+   "player": "Domantas Sabonis",
+   "rungs": [
+    {
+     "book": {
+      "book": "draftkings",
+      "p": 0.8106,
+      "price": -428
+     },
+     "fair": 0.7887,
+     "kalshi": {
+      "buy": false,
+      "cost": 0.8016,
+      "ev": -0.0161,
+      "size": 80.58
+     },
+     "line": 9.5,
+     "pmus": {
+      "buy": false,
+      "cost": 0.7895,
+      "ev": -0.001,
+      "size": null
+     },
+     "x": 10
+    },
+    {
+     "book": {
+      "book": "fanduel",
+      "p": 0.4902,
+      "price": 104
+     },
+     "fair": 0.4785,
+     "kalshi": {
+      "buy": false,
+      "cost": 0.4874,
+      "ev": -0.0183,
+      "size": 79.65
+     },
+     "line": 14.5,
+     "pmus": {
+      "buy": false,
+      "cost": 0.4974,
+      "ev": -0.038,
+      "size": null
+     },
+     "x": 15
+    },
+    {
+     "book": {
+      "book": "draftkings",
+      "p": 0.2212,
+      "price": 352
+     },
+     "fair": 0.2239,
+     "kalshi": {
+      "buy": false,
+      "cost": 0.2216,
+      "ev": 0.0105,
+      "size": 4.2
+     },
+     "line": 19.5,
+     "pmus": {
+      "buy": false,
+      "cost": 0.2176,
+      "ev": 0.0291,
+      "size": null
+     },
+     "x": 20
+    },
+    {
+     "book": {
+      "book": "betmgm",
+      "p": 0.0833,
+      "price": 1100
+     },
+     "fair": 0.0856,
+     "line": 24.5,
+     "pmus": {
+      "buy": false,
+      "cost": 0.0662,
+      "ev": 0.2928,
+      "size": null,
+      "thin": true
+     },
+     "x": 25
+    }
+   ],
+   "sport": "nba",
+   "start": "2026-12-07T02:10:00Z",
+   "stat": "Points"
+  },
+  {
+   "best_ev": 0.2723,
+   "game": "Los Angeles Clippers @ Minnesota Timberwolves",
+   "main_line": 19.5,
+   "main_p": 0.5121,
+   "market": "player_points",
+   "mean": 20.53,
+   "player": "Ayo Dosunmu",
+   "rungs": [
+    {
+     "book": null,
+     "fair": 0.9466,
+     "kalshi": {
+      "buy": false,
+      "cost": 0.9533,
+      "ev": -0.007,
+      "size": 0.95
+     },
+     "line": 9.5,
+     "pmus": {
+      "buy": false,
+      "cost": 0.9281,
+      "ev": 0.0199,
+      "size": null
+     },
+     "x": 10
+    },
+    {
+     "book": {
+      "book": "draftkings",
+      "p": 0.8066,
+      "price": -417
+     },
+     "fair": 0.7726,
+     "kalshi": {
+      "buy": false,
+      "cost": 0.7824,
+      "ev": -0.0125,
+      "size": 7.7
+     },
+     "line": 14.5,
+     "pmus": {
+      "buy": false,
+      "cost": 0.7801,
+      "ev": -0.0096,
+      "size": null
+     },
+     "x": 15
+    },
+    {
+     "book": {
+      "book": "betrivers",
+      "p": 0.5098,
+      "price": -104
+     },
+     "fair": 0.5121,
+     "kalshi": {
+      "buy": false,
+      "cost": 0.5375,
+      "ev": -0.0472,
+      "size": 255.32
+     },
+     "line": 19.5,
+     "pmus": {
+      "buy": false,
+      "cost": 0.5375,
+      "ev": -0.0472,
+      "size": null
+     },
+     "x": 20
+    },
+    {
+     "book": {
+      "book": "fanduel",
+      "p": 0.4902,
+      "price": 104
+     },
+     "fair": 0.46,
+     "line": 20.5,
+     "novig": {
+      "buy": false,
+      "cost": 0.505,
+      "ev": -0.0892,
+      "size": 7.58
+     },
+     "x": 21
+    },
+    {
+     "book": {
+      "book": "betmgm",
+      "p": 0.2941,
+      "price": 240
+     },
+     "fair": 0.2771,
+     "kalshi": {
+      "buy": false,
+      "cost": 0.2631,
+      "ev": 0.0533,
+      "size": 1.25
+     },
+     "line": 24.5,
+     "pmus": {
+      "buy": false,
+      "cost": 0.2706,
+      "ev": 0.0241,
+      "size": null
+     },
+     "x": 25
+    },
+    {
+     "book": {
+      "book": "draftkings",
+      "p": 0.1333,
+      "price": 650
+     },
+     "fair": 0.126,
+     "kalshi": {
+      "buy": true,
+      "cost": 0.1169,
+      "ev": 0.0775,
+      "size": 36.96
+     },
+     "line": 29.5,
+     "pmus": {
+      "buy": false,
+      "cost": 0.099,
+      "ev": 0.2723,
+      "size": null,
+      "thin": true
+     },
+     "x": 30
+    }
+   ],
+   "sport": "nba",
+   "start": "2026-12-07T00:10:00Z",
+   "stat": "Points"
+  },
+  {
+   "best_ev": 0.2585,
+   "game": "Los Angeles Clippers @ Minnesota Timberwolves",
+   "main_line": 1.5,
+   "main_p": 0.5183,
+   "market": "player_threes",
+   "mean": 1.77,
+   "player": "Jaden McDaniels",
+   "rungs": [
+    {
+     "book": {
+      "book": "williamhill_us",
+      "p": 0.8333,
+      "price": -500
+     },
+     "fair": 0.8149,
+     "kalshi": {
+      "buy": false,
+      "cost": 0.8112,
+      "ev": 0.0046,
+      "size": 33.6
+     },
+     "line": 0.5,
+     "pmus": {
+      "buy": false,
+      "cost": 0.8269,
+      "ev": -0.0145,
+      "size": null
+     },
+     "x": 1
+    },
+    {
+     "book": {
+      "book": "fanduel",
+      "p": 0.5349,
+      "price": -115
+     },
+     "fair": 0.5171,
+     "kalshi": {
+      "buy": false,
+      "cost": 0.5175,
+      "ev": -0.0007,
+      "size": 1100.0
+     },
+     "line": 1.5,
+     "pmus": {
+      "buy": false,
+      "cost": 0.5275,
+      "ev": -0.0197,
+      "size": null
+     },
+     "x": 2
+    },
+    {
+     "book": {
+      "book": "fanduel",
+      "p": 0.274,
+      "price": 265
+     },
+     "fair": 0.264,
+     "kalshi": {
+      "buy": false,
+      "cost": 0.2735,
+      "ev": -0.0348,
+      "size": 572.0
+     },
+     "line": 2.5,
+     "pmus": {
+      "buy": false,
+      "cost": 0.2812,
+      "ev": -0.0612,
+      "size": null
+     },
+     "x": 3
+    },
+    {
+     "book": {
+      "book": "fanduel",
+      "p": 0.1282,
+      "price": 680
+     },
+     "fair": 0.1129,
+     "kalshi": {
+      "buy": false,
+      "cost": 0.1379,
+      "ev": -0.1815,
+      "size": 328.64
+     },
+     "line": 3.5,
+     "pmus": {
+      "buy": false,
+      "cost": 0.1316,
+      "ev": -0.1423,
+      "size": null
+     },
+     "x": 4
+    },
+    {
+     "book": {
+      "book": "fanduel",
+      "p": 0.05,
+      "price": 1900
+     },
+     "fair": 0.0418,
+     "kalshi": {
+      "buy": false,
+      "cost": 0.0639,
+      "ev": -0.3461,
+      "size": 1.5
+     },
+     "line": 4.5,
+     "pmus": {
+      "buy": false,
+      "cost": 0.0332,
+      "ev": 0.2585,
+      "size": null,
+      "thin": true
+     },
+     "x": 5
+    }
+   ],
+   "sport": "nba",
+   "start": "2026-12-07T00:10:00Z",
+   "stat": "3-Pointers"
+  },
+  {
+   "best_ev": 0.2507,
+   "game": "Milwaukee Bucks @ Utah Jazz",
+   "main_line": 32.5,
+   "main_p": 0.4801,
+   "market": "player_points_rebounds_assists",
+   "mean": 32.82,
+   "player": "Tyler Herro",
+   "rungs": [
+    {
+     "book": {
+      "book": "draftkings",
+      "p": 0.9615,
+      "price": -2500
+     },
+     "fair": 0.9297,
+     "line": 19.5,
+     "pmus": {
+      "buy": false,
+      "cost": 0.9462,
+      "ev": -0.0174,
+      "size": null
+     },
+     "x": 20
+    },
+    {
+     "book": {
+      "book": "betrivers",
+      "p": 0.8131,
+      "price": -435
+     },
+     "fair": 0.7988,
+     "kalshi": {
+      "buy": false,
+      "cost": 0.8208,
+      "ev": -0.0268,
+      "size": 23.49
+     },
+     "line": 24.5,
+     "pmus": {
+      "buy": false,
+      "cost": 0.8455,
+      "ev": -0.0553,
+      "size": null
+     },
+     "x": 25
+    },
+    {
+     "book": {
+      "book": "betrivers",
+      "p": 0.6183,
+      "price": -162
+     },
+     "fair": 0.6054,
+     "kalshi": {
+      "buy": false,
+      "cost": 0.6365,
+      "ev": -0.0488,
+      "size": 62.62
+     },
+     "line": 29.5,
+     "pmus": {
+      "buy": false,
+      "cost": 0.6556,
+      "ev": -0.0765,
+      "size": null
+     },
+     "x": 30
+    },
+    {
+     "book": {
+      "book": "betrivers",
+      "p": 0.4082,
+      "price": 145
+     },
+     "fair": 0.4006,
+     "kalshi": {
+      "buy": false,
+      "cost": 0.4168,
+      "ev": -0.0388,
+      "size": 10.0
+     },
+     "line": 34.5,
+     "pmus": {
+      "buy": false,
+      "cost": 0.4162,
+      "ev": -0.0374,
+      "size": null
+     },
+     "x": 35
+    },
+    {
+     "book": {
+      "book": "draftkings",
+      "p": 0.241,
+      "price": 315
+     },
+     "fair": 0.2325,
+     "kalshi": {
+      "buy": false,
+      "cost": 0.232,
+      "ev": 0.0021,
+      "size": 30.8
+     },
+     "line": 39.5,
+     "pmus": {
+      "buy": false,
+      "cost": 0.2176,
+      "ev": 0.0684,
+      "size": null,
+      "thin": true
+     },
+     "x": 40
+    },
+    {
+     "book": {
+      "book": "draftkings",
+      "p": 0.119,
+      "price": 740
+     },
+     "fair": 0.1196,
+     "line": 44.5,
+     "pmus": {
+      "buy": false,
+      "cost": 0.1316,
+      "ev": -0.091,
+      "size": null
+     },
+     "x": 45
+    },
+    {
+     "book": {
+      "book": "draftkings",
+      "p": 0.0595,
+      "price": 1580
+     },
+     "fair": 0.0553,
+     "line": 49.5,
+     "pmus": {
+      "buy": false,
+      "cost": 0.0442,
+      "ev": 0.2507,
+      "size": null,
+      "thin": true
+     },
+     "x": 50
+    }
+   ],
+   "sport": "nba",
+   "start": "2026-12-06T22:12:00Z",
+   "stat": "Pts+Reb+Ast"
+  },
+  {
+   "best_ev": 0.235,
+   "game": "Orlando Magic @ Cleveland Cavaliers",
+   "main_line": 21.5,
+   "main_p": 0.497,
+   "market": "player_points_rebounds_assists",
+   "mean": 22.24,
+   "player": "Wendell Carter Jr",
+   "rungs": [
+    {
+     "book": {
+      "book": "draftkings",
+      "p": 0.8765,
+      "price": -710
+     },
+     "fair": 0.8348,
+     "kalshi": {
+      "buy": false,
+      "cost": 0.8684,
+      "ev": -0.0387,
+      "size": 1978.0
+     },
+     "line": 14.5,
+     "pmus": {
+      "buy": false,
+      "cost": 0.8548,
+      "ev": -0.0234,
       "size": null
      },
      "x": 15
@@ -2208,62 +3485,56 @@
       "p": 0.6429,
       "price": -180
      },
-     "fair": 0.6196,
+     "fair": 0.5997,
      "kalshi": {
       "buy": false,
-      "cost": 0.6659,
-      "ev": -0.0695,
-      "size": 3.9
+      "cost": 0.6463,
+      "ev": -0.0721,
+      "size": 1134.0
      },
      "line": 19.5,
      "pmus": {
       "buy": false,
-      "cost": 0.6653,
-      "ev": -0.0687,
+      "cost": 0.6362,
+      "ev": -0.0574,
       "size": null
      },
      "x": 20
     },
     {
      "book": {
-      "book": "betrivers",
-      "p": 0.3774,
-      "price": 165
+      "book": "betmgm",
+      "p": 0.3704,
+      "price": 170
      },
-     "fair": 0.3738,
+     "fair": 0.3545,
      "kalshi": {
       "buy": false,
-      "cost": 0.3965,
-      "ev": -0.0572,
-      "size": 25.84
+      "cost": 0.3761,
+      "ev": -0.0573,
+      "size": 9.0
      },
      "line": 24.5,
      "pmus": {
       "buy": false,
-      "cost": 0.3956,
-      "ev": -0.0551,
+      "cost": 0.3853,
+      "ev": -0.0798,
       "size": null
      },
      "x": 25
     },
     {
      "book": {
-      "book": "draftkings",
-      "p": 0.1815,
-      "price": 451
+      "book": "betmgm",
+      "p": 0.16,
+      "price": 525
      },
-     "fair": 0.1893,
-     "kalshi": {
-      "buy": false,
-      "cost": 0.1903,
-      "ev": -0.0053,
-      "size": 10.98
-     },
+     "fair": 0.1759,
      "line": 29.5,
      "pmus": {
       "buy": false,
-      "cost": 0.1532,
-      "ev": 0.2356,
+      "cost": 0.1424,
+      "ev": 0.235,
       "size": null,
       "thin": true
      },
@@ -2271,113 +3542,141 @@
     },
     {
      "book": {
-      "book": "draftkings",
-      "p": 0.0769,
-      "price": 1200
+      "book": "betmgm",
+      "p": 0.0741,
+      "price": 1250
      },
-     "fair": 0.0825,
+     "fair": 0.0752,
      "line": 34.5,
      "pmus": {
       "buy": false,
-      "cost": 0.0772,
-      "ev": 0.0689,
+      "cost": 0.0881,
+      "ev": -0.1469,
       "size": null
      },
      "x": 35
     }
    ],
    "sport": "nba",
-   "start": "2026-12-07T00:10:00Z",
+   "start": "2026-12-06T23:10:00Z",
    "stat": "Pts+Reb+Ast"
   },
   {
-   "best_ev": 0.2346,
-   "game": "Milwaukee Bucks @ Utah Jazz",
-   "main_line": 22.5,
-   "main_p": 0.4843,
-   "market": "player_points_rebounds_assists",
-   "mean": 22.98,
-   "player": "Brice Sensabaugh",
+   "best_ev": 0.2297,
+   "game": "Los Angeles Clippers @ Minnesota Timberwolves",
+   "main_line": 18.5,
+   "main_p": 0.5276,
+   "market": "player_points",
+   "mean": 19.81,
+   "player": "Brandon Ingram",
    "rungs": [
     {
      "book": {
       "book": "draftkings",
-      "p": 0.8837,
-      "price": -760
+      "p": 0.9495,
+      "price": -1880
      },
-     "fair": 0.8571,
+     "fair": 0.9351,
+     "kalshi": {
+      "buy": false,
+      "cost": 0.9346,
+      "ev": 0.0006,
+      "size": 369.21
+     },
+     "line": 9.5,
+     "pmus": {
+      "buy": false,
+      "cost": 0.9099,
+      "ev": 0.0277,
+      "size": null
+     },
+     "x": 10
+    },
+    {
+     "book": {
+      "book": "betmgm",
+      "p": 0.7647,
+      "price": -325
+     },
+     "fair": 0.7423,
+     "kalshi": {
+      "buy": false,
+      "cost": 0.7631,
+      "ev": -0.0272,
+      "size": 116.25
+     },
      "line": 14.5,
      "pmus": {
       "buy": false,
-      "cost": 0.6943,
-      "ev": 0.2346,
-      "size": null,
-      "thin": true
+      "cost": 0.7326,
+      "ev": 0.0133,
+      "size": null
      },
      "x": 15
     },
     {
      "book": {
       "book": "betrivers",
-      "p": 0.6454,
-      "price": -182
+      "p": 0.4831,
+      "price": 107
      },
-     "fair": 0.6353,
+     "fair": 0.4739,
      "kalshi": {
       "buy": false,
-      "cost": 0.6757,
-      "ev": -0.0598,
-      "size": 17.82
+      "cost": 0.4874,
+      "ev": -0.0276,
+      "size": 4.7
      },
      "line": 19.5,
      "pmus": {
       "buy": false,
-      "cost": 0.6264,
-      "ev": 0.0142,
+      "cost": 0.4671,
+      "ev": 0.0146,
       "size": null
      },
      "x": 20
     },
     {
      "book": {
-      "book": "betrivers",
-      "p": 0.4032,
-      "price": 148
+      "book": "betmgm",
+      "p": 0.2439,
+      "price": 310
      },
-     "fair": 0.3894,
+     "fair": 0.2464,
      "kalshi": {
       "buy": false,
-      "cost": 0.4067,
-      "ev": -0.0424,
-      "size": 9.75
+      "cost": 0.2631,
+      "ev": -0.0635,
+      "size": 10.0
      },
      "line": 24.5,
      "pmus": {
       "buy": false,
-      "cost": 0.4162,
-      "ev": -0.0643,
-      "size": null
+      "cost": 0.2282,
+      "ev": 0.0798,
+      "size": null,
+      "thin": true
      },
      "x": 25
     },
     {
      "book": {
-      "book": "fanduel",
-      "p": 0.2041,
-      "price": 390
+      "book": "betmgm",
+      "p": 0.1026,
+      "price": 875
      },
-     "fair": 0.2005,
+     "fair": 0.1077,
      "kalshi": {
       "buy": false,
-      "cost": 0.2112,
-      "ev": -0.0508,
-      "size": 5.0
+      "cost": 0.1169,
+      "ev": -0.0787,
+      "size": 2.75
      },
      "line": 29.5,
      "pmus": {
       "buy": false,
-      "cost": 0.2176,
-      "ev": -0.0788,
+      "cost": 0.1099,
+      "ev": -0.0201,
       "size": null
      },
      "x": 30
@@ -2385,95 +3684,237 @@
     {
      "book": {
       "book": "betmgm",
-      "p": 0.0952,
-      "price": 950
+      "p": 0.0513,
+      "price": 1850
      },
-     "fair": 0.0888,
+     "fair": 0.0408,
      "line": 34.5,
      "pmus": {
       "buy": false,
-      "cost": 0.1099,
-      "ev": -0.1921,
-      "size": null
+      "cost": 0.0332,
+      "ev": 0.2297,
+      "size": null,
+      "thin": true
      },
      "x": 35
     }
    ],
    "sport": "nba",
-   "start": "2026-12-06T22:10:00Z",
-   "stat": "Pts+Reb+Ast"
+   "start": "2026-12-07T00:10:00Z",
+   "stat": "Points"
   },
   {
-   "best_ev": 0.2138,
-   "game": "Phoenix Suns @ Houston Rockets",
-   "main_line": 3.5,
-   "main_p": 0.4952,
-   "market": "player_assists",
-   "mean": 3.68,
-   "player": "Amen Thompson",
+   "best_ev": 0.2266,
+   "game": "Los Angeles Lakers @ Oklahoma City Thunder",
+   "main_line": 2.5,
+   "main_p": 0.4144,
+   "market": "player_threes",
+   "mean": 2.36,
+   "player": "Austin Reaves",
    "rungs": [
     {
      "book": {
-      "book": "williamhill_us",
-      "p": 0.8947,
-      "price": -850
+      "book": "betrivers",
+      "p": 0.9177,
+      "price": -1115
      },
-     "fair": 0.8722,
+     "fair": 0.8945,
      "kalshi": {
       "buy": false,
-      "cost": 0.9157,
-      "ev": -0.0476,
-      "size": 22.75
+      "cost": 0.9063,
+      "ev": -0.013,
+      "size": 45.0
+     },
+     "line": 0.5,
+     "pmus": {
+      "buy": false,
+      "cost": 0.8824,
+      "ev": 0.0137,
+      "size": null
+     },
+     "x": 1
+    },
+    {
+     "book": {
+      "book": "betrivers",
+      "p": 0.6923,
+      "price": -225
+     },
+     "fair": 0.6682,
+     "kalshi": {
+      "buy": false,
+      "cost": 0.7147,
+      "ev": -0.065,
+      "size": 0.7
      },
      "line": 1.5,
      "pmus": {
       "buy": false,
-      "cost": 0.864,
-      "ev": 0.0094,
+      "cost": 0.7039,
+      "ev": -0.0507,
       "size": null
      },
      "x": 2
     },
     {
      "book": {
-      "book": "fanduel",
-      "p": 0.5192,
-      "price": -108
+      "book": "betrivers",
+      "p": 0.4386,
+      "price": 128
      },
-     "fair": 0.4962,
+     "fair": 0.4152,
      "kalshi": {
       "buy": false,
-      "cost": 0.5375,
-      "ev": -0.0769,
-      "size": 13.0
+      "cost": 0.4673,
+      "ev": -0.1114,
+      "size": 1815.33
+     },
+     "line": 2.5,
+     "pmus": {
+      "buy": false,
+      "cost": 0.4468,
+      "ev": -0.0707,
+      "size": null
+     },
+     "x": 3
+    },
+    {
+     "book": {
+      "book": "fanduel",
+      "p": 0.2381,
+      "price": 320
+     },
+     "fair": 0.2189,
+     "kalshi": {
+      "buy": false,
+      "cost": 0.2528,
+      "ev": -0.134,
+      "size": 0.24
      },
      "line": 3.5,
      "pmus": {
       "buy": false,
-      "cost": 0.5375,
-      "ev": -0.0769,
+      "cost": 0.2495,
+      "ev": -0.1225,
       "size": null
      },
      "x": 4
     },
     {
      "book": {
-      "book": "fanduel",
-      "p": 0.1887,
-      "price": 430
+      "book": "williamhill_us",
+      "p": 0.1176,
+      "price": 750
      },
-     "fair": 0.1741,
+     "fair": 0.1003,
      "kalshi": {
       "buy": false,
-      "cost": 0.2008,
-      "ev": -0.133,
-      "size": 17.1
+      "cost": 0.1274,
+      "ev": -0.213,
+      "size": 15.24
+     },
+     "line": 4.5,
+     "pmus": {
+      "buy": false,
+      "cost": 0.099,
+      "ev": 0.0128,
+      "size": null
+     },
+     "x": 5
+    },
+    {
+     "book": {
+      "book": "draftkings",
+      "p": 0.0595,
+      "price": 1580
+     },
+     "fair": 0.0407,
+     "line": 5.5,
+     "pmus": {
+      "buy": false,
+      "cost": 0.0332,
+      "ev": 0.2266,
+      "size": null,
+      "thin": true
+     },
+     "x": 6
+    }
+   ],
+   "sport": "nba",
+   "start": "2026-12-07T00:10:00Z",
+   "stat": "3-Pointers"
+  },
+  {
+   "best_ev": 0.2252,
+   "game": "Los Angeles Clippers @ Minnesota Timberwolves",
+   "main_line": 4.5,
+   "main_p": 0.5161,
+   "market": "player_rebounds",
+   "mean": 4.84,
+   "player": "Trey Lyles",
+   "rungs": [
+    {
+     "book": {
+      "book": "williamhill_us",
+      "p": 0.9355,
+      "price": -1450
+     },
+     "fair": 0.9375,
+     "kalshi": {
+      "buy": false,
+      "cost": 0.9439,
+      "ev": -0.0068,
+      "size": 37.6
+     },
+     "line": 1.5,
+     "pmus": {
+      "buy": false,
+      "cost": 0.919,
+      "ev": 0.0201,
+      "size": null
+     },
+     "x": 2
+    },
+    {
+     "book": {
+      "book": "draftkings",
+      "p": 0.6942,
+      "price": -227
+     },
+     "fair": 0.6844,
+     "kalshi": {
+      "buy": false,
+      "cost": 0.7147,
+      "ev": -0.0424,
+      "size": 35.0
+     },
+     "line": 3.5,
+     "pmus": {
+      "buy": false,
+      "cost": 0.6943,
+      "ev": -0.0142,
+      "size": null
+     },
+     "x": 4
+    },
+    {
+     "book": {
+      "book": "draftkings",
+      "p": 0.3922,
+      "price": 155
+     },
+     "fair": 0.358,
+     "kalshi": {
+      "buy": false,
+      "cost": 0.4067,
+      "ev": -0.1196,
+      "size": 74.49
      },
      "line": 5.5,
      "pmus": {
       "buy": false,
-      "cost": 0.1962,
-      "ev": -0.1127,
+      "cost": 0.3956,
+      "ev": -0.0949,
       "size": null
      },
      "x": 6
@@ -2481,102 +3922,128 @@
     {
      "book": {
       "book": "draftkings",
-      "p": 0.0581,
-      "price": 1620
+      "p": 0.1761,
+      "price": 468
      },
-     "fair": 0.0403,
+     "fair": 0.1374,
      "kalshi": {
       "buy": false,
-      "cost": 0.0639,
-      "ev": -0.3694,
-      "size": 1.5
+      "cost": 0.1903,
+      "ev": -0.2778,
+      "size": 81.54
      },
      "line": 7.5,
      "pmus": {
       "buy": false,
-      "cost": 0.0332,
-      "ev": 0.2138,
-      "size": null,
-      "thin": true
+      "cost": 0.1855,
+      "ev": -0.2591,
+      "size": null
      },
      "x": 8
-    }
-   ],
-   "sport": "nba",
-   "start": "2026-12-06T20:40:00Z",
-   "stat": "Assists"
-  },
-  {
-   "best_ev": 0.195,
-   "game": "Phoenix Suns @ Houston Rockets",
-   "main_line": 13.5,
-   "main_p": 0.4834,
-   "market": "player_points",
-   "mean": 14.04,
-   "player": "Jabari Smith Jr",
-   "rungs": [
+    },
     {
      "book": {
-      "book": "betmgm",
-      "p": 0.7647,
-      "price": -325
+      "book": "draftkings",
+      "p": 0.0725,
+      "price": 1280
      },
-     "fair": 0.7441,
-     "kalshi": {
-      "buy": false,
-      "cost": 0.7728,
-      "ev": -0.0371,
-      "size": 17.48
-     },
+     "fair": 0.0407,
      "line": 9.5,
      "pmus": {
       "buy": false,
-      "cost": 0.7706,
-      "ev": -0.0344,
+      "cost": 0.0332,
+      "ev": 0.2252,
+      "size": null,
+      "thin": true
+     },
+     "x": 10
+    },
+    {
+     "book": {
+      "book": "draftkings",
+      "p": 0.0385,
+      "price": 2500
+     },
+     "fair": 0.0097,
+     "line": 11.5,
+     "pmus": {
+      "buy": false,
+      "cost": 0.0332,
+      "ev": -0.7073,
+      "size": null
+     },
+     "x": 12
+    }
+   ],
+   "sport": "nba",
+   "start": "2026-12-07T00:10:00Z",
+   "stat": "Rebounds"
+  },
+  {
+   "best_ev": 0.2243,
+   "game": "Milwaukee Bucks @ Utah Jazz",
+   "main_line": 21.5,
+   "main_p": 0.4729,
+   "market": "player_points",
+   "mean": 21.77,
+   "player": "Keyonte George",
+   "rungs": [
+    {
+     "book": {
+      "book": "fanduel",
+      "p": 0.9836,
+      "price": -6000
+     },
+     "fair": 0.9622,
+     "line": 9.5,
+     "pmus": {
+      "buy": false,
+      "cost": 0.9552,
+      "ev": 0.0074,
       "size": null
      },
      "x": 10
     },
     {
      "book": {
-      "book": "fanduel",
-      "p": 0.4386,
-      "price": 128
+      "book": "draftkings",
+      "p": 0.842,
+      "price": -533
      },
-     "fair": 0.4217,
+     "fair": 0.8187,
      "kalshi": {
       "buy": false,
-      "cost": 0.4472,
-      "ev": -0.0569,
-      "size": 10.75
+      "cost": 0.8399,
+      "ev": -0.0252,
+      "size": 8.3
      },
      "line": 14.5,
      "pmus": {
       "buy": false,
-      "cost": 0.4468,
-      "ev": -0.0561,
+      "cost": 0.8362,
+      "ev": -0.0209,
       "size": null
      },
      "x": 15
     },
     {
      "book": {
-      "book": "fanduel",
-      "p": 0.1852,
-      "price": 440
+      "book": "betrivers",
+      "p": 0.5968,
+      "price": -148
      },
-     "fair": 0.1841,
+     "fair": 0.576,
      "kalshi": {
       "buy": false,
-      "cost": 0.2008,
-      "ev": -0.083,
-      "size": 22.04
+      "cost": 0.6168,
+      "ev": -0.0662,
+      "size": 1553.4
      },
      "line": 19.5,
      "pmus": {
       "buy": false,
-      "cost": 0.1962,
-      "ev": -0.0615,
+      "cost": 0.6068,
+      "ev": -0.0508,
       "size": null
      },
      "x": 20
@@ -2584,33 +4051,581 @@
     {
      "book": {
       "book": "fanduel",
-      "p": 0.0667,
-      "price": 1400
+      "p": 0.3497,
+      "price": 186
      },
-     "fair": 0.066,
+     "fair": 0.3328,
+     "kalshi": {
+      "buy": false,
+      "cost": 0.3455,
+      "ev": -0.0367,
+      "size": 58.62
+     },
      "line": 24.5,
      "pmus": {
       "buy": false,
+      "cost": 0.3439,
+      "ev": -0.0322,
+      "size": null
+     },
+     "x": 25
+    },
+    {
+     "book": {
+      "book": "fanduel",
+      "p": 0.1667,
+      "price": 500
+     },
+     "fair": 0.1614,
+     "kalshi": {
+      "buy": false,
+      "cost": 0.1589,
+      "ev": 0.016,
+      "size": 458.85
+     },
+     "line": 29.5,
+     "pmus": {
+      "buy": false,
+      "cost": 0.1532,
+      "ev": 0.0538,
+      "size": null
+     },
+     "x": 30
+    },
+    {
+     "book": {
+      "book": "draftkings",
+      "p": 0.0758,
+      "price": 1220
+     },
+     "fair": 0.0676,
+     "line": 34.5,
+     "pmus": {
+      "buy": false,
       "cost": 0.0552,
-      "ev": 0.195,
+      "ev": 0.2243,
       "size": null,
       "thin": true
      },
-     "x": 25
+     "x": 35
     }
    ],
    "sport": "nba",
-   "start": "2026-12-06T20:40:00Z",
+   "start": "2026-12-06T22:12:00Z",
    "stat": "Points"
   },
   {
+   "best_ev": 0.2203,
+   "game": "Washington Wizards @ New York Knicks",
+   "main_line": 25.5,
+   "main_p": 0.4979,
+   "market": "player_points_rebounds_assists",
+   "mean": 26.25,
+   "player": "Trae Young",
+   "rungs": [
+    {
+     "book": {
+      "book": "draftkings",
+      "p": 0.9583,
+      "price": -2300
+     },
+     "fair": 0.9289,
+     "line": 14.5,
+     "pmus": {
+      "buy": false,
+      "cost": 0.7612,
+      "ev": 0.2203,
+      "size": null,
+      "thin": true
+     },
+     "x": 15
+    },
+    {
+     "book": {
+      "book": "betrivers",
+      "p": 0.8077,
+      "price": -420
+     },
+     "fair": 0.7712,
+     "kalshi": {
+      "buy": false,
+      "cost": 0.792,
+      "ev": -0.0263,
+      "size": 1404.0
+     },
+     "line": 19.5,
+     "pmus": {
+      "buy": false,
+      "cost": 0.7989,
+      "ev": -0.0347,
+      "size": null
+     },
+     "x": 20
+    },
+    {
+     "book": {
+      "book": "draftkings",
+      "p": 0.5781,
+      "price": -137
+     },
+     "fair": 0.5445,
+     "kalshi": {
+      "buy": false,
+      "cost": 0.5673,
+      "ev": -0.0401,
+      "size": 990.0
+     },
+     "line": 24.5,
+     "pmus": {
+      "buy": false,
+      "cost": 0.5574,
+      "ev": -0.0231,
+      "size": null
+     },
+     "x": 25
+    },
+    {
+     "book": {
+      "book": "betmgm",
+      "p": 0.3333,
+      "price": 200
+     },
+     "fair": 0.3258,
+     "kalshi": {
+      "buy": false,
+      "cost": 0.325,
+      "ev": 0.0024,
+      "size": 9.61
+     },
+     "line": 29.5,
+     "pmus": {
+      "buy": false,
+      "cost": 0.3231,
+      "ev": 0.0083,
+      "size": null
+     },
+     "x": 30
+    },
+    {
+     "book": {
+      "book": "betmgm",
+      "p": 0.16,
+      "price": 525
+     },
+     "fair": 0.1675,
+     "line": 34.5,
+     "pmus": {
+      "buy": false,
+      "cost": 0.1855,
+      "ev": -0.0972,
+      "size": null
+     },
+     "x": 35
+    }
+   ],
+   "sport": "nba",
+   "start": "2026-12-06T23:10:00Z",
+   "stat": "Pts+Reb+Ast"
+  },
+  {
+   "best_ev": 0.218,
+   "game": "Los Angeles Lakers @ Oklahoma City Thunder",
+   "main_line": 30.5,
+   "main_p": 0.5059,
+   "market": "player_points",
+   "mean": 31.44,
+   "player": "Shai Gilgeous-Alexander",
+   "rungs": [
+    {
+     "book": {
+      "book": "betrivers",
+      "p": 0.9259,
+      "price": -1250
+     },
+     "fair": 0.9072,
+     "line": 19.5,
+     "pmus": {
+      "buy": false,
+      "cost": 0.9281,
+      "ev": -0.0225,
+      "size": null
+     },
+     "x": 20
+    },
+    {
+     "book": {
+      "book": "draftkings",
+      "p": 0.7976,
+      "price": -394
+     },
+     "fair": 0.7547,
+     "kalshi": {
+      "buy": false,
+      "cost": 0.8016,
+      "ev": -0.0585,
+      "size": 6485.06
+     },
+     "line": 24.5,
+     "pmus": {
+      "buy": false,
+      "cost": 0.7989,
+      "ev": -0.0553,
+      "size": null
+     },
+     "x": 25
+    },
+    {
+     "book": {
+      "book": "draftkings",
+      "p": 0.5833,
+      "price": -140
+     },
+     "fair": 0.5485,
+     "kalshi": {
+      "buy": false,
+      "cost": 0.5872,
+      "ev": -0.066,
+      "size": 1138.54
+     },
+     "line": 29.5,
+     "pmus": {
+      "buy": false,
+      "cost": 0.597,
+      "ev": -0.0813,
+      "size": null
+     },
+     "x": 30
+    },
+    {
+     "book": {
+      "book": "fanduel",
+      "p": 0.3448,
+      "price": 190
+     },
+     "fair": 0.3463,
+     "kalshi": {
+      "buy": false,
+      "cost": 0.3659,
+      "ev": -0.0535,
+      "size": 0.35
+     },
+     "line": 34.5,
+     "pmus": {
+      "buy": false,
+      "cost": 0.3543,
+      "ev": -0.0225,
+      "size": null
+     },
+     "x": 35
+    },
+    {
+     "book": {
+      "book": "draftkings",
+      "p": 0.1748,
+      "price": 472
+     },
+     "fair": 0.1916,
+     "kalshi": {
+      "buy": false,
+      "cost": 0.1903,
+      "ev": 0.0066,
+      "size": 0.85
+     },
+     "line": 39.5,
+     "pmus": {
+      "buy": false,
+      "cost": 0.1855,
+      "ev": 0.0326,
+      "size": null
+     },
+     "x": 40
+    },
+    {
+     "book": {
+      "book": "draftkings",
+      "p": 0.082,
+      "price": 1120
+     },
+     "fair": 0.094,
+     "line": 44.5,
+     "pmus": {
+      "buy": false,
+      "cost": 0.0772,
+      "ev": 0.218,
+      "size": null,
+      "thin": true
+     },
+     "x": 45
+    }
+   ],
+   "sport": "nba",
+   "start": "2026-12-07T00:10:00Z",
+   "stat": "Points"
+  },
+  {
+   "best_ev": 0.2019,
+   "game": "Los Angeles Lakers @ Oklahoma City Thunder",
+   "main_line": 31.5,
+   "main_p": 0.5125,
+   "market": "player_points",
+   "mean": 32.6,
+   "player": "Luka Doncic",
+   "rungs": [
+    {
+     "book": {
+      "book": "draftkings",
+      "p": 0.9265,
+      "price": -1260
+     },
+     "fair": 0.9261,
+     "line": 19.5,
+     "pmus": {
+      "buy": false,
+      "cost": 0.9372,
+      "ev": -0.0118,
+      "size": null
+     },
+     "x": 20
+    },
+    {
+     "book": {
+      "book": "draftkings",
+      "p": 0.802,
+      "price": -405
+     },
+     "fair": 0.7917,
+     "line": 24.5,
+     "pmus": {
+      "buy": false,
+      "cost": 0.8362,
+      "ev": -0.0532,
+      "size": null
+     },
+     "x": 25
+    },
+    {
+     "book": {
+      "book": "draftkings",
+      "p": 0.6139,
+      "price": -159
+     },
+     "fair": 0.5963,
+     "line": 29.5,
+     "pmus": {
+      "buy": false,
+      "cost": 0.6362,
+      "ev": -0.0628,
+      "size": null
+     },
+     "x": 30
+    },
+    {
+     "book": {
+      "book": "draftkings",
+      "p": 0.4065,
+      "price": 146
+     },
+     "fair": 0.3919,
+     "line": 34.5,
+     "pmus": {
+      "buy": false,
+      "cost": 0.4162,
+      "ev": -0.0584,
+      "size": null
+     },
+     "x": 35
+    },
+    {
+     "book": {
+      "book": "draftkings",
+      "p": 0.2309,
+      "price": 333
+     },
+     "fair": 0.2259,
+     "line": 39.5,
+     "pmus": {
+      "buy": false,
+      "cost": 0.2282,
+      "ev": -0.0099,
+      "size": null
+     },
+     "x": 40
+    },
+    {
+     "book": {
+      "book": "fanduel",
+      "p": 0.1176,
+      "price": 750
+     },
+     "fair": 0.1156,
+     "line": 44.5,
+     "pmus": {
+      "buy": false,
+      "cost": 0.1099,
+      "ev": 0.0516,
+      "size": null
+     },
+     "x": 45
+    },
+    {
+     "book": {
+      "book": "draftkings",
+      "p": 0.0602,
+      "price": 1560
+     },
+     "fair": 0.0531,
+     "line": 49.5,
+     "pmus": {
+      "buy": false,
+      "cost": 0.0442,
+      "ev": 0.2019,
+      "size": null,
+      "thin": true
+     },
+     "x": 50
+    }
+   ],
+   "sport": "nba",
+   "start": "2026-12-07T00:10:00Z",
+   "stat": "Points"
+  },
+  {
+   "best_ev": 0.1917,
+   "game": "Milwaukee Bucks @ Utah Jazz",
+   "main_line": 22.5,
+   "main_p": 0.5095,
+   "market": "player_points_rebounds_assists",
+   "mean": 23.49,
+   "player": "Ace Bailey",
+   "rungs": [
+    {
+     "book": {
+      "book": "draftkings",
+      "p": 0.9167,
+      "price": -1100
+     },
+     "fair": 0.8711,
+     "line": 14.5,
+     "pmus": {
+      "buy": false,
+      "cost": 0.9099,
+      "ev": -0.0426,
+      "size": null
+     },
+     "x": 15
+    },
+    {
+     "book": {
+      "book": "betrivers",
+      "p": 0.6721,
+      "price": -205
+     },
+     "fair": 0.6589,
+     "kalshi": {
+      "buy": false,
+      "cost": 0.8112,
+      "ev": -0.1877,
+      "size": 104.0
+     },
+     "line": 19.5,
+     "pmus": {
+      "buy": false,
+      "cost": 0.7326,
+      "ev": -0.1006,
+      "size": null
+     },
+     "x": 20
+    },
+    {
+     "book": {
+      "book": "betrivers",
+      "p": 0.4202,
+      "price": 138
+     },
+     "fair": 0.4138,
+     "kalshi": {
+      "buy": false,
+      "cost": 0.8684,
+      "ev": -0.5235,
+      "size": 40.42
+     },
+     "line": 24.5,
+     "pmus": {
+      "buy": false,
+      "cost": 0.4468,
+      "ev": -0.074,
+      "size": null
+     },
+     "x": 25
+    },
+    {
+     "book": {
+      "book": "betrivers",
+      "p": 0.2273,
+      "price": 340
+     },
+     "fair": 0.2183,
+     "kalshi": {
+      "buy": false,
+      "cost": 0.232,
+      "ev": -0.0589,
+      "size": 5.5
+     },
+     "line": 29.5,
+     "pmus": {
+      "buy": false,
+      "cost": 0.2176,
+      "ev": 0.0033,
+      "size": null
+     },
+     "x": 30
+    },
+    {
+     "book": {
+      "book": "draftkings",
+      "p": 0.102,
+      "price": 880
+     },
+     "fair": 0.0991,
+     "line": 34.5,
+     "pmus": {
+      "buy": false,
+      "cost": 0.099,
+      "ev": 0.0007,
+      "size": null
+     },
+     "x": 35
+    },
+    {
+     "book": {
+      "book": "draftkings",
+      "p": 0.0476,
+      "price": 2000
+     },
+     "fair": 0.0396,
+     "line": 39.5,
+     "pmus": {
+      "buy": false,
+      "cost": 0.0332,
+      "ev": 0.1917,
+      "size": null,
+      "thin": true
+     },
+     "x": 40
+    }
+   ],
+   "sport": "nba",
+   "start": "2026-12-06T22:12:00Z",
+   "stat": "Pts+Reb+Ast"
+  },
+  {
    "best_ev": 0.1912,
-   "game": "Phoenix Suns @ Houston Rockets",
+   "game": "Orlando Magic @ Cleveland Cavaliers",
    "main_line": 6.5,
-   "main_p": 0.4694,
+   "main_p": 0.469,
    "market": "player_points",
    "mean": 6.96,
-   "player": "Oso Ighodaro",
+   "player": "Goga Bitadze",
    "rungs": [
     {
      "book": {
@@ -2621,53 +4636,53 @@
      "fair": 0.6646,
      "kalshi": {
       "buy": false,
-      "cost": 0.6952,
-      "ev": -0.0441,
-      "size": 283.56
+      "cost": 0.6365,
+      "ev": 0.0441,
+      "size": 1.24
      },
      "line": 4.5,
      "pmus": {
-      "buy": false,
-      "cost": 0.6847,
-      "ev": -0.0294,
+      "buy": true,
+      "cost": 0.6068,
+      "ev": 0.0952,
       "size": null
      },
      "x": 5
     },
     {
      "book": {
-      "book": "draftkings",
-      "p": 0.2347,
-      "price": 326
+      "book": "betmgm",
+      "p": 0.25,
+      "price": 300
      },
      "fair": 0.2446,
      "kalshi": {
       "buy": false,
-      "cost": 0.2424,
-      "ev": 0.009,
-      "size": 1.15
+      "cost": 0.2631,
+      "ev": -0.0704,
+      "size": 745.0
      },
      "line": 9.5,
      "pmus": {
       "buy": false,
-      "cost": 0.2495,
-      "ev": -0.0198,
+      "cost": 0.2601,
+      "ev": -0.0597,
       "size": null
      },
      "x": 10
     },
     {
      "book": {
-      "book": "draftkings",
-      "p": 0.0562,
-      "price": 1680
+      "book": "betmgm",
+      "p": 0.0588,
+      "price": 1600
      },
      "fair": 0.0658,
      "kalshi": {
       "buy": false,
-      "cost": 0.0746,
-      "ev": -0.1186,
-      "size": 1.75
+      "cost": 0.0852,
+      "ev": -0.2282,
+      "size": 444.0
      },
      "line": 14.5,
      "pmus": {
@@ -2681,177 +4696,80 @@
     }
    ],
    "sport": "nba",
-   "start": "2026-12-06T20:40:00Z",
+   "start": "2026-12-06T23:10:00Z",
    "stat": "Points"
   },
   {
-   "best_ev": 0.1887,
-   "game": "Phoenix Suns @ Houston Rockets",
-   "main_line": 20.5,
-   "main_p": 0.4939,
-   "market": "player_points_rebounds_assists",
-   "mean": 21.18,
-   "player": "Dillon Brooks",
+   "best_ev": 0.1848,
+   "game": "Los Angeles Clippers @ Minnesota Timberwolves",
+   "main_line": 3.5,
+   "main_p": 0.5358,
+   "market": "player_rebounds",
+   "mean": 3.94,
+   "player": "Terrence Shannon Jr.",
    "rungs": [
-    {
-     "book": {
-      "book": "draftkings",
-      "p": 0.9756,
-      "price": -4000
-     },
-     "fair": 0.9557,
-     "line": 9.5,
-     "pmus": {
-      "buy": false,
-      "cost": 0.9642,
-      "ev": -0.0088,
-      "size": null
-     },
-     "x": 10
-    },
-    {
-     "book": {
-      "book": "fanduel",
-      "p": 0.8305,
-      "price": -490
-     },
-     "fair": 0.7982,
-     "kalshi": {
-      "buy": false,
-      "cost": 0.8208,
-      "ev": -0.0275,
-      "size": 0.81
-     },
-     "line": 14.5,
-     "pmus": {
-      "buy": false,
-      "cost": 0.8362,
-      "ev": -0.0454,
-      "size": null
-     },
-     "x": 15
-    },
-    {
-     "book": {
-      "book": "fanduel",
-      "p": 0.5798,
-      "price": -138
-     },
-     "fair": 0.5462,
-     "kalshi": {
-      "buy": false,
-      "cost": 0.5872,
-      "ev": -0.0698,
-      "size": 14.25
-     },
-     "line": 19.5,
-     "pmus": {
-      "buy": false,
-      "cost": 0.5871,
-      "ev": -0.0696,
-      "size": null
-     },
-     "x": 20
-    },
-    {
-     "book": {
-      "book": "fanduel",
-      "p": 0.3125,
-      "price": 220
-     },
-     "fair": 0.3058,
-     "kalshi": {
-      "buy": false,
-      "cost": 0.325,
-      "ev": -0.0592,
-      "size": 52.7
-     },
-     "line": 24.5,
-     "pmus": {
-      "buy": false,
-      "cost": 0.2917,
-      "ev": 0.0483,
-      "size": null
-     },
-     "x": 25
-    },
-    {
-     "book": {
-      "book": "fanduel",
-      "p": 0.1471,
-      "price": 580
-     },
-     "fair": 0.1436,
-     "line": 29.5,
-     "pmus": {
-      "buy": false,
-      "cost": 0.1208,
-      "ev": 0.1887,
-      "size": null,
-      "thin": true
-     },
-     "x": 30
-    },
     {
      "book": {
       "book": "williamhill_us",
-      "p": 0.0769,
-      "price": 1200
+      "p": 0.9091,
+      "price": -1000
      },
-     "fair": 0.0582,
-     "line": 34.5,
+     "fair": 0.8799,
+     "kalshi": {
+      "buy": false,
+      "cost": 0.8969,
+      "ev": -0.019,
+      "size": 91.67
+     },
+     "line": 1.5,
      "pmus": {
       "buy": false,
-      "cost": 0.099,
-      "ev": -0.4118,
+      "cost": 0.8916,
+      "ev": -0.0132,
       "size": null
      },
-     "x": 35
-    }
-   ],
-   "sport": "nba",
-   "start": "2026-12-06T20:40:00Z",
-   "stat": "Pts+Reb+Ast"
-  },
-  {
-   "best_ev": 0.1881,
-   "game": "Phoenix Suns @ Houston Rockets",
-   "main_line": 8.5,
-   "main_p": 0.5516,
-   "market": "player_rebounds",
-   "mean": 9.17,
-   "player": "Alperen Sengun",
-   "rungs": [
+     "x": 2
+    },
     {
-     "book": null,
-     "fair": 0.9715,
+     "book": {
+      "book": "fanduel",
+      "p": 0.5652,
+      "price": -130
+     },
+     "fair": 0.5363,
+     "kalshi": {
+      "buy": false,
+      "cost": 0.5673,
+      "ev": -0.0546,
+      "size": 108.9
+     },
      "line": 3.5,
      "pmus": {
       "buy": false,
-      "cost": 0.9372,
-      "ev": 0.0366,
+      "cost": 0.5574,
+      "ev": -0.0378,
       "size": null
      },
      "x": 4
     },
     {
      "book": {
-      "book": "draftkings",
-      "p": 0.881,
-      "price": -740
+      "book": "fanduel",
+      "p": 0.2174,
+      "price": 360
      },
-     "fair": 0.8697,
+     "fair": 0.2205,
      "kalshi": {
       "buy": false,
-      "cost": 0.8874,
-      "ev": -0.02,
-      "size": 5.28
+      "cost": 0.232,
+      "ev": -0.0496,
+      "size": 5.5
      },
      "line": 5.5,
      "pmus": {
       "buy": false,
-      "cost": 0.8732,
-      "ev": -0.004,
+      "cost": 0.2389,
+      "ev": -0.077,
       "size": null
      },
      "x": 6
@@ -2859,2576 +4777,102 @@
     {
      "book": {
       "book": "draftkings",
-      "p": 0.6923,
-      "price": -225
+      "p": 0.0794,
+      "price": 1160
      },
-     "fair": 0.6716,
+     "fair": 0.0654,
      "kalshi": {
       "buy": false,
-      "cost": 0.7147,
-      "ev": -0.0604,
-      "size": 17.5
+      "cost": 0.0852,
+      "ev": -0.2324,
+      "size": 2.0
      },
      "line": 7.5,
      "pmus": {
       "buy": false,
-      "cost": 0.6943,
-      "ev": -0.0328,
-      "size": null
-     },
-     "x": 8
-    },
-    {
-     "book": {
-      "book": "draftkings",
-      "p": 0.4651,
-      "price": 115
-     },
-     "fair": 0.4324,
-     "kalshi": {
-      "buy": false,
-      "cost": 0.4774,
-      "ev": -0.0942,
-      "size": 22.54
-     },
-     "line": 9.5,
-     "pmus": {
-      "buy": false,
-      "cost": 0.4671,
-      "ev": -0.0742,
-      "size": null
-     },
-     "x": 10
-    },
-    {
-     "book": {
-      "book": "fanduel",
-      "p": 0.2597,
-      "price": 285
-     },
-     "fair": 0.231,
-     "kalshi": {
-      "buy": false,
-      "cost": 0.2735,
-      "ev": -0.1552,
-      "size": 2.6
-     },
-     "line": 11.5,
-     "pmus": {
-      "buy": false,
-      "cost": 0.2601,
-      "ev": -0.1117,
-      "size": null
-     },
-     "x": 12
-    },
-    {
-     "book": {
-      "book": "fanduel",
-      "p": 0.1282,
-      "price": 680
-     },
-     "fair": 0.1035,
-     "line": 13.5,
-     "pmus": {
-      "buy": false,
-      "cost": 0.1316,
-      "ev": -0.2138,
-      "size": null
-     },
-     "x": 14
-    },
-    {
-     "book": {
-      "book": "fanduel",
-      "p": 0.0625,
-      "price": 1500
-     },
-     "fair": 0.0394,
-     "line": 15.5,
-     "pmus": {
-      "buy": false,
-      "cost": 0.0332,
-      "ev": 0.1881,
+      "cost": 0.0552,
+      "ev": 0.1848,
       "size": null,
       "thin": true
      },
-     "x": 16
+     "x": 8
     }
    ],
    "sport": "nba",
-   "start": "2026-12-06T20:40:00Z",
+   "start": "2026-12-07T00:10:00Z",
    "stat": "Rebounds"
   },
   {
-   "best_ev": 0.1804,
+   "best_ev": 0.1775,
    "game": "Los Angeles Lakers @ Oklahoma City Thunder",
-   "main_line": 7.5,
-   "main_p": 0.5145,
-   "market": "player_points",
-   "mean": 8.47,
+   "main_line": 21.5,
+   "main_p": 0.5043,
+   "market": "player_points_rebounds_assists",
+   "mean": 22.38,
    "player": "Isaiah Hartenstein",
    "rungs": [
     {
      "book": {
-      "book": "fanduel",
-      "p": 0.8113,
-      "price": -430
-     },
-     "fair": 0.778,
-     "kalshi": {
-      "buy": false,
-      "cost": 0.8112,
-      "ev": -0.041,
-      "size": 28.0
-     },
-     "line": 4.5,
-     "pmus": {
-      "buy": false,
-      "cost": 0.7895,
-      "ev": -0.0146,
-      "size": null
-     },
-     "x": 5
-    },
-    {
-     "book": {
-      "book": "fanduel",
-      "p": 0.3676,
-      "price": 172
-     },
-     "fair": 0.3584,
-     "kalshi": {
-      "buy": false,
-      "cost": 0.3761,
-      "ev": -0.047,
-      "size": 10.44
-     },
-     "line": 9.5,
-     "pmus": {
-      "buy": false,
-      "cost": 0.3853,
-      "ev": -0.0698,
-      "size": null
-     },
-     "x": 10
-    },
-    {
-     "book": {
-      "book": "draftkings",
-      "p": 0.102,
-      "price": 880
-     },
-     "fair": 0.1169,
-     "kalshi": {
-      "buy": false,
-      "cost": 0.1169,
-      "ev": -0.0004,
-      "size": 2.75
-     },
-     "line": 14.5,
-     "pmus": {
-      "buy": false,
-      "cost": 0.099,
-      "ev": 0.1804,
-      "size": null,
-      "thin": true
-     },
-     "x": 15
-    }
-   ],
-   "sport": "nba",
-   "start": "2026-12-07T00:10:00Z",
-   "stat": "Points"
-  },
-  {
-   "best_ev": 0.1676,
-   "game": "Los Angeles Clippers @ Minnesota Timberwolves",
-   "main_line": 19.5,
-   "main_p": 0.4911,
-   "market": "player_points",
-   "mean": 20.13,
-   "player": "Ayo Dosunmu",
-   "rungs": [
-    {
-     "book": {
-      "book": "draftkings",
-      "p": 0.951,
-      "price": -1940
-     },
-     "fair": 0.9405,
-     "kalshi": {
-      "buy": false,
-      "cost": 0.9627,
-      "ev": -0.0231,
-      "size": 33.6
-     },
-     "line": 9.5,
-     "pmus": {
-      "buy": false,
-      "cost": 0.9281,
-      "ev": 0.0133,
-      "size": null
-     },
-     "x": 10
-    },
-    {
-     "book": {
-      "book": "betmgm",
-      "p": 0.7647,
-      "price": -325
-     },
-     "fair": 0.7561,
-     "kalshi": {
-      "buy": false,
-      "cost": 0.7824,
-      "ev": -0.0336,
-      "size": 44.66
-     },
-     "line": 14.5,
-     "pmus": {
-      "buy": false,
-      "cost": 0.7801,
-      "ev": -0.0308,
-      "size": null
-     },
-     "x": 15
-    },
-    {
-     "book": {
-      "book": "draftkings",
-      "p": 0.5556,
-      "price": -125
-     },
-     "fair": 0.5445,
-     "line": 18.5,
-     "novig": {
-      "buy": false,
-      "cost": 0.53,
-      "ev": 0.0274,
-      "size": 265.0
-     },
-     "x": 19
-    },
-    {
-     "book": {
-      "book": "betmgm",
-      "p": 0.4878,
-      "price": 105
-     },
-     "fair": 0.491,
-     "kalshi": {
-      "buy": false,
-      "cost": 0.5075,
-      "ev": -0.0326,
-      "size": 309.19
-     },
-     "line": 19.5,
-     "pmus": {
-      "buy": false,
-      "cost": 0.5175,
-      "ev": -0.0513,
-      "size": null
-     },
-     "x": 20
-    },
-    {
-     "book": {
-      "book": "betmgm",
-      "p": 0.2439,
-      "price": 310
-     },
-     "fair": 0.2599,
-     "kalshi": {
-      "buy": false,
-      "cost": 0.2735,
-      "ev": -0.0498,
-      "size": 14.82
-     },
-     "line": 24.5,
-     "pmus": {
-      "buy": false,
-      "cost": 0.2706,
-      "ev": -0.0396,
-      "size": null
-     },
-     "x": 25
-    },
-    {
-     "book": {
-      "book": "betmgm",
-      "p": 0.1026,
-      "price": 875
-     },
-     "fair": 0.1156,
-     "kalshi": {
-      "buy": false,
-      "cost": 0.1169,
-      "ev": -0.0112,
-      "size": 1.21
-     },
-     "line": 29.5,
-     "pmus": {
-      "buy": false,
-      "cost": 0.099,
-      "ev": 0.1676,
-      "size": null,
-      "thin": true
-     },
-     "x": 30
-    },
-    {
-     "book": {
-      "book": "draftkings",
-      "p": 0.0455,
-      "price": 2100
-     },
-     "fair": 0.0446,
-     "line": 34.5,
-     "pmus": {
-      "buy": false,
-      "cost": 0.0442,
-      "ev": 0.008,
-      "size": null
-     },
-     "x": 35
-    }
-   ],
-   "sport": "nba",
-   "start": "2026-12-07T00:10:00Z",
-   "stat": "Points"
-  },
-  {
-   "best_ev": 0.1661,
-   "game": "Los Angeles Chargers @ Tampa Bay Buccaneers",
-   "main_line": 22.5,
-   "main_p": 0.5035,
-   "market": "player_reception_yds",
-   "mean": 27.01,
-   "player": "Quentin Johnston",
-   "rungs": [
-    {
-     "book": {
-      "book": "draftkings",
-      "p": 0.7101,
-      "price": -245
-     },
-     "fair": 0.8334,
-     "kalshi": {
-      "buy": false,
-      "cost": 0.7147,
-      "ev": 0.1661,
-      "size": 1526.33
-     },
-     "line": 9.5,
-     "x": 10
-    },
-    {
-     "book": {
-      "book": "draftkings",
-      "p": 0.6377,
-      "price": -176
-     },
-     "fair": 0.703,
-     "kalshi": {
-      "buy": true,
-      "cost": 0.6168,
-      "ev": 0.1397,
-      "size": 98.24
-     },
-     "line": 14.5,
-     "x": 15
-    },
-    {
-     "book": {
       "book": "betrivers",
-      "p": 0.5327,
-      "price": -114
+      "p": 0.8773,
+      "price": -715
      },
-     "fair": 0.5748,
-     "kalshi": {
-      "buy": false,
-      "cost": 0.5474,
-      "ev": 0.05,
-      "size": 227.16
-     },
-     "line": 19.5,
-     "x": 20
-    },
-    {
-     "book": null,
-     "fair": 0.5036,
-     "line": 22.5,
-     "novig": {
-      "buy": false,
-      "cost": 0.49,
-      "ev": 0.0278,
-      "size": 287.79
-     },
-     "x": 23
-    },
-    {
-     "book": {
-      "book": "draftkings",
-      "p": 0.4854,
-      "price": 106
-     },
-     "fair": 0.4594,
-     "kalshi": {
-      "buy": false,
-      "cost": 0.4572,
-      "ev": 0.0047,
-      "size": 259.19
-     },
-     "line": 24.5,
-     "x": 25
-    },
-    {
-     "book": {
-      "book": "draftkings",
-      "p": 0.4237,
-      "price": 136
-     },
-     "fair": 0.3608,
-     "kalshi": {
-      "buy": false,
-      "cost": 0.4168,
-      "ev": -0.1344,
-      "size": 60.56
-     },
-     "line": 29.5,
-     "x": 30
-    },
-    {
-     "book": {
-      "book": "draftkings",
-      "p": 0.3205,
-      "price": 212
-     },
-     "fair": 0.2141,
-     "kalshi": {
-      "buy": false,
-      "cost": 0.2941,
-      "ev": -0.2719,
-      "size": 46.51
-     },
-     "line": 39.5,
-     "x": 40
-    },
-    {
-     "book": {
-      "book": "betmgm",
-      "p": 0.2105,
-      "price": 375
-     },
-     "fair": 0.1225,
-     "kalshi": {
-      "buy": false,
-      "cost": 0.2008,
-      "ev": -0.3901,
-      "size": 7.6
-     },
-     "line": 49.5,
-     "x": 50
-    },
-    {
-     "book": {
-      "book": "fanduel",
-      "p": 0.1695,
-      "price": 490
-     },
-     "fair": 0.0682,
-     "kalshi": {
-      "buy": false,
-      "cost": 0.1484,
-      "ev": -0.5403,
-      "size": 103.32
-     },
-     "line": 59.5,
-     "x": 60
-    },
-    {
-     "book": {
-      "book": "draftkings",
-      "p": 0.1282,
-      "price": 680
-     },
-     "fair": 0.0373,
-     "kalshi": {
-      "buy": false,
-      "cost": 0.1063,
-      "ev": -0.6495,
-      "size": 29.4
-     },
-     "line": 69.5,
-     "x": 70
-    },
-    {
-     "book": {
-      "book": "draftkings",
-      "p": 0.0935,
-      "price": 970
-     },
-     "fair": 0.02,
-     "kalshi": {
-      "buy": false,
-      "cost": 0.0852,
-      "ev": -0.7648,
-      "size": 421.23
-     },
-     "line": 79.5,
-     "x": 80
-    },
-    {
-     "book": {
-      "book": "draftkings",
-      "p": 0.0658,
-      "price": 1420
-     },
-     "fair": 0.0106,
-     "kalshi": {
-      "buy": false,
-      "cost": 0.0639,
-      "ev": -0.8333,
-      "size": 37.2
-     },
-     "line": 89.5,
-     "x": 90
-    }
-   ],
-   "sport": "nfl",
-   "start": "2026-12-06T18:00:00Z",
-   "stat": "Rec Yds"
-  },
-  {
-   "best_ev": 0.1629,
-   "game": "San Francisco 49ers @ New York Giants",
-   "main_line": 21.5,
-   "main_p": 0.4921,
-   "market": "player_reception_yds",
-   "mean": 25.5,
-   "player": "Jordan Watkins",
-   "rungs": [
-    {
-     "book": {
-      "book": "draftkings",
-      "p": 0.6951,
-      "price": -228
-     },
-     "fair": 0.8084,
-     "kalshi": {
-      "buy": false,
-      "cost": 0.6952,
-      "ev": 0.1629,
-      "size": 1695.69
-     },
-     "line": 9.5,
-     "x": 10
-    },
-    {
-     "book": {
-      "book": "draftkings",
-      "p": 0.631,
-      "price": -171
-     },
-     "fair": 0.6706,
-     "kalshi": {
-      "buy": true,
-      "cost": 0.6168,
-      "ev": 0.0872,
-      "size": 41.45
-     },
-     "line": 14.5,
-     "x": 15
-    },
-    {
-     "book": {
-      "book": "draftkings",
-      "p": 0.5495,
-      "price": -122
-     },
-     "fair": 0.54,
-     "kalshi": {
-      "buy": false,
-      "cost": 0.5474,
-      "ev": -0.0136,
-      "size": 1412.32
-     },
-     "line": 19.5,
-     "x": 20
-    },
-    {
-     "book": {
-      "book": "draftkings",
-      "p": 0.4651,
-      "price": 115
-     },
-     "fair": 0.4256,
-     "kalshi": {
-      "buy": false,
-      "cost": 0.4572,
-      "ev": -0.0691,
-      "size": 794.35
-     },
-     "line": 24.5,
-     "x": 25
-    },
-    {
-     "book": {
-      "book": "draftkings",
-      "p": 0.4032,
-      "price": 148
-     },
-     "fair": 0.3301,
-     "kalshi": {
-      "buy": false,
-      "cost": 0.3965,
-      "ev": -0.1674,
-      "size": 659.69
-     },
-     "line": 29.5,
-     "x": 30
-    },
-    {
-     "book": {
-      "book": "draftkings",
-      "p": 0.3077,
-      "price": 225
-     },
-     "fair": 0.1917,
-     "kalshi": {
-      "buy": false,
-      "cost": 0.2838,
-      "ev": -0.3246,
-      "size": 604.97
-     },
-     "line": 39.5,
-     "x": 40
-    },
-    {
-     "book": {
-      "book": "draftkings",
-      "p": 0.2217,
-      "price": 351
-     },
-     "fair": 0.1076,
-     "kalshi": {
-      "buy": false,
-      "cost": 0.2008,
-      "ev": -0.4641,
-      "size": 155.8
-     },
-     "line": 49.5,
-     "x": 50
-    },
-    {
-     "book": {
-      "book": "williamhill_us",
-      "p": 0.16,
-      "price": 525
-     },
-     "fair": 0.059,
-     "kalshi": {
-      "buy": false,
-      "cost": 0.1379,
-      "ev": -0.5723,
-      "size": 26.0
-     },
-     "line": 59.5,
-     "x": 60
-    },
-    {
-     "book": {
-      "book": "draftkings",
-      "p": 0.1149,
-      "price": 770
-     },
-     "fair": 0.0318,
-     "kalshi": {
-      "buy": false,
-      "cost": 0.0957,
-      "ev": -0.6681,
-      "size": 23.4
-     },
-     "line": 69.5,
-     "x": 70
-    },
-    {
-     "book": {
-      "book": "draftkings",
-      "p": 0.0794,
-      "price": 1160
-     },
-     "fair": 0.0169,
-     "kalshi": {
-      "buy": false,
-      "cost": 0.0746,
-      "ev": -0.7739,
-      "size": 14.07
-     },
-     "line": 79.5,
-     "x": 80
-    }
-   ],
-   "sport": "nfl",
-   "start": "2026-12-06T18:00:00Z",
-   "stat": "Rec Yds"
-  },
-  {
-   "best_ev": 0.1498,
-   "game": "San Francisco 49ers @ New York Giants",
-   "main_line": 19.5,
-   "main_p": 0.4996,
-   "market": "player_reception_yds",
-   "mean": 23.81,
-   "player": "Darnell Mooney",
-   "rungs": [
-    {
-     "book": {
-      "book": "draftkings",
-      "p": 0.7015,
-      "price": -235
-     },
-     "fair": 0.7769,
-     "kalshi": {
-      "buy": true,
-      "cost": 0.6757,
-      "ev": 0.1498,
-      "size": 116.82
-     },
-     "line": 9.5,
-     "x": 10
-    },
-    {
-     "book": {
-      "book": "draftkings",
-      "p": 0.6183,
-      "price": -162
-     },
-     "fair": 0.6316,
-     "kalshi": {
-      "buy": true,
-      "cost": 0.5872,
-      "ev": 0.0757,
-      "size": 111.15
-     },
-     "line": 14.5,
-     "x": 15
-    },
-    {
-     "book": {
-      "book": "betrivers",
-      "p": 0.5169,
-      "price": -107
-     },
-     "fair": 0.4996,
-     "kalshi": {
-      "buy": false,
-      "cost": 0.5075,
-      "ev": -0.0156,
-      "size": 421.65
-     },
-     "line": 19.5,
-     "x": 20
-    },
-    {
-     "book": {
-      "book": "fanduel",
-      "p": 0.4587,
-      "price": 118
-     },
-     "fair": 0.3875,
-     "kalshi": {
-      "buy": false,
-      "cost": 0.4269,
-      "ev": -0.0923,
-      "size": 173.84
-     },
-     "line": 24.5,
-     "x": 25
-    },
-    {
-     "book": {
-      "book": "betrivers",
-      "p": 0.3571,
-      "price": 180
-     },
-     "fair": 0.2962,
-     "kalshi": {
-      "buy": false,
-      "cost": 0.3761,
-      "ev": -0.2123,
-      "size": 951.6
-     },
-     "line": 29.5,
-     "x": 30
-    },
-    {
-     "book": {
-      "book": "betrivers",
-      "p": 0.2439,
-      "price": 310
-     },
-     "fair": 0.1678,
-     "kalshi": {
-      "buy": false,
-      "cost": 0.2528,
-      "ev": -0.3364,
-      "size": 120.0
-     },
-     "line": 39.5,
-     "x": 40
-    },
-    {
-     "book": {
-      "book": "williamhill_us",
-      "p": 0.2,
-      "price": 400
-     },
-     "fair": 0.0922,
-     "kalshi": {
-      "buy": false,
-      "cost": 0.1694,
-      "ev": -0.4557,
-      "size": 16.8
-     },
-     "line": 49.5,
-     "x": 50
-    },
-    {
-     "book": {
-      "book": "williamhill_us",
-      "p": 0.1379,
-      "price": 625
-     },
-     "fair": 0.0496,
-     "kalshi": {
-      "buy": false,
-      "cost": 0.1169,
-      "ev": -0.5755,
-      "size": 22.29
-     },
-     "line": 59.5,
-     "x": 60
-    },
-    {
-     "book": {
-      "book": "williamhill_us",
-      "p": 0.0909,
-      "price": 1000
-     },
-     "fair": 0.0263,
-     "kalshi": {
-      "buy": false,
-      "cost": 0.0852,
-      "ev": -0.6914,
-      "size": 16.96
-     },
-     "line": 69.5,
-     "x": 70
-    }
-   ],
-   "sport": "nfl",
-   "start": "2026-12-06T18:00:00Z",
-   "stat": "Rec Yds"
-  },
-  {
-   "best_ev": 0.1494,
-   "game": "Milwaukee Bucks @ Utah Jazz",
-   "main_line": 18.5,
-   "main_p": 0.4999,
-   "market": "player_points",
-   "mean": 19.3,
-   "player": "Darryn Peterson",
-   "rungs": [
-    {
-     "book": {
-      "book": "betmgm",
-      "p": 0.9333,
-      "price": -1400
-     },
-     "fair": 0.9257,
-     "kalshi": {
-      "buy": false,
-      "cost": 0.9439,
-      "ev": -0.0192,
-      "size": 22.56
-     },
-     "line": 9.5,
-     "pmus": {
-      "buy": false,
-      "cost": 0.919,
-      "ev": 0.0073,
-      "size": null
-     },
-     "x": 10
-    },
-    {
-     "book": {
-      "book": "betmgm",
-      "p": 0.7333,
-      "price": -275
-     },
-     "fair": 0.7193,
-     "kalshi": {
-      "buy": false,
-      "cost": 0.7535,
-      "ev": -0.0454,
-      "size": 56.98
-     },
-     "line": 14.5,
-     "pmus": {
-      "buy": false,
-      "cost": 0.7231,
-      "ev": -0.0052,
-      "size": null
-     },
-     "x": 15
-    },
-    {
-     "book": {
-      "book": "betmgm",
-      "p": 0.4545,
-      "price": 120
-     },
-     "fair": 0.4466,
-     "kalshi": {
-      "buy": false,
-      "cost": 0.4572,
-      "ev": -0.0231,
-      "size": 2.2
-     },
-     "line": 19.5,
-     "pmus": {
-      "buy": false,
-      "cost": 0.457,
-      "ev": -0.0227,
-      "size": null
-     },
-     "x": 20
-    },
-    {
-     "book": {
-      "book": "betmgm",
-      "p": 0.2222,
-      "price": 350
-     },
-     "fair": 0.2255,
-     "kalshi": {
-      "buy": false,
-      "cost": 0.2528,
-      "ev": -0.1079,
-      "size": 6.0
-     },
-     "line": 24.5,
-     "pmus": {
-      "buy": false,
-      "cost": 0.1962,
-      "ev": 0.1494,
-      "size": null,
-      "thin": true
-     },
-     "x": 25
-    },
-    {
-     "book": {
-      "book": "draftkings",
-      "p": 0.0962,
-      "price": 940
-     },
-     "fair": 0.0958,
-     "line": 29.5,
-     "pmus": {
-      "buy": false,
-      "cost": 0.0881,
-      "ev": 0.0876,
-      "size": null,
-      "thin": true
-     },
-     "x": 30
-    },
-    {
-     "book": {
-      "book": "fanduel",
-      "p": 0.0385,
-      "price": 2500
-     },
-     "fair": 0.0354,
-     "line": 34.5,
-     "pmus": {
-      "buy": false,
-      "cost": 0.0881,
-      "ev": -0.5985,
-      "size": null
-     },
-     "x": 35
-    }
-   ],
-   "sport": "nba",
-   "start": "2026-12-06T22:10:00Z",
-   "stat": "Points"
-  },
-  {
-   "best_ev": 0.1398,
-   "game": "Jacksonville Jaguars @ Chicago Bears",
-   "main_line": 49.5,
-   "main_p": 0.4999,
-   "market": "player_reception_yds",
-   "mean": 53.92,
-   "player": "Rome Odunze",
-   "rungs": [
-    {
-     "book": {
-      "book": "draftkings",
-      "p": 0.8494,
-      "price": -564
-     },
-     "fair": 0.9338,
-     "kalshi": {
-      "buy": true,
-      "cost": 0.8303,
-      "ev": 0.1246,
-      "size": 1362.24
-     },
-     "line": 19.5,
-     "x": 20
-    },
-    {
-     "book": {
-      "book": "draftkings",
-      "p": 0.7951,
-      "price": -388
-     },
-     "fair": 0.8808,
-     "kalshi": {
-      "buy": false,
-      "cost": 0.8016,
-      "ev": 0.0988,
-      "size": 4887.4
-     },
-     "line": 24.5,
-     "x": 25
-    },
-    {
-     "book": {
-      "book": "draftkings",
-      "p": 0.7403,
-      "price": -285
-     },
-     "fair": 0.8146,
-     "kalshi": {
-      "buy": true,
-      "cost": 0.7147,
-      "ev": 0.1398,
-      "size": 86.8
-     },
-     "line": 29.5,
-     "x": 30
-    },
-    {
-     "book": {
-      "book": "betrivers",
-      "p": 0.6139,
-      "price": -159
-     },
-     "fair": 0.659,
-     "kalshi": {
-      "buy": false,
-      "cost": 0.6267,
-      "ev": 0.0516,
-      "size": 3489.25
-     },
-     "line": 39.5,
-     "x": 40
-    },
-    {
-     "book": {
-      "book": "draftkings",
-      "p": 0.5305,
-      "price": -113
-     },
-     "fair": 0.5307,
-     "line": 47.5,
-     "novig": {
-      "buy": false,
-      "cost": 0.52,
-      "ev": 0.0206,
-      "size": 4.16
-     },
-     "x": 48
-    },
-    {
-     "book": {
-      "book": "betrivers",
-      "p": 0.4902,
-      "price": 104
-     },
-     "fair": 0.4998,
-     "kalshi": {
-      "buy": false,
-      "cost": 0.4975,
-      "ev": 0.0047,
-      "size": 4160.84
-     },
-     "line": 49.5,
-     "x": 50
-    },
-    {
-     "book": null,
-     "fair": 0.4264,
-     "kalshi": {
-      "buy": false,
-      "cost": 0.4371,
-      "ev": -0.0245,
-      "size": 53.06
-     },
-     "line": 54.5,
-     "x": 55
-    },
-    {
-     "book": {
-      "book": "betrivers",
-      "p": 0.3922,
-      "price": 155
-     },
-     "fair": 0.3594,
-     "kalshi": {
-      "buy": false,
-      "cost": 0.3761,
-      "ev": -0.0444,
-      "size": 6.12
-     },
-     "line": 59.5,
-     "x": 60
-    },
-    {
-     "book": {
-      "book": "betrivers",
-      "p": 0.3077,
-      "price": 225
-     },
-     "fair": 0.2474,
-     "kalshi": {
-      "buy": false,
-      "cost": 0.3147,
-      "ev": -0.214,
-      "size": 708.77
-     },
-     "line": 69.5,
-     "x": 70
-    },
-    {
-     "book": {
-      "book": "betrivers",
-      "p": 0.2326,
-      "price": 330
-     },
-     "fair": 0.1642,
-     "kalshi": {
-      "buy": false,
-      "cost": 0.2216,
-      "ev": -0.2589,
-      "size": 8.19
-     },
-     "line": 79.5,
-     "x": 80
-    },
-    {
-     "book": {
-      "book": "draftkings",
-      "p": 0.1751,
-      "price": 471
-     },
-     "fair": 0.1058,
-     "kalshi": {
-      "buy": false,
-      "cost": 0.1589,
-      "ev": -0.3341,
-      "size": 6.45
-     },
-     "line": 89.5,
-     "x": 90
-    },
-    {
-     "book": {
-      "book": "draftkings",
-      "p": 0.1282,
-      "price": 680
-     },
-     "fair": 0.0665,
-     "kalshi": {
-      "buy": false,
-      "cost": 0.1169,
-      "ev": -0.4314,
-      "size": 0.44
-     },
-     "line": 99.5,
-     "x": 100
-    },
-    {
-     "book": {
-      "book": "draftkings",
-      "p": 0.0926,
-      "price": 980
-     },
-     "fair": 0.0409,
-     "kalshi": {
-      "buy": false,
-      "cost": 0.0957,
-      "ev": -0.573,
-      "size": 145.8
-     },
-     "line": 109.5,
-     "x": 110
-    },
-    {
-     "book": {
-      "book": "draftkings",
-      "p": 0.0676,
-      "price": 1380
-     },
-     "fair": 0.0247,
-     "kalshi": {
-      "buy": false,
-      "cost": 0.0746,
-      "ev": -0.6694,
-      "size": 126.82
-     },
-     "line": 119.5,
-     "x": 120
-    },
-    {
-     "book": {
-      "book": "draftkings",
-      "p": 0.0495,
-      "price": 1920
-     },
-     "fair": 0.0146,
-     "kalshi": {
-      "buy": false,
-      "cost": 0.0533,
-      "ev": -0.7252,
-      "size": 262.46
-     },
-     "line": 129.5,
-     "x": 130
-    },
-    {
-     "book": {
-      "book": "draftkings",
-      "p": 0.037,
-      "price": 2600
-     },
-     "fair": 0.0086,
-     "kalshi": {
-      "buy": false,
-      "cost": 0.0427,
-      "ev": -0.7992,
-      "size": 79.67
-     },
-     "line": 139.5,
-     "x": 140
-    }
-   ],
-   "sport": "nfl",
-   "start": "2026-12-06T18:00:00Z",
-   "stat": "Rec Yds"
-  },
-  {
-   "best_ev": 0.1371,
-   "game": "Houston Texans @ Pittsburgh Steelers",
-   "main_line": 31.5,
-   "main_p": 0.496,
-   "market": "player_reception_yds",
-   "mean": 35.68,
-   "player": "DK Metcalf",
-   "rungs": [
-    {
-     "book": {
-      "book": "betrivers",
-      "p": 0.8413,
-      "price": -530
-     },
-     "fair": 0.9298,
-     "kalshi": {
-      "buy": true,
-      "cost": 0.8208,
-      "ev": 0.1328,
-      "size": 25.11
-     },
-     "line": 9.5,
-     "x": 10
-    },
-    {
-     "book": {
-      "book": "fanduel",
-      "p": 0.7727,
-      "price": -340
-     },
-     "fair": 0.8458,
-     "kalshi": {
-      "buy": true,
-      "cost": 0.7438,
-      "ev": 0.1371,
-      "size": 116.8
-     },
-     "line": 14.5,
-     "x": 15
-    },
-    {
-     "book": {
-      "book": "betrivers",
-      "p": 0.6721,
-      "price": -205
-     },
-     "fair": 0.7447,
-     "kalshi": {
-      "buy": false,
-      "cost": 0.6757,
-      "ev": 0.1021,
-      "size": 88.44
-     },
-     "line": 19.5,
-     "x": 20
-    },
-    {
-     "book": {
-      "book": "fanduel",
-      "p": 0.6183,
-      "price": -162
-     },
-     "fair": 0.6382,
-     "kalshi": {
-      "buy": true,
-      "cost": 0.5971,
-      "ev": 0.0689,
-      "size": 14.5
-     },
-     "line": 24.5,
-     "x": 25
-    },
-    {
-     "book": {
-      "book": "betrivers",
-      "p": 0.5192,
-      "price": -108
-     },
-     "fair": 0.535,
-     "kalshi": {
-      "buy": false,
-      "cost": 0.5375,
-      "ev": -0.0046,
-      "size": 242.68
-     },
-     "line": 29.5,
-     "x": 30
-    },
-    {
-     "book": {
-      "book": "betrivers",
-      "p": 0.3922,
-      "price": 155
-     },
-     "fair": 0.357,
-     "kalshi": {
-      "buy": false,
-      "cost": 0.3863,
-      "ev": -0.0759,
-      "size": 0.37
-     },
-     "line": 39.5,
-     "x": 40
-    },
-    {
-     "book": {
-      "book": "betrivers",
-      "p": 0.2899,
-      "price": 245
-     },
-     "fair": 0.226,
-     "kalshi": {
-      "buy": false,
-      "cost": 0.2941,
-      "ev": -0.2316,
-      "size": 3.36
-     },
-     "line": 49.5,
-     "x": 50
-    },
-    {
-     "book": {
-      "book": "betrivers",
-      "p": 0.2128,
-      "price": 370
-     },
-     "fair": 0.1376,
-     "kalshi": {
-      "buy": false,
-      "cost": 0.2112,
-      "ev": -0.3483,
-      "size": 2.4
-     },
-     "line": 59.5,
-     "x": 60
-    },
-    {
-     "book": {
-      "book": "williamhill_us",
-      "p": 0.1538,
-      "price": 550
-     },
-     "fair": 0.0814,
-     "kalshi": {
-      "buy": false,
-      "cost": 0.1484,
-      "ev": -0.4516,
-      "size": 2.66
-     },
-     "line": 69.5,
-     "x": 70
-    },
-    {
-     "book": {
-      "book": "williamhill_us",
-      "p": 0.1053,
-      "price": 850
-     },
-     "fair": 0.047,
-     "kalshi": {
-      "buy": false,
-      "cost": 0.0957,
-      "ev": -0.5088,
-      "size": 7.92
-     },
-     "line": 79.5,
-     "x": 80
-    },
-    {
-     "book": {
-      "book": "draftkings",
-      "p": 0.0769,
-      "price": 1200
-     },
-     "fair": 0.0266,
-     "kalshi": {
-      "buy": false,
-      "cost": 0.0746,
-      "ev": -0.6428,
-      "size": 1.26
-     },
-     "line": 89.5,
-     "x": 90
-    },
-    {
-     "book": {
-      "book": "draftkings",
-      "p": 0.0526,
-      "price": 1800
-     },
-     "fair": 0.0149,
-     "kalshi": {
-      "buy": false,
-      "cost": 0.0533,
-      "ev": -0.721,
-      "size": 15.15
-     },
-     "line": 99.5,
-     "x": 100
-    }
-   ],
-   "sport": "nfl",
-   "start": "2026-12-07T01:20:00Z",
-   "stat": "Rec Yds"
-  },
-  {
-   "best_ev": 0.1365,
-   "game": "Orlando Magic @ Cleveland Cavaliers",
-   "main_line": 18.5,
-   "main_p": 0.4796,
-   "market": "player_points",
-   "mean": 18.93,
-   "player": "Desmond Bane",
-   "rungs": [
-    {
-     "book": {
-      "book": "betrivers",
-      "p": 0.9259,
-      "price": -1250
-     },
-     "fair": 0.9182,
-     "kalshi": {
-      "buy": false,
-      "cost": 0.9063,
-      "ev": 0.0132,
-      "size": 135.0
-     },
-     "line": 9.5,
-     "pmus": {
-      "buy": false,
-      "cost": 0.9008,
-      "ev": 0.0193,
-      "size": null
-     },
-     "x": 10
-    },
-    {
-     "book": {
-      "book": "draftkings",
-      "p": 0.7207,
-      "price": -258
-     },
-     "fair": 0.7018,
-     "kalshi": {
-      "buy": false,
-      "cost": 0.7438,
-      "ev": -0.0564,
-      "size": 0.73
-     },
-     "line": 14.5,
-     "pmus": {
-      "buy": false,
-      "cost": 0.7422,
-      "ev": -0.0544,
-      "size": null
-     },
-     "x": 15
-    },
-    {
-     "book": {
-      "book": "fanduel",
-      "p": 0.4425,
-      "price": 126
-     },
-     "fair": 0.4268,
-     "kalshi": {
-      "buy": false,
-      "cost": 0.4572,
-      "ev": -0.0666,
-      "size": 67.32
-     },
-     "line": 19.5,
-     "pmus": {
-      "buy": false,
-      "cost": 0.4264,
-      "ev": 0.0008,
-      "size": null
-     },
-     "x": 20
-    },
-    {
-     "book": {
-      "book": "fanduel",
-      "p": 0.2222,
-      "price": 350
-     },
-     "fair": 0.2109,
-     "kalshi": {
-      "buy": false,
-      "cost": 0.232,
-      "ev": -0.0911,
-      "size": 7.7
-     },
-     "line": 24.5,
-     "pmus": {
-      "buy": false,
-      "cost": 0.2389,
-      "ev": -0.1174,
-      "size": null
-     },
-     "x": 25
-    },
-    {
-     "book": {
-      "book": "fanduel",
-      "p": 0.1,
-      "price": 900
-     },
-     "fair": 0.0877,
-     "line": 29.5,
-     "pmus": {
-      "buy": false,
-      "cost": 0.0772,
-      "ev": 0.1365,
-      "size": null,
-      "thin": true
-     },
-     "x": 30
-    },
-    {
-     "book": {
-      "book": "draftkings",
-      "p": 0.0435,
-      "price": 2200
-     },
-     "fair": 0.0318,
-     "line": 34.5,
-     "pmus": {
-      "buy": false,
-      "cost": 0.0442,
-      "ev": -0.2814,
-      "size": null
-     },
-     "x": 35
-    }
-   ],
-   "sport": "nba",
-   "start": "2026-12-06T23:10:00Z",
-   "stat": "Points"
-  },
-  {
-   "best_ev": 0.1329,
-   "game": "Jacksonville Jaguars @ Chicago Bears",
-   "main_line": 42.5,
-   "main_p": 0.4992,
-   "market": "player_reception_yds",
-   "mean": 46.87,
-   "player": "Josh Cameron",
-   "rungs": [
-    {
-     "book": {
-      "book": "draftkings",
-      "p": 0.875,
-      "price": -700
-     },
-     "fair": 0.9421,
-     "kalshi": {
-      "buy": true,
-      "cost": 0.8494,
-      "ev": 0.1091,
-      "size": 18.48
-     },
-     "line": 14.5,
-     "x": 15
-    },
-    {
-     "book": {
-      "book": "betrivers",
-      "p": 0.8077,
-      "price": -420
-     },
-     "fair": 0.8839,
-     "kalshi": {
-      "buy": false,
-      "cost": 0.7824,
-      "ev": 0.1298,
-      "size": 0.77
-     },
-     "line": 19.5,
-     "x": 20
-    },
-    {
-     "book": {
-      "book": "draftkings",
-      "p": 0.7519,
-      "price": -303
-     },
-     "fair": 0.8097,
-     "kalshi": {
-      "buy": false,
-      "cost": 0.7147,
-      "ev": 0.1329,
-      "size": 0.7
-     },
-     "line": 24.5,
-     "x": 25
-    },
-    {
-     "book": {
-      "book": "betrivers",
-      "p": 0.661,
-      "price": -195
-     },
-     "fair": 0.7254,
-     "kalshi": {
-      "buy": false,
-      "cost": 0.6561,
-      "ev": 0.1057,
-      "size": 0.64
-     },
-     "line": 29.5,
-     "x": 30
-    },
-    {
-     "book": {
-      "book": "betrivers",
-      "p": 0.5169,
-      "price": -107
-     },
-     "fair": 0.5496,
-     "kalshi": {
-      "buy": false,
-      "cost": 0.5275,
-      "ev": 0.0419,
-      "size": 828.16
-     },
-     "line": 39.5,
-     "x": 40
-    },
-    {
-     "book": {
-      "book": "betrivers",
-      "p": 0.3922,
-      "price": 155
-     },
-     "fair": 0.391,
-     "kalshi": {
-      "buy": false,
-      "cost": 0.4067,
-      "ev": -0.0387,
-      "size": 95.16
-     },
-     "line": 49.5,
-     "x": 50
-    },
-    {
-     "book": {
-      "book": "betrivers",
-      "p": 0.2941,
-      "price": 240
-     },
-     "fair": 0.2646,
-     "kalshi": {
-      "buy": false,
-      "cost": 0.2941,
-      "ev": -0.1002,
-      "size": 68.88
-     },
-     "line": 59.5,
-     "x": 60
-    },
-    {
-     "book": {
-      "book": "betrivers",
-      "p": 0.2128,
-      "price": 370
-     },
-     "fair": 0.1722,
-     "kalshi": {
-      "buy": false,
-      "cost": 0.2216,
-      "ev": -0.2229,
-      "size": 69.85
-     },
-     "line": 69.5,
-     "x": 70
-    },
-    {
-     "book": {
-      "book": "draftkings",
-      "p": 0.1658,
-      "price": 503
-     },
-     "fair": 0.1085,
-     "kalshi": {
-      "buy": false,
-      "cost": 0.1589,
-      "ev": -0.3169,
-      "size": 35.1
-     },
-     "line": 79.5,
-     "x": 80
-    },
-    {
-     "book": {
-      "book": "draftkings",
-      "p": 0.1163,
-      "price": 760
-     },
-     "fair": 0.0666,
-     "kalshi": {
-      "buy": false,
-      "cost": 0.1063,
-      "ev": -0.3731,
-      "size": 31.28
-     },
-     "line": 89.5,
-     "x": 90
-    },
-    {
-     "book": {
-      "book": "draftkings",
-      "p": 0.0806,
-      "price": 1140
-     },
-     "fair": 0.04,
-     "kalshi": {
-      "buy": false,
-      "cost": 0.0746,
-      "ev": -0.4633,
-      "size": 13.65
-     },
-     "line": 99.5,
-     "x": 100
-    },
-    {
-     "book": {
-      "book": "draftkings",
-      "p": 0.0575,
-      "price": 1640
-     },
-     "fair": 0.0236,
-     "kalshi": {
-      "buy": false,
-      "cost": 0.0533,
-      "ev": -0.557,
-      "size": 2.0
-     },
-     "line": 109.5,
-     "x": 110
-    }
-   ],
-   "sport": "nfl",
-   "start": "2026-12-06T18:00:00Z",
-   "stat": "Rec Yds"
-  },
-  {
-   "best_ev": 0.1314,
-   "game": "Philadelphia Eagles @ Arizona Cardinals",
-   "main_line": 25.5,
-   "main_p": 0.5017,
-   "market": "player_reception_yds",
-   "mean": 29.95,
-   "player": "Darius Cooper",
-   "rungs": [
-    {
-     "book": {
-      "book": "draftkings",
-      "p": 0.7972,
-      "price": -393
-     },
-     "fair": 0.8743,
-     "kalshi": {
-      "buy": true,
-      "cost": 0.7728,
-      "ev": 0.1314,
-      "size": 478.04
-     },
-     "line": 9.5,
-     "x": 10
-    },
-    {
-     "book": {
-      "book": "draftkings",
-      "p": 0.7101,
-      "price": -245
-     },
-     "fair": 0.7595,
-     "kalshi": {
-      "buy": false,
-      "cost": 0.6855,
-      "ev": 0.1079,
-      "size": 8.71
-     },
-     "line": 14.5,
-     "x": 15
-    },
-    {
-     "book": {
-      "book": "draftkings",
-      "p": 0.6183,
-      "price": -162
-     },
-     "fair": 0.6384,
-     "kalshi": {
-      "buy": false,
-      "cost": 0.6069,
-      "ev": 0.0519,
-      "size": 1214.27
-     },
-     "line": 19.5,
-     "x": 20
-    },
-    {
-     "book": {
-      "book": "draftkings",
-      "p": 0.5305,
-      "price": -113
-     },
-     "fair": 0.5234,
-     "kalshi": {
-      "buy": false,
-      "cost": 0.5275,
-      "ev": -0.0078,
-      "size": 1346.18
-     },
-     "line": 24.5,
-     "x": 25
-    },
-    {
-     "book": {
-      "book": "draftkings",
-      "p": 0.4566,
-      "price": 119
-     },
-     "fair": 0.4208,
-     "kalshi": {
-      "buy": false,
-      "cost": 0.4472,
-      "ev": -0.059,
-      "size": 9.03
-     },
-     "line": 29.5,
-     "x": 30
-    },
-    {
-     "book": {
-      "book": "draftkings",
-      "p": 0.3226,
-      "price": 210
-     },
-     "fair": 0.2603,
-     "kalshi": {
-      "buy": false,
-      "cost": 0.3147,
-      "ev": -0.1728,
-      "size": 0.3
-     },
-     "line": 39.5,
-     "x": 40
-    },
-    {
-     "book": {
-      "book": "draftkings",
-      "p": 0.2188,
-      "price": 357
-     },
-     "fair": 0.1543,
-     "kalshi": {
-      "buy": false,
-      "cost": 0.2216,
-      "ev": -0.3039,
-      "size": 1.26
-     },
-     "line": 49.5,
-     "x": 50
-    },
-    {
-     "book": {
-      "book": "draftkings",
-      "p": 0.1466,
-      "price": 582
-     },
-     "fair": 0.0886,
-     "kalshi": {
-      "buy": false,
-      "cost": 0.1484,
-      "ev": -0.4028,
-      "size": 1.4
-     },
-     "line": 59.5,
-     "x": 60
-    },
-    {
-     "book": {
-      "book": "draftkings",
-      "p": 0.099,
-      "price": 910
-     },
-     "fair": 0.0497,
-     "kalshi": {
-      "buy": false,
-      "cost": 0.0957,
-      "ev": -0.4801,
-      "size": 17.01
-     },
-     "line": 69.5,
-     "x": 70
-    },
-    {
-     "book": {
-      "book": "draftkings",
-      "p": 0.0676,
-      "price": 1380
-     },
-     "fair": 0.0274,
-     "kalshi": {
-      "buy": false,
-      "cost": 0.0746,
-      "ev": -0.6324,
-      "size": 1.75
-     },
-     "line": 79.5,
-     "x": 80
-    },
-    {
-     "book": {
-      "book": "draftkings",
-      "p": 0.0476,
-      "price": 2000
-     },
-     "fair": 0.0149,
-     "kalshi": {
-      "buy": false,
-      "cost": 0.0427,
-      "ev": -0.6511,
-      "size": 1.4
-     },
-     "line": 89.5,
-     "x": 90
-    }
-   ],
-   "sport": "nfl",
-   "start": "2026-12-06T21:05:00Z",
-   "stat": "Rec Yds"
-  },
-  {
-   "best_ev": 0.1291,
-   "game": "Houston Texans @ Pittsburgh Steelers",
-   "main_line": 22.5,
-   "main_p": 0.4971,
-   "market": "player_reception_yds",
-   "mean": 26.72,
-   "player": "Marvin Harrison Jr.",
-   "rungs": [
-    {
-     "book": {
-      "book": "draftkings",
-      "p": 0.7664,
-      "price": -328
-     },
-     "fair": 0.8288,
-     "kalshi": {
-      "buy": false,
-      "cost": 0.7341,
-      "ev": 0.1291,
-      "size": 1.44
-     },
-     "line": 9.5,
-     "x": 10
-    },
-    {
-     "book": {
-      "book": "draftkings",
-      "p": 0.6732,
-      "price": -206
-     },
-     "fair": 0.6969,
-     "kalshi": {
-      "buy": true,
-      "cost": 0.6463,
-      "ev": 0.0783,
-      "size": 81.9
-     },
-     "line": 14.5,
-     "x": 15
-    },
-    {
-     "book": {
-      "book": "draftkings",
-      "p": 0.5781,
-      "price": -137
-     },
-     "fair": 0.5682,
-     "kalshi": {
-      "buy": false,
-      "cost": 0.5673,
-      "ev": 0.0016,
-      "size": 7.7
-     },
-     "line": 19.5,
-     "x": 20
-    },
-    {
-     "book": {
-      "book": "draftkings",
-      "p": 0.4878,
-      "price": 105
-     },
-     "fair": 0.4529,
-     "kalshi": {
-      "buy": false,
-      "cost": 0.4774,
-      "ev": -0.0513,
-      "size": 18.86
-     },
-     "line": 24.5,
-     "x": 25
-    },
-    {
-     "book": {
-      "book": "draftkings",
-      "p": 0.4115,
-      "price": 143
-     },
-     "fair": 0.3549,
-     "kalshi": {
-      "buy": false,
-      "cost": 0.4067,
-      "ev": -0.1274,
-      "size": 602.18
-     },
-     "line": 29.5,
-     "x": 30
-    },
-    {
-     "book": {
-      "book": "draftkings",
-      "p": 0.2817,
-      "price": 255
-     },
-     "fair": 0.2097,
-     "kalshi": {
-      "buy": false,
-      "cost": 0.2838,
-      "ev": -0.2609,
-      "size": 450.49
-     },
-     "line": 39.5,
-     "x": 40
-    },
-    {
-     "book": {
-      "book": "draftkings",
-      "p": 0.1905,
-      "price": 425
-     },
-     "fair": 0.1195,
-     "kalshi": {
-      "buy": false,
-      "cost": 0.1903,
-      "ev": -0.3719,
-      "size": 29.52
-     },
-     "line": 49.5,
-     "x": 50
-    },
-    {
-     "book": {
-      "book": "draftkings",
-      "p": 0.1299,
-      "price": 670
-     },
-     "fair": 0.0664,
-     "kalshi": {
-      "buy": false,
-      "cost": 0.1274,
-      "ev": -0.479,
-      "size": 3.24
-     },
-     "line": 59.5,
-     "x": 60
-    },
-    {
-     "book": {
-      "book": "draftkings",
-      "p": 0.0862,
-      "price": 1060
-     },
-     "fair": 0.0362,
-     "kalshi": {
-      "buy": false,
-      "cost": 0.0852,
-      "ev": -0.5756,
-      "size": 10.32
-     },
-     "line": 69.5,
-     "x": 70
-    },
-    {
-     "book": {
-      "book": "draftkings",
-      "p": 0.0581,
-      "price": 1620
-     },
-     "fair": 0.0194,
-     "kalshi": {
-      "buy": false,
-      "cost": 0.0639,
-      "ev": -0.6964,
-      "size": 3.42
-     },
-     "line": 79.5,
-     "x": 80
-    },
-    {
-     "book": {
-      "book": "draftkings",
-      "p": 0.0385,
-      "price": 2500
-     },
-     "fair": 0.0103,
-     "kalshi": {
-      "buy": false,
-      "cost": 0.0533,
-      "ev": -0.807,
-      "size": 0.85
-     },
-     "line": 89.5,
-     "x": 90
-    }
-   ],
-   "sport": "nfl",
-   "start": "2026-12-07T01:20:00Z",
-   "stat": "Rec Yds"
-  },
-  {
-   "best_ev": 0.1283,
-   "game": "Philadelphia Eagles @ Arizona Cardinals",
-   "main_line": 29.5,
-   "main_p": 0.4999,
-   "market": "player_reception_yds",
-   "mean": 33.88,
-   "player": "Simi Fehoko",
-   "rungs": [
-    {
-     "book": {
-      "book": "fanduel",
-      "p": 0.8462,
-      "price": -550
-     },
-     "fair": 0.9153,
-     "kalshi": {
-      "buy": true,
-      "cost": 0.8112,
-      "ev": 0.1283,
-      "size": 3120.46
-     },
-     "line": 9.5,
-     "x": 10
-    },
-    {
-     "book": {
-      "book": "fanduel",
-      "p": 0.7619,
-      "price": -320
-     },
-     "fair": 0.8219,
-     "kalshi": {
-      "buy": true,
-      "cost": 0.7341,
-      "ev": 0.1196,
-      "size": 258.48
-     },
-     "line": 14.5,
-     "x": 15
-    },
-    {
-     "book": {
-      "book": "draftkings",
-      "p": 0.6904,
-      "price": -223
-     },
-     "fair": 0.7139,
-     "kalshi": {
-      "buy": true,
-      "cost": 0.6561,
-      "ev": 0.0881,
-      "size": 3403.14
-     },
-     "line": 19.5,
-     "x": 20
-    },
-    {
-     "book": {
-      "book": "draftkings",
-      "p": 0.6124,
-      "price": -158
-     },
-     "fair": 0.6039,
-     "kalshi": {
-      "buy": true,
-      "cost": 0.5673,
-      "ev": 0.0644,
-      "size": 4090.3
-     },
-     "line": 24.5,
-     "x": 25
-    },
-    {
-     "book": {
-      "book": "williamhill_us",
-      "p": 0.5305,
-      "price": -113
-     },
-     "fair": 0.4999,
-     "kalshi": {
-      "buy": false,
-      "cost": 0.4975,
-      "ev": 0.0048,
-      "size": 3583.45
-     },
-     "line": 29.5,
-     "x": 30
-    },
-    {
-     "book": {
-      "book": "draftkings",
-      "p": 0.4016,
-      "price": 149
-     },
-     "fair": 0.3259,
-     "kalshi": {
-      "buy": false,
-      "cost": 0.3659,
-      "ev": -0.1092,
-      "size": 1345.5
-     },
-     "line": 39.5,
-     "x": 40
-    },
-    {
-     "book": {
-      "book": "draftkings",
-      "p": 0.2915,
-      "price": 243
-     },
-     "fair": 0.2022,
-     "kalshi": {
-      "buy": false,
-      "cost": 0.2631,
-      "ev": -0.2315,
-      "size": 12.75
-     },
-     "line": 49.5,
-     "x": 50
-    },
-    {
-     "book": {
-      "book": "draftkings",
-      "p": 0.2075,
-      "price": 382
-     },
-     "fair": 0.1209,
-     "kalshi": {
-      "buy": false,
-      "cost": 0.1799,
-      "ev": -0.3277,
-      "size": 7.48
-     },
-     "line": 59.5,
-     "x": 60
-    },
-    {
-     "book": {
-      "book": "draftkings",
-      "p": 0.1439,
-      "price": 595
-     },
-     "fair": 0.0704,
-     "kalshi": {
-      "buy": false,
-      "cost": 0.1274,
-      "ev": -0.4477,
-      "size": 3.0
-     },
-     "line": 69.5,
-     "x": 70
-    },
-    {
-     "book": {
-      "book": "draftkings",
-      "p": 0.099,
-      "price": 910
-     },
-     "fair": 0.0401,
-     "kalshi": {
-      "buy": false,
-      "cost": 0.0852,
-      "ev": -0.5298,
-      "size": 3.12
-     },
-     "line": 79.5,
-     "x": 80
-    },
-    {
-     "book": {
-      "book": "draftkings",
-      "p": 0.0667,
-      "price": 1400
-     },
-     "fair": 0.0224,
-     "kalshi": {
-      "buy": false,
-      "cost": 0.0533,
-      "ev": -0.5796,
-      "size": 4.4
-     },
-     "line": 89.5,
-     "x": 90
-    }
-   ],
-   "sport": "nfl",
-   "start": "2026-12-06T21:05:00Z",
-   "stat": "Rec Yds"
-  },
-  {
-   "best_ev": 0.1273,
-   "game": "Washington Wizards @ New York Knicks",
-   "main_line": 20.5,
-   "main_p": 0.5226,
-   "market": "player_points",
-   "mean": 21.74,
-   "player": "Karl-Anthony Towns",
-   "rungs": [
-    {
-     "book": {
-      "book": "draftkings",
-      "p": 0.8369,
-      "price": -513
-     },
-     "fair": 0.8177,
+     "fair": 0.8392,
      "kalshi": {
       "buy": false,
       "cost": 0.8779,
-      "ev": -0.0686,
-      "size": 22.62
+      "ev": -0.0441,
+      "size": 2281.14
      },
      "line": 14.5,
      "pmus": {
       "buy": false,
-      "cost": 0.8362,
-      "ev": -0.0221,
+      "cost": 0.8732,
+      "ev": -0.0389,
       "size": null
      },
      "x": 15
     },
     {
      "book": {
-      "book": "betmgm",
-      "p": 0.5918,
-      "price": -145
+      "book": "betrivers",
+      "p": 0.6429,
+      "price": -180
      },
-     "fair": 0.5745,
+     "fair": 0.6065,
      "kalshi": {
       "buy": false,
-      "cost": 0.6267,
-      "ev": -0.0833,
-      "size": 10.98
+      "cost": 0.6561,
+      "ev": -0.0755,
+      "size": 1188.48
      },
      "line": 19.5,
      "pmus": {
       "buy": false,
-      "cost": 0.6068,
-      "ev": -0.0533,
+      "cost": 0.6653,
+      "ev": -0.0883,
       "size": null
      },
      "x": 20
     },
     {
      "book": {
-      "book": "betmgm",
-      "p": 0.3226,
-      "price": 210
+      "book": "betrivers",
+      "p": 0.3774,
+      "price": 165
      },
-     "fair": 0.3314,
+     "fair": 0.3611,
      "kalshi": {
       "buy": false,
-      "cost": 0.3557,
-      "ev": -0.0682,
-      "size": 25.5
+      "cost": 0.3761,
+      "ev": -0.0399,
+      "size": 24.48
      },
      "line": 24.5,
      "pmus": {
       "buy": false,
-      "cost": 0.3231,
-      "ev": 0.0258,
-      "size": null
-     },
-     "x": 25
-    },
-    {
-     "book": {
-      "book": "betmgm",
-      "p": 0.1481,
-      "price": 575
-     },
-     "fair": 0.1605,
-     "kalshi": {
-      "buy": false,
-      "cost": 0.1589,
-      "ev": 0.0103,
-      "size": 6.0
-     },
-     "line": 29.5,
-     "pmus": {
-      "buy": false,
-      "cost": 0.1424,
-      "ev": 0.1273,
-      "size": null,
-      "thin": true
-     },
-     "x": 30
-    },
-    {
-     "book": {
-      "book": "betmgm",
-      "p": 0.0645,
-      "price": 1450
-     },
-     "fair": 0.0671,
-     "line": 34.5,
-     "pmus": {
-      "buy": false,
-      "cost": 0.0662,
-      "ev": 0.0136,
-      "size": null
-     },
-     "x": 35
-    },
-    {
-     "book": {
-      "book": "fanduel",
-      "p": 0.0244,
-      "price": 4000
-     },
-     "fair": 0.0248,
-     "line": 39.5,
-     "pmus": {
-      "buy": false,
-      "cost": 0.0332,
-      "ev": -0.2528,
-      "size": null
-     },
-     "x": 40
-    }
-   ],
-   "sport": "nba",
-   "start": "2026-12-06T23:10:00Z",
-   "stat": "Points"
-  },
-  {
-   "best_ev": 0.1244,
-   "game": "Orlando Magic @ Cleveland Cavaliers",
-   "main_line": 28.5,
-   "main_p": 0.5032,
-   "market": "player_points_rebounds_assists",
-   "mean": 29.37,
-   "player": "James Harden",
-   "rungs": [
-    {
-     "book": {
-      "book": "draftkings",
-      "p": 0.9,
-      "price": -900
-     },
-     "fair": 0.8643,
-     "line": 19.5,
-     "pmus": {
-      "buy": false,
-      "cost": 0.9372,
-      "ev": -0.0778,
-      "size": null
-     },
-     "x": 20
-    },
-    {
-     "book": {
-      "book": "draftkings",
-      "p": 0.7135,
-      "price": -249
-     },
-     "fair": 0.6793,
-     "kalshi": {
-      "buy": false,
-      "cost": 0.7147,
-      "ev": -0.0495,
-      "size": 4.2
-     },
-     "line": 24.5,
-     "pmus": {
-      "buy": false,
-      "cost": 0.7039,
-      "ev": -0.0349,
+      "cost": 0.3853,
+      "ev": -0.0628,
       "size": null
      },
      "x": 25
@@ -5436,274 +4880,46 @@
     {
      "book": {
       "book": "draftkings",
-      "p": 0.4673,
-      "price": 114
+      "p": 0.1786,
+      "price": 460
      },
-     "fair": 0.4598,
+     "fair": 0.1804,
      "kalshi": {
       "buy": false,
-      "cost": 0.4874,
-      "ev": -0.0567,
-      "size": 10.34
+      "cost": 0.1799,
+      "ev": 0.0028,
+      "size": 8.5
      },
      "line": 29.5,
      "pmus": {
       "buy": false,
-      "cost": 0.4772,
-      "ev": -0.0365,
-      "size": null
+      "cost": 0.1532,
+      "ev": 0.1775,
+      "size": null,
+      "thin": true
      },
      "x": 30
     },
     {
      "book": {
       "book": "draftkings",
-      "p": 0.2506,
-      "price": 299
+      "p": 0.0725,
+      "price": 1280
      },
-     "fair": 0.2686,
-     "kalshi": {
-      "buy": false,
-      "cost": 0.2838,
-      "ev": -0.0535,
-      "size": 6.75
-     },
+     "fair": 0.0776,
      "line": 34.5,
      "pmus": {
       "buy": false,
-      "cost": 0.2389,
-      "ev": 0.1244,
-      "size": null,
-      "thin": true
+      "cost": 0.0772,
+      "ev": 0.0055,
+      "size": null
      },
      "x": 35
-    },
-    {
-     "book": {
-      "book": "draftkings",
-      "p": 0.1163,
-      "price": 760
-     },
-     "fair": 0.1373,
-     "line": 39.5,
-     "pmus": {
-      "buy": false,
-      "cost": 0.1316,
-      "ev": 0.043,
-      "size": null
-     },
-     "x": 40
-    },
-    {
-     "book": {
-      "book": "draftkings",
-      "p": 0.0549,
-      "price": 1720
-     },
-     "fair": 0.0623,
-     "line": 44.5,
-     "pmus": {
-      "buy": false,
-      "cost": 0.0662,
-      "ev": -0.0589,
-      "size": null
-     },
-     "x": 45
     }
    ],
    "sport": "nba",
-   "start": "2026-12-06T23:10:00Z",
+   "start": "2026-12-07T00:10:00Z",
    "stat": "Pts+Reb+Ast"
-  },
-  {
-   "best_ev": 0.1238,
-   "game": "Houston Texans @ Pittsburgh Steelers",
-   "main_line": 30.5,
-   "main_p": 0.497,
-   "market": "player_reception_yds",
-   "mean": 34.73,
-   "player": "Tank Dell",
-   "rungs": [
-    {
-     "book": {
-      "book": "draftkings",
-      "p": 0.8442,
-      "price": -542
-     },
-     "fair": 0.9224,
-     "kalshi": {
-      "buy": true,
-      "cost": 0.8208,
-      "ev": 0.1238,
-      "size": 110.97
-     },
-     "line": 9.5,
-     "x": 10
-    },
-    {
-     "book": {
-      "book": "draftkings",
-      "p": 0.7658,
-      "price": -327
-     },
-     "fair": 0.8335,
-     "kalshi": {
-      "buy": true,
-      "cost": 0.7535,
-      "ev": 0.1062,
-      "size": 127.28
-     },
-     "line": 14.5,
-     "x": 15
-    },
-    {
-     "book": {
-      "book": "betrivers",
-      "p": 0.6825,
-      "price": -215
-     },
-     "fair": 0.7287,
-     "kalshi": {
-      "buy": true,
-      "cost": 0.6659,
-      "ev": 0.0944,
-      "size": 256.75
-     },
-     "line": 19.5,
-     "x": 20
-    },
-    {
-     "book": {
-      "book": "draftkings",
-      "p": 0.6078,
-      "price": -155
-     },
-     "fair": 0.6203,
-     "kalshi": {
-      "buy": false,
-      "cost": 0.5971,
-      "ev": 0.0389,
-      "size": 8.12
-     },
-     "line": 24.5,
-     "x": 25
-    },
-    {
-     "book": {
-      "book": "betrivers",
-      "p": 0.5215,
-      "price": -109
-     },
-     "fair": 0.5166,
-     "kalshi": {
-      "buy": false,
-      "cost": 0.5175,
-      "ev": -0.0017,
-      "size": 57.95
-     },
-     "line": 29.5,
-     "x": 30
-    },
-    {
-     "book": {
-      "book": "draftkings",
-      "p": 0.3922,
-      "price": 155
-     },
-     "fair": 0.3405,
-     "kalshi": {
-      "buy": false,
-      "cost": 0.3863,
-      "ev": -0.1185,
-      "size": 41.81
-     },
-     "line": 39.5,
-     "x": 40
-    },
-    {
-     "book": {
-      "book": "betrivers",
-      "p": 0.2817,
-      "price": 255
-     },
-     "fair": 0.2133,
-     "kalshi": {
-      "buy": false,
-      "cost": 0.2941,
-      "ev": -0.2747,
-      "size": 471.01
-     },
-     "line": 49.5,
-     "x": 50
-    },
-    {
-     "book": {
-      "book": "draftkings",
-      "p": 0.198,
-      "price": 405
-     },
-     "fair": 0.1287,
-     "kalshi": {
-      "buy": false,
-      "cost": 0.2008,
-      "ev": -0.3591,
-      "size": 9.88
-     },
-     "line": 59.5,
-     "x": 60
-    },
-    {
-     "book": {
-      "book": "draftkings",
-      "p": 0.1333,
-      "price": 650
-     },
-     "fair": 0.0754,
-     "kalshi": {
-      "buy": false,
-      "cost": 0.1379,
-      "ev": -0.4529,
-      "size": 4.94
-     },
-     "line": 69.5,
-     "x": 70
-    },
-    {
-     "book": {
-      "book": "draftkings",
-      "p": 0.0909,
-      "price": 1000
-     },
-     "fair": 0.0432,
-     "kalshi": {
-      "buy": false,
-      "cost": 0.0957,
-      "ev": -0.5481,
-      "size": 9.45
-     },
-     "line": 79.5,
-     "x": 80
-    },
-    {
-     "book": {
-      "book": "draftkings",
-      "p": 0.0625,
-      "price": 1500
-     },
-     "fair": 0.0243,
-     "kalshi": {
-      "buy": false,
-      "cost": 0.0639,
-      "ev": -0.6191,
-      "size": 6.72
-     },
-     "line": 89.5,
-     "x": 90
-    }
-   ],
-   "sport": "nfl",
-   "start": "2026-12-07T01:20:00Z",
-   "stat": "Rec Yds"
   }
  ],
  "scans": [
@@ -6048,12 +5264,24 @@
    "events": 12,
    "remaining": 15723,
    "sport": "nfl"
+  },
+  {
+   "at": "2026-12-06T22:11:16.959957+00:00",
+   "events": 6,
+   "remaining": 15475,
+   "sport": "nba"
+  },
+  {
+   "at": "2026-12-06T22:11:16.959957+00:00",
+   "events": 1,
+   "remaining": 15451,
+   "sport": "nfl"
   }
  ],
  "slots_done": {
   "closing": "2026-12-05",
   "grade": "2026-12-06",
   "morning": "2026-12-06",
-  "pretip": "2026-12-05"
+  "pretip": "2026-12-06"
  }
 }
