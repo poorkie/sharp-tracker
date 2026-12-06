@@ -20731,8 +20731,8 @@
   "idx": 1,
   "market_type": "child_moneyline",
   "pick": "Team Nemesis (Map 1)",
-  "pnl_100": null,
-  "result": null,
+  "pnl_100": -100.0,
+  "result": "LOSS",
   "source": "live",
   "sport": "dota2",
   "url": "https://polymarket.com/event/dota2-playti-nem-2026-12-06",
@@ -20741,6 +20741,7 @@
     "ask": 0.48,
     "ask_size": 10.0,
     "fee": 0.0175,
+    "pnl_100": -100.0,
     "status": "ok",
     "team": "Team Nemesis",
     "ticker": "KXDOTA2MAP-26DEC060600NEMPLAT-1-NEM",
@@ -20773,8 +20774,8 @@
   "idx": 0,
   "market_type": "child_moneyline",
   "pick": "Natus Vincere (Map 1)",
-  "pnl_100": null,
-  "result": null,
+  "pnl_100": 66.67,
+  "result": "WIN",
   "source": "live",
   "sport": "dota2",
   "url": "https://polymarket.com/event/dota2-navi-xtreme-2026-12-06",
@@ -20783,6 +20784,7 @@
     "ask": 0.61,
     "ask_size": 69.25,
     "fee": 0.0167,
+    "pnl_100": 59.57,
     "status": "ok",
     "team": "Natus Vincere",
     "ticker": "KXDOTA2MAP-26DEC060600XTREMENAVI-1-NAVI",
@@ -20792,6 +20794,7 @@
     "ask": 0.59,
     "fee": 0.023,
     "market": "astatc-dota2-navi-xtreme-2026-12-06-game1",
+    "pnl_100": 63.13,
     "raw_ask": 0.59,
     "raw_bid": 0.58,
     "side": 0,
@@ -21570,6 +21573,52 @@
    "pmus": {
     "reason": "no match-winner market",
     "status": "no_market"
+   }
+  }
+ },
+ {
+  "alerted_at": "2026-12-06T15:50:18.356651+00:00",
+  "cid": "0x0171795fa1ea55729734dc9d459d50690c000000000000000000000000000000",
+  "delay_s": -15,
+  "elite_n": 1025,
+  "elite_price": 0.3331,
+  "elite_roi": 0.1921,
+  "elite_ts": "2026-12-06T15:50:33+00:00",
+  "elite_usd": 432.48,
+  "elite_wallets": [
+   "0x80bac5c17aec3f5b3d0f01166b639cd453a02e78"
+  ],
+  "event_title": "Dota 2: OG vs 1win (BO3) - DreamLeague Group Stage",
+  "fill_price": 0.29,
+  "fill_usd_available": 917.12,
+  "grade": "B",
+  "id": "0x0171795f-0-1796572218",
+  "idx": 0,
+  "market_type": "child_moneyline",
+  "pick": "OG (Map 2)",
+  "pnl_100": null,
+  "result": null,
+  "sport": "dota2",
+  "url": "https://polymarket.com/event/dota2-og-1win-2026-12-06",
+  "venues": {
+   "kalshi": {
+    "ask": 0.3,
+    "ask_size": 190.0,
+    "fee": 0.0147,
+    "status": "ok",
+    "team": "OG",
+    "ticker": "KXDOTA2MAP-26DEC0609301WINOG-2-OG",
+    "url": "https://kalshi.com/markets/kxdota2map"
+   },
+   "pmus": {
+    "ask": 0.33,
+    "fee": 0.021,
+    "market": "astatc-dota2-og-1win-2026-12-06-game2",
+    "raw_ask": 0.33,
+    "raw_bid": 0.27,
+    "side": 0,
+    "status": "ok",
+    "url": "https://polymarket.us/event/dota2-og-1win-2026-12-06"
    }
   }
  }
