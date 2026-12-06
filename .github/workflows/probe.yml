@@ -2,20 +2,20 @@ name: probe
 on:
   push:
     branches: [main]
-    paths: ["probe.py", ".github/workflows/probe.yml"]
+    paths: ["anytd.py", ".github/workflows/probe.yml"]
 permissions:
   contents: write
 jobs:
   run:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 60
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: {python-version: "3.12"}
       - run: pip install -r requirements.txt
-      - run: python probe.py
+      - run: python anytd.py
       - run: |
           git config user.name "sharp-tracker-bot"; git config user.email "actions@users.noreply.github.com"
-          git add PROBE.md; git commit -m "probe results" || true
+          git add ANYTD.md; git commit -m "probe results" || true
           for i in 1 2 3; do git pull --rebase -X ours -q && git push && break; sleep 5; done
