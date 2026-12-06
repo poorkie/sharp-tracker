@@ -20921,9 +20921,9 @@
   "idx": 0,
   "market_type": "moneyline",
   "pick": "Team Liquid",
-  "pnl_100": null,
+  "pnl_100": -100.0,
   "replaced_scan_fill": 0.39,
-  "result": null,
+  "result": "LOSS",
   "source": "live",
   "sport": "dota2",
   "url": "https://polymarket.com/event/dota2-liquid-ty-2026-12-06",
@@ -20932,6 +20932,7 @@
     "ask": 0.36,
     "ask_size": 662.05,
     "fee": 0.0161,
+    "pnl_100": -100.0,
     "status": "ok",
     "team": "Team Liquid",
     "ticker": "KXDOTA2GAME-26DEC060600TYLIQUID-LIQUID",
@@ -20941,6 +20942,7 @@
     "ask": 0.36,
     "fee": 0.0219,
     "market": "aec-dota2-liquid-ty-2026-12-06",
+    "pnl_100": -100.0,
     "raw_ask": 0.36,
     "raw_bid": 0.35,
     "side": 0,
@@ -20969,9 +20971,9 @@
   "idx": 0,
   "market_type": "child_moneyline",
   "pick": "Team Liquid (Map 2)",
-  "pnl_100": null,
+  "pnl_100": -100.0,
   "replaced_scan_fill": 0.47,
-  "result": null,
+  "result": "LOSS",
   "source": "live",
   "sport": "dota2",
   "url": "https://polymarket.com/event/dota2-liquid-ty-2026-12-06",
@@ -20980,6 +20982,7 @@
     "ask": 0.48,
     "ask_size": 771.53,
     "fee": 0.0175,
+    "pnl_100": -100.0,
     "status": "ok",
     "team": "Team Liquid",
     "ticker": "KXDOTA2MAP-26DEC060600TYLIQUID-2-LIQUID",
@@ -20989,6 +20992,7 @@
     "ask": 0.49,
     "fee": 0.0237,
     "market": "astatc-dota2-liquid-ty-2026-12-06-game2",
+    "pnl_100": -100.0,
     "raw_ask": 0.49,
     "raw_bid": 0.48,
     "side": 0,
@@ -21806,6 +21810,293 @@
     "side": 1,
     "status": "ok",
     "url": "https://polymarket.us/event/cbb-mary-ohiost-2026-12-06"
+   }
+  }
+ },
+ {
+  "alerted_at": "2026-12-06T18:03:20.373500+00:00",
+  "cid": "0x016802fd234d6f05d5262fb8a0bdde24b8000000000000000000000000000000",
+  "delay_s": 28,
+  "elite_n": 2226,
+  "elite_price": 0.2374,
+  "elite_roi": 0.0843,
+  "elite_ts": "2026-12-06T18:02:52+00:00",
+  "elite_usd": 300.0,
+  "elite_wallets": [
+   "0xe16d3f2a5807999b358affd9445c3a09e45e5e30"
+  ],
+  "event_title": "Dota 2: GamerLegion vs Inner Circle (BO3) - DreamLeague Group Stage",
+  "fill_price": 0.28,
+  "fill_usd_available": 37.95,
+  "grade": "B",
+  "id": "0x016802fd-1-1796580200",
+  "idx": 1,
+  "market_type": "moneyline",
+  "pick": "Inner Circle",
+  "pnl_100": null,
+  "result": null,
+  "source": "live",
+  "sport": "dota2",
+  "url": "https://polymarket.com/event/dota2-gl-ic-2026-12-06",
+  "venues": {
+   "kalshi": {
+    "ask": 0.26,
+    "ask_size": 0.1,
+    "fee": 0.0135,
+    "status": "ok",
+    "team": "Inner Circle",
+    "ticker": "KXDOTA2GAME-26DEC061300ICGL-IC",
+    "url": "https://kalshi.com/markets/kxdota2game"
+   },
+   "pmus": {
+    "reason": "404 Client Error: Not Found for url: https://gateway.polymarket.us/v1/events/slug/dota2-gl-ic-2026-12-06",
+    "status": "not_listed"
+   }
+  }
+ },
+ {
+  "alerted_at": "2026-12-06T18:08:24.539946+00:00",
+  "cid": "0x0139800e3d4bc13daa3a4e5503cab062f1000000000000000000000000000000",
+  "delay_s": 142,
+  "elite_n": 2226,
+  "elite_price": 0.25,
+  "elite_roi": 0.0843,
+  "elite_ts": "2026-12-06T18:06:02+00:00",
+  "elite_usd": 285.0,
+  "elite_wallets": [
+   "0xe16d3f2a5807999b358affd9445c3a09e45e5e30"
+  ],
+  "event_title": "Dota 2: Team Spirit vs LEGION (BO3) - DreamLeague Group Stage",
+  "fill_price": 0.25,
+  "fill_usd_available": 35.0,
+  "grade": "B",
+  "id": "0x0139800e-1-1796580504",
+  "idx": 1,
+  "market_type": "child_moneyline",
+  "pick": "LEGION (Map 2)",
+  "pnl_100": null,
+  "result": null,
+  "source": "live",
+  "sport": "dota2",
+  "url": "https://polymarket.com/event/dota2-ts8-legion1-2026-12-06",
+  "venues": {
+   "kalshi": {
+    "ask": 0.25,
+    "ask_size": 30.0,
+    "fee": 0.0131,
+    "status": "ok",
+    "team": "LEGION",
+    "ticker": "KXDOTA2MAP-26DEC061300LEGTS-2-LEG",
+    "url": "https://kalshi.com/markets/kxdota2map"
+   },
+   "pmus": {
+    "reason": "404 Client Error: Not Found for url: https://gateway.polymarket.us/v1/events/slug/dota2-ts8-legion1-2026-12-06",
+    "status": "not_listed"
+   }
+  }
+ },
+ {
+  "alerted_at": "2026-12-06T18:08:24.539946+00:00",
+  "cid": "0x011a7440d2962e016ba225c54430833a1c000000000000000000000000000000",
+  "delay_s": 131,
+  "elite_n": 2226,
+  "elite_price": 0.1618,
+  "elite_roi": 0.0843,
+  "elite_ts": "2026-12-06T18:06:13+00:00",
+  "elite_usd": 600.0,
+  "elite_wallets": [
+   "0xe16d3f2a5807999b358affd9445c3a09e45e5e30"
+  ],
+  "event_title": "Dota 2: Team Spirit vs LEGION (BO3) - DreamLeague Group Stage",
+  "fill_price": 0.17,
+  "fill_usd_available": 228.06,
+  "grade": "B",
+  "id": "0x011a7440-1-1796580504",
+  "idx": 1,
+  "market_type": "moneyline",
+  "pick": "LEGION",
+  "pnl_100": null,
+  "result": null,
+  "source": "live",
+  "sport": "dota2",
+  "url": "https://polymarket.com/event/dota2-ts8-legion1-2026-12-06",
+  "venues": {
+   "kalshi": {
+    "ask": 0.17,
+    "ask_size": 1351.0,
+    "fee": 0.0099,
+    "status": "ok",
+    "team": "LEGION",
+    "ticker": "KXDOTA2GAME-26DEC061300LEGTS-LEG",
+    "url": "https://kalshi.com/markets/kxdota2game"
+   },
+   "pmus": {
+    "reason": "404 Client Error: Not Found for url: https://gateway.polymarket.us/v1/events/slug/dota2-ts8-legion1-2026-12-06",
+    "status": "not_listed"
+   }
+  }
+ },
+ {
+  "alerted_at": "2026-12-06T18:08:24.539946+00:00",
+  "cid": "0x01fc5e31795ea5ce0a6ff62a42ca26ba9d000000000000000000000000000000",
+  "delay_s": 77,
+  "elite_n": 532,
+  "elite_price": 0.79,
+  "elite_roi": 0.124,
+  "elite_ts": "2026-12-06T18:07:07+00:00",
+  "elite_usd": 1580.0,
+  "elite_wallets": [
+   "0x5b100dbef7ec223acf02717598789ef90b679659"
+  ],
+  "event_title": "Dota 2: Team Spirit vs LEGION (BO3) - DreamLeague Group Stage",
+  "fill_price": 0.79,
+  "fill_usd_available": 20100.35,
+  "grade": "B",
+  "id": "0x01fc5e31-0-1796580504",
+  "idx": 0,
+  "market_type": "child_moneyline",
+  "pick": "Team Spirit (Map 1)",
+  "pnl_100": null,
+  "result": null,
+  "source": "live",
+  "sport": "dota2",
+  "url": "https://polymarket.com/event/dota2-ts8-legion1-2026-12-06",
+  "venues": {
+   "kalshi": {
+    "ask": 0.77,
+    "ask_size": 2444.62,
+    "fee": 0.0124,
+    "status": "ok",
+    "team": "Team Spirit",
+    "ticker": "KXDOTA2MAP-26DEC061300LEGTS-1-TS",
+    "url": "https://kalshi.com/markets/kxdota2map"
+   },
+   "pmus": {
+    "reason": "404 Client Error: Not Found for url: https://gateway.polymarket.us/v1/events/slug/dota2-ts8-legion1-2026-12-06",
+    "status": "not_listed"
+   }
+  }
+ },
+ {
+  "alerted_at": "2026-12-06T18:08:24.539946+00:00",
+  "cid": "0x01be681cf843a3a757f0ebb2332f185b61000000000000000000000000000000",
+  "delay_s": 5,
+  "elite_n": 2226,
+  "elite_price": 0.3318,
+  "elite_roi": 0.0843,
+  "elite_ts": "2026-12-06T18:08:19+00:00",
+  "elite_usd": 3000.0,
+  "elite_wallets": [
+   "0xe16d3f2a5807999b358affd9445c3a09e45e5e30"
+  ],
+  "event_title": "Dota 2: GamerLegion vs Inner Circle (BO3) - DreamLeague Group Stage",
+  "fill_price": 0.34,
+  "fill_usd_available": 175.1,
+  "grade": "B",
+  "id": "0x01be681c-1-1796580504",
+  "idx": 1,
+  "market_type": "child_moneyline",
+  "pick": "Inner Circle (Map 2)",
+  "pnl_100": null,
+  "result": null,
+  "source": "live",
+  "sport": "dota2",
+  "url": "https://polymarket.com/event/dota2-gl-ic-2026-12-06",
+  "venues": {
+   "kalshi": {
+    "ask": 0.33,
+    "ask_size": 30.0,
+    "fee": 0.0155,
+    "status": "ok",
+    "team": "Inner Circle",
+    "ticker": "KXDOTA2MAP-26DEC061300ICGL-2-IC",
+    "url": "https://kalshi.com/markets/kxdota2map"
+   },
+   "pmus": {
+    "reason": "404 Client Error: Not Found for url: https://gateway.polymarket.us/v1/events/slug/dota2-gl-ic-2026-12-06",
+    "status": "not_listed"
+   }
+  }
+ },
+ {
+  "alerted_at": "2026-12-06T18:13:35.083566+00:00",
+  "cid": "0x018e0bdc31ef037fc71a46a7314af3bb1f000000000000000000000000000000",
+  "delay_s": 295,
+  "elite_n": 532,
+  "elite_price": 0.76,
+  "elite_roi": 0.124,
+  "elite_ts": "2026-12-06T18:08:40+00:00",
+  "elite_usd": 1520.0,
+  "elite_wallets": [
+   "0x5b100dbef7ec223acf02717598789ef90b679659"
+  ],
+  "event_title": "Dota 2: GamerLegion vs Inner Circle (BO3) - DreamLeague Group Stage",
+  "fill_price": 0.78,
+  "fill_usd_available": 2742.67,
+  "grade": "B",
+  "id": "0x018e0bdc-0-1796580815",
+  "idx": 0,
+  "market_type": "child_moneyline",
+  "pick": "GamerLegion (Map 1)",
+  "pnl_100": null,
+  "result": null,
+  "source": "live",
+  "sport": "dota2",
+  "url": "https://polymarket.com/event/dota2-gl-ic-2026-12-06",
+  "venues": {
+   "kalshi": {
+    "ask": 0.77,
+    "ask_size": 180.0,
+    "fee": 0.0124,
+    "status": "ok",
+    "team": "GamerLegion",
+    "ticker": "KXDOTA2MAP-26DEC061300ICGL-1-GL",
+    "url": "https://kalshi.com/markets/kxdota2map"
+   },
+   "pmus": {
+    "reason": "404 Client Error: Not Found for url: https://gateway.polymarket.us/v1/events/slug/dota2-gl-ic-2026-12-06",
+    "status": "not_listed"
+   }
+  }
+ },
+ {
+  "alerted_at": "2026-12-06T18:13:35.083566+00:00",
+  "cid": "0x015c17c7a29d6e7f26710d24c4780c0da6000000000000000000000000000000",
+  "delay_s": 90,
+  "elite_n": 139,
+  "elite_price": 0.71,
+  "elite_roi": 0.1263,
+  "elite_ts": "2026-12-06T18:12:05+00:00",
+  "elite_usd": 1331.81,
+  "elite_wallets": [
+   "0xecc1a819084d80c7e53191eb2a59c1f6c2589717"
+  ],
+  "event_title": "Dota 2: LGD Gaming vs CyberHero (BO3) - DreamLeague Group Stage",
+  "fill_price": 0.7,
+  "fill_usd_available": 1051.68,
+  "grade": "B",
+  "id": "0x015c17c7-0-1796580815",
+  "idx": 0,
+  "market_type": "child_moneyline",
+  "pick": "LGD Gaming (Map 1)",
+  "pnl_100": null,
+  "result": null,
+  "source": "live",
+  "sport": "dota2",
+  "url": "https://polymarket.com/event/dota2-lgd-ch1-2026-12-06",
+  "venues": {
+   "kalshi": {
+    "ask": 0.72,
+    "ask_size": 833.23,
+    "fee": 0.0141,
+    "status": "ok",
+    "team": "LGD Gaming",
+    "ticker": "KXDOTA2MAP-26DEC061300CHLGD-1-LGD",
+    "url": "https://kalshi.com/markets/kxdota2map"
+   },
+   "pmus": {
+    "reason": "404 Client Error: Not Found for url: https://gateway.polymarket.us/v1/events/slug/dota2-lgd-ch1-2026-12-06",
+    "status": "not_listed"
    }
   }
  }
