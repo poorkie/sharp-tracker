@@ -1,6 +1,6 @@
 # Sharp Tracker: graded record
 
-Updated 2026-12-06 14:30 UTC. Every alert is logged at the price when it fired and graded automatically, losses included. CLV = price at game start minus alert price; consistently positive CLV is the strongest sign of real edge.
+Updated 2026-12-06 14:40 UTC. Every alert is logged at the price when it fired and graded automatically, losses included. CLV = price at game start minus alert price; consistently positive CLV is the strongest sign of real edge.
 
 ## Overall
 | | Record | Units ($100 = 1u) | ROI | Avg CLV | Beat close | Pending |
@@ -30,7 +30,7 @@ Updated 2026-12-06 14:30 UTC. Every alert is logged at the price when it fired a
 ## Last 50 alerts
 | Alerted (UTC) | Sport | Pick | Entry | Close | Books fair | Sharps | Result |
 |---|---|---|---|---|---|---|---|
-| 2026-12-06 14:30 | NBA | [Thunder: Lakers vs. Thunder](https://polymarket.com/event/nba-lal-okc-2026-12-06) | 0.48 | 0.48 | 48% | 3 / $6,321 | pending |
+| 2026-12-06 14:30 | NBA | [Thunder: Lakers vs. Thunder](https://polymarket.com/event/nba-lal-okc-2026-12-06) | 0.48 | 0.49 | 48% | 3 / $6,321 | pending |
 | 2026-12-06 12:30 | NFL | [Lions -6.5: Lions vs. Falcons](https://polymarket.com/event/nfl-det-atl-2026-12-06) | 0.49 | 0.51 | – | 3 / $3,468 | pending |
 | 2026-12-06 02:50 | NBA | [Under 222.5: Grizzlies vs. Trail Blazers](https://polymarket.com/event/nba-mem-por-2026-12-05) | 0.51 | 0.51 | – | 3 / $15,203 | WIN (+98) |
 | 2026-12-05 23:00 | NBA | [Under 206.5: Celtics vs. Pistons](https://polymarket.com/event/nba-bos-det-2026-12-05) | 0.51 | 0.52 | – | 3 / $7,097 | LOSS (-100) |
