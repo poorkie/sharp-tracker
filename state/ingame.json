@@ -22060,6 +22060,9 @@
   }
  },
  {
+  "a_at": "2026-12-06T18:30:21.530793+00:00",
+  "a_elites": 2,
+  "a_price": 0.64,
   "alerted_at": "2026-12-06T18:13:35.083566+00:00",
   "cid": "0x015c17c7a29d6e7f26710d24c4780c0da6000000000000000000000000000000",
   "delay_s": 90,
@@ -22067,14 +22070,16 @@
   "elite_price": 0.71,
   "elite_roi": 0.1263,
   "elite_ts": "2026-12-06T18:12:05+00:00",
-  "elite_usd": 1331.81,
+  "elite_usd": 2653.93,
   "elite_wallets": [
-   "0xecc1a819084d80c7e53191eb2a59c1f6c2589717"
+   "0xecc1a819084d80c7e53191eb2a59c1f6c2589717",
+   "0x5b100dbef7ec223acf02717598789ef90b679659",
+   "0x87da2f16cf98af9b3e2f6ba6d9c4c470815b53d1"
   ],
   "event_title": "Dota 2: LGD Gaming vs CyberHero (BO3) - DreamLeague Group Stage",
   "fill_price": 0.7,
   "fill_usd_available": 1051.68,
-  "grade": "B",
+  "grade": "A",
   "id": "0x015c17c7-0-1796580815",
   "idx": 0,
   "market_type": "child_moneyline",
@@ -22097,6 +22102,88 @@
    "pmus": {
     "reason": "404 Client Error: Not Found for url: https://gateway.polymarket.us/v1/events/slug/dota2-lgd-ch1-2026-12-06",
     "status": "not_listed"
+   }
+  }
+ },
+ {
+  "alerted_at": "2026-12-06T18:23:43.466758+00:00",
+  "cid": "0x0198cef74b09a45a862ca94944e5d154da000000000000000000000000000000",
+  "delay_s": 36,
+  "elite_n": 2226,
+  "elite_price": 0.2403,
+  "elite_roi": 0.0843,
+  "elite_ts": "2026-12-06T18:23:07+00:00",
+  "elite_usd": 1000.0,
+  "elite_wallets": [
+   "0xe16d3f2a5807999b358affd9445c3a09e45e5e30"
+  ],
+  "event_title": "Dota 2: LGD Gaming vs CyberHero (BO3) - DreamLeague Group Stage",
+  "fill_price": 0.24,
+  "fill_usd_available": 73.84,
+  "grade": "B",
+  "id": "0x0198cef7-1-1796581423",
+  "idx": 1,
+  "market_type": "moneyline",
+  "pick": "CyberHero",
+  "pnl_100": null,
+  "result": null,
+  "source": "live",
+  "sport": "dota2",
+  "url": "https://polymarket.com/event/dota2-lgd-ch1-2026-12-06",
+  "venues": {
+   "kalshi": {
+    "ask": 0.24,
+    "ask_size": 197.0,
+    "fee": 0.0128,
+    "status": "ok",
+    "team": "CyberHero",
+    "ticker": "KXDOTA2GAME-26DEC061300CHLGD-CH",
+    "url": "https://kalshi.com/markets/kxdota2game"
+   },
+   "pmus": {
+    "reason": "404 Client Error: Not Found for url: https://gateway.polymarket.us/v1/events/slug/dota2-lgd-ch1-2026-12-06",
+    "status": "not_listed"
+   }
+  }
+ },
+ {
+  "alerted_at": "2026-12-06T18:30:21.530793+00:00",
+  "cid": "0xc3b24cc7b6635a165c28ba5d6b82ad0df3fd4b9399da2b31792eefab29f357a5",
+  "delay_s": 38,
+  "elite_n": 151,
+  "elite_price": 0.8584,
+  "elite_roi": 0.0907,
+  "elite_ts": "2026-12-06T18:29:43+00:00",
+  "elite_usd": 1255.76,
+  "elite_wallets": [
+   "0x72638c8d939fd0205925025b1183d8db4a360851"
+  ],
+  "event_title": "UT Martin Skyhawks vs. South Carolina Gamecocks",
+  "fill_price": 0.92,
+  "fill_usd_available": 1444.4,
+  "grade": "B",
+  "id": "0xc3b24cc7-1-1796581821",
+  "idx": 1,
+  "market_type": "moneyline",
+  "pick": "South Carolina Gamecocks",
+  "pnl_100": null,
+  "result": null,
+  "sport": "cbb",
+  "url": "https://polymarket.com/event/cbb-tmrt-sc-2026-12-06",
+  "venues": {
+   "kalshi": {
+    "reason": "game not found open on Kalshi",
+    "status": "no_match"
+   },
+   "pmus": {
+    "ask": 0.92,
+    "fee": 0.007,
+    "market": "aec-cbb-tmrt-sc-2026-12-06",
+    "raw_ask": 0.09,
+    "raw_bid": 0.08,
+    "side": 1,
+    "status": "ok",
+    "url": "https://polymarket.us/event/cbb-tmrt-sc-2026-12-06"
    }
   }
  }
