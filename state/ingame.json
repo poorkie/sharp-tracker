@@ -22175,8 +22175,8 @@
   "idx": 1,
   "market_type": "moneyline",
   "pick": "South Carolina Gamecocks",
-  "pnl_100": null,
-  "result": null,
+  "pnl_100": 8.7,
+  "result": "WIN",
   "sport": "cbb",
   "url": "https://polymarket.com/event/cbb-tmrt-sc-2026-12-06",
   "venues": {
@@ -22188,6 +22188,7 @@
     "ask": 0.92,
     "fee": 0.007,
     "market": "aec-cbb-tmrt-sc-2026-12-06",
+    "pnl_100": 7.87,
     "raw_ask": 0.09,
     "raw_bid": 0.08,
     "side": 1,
@@ -22447,6 +22448,53 @@
    "pmus": {
     "reason": "404 Client Error: Not Found for url: https://gateway.polymarket.us/v1/events/slug/nba-phx-hou-2026-12-06",
     "status": "not_listed"
+   }
+  }
+ },
+ {
+  "alerted_at": "2026-12-06T21:01:35.832961+00:00",
+  "cid": "0xa73965801a77a62c830df93128a6ea31d3672f00fd2a6f110e2a7c14824a4543",
+  "delay_s": 223,
+  "elite_n": 151,
+  "elite_price": 0.6817,
+  "elite_roi": 0.0907,
+  "elite_ts": "2026-12-06T20:57:52+00:00",
+  "elite_usd": 340.84,
+  "elite_wallets": [
+   "0x72638c8d939fd0205925025b1183d8db4a360851"
+  ],
+  "event_title": "Louisiana-Lafayette Ragin' Cajuns vs. Tulane Green Wave",
+  "fill_price": 0.88,
+  "fill_usd_available": 388.96,
+  "grade": "B",
+  "id": "0xa7396580-0-1796590895",
+  "idx": 0,
+  "market_type": "moneyline",
+  "pick": "Louisiana-Lafayette Ragin' Cajuns",
+  "pnl_100": null,
+  "result": null,
+  "source": "live",
+  "sport": "cbb",
+  "url": "https://polymarket.com/event/cbb-loulaf-tulane-2026-12-06",
+  "venues": {
+   "kalshi": {
+    "ask": 0.9,
+    "ask_size": 3.72,
+    "fee": 0.0063,
+    "status": "ok",
+    "team": "Louisiana",
+    "ticker": "KXNCAAMBGAME-26DEC06ULLTULN-ULL",
+    "url": "https://kalshi.com/markets/kxncaambgame"
+   },
+   "pmus": {
+    "ask": 0.87,
+    "fee": 0.0107,
+    "market": "aec-cbb-loulaf-tulane-2026-12-06",
+    "raw_ask": 0.87,
+    "raw_bid": 0.86,
+    "side": 0,
+    "status": "ok",
+    "url": "https://polymarket.us/event/cbb-loulaf-tulane-2026-12-06"
    }
   }
  }
