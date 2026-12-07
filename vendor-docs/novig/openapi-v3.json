@@ -44,7 +44,7 @@
         "description": "The reply to one accepted request. Any server message that carries a\n`nonce` is the reply to the request that sent that nonce."
       },
       "AckBody": {
-        "description": "An ack's body, keyed by operation: `unsubscribed` lists each dropped\nsubject, `status` the current subscriptions, `markets` and `events` one\ncatalog page, `locks` the locked events and markets, `placed` each accepted order, `canceled` an id batch's result,\nand `canceled_all` the count a scope cancel queued. A subscribe replies with\na [`WsSnapshot`](crate::WsSnapshot) instead.",
+        "description": "An ack's body, keyed by operation: `unsubscribed` lists each dropped\nsubject, `status` the current subscriptions, `markets` and `events` one\ncatalog page, `event` one event, `locks` the locked events and markets, `placed` each accepted order, `canceled` an id batch's result,\nand `canceled_all` the count a scope cancel queued. A subscribe replies with\na [`WsSnapshot`](crate::WsSnapshot) instead.",
         "oneOf": [
           {
             "properties": {
@@ -87,6 +87,17 @@
             },
             "required": [
               "events"
+            ],
+            "type": "object"
+          },
+          {
+            "properties": {
+              "event": {
+                "$ref": "#/components/schemas/EventResponse"
+              }
+            },
+            "required": [
+              "event"
             ],
             "type": "object"
           },
@@ -634,10 +645,15 @@
           "deltas": {
             "description": "The changes, in order. Never empty.",
             "items": {
-              "description": "The contracts held and what they cost. Nothing here is derived.",
+              "description": "The contracts held, what they cost, and the last trade on their outcome.",
               "properties": {
                 "cost": {
                   "description": "Net dollars the wallet paid for them. The average entry price is `100 × cost / qty`.",
+                  "type": "string"
+                },
+                "last": {
+                  "description": "The outcome's last trade price when the position was read. Absent before the first\ntrade, and on a close.",
+                  "example": "0.6",
                   "type": "string"
                 },
                 "marketId": {
@@ -2318,6 +2334,28 @@
             },
             "required": [
               "query_events"
+            ],
+            "type": "object"
+          },
+          {
+            "description": "Read one event by ID. Returns it in the ack's `event` field, or `EVENT_NOT_FOUND`\nfor an unknown ID.",
+            "properties": {
+              "query_event": {
+                "description": "Read one event by ID. Returns it in the ack's `event` field, or `EVENT_NOT_FOUND`\nfor an unknown ID.",
+                "properties": {
+                  "id": {
+                    "format": "uuid",
+                    "type": "string"
+                  }
+                },
+                "required": [
+                  "id"
+                ],
+                "type": "object"
+              }
+            },
+            "required": [
+              "query_event"
             ],
             "type": "object"
           },
@@ -4661,10 +4699,15 @@
         "oneOf": [
           {
             "items": {
-              "description": "The contracts held and what they cost. Nothing here is derived.",
+              "description": "The contracts held, what they cost, and the last trade on their outcome.",
               "properties": {
                 "cost": {
                   "description": "Net dollars the wallet paid for them. The average entry price is `100 × cost / qty`.",
+                  "type": "string"
+                },
+                "last": {
+                  "description": "The outcome's last trade price when the position was read. Absent before the first\ntrade, and on a close.",
+                  "example": "0.6",
                   "type": "string"
                 },
                 "marketId": {
@@ -4695,10 +4738,15 @@
           {
             "additionalProperties": {
               "items": {
-                "description": "The contracts held and what they cost. Nothing here is derived.",
+                "description": "The contracts held, what they cost, and the last trade on their outcome.",
                 "properties": {
                   "cost": {
                     "description": "Net dollars the wallet paid for them. The average entry price is `100 × cost / qty`.",
+                    "type": "string"
+                  },
+                  "last": {
+                    "description": "The outcome's last trade price when the position was read. Absent before the first\ntrade, and on a close.",
+                    "example": "0.6",
                     "type": "string"
                   },
                   "marketId": {
@@ -4852,10 +4900,15 @@
         "description": "One page of positions in open markets, and sums over every market the\nfilter matches. A closed market's positions show in `/v3/history/positions`\nuntil it settles."
       },
       "Position": {
-        "description": "The contracts held and what they cost. Nothing here is derived.",
+        "description": "The contracts held, what they cost, and the last trade on their outcome.",
         "properties": {
           "cost": {
             "description": "Net dollars the wallet paid for them. The average entry price is `100 × cost / qty`.",
+            "type": "string"
+          },
+          "last": {
+            "description": "The outcome's last trade price when the position was read. Absent before the first\ntrade, and on a close.",
+            "example": "0.6",
             "type": "string"
           },
           "marketId": {
@@ -5171,6 +5224,48 @@
         "required": [
           "tier",
           "effectiveVolume"
+        ],
+        "type": "object"
+      },
+      "TickBand": {
+        "description": "The prices `from`, `from + step`, … up to `to`, inclusive. Each is a string.",
+        "properties": {
+          "from": {
+            "description": "The least price in the band.",
+            "example": "0.055",
+            "type": "string"
+          },
+          "step": {
+            "description": "The difference between two adjacent prices in the band.",
+            "example": "0.005",
+            "type": "string"
+          },
+          "to": {
+            "description": "The greatest price in the band.",
+            "example": "0.945",
+            "type": "string"
+          }
+        },
+        "required": [
+          "from",
+          "to",
+          "step"
+        ],
+        "type": "object"
+      },
+      "TickScheduleResponse": {
+        "description": "The submittable price grid. The exchange refuses a price off it with `INVALID_PRICE`.",
+        "properties": {
+          "bands": {
+            "description": "The bands in ascending price order. They do not overlap.",
+            "items": {
+              "$ref": "#/components/schemas/TickBand"
+            },
+            "type": "array"
+          }
+        },
+        "required": [
+          "bands"
         ],
         "type": "object"
       },
@@ -9951,6 +10046,123 @@
           {
             "lang": "typescript",
             "source": "import {\n  createHash, createPrivateKey, sign,\n} from \"node:crypto\";\nimport { readFileSync } from \"node:fs\";\n\nconst HOST = \"https://api.paper.novig.com\";\nconst KEY_ID = \"2c9a7e1d-5b3f-4e8a-a6d0-9f1b3c5e7a24\";\nconst PEM = \"novig-api-key-mgmt-1.pem\";\n\nconst path = \"/v3/exchange/status\";\nconst query = \"\";\nconst body = \"\";\n\nconst ts = Date.now().toString();\nconst hash =\n  createHash(\"sha256\").update(body).digest(\"hex\");\nconst canon = [\n  \"NOVIG-V3\", ts, \"GET\", path, query, hash,\n].join(\"\\n\");\nconst key = createPrivateKey(readFileSync(PEM));\nconst headers: Record<string, string> = {\n  \"Novig-Key-Id\": KEY_ID,\n  \"Novig-Timestamp\": ts,\n  \"Novig-Signature\": sign(null, Buffer.from(canon), key)\n    .toString(\"base64\"),\n};\nconst url = `${HOST}${path}`;\nconst r = await fetch(url, {\n  method: \"GET\",\n  headers,\n});\nconsole.log(await r.text());\n"
+          }
+        ]
+      }
+    },
+    "/v3/exchange/ticks": {
+      "get": {
+        "description": "| | |\n| --- | --- |\n| **Key** | `any` |\n| **Throttle** | `free` |\n| **Cost** | `0 /request` |\n| **Answers** | <span class=\"st st-ok\">200</span> <span class=\"st st-warn\">401</span> <span class=\"st st-warn\">403</span> <span class=\"st st-hold\">423</span> <span class=\"st st-hold\">429</span> <span class=\"st st-warn\">451</span> |\n| **Idempotent** | `true` |",
+        "operationId": "getTickSchedule",
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/TickScheduleResponse"
+                }
+              }
+            },
+            "description": "The prices an order may carry. The exchange refuses a price off the grid with `INVALID_PRICE`."
+          },
+          "401": {
+            "content": {
+              "application/json": {
+                "example": {
+                  "code": "SIGNATURE_REJECTED",
+                  "message": "signature verification failed"
+                },
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorBody"
+                }
+              }
+            },
+            "description": "The signature is absent or invalid, or the key is unknown, revoked, or expired."
+          },
+          "403": {
+            "content": {
+              "application/json": {
+                "example": {
+                  "code": "SCOPE_INSUFFICIENT",
+                  "message": "api key scope is insufficient for this route"
+                },
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorBody"
+                }
+              }
+            },
+            "description": "The key's scope does not grant this route."
+          },
+          "423": {
+            "content": {
+              "application/json": {
+                "example": {
+                  "code": "ACCOUNT_LOCKED",
+                  "message": "The account is locked out of trading."
+                },
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorBody"
+                }
+              }
+            },
+            "description": "The account is locked out of trading."
+          },
+          "429": {
+            "content": {
+              "application/json": {
+                "example": {
+                  "code": "RATE_LIMIT_EXCEEDED",
+                  "message": "Rate limit exceeded. Please wait before retrying."
+                },
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorBody"
+                }
+              }
+            },
+            "description": "The throttle is empty. Wait the number of seconds in `Retry-After`. Then retry."
+          },
+          "451": {
+            "content": {
+              "application/json": {
+                "example": {
+                  "code": "ANONYMIZED_NETWORK",
+                  "message": "The request came over a VPN, a proxy, or a Tor exit."
+                },
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorBody"
+                }
+              }
+            },
+            "description": "Geolocation refused the request: an anonymized network, a restricted region, or, for a placement, no device geolocation in the last 3 days."
+          }
+        },
+        "security": [
+          {
+            "keyId": [],
+            "signature": [],
+            "timestamp": []
+          }
+        ],
+        "summary": "Get the price grid",
+        "tags": [
+          "Exchange"
+        ],
+        "x-codeSamples": [
+          {
+            "lang": "bash",
+            "source": "HOST=https://api.paper.novig.com\nKEY_ID=2c9a7e1d-5b3f-4e8a-a6d0-9f1b3c5e7a24\nPEM=novig-api-key-mgmt-1.pem\n\nREQ_PATH=\"/v3/exchange/ticks\"\nQUERY=\"\"\nBODY=''\nTS=$(date +%s000)\nHASH=$(printf %s \"$BODY\" \\\n  | openssl dgst -sha256 -r | cut -d\" \" -f1)\n\n# openssl signs a file, not a pipe. base64 -A never wraps.\nprintf 'NOVIG-V3\\n%s\\nGET\\n%s\\n%s\\n%s' \\\n  \"$TS\" \"$REQ_PATH\" \"$QUERY\" \"$HASH\" > canon.bin\nSIG=$(openssl pkeyutl -sign -rawin -inkey \"$PEM\" \\\n  -in canon.bin | openssl base64 -A)\n\ncurl -s -X GET \"$HOST$REQ_PATH${QUERY:+?$QUERY}\" \\\n  -H \"Novig-Key-Id: $KEY_ID\" \\\n  -H \"Novig-Timestamp: $TS\" \\\n  -H \"Novig-Signature: $SIG\"\n"
+          },
+          {
+            "lang": "rust",
+            "source": "use base64::prelude::*;\nuse ed25519_dalek::pkcs8::DecodePrivateKey;\nuse ed25519_dalek::{Signer, SigningKey};\nuse reqwest::blocking::{Client, Request};\nuse reqwest::{Method, Url};\nuse sha2::{Digest, Sha256};\nuse std::time::{SystemTime, UNIX_EPOCH};\n\nconst HOST: &str = \"https://api.paper.novig.com\";\nconst KEY_ID: &str =\n    \"2c9a7e1d-5b3f-4e8a-a6d0-9f1b3c5e7a24\";\nconst PEM: &str = \"novig-api-key-mgmt-1.pem\";\n\nfn main() -> anyhow::Result<()> {\n    let key = Key::load(KEY_ID, PEM)?;\n    let client = Client::new();\n    let path = \"/v3/exchange/ticks\";\n    let url = format!(\"{HOST}{path}\");\n    let req = client\n        .get(url)\n        .build()?\n        .sign(&key)?;\n    println!(\"{}\", client.execute(req)?.text()?);\n    Ok(())\n}\n\n/// An API key: the id the server looks up, and the\n/// private half that signs.\nstruct Key {\n    id: &'static str,\n    signer: SigningKey,\n}\n\nimpl Key {\n    fn load(id: &'static str, pem: &str) -> anyhow::Result<Self> {\n        let signer =\n            SigningKey::read_pkcs8_pem_file(pem)?;\n        Ok(Self { id, signer })\n    }\n}\n\n/// Signs a built request over the method, path, query and\n/// body it will send, so the two can never disagree.\ntrait Sign: Sized {\n    fn sign(self, key: &Key) -> anyhow::Result<Self>;\n}\n\nimpl Sign for Request {\n    fn sign(mut self, key: &Key) -> anyhow::Result<Self> {\n        let ts = SystemTime::now()\n            .duration_since(UNIX_EPOCH)?\n            .as_millis()\n            .to_string();\n        let body = self.body().and_then(|b| b.as_bytes());\n        let body = body.unwrap_or_default();\n        let canon = Canonical::new(\n            &ts,\n            self.method(),\n            self.url(),\n            body,\n        );\n        let sig = key.signer.sign(canon.0.as_bytes());\n        let sig = BASE64_STANDARD.encode(sig.to_bytes());\n        let headers = self.headers_mut();\n        headers.insert(\"Novig-Key-Id\", key.id.parse()?);\n        headers.insert(\"Novig-Timestamp\", ts.parse()?);\n        headers.insert(\"Novig-Signature\", sig.parse()?);\n        Ok(self)\n    }\n}\n\n/// The six NOVIG-V3 lines, joined by LF.\nstruct Canonical(String);\n\nimpl Canonical {\n    fn new(\n        ts: &str,\n        method: &Method,\n        url: &Url,\n        body: &[u8],\n    ) -> Self {\n        let query =\n            Query::from(url.query().unwrap_or(\"\"));\n        let hash = format!(\"{:x}\", Sha256::digest(body));\n        let method = method.as_str();\n        let path = url.path();\n        let lines = [\n            \"NOVIG-V3\", ts, method, path, &query.0, &hash,\n        ];\n        Self(lines.join(\"\\n\"))\n    }\n}\n\n/// Each part decoded and re-encoded, then sorted by\n/// name and value.\nstruct Query(String);\n\nimpl From<&str> for Query {\n    fn from(raw: &str) -> Self {\n        let mut pairs = raw\n            .split('&')\n            .filter(|pair| !pair.is_empty())\n            .map(|pair| {\n                pair.split_once('=').unwrap_or((pair, \"\"))\n            })\n            .map(|(k, v)| {\n                (Self::encode(k), Self::encode(v))\n            })\n            .collect::<Vec<_>>();\n        pairs.sort();\n        let pairs =\n            pairs.iter().map(|(k, v)| format!(\"{k}={v}\"));\n        Self(pairs.collect::<Vec<_>>().join(\"&\"))\n    }\n}\n\nimpl Query {\n    fn encode(part: &str) -> String {\n        Self::decode(part)\n            .iter()\n            .map(|&b| match b {\n                b'-' | b'.' | b'_' | b'~' => {\n                    (b as char).to_string()\n                }\n                _ if b.is_ascii_alphanumeric() => {\n                    (b as char).to_string()\n                }\n                _ => format!(\"%{b:02X}\"),\n            })\n            .collect()\n    }\n\n    /// Only `%XX` decodes. A bare `+` stays a `+`.\n    fn decode(part: &str) -> Vec<u8> {\n        let raw = part.as_bytes();\n        let mut out = Vec::with_capacity(raw.len());\n        let mut i = 0;\n        while i < raw.len() {\n            let escape =\n                raw.get(i + 1..i + 3).and_then(Self::hex);\n            match (raw[i], escape) {\n                (b'%', Some(byte)) => {\n                    out.push(byte);\n                    i += 3;\n                }\n                (byte, _) => {\n                    out.push(byte);\n                    i += 1;\n                }\n            }\n        }\n        out\n    }\n\n    fn hex(pair: &[u8]) -> Option<u8> {\n        let hi = (pair[0] as char).to_digit(16)?;\n        let lo = (pair[1] as char).to_digit(16)?;\n        Some((hi * 16 + lo) as u8)\n    }\n}\n"
+          },
+          {
+            "lang": "python",
+            "source": "import base64, hashlib, time, urllib.request\nfrom cryptography.hazmat.primitives.serialization import (\n    load_pem_private_key)\n\nHOST = \"https://api.paper.novig.com\"\nKEY_ID = \"2c9a7e1d-5b3f-4e8a-a6d0-9f1b3c5e7a24\"\nPEM = \"novig-api-key-mgmt-1.pem\"\n\npath = \"/v3/exchange/ticks\"\nquery = \"\"\nbody = b\"\"\n\nts = str(int(time.time() * 1000))\ncanon = \"\\n\".join([\"NOVIG-V3\", ts, \"GET\", path, query,\n                   hashlib.sha256(body).hexdigest()])\nkey = load_pem_private_key(open(PEM, \"rb\").read(), None)\nheaders = {\n    \"Novig-Key-Id\": KEY_ID,\n    \"Novig-Timestamp\": ts,\n    \"Novig-Signature\": base64.b64encode(\n        key.sign(canon.encode())).decode(),\n}\nurl = f\"{HOST}{path}\"\nreq = urllib.request.Request(\n    url, data=body or None,\n    method=\"GET\", headers=headers)\nprint(urllib.request.urlopen(req).read().decode())\n"
+          },
+          {
+            "lang": "typescript",
+            "source": "import {\n  createHash, createPrivateKey, sign,\n} from \"node:crypto\";\nimport { readFileSync } from \"node:fs\";\n\nconst HOST = \"https://api.paper.novig.com\";\nconst KEY_ID = \"2c9a7e1d-5b3f-4e8a-a6d0-9f1b3c5e7a24\";\nconst PEM = \"novig-api-key-mgmt-1.pem\";\n\nconst path = \"/v3/exchange/ticks\";\nconst query = \"\";\nconst body = \"\";\n\nconst ts = Date.now().toString();\nconst hash =\n  createHash(\"sha256\").update(body).digest(\"hex\");\nconst canon = [\n  \"NOVIG-V3\", ts, \"GET\", path, query, hash,\n].join(\"\\n\");\nconst key = createPrivateKey(readFileSync(PEM));\nconst headers: Record<string, string> = {\n  \"Novig-Key-Id\": KEY_ID,\n  \"Novig-Timestamp\": ts,\n  \"Novig-Signature\": sign(null, Buffer.from(canon), key)\n    .toString(\"base64\"),\n};\nconst url = `${HOST}${path}`;\nconst r = await fetch(url, {\n  method: \"GET\",\n  headers,\n});\nconsole.log(await r.text());\n"
           }
         ]
       }
@@ -15876,7 +16088,7 @@
       "name": "Throttle"
     },
     {
-      "description": "The gateway clock, and whether the exchange takes orders. Both answer through a system lock.",
+      "description": "The gateway clock, whether the exchange takes orders, and the price grid. The clock and the status answer through a system lock.",
       "name": "Exchange"
     }
   ]

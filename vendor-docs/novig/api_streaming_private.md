@@ -217,7 +217,8 @@ Positions already account for washes and neutralizations.
       "marketId": "6f9619ff-…",
       "outcomeId": "3f2504e0-…",
       "qty": 110,
-      "cost": "0.73150"
+      "cost": "0.73150",
+      "last": "0.665"
     }
   ]
 }
@@ -227,9 +228,12 @@ Positions already account for washes and neutralizations.
 | - | - |
 | `qty` | Contracts held |
 | `cost` | Net dollars paid, as a decimal string |
+| `last` | The outcome's last trade price, as a decimal string |
 | `seq` | Per subaccount |
 
-* A `qty` of `0` in a delta means the position closed.
+* A `qty` of `0` in a delta means the position closed. A closed position has no `last`.
+* A delta carries the `last` from when the position changed. A snapshot carries the current one.
+* `last` is missing until the outcome's first trade.
 * `100 × cost / qty` is the average price.
 * The positions `seq` is independent of `orders.seq`.
 
@@ -289,6 +293,7 @@ On a seq gap, or a heartbeat `seq` above your last `seq`, send `snapshot` with t
 
 Without a connection, `GET /v3/account/orders` and `GET /v3/account/positions` return the same snapshots.
 Each comes with its `seq` and an `ETag`. A matching `If-None-Match` gets `304`.
+The `ETag` follows `seq`, so a `304` on positions keeps the `last` you cached. Drop `If-None-Match` to read the current `last`.
 A management key gets the snapshots keyed by key ID, with no `ETag`.
 
 ## Data on other routes
