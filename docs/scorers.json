@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T00:31:08.671317+00:00",
+ "updated": "2026-12-07T10:01:05.080539+00:00",
  "meta": {
   "credits_remaining": 15427,
   "fb_backtest": {
@@ -100,32 +100,32 @@
  },
  "nfl": {
   "record": {
-   "n": 57,
-   "w": 10,
-   "l": 47,
-   "units": 32.15,
-   "roi": 0.564,
-   "expected_w": 6.83,
-   "pending": 20
+   "n": 75,
+   "w": 13,
+   "l": 62,
+   "units": 54.79,
+   "roi": 0.7305,
+   "expected_w": 9.1,
+   "pending": 0
   },
   "by_market": {
    "Anytime TD": {
-    "n": 55,
-    "w": 10,
-    "l": 45,
-    "units": 34.15,
-    "roi": 0.6209,
-    "expected_w": 6.74,
-    "pending": 17
+    "n": 70,
+    "w": 12,
+    "l": 58,
+    "units": 33.79,
+    "roi": 0.4827,
+    "expected_w": 8.84,
+    "pending": 0
    },
    "First TD": {
-    "n": 2,
-    "w": 0,
-    "l": 2,
-    "units": -2.0,
-    "roi": -1.0,
-    "expected_w": 0.1,
-    "pending": 3
+    "n": 5,
+    "w": 1,
+    "l": 4,
+    "units": 21.0,
+    "roi": 4.2,
+    "expected_w": 0.25,
+    "pending": 0
    }
   },
   "by_book": {
@@ -136,34 +136,34 @@
     "units": -2.0,
     "roi": -1.0,
     "expected_w": 0.23,
-    "pending": 2
+    "pending": 0
    },
    "BetRivers": {
-    "n": 5,
-    "w": 2,
-    "l": 3,
-    "units": 16.5,
-    "roi": 3.3,
-    "expected_w": 0.56,
-    "pending": 5
+    "n": 10,
+    "w": 4,
+    "l": 6,
+    "units": 45.0,
+    "roi": 4.5,
+    "expected_w": 1.14,
+    "pending": 0
    },
    "DraftKings": {
-    "n": 6,
+    "n": 7,
     "w": 0,
-    "l": 6,
-    "units": -6.0,
+    "l": 7,
+    "units": -7.0,
     "roi": -1.0,
-    "expected_w": 0.6,
-    "pending": 1
+    "expected_w": 0.75,
+    "pending": 0
    },
    "FanDuel": {
-    "n": 10,
+    "n": 12,
     "w": 3,
-    "l": 7,
-    "units": 11.7,
-    "roi": 1.17,
-    "expected_w": 1.2,
-    "pending": 2
+    "l": 9,
+    "units": 9.7,
+    "roi": 0.8083,
+    "expected_w": 1.32,
+    "pending": 0
    },
    "Fanatics": {
     "n": 2,
@@ -175,13 +175,13 @@
     "pending": 0
    },
    "Novig": {
-    "n": 13,
-    "w": 3,
-    "l": 10,
-    "units": 13.7,
-    "roi": 1.0538,
-    "expected_w": 1.95,
-    "pending": 9
+    "n": 22,
+    "w": 4,
+    "l": 18,
+    "units": 11.84,
+    "roi": 0.5382,
+    "expected_w": 3.3,
+    "pending": 0
    },
    "circasports": {
     "n": 1,
@@ -193,239 +193,19 @@
     "pending": 0
    },
    "polymarket_us": {
-    "n": 18,
+    "n": 19,
     "w": 1,
-    "l": 17,
-    "units": -5.5,
-    "roi": -0.3056,
-    "expected_w": 1.91,
-    "pending": 1
+    "l": 18,
+    "units": -6.5,
+    "roi": -0.3421,
+    "expected_w": 1.99,
+    "pending": 0
    }
   },
-  "open": [
-   {
-    "book": "betrivers",
-    "book_name": "BetRivers",
-    "books_p": 0.0466,
-    "edge": 0.2113,
-    "event_id": "26bf8e165d2d273ed0772a355f07ab16",
-    "fair_now": 0.0337,
-    "fair_now_at": "2026-12-06T22:11:16.959957+00:00",
-    "fair_odds": "+2046",
-    "fair_p": 0.0466,
-    "found_at": "2026-12-06T16:32:06.249801+00:00",
-    "game": "Houston Texans @ Pittsburgh Steelers",
-    "grade": "A",
-    "id": "26bf8e165d-Pat Freiermuth-player_1st_td",
-    "market": "player_1st_td",
-    "model_p": null,
-    "player": "Pat Freiermuth",
-    "price": 2500,
-    "quotes": {
-     "BetMGM": 2200,
-     "BetRivers": 2500,
-     "Bovada": 2200,
-     "Caesars": 2200,
-     "DraftKings": 2200,
-     "FanDuel": 1900,
-     "Fanatics": 1800,
-     "Kalshi": 2400,
-     "Novig": 2400,
-     "circasports": 2200,
-     "polymarket_us": 2400,
-     "prophetx": -25000
-    },
-    "result": null,
-    "sources": 11,
-    "sport": "nfl",
-    "start": "2026-12-07T01:20:00Z",
-    "stat": "First TD"
-   },
-   {
-    "book": "fanduel",
-    "book_name": "FanDuel",
-    "books_p": 0.0576,
-    "edge": 0.2092,
-    "event_id": "26bf8e165d2d273ed0772a355f07ab16",
-    "fair_odds": "+1636",
-    "fair_p": 0.0576,
-    "found_at": "2026-12-06T22:11:16.959957+00:00",
-    "game": "Houston Texans @ Pittsburgh Steelers",
-    "grade": "A",
-    "id": "26bf8e165d-Tank Dell-player_1st_td",
-    "market": "player_1st_td",
-    "model_p": null,
-    "player": "Tank Dell",
-    "price": 2000,
-    "quotes": {
-     "BetMGM": 1550,
-     "BetRivers": 1300,
-     "Bovada": 2000,
-     "Caesars": 1900,
-     "DraftKings": 2000,
-     "FanDuel": 2000,
-     "Fanatics": 1400,
-     "Kalshi": 1900,
-     "Novig": 2028,
-     "circasports": 1800,
-     "polymarket_us": 1900,
-     "prophetx": -25000
-    },
-    "result": null,
-    "sources": 11,
-    "sport": "nfl",
-    "start": "2026-12-07T01:20:00Z",
-    "stat": "First TD"
-   },
-   {
-    "book": "betmgm",
-    "book_name": "BetMGM",
-    "books_p": 0.0837,
-    "edge": 0.1715,
-    "event_id": "26bf8e165d2d273ed0772a355f07ab16",
-    "fair_odds": "+1095",
-    "fair_p": 0.0837,
-    "found_at": "2026-12-06T16:32:06.249801+00:00",
-    "game": "Houston Texans @ Pittsburgh Steelers",
-    "grade": "A",
-    "id": "26bf8e165d-Foster Moreau-player_anytime_td",
-    "market": "player_anytime_td",
-    "model_p": null,
-    "player": "Foster Moreau",
-    "price": 1300,
-    "quotes": {
-     "BetMGM": 1300,
-     "BetOnline": 900,
-     "BetRivers": 1200,
-     "Bovada": 900,
-     "Caesars": 1000,
-     "DraftKings": 950,
-     "FanDuel": 1000,
-     "Fanatics": 1000,
-     "Novig": 1150,
-     "Polymarket": 1036,
-     "polymarket_us": 1150,
-     "prophetx": 990
-    },
-    "result": null,
-    "sources": 11,
-    "sport": "nfl",
-    "start": "2026-12-07T01:20:00Z",
-    "stat": "Anytime TD"
-   },
-   {
-    "book": "novig",
-    "book_name": "Novig",
-    "books_p": 0.1019,
-    "edge": 0.1323,
-    "event_id": "26bf8e165d2d273ed0772a355f07ab16",
-    "fair_odds": "+881",
-    "fair_p": 0.1019,
-    "found_at": "2026-12-06T16:32:06.249801+00:00",
-    "game": "Houston Texans @ Pittsburgh Steelers",
-    "grade": "A",
-    "id": "26bf8e165d-C.J. Stroud-player_anytime_td",
-    "market": "player_anytime_td",
-    "model_p": null,
-    "player": "C.J. Stroud",
-    "price": 1011,
-    "quotes": {
-     "BetMGM": 675,
-     "BetOnline": 800,
-     "BetRivers": 800,
-     "Bovada": 825,
-     "Caesars": 750,
-     "DraftKings": 850,
-     "FanDuel": 850,
-     "Fanatics": 800,
-     "Novig": 1011,
-     "Polymarket": 900,
-     "circasports": 725,
-     "polymarket_us": 1011,
-     "prophetx": 850
-    },
-    "result": null,
-    "sources": 12,
-    "sport": "nfl",
-    "start": "2026-12-07T01:20:00Z",
-    "stat": "Anytime TD"
-   },
-   {
-    "book": "betrivers",
-    "book_name": "BetRivers",
-    "books_p": 0.1505,
-    "edge": 0.1289,
-    "event_id": "26bf8e165d2d273ed0772a355f07ab16",
-    "fair_now": 0.1493,
-    "fair_now_at": "2026-12-06T22:11:16.959957+00:00",
-    "fair_odds": "+564",
-    "fair_p": 0.1505,
-    "found_at": "2026-12-06T16:32:06.249801+00:00",
-    "game": "Houston Texans @ Pittsburgh Steelers",
-    "grade": "A",
-    "id": "26bf8e165d-Pat Freiermuth-player_anytime_td",
-    "market": "player_anytime_td",
-    "model_p": null,
-    "player": "Pat Freiermuth",
-    "price": 650,
-    "quotes": {
-     "BetMGM": 500,
-     "BetOnline": 500,
-     "BetRivers": 650,
-     "Bovada": 500,
-     "Caesars": 500,
-     "DraftKings": 500,
-     "FanDuel": 550,
-     "Fanatics": 575,
-     "Novig": 567,
-     "Polymarket": 525,
-     "polymarket_us": 525,
-     "prophetx": 490
-    },
-    "result": null,
-    "sources": 11,
-    "sport": "nfl",
-    "start": "2026-12-07T01:20:00Z",
-    "stat": "Anytime TD"
-   },
-   {
-    "book": "fanduel",
-    "book_name": "FanDuel",
-    "books_p": 0.0531,
-    "edge": 0.1154,
-    "event_id": "26bf8e165d2d273ed0772a355f07ab16",
-    "fair_now": 0.0366,
-    "fair_now_at": "2026-12-06T22:11:16.959957+00:00",
-    "fair_odds": "+1783",
-    "fair_p": 0.0531,
-    "found_at": "2026-12-06T16:32:06.249801+00:00",
-    "game": "Houston Texans @ Pittsburgh Steelers",
-    "grade": "B",
-    "id": "26bf8e165d-Marvin Harrison Jr.-player_1st_td",
-    "market": "player_1st_td",
-    "model_p": null,
-    "player": "Marvin Harrison Jr.",
-    "price": 2000,
-    "quotes": {
-     "BetMGM": 1850,
-     "BetRivers": 1700,
-     "Bovada": 2000,
-     "Caesars": 2000,
-     "DraftKings": 2000,
-     "FanDuel": 2000,
-     "Fanatics": 1600,
-     "Kalshi": 1900,
-     "Novig": 2028,
-     "circasports": 2100,
-     "polymarket_us": 1900,
-     "prophetx": -25000
-    },
-    "result": null,
-    "sources": 11,
-    "sport": "nfl",
-    "start": "2026-12-07T01:20:00Z",
-    "stat": "First TD"
-   },
+  "open": [],
+  "board": [],
+  "scanned_at": "2026-12-06T22:11:16.959957+00:00",
+  "recent": [
    {
     "book": "novig",
     "book_name": "Novig",
@@ -459,159 +239,7 @@
      "polymarket_us": 317,
      "prophetx": 285
     },
-    "result": null,
-    "sources": 12,
-    "sport": "nfl",
-    "start": "2026-12-07T01:20:00Z",
-    "stat": "Anytime TD"
-   },
-   {
-    "book": "draftkings",
-    "book_name": "DraftKings",
-    "books_p": 0.1444,
-    "edge": 0.0827,
-    "event_id": "26bf8e165d2d273ed0772a355f07ab16",
-    "fair_now": 0.1444,
-    "fair_now_at": "2026-12-06T22:11:16.959957+00:00",
-    "fair_odds": "+593",
-    "fair_p": 0.1444,
-    "found_at": "2026-12-06T16:32:06.249801+00:00",
-    "game": "Houston Texans @ Pittsburgh Steelers",
-    "grade": "B",
-    "id": "26bf8e165d-Germie Bernard-player_anytime_td",
-    "market": "player_anytime_td",
-    "model_p": null,
-    "player": "Germie Bernard",
-    "price": 650,
-    "quotes": {
-     "BetMGM": 500,
-     "BetOnline": 500,
-     "BetRivers": 540,
-     "Bovada": 625,
-     "Caesars": 550,
-     "DraftKings": 650,
-     "FanDuel": 550,
-     "Fanatics": 600,
-     "Novig": 590,
-     "Polymarket": 567,
-     "circasports": 550,
-     "polymarket_us": 614,
-     "prophetx": 510
-    },
-    "result": null,
-    "sources": 12,
-    "sport": "nfl",
-    "start": "2026-12-07T01:20:00Z",
-    "stat": "Anytime TD"
-   },
-   {
-    "book": "novig",
-    "book_name": "Novig",
-    "books_p": 0.1606,
-    "edge": 0.071,
-    "event_id": "26bf8e165d2d273ed0772a355f07ab16",
-    "fair_now": 0.1597,
-    "fair_now_at": "2026-12-06T22:11:16.959957+00:00",
-    "fair_odds": "+523",
-    "fair_p": 0.1606,
-    "found_at": "2026-12-06T16:32:06.249801+00:00",
-    "game": "Houston Texans @ Pittsburgh Steelers",
-    "grade": "B",
-    "id": "26bf8e165d-Tank Dell-player_anytime_td",
-    "market": "player_anytime_td",
-    "model_p": null,
-    "player": "Tank Dell",
-    "price": 567,
-    "quotes": {
-     "BetMGM": 390,
-     "BetOnline": 450,
-     "BetRivers": 325,
-     "Bovada": 500,
-     "Caesars": 475,
-     "DraftKings": 500,
-     "FanDuel": 500,
-     "Fanatics": 525,
-     "Novig": 567,
-     "Polymarket": 525,
-     "circasports": 490,
-     "polymarket_us": 567,
-     "prophetx": 480
-    },
-    "result": null,
-    "sources": 12,
-    "sport": "nfl",
-    "start": "2026-12-07T01:20:00Z",
-    "stat": "Anytime TD"
-   },
-   {
-    "book": "polymarket_us",
-    "book_name": "polymarket_us",
-    "books_p": 0.0749,
-    "edge": 0.071,
-    "event_id": "26bf8e165d2d273ed0772a355f07ab16",
-    "fair_odds": "+1235",
-    "fair_p": 0.0749,
-    "found_at": "2026-12-06T16:32:06.249801+00:00",
-    "game": "Houston Texans @ Pittsburgh Steelers",
-    "grade": "B",
-    "id": "26bf8e165d-Mason Rudolph-player_anytime_td",
-    "market": "player_anytime_td",
-    "model_p": null,
-    "player": "Mason Rudolph",
-    "price": 1329,
-    "quotes": {
-     "BetMGM": 1150,
-     "BetOnline": 1100,
-     "BetRivers": 1100,
-     "Bovada": 1300,
-     "Caesars": 1100,
-     "DraftKings": 1300,
-     "FanDuel": 1200,
-     "Fanatics": 1200,
-     "Novig": 1233,
-     "Polymarket": 1150,
-     "circasports": 1100,
-     "polymarket_us": 1329,
-     "prophetx": 1000
-    },
-    "result": null,
-    "sources": 12,
-    "sport": "nfl",
-    "start": "2026-12-07T01:20:00Z",
-    "stat": "Anytime TD"
-   },
-   {
-    "book": "novig",
-    "book_name": "Novig",
-    "books_p": 0.1331,
-    "edge": 0.0649,
-    "event_id": "26bf8e165d2d273ed0772a355f07ab16",
-    "fair_odds": "+651",
-    "fair_p": 0.1331,
-    "found_at": "2026-12-06T22:11:16.959957+00:00",
-    "game": "Houston Texans @ Pittsburgh Steelers",
-    "grade": "B",
-    "id": "26bf8e165d-Darnell Washington-player_anytime_td",
-    "market": "player_anytime_td",
-    "model_p": null,
-    "player": "Darnell Washington",
-    "price": 700,
-    "quotes": {
-     "BetMGM": 525,
-     "BetOnline": 550,
-     "BetRivers": 575,
-     "Bovada": 600,
-     "Caesars": 575,
-     "DraftKings": 600,
-     "FanDuel": 650,
-     "Fanatics": 650,
-     "Novig": 700,
-     "Pinnacle": 609,
-     "Polymarket": 669,
-     "polymarket_us": 669,
-     "prophetx": 570
-    },
-    "result": null,
+    "result": "LOSS",
     "sources": 12,
     "sport": "nfl",
     "start": "2026-12-07T01:20:00Z",
@@ -651,7 +279,7 @@
      "polymarket_us": 456,
      "prophetx": 400
     },
-    "result": null,
+    "result": "LOSS",
     "sources": 13,
     "sport": "nfl",
     "start": "2026-12-07T01:20:00Z",
@@ -689,431 +317,387 @@
      "polymarket_us": 525,
      "prophetx": 465
     },
-    "result": null,
+    "result": "LOSS",
     "sources": 11,
     "sport": "nfl",
     "start": "2026-12-07T01:20:00Z",
     "stat": "Anytime TD"
-   }
-  ],
-  "board": [
+   },
    {
+    "book": "betrivers",
+    "book_name": "BetRivers",
+    "books_p": 0.1505,
+    "edge": 0.1289,
     "event_id": "26bf8e165d2d273ed0772a355f07ab16",
+    "fair_now": 0.1493,
+    "fair_now_at": "2026-12-06T22:11:16.959957+00:00",
+    "fair_odds": "+564",
+    "fair_p": 0.1505,
+    "found_at": "2026-12-06T16:32:06.249801+00:00",
     "game": "Houston Texans @ Pittsburgh Steelers",
-    "players": [
-     {
-      "player": "Jaylen Warren",
-      "player_1st_td": {
-       "best": {
-        "book": "novig",
-        "book_name": "Novig",
-        "books_ex": 0.1194,
-        "ev": -0.1472,
-        "fair_ex": 0.1194,
-        "n": 11,
-        "price": 614
-       },
-       "fair": 0.1198,
-       "n": 12
-      },
-      "player_anytime_td": {
-       "best": {
-        "book": "polymarket_us",
-        "book_name": "polymarket_us",
-        "books_ex": 0.3919,
-        "ev": 0.0306,
-        "fair_ex": 0.3919,
-        "n": 13,
-        "price": 163
-       },
-       "fair": 0.3912,
-       "n": 14
-      }
-     },
-     {
-      "player": "David Montgomery",
-      "player_1st_td": {
-       "best": {
-        "book": "novig",
-        "book_name": "Novig",
-        "books_ex": 0.0995,
-        "ev": -0.1347,
-        "fair_ex": 0.0995,
-        "n": 11,
-        "price": 770
-       },
-       "fair": 0.0995,
-       "n": 12
-      },
-      "player_anytime_td": {
-       "best": {
-        "book": "novig",
-        "book_name": "Novig",
-        "books_ex": 0.3482,
-        "ev": 0.0236,
-        "fair_ex": 0.3482,
-        "n": 13,
-        "price": 194
-       },
-       "fair": 0.3463,
-       "n": 14
-      }
-     },
-     {
-      "player": "Nico Collins",
-      "player_1st_td": {
-       "best": {
-        "book": "polymarket_us",
-        "book_name": "polymarket_us",
-        "books_ex": 0.0775,
-        "ev": -0.1391,
-        "fair_ex": 0.0775,
-        "n": 11,
-        "price": 1011
-       },
-       "fair": 0.0775,
-       "n": 12
-      },
-      "player_anytime_td": {
-       "best": {
-        "book": "novig",
-        "book_name": "Novig",
-        "books_ex": 0.3005,
-        "ev": 0.0369,
-        "fair_ex": 0.3005,
-        "n": 13,
-        "price": 245
-       },
-       "fair": 0.2986,
-       "n": 14
-      }
-     },
-     {
-      "player": "Rico Dowdle",
-      "player_1st_td": {
-       "best": {
-        "book": "novig",
-        "book_name": "Novig",
-        "books_ex": 0.0618,
-        "ev": -0.0502,
-        "fair_ex": 0.0618,
-        "n": 11,
-        "price": 1438
-       },
-       "fair": 0.0609,
-       "n": 12
-      },
-      "player_anytime_td": {
-       "best": {
-        "book": "novig",
-        "book_name": "Novig",
-        "books_ex": 0.26,
-        "ev": 0.0843,
-        "fair_ex": 0.26,
-        "n": 12,
-        "price": 317
-       },
-       "fair": 0.2556,
-       "n": 13
-      }
-     },
-     {
-      "player": "Woody Marks",
-      "player_1st_td": {
-       "best": {
-        "book": "draftkings",
-        "book_name": "DraftKings",
-        "books_ex": 0.0546,
-        "ev": -0.1272,
-        "fair_ex": 0.0546,
-        "n": 11,
-        "price": 1500
-       },
-       "fair": 0.0542,
-       "n": 12
-      },
-      "player_anytime_td": {
-       "best": {
-        "book": "novig",
-        "book_name": "Novig",
-        "books_ex": 0.2124,
-        "ev": 0.0367,
-        "fair_ex": 0.2124,
-        "n": 12,
-        "price": 388
-       },
-       "fair": 0.2107,
-       "n": 13
-      }
-     },
-     {
-      "player": "Tank Dell",
-      "player_1st_td": {
-       "best": {
-        "book": "fanduel",
-        "book_name": "FanDuel",
-        "books_ex": 0.0576,
-        "ev": 0.2092,
-        "fair_ex": 0.0576,
-        "n": 11,
-        "price": 2000
-       },
-       "fair": 0.0535,
-       "n": 12
-      },
-      "player_anytime_td": {
-       "best": {
-        "book": "novig",
-        "book_name": "Novig",
-        "books_ex": 0.1617,
-        "ev": 0.0785,
-        "fair_ex": 0.1617,
-        "n": 13,
-        "price": 567
-       },
-       "fair": 0.1597,
-       "n": 14
-      }
-     },
-     {
-      "player": "DK Metcalf",
-      "player_1st_td": {
-       "best": {
-        "book": "draftkings",
-        "book_name": "DraftKings",
-        "books_ex": 0.0462,
-        "ev": -0.1683,
-        "fair_ex": 0.0462,
-        "n": 11,
-        "price": 1700
-       },
-       "fair": 0.046,
-       "n": 12
-      },
-      "player_anytime_td": {
-       "best": {
-        "book": "novig",
-        "book_name": "Novig",
-        "books_ex": 0.192,
-        "ev": 0.0388,
-        "fair_ex": 0.192,
-        "n": 13,
-        "price": 441
-       },
-       "fair": 0.1907,
-       "n": 14
-      }
-     },
-     {
-      "player": "Xavier Hutchinson",
-      "player_1st_td": {
-       "best": {
-        "book": "novig",
-        "book_name": "Novig",
-        "books_ex": 0.04,
-        "ev": -0.1495,
-        "fair_ex": 0.04,
-        "n": 11,
-        "price": 2028
-       },
-       "fair": 0.0401,
-       "n": 12
-      },
-      "player_anytime_td": {
-       "best": {
-        "book": "novig",
-        "book_name": "Novig",
-        "books_ex": 0.1655,
-        "ev": 0.0347,
-        "fair_ex": 0.1655,
-        "n": 12,
-        "price": 525
-       },
-       "fair": 0.1642,
-       "n": 13
-      }
-     },
-     {
-      "player": "Marvin Harrison Jr.",
-      "player_1st_td": {
-       "best": {
-        "book": "fanduel",
-        "book_name": "FanDuel",
-        "books_ex": 0.0373,
-        "ev": -0.1414,
-        "fair_ex": 0.0373,
-        "n": 11,
-        "price": 2200
-       },
-       "fair": 0.0366,
-       "n": 12
-      },
-      "player_anytime_td": {
-       "best": {
-        "book": "novig",
-        "book_name": "Novig",
-        "books_ex": 0.1539,
-        "ev": 0.0268,
-        "fair_ex": 0.1539,
-        "n": 11,
-        "price": 567
-       },
-       "fair": 0.1525,
-       "n": 12
-      }
-     },
-     {
-      "player": "Germie Bernard",
-      "player_1st_td": {
-       "best": {
-        "book": "polymarket_us",
-        "book_name": "polymarket_us",
-        "books_ex": 0.0339,
-        "ev": -0.1536,
-        "fair_ex": 0.0339,
-        "n": 11,
-        "price": 2400
-       },
-       "fair": 0.0339,
-       "n": 12
-      },
-      "player_anytime_td": {
-       "best": {
-        "book": "novig",
-        "book_name": "Novig",
-        "books_ex": 0.1453,
-        "ev": 0.0377,
-        "fair_ex": 0.1453,
-        "n": 13,
-        "price": 614
-       },
-       "fair": 0.1444,
-       "n": 14
-      }
-     },
-     {
-      "player": "Pat Freiermuth",
-      "player_1st_td": {
-       "best": {
-        "book": "novig",
-        "book_name": "Novig",
-        "books_ex": 0.0339,
-        "ev": -0.1089,
-        "fair_ex": 0.0339,
-        "n": 11,
-        "price": 2532
-       },
-       "fair": 0.0337,
-       "n": 12
-      },
-      "player_anytime_td": {
-       "best": {
-        "book": "betrivers",
-        "book_name": "BetRivers",
-        "books_ex": 0.1498,
-        "ev": 0.0483,
-        "fair_ex": 0.1498,
-        "n": 12,
-        "price": 600
-       },
-       "fair": 0.1493,
-       "n": 13
-      }
-     },
-     {
-      "player": "Dalton Schultz",
-      "player_1st_td": {
-       "best": {
-        "book": "fanduel",
-        "book_name": "FanDuel",
-        "books_ex": 0.0333,
-        "ev": -0.1344,
-        "fair_ex": 0.0333,
-        "n": 11,
-        "price": 2500
-       },
-       "fair": 0.0326,
-       "n": 12
-      },
-      "player_anytime_td": {
-       "best": {
-        "book": "fanduel",
-        "book_name": "FanDuel",
-        "books_ex": 0.1389,
-        "ev": 0.0421,
-        "fair_ex": 0.1389,
-        "n": 13,
-        "price": 650
-       },
-       "fair": 0.1378,
-       "n": 14
-      }
-     },
-     {
-      "player": "Darnell Washington",
-      "player_1st_td": {
-       "best": {
-        "book": "betmgm",
-        "book_name": "BetMGM",
-        "books_ex": 0.0324,
-        "ev": -0.0597,
-        "fair_ex": 0.0324,
-        "n": 11,
-        "price": 2800
-       },
-       "fair": 0.032,
-       "n": 12
-      },
-      "player_anytime_td": {
-       "best": {
-        "book": "novig",
-        "book_name": "Novig",
-        "books_ex": 0.1331,
-        "ev": 0.0649,
-        "fair_ex": 0.1331,
-        "n": 12,
-        "price": 700
-       },
-       "fair": 0.1313,
-       "n": 13
-      }
-     },
-     {
-      "player": "Michael Pittman Jr.",
-      "player_1st_td": {
-       "best": {
-        "book": "novig",
-        "book_name": "Novig",
-        "books_ex": 0.0262,
-        "ev": -0.0973,
-        "fair_ex": 0.0262,
-        "n": 11,
-        "price": 3348
-       },
-       "fair": 0.026,
-       "n": 12
-      },
-      "player_anytime_td": {
-       "best": {
-        "book": "novig",
-        "book_name": "Novig",
-        "books_ex": 0.1122,
-        "ev": 0.0196,
-        "fair_ex": 0.1122,
-        "n": 13,
-        "price": 809
-       },
-       "fair": 0.1115,
-       "n": 14
-      }
-     }
-    ],
+    "grade": "A",
+    "id": "26bf8e165d-Pat Freiermuth-player_anytime_td",
+    "market": "player_anytime_td",
+    "model_p": null,
+    "player": "Pat Freiermuth",
+    "price": 650,
+    "quotes": {
+     "BetMGM": 500,
+     "BetOnline": 500,
+     "BetRivers": 650,
+     "Bovada": 500,
+     "Caesars": 500,
+     "DraftKings": 500,
+     "FanDuel": 550,
+     "Fanatics": 575,
+     "Novig": 567,
+     "Polymarket": 525,
+     "polymarket_us": 525,
+     "prophetx": 490
+    },
+    "result": "WIN",
+    "sources": 11,
     "sport": "nfl",
-    "start": "2026-12-07T01:20:00Z"
-   }
-  ],
-  "scanned_at": "2026-12-06T22:11:16.959957+00:00",
-  "recent": [
+    "start": "2026-12-07T01:20:00Z",
+    "stat": "Anytime TD"
+   },
+   {
+    "book": "novig",
+    "book_name": "Novig",
+    "books_p": 0.1606,
+    "edge": 0.071,
+    "event_id": "26bf8e165d2d273ed0772a355f07ab16",
+    "fair_now": 0.1597,
+    "fair_now_at": "2026-12-06T22:11:16.959957+00:00",
+    "fair_odds": "+523",
+    "fair_p": 0.1606,
+    "found_at": "2026-12-06T16:32:06.249801+00:00",
+    "game": "Houston Texans @ Pittsburgh Steelers",
+    "grade": "B",
+    "id": "26bf8e165d-Tank Dell-player_anytime_td",
+    "market": "player_anytime_td",
+    "model_p": null,
+    "player": "Tank Dell",
+    "price": 567,
+    "quotes": {
+     "BetMGM": 390,
+     "BetOnline": 450,
+     "BetRivers": 325,
+     "Bovada": 500,
+     "Caesars": 475,
+     "DraftKings": 500,
+     "FanDuel": 500,
+     "Fanatics": 525,
+     "Novig": 567,
+     "Polymarket": 525,
+     "circasports": 490,
+     "polymarket_us": 567,
+     "prophetx": 480
+    },
+    "result": "LOSS",
+    "sources": 12,
+    "sport": "nfl",
+    "start": "2026-12-07T01:20:00Z",
+    "stat": "Anytime TD"
+   },
+   {
+    "book": "draftkings",
+    "book_name": "DraftKings",
+    "books_p": 0.1444,
+    "edge": 0.0827,
+    "event_id": "26bf8e165d2d273ed0772a355f07ab16",
+    "fair_now": 0.1444,
+    "fair_now_at": "2026-12-06T22:11:16.959957+00:00",
+    "fair_odds": "+593",
+    "fair_p": 0.1444,
+    "found_at": "2026-12-06T16:32:06.249801+00:00",
+    "game": "Houston Texans @ Pittsburgh Steelers",
+    "grade": "B",
+    "id": "26bf8e165d-Germie Bernard-player_anytime_td",
+    "market": "player_anytime_td",
+    "model_p": null,
+    "player": "Germie Bernard",
+    "price": 650,
+    "quotes": {
+     "BetMGM": 500,
+     "BetOnline": 500,
+     "BetRivers": 540,
+     "Bovada": 625,
+     "Caesars": 550,
+     "DraftKings": 650,
+     "FanDuel": 550,
+     "Fanatics": 600,
+     "Novig": 590,
+     "Polymarket": 567,
+     "circasports": 550,
+     "polymarket_us": 614,
+     "prophetx": 510
+    },
+    "result": "LOSS",
+    "sources": 12,
+    "sport": "nfl",
+    "start": "2026-12-07T01:20:00Z",
+    "stat": "Anytime TD"
+   },
+   {
+    "book": "novig",
+    "book_name": "Novig",
+    "books_p": 0.1019,
+    "edge": 0.1323,
+    "event_id": "26bf8e165d2d273ed0772a355f07ab16",
+    "fair_odds": "+881",
+    "fair_p": 0.1019,
+    "found_at": "2026-12-06T16:32:06.249801+00:00",
+    "game": "Houston Texans @ Pittsburgh Steelers",
+    "grade": "A",
+    "id": "26bf8e165d-C.J. Stroud-player_anytime_td",
+    "market": "player_anytime_td",
+    "model_p": null,
+    "player": "C.J. Stroud",
+    "price": 1011,
+    "quotes": {
+     "BetMGM": 675,
+     "BetOnline": 800,
+     "BetRivers": 800,
+     "Bovada": 825,
+     "Caesars": 750,
+     "DraftKings": 850,
+     "FanDuel": 850,
+     "Fanatics": 800,
+     "Novig": 1011,
+     "Polymarket": 900,
+     "circasports": 725,
+     "polymarket_us": 1011,
+     "prophetx": 850
+    },
+    "result": "LOSS",
+    "sources": 12,
+    "sport": "nfl",
+    "start": "2026-12-07T01:20:00Z",
+    "stat": "Anytime TD"
+   },
+   {
+    "book": "betmgm",
+    "book_name": "BetMGM",
+    "books_p": 0.0837,
+    "edge": 0.1715,
+    "event_id": "26bf8e165d2d273ed0772a355f07ab16",
+    "fair_odds": "+1095",
+    "fair_p": 0.0837,
+    "found_at": "2026-12-06T16:32:06.249801+00:00",
+    "game": "Houston Texans @ Pittsburgh Steelers",
+    "grade": "A",
+    "id": "26bf8e165d-Foster Moreau-player_anytime_td",
+    "market": "player_anytime_td",
+    "model_p": null,
+    "player": "Foster Moreau",
+    "price": 1300,
+    "quotes": {
+     "BetMGM": 1300,
+     "BetOnline": 900,
+     "BetRivers": 1200,
+     "Bovada": 900,
+     "Caesars": 1000,
+     "DraftKings": 950,
+     "FanDuel": 1000,
+     "Fanatics": 1000,
+     "Novig": 1150,
+     "Polymarket": 1036,
+     "polymarket_us": 1150,
+     "prophetx": 990
+    },
+    "result": "VOID",
+    "sources": 11,
+    "sport": "nfl",
+    "start": "2026-12-07T01:20:00Z",
+    "stat": "Anytime TD"
+   },
+   {
+    "book": "polymarket_us",
+    "book_name": "polymarket_us",
+    "books_p": 0.0749,
+    "edge": 0.071,
+    "event_id": "26bf8e165d2d273ed0772a355f07ab16",
+    "fair_odds": "+1235",
+    "fair_p": 0.0749,
+    "found_at": "2026-12-06T16:32:06.249801+00:00",
+    "game": "Houston Texans @ Pittsburgh Steelers",
+    "grade": "B",
+    "id": "26bf8e165d-Mason Rudolph-player_anytime_td",
+    "market": "player_anytime_td",
+    "model_p": null,
+    "player": "Mason Rudolph",
+    "price": 1329,
+    "quotes": {
+     "BetMGM": 1150,
+     "BetOnline": 1100,
+     "BetRivers": 1100,
+     "Bovada": 1300,
+     "Caesars": 1100,
+     "DraftKings": 1300,
+     "FanDuel": 1200,
+     "Fanatics": 1200,
+     "Novig": 1233,
+     "Polymarket": 1150,
+     "circasports": 1100,
+     "polymarket_us": 1329,
+     "prophetx": 1000
+    },
+    "result": "LOSS",
+    "sources": 12,
+    "sport": "nfl",
+    "start": "2026-12-07T01:20:00Z",
+    "stat": "Anytime TD"
+   },
+   {
+    "book": "fanduel",
+    "book_name": "FanDuel",
+    "books_p": 0.0531,
+    "edge": 0.1154,
+    "event_id": "26bf8e165d2d273ed0772a355f07ab16",
+    "fair_now": 0.0366,
+    "fair_now_at": "2026-12-06T22:11:16.959957+00:00",
+    "fair_odds": "+1783",
+    "fair_p": 0.0531,
+    "found_at": "2026-12-06T16:32:06.249801+00:00",
+    "game": "Houston Texans @ Pittsburgh Steelers",
+    "grade": "B",
+    "id": "26bf8e165d-Marvin Harrison Jr.-player_1st_td",
+    "market": "player_1st_td",
+    "model_p": null,
+    "player": "Marvin Harrison Jr.",
+    "price": 2000,
+    "quotes": {
+     "BetMGM": 1850,
+     "BetRivers": 1700,
+     "Bovada": 2000,
+     "Caesars": 2000,
+     "DraftKings": 2000,
+     "FanDuel": 2000,
+     "Fanatics": 1600,
+     "Kalshi": 1900,
+     "Novig": 2028,
+     "circasports": 2100,
+     "polymarket_us": 1900,
+     "prophetx": -25000
+    },
+    "result": "LOSS",
+    "sources": 11,
+    "sport": "nfl",
+    "start": "2026-12-07T01:20:00Z",
+    "stat": "First TD"
+   },
+   {
+    "book": "betrivers",
+    "book_name": "BetRivers",
+    "books_p": 0.0466,
+    "edge": 0.2113,
+    "event_id": "26bf8e165d2d273ed0772a355f07ab16",
+    "fair_now": 0.0337,
+    "fair_now_at": "2026-12-06T22:11:16.959957+00:00",
+    "fair_odds": "+2046",
+    "fair_p": 0.0466,
+    "found_at": "2026-12-06T16:32:06.249801+00:00",
+    "game": "Houston Texans @ Pittsburgh Steelers",
+    "grade": "A",
+    "id": "26bf8e165d-Pat Freiermuth-player_1st_td",
+    "market": "player_1st_td",
+    "model_p": null,
+    "player": "Pat Freiermuth",
+    "price": 2500,
+    "quotes": {
+     "BetMGM": 2200,
+     "BetRivers": 2500,
+     "Bovada": 2200,
+     "Caesars": 2200,
+     "DraftKings": 2200,
+     "FanDuel": 1900,
+     "Fanatics": 1800,
+     "Kalshi": 2400,
+     "Novig": 2400,
+     "circasports": 2200,
+     "polymarket_us": 2400,
+     "prophetx": -25000
+    },
+    "result": "WIN",
+    "sources": 11,
+    "sport": "nfl",
+    "start": "2026-12-07T01:20:00Z",
+    "stat": "First TD"
+   },
+   {
+    "book": "novig",
+    "book_name": "Novig",
+    "books_p": 0.1331,
+    "edge": 0.0649,
+    "event_id": "26bf8e165d2d273ed0772a355f07ab16",
+    "fair_odds": "+651",
+    "fair_p": 0.1331,
+    "found_at": "2026-12-06T22:11:16.959957+00:00",
+    "game": "Houston Texans @ Pittsburgh Steelers",
+    "grade": "B",
+    "id": "26bf8e165d-Darnell Washington-player_anytime_td",
+    "market": "player_anytime_td",
+    "model_p": null,
+    "player": "Darnell Washington",
+    "price": 700,
+    "quotes": {
+     "BetMGM": 525,
+     "BetOnline": 550,
+     "BetRivers": 575,
+     "Bovada": 600,
+     "Caesars": 575,
+     "DraftKings": 600,
+     "FanDuel": 650,
+     "Fanatics": 650,
+     "Novig": 700,
+     "Pinnacle": 609,
+     "Polymarket": 669,
+     "polymarket_us": 669,
+     "prophetx": 570
+    },
+    "result": "LOSS",
+    "sources": 12,
+    "sport": "nfl",
+    "start": "2026-12-07T01:20:00Z",
+    "stat": "Anytime TD"
+   },
+   {
+    "book": "fanduel",
+    "book_name": "FanDuel",
+    "books_p": 0.0576,
+    "edge": 0.2092,
+    "event_id": "26bf8e165d2d273ed0772a355f07ab16",
+    "fair_odds": "+1636",
+    "fair_p": 0.0576,
+    "found_at": "2026-12-06T22:11:16.959957+00:00",
+    "game": "Houston Texans @ Pittsburgh Steelers",
+    "grade": "A",
+    "id": "26bf8e165d-Tank Dell-player_1st_td",
+    "market": "player_1st_td",
+    "model_p": null,
+    "player": "Tank Dell",
+    "price": 2000,
+    "quotes": {
+     "BetMGM": 1550,
+     "BetRivers": 1300,
+     "Bovada": 2000,
+     "Caesars": 1900,
+     "DraftKings": 2000,
+     "FanDuel": 2000,
+     "Fanatics": 1400,
+     "Kalshi": 1900,
+     "Novig": 2028,
+     "circasports": 1800,
+     "polymarket_us": 1900,
+     "prophetx": -25000
+    },
+    "result": "LOSS",
+    "sources": 11,
+    "sport": "nfl",
+    "start": "2026-12-07T01:20:00Z",
+    "stat": "First TD"
+   },
    {
     "book": "polymarket_us",
     "book_name": "polymarket_us",
@@ -1216,6 +800,258 @@
      "Polymarket": 1011,
      "polymarket_us": 1150,
      "prophetx": 980
+    },
+    "result": "LOSS",
+    "sources": 11,
+    "sport": "nfl",
+    "start": "2026-12-06T21:25:00Z",
+    "stat": "Anytime TD"
+   },
+   {
+    "book": "betrivers",
+    "book_name": "BetRivers",
+    "books_p": 0.1845,
+    "edge": 0.1994,
+    "event_id": "c186c605febd6370b292469c9151cfb3",
+    "fair_odds": "+442",
+    "fair_p": 0.1845,
+    "found_at": "2026-12-06T16:32:06.249801+00:00",
+    "game": "Carolina Panthers @ Minnesota Vikings",
+    "grade": "A",
+    "id": "c186c605fe-Tai Felton-player_anytime_td",
+    "market": "player_anytime_td",
+    "model_p": null,
+    "player": "Tai Felton",
+    "price": 550,
+    "quotes": {
+     "BetOnline": 350,
+     "BetRivers": 550,
+     "Bovada": 360,
+     "Caesars": 360,
+     "DraftKings": 360,
+     "FanDuel": 390,
+     "Fanatics": 370,
+     "Novig": 471,
+     "Polymarket": 456,
+     "polymarket_us": 488,
+     "prophetx": 430
+    },
+    "result": "LOSS",
+    "sources": 10,
+    "sport": "nfl",
+    "start": "2026-12-06T21:25:00Z",
+    "stat": "Anytime TD"
+   },
+   {
+    "book": "betmgm",
+    "book_name": "BetMGM",
+    "books_p": 0.1681,
+    "edge": 0.1348,
+    "event_id": "c186c605febd6370b292469c9151cfb3",
+    "fair_odds": "+495",
+    "fair_p": 0.1681,
+    "found_at": "2026-12-06T16:32:06.249801+00:00",
+    "game": "Carolina Panthers @ Minnesota Vikings",
+    "grade": "A",
+    "id": "c186c605fe-Myles Price-player_anytime_td",
+    "market": "player_anytime_td",
+    "model_p": null,
+    "player": "Myles Price",
+    "price": 575,
+    "quotes": {
+     "BetMGM": 575,
+     "BetOnline": 350,
+     "BetRivers": 540,
+     "Bovada": 500,
+     "Caesars": 390,
+     "DraftKings": 500,
+     "FanDuel": 390,
+     "Fanatics": 400,
+     "Novig": 525,
+     "Polymarket": 488,
+     "polymarket_us": 567,
+     "prophetx": 400
+    },
+    "result": "VOID",
+    "sources": 11,
+    "sport": "nfl",
+    "start": "2026-12-06T21:25:00Z",
+    "stat": "Anytime TD"
+   },
+   {
+    "book": "novig",
+    "book_name": "Novig",
+    "books_p": 0.1504,
+    "edge": 0.0737,
+    "event_id": "c186c605febd6370b292469c9151cfb3",
+    "fair_odds": "+565",
+    "fair_p": 0.1504,
+    "found_at": "2026-12-06T16:32:06.249801+00:00",
+    "game": "Carolina Panthers @ Minnesota Vikings",
+    "grade": "B",
+    "id": "c186c605fe-Darren Waller-player_anytime_td",
+    "market": "player_anytime_td",
+    "model_p": null,
+    "player": "Darren Waller",
+    "price": 614,
+    "quotes": {
+     "BetMGM": 425,
+     "BetOnline": 500,
+     "BetRivers": 410,
+     "Bovada": 525,
+     "Caesars": 525,
+     "DraftKings": 550,
+     "FanDuel": 550,
+     "Fanatics": 550,
+     "Novig": 614,
+     "Polymarket": 567,
+     "polymarket_us": 567,
+     "prophetx": 540
+    },
+    "result": "WIN",
+    "sources": 11,
+    "sport": "nfl",
+    "start": "2026-12-06T21:25:00Z",
+    "stat": "Anytime TD"
+   },
+   {
+    "book": "betrivers",
+    "book_name": "BetRivers",
+    "books_p": 0.1143,
+    "edge": 0.1997,
+    "event_id": "c186c605febd6370b292469c9151cfb3",
+    "fair_odds": "+775",
+    "fair_p": 0.1143,
+    "found_at": "2026-12-06T16:32:06.249801+00:00",
+    "game": "Carolina Panthers @ Minnesota Vikings",
+    "grade": "A",
+    "id": "c186c605fe-Bryce Young-player_anytime_td",
+    "market": "player_anytime_td",
+    "model_p": null,
+    "player": "Bryce Young",
+    "price": 950,
+    "quotes": {
+     "BetMGM": 775,
+     "BetOnline": 700,
+     "BetRivers": 950,
+     "Bovada": 700,
+     "Caesars": 675,
+     "DraftKings": 700,
+     "FanDuel": 700,
+     "Fanatics": 700,
+     "Novig": 809,
+     "Polymarket": 733,
+     "circasports": 700,
+     "polymarket_us": 809,
+     "prophetx": 710
+    },
+    "result": "LOSS",
+    "sources": 12,
+    "sport": "nfl",
+    "start": "2026-12-06T21:25:00Z",
+    "stat": "Anytime TD"
+   },
+   {
+    "book": "novig",
+    "book_name": "Novig",
+    "books_p": 0.1085,
+    "edge": 0.1424,
+    "event_id": "c186c605febd6370b292469c9151cfb3",
+    "fair_odds": "+822",
+    "fair_p": 0.1085,
+    "found_at": "2026-12-06T16:32:06.249801+00:00",
+    "game": "Carolina Panthers @ Minnesota Vikings",
+    "grade": "A",
+    "id": "c186c605fe-Jonathon Brooks-player_anytime_td",
+    "market": "player_anytime_td",
+    "model_p": null,
+    "player": "Jonathon Brooks",
+    "price": 953,
+    "quotes": {
+     "BetMGM": 775,
+     "BetOnline": 700,
+     "BetRivers": 550,
+     "Bovada": 825,
+     "Caesars": 750,
+     "DraftKings": 850,
+     "FanDuel": 750,
+     "Fanatics": 800,
+     "Novig": 953,
+     "Polymarket": 809,
+     "polymarket_us": 900,
+     "prophetx": 760
+    },
+    "result": "LOSS",
+    "sources": 11,
+    "sport": "nfl",
+    "start": "2026-12-06T21:25:00Z",
+    "stat": "Anytime TD"
+   },
+   {
+    "book": "betrivers",
+    "book_name": "BetRivers",
+    "books_p": 0.0889,
+    "edge": 0.3341,
+    "event_id": "c186c605febd6370b292469c9151cfb3",
+    "fair_odds": "+1025",
+    "fair_p": 0.0889,
+    "found_at": "2026-12-06T16:32:06.249801+00:00",
+    "game": "Carolina Panthers @ Minnesota Vikings",
+    "grade": "A",
+    "id": "c186c605fe-Gavin Bartholomew-player_anytime_td",
+    "market": "player_anytime_td",
+    "model_p": null,
+    "player": "Gavin Bartholomew",
+    "price": 1400,
+    "quotes": {
+     "BetMGM": 775,
+     "BetOnline": 900,
+     "BetRivers": 1400,
+     "Bovada": 900,
+     "Caesars": 900,
+     "DraftKings": 900,
+     "FanDuel": 1100,
+     "Fanatics": 1000,
+     "Novig": 1011,
+     "Polymarket": 1011,
+     "polymarket_us": 1011,
+     "prophetx": 900
+    },
+    "result": "LOSS",
+    "sources": 11,
+    "sport": "nfl",
+    "start": "2026-12-06T21:25:00Z",
+    "stat": "Anytime TD"
+   },
+   {
+    "book": "novig",
+    "book_name": "Novig",
+    "books_p": 0.0779,
+    "edge": 0.1133,
+    "event_id": "c186c605febd6370b292469c9151cfb3",
+    "fair_odds": "+1184",
+    "fair_p": 0.0779,
+    "found_at": "2026-12-06T16:32:06.249801+00:00",
+    "game": "Carolina Panthers @ Minnesota Vikings",
+    "grade": "A",
+    "id": "c186c605fe-John Metchie III-player_anytime_td",
+    "market": "player_anytime_td",
+    "model_p": null,
+    "player": "John Metchie III",
+    "price": 1329,
+    "quotes": {
+     "BetMGM": 1200,
+     "BetOnline": 1100,
+     "BetRivers": 750,
+     "Bovada": 1100,
+     "Caesars": 1000,
+     "DraftKings": 1100,
+     "FanDuel": 1200,
+     "Fanatics": 1300,
+     "Novig": 1329,
+     "Polymarket": 1150,
+     "polymarket_us": 1150,
+     "prophetx": 1000
     },
     "result": "LOSS",
     "sources": 11,
@@ -3304,220 +3140,7 @@
    }
   },
   "open": [],
-  "board": [
-   {
-    "event_id": "c7bd9abc529347daa96b4268f0fa8c77",
-    "game": "Sacramento Kings @ Denver Nuggets",
-    "model": {
-     "home_first": 0.5648,
-     "jumpers": {
-      "Denver Nuggets": "Nikola Jokic",
-      "Sacramento Kings": "Domantas Sabonis"
-     },
-     "starters": {
-      "Denver Nuggets": [
-       "Nikola Jokic",
-       "Cameron Johnson",
-       "Aaron Gordon",
-       "Jamal Murray",
-       "Christian Braun"
-      ],
-      "Sacramento Kings": [
-       "Domantas Sabonis",
-       "Keegan Murray",
-       "Darius Acuff Jr.",
-       "De'Andre Hunter",
-       "Emanuel Sharp"
-      ]
-     },
-     "tip_home": 0.6235
-    },
-    "players": [
-     {
-      "player": "Jamal Murray",
-      "player_first_basket": {
-       "best": {
-        "book": "fanatics",
-        "book_name": "Fanatics",
-        "books_ex": 0.1602,
-        "ev": -0.1031,
-        "fair_ex": 0.1602,
-        "n": 6,
-        "price": 460
-       },
-       "books": 0.1598,
-       "fair": 0.1598,
-       "model": 0.1185,
-       "n": 7
-      }
-     },
-     {
-      "player": "Nikola Jokic",
-      "player_first_basket": {
-       "best": {
-        "book": "betmgm",
-        "book_name": "BetMGM",
-        "books_ex": 0.1588,
-        "ev": -0.0474,
-        "fair_ex": 0.1588,
-        "n": 6,
-        "price": 500
-       },
-       "books": 0.156,
-       "fair": 0.156,
-       "model": 0.1675,
-       "n": 7
-      }
-     },
-     {
-      "player": "Domantas Sabonis",
-      "player_first_basket": {
-       "best": {
-        "book": "fanduel",
-        "book_name": "FanDuel",
-        "books_ex": 0.1073,
-        "ev": -0.0883,
-        "fair_ex": 0.1073,
-        "n": 6,
-        "price": 750
-       },
-       "books": 0.105,
-       "fair": 0.105,
-       "model": 0.106,
-       "n": 7
-      }
-     },
-     {
-      "player": "Cameron Johnson",
-      "player_first_basket": {
-       "best": {
-        "book": "betmgm",
-        "book_name": "BetMGM",
-        "books_ex": 0.1042,
-        "ev": -0.0886,
-        "fair_ex": 0.1042,
-        "n": 5,
-        "price": 775
-       },
-       "books": 0.1028,
-       "fair": 0.1028,
-       "model": 0.1215,
-       "n": 6
-      }
-     },
-     {
-      "player": "Darius Acuff Jr.",
-      "player_first_basket": {
-       "best": {
-        "book": "fanduel",
-        "book_name": "FanDuel",
-        "books_ex": 0.1023,
-        "ev": -0.0792,
-        "fair_ex": 0.1023,
-        "n": 6,
-        "price": 800
-       },
-       "books": 0.0998,
-       "fair": 0.0998,
-       "model": 0.148,
-       "n": 7
-      }
-     },
-     {
-      "player": "Aaron Gordon",
-      "player_first_basket": {
-       "best": {
-        "book": "fanduel",
-        "book_name": "FanDuel",
-        "books_ex": 0.1016,
-        "ev": -0.0859,
-        "fair_ex": 0.1016,
-        "n": 6,
-        "price": 800
-       },
-       "books": 0.0993,
-       "fair": 0.0993,
-       "model": 0.0728,
-       "n": 7
-      }
-     },
-     {
-      "player": "Christian Braun",
-      "player_first_basket": {
-       "best": {
-        "book": "draftkings",
-        "book_name": "DraftKings",
-        "books_ex": 0.0941,
-        "ev": -0.0305,
-        "fair_ex": 0.0941,
-        "n": 6,
-        "price": 930
-       },
-       "books": 0.0926,
-       "fair": 0.0926,
-       "model": 0.0815,
-       "n": 7
-      }
-     },
-     {
-      "player": "Keegan Murray",
-      "player_first_basket": {
-       "best": {
-        "book": "draftkings",
-        "book_name": "DraftKings",
-        "books_ex": 0.0739,
-        "ev": -0.0985,
-        "fair_ex": 0.0739,
-        "n": 6,
-        "price": 1120
-       },
-       "books": 0.0733,
-       "fair": 0.0733,
-       "model": 0.0654,
-       "n": 7
-      }
-     },
-     {
-      "player": "De'Andre Hunter",
-      "player_first_basket": {
-       "best": {
-        "book": "fanduel",
-        "book_name": "FanDuel",
-        "books_ex": 0.0715,
-        "ev": -0.0701,
-        "fair_ex": 0.0715,
-        "n": 6,
-        "price": 1200
-       },
-       "books": 0.0695,
-       "fair": 0.0695,
-       "model": 0.0742,
-       "n": 7
-      }
-     },
-     {
-      "player": "Emanuel Sharp",
-      "player_first_basket": {
-       "best": {
-        "book": "fanduel",
-        "book_name": "FanDuel",
-        "books_ex": 0.0583,
-        "ev": -0.0094,
-        "fair_ex": 0.0583,
-        "n": 5,
-        "price": 1600
-       },
-       "books": 0.0549,
-       "fair": 0.0549,
-       "model": 0.0392,
-       "n": 6
-      }
-     }
-    ],
-    "sport": "nba",
-    "start": "2026-12-07T02:10:00Z"
-   }
-  ],
+  "board": [],
   "scanned_at": "2026-12-06T22:11:16.959957+00:00",
   "recent": [
    {
