@@ -22746,8 +22746,8 @@
   "idx": 0,
   "market_type": "child_moneyline",
   "pick": "PlayTime (Map 1)",
-  "pnl_100": null,
-  "result": null,
+  "pnl_100": -100.0,
+  "result": "LOSS",
   "source": "live",
   "sport": "dota2",
   "url": "https://polymarket.com/event/dota2-playti-konca-2026-12-07",
@@ -22756,6 +22756,7 @@
     "ask": 0.31,
     "ask_size": 287.0,
     "fee": 0.015,
+    "pnl_100": -100.0,
     "status": "ok",
     "team": "PlayTime",
     "ticker": "KXDOTA2MAP-26DEC070600KONCAPLAT-1-PLAT",
@@ -23160,8 +23161,8 @@
   "idx": 1,
   "market_type": "moneyline",
   "pick": "Milos Karol",
-  "pnl_100": null,
-  "result": null,
+  "pnl_100": 29.87,
+  "result": "WIN",
   "source": "live",
   "sport": "atp",
   "url": "https://polymarket.com/event/atp-gray-karol-2026-12-08",
@@ -23361,9 +23362,10 @@
   "elite_price": 0.31,
   "elite_roi": 0.1921,
   "elite_ts": "2026-12-07T14:47:31+00:00",
-  "elite_usd": 278.36,
+  "elite_usd": 653.36,
   "elite_wallets": [
-   "0x80bac5c17aec3f5b3d0f01166b639cd453a02e78"
+   "0x80bac5c17aec3f5b3d0f01166b639cd453a02e78",
+   "0xecc1a819084d80c7e53191eb2a59c1f6c2589717"
   ],
   "event_title": "Dota 2: OG vs Team Spirit (BO3) - DreamLeague Group Stage",
   "fill_price": 0.31,
@@ -23438,6 +23440,88 @@
     "side": 0,
     "status": "ok",
     "url": "https://polymarket.us/event/dota2-gl-nem-2026-12-07"
+   }
+  }
+ },
+ {
+  "alerted_at": "2026-12-07T15:26:05.702045+00:00",
+  "cid": "0x01fd09e13e3e87e43dfd3da6a0eb7a34c3000000000000000000000000000000",
+  "delay_s": 276,
+  "elite_n": 139,
+  "elite_price": 0.3875,
+  "elite_roi": 0.1263,
+  "elite_ts": "2026-12-07T15:21:29+00:00",
+  "elite_usd": 300.0,
+  "elite_wallets": [
+   "0xecc1a819084d80c7e53191eb2a59c1f6c2589717"
+  ],
+  "event_title": "Dota 2: OG vs Team Spirit (BO3) - DreamLeague Group Stage",
+  "fill_price": 0.36,
+  "fill_usd_available": 215.91,
+  "grade": "B",
+  "id": "0x01fd09e1-0-1796657165",
+  "idx": 0,
+  "market_type": "child_moneyline",
+  "pick": "OG (Map 2)",
+  "pnl_100": null,
+  "result": null,
+  "source": "live",
+  "sport": "dota2",
+  "url": "https://polymarket.com/event/dota2-og-ts8-2026-12-07",
+  "venues": {
+   "kalshi": {
+    "ask": 0.37,
+    "ask_size": 209.41,
+    "fee": 0.0163,
+    "status": "ok",
+    "team": "OG",
+    "ticker": "KXDOTA2MAP-26DEC070930TSOG-2-OG",
+    "url": "https://kalshi.com/markets/kxdota2map"
+   },
+   "pmus": {
+    "reason": "404 Client Error: Not Found for url: https://gateway.polymarket.us/v1/events/slug/dota2-og-ts8-2026-12-07",
+    "status": "not_listed"
+   }
+  }
+ },
+ {
+  "alerted_at": "2026-12-07T15:31:09.832871+00:00",
+  "cid": "0x01c0b2f28eca68c2007e3efbbb530b737c000000000000000000000000000000",
+  "delay_s": 151,
+  "elite_n": 139,
+  "elite_price": 0.447,
+  "elite_roi": 0.1263,
+  "elite_ts": "2026-12-07T15:28:38+00:00",
+  "elite_usd": 1000.0,
+  "elite_wallets": [
+   "0xecc1a819084d80c7e53191eb2a59c1f6c2589717"
+  ],
+  "event_title": "Dota 2: Aurora vs Yellow Submarine (BO3) - DreamLeague Group Stage",
+  "fill_price": 0.44,
+  "fill_usd_available": 693.47,
+  "grade": "B",
+  "id": "0x01c0b2f2-0-1796657469",
+  "idx": 0,
+  "market_type": "moneyline",
+  "pick": "Aurora",
+  "pnl_100": null,
+  "result": null,
+  "source": "live",
+  "sport": "dota2",
+  "url": "https://polymarket.com/event/dota2-aur1-yes-2026-12-07",
+  "venues": {
+   "kalshi": {
+    "ask": 0.44,
+    "ask_size": 940.5,
+    "fee": 0.0172,
+    "status": "ok",
+    "team": "Aurora",
+    "ticker": "KXDOTA2GAME-26DEC070930YESAUR-AUR",
+    "url": "https://kalshi.com/markets/kxdota2game"
+   },
+   "pmus": {
+    "reason": "404 Client Error: Not Found for url: https://gateway.polymarket.us/v1/events/slug/dota2-aur1-yes-2026-12-07",
+    "status": "not_listed"
    }
   }
  }
