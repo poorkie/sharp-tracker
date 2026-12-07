@@ -1,6 +1,6 @@
 # Sharp Tracker: graded record
 
-Updated 2026-12-07 18:50 UTC. Every alert is logged at the price when it fired and graded automatically, losses included. CLV = price at game start minus alert price; consistently positive CLV is the strongest sign of real edge.
+Updated 2026-12-07 19:00 UTC. Every alert is logged at the price when it fired and graded automatically, losses included. CLV = price at game start minus alert price; consistently positive CLV is the strongest sign of real edge.
 
 ## Overall
 | | Record | Units ($100 = 1u) | ROI | Avg CLV | Beat close | Pending |
@@ -32,7 +32,7 @@ Updated 2026-12-07 18:50 UTC. Every alert is logged at the price when it fired a
 |---|---|---|---|---|---|---|---|
 | 2026-12-07 14:00 | DOTA2 | [Team Spirit: Dota 2: OG vs Team Spirit (BO3) - DreamLeague Group Stage](https://polymarket.com/event/dota2-og-ts8-2026-12-07) | 0.69 | 0.69 | – | 3 / $4,961 | pending |
 | 2026-12-07 14:00 | NBA | [Nets: Nets vs. Bulls](https://polymarket.com/event/nba-bkn-chi-2026-12-07) | 0.40 | 0.42 | 41% | 4 / $4,499 | pending |
-| 2026-12-07 13:00 | NBA | [Under 210.5: Hornets vs. Raptors](https://polymarket.com/event/nba-cha-tor-2026-12-07) | 0.55 | 0.55 | – | 3 / $3,547 | pending |
+| 2026-12-07 13:00 | NBA | [Under 210.5: Hornets vs. Raptors](https://polymarket.com/event/nba-cha-tor-2026-12-07) | 0.55 | 0.56 | – | 3 / $3,547 | pending |
 | 2026-12-07 06:10 | NBA | [Pelicans: Warriors vs. Pelicans](https://polymarket.com/event/nba-gsw-nop-2026-12-07) | 0.41 | 0.41 | 41% | 3 / $2,577 | pending |
 | 2026-12-06 23:50 | NBA | [Under 216.5: Clippers vs. Timberwolves](https://polymarket.com/event/nba-lac-min-2026-12-06) | 0.43 | 0.43 | – | 6 / $3,247 | WIN (+130) |
 | 2026-12-06 22:40 | NBA | [Cavaliers +2.5: Magic vs. Cavaliers](https://polymarket.com/event/nba-orl-cle-2026-12-06) | 0.58 | 0.58 | – | 3 / $7,926 | LOSS (-100) |
