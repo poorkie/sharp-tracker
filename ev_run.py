@@ -228,8 +228,9 @@ def main():
             log.info("parlays: %d candidate legs (%d strong), %d tickets, %d new",
                      len(plegs), sum(l["strong"] for l in plegs), len(tickets), len(new_t))
             parlay_alert(new_t, pstate, cfg)
+        near = parlay.near_miss(plegs) if plegs else []
         save("parlays.json", pstate)
-        (ROOT / "docs" / "parlay.json").write_text(json.dumps(parlay.site_data(pstate, now), indent=1))
+        (ROOT / "docs" / "parlay.json").write_text(json.dumps(parlay.site_data(pstate, now, near), indent=1))
     except Exception:
         log.exception("parlay builder failed (props scan unaffected)")
 

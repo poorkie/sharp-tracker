@@ -634,6 +634,12 @@ function renderParlay() {
       <div class="pick"><div class="team">${tk.n}-pick ${tk.kind === "power" ? (tk.app === "underdog" ? "Standard" : "Power") : "Flex"}</div>
       <div class="px">Exp. return <span class="${tk.ev > 0 ? "pos" : "neg"}">${tk.ev > 0 ? "+" : ""}${(tk.ev * 100).toFixed(1)}%</span> · cashes ~${(tk.cash_p * 100).toFixed(0)}%</div></div>
       ${(tk.legs_full || []).map(legBlock).join("")}</div>`).join("") ||
+    ((PL.near || []).length ? `<div class="empty" style="grid-column:1/-1"><b>No +EV ticket right now</b>Closest available below: each falls short of break-even at the app's payouts, so we wouldn't play them.</div>` +
+      PL.near.map(tk => `<div class="card" style="opacity:.75">
+      <div class="top"><span class="sport">${esc(tk.app_name)} · not worth it</span><span>${new Date(tk.start).toLocaleString([], {weekday: "short", hour: "numeric", minute: "2-digit"})}</span></div>
+      <div class="pick"><div class="team">${tk.n}-pick ${tk.kind === "power" ? (tk.app === "underdog" ? "Standard" : "Power") : "Flex"}</div>
+      <div class="px">Exp. return <span class="neg">${(tk.ev * 100).toFixed(1)}%</span> · cashes ~${(tk.cash_p * 100).toFixed(0)}%</div></div>
+      ${(tk.legs_full || []).map(legBlock).join("")}</div>`).join("") : "") ||
     `<div class="empty"><b>No ticket today</b>Not enough well-priced legs across different games to make a ticket with a positive expected return yet. Lines are checked again at the next scan.</div>`;
   $("#parlay-pool").innerHTML = `<tr><th>Leg</th><th>App</th><th>Fair</th><th>Signals</th><th>L10</th><th>Season</th><th>Home/road</th><th>Vs opp</th><th>Proj</th><th>Game</th></tr>` +
     ((PL.pool || []).map(l => `<tr><td>${esc(legTxt(l))}</td><td>${esc(l.app_name)}</td><td>${(l.fair_p * 100).toFixed(1)}%</td><td>${l.score}/4</td>

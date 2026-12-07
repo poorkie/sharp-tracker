@@ -108,11 +108,11 @@ def ticket_ev(app: str, kind: str, ps: list[float]) -> tuple[float, float]:
     return (sum(d[k] for k, m in table.items() if m > 0), sum(d[k] * m for k, m in table.items()) - 1)
 
 
-def build(legs: list[dict], max_pool: int = 12) -> list[dict]:
+def build(legs: list[dict], max_pool: int = 12, min_ev: float = 0.0, all_legs: bool = False) -> list[dict]:
     """Best ticket per app and size: 2- and 3-pick power, 5- and 6-pick flex."""
     tickets = []
     for app in APPS:
-        pool = sorted([l for l in legs if l["app"] == app and l["strong"]],
+        pool = sorted([l for l in legs if l["app"] == app and (l["strong"] or all_legs)],
                       key=lambda l: -(l["fair_p"] + 0.005 * l["score"]))
         # one leg per player/stat, best line first
         seen, uniq = set(), []
@@ -129,7 +129,7 @@ def build(legs: list[dict], max_pool: int = 12) -> list[dict]:
                 hit, evv = ticket_ev(app, kind, [l["fair_p"] for l in combo])
                 if best is None or evv > best[1]:
                     best = (combo, evv, hit)
-            if best and best[1] > 0:
+            if best and best[1] > min_ev:
                 combo, evv, hit = best
                 tickets.append({"app": app, "app_name": APPS[app], "kind": kind, "n": n,
                                 "legs": [l["id"] for l in combo], "ev": round(evv, 4), "cash_p": round(hit, 4),
@@ -199,7 +199,17 @@ def _rec(rows):
             "pending": sum(r["result"] is None for r in rows)}
 
 
-def site_data(state: dict, now: datetime) -> dict:
+def near_miss(legs: list[dict]) -> list[dict]:
+    """Best ticket per app even if it isn't +EV, for display only (never recorded or alerted)."""
+    out = []
+    for t in build(legs, min_ev=-1.0, all_legs=True):
+        if not any(x["app"] == t["app"] for x in out):
+            by_id = {l["id"]: l for l in legs}
+            out.append(t | {"legs_full": [_slim(by_id[i]) for i in t["legs"]]})
+    return out
+
+
+def site_data(state: dict, now: datetime, near: list[dict] | None = None) -> dict:
     legs = state.get("legs", [])
     by_id = {l["id"]: l for l in legs}
     future = lambda iso: datetime.fromisoformat(iso.replace("Z", "+00:00")) > now
@@ -216,7 +226,7 @@ def site_data(state: dict, now: datetime) -> dict:
         by_score[str(s)] = _rec([l for l in legs if l.get("score") == s])
     pool = sorted([l for l in legs if l["result"] is None and future(l["start"]) and l["strong"]],
                   key=lambda l: (-l["fair_p"], -l["score"]))[:60]
-    return {"updated": now.isoformat(), "open": open_t, "recent": done_t, "pool": pool,
+    return {"updated": now.isoformat(), "open": open_t, "near": [] if open_t else (near or []), "recent": done_t, "pool": pool,
             "tickets": {"n": staked, "w": sum(t["result"] == "WIN" for t in graded),
                         "units": round(returned - staked, 2), "roi": round((returned - staked) / staked, 3) if staked else None},
             "legs_by_score": by_score,
