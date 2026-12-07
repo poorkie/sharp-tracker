@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-07T16:31:22.365180+00:00",
+ "updated": "2026-12-07T17:16:17.898580+00:00",
  "meta": {
-  "credits_remaining": 15242,
+  "credits_remaining": 15100,
   "fb_backtest": {
    "games": 206,
    "log_loss_model": 2.3101,
@@ -64,15 +64,15 @@
   },
   "fb_model": {
    "games": 336,
-   "added": 7,
+   "added": 0,
    "q": 0.599,
    "bench": 0.0053,
-   "fit_at": "2026-12-07T16:31:22.365180+00:00"
+   "fit_at": "2026-12-07T17:16:17.898580+00:00"
   },
   "fb_weight": 0.0,
   "scanned_at": {
-   "nba": "2026-12-07T16:31:22.365180+00:00",
-   "nfl": "2026-12-07T16:31:22.365180+00:00"
+   "nba": "2026-12-07T17:16:17.898580+00:00",
+   "nfl": "2026-12-07T17:16:17.898580+00:00"
   }
  },
  "rules": {
@@ -204,257 +204,265 @@
   },
   "open": [
    {
-    "id": "0db4646c96-Luke Schoonmaker-player_anytime_td",
-    "event_id": "0db4646c964ecdff19957373fe707546",
-    "sport": "nfl",
-    "game": "Dallas Cowboys @ Seattle Seahawks",
-    "start": "2026-12-08T01:15:00Z",
-    "player": "Luke Schoonmaker",
-    "market": "player_anytime_td",
-    "stat": "Anytime TD",
     "book": "novig",
     "book_name": "Novig",
-    "price": 1329,
-    "fair_p": 0.0787,
-    "fair_odds": "+1171",
-    "edge": 0.1252,
-    "sources": 11,
-    "model_p": null,
     "books_p": 0.0787,
-    "grade": "A",
-    "quotes": {
-     "DraftKings": 1100,
-     "Caesars": 1000,
-     "FanDuel": 1100,
-     "BetOnline": 900,
-     "Novig": 1329,
-     "BetRivers": 900,
-     "BetMGM": 850,
-     "prophetx": 1100,
-     "Bovada": 1100,
-     "polymarket_us": 1329,
-     "Polymarket": 1150,
-     "Fanatics": 1100
-    },
+    "edge": 0.1252,
+    "event_id": "0db4646c964ecdff19957373fe707546",
+    "fair_odds": "+1171",
+    "fair_p": 0.0787,
     "found_at": "2026-12-07T16:31:22.365180+00:00",
-    "result": null
+    "game": "Dallas Cowboys @ Seattle Seahawks",
+    "grade": "A",
+    "id": "0db4646c96-Luke Schoonmaker-player_anytime_td",
+    "market": "player_anytime_td",
+    "model_p": null,
+    "player": "Luke Schoonmaker",
+    "price": 1329,
+    "quotes": {
+     "BetMGM": 850,
+     "BetOnline": 900,
+     "BetRivers": 900,
+     "Bovada": 1100,
+     "Caesars": 1000,
+     "DraftKings": 1100,
+     "FanDuel": 1100,
+     "Fanatics": 1100,
+     "Novig": 1329,
+     "Polymarket": 1150,
+     "polymarket_us": 1329,
+     "prophetx": 1100
+    },
+    "result": null,
+    "sources": 11,
+    "sport": "nfl",
+    "start": "2026-12-08T01:15:00Z",
+    "stat": "Anytime TD"
    },
    {
-    "id": "0db4646c96-Eric Saubert-player_anytime_td",
-    "event_id": "0db4646c964ecdff19957373fe707546",
-    "sport": "nfl",
-    "game": "Dallas Cowboys @ Seattle Seahawks",
-    "start": "2026-12-08T01:15:00Z",
-    "player": "Eric Saubert",
-    "market": "player_anytime_td",
-    "stat": "Anytime TD",
     "book": "novig",
     "book_name": "Novig",
-    "price": 1438,
-    "fair_p": 0.0716,
-    "fair_odds": "+1297",
-    "edge": 0.1013,
-    "sources": 11,
-    "model_p": null,
     "books_p": 0.0716,
-    "grade": "A",
-    "quotes": {
-     "DraftKings": 1100,
-     "Caesars": 1100,
-     "FanDuel": 1300,
-     "BetOnline": 1100,
-     "Novig": 1438,
-     "BetRivers": 850,
-     "BetMGM": 1050,
-     "prophetx": 1200,
-     "Bovada": 1100,
-     "polymarket_us": 1329,
-     "Polymarket": 1329,
-     "Fanatics": 1300
-    },
+    "edge": 0.1013,
+    "event_id": "0db4646c964ecdff19957373fe707546",
+    "fair_odds": "+1297",
+    "fair_p": 0.0716,
     "found_at": "2026-12-07T16:31:22.365180+00:00",
-    "result": null
+    "game": "Dallas Cowboys @ Seattle Seahawks",
+    "grade": "A",
+    "id": "0db4646c96-Eric Saubert-player_anytime_td",
+    "market": "player_anytime_td",
+    "model_p": null,
+    "player": "Eric Saubert",
+    "price": 1438,
+    "quotes": {
+     "BetMGM": 1050,
+     "BetOnline": 1100,
+     "BetRivers": 850,
+     "Bovada": 1100,
+     "Caesars": 1100,
+     "DraftKings": 1100,
+     "FanDuel": 1300,
+     "Fanatics": 1300,
+     "Novig": 1438,
+     "Polymarket": 1329,
+     "polymarket_us": 1329,
+     "prophetx": 1200
+    },
+    "result": null,
+    "sources": 11,
+    "sport": "nfl",
+    "start": "2026-12-08T01:15:00Z",
+    "stat": "Anytime TD"
    },
    {
-    "id": "0db4646c96-Brevyn Spann-Ford-player_anytime_td",
-    "event_id": "0db4646c964ecdff19957373fe707546",
-    "sport": "nfl",
-    "game": "Dallas Cowboys @ Seattle Seahawks",
-    "start": "2026-12-08T01:15:00Z",
-    "player": "Brevyn Spann-Ford",
-    "market": "player_anytime_td",
-    "stat": "Anytime TD",
     "book": "polymarket_us",
     "book_name": "polymarket_us",
-    "price": 614,
-    "fair_p": 0.1514,
-    "fair_odds": "+561",
-    "edge": 0.0808,
-    "sources": 12,
-    "model_p": null,
     "books_p": 0.1514,
+    "edge": 0.0808,
+    "event_id": "0db4646c964ecdff19957373fe707546",
+    "fair_odds": "+561",
+    "fair_p": 0.1514,
+    "found_at": "2026-12-07T16:31:22.365180+00:00",
+    "game": "Dallas Cowboys @ Seattle Seahawks",
     "grade": "B",
+    "id": "0db4646c96-Brevyn Spann-Ford-player_anytime_td",
+    "market": "player_anytime_td",
+    "model_p": null,
+    "player": "Brevyn Spann-Ford",
+    "price": 614,
     "quotes": {
-     "DraftKings": 500,
-     "Caesars": 475,
-     "FanDuel": 480,
-     "BetOnline": 450,
-     "Novig": 590,
-     "BetRivers": 480,
      "BetMGM": 600,
-     "Pinnacle": 510,
-     "prophetx": 530,
+     "BetOnline": 450,
+     "BetRivers": 480,
      "Bovada": 500,
-     "polymarket_us": 614,
+     "Caesars": 475,
+     "DraftKings": 500,
+     "FanDuel": 480,
+     "Fanatics": 500,
+     "Novig": 590,
+     "Pinnacle": 510,
      "Polymarket": 567,
-     "Fanatics": 500
+     "polymarket_us": 614,
+     "prophetx": 530
     },
-    "found_at": "2026-12-07T16:31:22.365180+00:00",
-    "result": null
+    "result": null,
+    "sources": 12,
+    "sport": "nfl",
+    "start": "2026-12-08T01:15:00Z",
+    "stat": "Anytime TD",
+    "fair_now": 0.151,
+    "fair_now_at": "2026-12-07T17:16:17.898580+00:00"
    },
    {
-    "id": "0db4646c96-Emanuel Wilson-player_anytime_td",
-    "event_id": "0db4646c964ecdff19957373fe707546",
-    "sport": "nfl",
-    "game": "Dallas Cowboys @ Seattle Seahawks",
-    "start": "2026-12-08T01:15:00Z",
-    "player": "Emanuel Wilson",
-    "market": "player_anytime_td",
-    "stat": "Anytime TD",
     "book": "novig",
     "book_name": "Novig",
-    "price": 376,
-    "fair_p": 0.2269,
-    "fair_odds": "+341",
-    "edge": 0.0801,
-    "sources": 12,
-    "model_p": null,
     "books_p": 0.2269,
+    "edge": 0.0801,
+    "event_id": "0db4646c964ecdff19957373fe707546",
+    "fair_odds": "+341",
+    "fair_p": 0.2269,
+    "found_at": "2026-12-07T16:31:22.365180+00:00",
+    "game": "Dallas Cowboys @ Seattle Seahawks",
     "grade": "B",
+    "id": "0db4646c96-Emanuel Wilson-player_anytime_td",
+    "market": "player_anytime_td",
+    "model_p": null,
+    "player": "Emanuel Wilson",
+    "price": 376,
     "quotes": {
-     "DraftKings": 300,
-     "Caesars": 290,
-     "FanDuel": 290,
-     "BetOnline": 280,
-     "Novig": 376,
-     "BetRivers": 290,
      "BetMGM": 310,
-     "Pinnacle": 318,
-     "prophetx": 335,
+     "BetOnline": 280,
+     "BetRivers": 290,
      "Bovada": 300,
-     "polymarket_us": 355,
+     "Caesars": 290,
+     "DraftKings": 300,
+     "FanDuel": 290,
+     "Fanatics": 285,
+     "Novig": 376,
+     "Pinnacle": 318,
      "Polymarket": 335,
-     "Fanatics": 285
+     "polymarket_us": 355,
+     "prophetx": 335
     },
-    "found_at": "2026-12-07T16:31:22.365180+00:00",
-    "result": null
-   },
-   {
-    "id": "0db4646c96-Velus Jones Jr.-player_anytime_td",
-    "event_id": "0db4646c964ecdff19957373fe707546",
-    "sport": "nfl",
-    "game": "Dallas Cowboys @ Seattle Seahawks",
-    "start": "2026-12-08T01:15:00Z",
-    "player": "Velus Jones Jr.",
-    "market": "player_anytime_td",
-    "stat": "Anytime TD",
-    "book": "novig",
-    "book_name": "Novig",
-    "price": 953,
-    "fair_p": 0.1014,
-    "fair_odds": "+886",
-    "edge": 0.0676,
-    "sources": 11,
-    "model_p": null,
-    "books_p": 0.1014,
-    "grade": "B",
-    "quotes": {
-     "DraftKings": 850,
-     "Caesars": 750,
-     "FanDuel": 750,
-     "BetOnline": 750,
-     "Novig": 953,
-     "BetRivers": 750,
-     "BetMGM": 900,
-     "prophetx": 820,
-     "Bovada": 825,
-     "polymarket_us": 900,
-     "Polymarket": 900,
-     "Fanatics": 800
-    },
-    "found_at": "2026-12-07T16:31:22.365180+00:00",
-    "result": null
-   },
-   {
-    "id": "0db4646c96-Tory Horton-player_anytime_td",
-    "event_id": "0db4646c964ecdff19957373fe707546",
-    "sport": "nfl",
-    "game": "Dallas Cowboys @ Seattle Seahawks",
-    "start": "2026-12-08T01:15:00Z",
-    "player": "Tory Horton",
-    "market": "player_anytime_td",
-    "stat": "Anytime TD",
-    "book": "novig",
-    "book_name": "Novig",
-    "price": 770,
-    "fair_p": 0.1219,
-    "fair_odds": "+720",
-    "edge": 0.0605,
+    "result": null,
     "sources": 12,
-    "model_p": null,
-    "books_p": 0.1219,
-    "grade": "B",
-    "quotes": {
-     "DraftKings": 650,
-     "Caesars": 600,
-     "FanDuel": 600,
-     "BetOnline": 600,
-     "Novig": 770,
-     "BetRivers": 600,
-     "BetMGM": 700,
-     "Pinnacle": 717,
-     "prophetx": 650,
-     "Bovada": 625,
-     "polymarket_us": 733,
-     "Polymarket": 669,
-     "Fanatics": 650
-    },
-    "found_at": "2026-12-07T16:31:22.365180+00:00",
-    "result": null
+    "sport": "nfl",
+    "start": "2026-12-08T01:15:00Z",
+    "stat": "Anytime TD",
+    "fair_now": 0.2245,
+    "fair_now_at": "2026-12-07T17:16:17.898580+00:00"
    },
    {
-    "id": "0db4646c96-Jashaun Corbin-player_anytime_td",
-    "event_id": "0db4646c964ecdff19957373fe707546",
-    "sport": "nfl",
-    "game": "Dallas Cowboys @ Seattle Seahawks",
-    "start": "2026-12-08T01:15:00Z",
-    "player": "Jashaun Corbin",
-    "market": "player_anytime_td",
-    "stat": "Anytime TD",
     "book": "novig",
     "book_name": "Novig",
-    "price": 1150,
-    "fair_p": 0.0845,
-    "fair_odds": "+1083",
-    "edge": 0.0562,
-    "sources": 9,
-    "model_p": null,
-    "books_p": 0.0845,
-    "grade": "B",
-    "quotes": {
-     "DraftKings": 1100,
-     "Caesars": 1000,
-     "FanDuel": 950,
-     "BetOnline": 900,
-     "Novig": 1150,
-     "BetRivers": 1000,
-     "BetMGM": 900,
-     "prophetx": 930,
-     "Bovada": 1100,
-     "Fanatics": 1000
-    },
+    "books_p": 0.1014,
+    "edge": 0.0676,
+    "event_id": "0db4646c964ecdff19957373fe707546",
+    "fair_odds": "+886",
+    "fair_p": 0.1014,
     "found_at": "2026-12-07T16:31:22.365180+00:00",
-    "result": null
+    "game": "Dallas Cowboys @ Seattle Seahawks",
+    "grade": "B",
+    "id": "0db4646c96-Velus Jones Jr.-player_anytime_td",
+    "market": "player_anytime_td",
+    "model_p": null,
+    "player": "Velus Jones Jr.",
+    "price": 953,
+    "quotes": {
+     "BetMGM": 900,
+     "BetOnline": 750,
+     "BetRivers": 750,
+     "Bovada": 825,
+     "Caesars": 750,
+     "DraftKings": 850,
+     "FanDuel": 750,
+     "Fanatics": 800,
+     "Novig": 953,
+     "Polymarket": 900,
+     "polymarket_us": 900,
+     "prophetx": 820
+    },
+    "result": null,
+    "sources": 11,
+    "sport": "nfl",
+    "start": "2026-12-08T01:15:00Z",
+    "stat": "Anytime TD",
+    "fair_now": 0.0996,
+    "fair_now_at": "2026-12-07T17:16:17.898580+00:00"
+   },
+   {
+    "book": "novig",
+    "book_name": "Novig",
+    "books_p": 0.1219,
+    "edge": 0.0605,
+    "event_id": "0db4646c964ecdff19957373fe707546",
+    "fair_odds": "+720",
+    "fair_p": 0.1219,
+    "found_at": "2026-12-07T16:31:22.365180+00:00",
+    "game": "Dallas Cowboys @ Seattle Seahawks",
+    "grade": "B",
+    "id": "0db4646c96-Tory Horton-player_anytime_td",
+    "market": "player_anytime_td",
+    "model_p": null,
+    "player": "Tory Horton",
+    "price": 770,
+    "quotes": {
+     "BetMGM": 700,
+     "BetOnline": 600,
+     "BetRivers": 600,
+     "Bovada": 625,
+     "Caesars": 600,
+     "DraftKings": 650,
+     "FanDuel": 600,
+     "Fanatics": 650,
+     "Novig": 770,
+     "Pinnacle": 717,
+     "Polymarket": 669,
+     "polymarket_us": 733,
+     "prophetx": 650
+    },
+    "result": null,
+    "sources": 12,
+    "sport": "nfl",
+    "start": "2026-12-08T01:15:00Z",
+    "stat": "Anytime TD",
+    "fair_now": 0.1214,
+    "fair_now_at": "2026-12-07T17:16:17.898580+00:00"
+   },
+   {
+    "book": "novig",
+    "book_name": "Novig",
+    "books_p": 0.0845,
+    "edge": 0.0562,
+    "event_id": "0db4646c964ecdff19957373fe707546",
+    "fair_odds": "+1083",
+    "fair_p": 0.0845,
+    "found_at": "2026-12-07T16:31:22.365180+00:00",
+    "game": "Dallas Cowboys @ Seattle Seahawks",
+    "grade": "B",
+    "id": "0db4646c96-Jashaun Corbin-player_anytime_td",
+    "market": "player_anytime_td",
+    "model_p": null,
+    "player": "Jashaun Corbin",
+    "price": 1150,
+    "quotes": {
+     "BetMGM": 900,
+     "BetOnline": 900,
+     "BetRivers": 1000,
+     "Bovada": 1100,
+     "Caesars": 1000,
+     "DraftKings": 1100,
+     "FanDuel": 950,
+     "Fanatics": 1000,
+     "Novig": 1150,
+     "prophetx": 930
+    },
+    "result": null,
+    "sources": 9,
+    "sport": "nfl",
+    "start": "2026-12-08T01:15:00Z",
+    "stat": "Anytime TD"
    }
   ],
   "board": [
@@ -467,28 +475,28 @@
      {
       "player": "Zach Charbonnet",
       "player_anytime_td": {
-       "fair": 0.6127,
+       "fair": 0.6132,
        "n": 14,
        "best": {
         "book": "polymarket_us",
         "book_name": "polymarket_us",
         "price": -163,
-        "ev": -0.0114,
-        "fair_ex": 0.6127,
-        "books_ex": 0.6127,
+        "ev": -0.0106,
+        "fair_ex": 0.6132,
+        "books_ex": 0.6132,
         "n": 13
        }
       },
       "player_1st_td": {
-       "fair": 0.141,
+       "fair": 0.1395,
        "n": 12,
        "best": {
         "book": "novig",
         "book_name": "Novig",
-        "price": 506,
-        "ev": -0.141,
-        "fair_ex": 0.1417,
-        "books_ex": 0.1417,
+        "price": 525,
+        "ev": -0.1236,
+        "fair_ex": 0.1402,
+        "books_ex": 0.1402,
         "n": 11
        }
       }
@@ -496,28 +504,28 @@
      {
       "player": "Jaxon Smith-Njigba",
       "player_anytime_td": {
-       "fair": 0.603,
+       "fair": 0.6054,
        "n": 14,
        "best": {
         "book": "polymarket_us",
         "book_name": "polymarket_us",
         "price": -156,
-        "ev": -0.0106,
-        "fair_ex": 0.6029,
-        "books_ex": 0.6029,
+        "ev": -0.0064,
+        "fair_ex": 0.6055,
+        "books_ex": 0.6055,
         "n": 13
        }
       },
       "player_1st_td": {
-       "fair": 0.1293,
+       "fair": 0.1288,
        "n": 12,
        "best": {
-        "book": "polymarket_us",
-        "book_name": "polymarket_us",
-        "price": 525,
-        "ev": -0.1932,
-        "fair_ex": 0.1291,
-        "books_ex": 0.1291,
+        "book": "novig",
+        "book_name": "Novig",
+        "price": 545,
+        "ev": -0.1724,
+        "fair_ex": 0.1283,
+        "books_ex": 0.1283,
         "n": 11
        }
       }
@@ -525,28 +533,28 @@
      {
       "player": "Javonte Williams",
       "player_anytime_td": {
-       "fair": 0.5324,
+       "fair": 0.5343,
        "n": 14,
        "best": {
         "book": "polymarket_us",
         "book_name": "polymarket_us",
         "price": -117,
-        "ev": -0.0127,
-        "fair_ex": 0.5323,
-        "books_ex": 0.5323,
+        "ev": -0.009,
+        "fair_ex": 0.5343,
+        "books_ex": 0.5343,
         "n": 13
        }
       },
       "player_1st_td": {
-       "fair": 0.1215,
+       "fair": 0.1211,
        "n": 12,
        "best": {
         "book": "novig",
         "book_name": "Novig",
-        "price": 590,
-        "ev": -0.1603,
-        "fair_ex": 0.1217,
-        "books_ex": 0.1217,
+        "price": 614,
+        "ev": -0.1323,
+        "fair_ex": 0.1215,
+        "books_ex": 0.1215,
         "n": 11
        }
       }
@@ -554,28 +562,28 @@
      {
       "player": "CeeDee Lamb",
       "player_anytime_td": {
-       "fair": 0.4474,
+       "fair": 0.4486,
        "n": 14,
        "best": {
-        "book": "betmgm",
-        "book_name": "BetMGM",
+        "book": "novig",
+        "book_name": "Novig",
         "price": 120,
-        "ev": -0.0133,
-        "fair_ex": 0.4485,
-        "books_ex": 0.4485,
+        "ev": -0.0149,
+        "fair_ex": 0.4478,
+        "books_ex": 0.4478,
         "n": 13
        }
       },
       "player_1st_td": {
-       "fair": 0.0751,
+       "fair": 0.0755,
        "n": 12,
        "best": {
-        "book": "novig",
-        "book_name": "Novig",
+        "book": "polymarket_us",
+        "book_name": "polymarket_us",
         "price": 1011,
-        "ev": -0.1647,
-        "fair_ex": 0.0752,
-        "books_ex": 0.0752,
+        "ev": -0.1614,
+        "fair_ex": 0.0755,
+        "books_ex": 0.0755,
         "n": 11
        }
       }
@@ -583,28 +591,28 @@
      {
       "player": "George Pickens",
       "player_anytime_td": {
-       "fair": 0.3476,
+       "fair": 0.3491,
        "n": 14,
        "best": {
         "book": "circasports",
         "book_name": "circasports",
-        "price": 185,
-        "ev": -0.0035,
-        "fair_ex": 0.3496,
-        "books_ex": 0.3496,
+        "price": 180,
+        "ev": -0.0197,
+        "fair_ex": 0.3501,
+        "books_ex": 0.3501,
         "n": 13
        }
       },
       "player_1st_td": {
-       "fair": 0.0573,
+       "fair": 0.0575,
        "n": 12,
        "best": {
         "book": "circasports",
         "book_name": "circasports",
         "price": 1300,
-        "ev": -0.182,
-        "fair_ex": 0.0584,
-        "books_ex": 0.0584,
+        "ev": -0.1784,
+        "fair_ex": 0.0587,
+        "books_ex": 0.0587,
         "n": 11
        }
       }
@@ -612,28 +620,28 @@
      {
       "player": "AJ Barner",
       "player_anytime_td": {
-       "fair": 0.2987,
+       "fair": 0.2994,
        "n": 14,
        "best": {
         "book": "circasports",
         "book_name": "circasports",
         "price": 230,
-        "ev": -0.01,
-        "fair_ex": 0.3,
-        "books_ex": 0.3,
+        "ev": -0.0071,
+        "fair_ex": 0.3009,
+        "books_ex": 0.3009,
         "n": 13
        }
       },
       "player_1st_td": {
-       "fair": 0.0528,
+       "fair": 0.0536,
        "n": 12,
        "best": {
         "book": "polymarket_us",
         "book_name": "polymarket_us",
         "price": 1567,
-        "ev": -0.1177,
-        "fair_ex": 0.0529,
-        "books_ex": 0.0529,
+        "ev": -0.1047,
+        "fair_ex": 0.0537,
+        "books_ex": 0.0537,
         "n": 11
        }
       }
@@ -641,28 +649,28 @@
      {
       "player": "Cooper Kupp",
       "player_anytime_td": {
-       "fair": 0.2573,
+       "fair": 0.2591,
        "n": 14,
        "best": {
-        "book": "circasports",
-        "book_name": "circasports",
-        "price": 290,
-        "ev": 0.0127,
-        "fair_ex": 0.2597,
-        "books_ex": 0.2597,
+        "book": "novig",
+        "book_name": "Novig",
+        "price": 285,
+        "ev": -0.0022,
+        "fair_ex": 0.2592,
+        "books_ex": 0.2592,
         "n": 13
        }
       },
       "player_1st_td": {
-       "fair": 0.0445,
+       "fair": 0.0441,
        "n": 12,
        "best": {
-        "book": "polymarket_us",
-        "book_name": "polymarket_us",
+        "book": "novig",
+        "book_name": "Novig",
         "price": 1900,
-        "ev": -0.1086,
-        "fair_ex": 0.0446,
-        "books_ex": 0.0446,
+        "ev": -0.1117,
+        "fair_ex": 0.0444,
+        "books_ex": 0.0444,
         "n": 11
        }
       }
@@ -670,15 +678,15 @@
      {
       "player": "Rashid Shaheed",
       "player_anytime_td": {
-       "fair": 0.2465,
+       "fair": 0.2468,
        "n": 13,
        "best": {
         "book": "novig",
         "book_name": "Novig",
         "price": 317,
-        "ev": 0.0375,
-        "fair_ex": 0.2488,
-        "books_ex": 0.2488,
+        "ev": 0.0394,
+        "fair_ex": 0.2493,
+        "books_ex": 0.2493,
         "n": 12
        }
       },
@@ -689,9 +697,9 @@
         "book": "novig",
         "book_name": "Novig",
         "price": 1941,
-        "ev": -0.1193,
-        "fair_ex": 0.0432,
-        "books_ex": 0.0432,
+        "ev": -0.1221,
+        "fair_ex": 0.043,
+        "books_ex": 0.043,
         "n": 11
        }
       }
@@ -699,28 +707,28 @@
      {
       "player": "Emanuel Wilson",
       "player_anytime_td": {
-       "fair": 0.2232,
+       "fair": 0.2245,
        "n": 13,
        "best": {
         "book": "novig",
         "book_name": "Novig",
-        "price": 376,
-        "ev": 0.0801,
-        "fair_ex": 0.2269,
-        "books_ex": 0.2269,
+        "price": 365,
+        "ev": 0.058,
+        "fair_ex": 0.2275,
+        "books_ex": 0.2275,
         "n": 12
        }
       },
       "player_1st_td": {
-       "fair": 0.0399,
+       "fair": 0.04,
        "n": 12,
        "best": {
         "book": "novig",
         "book_name": "Novig",
         "price": 2122,
-        "ev": -0.1024,
-        "fair_ex": 0.0404,
-        "books_ex": 0.0404,
+        "ev": -0.1037,
+        "fair_ex": 0.0403,
+        "books_ex": 0.0403,
         "n": 11
        }
       }
@@ -728,28 +736,28 @@
      {
       "player": "Ryan Flournoy",
       "player_anytime_td": {
-       "fair": 0.1888,
+       "fair": 0.1891,
        "n": 14,
        "best": {
-        "book": "polymarket_us",
-        "book_name": "polymarket_us",
+        "book": "novig",
+        "book_name": "Novig",
         "price": 426,
-        "ev": -0.0068,
-        "fair_ex": 0.1888,
-        "books_ex": 0.1888,
+        "ev": -0.0042,
+        "fair_ex": 0.1893,
+        "books_ex": 0.1893,
         "n": 13
        }
       },
       "player_1st_td": {
-       "fair": 0.0298,
+       "fair": 0.0301,
        "n": 12,
        "best": {
         "book": "circasports",
         "book_name": "circasports",
         "price": 2700,
-        "ev": -0.1401,
-        "fair_ex": 0.0307,
-        "books_ex": 0.0307,
+        "ev": -0.13,
+        "fair_ex": 0.0311,
+        "books_ex": 0.0311,
         "n": 11
        }
       }
@@ -757,28 +765,28 @@
      {
       "player": "Brevyn Spann-Ford",
       "player_anytime_td": {
-       "fair": 0.1507,
+       "fair": 0.151,
        "n": 13,
        "best": {
         "book": "polymarket_us",
         "book_name": "polymarket_us",
         "price": 614,
-        "ev": 0.0808,
-        "fair_ex": 0.1514,
-        "books_ex": 0.1514,
+        "ev": 0.083,
+        "fair_ex": 0.1517,
+        "books_ex": 0.1517,
         "n": 12
        }
       },
       "player_1st_td": {
-       "fair": 0.0248,
+       "fair": 0.0249,
        "n": 12,
        "best": {
-        "book": "polymarket_us",
-        "book_name": "polymarket_us",
-        "price": 3233,
-        "ev": -0.1731,
-        "fair_ex": 0.0248,
-        "books_ex": 0.0248,
+        "book": "novig",
+        "book_name": "Novig",
+        "price": 3348,
+        "ev": -0.1388,
+        "fair_ex": 0.025,
+        "books_ex": 0.025,
         "n": 11
        }
       }
@@ -792,22 +800,22 @@
         "book": "novig",
         "book_name": "Novig",
         "price": 733,
-        "ev": 0.0242,
-        "fair_ex": 0.123,
-        "books_ex": 0.123,
+        "ev": 0.0241,
+        "fair_ex": 0.1229,
+        "books_ex": 0.1229,
         "n": 12
        }
       },
       "player_1st_td": {
-       "fair": 0.0214,
+       "fair": 0.0216,
        "n": 12,
        "best": {
         "book": "draftkings",
         "book_name": "DraftKings",
         "price": 4000,
-        "ev": -0.1147,
-        "fair_ex": 0.0216,
-        "books_ex": 0.0216,
+        "ev": -0.1095,
+        "fair_ex": 0.0217,
+        "books_ex": 0.0217,
         "n": 11
        }
       }
@@ -815,28 +823,28 @@
      {
       "player": "Tory Horton",
       "player_anytime_td": {
-       "fair": 0.1204,
+       "fair": 0.1214,
        "n": 13,
        "best": {
         "book": "novig",
         "book_name": "Novig",
         "price": 770,
-        "ev": 0.0605,
-        "fair_ex": 0.1219,
-        "books_ex": 0.1219,
+        "ev": 0.0733,
+        "fair_ex": 0.1234,
+        "books_ex": 0.1234,
         "n": 12
        }
       },
       "player_1st_td": {
-       "fair": 0.0203,
+       "fair": 0.0204,
        "n": 12,
        "best": {
         "book": "novig",
         "book_name": "Novig",
-        "price": 5163,
-        "ev": 0.1152,
-        "fair_ex": 0.0212,
-        "books_ex": 0.0212,
+        "price": 5456,
+        "ev": 0.1859,
+        "fair_ex": 0.0213,
+        "books_ex": 0.0213,
         "n": 11
        }
       }
@@ -844,15 +852,15 @@
      {
       "player": "Velus Jones Jr.",
       "player_anytime_td": {
-       "fair": 0.0992,
+       "fair": 0.0996,
        "n": 12,
        "best": {
         "book": "novig",
         "book_name": "Novig",
         "price": 953,
-        "ev": 0.0676,
-        "fair_ex": 0.1014,
-        "books_ex": 0.1014,
+        "ev": 0.0731,
+        "fair_ex": 0.1019,
+        "books_ex": 0.1019,
         "n": 11
        }
       },
@@ -862,10 +870,10 @@
        "best": {
         "book": "novig",
         "book_name": "Novig",
-        "price": 6150,
-        "ev": 0.0027,
-        "fair_ex": 0.016,
-        "books_ex": 0.016,
+        "price": 6567,
+        "ev": 0.0766,
+        "fair_ex": 0.0161,
+        "books_ex": 0.0161,
         "n": 11
        }
       }
@@ -873,7 +881,7 @@
     ]
    }
   ],
-  "scanned_at": "2026-12-07T16:31:22.365180+00:00",
+  "scanned_at": "2026-12-07T17:16:17.898580+00:00",
   "recent": [
    {
     "book": "novig",
@@ -3810,34 +3818,36 @@
   },
   "open": [
    {
-    "id": "a7a7abf6dc-Brandin Podziemski-player_first_basket",
-    "event_id": "a7a7abf6dcc5b365e26e34e4205f08db",
-    "sport": "nba",
-    "game": "Golden State Warriors @ New Orleans Pelicans",
-    "start": "2026-12-08T01:10:00Z",
-    "player": "Brandin Podziemski",
-    "market": "player_first_basket",
-    "stat": "First Basket",
     "book": "betmgm",
     "book_name": "BetMGM",
-    "price": 800,
-    "fair_p": 0.123,
-    "fair_odds": "+713",
-    "edge": 0.1073,
-    "sources": 5,
-    "model_p": 0.1391,
     "books_p": 0.123,
+    "edge": 0.1073,
+    "event_id": "a7a7abf6dcc5b365e26e34e4205f08db",
+    "fair_odds": "+713",
+    "fair_p": 0.123,
+    "found_at": "2026-12-07T16:31:22.365180+00:00",
+    "game": "Golden State Warriors @ New Orleans Pelicans",
     "grade": "B",
+    "id": "a7a7abf6dc-Brandin Podziemski-player_first_basket",
+    "market": "player_first_basket",
+    "model_p": 0.1391,
+    "player": "Brandin Podziemski",
+    "price": 800,
     "quotes": {
-     "FanDuel": 650,
-     "Fanatics": 650,
-     "DraftKings": 680,
      "BetMGM": 800,
      "BetRivers": 650,
-     "Bovada": 650
+     "Bovada": 650,
+     "DraftKings": 680,
+     "FanDuel": 650,
+     "Fanatics": 650
     },
-    "found_at": "2026-12-07T16:31:22.365180+00:00",
-    "result": null
+    "result": null,
+    "sources": 5,
+    "sport": "nba",
+    "start": "2026-12-08T01:10:00Z",
+    "stat": "First Basket",
+    "fair_now": 0.1209,
+    "fair_now_at": "2026-12-07T17:16:17.898580+00:00"
    }
   ],
   "board": [
@@ -3850,141 +3860,141 @@
      {
       "player": "Giannis Antetokounmpo",
       "player_first_basket": {
-       "fair": 0.1531,
+       "fair": 0.1503,
        "n": 7,
        "best": {
         "book": "betmgm",
         "book_name": "BetMGM",
         "price": 500,
-        "ev": -0.0678,
-        "fair_ex": 0.1554,
-        "books_ex": 0.1554,
+        "ev": -0.0873,
+        "fair_ex": 0.1521,
+        "books_ex": 0.1521,
         "n": 6
        },
        "model": 0.1217,
-       "books": 0.1531
+       "books": 0.1503
       }
      },
      {
       "player": "Bam Adebayo",
       "player_first_basket": {
-       "fair": 0.1431,
+       "fair": 0.1433,
        "n": 7,
        "best": {
         "book": "betmgm",
         "book_name": "BetMGM",
         "price": 500,
-        "ev": -0.1361,
-        "fair_ex": 0.144,
-        "books_ex": 0.144,
+        "ev": -0.1352,
+        "fair_ex": 0.1441,
+        "books_ex": 0.1441,
         "n": 6
        },
        "model": 0.1752,
-       "books": 0.1431
+       "books": 0.1433
       }
      },
      {
       "player": "Pascal Siakam",
       "player_first_basket": {
-       "fair": 0.1153,
+       "fair": 0.1154,
        "n": 7,
        "best": {
         "book": "fanduel",
         "book_name": "FanDuel",
         "price": 650,
-        "ev": -0.1355,
+        "ev": -0.1352,
         "fair_ex": 0.1153,
         "books_ex": 0.1153,
         "n": 6
        },
        "model": 0.1069,
-       "books": 0.1153
-      }
-     },
-     {
-      "player": "Andrew Nembhard",
-      "player_first_basket": {
-       "fair": 0.0984,
-       "n": 7,
-       "best": {
-        "book": "draftkings",
-        "book_name": "DraftKings",
-        "price": 800,
-        "ev": -0.1063,
-        "fair_ex": 0.0993,
-        "books_ex": 0.0993,
-        "n": 6
-       },
-       "model": 0.0936,
-       "books": 0.0984
+       "books": 0.1154
       }
      },
      {
       "player": "Ivica Zubac",
       "player_first_basket": {
-       "fair": 0.0973,
+       "fair": 0.1003,
        "n": 7,
        "best": {
-        "book": "fanduel",
-        "book_name": "FanDuel",
-        "price": 800,
-        "ev": -0.1166,
-        "fair_ex": 0.0982,
-        "books_ex": 0.0982,
+        "book": "draftkings",
+        "book_name": "DraftKings",
+        "price": 760,
+        "ev": -0.1325,
+        "fair_ex": 0.1009,
+        "books_ex": 0.1009,
         "n": 6
        },
        "model": 0.1106,
-       "books": 0.0973
+       "books": 0.1003
       }
      },
      {
-      "player": "Davion Mitchell",
+      "player": "Andrew Nembhard",
       "player_first_basket": {
-       "fair": 0.0832,
+       "fair": 0.0953,
        "n": 7,
        "best": {
-        "book": "fanduel",
-        "book_name": "FanDuel",
-        "price": 950,
-        "ev": -0.1199,
-        "fair_ex": 0.0838,
-        "books_ex": 0.0838,
+        "book": "fanatics",
+        "book_name": "Fanatics",
+        "price": 850,
+        "ev": -0.0858,
+        "fair_ex": 0.0962,
+        "books_ex": 0.0962,
         "n": 6
        },
-       "model": 0.0587,
-       "books": 0.0832
+       "model": 0.0936,
+       "books": 0.0953
       }
      },
      {
       "player": "Klay Thompson",
       "player_first_basket": {
-       "fair": 0.0824,
+       "fair": 0.0848,
+       "n": 7,
+       "best": {
+        "book": "betrivers",
+        "book_name": "BetRivers",
+        "price": 1000,
+        "ev": -0.0588,
+        "fair_ex": 0.0856,
+        "books_ex": 0.0856,
+        "n": 6
+       },
+       "model": 0.0899,
+       "books": 0.0848
+      }
+     },
+     {
+      "player": "Davion Mitchell",
+      "player_first_basket": {
+       "fair": 0.0818,
        "n": 7,
        "best": {
         "book": "fanduel",
         "book_name": "FanDuel",
         "price": 1000,
-        "ev": -0.0639,
-        "fair_ex": 0.0851,
-        "books_ex": 0.0851,
+        "ev": -0.0777,
+        "fair_ex": 0.0838,
+        "books_ex": 0.0838,
         "n": 6
        },
-       "model": 0.0899,
-       "books": 0.0824
+       "model": 0.0587,
+       "books": 0.0818
       }
      },
      {
       "player": "Tyrese Haliburton",
       "player_first_basket": {
-       "fair": 0.0801,
+       "fair": 0.0817,
        "n": 7,
        "best": {
-        "book": "fanduel",
-        "book_name": "FanDuel",
+        "book": "betmgm",
+        "book_name": "BetMGM",
         "price": 1000,
-        "ev": -0.1077,
-        "fair_ex": 0.0811,
-        "books_ex": 0.0811,
+        "ev": -0.09,
+        "fair_ex": 0.0827,
+        "books_ex": 0.0827,
         "n": 6
        }
       }
@@ -3998,7 +4008,7 @@
         "book": "fanduel",
         "book_name": "FanDuel",
         "price": 1000,
-        "ev": -0.1215,
+        "ev": -0.1212,
         "fair_ex": 0.0799,
         "books_ex": 0.0799,
         "n": 6
@@ -4016,9 +4026,9 @@
         "book": "draftkings",
         "book_name": "DraftKings",
         "price": 1220,
-        "ev": -0.0994,
-        "fair_ex": 0.0682,
-        "books_ex": 0.0682,
+        "ev": -0.0984,
+        "fair_ex": 0.0683,
+        "books_ex": 0.0683,
         "n": 6
        },
        "model": 0.0572,
@@ -4060,177 +4070,177 @@
      {
       "player": "Jakob Poeltl",
       "player_first_basket": {
-       "fair": 0.1223,
+       "fair": 0.1221,
        "n": 7,
        "best": {
         "book": "betrivers",
         "book_name": "BetRivers",
         "price": 650,
-        "ev": -0.0769,
-        "fair_ex": 0.1231,
-        "books_ex": 0.1231,
+        "ev": -0.0787,
+        "fair_ex": 0.1228,
+        "books_ex": 0.1228,
         "n": 6
        },
        "model": 0.0845,
-       "books": 0.1223
-      }
-     },
-     {
-      "player": "Scottie Barnes",
-      "player_first_basket": {
-       "fair": 0.1183,
-       "n": 7,
-       "best": {
-        "book": "betrivers",
-        "book_name": "BetRivers",
-        "price": 700,
-        "ev": -0.0454,
-        "fair_ex": 0.1193,
-        "books_ex": 0.1193,
-        "n": 6
-       },
-       "model": 0.1872,
-       "books": 0.1183
+       "books": 0.1221
       }
      },
      {
       "player": "R.J. Barrett",
       "player_first_basket": {
-       "fair": 0.1162,
+       "fair": 0.1198,
        "n": 7,
        "best": {
-        "book": "fanduel",
-        "book_name": "FanDuel",
+        "book": "betrivers",
+        "book_name": "BetRivers",
         "price": 650,
-        "ev": -0.1185,
-        "fair_ex": 0.1175,
-        "books_ex": 0.1175,
+        "ev": -0.0979,
+        "fair_ex": 0.1203,
+        "books_ex": 0.1203,
         "n": 6
        }
+      }
+     },
+     {
+      "player": "Scottie Barnes",
+      "player_first_basket": {
+       "fair": 0.1181,
+       "n": 7,
+       "best": {
+        "book": "betrivers",
+        "book_name": "BetRivers",
+        "price": 700,
+        "ev": -0.0472,
+        "fair_ex": 0.1191,
+        "books_ex": 0.1191,
+        "n": 6
+       },
+       "model": 0.1872,
+       "books": 0.1181
       }
      },
      {
       "player": "Immanuel Quickley",
       "player_first_basket": {
-       "fair": 0.1079,
+       "fair": 0.1077,
        "n": 7,
        "best": {
         "book": "fanatics",
         "book_name": "Fanatics",
         "price": 700,
-        "ev": -0.1321,
-        "fair_ex": 0.1085,
-        "books_ex": 0.1085,
+        "ev": -0.1333,
+        "fair_ex": 0.1083,
+        "books_ex": 0.1083,
         "n": 6
        },
        "model": 0.0754,
-       "books": 0.1079
+       "books": 0.1077
       }
      },
      {
       "player": "Ja'Kobe Walter",
       "player_first_basket": {
-       "fair": 0.1045,
+       "fair": 0.1043,
        "n": 7,
        "best": {
         "book": "betmgm",
         "book_name": "BetMGM",
         "price": 875,
-        "ev": 0.0488,
-        "fair_ex": 0.1076,
-        "books_ex": 0.1076,
+        "ev": 0.0467,
+        "fair_ex": 0.1074,
+        "books_ex": 0.1074,
         "n": 6
        },
        "model": 0.0843,
-       "books": 0.1045
-      }
-     },
-     {
-      "player": "Brandon Miller",
-      "player_first_basket": {
-       "fair": 0.0992,
-       "n": 7,
-       "best": {
-        "book": "draftkings",
-        "book_name": "DraftKings",
-        "price": 790,
-        "ev": -0.1105,
-        "fair_ex": 0.0999,
-        "books_ex": 0.0999,
-        "n": 6
-       },
-       "model": 0.1263,
-       "books": 0.0992
+       "books": 0.1043
       }
      },
      {
       "player": "Naz Reid",
       "player_first_basket": {
-       "fair": 0.0961,
+       "fair": 0.0987,
+       "n": 7,
+       "best": {
+        "book": "draftkings",
+        "book_name": "DraftKings",
+        "price": 790,
+        "ev": -0.1154,
+        "fair_ex": 0.0994,
+        "books_ex": 0.0994,
+        "n": 6
+       },
+       "model": 0.1119,
+       "books": 0.0987
+      }
+     },
+     {
+      "player": "Brandon Miller",
+      "player_first_basket": {
+       "fair": 0.0958,
        "n": 7,
        "best": {
         "book": "fanduel",
         "book_name": "FanDuel",
         "price": 800,
-        "ev": -0.1306,
-        "fair_ex": 0.0966,
-        "books_ex": 0.0966,
+        "ev": -0.1326,
+        "fair_ex": 0.0964,
+        "books_ex": 0.0964,
         "n": 6
        },
-       "model": 0.1119,
-       "books": 0.0961
-      }
-     },
-     {
-      "player": "Grayson Allen",
-      "player_first_basket": {
-       "fair": 0.081,
-       "n": 7,
-       "best": {
-        "book": "betrivers",
-        "book_name": "BetRivers",
-        "price": 1000,
-        "ev": -0.1062,
-        "fair_ex": 0.0813,
-        "books_ex": 0.0813,
-        "n": 6
-       }
+       "model": 0.1263,
+       "books": 0.0958
       }
      },
      {
       "player": "Coby White",
       "player_first_basket": {
-       "fair": 0.0799,
+       "fair": 0.0798,
        "n": 7,
        "best": {
         "book": "fanduel",
         "book_name": "FanDuel",
         "price": 1000,
-        "ev": -0.1061,
+        "ev": -0.106,
         "fair_ex": 0.0813,
         "books_ex": 0.0813,
         "n": 6
        },
        "model": 0.1179,
-       "books": 0.0799
+       "books": 0.0798
+      }
+     },
+     {
+      "player": "Grayson Allen",
+      "player_first_basket": {
+       "fair": 0.0793,
+       "n": 7,
+       "best": {
+        "book": "fanduel",
+        "book_name": "FanDuel",
+        "price": 1000,
+        "ev": -0.115,
+        "fair_ex": 0.0805,
+        "books_ex": 0.0805,
+        "n": 6
+       }
       }
      },
      {
       "player": "Moussa Diabate",
       "player_first_basket": {
-       "fair": 0.0746,
+       "fair": 0.0745,
        "n": 7,
        "best": {
         "book": "betmgm",
         "book_name": "BetMGM",
         "price": 1200,
-        "ev": -0.0069,
-        "fair_ex": 0.0764,
-        "books_ex": 0.0764,
+        "ev": -0.0089,
+        "fair_ex": 0.0762,
+        "books_ex": 0.0762,
         "n": 6
        },
        "model": 0.0822,
-       "books": 0.0746
+       "books": 0.0745
       }
      }
     ],
@@ -4266,183 +4276,183 @@
     "start": "2026-12-08T01:10:00Z",
     "players": [
      {
-      "player": "Julius Randle",
-      "player_first_basket": {
-       "fair": 0.138,
-       "n": 7,
-       "best": {
-        "book": "betmgm",
-        "book_name": "BetMGM",
-        "price": 625,
-        "ev": 0.0255,
-        "fair_ex": 0.1414,
-        "books_ex": 0.1414,
-        "n": 6
-       },
-       "model": 0.1238,
-       "books": 0.138
-      }
-     },
-     {
       "player": "Michael Porter Jr",
       "player_first_basket": {
-       "fair": 0.1371,
+       "fair": 0.1404,
        "n": 7,
        "best": {
         "book": "betmgm",
         "book_name": "BetMGM",
         "price": 625,
-        "ev": 0.018,
-        "fair_ex": 0.1404,
-        "books_ex": 0.1404,
+        "ev": 0.0454,
+        "fair_ex": 0.1442,
+        "books_ex": 0.1442,
         "n": 6
        },
        "model": 0.1101,
-       "books": 0.1371
+       "books": 0.1404
+      }
+     },
+     {
+      "player": "Julius Randle",
+      "player_first_basket": {
+       "fair": 0.1372,
+       "n": 7,
+       "best": {
+        "book": "betmgm",
+        "book_name": "BetMGM",
+        "price": 625,
+        "ev": 0.019,
+        "fair_ex": 0.1405,
+        "books_ex": 0.1405,
+        "n": 6
+       },
+       "model": 0.1238,
+       "books": 0.1372
       }
      },
      {
       "player": "Jalen Smith",
       "player_first_basket": {
-       "fair": 0.1175,
+       "fair": 0.1169,
        "n": 7,
        "best": {
         "book": "fanduel",
         "book_name": "FanDuel",
         "price": 650,
-        "ev": -0.1076,
-        "fair_ex": 0.119,
-        "books_ex": 0.119,
+        "ev": -0.1093,
+        "fair_ex": 0.1188,
+        "books_ex": 0.1188,
         "n": 6
        },
        "model": 0.1026,
-       "books": 0.1175
+       "books": 0.1169
       }
      },
      {
       "player": "Matas Buzelis",
       "player_first_basket": {
-       "fair": 0.104,
+       "fair": 0.106,
        "n": 7,
        "best": {
         "book": "draftkings",
         "book_name": "DraftKings",
         "price": 790,
-        "ev": -0.0635,
-        "fair_ex": 0.1052,
-        "books_ex": 0.1052,
+        "ev": -0.0425,
+        "fair_ex": 0.1076,
+        "books_ex": 0.1076,
         "n": 6
        },
        "model": 0.0765,
-       "books": 0.104
+       "books": 0.106
       }
      },
      {
       "player": "Josh Giddey",
       "player_first_basket": {
-       "fair": 0.0954,
+       "fair": 0.0948,
        "n": 7,
        "best": {
         "book": "fanatics",
         "book_name": "Fanatics",
         "price": 800,
-        "ev": -0.1387,
-        "fair_ex": 0.0957,
-        "books_ex": 0.0957,
+        "ev": -0.143,
+        "fair_ex": 0.0952,
+        "books_ex": 0.0952,
         "n": 6
        },
        "model": 0.0643,
-       "books": 0.0954
+       "books": 0.0948
       }
      },
      {
       "player": "Buddy Hield",
       "player_first_basket": {
-       "fair": 0.0928,
+       "fair": 0.0923,
        "n": 7,
        "best": {
         "book": "fanduel",
         "book_name": "FanDuel",
         "price": 900,
-        "ev": -0.0278,
-        "fair_ex": 0.0972,
-        "books_ex": 0.0972,
+        "ev": -0.0297,
+        "fair_ex": 0.097,
+        "books_ex": 0.097,
         "n": 6
        },
        "model": 0.1211,
-       "books": 0.0928
+       "books": 0.0923
       }
      },
      {
       "player": "Day'Ron Sharpe",
       "player_first_basket": {
-       "fair": 0.0892,
+       "fair": 0.0887,
        "n": 7,
        "best": {
         "book": "draftkings",
         "book_name": "DraftKings",
         "price": 930,
-        "ev": -0.071,
-        "fair_ex": 0.0902,
-        "books_ex": 0.0902,
+        "ev": -0.0769,
+        "fair_ex": 0.0896,
+        "books_ex": 0.0896,
         "n": 6
        },
        "model": 0.0986,
-       "books": 0.0892
+       "books": 0.0887
       }
      },
      {
       "player": "Mikel Brown Jr.",
       "player_first_basket": {
-       "fair": 0.0867,
+       "fair": 0.0842,
        "n": 7,
        "best": {
-        "book": "draftkings",
-        "book_name": "DraftKings",
-        "price": 910,
-        "ev": -0.1197,
-        "fair_ex": 0.0872,
-        "books_ex": 0.0872,
+        "book": "fanduel",
+        "book_name": "FanDuel",
+        "price": 950,
+        "ev": -0.0966,
+        "fair_ex": 0.086,
+        "books_ex": 0.086,
         "n": 6
        },
        "model": 0.1811,
-       "books": 0.0867
+       "books": 0.0842
       }
      },
      {
       "player": "Isaac Okoro",
       "player_first_basket": {
-       "fair": 0.0712,
+       "fair": 0.0737,
        "n": 7,
        "best": {
-        "book": "fanduel",
-        "book_name": "FanDuel",
+        "book": "betrivers",
+        "book_name": "BetRivers",
         "price": 1200,
-        "ev": -0.0314,
-        "fair_ex": 0.0745,
-        "books_ex": 0.0745,
+        "ev": -0.0333,
+        "fair_ex": 0.0744,
+        "books_ex": 0.0744,
         "n": 6
        },
        "model": 0.0774,
-       "books": 0.0712
+       "books": 0.0737
       }
      },
      {
       "player": "Danny Wolf",
       "player_first_basket": {
-       "fair": 0.0682,
+       "fair": 0.0659,
        "n": 7,
        "best": {
         "book": "fanduel",
         "book_name": "FanDuel",
-        "price": 1200,
-        "ev": -0.0989,
-        "fair_ex": 0.0693,
-        "books_ex": 0.0693,
+        "price": 1300,
+        "ev": -0.0314,
+        "fair_ex": 0.0692,
+        "books_ex": 0.0692,
         "n": 6
        },
        "model": 0.0391,
-       "books": 0.0682
+       "books": 0.0659
       }
      }
     ],
@@ -4480,161 +4490,161 @@
      {
       "player": "Stephen Curry",
       "player_first_basket": {
-       "fair": 0.1594,
+       "fair": 0.1615,
        "n": 7,
        "best": {
-        "book": "fanatics",
-        "book_name": "Fanatics",
-        "price": 525,
-        "ev": 0.006,
-        "fair_ex": 0.161,
-        "books_ex": 0.161,
+        "book": "betmgm",
+        "book_name": "BetMGM",
+        "price": 500,
+        "ev": -0.0209,
+        "fair_ex": 0.1632,
+        "books_ex": 0.1632,
         "n": 6
        }
       }
      },
      {
+      "player": "Charles Bassey",
+      "player_first_basket": {
+       "fair": 0.1333,
+       "n": 7,
+       "best": {
+        "book": "draftkings",
+        "book_name": "DraftKings",
+        "price": 640,
+        "ev": -0.006,
+        "fair_ex": 0.1343,
+        "books_ex": 0.1343,
+        "n": 6
+       },
+       "model": 0.0828,
+       "books": 0.1333
+      }
+     },
+     {
       "player": "Yaxel Lendeborg",
       "player_first_basket": {
-       "fair": 0.1317,
+       "fair": 0.1263,
        "n": 7,
        "best": {
         "book": "draftkings",
         "book_name": "DraftKings",
         "price": 680,
-        "ev": 0.0401,
-        "fair_ex": 0.1334,
-        "books_ex": 0.1334,
+        "ev": -0.0075,
+        "fair_ex": 0.1272,
+        "books_ex": 0.1272,
         "n": 6
        },
        "model": 0.0914,
-       "books": 0.1317
-      }
-     },
-     {
-      "player": "Charles Bassey",
-      "player_first_basket": {
-       "fair": 0.1293,
-       "n": 7,
-       "best": {
-        "book": "fanduel",
-        "book_name": "FanDuel",
-        "price": 650,
-        "ev": -0.0051,
-        "fair_ex": 0.1327,
-        "books_ex": 0.1327,
-        "n": 6
-       },
-       "model": 0.0828,
-       "books": 0.1293
+       "books": 0.1263
       }
      },
      {
       "player": "Brandin Podziemski",
       "player_first_basket": {
-       "fair": 0.1199,
-       "n": 6,
+       "fair": 0.1209,
+       "n": 7,
        "best": {
         "book": "betmgm",
         "book_name": "BetMGM",
         "price": 800,
-        "ev": 0.1073,
-        "fair_ex": 0.123,
-        "books_ex": 0.123,
-        "n": 5
+        "ev": 0.1149,
+        "fair_ex": 0.1239,
+        "books_ex": 0.1239,
+        "n": 6
        },
        "model": 0.1391,
-       "books": 0.1199
+       "books": 0.1209
       }
      },
      {
       "player": "Zion Williamson",
       "player_first_basket": {
-       "fair": 0.1172,
+       "fair": 0.1169,
        "n": 7,
        "best": {
         "book": "betmgm",
         "book_name": "BetMGM",
         "price": 750,
-        "ev": 0.0104,
-        "fair_ex": 0.1189,
-        "books_ex": 0.1189,
+        "ev": 0.0071,
+        "fair_ex": 0.1185,
+        "books_ex": 0.1185,
         "n": 6
        },
        "model": 0.1232,
-       "books": 0.1172
+       "books": 0.1169
       }
      },
      {
       "player": "Trey Murphy III",
       "player_first_basket": {
-       "fair": 0.1031,
-       "n": 7,
+       "fair": 0.1016,
+       "n": 6,
        "best": {
         "book": "fanduel",
         "book_name": "FanDuel",
         "price": 850,
-        "ev": 0.0109,
-        "fair_ex": 0.1064,
-        "books_ex": 0.1064,
-        "n": 6
+        "ev": -0.0051,
+        "fair_ex": 0.1047,
+        "books_ex": 0.1047,
+        "n": 5
        },
        "model": 0.1584,
-       "books": 0.1031
+       "books": 0.1016
       }
      },
      {
       "player": "Jeremiah Fears",
       "player_first_basket": {
-       "fair": 0.0996,
+       "fair": 0.0967,
        "n": 7,
        "best": {
-        "book": "draftkings",
-        "book_name": "DraftKings",
-        "price": 920,
-        "ev": 0.0272,
-        "fair_ex": 0.1007,
-        "books_ex": 0.1007,
+        "book": "fanduel",
+        "book_name": "FanDuel",
+        "price": 900,
+        "ev": -0.0056,
+        "fair_ex": 0.0994,
+        "books_ex": 0.0994,
         "n": 6
        },
        "model": 0.1305,
-       "books": 0.0996
+       "books": 0.0967
       }
      },
      {
       "player": "Draymond Green",
       "player_first_basket": {
-       "fair": 0.0796,
+       "fair": 0.0793,
        "n": 7,
        "best": {
         "book": "betrivers",
         "book_name": "BetRivers",
         "price": 1200,
-        "ev": 0.0457,
-        "fair_ex": 0.0804,
-        "books_ex": 0.0804,
+        "ev": 0.0404,
+        "fair_ex": 0.08,
+        "books_ex": 0.08,
         "n": 6
        },
        "model": 0.0435,
-       "books": 0.0796
+       "books": 0.0793
       }
      },
      {
       "player": "Yves Missi",
       "player_first_basket": {
-       "fair": 0.0701,
+       "fair": 0.0719,
        "n": 7,
        "best": {
-        "book": "fanduel",
-        "book_name": "FanDuel",
+        "book": "betrivers",
+        "book_name": "BetRivers",
         "price": 1300,
-        "ev": 0.0144,
+        "ev": 0.0148,
         "fair_ex": 0.0725,
         "books_ex": 0.0725,
         "n": 6
        },
        "model": 0.0651,
-       "books": 0.0701
+       "books": 0.0719
       }
      }
     ],
@@ -4664,7 +4674,7 @@
     }
    }
   ],
-  "scanned_at": "2026-12-07T16:31:22.365180+00:00",
+  "scanned_at": "2026-12-07T17:16:17.898580+00:00",
   "recent": [
    {
     "book": "draftkings",
