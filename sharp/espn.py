@@ -18,6 +18,8 @@ PATH = {"nba": "basketball/nba", "nfl": "football/nfl"}
 _s = requests.Session()
 _s.headers["User-Agent"] = "Mozilla/5.0 sharp-tracker"
 _cache: dict = {}
+KEEP = 90            # games kept per player (a full season)
+LOGS_VERSION = 2     # v2 rows carry team / opp / home
 
 
 def norm(name: str) -> str:
@@ -56,7 +58,16 @@ def box(sport: str, game_id: str) -> dict[str, dict]:
     """{normalized player name: {market: value}} for a finished game."""
     body = _get(f"{BASE}/{PATH[sport]}/summary", {"event": game_id})
     players: dict[str, dict] = {}
+    side = {}                                   # team id -> (name, "home"/"away")
+    for c in (((body.get("header") or {}).get("competitions") or [{}])[0]).get("competitors", []):
+        t = c.get("team") or {}
+        side[str(t.get("id"))] = (t.get("displayName", ""), c.get("homeAway"))
     for team in (body.get("boxscore") or {}).get("players", []):
+        tinfo = team.get("team") or {}
+        tid = str(tinfo.get("id"))
+        where = {"team": tinfo.get("displayName") or side.get(tid, ("", None))[0],
+                 "opp": next((n for k, (n, _) in side.items() if k != tid), ""),
+                 "home": side.get(tid, ("", None))[1] == "home"}
         for cat in team.get("statistics", []):
             labels = [str(x).upper() for x in (cat.get("labels") or cat.get("names") or [])]
             cname = (cat.get("name") or "").lower()
@@ -73,9 +84,12 @@ def box(sport: str, game_id: str) -> dict[str, dict]:
                     three = _num(str(st.get("3PT", "")).split("-")[0])
                     p.update({"player_points": pts, "player_rebounds": reb, "player_assists": ast,
                               "player_threes": three, "minutes": _num(st.get("MIN"))})
+                    p.update(where)
                     if None not in (pts, reb, ast):
                         p["player_points_rebounds_assists"] = pts + reb + ast
                 else:
+                    if cname in ("passing", "rushing", "receiving"):
+                        p.update(where)
                     if cname == "passing":
                         p["player_pass_yds"] = _num(st.get("YDS"))
                     elif cname == "rushing":
@@ -88,6 +102,9 @@ def box(sport: str, game_id: str) -> dict[str, dict]:
     if sport == "nfl":       # appeared in the box: missing categories are zero
         for p in players.values():
             # anytime TD = rushing + receiving TDs (passing TDs don't count)
+            if "team" not in p:              # defense/kicking only: not a prop player
+                p.clear()
+                continue
             p["player_anytime_td"] = p.pop("_rush_td", 0.0) + p.pop("_rec_td", 0.0)
             for k in ("player_pass_yds", "player_rush_yds", "player_reception_yds", "player_receptions"):
                 p.setdefault(k, 0.0)
@@ -145,10 +162,10 @@ def update_logs(logs: dict, sport: str, days: int, now: datetime) -> int:
                 continue
             for nm, st in b.items():
                 players.setdefault(nm, []).append({"date": g["date"], "game": g["id"], **st})
-                players[nm] = sorted(players[nm], key=lambda r: r["date"])[-25:]
+                players[nm] = sorted(players[nm], key=lambda r: r["date"])[-KEEP:]
             seen.add(g["id"])
             n += 1
-    logs["_games"] = sorted(seen)[-3000:]
+    logs["_games"] = sorted(seen)[-6000:]
     return n
 
 

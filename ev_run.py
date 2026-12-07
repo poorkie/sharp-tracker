@@ -15,7 +15,7 @@ from pathlib import Path
 
 import yaml
 
-from sharp import espn, ev, firstbasket, ladder, notify, scorers
+from sharp import espn, ev, firstbasket, ladder, notify, parlay, scorers
 
 ROOT = Path(__file__).parent
 log = logging.getLogger("ev")
@@ -61,6 +61,23 @@ def alert(new: list[dict], cfg: dict) -> None:
         body = f"{px} | fair {e['fair_p']:.0%} | {e['game']}, {start.strftime('%H:%M')} UTC\n\n{ev.write_up(e)}"
         notify.send(["ntfy"], title, body, "https://sharpersharp.com/#ev")
         e["alerted"] = True
+
+
+def parlay_alert(new: list[dict], state: dict, cfg: dict) -> None:
+    """One phone alert per new parlay ticket worth 10%+ expected return."""
+    if not os.environ.get("NTFY_TOPIC") or not cfg.get("alerts", True):
+        return
+    by_id = {l["id"]: l for l in state.get("legs", [])}
+    for t in new:
+        if t["ev"] < 0.10:
+            continue
+        legs = [by_id[i] for i in t["legs"] if i in by_id]
+        lines = [f"{l['player']} {l['side']} {l['line']:g} {l['stat']} ({l['fair_p']:.0%}; {l['ctx_line']})" for l in legs]
+        kind = "Power" if t["kind"] == "power" else "Flex"
+        title = f"Parlay: {t['app_name']} {t['n']}-pick {kind} (+{t['ev']:.0%} exp.)"
+        body = f"Cashes ~{t['cash_p']:.0%} of the time\n\n" + "\n".join(lines)
+        notify.send(["ntfy"], title, body, "https://sharpersharp.com/#parlay")
+        t["alerted"] = True
 
 
 def first_basket_model(state: dict, now: datetime):
@@ -143,12 +160,17 @@ def main():
     meta = load("ev_meta.json", {})
 
     # players' recent form from ESPN box scores (first run backfills)
+    if logs.get("_v") != espn.LOGS_VERSION:          # rows need team/opp/home: rebuild the season
+        logs = {"_v": espn.LOGS_VERSION}
     for sport in cfg.get("sports", ["nba", "nfl"]):
         days = 2 if logs.get(sport) else cfg.get("backfill_days", {}).get(sport, 21)
         log.info("%s: %d new games in form logs", sport, espn.update_logs(logs, sport, days, now))
 
     n = ev.grade(book, espn.actual)
     log.info("graded %d picks", n)
+    pstate = load("parlays.json", {})
+    log.info("parlays: graded %d legs/tickets", parlay.grade(pstate, espn.actual, now))
+    plegs = []
 
     key = os.environ.get("ODDS_API_KEY")
     novig = ev.novig_book() if not args.grade and key else {}
@@ -174,6 +196,11 @@ def main():
             meta.setdefault("scans", []).append({"at": now.isoformat(), "sport": sport, **info})
             meta["scans"] = meta["scans"][-200:]
             found = ev.find(events, now, novig, kalshi, pmus)
+            if not args.closing:
+                try:
+                    plegs += parlay.candidates(events, novig)
+                except Exception as ex:
+                    log.warning("parlay candidates: %s", ex)
             lads, rung_picks = ladder.build(events, kalshi, novig, ratios, pmus)
             ladders_all.extend(lads)
             found += rung_picks
@@ -192,6 +219,19 @@ def main():
             alert(new, cfg)
             log.info("%s: %d games, %d +EV legs, %d new; %s credits left",
                      sport, info["events"], len(found), len(new), info["remaining"])
+
+    try:
+        if plegs:
+            parlay.add_context(plegs, logs)
+            tickets = parlay.build(plegs)
+            new_t = parlay.record(pstate, plegs, tickets, now)
+            log.info("parlays: %d candidate legs (%d strong), %d tickets, %d new",
+                     len(plegs), sum(l["strong"] for l in plegs), len(tickets), len(new_t))
+            parlay_alert(new_t, pstate, cfg)
+        save("parlays.json", pstate)
+        (ROOT / "docs" / "parlay.json").write_text(json.dumps(parlay.site_data(pstate, now), indent=1))
+    except Exception:
+        log.exception("parlay builder failed (props scan unaffected)")
 
     run_scorers(cfg, now, key, scan=not args.grade and not args.closing and bool(key))
 
