@@ -1,0 +1,197 @@
+{
+ "updated": "2026-12-07T20:15:11.339670+00:00",
+ "open": [],
+ "recent": [],
+ "pool": [
+  {
+   "id": "47d21aa0e1-Isaac Okoro-player_rebounds-2.5-Over-prizepicks",
+   "sport": "nba",
+   "event_id": "47d21aa0e127c074ea66dd811163731b",
+   "game": "Brooklyn Nets @ Chicago Bulls",
+   "start": "2026-12-08T01:10:00Z",
+   "player": "Isaac Okoro",
+   "market": "player_rebounds",
+   "stat": "Rebounds",
+   "line": 2.5,
+   "side": "Over",
+   "app": "prizepicks",
+   "app_name": "PrizePicks",
+   "fair_p": 0.538,
+   "score": 2,
+   "against": [],
+   "ctx_line": "L10 7/10 \u00b7 season 10/21 \u00b7 home 4/11 \u00b7 vs opp 1/1 \u00b7 opp D -4% vs usual (6th toughest) \u00b7 proj 3.2",
+   "strong": true,
+   "l10": {
+    "hits": 7,
+    "n": 10,
+    "pct": 0.7
+   },
+   "season": {
+    "hits": 10,
+    "n": 21,
+    "pct": 0.476
+   },
+   "vs_opp": {
+    "hits": 1,
+    "n": 1,
+    "pct": 1.0,
+    "vals": [
+     3.0
+    ]
+   },
+   "split": {
+    "hits": 4,
+    "n": 11,
+    "pct": 0.364
+   },
+   "home": true,
+   "opp": "Brooklyn Nets",
+   "defense": {
+    "f": 0.961,
+    "n": 21,
+    "rank": 6,
+    "of": 30,
+    "team": "Brooklyn Nets"
+   },
+   "proj": 3.2,
+   "last": [
+    4.0,
+    3.0,
+    2.0,
+    5.0,
+    0.0
+   ],
+   "avg": 2.6,
+   "avg10": 3.8,
+   "signals": {
+    "l10": true,
+    "season": false,
+    "proj": true,
+    "matchup": false
+   },
+   "found_at": "2026-12-07T20:15:11.339670+00:00",
+   "result": null,
+   "actual": null
+  }
+ ],
+ "tickets": {
+  "n": 0,
+  "w": 0,
+  "units": 0,
+  "roi": null
+ },
+ "legs_by_score": {
+  "0": {
+   "n": 0,
+   "w": 0,
+   "hit": null,
+   "expected": null,
+   "pending": 4
+  },
+  "1": {
+   "n": 0,
+   "w": 0,
+   "hit": null,
+   "expected": null,
+   "pending": 1
+  },
+  "2": {
+   "n": 0,
+   "w": 0,
+   "hit": null,
+   "expected": null,
+   "pending": 1
+  },
+  "3": {
+   "n": 0,
+   "w": 0,
+   "hit": null,
+   "expected": null,
+   "pending": 2
+  },
+  "4": {
+   "n": 0,
+   "w": 0,
+   "hit": null,
+   "expected": null,
+   "pending": 1
+  }
+ },
+ "legs_strong": {
+  "n": 0,
+  "w": 0,
+  "hit": null,
+  "expected": null,
+  "pending": 1
+ },
+ "legs_weak": {
+  "n": 0,
+  "w": 0,
+  "hit": null,
+  "expected": null,
+  "pending": 0
+ },
+ "rules": {
+  "min_fair": 0.535,
+  "min_score": 2,
+  "payouts": {
+   "prizepicks": {
+    "power": {
+     "2": 3,
+     "3": 6,
+     "4": 10,
+     "5": 20,
+     "6": 37.5
+    },
+    "flex": {
+     "3": {
+      "3": 3,
+      "2": 1
+     },
+     "4": {
+      "4": 6,
+      "3": 1.5
+     },
+     "5": {
+      "5": 10,
+      "4": 2,
+      "3": 0.4
+     },
+     "6": {
+      "6": 25,
+      "5": 2,
+      "4": 0.4
+     }
+    }
+   },
+   "underdog": {
+    "power": {
+     "2": 3.5,
+     "3": 6.5,
+     "4": 10,
+     "5": 20,
+     "6": 35
+    },
+    "flex": {
+     "3": {
+      "3": 3.25,
+      "2": 1.09
+     },
+     "4": {
+      "4": 6,
+      "3": 1.5
+     },
+     "5": {
+      "5": 10,
+      "4": 2.5
+     },
+     "6": {
+      "6": 25,
+      "5": 2.6,
+      "4": 0.25
+     }
+    }
+   }
+  }
+ }
+}
