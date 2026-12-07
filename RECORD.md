@@ -1,18 +1,18 @@
 # Sharp Tracker: graded record
 
-Updated 2026-12-07 20:40 UTC. Every alert is logged at the price when it fired and graded automatically, losses included. CLV = price at game start minus alert price; consistently positive CLV is the strongest sign of real edge.
+Updated 2026-12-07 20:50 UTC. Every alert is logged at the price when it fired and graded automatically, losses included. CLV = price at game start minus alert price; consistently positive CLV is the strongest sign of real edge.
 
 ## Overall
 | | Record | Units ($100 = 1u) | ROI | Avg CLV | Beat close | Pending |
 |---|---|---|---|---|---|---|
-| All alerts | 84-78 | -1.33u | -0.8% | -0.2¢ | 35% | 5 |
+| All alerts | 84-78 | -1.33u | -0.8% | -0.2¢ | 35% | 6 |
 
 ## By signal
 | | Record | Units ($100 = 1u) | ROI | Avg CLV | Beat close | Pending |
 |---|---|---|---|---|---|---|
 | CONSENSUS | 5-5 | -1.90u | -19.0% | +0.4¢ | 30% | 0 |
 | ELITE | 9-12 | -5.00u | -23.8% | -0.6¢ | 29% | 0 |
-| ELITE_CONSENSUS | 70-61 | +5.58u | +4.3% | -0.2¢ | 36% | 5 |
+| ELITE_CONSENSUS | 70-61 | +5.58u | +4.3% | -0.2¢ | 36% | 6 |
 
 ## By sport
 | | Record | Units ($100 = 1u) | ROI | Avg CLV | Beat close | Pending |
@@ -22,7 +22,7 @@ Updated 2026-12-07 20:40 UTC. Every alert is logged at the price when it fired a
 | CFB | 1-0 | +1.60u | +159.7% | +4.0¢ | 100% | 0 |
 | DOTA2 | 0-1 | -1.00u | -100.0% | +0.0¢ | 0% | 1 |
 | LOL | 1-0 | +1.67u | +166.7% | +1.0¢ | 100% | 0 |
-| NBA | 49-41 | +6.50u | +7.2% | -0.3¢ | 44% | 4 |
+| NBA | 49-41 | +6.50u | +7.2% | -0.3¢ | 44% | 5 |
 | NFL | 22-23 | -7.22u | -16.1% | -0.1¢ | 22% | 0 |
 | NHL | 8-12 | -5.35u | -26.7% | -0.4¢ | 20% | 0 |
 | WTA | 1-0 | +1.53u | +153.2% | +0.0¢ | 0% | 0 |
@@ -30,6 +30,7 @@ Updated 2026-12-07 20:40 UTC. Every alert is logged at the price when it fired a
 ## Last 50 alerts
 | Alerted (UTC) | Sport | Pick | Entry | Close | Books fair | Sharps | Result |
 |---|---|---|---|---|---|---|---|
+| 2026-12-07 20:50 | NBA | [Warriors -3.5: Warriors vs. Pelicans](https://polymarket.com/event/nba-gsw-nop-2026-12-07) | 0.47 | 0.47 | – | 3 / $5,543 | pending |
 | 2026-12-07 20:22 | NBA | [Under 230.5: Warriors vs. Pelicans](https://polymarket.com/event/nba-gsw-nop-2026-12-07) | 0.36 | 0.38 | – | 5 / $2,335 | pending |
 | 2026-12-07 14:00 | DOTA2 | [Team Spirit: Dota 2: OG vs Team Spirit (BO3) - DreamLeague Group Stage](https://polymarket.com/event/dota2-og-ts8-2026-12-07) | 0.69 | 0.69 | – | 3 / $4,961 | pending |
 | 2026-12-07 14:00 | NBA | [Nets: Nets vs. Bulls](https://polymarket.com/event/nba-bkn-chi-2026-12-07) | 0.40 | 0.41 | 41% | 4 / $4,499 | pending |
@@ -79,4 +80,3 @@ Updated 2026-12-07 20:40 UTC. Every alert is logged at the price when it fired a
 | 2026-12-01 13:50 | NBA | [Pacers +3.5: Pacers vs. Cavaliers](https://polymarket.com/event/nba-ind-cle-2026-12-01) | 0.51 | 0.56 | – | 4 / $8,247 | WIN (+98) |
 | 2026-12-01 12:40 | NBA | [Rockets -6.5: Raptors vs. Rockets](https://polymarket.com/event/nba-tor-hou-2026-12-01) | 0.48 | 0.47 | – | 3 / $2,004 | LOSS (-100) |
 | 2026-12-01 09:50 | NBA | [Grizzlies: Grizzlies vs. 76ers](https://polymarket.com/event/nba-mem-phi-2026-12-01) | 0.34 | 0.39 | 35% | 7 / $8,248 | LOSS (-100) |
-| 2026-12-01 00:20 | NFL | [Under 42.5: Panthers vs. Buccaneers](https://polymarket.com/event/nfl-car-tb-2026-12-01) | 0.46 | 0.46 | – | 4 / $2,340 | LOSS (-100) |
