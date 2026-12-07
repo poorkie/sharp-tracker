@@ -1,6 +1,7 @@
 """Parlay builder for pick'em apps (PrizePicks, Underdog).
 
-A leg makes the cut only when two independent things agree:
+A leg qualifies on price; matchup context is shown with it (see below).
+Originally a leg needed two things to agree:
   1. Price: the sharp books' no-vig chance for that side, at that app's exact
      line, is at least 55% (the pick'em break-even is 54.2% for a 5-6 pick
      flex and 57.7% for a 2-pick power play).
@@ -28,7 +29,7 @@ from . import ev, matchup
 log = logging.getLogger(__name__)
 
 APPS = {"prizepicks": "PrizePicks", "underdog": "Underdog"}
-MIN_FAIR = 0.55          # leg's sharp no-vig chance
+MIN_FAIR = 0.535         # leg's sharp no-vig chance (tickets still need positive expected return)
 LOG_FAIR = 0.53          # log legs from here for the record (even if not used)
 MIN_SCORE = 2
 # Standard payouts (multiplier of the entry) by number of legs, then by legs hit.
@@ -79,7 +80,9 @@ def add_context(legs: list[dict], logs: dict) -> None:
         lg["score"] = c.get("score", 0)
         lg["against"] = c.get("against", [])
         lg["ctx_line"] = matchup.summary_line(c, lg)
-        lg["strong"] = lg["fair_p"] >= MIN_FAIR and lg["score"] >= MIN_SCORE and not lg["against"]
+        # Price decides. The season backtest (PARLAY_BT.md, 16,732 Kalshi props) found matchup and
+        # hit-rate signals add nothing beyond the market price, so they're shown, not required.
+        lg["strong"] = lg["fair_p"] >= MIN_FAIR
 
 
 def _dist(ps: list[float]) -> list[float]:

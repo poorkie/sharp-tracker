@@ -144,10 +144,10 @@ footer{color:var(--dim);font-size:12px;margin-top:40px;border-top:1px solid var(
 
   <section id="tab-parlay" class="hide">
     <div class="stats" id="parlay-stats"></div>
-    <p class="note"><b>How tickets are built.</b> A leg makes it in only when <b>two separate checks agree</b>. <b>Price:</b> the sharp books (Pinnacle, Circa, FanDuel, liquid Novig) give that side at least a <b>55%</b> chance at your app's exact line. <b>Context:</b> at least 2 of 4 signals point the same way: hit the line in 6+ of his last 10, hit it in 55%+ of games this season, our projection (recent average × how much this opponent gives up) clears the line, and the opponent gives up 3%+ more (or less, for Unders) than usual. A leg is dropped if anything is strongly against it: a cold streak, a tough defense, or falling minutes. Tickets use <b>one leg per game</b> (legs from one game rise and fall together) and the app's standard payouts. <b>Exp. return</b> is per $1 staked, assuming the sharp prices are right. Every leg is graded, so the record below shows whether the matchup checks add anything beyond the price.</p>
+    <p class="note"><b>How tickets are built.</b> Legs are picked on <b>price</b>: the sharp books (Pinnacle, Circa, FanDuel, liquid Novig) give that side a better chance than your app's line needs. Tickets combine the best of them, <b>one leg per game</b> (legs from one game rise and fall together), at each app's standard payouts, and are shown only when the <b>expected return</b> (per $1, if the sharp prices are right) is positive. Each leg also shows its <b>matchup and hit-rate context</b>: last 10, season, home/road, vs this opponent, the opponent's defense for that stat, and a projection. A season backtest of 16,732 Kalshi props found those checks don't beat the price on their own, so they're there to read, not to filter. The record below keeps testing that on PrizePicks and Underdog lines.</p>
     <h2>Today's tickets</h2>
     <div class="cards" id="parlay-open"></div>
-    <h2>Build your own: legs that pass both checks</h2>
+    <h2>Build your own: every leg with a price edge</h2>
     <div class="tw"><table id="parlay-pool"></table></div>
     <h2>Do the matchup checks help? Legs by signal score</h2>
     <p class="note">Same sharp-price filter, split by how many of the 4 matchup/hit-rate signals agreed. If the checks add value, higher scores should beat their <b>expected</b> hit rate by more.</p>
@@ -634,7 +634,7 @@ function renderParlay() {
       <div class="pick"><div class="team">${tk.n}-pick ${tk.kind === "power" ? (tk.app === "underdog" ? "Standard" : "Power") : "Flex"}</div>
       <div class="px">Exp. return <span class="${tk.ev > 0 ? "pos" : "neg"}">${tk.ev > 0 ? "+" : ""}${(tk.ev * 100).toFixed(1)}%</span> · cashes ~${(tk.cash_p * 100).toFixed(0)}%</div></div>
       ${(tk.legs_full || []).map(legBlock).join("")}</div>`).join("") ||
-    `<div class="empty"><b>No ticket today</b>Not enough legs passed both checks across different games. That's the filter doing its job: no ticket beats a bad ticket.</div>`;
+    `<div class="empty"><b>No ticket today</b>Not enough well-priced legs across different games to make a ticket with a positive expected return yet. Lines are checked again at the next scan.</div>`;
   $("#parlay-pool").innerHTML = `<tr><th>Leg</th><th>App</th><th>Fair</th><th>Signals</th><th>L10</th><th>Season</th><th>Home/road</th><th>Vs opp</th><th>Proj</th><th>Game</th></tr>` +
     ((PL.pool || []).map(l => `<tr><td>${esc(legTxt(l))}</td><td>${esc(l.app_name)}</td><td>${(l.fair_p * 100).toFixed(1)}%</td><td>${l.score}/4</td>
       <td>${frac(l.l10)}</td><td>${frac(l.season)}</td><td>${frac(l.split)}</td><td>${frac(l.vs_opp)}</td><td>${l.proj ?? "–"}</td>
