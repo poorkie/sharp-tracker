@@ -79948,7 +79948,7 @@
   }
  },
  "0x3122bb5f1365e327e51c04213207dc107ecf6141": {
-  "graded_at": "2026-12-01T13:40:19.903798+00:00",
+  "graded_at": "2026-12-08T13:50:25.626570+00:00",
   "grades": {
    "atp": {
     "avg_price": 0.669,
@@ -79964,16 +79964,16 @@
     "tier": "NONE"
    },
    "dota2": {
-    "avg_price": 0.605,
-    "hit_edge": 0.01,
-    "hit_rate": 0.615,
-    "n": 13,
-    "pnl": -5340.13,
-    "roi": -0.2319,
-    "shrunk_roi": -0.0795,
+    "avg_price": 0.597,
+    "hit_edge": 0.003,
+    "hit_rate": 0.6,
+    "n": 15,
+    "pnl": -5394.75,
+    "roi": -0.2109,
+    "shrunk_roi": -0.0793,
     "sport": "dota2",
-    "staked": 23028.62,
-    "t_stat": -0.13,
+    "staked": 25583.1,
+    "t_stat": -0.34,
     "tier": "NONE"
    },
    "epl": {
@@ -79987,6 +79987,19 @@
     "sport": "epl",
     "staked": 695.99,
     "t_stat": 0.0,
+    "tier": "NONE"
+   },
+   "lol": {
+    "avg_price": 0.635,
+    "hit_edge": -0.035,
+    "hit_rate": 0.6,
+    "n": 5,
+    "pnl": 816.0,
+    "roi": 0.3084,
+    "shrunk_roi": 0.0076,
+    "sport": "lol",
+    "staked": 2646.0,
+    "t_stat": 0.78,
     "tier": "NONE"
    }
   }
@@ -120777,6 +120790,50 @@
     "sport": "wta",
     "staked": 439.96,
     "t_stat": 3.66,
+    "tier": "NONE"
+   }
+  }
+ },
+ "0x4d3bdc04fba353e71c98f6fa8636c822d82393d2": {
+  "graded_at": "2026-12-08T13:50:25.626570+00:00",
+  "grades": {
+   "nba": {
+    "avg_price": 0.6,
+    "hit_edge": 0.067,
+    "hit_rate": 0.667,
+    "n": 3,
+    "pnl": -1075.72,
+    "roi": -0.2111,
+    "shrunk_roi": -0.0426,
+    "sport": "nba",
+    "staked": 5095.02,
+    "t_stat": -0.27,
+    "tier": "NONE"
+   },
+   "nfl": {
+    "avg_price": 0.51,
+    "hit_edge": 0.49,
+    "hit_rate": 1.0,
+    "n": 1,
+    "pnl": 622.45,
+    "roi": 0.961,
+    "shrunk_roi": -0.0058,
+    "sport": "nfl",
+    "staked": 647.72,
+    "t_stat": 0.0,
+    "tier": "NONE"
+   },
+   "nhl": {
+    "avg_price": 0.53,
+    "hit_edge": -0.53,
+    "hit_rate": 0.0,
+    "n": 1,
+    "pnl": -194.55,
+    "roi": -1.0002,
+    "shrunk_roi": -0.0537,
+    "sport": "nhl",
+    "staked": 194.51,
+    "t_stat": 0.0,
     "tier": "NONE"
    }
   }
