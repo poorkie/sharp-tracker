@@ -1,5 +1,5 @@
 {
- "credits_remaining": 14681,
+ "credits_remaining": 14625,
  "dispersion": {
   "player_anytime_td": 1.0,
   "player_assists": 1.14,
@@ -14,82 +14,98 @@
  },
  "ladders": [
   {
-   "best_ev": 0.1026,
-   "game": "Boston Celtics @ Atlanta Hawks",
-   "main_line": 25.5,
-   "main_p": 0.5213,
-   "market": "player_points",
-   "mean": 26.8,
-   "player": "Jayson Tatum",
+   "best_ev": 0.0688,
+   "game": "San Antonio Spurs @ Memphis Grizzlies",
+   "main_line": 1.5,
+   "main_p": 0.3416,
+   "market": "player_threes",
+   "mean": 1.22,
+   "player": "Taylor Hendricks",
    "rungs": [
     {
      "book": {
-      "book": "betrivers",
-      "p": 0.8077,
-      "price": -420
+      "book": "draftkings",
+      "p": 0.6667,
+      "price": -200
      },
-     "fair": 0.7853,
-     "kalshi": {
-      "buy": false,
-      "cost": 0.8208,
-      "ev": -0.0433,
-      "size": 42.93
-     },
-     "line": 19.5,
-     "x": 20
-    },
-    {
-     "book": {
-      "book": "fanduel",
-      "p": 0.6,
-      "price": -150
-     },
-     "fair": 0.5671,
-     "kalshi": {
-      "buy": false,
-      "cost": 0.6168,
-      "ev": -0.0806,
-      "size": 52.74
-     },
-     "line": 24.5,
-     "x": 25
-    },
-    {
-     "book": {
-      "book": "fanduel",
-      "p": 0.3448,
-      "price": 190
-     },
-     "fair": 0.3499,
-     "kalshi": {
-      "buy": false,
-      "cost": 0.3659,
-      "ev": -0.0437,
-      "size": 1259.3
-     },
-     "line": 29.5,
-     "x": 30
-    },
-    {
-     "book": {
-      "book": "fanduel",
-      "p": 0.1724,
-      "price": 480
-     },
-     "fair": 0.1868,
+     "fair": 0.6908,
      "kalshi": {
       "buy": true,
-      "cost": 0.1694,
-      "ev": 0.1026,
-      "size": 412.16
+      "cost": 0.6463,
+      "ev": 0.0688,
+      "size": 31.5
      },
-     "line": 34.5,
-     "x": 35
+     "line": 0.5,
+     "x": 1
+    },
+    {
+     "book": {
+      "book": "fanduel",
+      "p": 0.3175,
+      "price": 215
+     },
+     "fair": 0.3414,
+     "kalshi": {
+      "buy": false,
+      "cost": 0.3352,
+      "ev": 0.0186,
+      "size": 32.0
+     },
+     "line": 1.5,
+     "x": 2
+    },
+    {
+     "book": {
+      "book": "fanduel",
+      "p": 0.137,
+      "price": 630
+     },
+     "fair": 0.1312,
+     "kalshi": {
+      "buy": false,
+      "cost": 0.1484,
+      "ev": -0.1159,
+      "size": 5.6
+     },
+     "line": 2.5,
+     "x": 3
+    },
+    {
+     "book": {
+      "book": "fanduel",
+      "p": 0.0625,
+      "price": 1500
+     },
+     "fair": 0.0417,
+     "kalshi": {
+      "buy": false,
+      "cost": 0.0639,
+      "ev": -0.348,
+      "size": 3.84
+     },
+     "line": 3.5,
+     "x": 4
+    },
+    {
+     "book": {
+      "book": "draftkings",
+      "p": 0.0333,
+      "price": 2900
+     },
+     "fair": 0.0114,
+     "kalshi": {
+      "buy": false,
+      "cost": 0.0427,
+      "ev": -0.7331,
+      "size": 0.4
+     },
+     "line": 4.5,
+     "x": 5
     }
    ],
    "sport": "nba",
-   "start": "2026-12-09T00:10:00Z",
-   "stat": "Points"
+   "start": "2026-12-09T02:40:00Z",
+   "stat": "3-Pointers"
   }
  ],
  "scans": [
@@ -530,12 +546,24 @@
    "events": 0,
    "remaining": 14681,
    "sport": "nfl"
+  },
+  {
+   "at": "2026-12-08T22:11:31.149825+00:00",
+   "events": 2,
+   "remaining": 14625,
+   "sport": "nba"
+  },
+  {
+   "at": "2026-12-08T22:11:31.149825+00:00",
+   "events": 0,
+   "remaining": 14625,
+   "sport": "nfl"
   }
  ],
  "slots_done": {
   "closing": "2026-12-07",
   "grade": "2026-12-08",
   "morning": "2026-12-08",
-  "pretip": "2026-12-07"
+  "pretip": "2026-12-08"
  }
 }

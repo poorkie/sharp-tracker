@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T16:31:45.530388+00:00",
+ "updated": "2026-12-08T22:11:31.149825+00:00",
  "open": [],
  "near": [
   {
@@ -8,35 +8,102 @@
    "kind": "power",
    "n": 2,
    "legs": [
-    "d227a4aed4-Jordan Walsh-player_threes-0.5-Over-prizepicks",
-    "c3b57d1696-Keldon Johnson-player_points-6.5-Over-prizepicks"
+    "d227a4aed4-Kingston Flemings-player_rebounds-3.5-Under-prizepicks",
+    "c3b57d1696-De'Aaron Fox-player_rebounds-3.5-Over-prizepicks"
    ],
-   "ev": -0.1262,
-   "cash_p": 0.2913,
+   "ev": -0.1413,
+   "cash_p": 0.2862,
    "start": "2026-12-09T00:10:00Z",
    "legs_full": [
     {
-     "id": "d227a4aed4-Jordan Walsh-player_threes-0.5-Over-prizepicks",
+     "id": "d227a4aed4-Kingston Flemings-player_rebounds-3.5-Under-prizepicks",
      "sport": "nba",
      "event_id": "d227a4aed470de9d15141e0e5fd3191e",
      "game": "Boston Celtics @ Atlanta Hawks",
      "start": "2026-12-09T00:10:00Z",
-     "player": "Jordan Walsh",
-     "market": "player_threes",
-     "stat": "3-Pointers",
-     "line": 0.5,
+     "player": "Kingston Flemings",
+     "market": "player_rebounds",
+     "stat": "Rebounds",
+     "line": 3.5,
+     "side": "Under",
+     "app": "prizepicks",
+     "app_name": "PrizePicks",
+     "fair_p": 0.533,
+     "score": 4,
+     "against": [],
+     "ctx_line": "L10 6/10 \u00b7 season 11/18 \u00b7 home 5/9 \u00b7 vs opp 1/1 \u00b7 opp D -4% vs usual (6th toughest) \u00b7 proj 3",
+     "strong": false,
+     "l10": {
+      "hits": 6,
+      "n": 10,
+      "pct": 0.6
+     },
+     "season": {
+      "hits": 11,
+      "n": 18,
+      "pct": 0.611
+     },
+     "vs_opp": {
+      "hits": 1,
+      "n": 1,
+      "pct": 1.0,
+      "vals": [
+       3.0
+      ]
+     },
+     "split": {
+      "hits": 5,
+      "n": 9,
+      "pct": 0.556
+     },
+     "home": true,
+     "opp": "Boston Celtics",
+     "defense": {
+      "f": 0.959,
+      "n": 23,
+      "rank": 6,
+      "of": 30,
+      "team": "Boston Celtics"
+     },
+     "proj": 3.0,
+     "last": [
+      3.0,
+      2.0,
+      4.0,
+      5.0,
+      6.0
+     ],
+     "avg": 3.1,
+     "avg10": 3.2,
+     "signals": {
+      "l10": true,
+      "season": true,
+      "proj": true,
+      "matchup": true
+     }
+    },
+    {
+     "id": "c3b57d1696-De'Aaron Fox-player_rebounds-3.5-Over-prizepicks",
+     "sport": "nba",
+     "event_id": "c3b57d1696c9a70238a581ec77f73205",
+     "game": "San Antonio Spurs @ Memphis Grizzlies",
+     "start": "2026-12-09T02:40:00Z",
+     "player": "De'Aaron Fox",
+     "market": "player_rebounds",
+     "stat": "Rebounds",
+     "line": 3.5,
      "side": "Over",
      "app": "prizepicks",
      "app_name": "PrizePicks",
-     "fair_p": 0.5466,
-     "score": 1,
+     "fair_p": 0.537,
+     "score": 0,
      "against": [],
-     "ctx_line": "L10 4/10 \u00b7 season 10/21 \u00b7 road 5/13 \u00b7 opp D -1% vs usual (13th toughest) \u00b7 proj 0.9",
+     "ctx_line": "L10 5/10 \u00b7 season 10/21 \u00b7 road 4/8 \u00b7 opp D -4% vs usual (7th toughest) \u00b7 proj 3.7",
      "strong": true,
      "l10": {
-      "hits": 4,
+      "hits": 5,
       "n": 10,
-      "pct": 0.4
+      "pct": 0.5
      },
      "season": {
       "hits": 10,
@@ -45,95 +112,33 @@
      },
      "vs_opp": null,
      "split": {
-      "hits": 5,
-      "n": 13,
-      "pct": 0.385
-     },
-     "home": false,
-     "opp": "Atlanta Hawks",
-     "defense": {
-      "f": 0.989,
-      "n": 22,
-      "rank": 13,
-      "of": 30,
-      "team": "Atlanta Hawks"
-     },
-     "proj": 0.9,
-     "last": [
-      0.0,
-      0.0,
-      2.0,
-      0.0,
-      3.0
-     ],
-     "avg": 0.8,
-     "avg10": 0.9,
-     "signals": {
-      "l10": false,
-      "season": false,
-      "proj": true,
-      "matchup": false
-     }
-    },
-    {
-     "id": "c3b57d1696-Keldon Johnson-player_points-6.5-Over-prizepicks",
-     "sport": "nba",
-     "event_id": "c3b57d1696c9a70238a581ec77f73205",
-     "game": "San Antonio Spurs @ Memphis Grizzlies",
-     "start": "2026-12-09T02:40:00Z",
-     "player": "Keldon Johnson",
-     "market": "player_points",
-     "stat": "Points",
-     "line": 6.5,
-     "side": "Over",
-     "app": "prizepicks",
-     "app_name": "PrizePicks",
-     "fair_p": 0.5329,
-     "score": 3,
-     "against": [
-      "minutes down (20 last 5 vs 23.6)"
-     ],
-     "ctx_line": "L10 6/10 \u00b7 season 16/24 \u00b7 road 8/11 \u00b7 opp D -3% vs usual (7th toughest) \u00b7 proj 7.8",
-     "strong": false,
-     "l10": {
-      "hits": 6,
-      "n": 10,
-      "pct": 0.6
-     },
-     "season": {
-      "hits": 16,
-      "n": 24,
-      "pct": 0.667
-     },
-     "vs_opp": null,
-     "split": {
-      "hits": 8,
-      "n": 11,
-      "pct": 0.727
+      "hits": 4,
+      "n": 8,
+      "pct": 0.5
      },
      "home": false,
      "opp": "Memphis Grizzlies",
      "defense": {
-      "f": 0.975,
+      "f": 0.961,
       "n": 24,
       "rank": 7,
       "of": 30,
       "team": "Memphis Grizzlies"
      },
-     "proj": 7.8,
+     "proj": 3.7,
      "last": [
+      5.0,
+      0.0,
+      4.0,
       3.0,
-      9.0,
-      16.0,
-      2.0,
-      8.0
+      10.0
      ],
-     "avg": 8.4,
-     "avg10": 7.7,
+     "avg": 4.0,
+     "avg10": 3.7,
      "signals": {
-      "l10": true,
-      "season": true,
-      "proj": true,
+      "l10": false,
+      "season": false,
+      "proj": false,
       "matchup": false
      }
     }
@@ -143,27 +148,153 @@
  "recent": [],
  "pool": [
   {
-   "id": "d227a4aed4-Jordan Walsh-player_threes-0.5-Over-prizepicks",
-   "sport": "nba",
+   "actual": null,
+   "against": [],
+   "app": "prizepicks",
+   "app_name": "PrizePicks",
+   "avg": 0.8,
+   "avg10": 0.9,
+   "ctx_line": "L10 4/10 \u00b7 season 10/21 \u00b7 road 5/13 \u00b7 opp D -1% vs usual (13th toughest) \u00b7 proj 0.9",
+   "defense": {
+    "f": 0.989,
+    "n": 22,
+    "of": 30,
+    "rank": 13,
+    "team": "Atlanta Hawks"
+   },
    "event_id": "d227a4aed470de9d15141e0e5fd3191e",
+   "fair_p": 0.5466,
+   "found_at": "2026-12-08T16:31:45.530388+00:00",
    "game": "Boston Celtics @ Atlanta Hawks",
-   "start": "2026-12-09T00:10:00Z",
-   "player": "Jordan Walsh",
-   "market": "player_threes",
-   "stat": "3-Pointers",
+   "home": false,
+   "id": "d227a4aed4-Jordan Walsh-player_threes-0.5-Over-prizepicks",
+   "l10": {
+    "hits": 4,
+    "n": 10,
+    "pct": 0.4
+   },
+   "last": [
+    0.0,
+    0.0,
+    2.0,
+    0.0,
+    3.0
+   ],
    "line": 0.5,
+   "market": "player_threes",
+   "opp": "Atlanta Hawks",
+   "player": "Jordan Walsh",
+   "proj": 0.9,
+   "result": null,
+   "score": 1,
+   "season": {
+    "hits": 10,
+    "n": 21,
+    "pct": 0.476
+   },
+   "side": "Over",
+   "signals": {
+    "l10": false,
+    "matchup": false,
+    "proj": true,
+    "season": false
+   },
+   "split": {
+    "hits": 5,
+    "n": 13,
+    "pct": 0.385
+   },
+   "sport": "nba",
+   "start": "2026-12-09T00:10:00Z",
+   "stat": "3-Pointers",
+   "strong": true,
+   "vs_opp": null
+  },
+  {
+   "actual": null,
+   "against": [],
+   "app": "underdog",
+   "app_name": "Underdog",
+   "avg": 0.8,
+   "avg10": 0.9,
+   "ctx_line": "L10 4/10 \u00b7 season 10/21 \u00b7 road 5/13 \u00b7 opp D -1% vs usual (13th toughest) \u00b7 proj 0.9",
+   "defense": {
+    "f": 0.989,
+    "n": 22,
+    "of": 30,
+    "rank": 13,
+    "team": "Atlanta Hawks"
+   },
+   "event_id": "d227a4aed470de9d15141e0e5fd3191e",
+   "fair_p": 0.5466,
+   "found_at": "2026-12-08T16:31:45.530388+00:00",
+   "game": "Boston Celtics @ Atlanta Hawks",
+   "home": false,
+   "id": "d227a4aed4-Jordan Walsh-player_threes-0.5-Over-underdog",
+   "l10": {
+    "hits": 4,
+    "n": 10,
+    "pct": 0.4
+   },
+   "last": [
+    0.0,
+    0.0,
+    2.0,
+    0.0,
+    3.0
+   ],
+   "line": 0.5,
+   "market": "player_threes",
+   "opp": "Atlanta Hawks",
+   "player": "Jordan Walsh",
+   "proj": 0.9,
+   "result": null,
+   "score": 1,
+   "season": {
+    "hits": 10,
+    "n": 21,
+    "pct": 0.476
+   },
+   "side": "Over",
+   "signals": {
+    "l10": false,
+    "matchup": false,
+    "proj": true,
+    "season": false
+   },
+   "split": {
+    "hits": 5,
+    "n": 13,
+    "pct": 0.385
+   },
+   "sport": "nba",
+   "start": "2026-12-09T00:10:00Z",
+   "stat": "3-Pointers",
+   "strong": true,
+   "vs_opp": null
+  },
+  {
+   "id": "c3b57d1696-De'Aaron Fox-player_rebounds-3.5-Over-prizepicks",
+   "sport": "nba",
+   "event_id": "c3b57d1696c9a70238a581ec77f73205",
+   "game": "San Antonio Spurs @ Memphis Grizzlies",
+   "start": "2026-12-09T02:40:00Z",
+   "player": "De'Aaron Fox",
+   "market": "player_rebounds",
+   "stat": "Rebounds",
+   "line": 3.5,
    "side": "Over",
    "app": "prizepicks",
    "app_name": "PrizePicks",
-   "fair_p": 0.5466,
-   "score": 1,
+   "fair_p": 0.537,
+   "score": 0,
    "against": [],
-   "ctx_line": "L10 4/10 \u00b7 season 10/21 \u00b7 road 5/13 \u00b7 opp D -1% vs usual (13th toughest) \u00b7 proj 0.9",
+   "ctx_line": "L10 5/10 \u00b7 season 10/21 \u00b7 road 4/8 \u00b7 opp D -4% vs usual (7th toughest) \u00b7 proj 3.7",
    "strong": true,
    "l10": {
-    "hits": 4,
+    "hits": 5,
     "n": 10,
-    "pct": 0.4
+    "pct": 0.5
    },
    "season": {
     "hits": 10,
@@ -172,99 +303,36 @@
    },
    "vs_opp": null,
    "split": {
-    "hits": 5,
-    "n": 13,
-    "pct": 0.385
-   },
-   "home": false,
-   "opp": "Atlanta Hawks",
-   "defense": {
-    "f": 0.989,
-    "n": 22,
-    "rank": 13,
-    "of": 30,
-    "team": "Atlanta Hawks"
-   },
-   "proj": 0.9,
-   "last": [
-    0.0,
-    0.0,
-    2.0,
-    0.0,
-    3.0
-   ],
-   "avg": 0.8,
-   "avg10": 0.9,
-   "signals": {
-    "l10": false,
-    "season": false,
-    "proj": true,
-    "matchup": false
-   },
-   "found_at": "2026-12-08T16:31:45.530388+00:00",
-   "result": null,
-   "actual": null
-  },
-  {
-   "id": "d227a4aed4-Jordan Walsh-player_threes-0.5-Over-underdog",
-   "sport": "nba",
-   "event_id": "d227a4aed470de9d15141e0e5fd3191e",
-   "game": "Boston Celtics @ Atlanta Hawks",
-   "start": "2026-12-09T00:10:00Z",
-   "player": "Jordan Walsh",
-   "market": "player_threes",
-   "stat": "3-Pointers",
-   "line": 0.5,
-   "side": "Over",
-   "app": "underdog",
-   "app_name": "Underdog",
-   "fair_p": 0.5466,
-   "score": 1,
-   "against": [],
-   "ctx_line": "L10 4/10 \u00b7 season 10/21 \u00b7 road 5/13 \u00b7 opp D -1% vs usual (13th toughest) \u00b7 proj 0.9",
-   "strong": true,
-   "l10": {
     "hits": 4,
-    "n": 10,
-    "pct": 0.4
-   },
-   "season": {
-    "hits": 10,
-    "n": 21,
-    "pct": 0.476
-   },
-   "vs_opp": null,
-   "split": {
-    "hits": 5,
-    "n": 13,
-    "pct": 0.385
+    "n": 8,
+    "pct": 0.5
    },
    "home": false,
-   "opp": "Atlanta Hawks",
+   "opp": "Memphis Grizzlies",
    "defense": {
-    "f": 0.989,
-    "n": 22,
-    "rank": 13,
+    "f": 0.961,
+    "n": 24,
+    "rank": 7,
     "of": 30,
-    "team": "Atlanta Hawks"
+    "team": "Memphis Grizzlies"
    },
-   "proj": 0.9,
+   "proj": 3.7,
    "last": [
+    5.0,
     0.0,
-    0.0,
-    2.0,
-    0.0,
-    3.0
+    4.0,
+    3.0,
+    10.0
    ],
-   "avg": 0.8,
-   "avg10": 0.9,
+   "avg": 4.0,
+   "avg10": 3.7,
    "signals": {
     "l10": false,
     "season": false,
-    "proj": true,
+    "proj": false,
     "matchup": false
    },
-   "found_at": "2026-12-08T16:31:45.530388+00:00",
+   "found_at": "2026-12-08T22:11:31.149825+00:00",
    "result": null,
    "actual": null
   }
@@ -281,35 +349,35 @@
    "w": 0,
    "hit": 0.0,
    "expected": 0.531,
-   "pending": 0
+   "pending": 1
   },
   "1": {
    "n": 2,
    "w": 2,
    "hit": 1.0,
    "expected": 0.534,
-   "pending": 2
+   "pending": 3
   },
   "2": {
    "n": 1,
    "w": 1,
    "hit": 1.0,
    "expected": 0.538,
-   "pending": 0
+   "pending": 1
   },
   "3": {
    "n": 2,
    "w": 1,
    "hit": 0.5,
    "expected": 0.531,
-   "pending": 1
+   "pending": 2
   },
   "4": {
    "n": 1,
    "w": 0,
    "hit": 0.0,
    "expected": 0.534,
-   "pending": 0
+   "pending": 1
   }
  },
  "legs_strong": {
@@ -317,7 +385,7 @@
   "w": 1,
   "hit": 1.0,
   "expected": 0.538,
-  "pending": 2
+  "pending": 3
  },
  "legs_weak": {
   "n": 0,
