@@ -1,6 +1,6 @@
 # Sharp Tracker: graded record
 
-Updated 2026-12-09 13:33 UTC. Every alert is logged at the price when it fired and graded automatically, losses included. CLV = price at game start minus alert price; consistently positive CLV is the strongest sign of real edge.
+Updated 2026-12-09 13:44 UTC. Every alert is logged at the price when it fired and graded automatically, losses included. CLV = price at game start minus alert price; consistently positive CLV is the strongest sign of real edge.
 
 ## Overall
 | | Record | Units ($100 = 1u) | ROI | Avg CLV | Beat close | Pending |
@@ -30,7 +30,7 @@ Updated 2026-12-09 13:33 UTC. Every alert is logged at the price when it fired a
 ## Last 50 alerts
 | Alerted (UTC) | Sport | Pick | Entry | Close | Books fair | Sharps | Result |
 |---|---|---|---|---|---|---|---|
-| 2026-12-09 13:20 | DOTA2 | [DO KONCA: Dota 2: Team Yandex vs DO KONCA (BO3) - DreamLeague Playoffs](https://polymarket.com/event/dota2-ty-konca-2026-12-09) | 0.12 | 0.12 | – | 3 / $2,564 | pending |
+| 2026-12-09 13:20 | DOTA2 | [DO KONCA: Dota 2: Team Yandex vs DO KONCA (BO3) - DreamLeague Playoffs](https://polymarket.com/event/dota2-ty-konca-2026-12-09) | 0.12 | 0.10 | – | 3 / $2,564 | pending |
 | 2026-12-09 00:50 | NHL | [Flames: Predators vs. Flames](https://polymarket.com/event/nhl-nsh-cal-2026-12-08) | 0.41 | 0.41 | 43% | 3 / $2,914 | WIN (+141) |
 | 2026-12-08 23:40 | NHL | [Jets: Flyers vs. Jets](https://polymarket.com/event/nhl-phi-wpg-2026-12-08) | 0.53 | 0.53 | 53% | 3 / $4,701 | WIN (+90) |
 | 2026-12-08 18:20 | NBA | [Over 218.5: Celtics vs. Hawks](https://polymarket.com/event/nba-bos-atl-2026-12-08) | 0.47 | 0.48 | – | 3 / $2,072 | LOSS (-100) |
