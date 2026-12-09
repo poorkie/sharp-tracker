@@ -66,7 +66,8 @@ RULES = {   # EV bars: single-winner markets are noisier (bigger cut, long odds)
     "player_anytime_td": {"A": 0.10, "B": 0.05, "max_ev": 0.6, "min_fair": 0.05, "max_price": 1500},
     "player_1st_td": {"A": 0.20, "B": 0.10, "max_ev": 1.0, "min_fair": 0.02, "max_price": 3000},
     "player_first_basket": {"A": 0.15, "B": 0.08, "max_ev": 0.8, "min_fair": 0.03, "max_price": 2500},
-    "player_goal_scorer_anytime": {"A": 0.10, "B": 0.05, "max_ev": 0.6, "min_fair": 0.05, "max_price": 1500},
+    # hockey boards are 35+ players deep and books disagree most on depth guys: higher bar, no lottery tickets
+    "player_goal_scorer_anytime": {"A": 0.12, "B": 0.08, "max_ev": 0.6, "min_fair": 0.08, "max_price": 1000},
 }
 NON_PLAYER = re.compile(r"d/st|defen[cs]e|special teams|no (touchdown|td|basket)|^none$|field goal|^any other", re.I)
 
