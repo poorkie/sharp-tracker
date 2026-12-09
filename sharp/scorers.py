@@ -1,4 +1,4 @@
-"""Scorer markets: NFL anytime TD + first TD, NBA first basket.
+"""Scorer markets: NFL anytime TD + first TD, NBA first basket, NHL anytime goal.
 
 Website only (docs/scorers.json: "First TD" and "First Basket" tabs).
 No phone alerts, no auto-betting.
@@ -37,9 +37,11 @@ log = logging.getLogger(__name__)
 SPORTS = {
     "nfl": {"key": "americanfootball_nfl", "markets": ["player_anytime_td", "player_1st_td"]},
     "nba": {"key": "basketball_nba", "markets": ["player_first_basket"]},
+    "nhl": {"key": "icehockey_nhl", "markets": ["player_goal_scorer_anytime"]},
 }
 REGIONS = "us,us_ex,eu"
-NAMES = {"player_anytime_td": "Anytime TD", "player_1st_td": "First TD", "player_first_basket": "First Basket"}
+NAMES = {"player_anytime_td": "Anytime TD", "player_1st_td": "First TD", "player_first_basket": "First Basket",
+         "player_goal_scorer_anytime": "Anytime Goal"}
 FIELD = {"player_1st_td", "player_first_basket"}            # one winner per game
 FG_ONLY = {"draftkings", "betmgm"}                           # first basket = first field goal
 
@@ -63,6 +65,7 @@ RULES = {   # EV bars: single-winner markets are noisier (bigger cut, long odds)
     "player_anytime_td": {"A": 0.10, "B": 0.05, "max_ev": 0.6, "min_fair": 0.05, "max_price": 1500},
     "player_1st_td": {"A": 0.20, "B": 0.10, "max_ev": 1.0, "min_fair": 0.02, "max_price": 3000},
     "player_first_basket": {"A": 0.15, "B": 0.08, "max_ev": 0.8, "min_fair": 0.03, "max_price": 2500},
+    "player_goal_scorer_anytime": {"A": 0.10, "B": 0.05, "max_ev": 0.6, "min_fair": 0.05, "max_price": 1500},
 }
 NON_PLAYER = re.compile(r"d/st|defen[cs]e|special teams|no (touchdown|td|basket)|^none$|field goal|^any other", re.I)
 
@@ -328,7 +331,12 @@ def result_for(pick: dict) -> str | None:
     if not g or not g["final"]:
         return None
     me = espn.norm(pick["player"])
-    played = me in espn.box(sport, g["id"])
+    bx = espn.box(sport, g["id"])
+    played = me in bx
+    if sport == "nhl":          # goals in regulation + OT (shootout goals don't count); didn't play = void
+        if not played:
+            return "VOID"
+        return "WIN" if (bx[me].get("player_goals") or 0) >= 1 else "LOSS"
     if sport == "nba":
         fb = first_baskets(g["id"])
         if fb is None:

@@ -113,3 +113,55 @@ def test_espn_parsers(monkeypatch):
     monkeypatch.setattr(scorers.espn, "_get", lambda url, params=None: nfl if "football" in url else nba)
     assert scorers.touchdowns("1") == ["aj brown", "saquon barkley"]
     assert scorers.first_baskets("2") == ("jalen duren", "cade cunningham")
+
+
+def _nhl_event(dk_hughes=125):
+    names = ["Jack Hughes", "Nico Hischier", "Jesper Bratt", "Timo Meier", "Dougie Hamilton"]
+    px = [125, 165, 180, 190, 450]
+
+    def book(key, two_way=False, over=None):
+        outs = []
+        for n, p in zip(names, px):
+            p = (over or {}).get(n, p)
+            outs.append(_yes(n, p))
+            if two_way:
+                q = scorers.american_to_prob(p) * 1.03
+                outs.append({"name": "No", "description": n, "price": round(-100 * (1 - q) / q) if q < .5 else round(100 * q / (1 - q))})
+        return {"key": key, "markets": [{"key": "player_goal_scorer_anytime", "outcomes": outs}]}
+    books = [book("pinnacle", two_way=True), book("fanduel"), book("williamhill_us"), book("betmgm"),
+             book("draftkings", over={"Jack Hughes": dk_hughes})]
+    return {"id": "nhlgame0001xyz", "sport": "nhl", "commence_time": "2026-12-10T00:00:00Z",
+            "home_team": "New Jersey Devils", "away_team": "Detroit Red Wings", "bookmakers": books}
+
+
+def test_nhl_anytime_goal():
+    picks, board = scorers.analyze([_nhl_event()])
+    assert not [p for p in picks if p["player"] == "Jack Hughes"]
+    assert board and board[0]["players"][0]["player_goal_scorer_anytime"]["fair"] > 0.3
+    picks, _ = scorers.analyze([_nhl_event(dk_hughes=170)])
+    p = [x for x in picks if x["player"] == "Jack Hughes"]
+    assert len(p) == 1 and p[0]["book"] == "draftkings" and p[0]["stat"] == "Anytime Goal" and p[0]["edge"] >= 0.05
+
+
+def test_nhl_box_and_grade(monkeypatch):
+    keys = ["blockedShots", "timeOnIce", "goals", "ytdGoals", "assists", "shotsTotal", "shotsMissed", "shootoutGoals"]
+    body = {"header": {"competitions": [{"competitors": [
+                {"team": {"id": "1", "displayName": "New Jersey Devils"}, "homeAway": "home"},
+                {"team": {"id": "2", "displayName": "Detroit Red Wings"}, "homeAway": "away"}]}]},
+            "boxscore": {"players": [{"team": {"id": "1", "displayName": "New Jersey Devils"}, "statistics": [
+                {"name": "forwards", "labels": ["BS", "TOI", "G", "YTDG", "A", "S", "SM", "SOG"], "keys": keys,
+                 "athletes": [{"athlete": {"displayName": "Jack Hughes"}, "stats": ["0", "19:02", "1", "14", "1", "5", "2", "0"]},
+                              {"athlete": {"displayName": "Nico Hischier"}, "stats": ["1", "18:40", "0", "9", "0", "3", "1", "1"]}]},
+                {"name": "goalies", "labels": ["GA"], "keys": ["goalsAgainst"],
+                 "athletes": [{"athlete": {"displayName": "Jake Allen"}, "stats": ["2"]}]}]}]}}
+    monkeypatch.setattr(scorers.espn, "_get", lambda url, params=None: body)
+    monkeypatch.setattr(scorers.espn, "find_game", lambda *a: {"id": "9", "final": True})
+    b = scorers.espn.box("nhl", "9")
+    assert b["jack hughes"]["player_goals"] == 1 and b["jack hughes"]["player_shots_on_goal"] == 5
+    assert b["nico hischier"]["player_goals"] == 0          # shootout goal doesn't count
+    assert "jake allen" not in b
+    pk = {"sport": "nhl", "game": "Detroit Red Wings @ New Jersey Devils", "start": "2026-12-10T00:00:00Z",
+          "market": "player_goal_scorer_anytime", "book": "draftkings"}
+    assert scorers.result_for(pk | {"player": "Jack Hughes"}) == "WIN"
+    assert scorers.result_for(pk | {"player": "Nico Hischier"}) == "LOSS"
+    assert scorers.result_for(pk | {"player": "Someone Else"}) == "VOID"

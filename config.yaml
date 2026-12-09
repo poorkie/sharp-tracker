@@ -195,7 +195,7 @@ ev:
   # no alerts, no auto-betting. Same daily slots as the props scan.
   scorers:
     enabled: true
-    sports: [nfl, nba]
+    sports: [nfl, nba, nhl]
 
 # Automatic betting on Kalshi (runs in the real-time watcher on Railway).
 # OFF SWITCH: set enabled: false and commit. Railway restarts within ~2 min.

@@ -14,7 +14,7 @@ import requests
 
 log = logging.getLogger(__name__)
 BASE = "https://site.api.espn.com/apis/site/v2/sports"
-PATH = {"nba": "basketball/nba", "nfl": "football/nfl"}
+PATH = {"nba": "basketball/nba", "nfl": "football/nfl", "nhl": "hockey/nhl"}
 _s = requests.Session()
 _s.headers["User-Agent"] = "Mozilla/5.0 sharp-tracker"
 _cache: dict = {}
@@ -77,7 +77,17 @@ def box(sport: str, game_id: str) -> dict[str, dict]:
                     continue
                 st = dict(zip(labels, a["stats"]))
                 p = players.setdefault(nm, {})
-                if sport == "nba":
+                if sport == "nhl":
+                    if cname not in ("forwards", "defenses", "skaters"):
+                        continue                 # goalies: not goal-scorer bets
+                    kv = dict(zip(cat.get("keys") or [], a["stats"]))   # labels are ambiguous (SOG = shootout goals)
+                    g, ast = _num(kv.get("goals")), _num(kv.get("assists"))
+                    if g is None:
+                        continue
+                    p.update({"player_goals": g, "player_goal_scorer_anytime": g, "player_assists": ast,
+                              "player_points": g + (ast or 0), "player_shots_on_goal": _num(kv.get("shotsTotal"))})
+                    p.update(where)
+                elif sport == "nba":
                     if st.get("MIN") in (None, "0", "--", ""):
                         continue
                     pts, reb, ast = _num(st.get("PTS")), _num(st.get("REB")), _num(st.get("AST"))
