@@ -24,7 +24,7 @@ from . import ev as E
 log = logging.getLogger(__name__)
 
 MIN_EV = 0.06
-MAX_COST = 2 / 3      # no rung shorter than -200: heavy favourites (-300, -400) pay too little
+MAX_COST = 0.50        # even money (+100) or longer: every rung pays at least what you risk
 GRADE_A_EV = 0.15
 MIN_SIZE = 10
 DEFAULT_RATIO = {"player_points": 1.9, "player_rebounds": 1.25, "player_assists": 1.3, "player_threes": 1.15,
