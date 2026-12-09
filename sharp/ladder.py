@@ -24,6 +24,7 @@ from . import ev as E
 log = logging.getLogger(__name__)
 
 MIN_EV = 0.06
+MAX_COST = 2 / 3      # no rung shorter than -200: heavy favourites (-300, -400) pay too little
 GRADE_A_EV = 0.15
 MIN_SIZE = 10
 DEFAULT_RATIO = {"player_points": 1.9, "player_rebounds": 1.25, "player_assists": 1.3, "player_threes": 1.15,
@@ -138,6 +139,8 @@ def build(events: list[dict], kalshi: dict, novig: dict, ratios: dict,
                 pu = pu_entry.get("Over")
                 if not kx and not nv and not pu:
                     continue
+                if min(q[0] for q in (kx, nv, pu) if q) > MAX_COST:
+                    continue                      # every app prices it shorter than -200: not shown
                 need = math.floor(s) + 1
                 fair = sf(need, mu, ratio)
                 alt = alts.get((pn, mk, s))
@@ -149,7 +152,7 @@ def build(events: list[dict], kalshi: dict, novig: dict, ratios: dict,
                         continue
                     cost, size = quote
                     evv = fair / cost - 1
-                    buy = (evv >= MIN_EV and (size is None or size >= MIN_SIZE) and 0.03 <= cost <= 0.95
+                    buy = (evv >= MIN_EV and (size is None or size >= MIN_SIZE) and 0.03 <= cost <= MAX_COST
                            and (alt_p is None or cost < alt_p) and evv <= 1.5)
                     r[app] = {"cost": cost, "size": size, "ev": round(evv, 4), "buy": buy}
                     diag["rungs"] += 1
