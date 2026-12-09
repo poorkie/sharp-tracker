@@ -187,6 +187,42 @@ def main():
             exp = sum(math.prod(l["fair"] for l in c) for c in cs)
             L_.append(f"| {n}-leg, {name} | {len(cs):,} | {len(won)} | {exp:.1f} | {sum(pay) / len(pay):,.0f}x | {ret / len(cs) - 1:+.1%} |")
     L_.append("")
+    # ---- lotto: how often do First TD parlays hit? ----
+    by_day_game = defaultdict(lambda: defaultdict(list))
+    for l in legs:
+        by_day_game[l["day"]][l["game"]].append(l)
+    L_ += ["## Lotto: how often First TD parlays hit (different games, same day)", "",
+           "**Favourite** = each game's most likely first-TD scorer (by the fair chance). Paid at Kalshi prices.", "",
+           "| Parlay | Tickets | Hit | Hit rate | 1 in | Avg payout | Return | Biggest hit |", "|---|---|---|---|---|---|---|---|"]
+
+    def lotto(name, tickets):
+        if not tickets:
+            L_.append(f"| {name} | 0 | | | | | | |")
+            return
+        won = [c for c in tickets if all(l["win"] for l in c)]
+        pays = [math.prod(1 / l["cost"] for l in c) for c in tickets]
+        wpays = [math.prod(1 / l["cost"] for l in c) for c in won]
+        ret = sum(wpays) / len(tickets) - 1
+        best = max(won, key=lambda c: math.prod(1 / l["cost"] for l in c)) if won else None
+        bt = (" + ".join(f"{l['player'].title()}" for l in best) + f" ({max(wpays):,.0f}x)") if best else "–"
+        L_.append(f"| {name} | {len(tickets):,} | {len(won)} | {len(won) / len(tickets):.2%} | "
+                  f"{len(tickets) / len(won):,.0f} | {sum(pays) / len(pays):,.0f}x | {ret:+.0%} | {bt} |" if won else
+                  f"| {name} | {len(tickets):,} | 0 | 0% | – | {sum(pays) / len(pays):,.0f}x | -100% | – |")
+
+    for n in (2, 3):
+        fav_all, any_all = [], []
+        for day, games in by_day_game.items():
+            favs = [max(ls, key=lambda l: l["fair"]) for ls in games.values() if ls]
+            fav_all += list(itertools.combinations(favs, n))
+            if n == 2:
+                pool = [l for ls in games.values() for l in ls if l["fair"] >= 0.08]
+                any_all += [c for c in itertools.combinations(pool, 2) if c[0]["game"] != c[1]["game"]]
+        lotto(f"{n}-leg, game favourites (every pairing)", fav_all)
+        if n == 2:
+            lotto("2-leg, any players priced 8%+ (every pairing)", any_all)
+    favs1 = [max(ls, key=lambda l: l["fair"]) for games in by_day_game.values() for ls in games.values() if ls]
+    L_ += ["", f"Single game favourites: {sum(l['win'] for l in favs1)} of {len(favs1)} scored first "
+           f"({sum(l['win'] for l in favs1) / len(favs1):.0%}), avg price {sum(l['odds'] for l in favs1) / len(favs1):+.0f}.", ""]
     L_ += ["## Grade A winners", ""] + [f"- {l['day']} {l['player'].title()} at {l['odds']:+.0f} (value {l['value']:+.0%})"
                                          for l in legs if l["grade"] == "A" and l["win"]] + [""]
     (ROOT / "FIRSTTD_BT.md").write_text("\n".join(L_) + "\n")
