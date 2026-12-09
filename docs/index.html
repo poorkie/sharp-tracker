@@ -608,7 +608,10 @@ function renderScorers(sport, tab, cols) {
   const rh = `<tr><th></th><th>Record</th><th>Expected wins</th><th>Units</th><th>ROI</th><th>Pending</th></tr>`;
   const rr = (k, s) => `<tr><td>${esc(k)}</td><td>${s.n ? s.w + "-" + s.l : "–"}</td><td>${s.n ? s.expected_w.toFixed(1) : "–"}</td>
     <td class="${sign(s.units)}">${s.n ? (s.units >= 0 ? "+" : "") + s.units.toFixed(2) + "u" : "–"}</td><td class="${sign(s.roi)}">${s.n ? pct(s.roi) : "–"}</td><td>${s.pending}</td></tr>`;
-  $(`#${tab}-record`).innerHTML = rh + rr("All", S.record) + Object.entries(S.by_market).map(([k, s]) => rr(k, s)).join("")
+  const byG = g => scSummary(S.recent.filter(e => e.grade === g), S.open.filter(e => e.grade === g).length);
+  const R = (SC.rules || {})[lead];
+  const gl = R ? ` <span class="mute" style="font-weight:normal">(A = +${Math.round(R.A * 100)}% EV or more, B = +${Math.round(R.B * 100)}% to +${Math.round(R.A * 100)}%)</span>` : "";
+  $(`#${tab}-record`).innerHTML = rh + rr("All", S.record) + rr("Grade A", byG("A")).replace("<td>Grade A</td>", `<td>Grade A${gl}</td>`) + rr("Grade B", byG("B")) + Object.entries(S.by_market).map(([k, s]) => rr(k, s)).join("")
     + Object.entries(S.by_book).map(([k, s]) => rr(k, s)).join("");
   $(`#${tab}-recent`).innerHTML = `<tr><th>Game</th><th>Player</th><th>Bet</th><th>Grade</th><th>Book</th><th>Price</th><th>Fair</th><th>Result</th></tr>` +
     S.recent.map(e => `<tr><td data-sort="${Date.parse(e.start) || 0}">${new Date(e.start).toLocaleDateString([], {month: "short", day: "numeric"})} ${esc(e.game)}</td>
