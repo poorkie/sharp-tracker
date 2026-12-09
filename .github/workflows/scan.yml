@@ -45,6 +45,9 @@ jobs:
           NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
           ODDS_API_KEY: ${{ secrets.ODDS_API_KEY }}
         run: python ev_run.py --auto
+      - name: Weather unders practice tracker (no money, no credits)
+        continue-on-error: true
+        run: python weather_run.py
       - name: Save state
         run: |
           git config user.name "sharp-tracker-bot"
