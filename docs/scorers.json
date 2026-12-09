@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-09T13:41:44.485314+00:00",
+ "updated": "2026-12-09T15:46:02.049567+00:00",
  "meta": {
-  "credits_remaining": 14567,
+  "credits_remaining": 14438,
   "fb_backtest": {
    "games": 206,
    "log_loss_model": 2.3101,
@@ -63,17 +63,19 @@
    "at": "2026-12-05T23:42:47.241868+00:00"
   },
   "fb_model": {
-   "games": 342,
    "added": 0,
-   "q": 0.5974,
    "bench": 0.0052,
-   "fit_at": "2026-12-09T13:41:44.485314+00:00"
+   "fit_at": "2026-12-09T13:41:44.485314+00:00",
+   "games": 342,
+   "q": 0.5974
   },
   "fb_weight": 0.0,
   "scanned_at": {
    "nba": "2026-12-09T13:41:44.485314+00:00",
    "nfl": "2026-12-09T13:41:44.485314+00:00",
-   "nhl": "2026-12-09T13:41:44.485314+00:00"
+   "nhl": "2026-12-09T13:41:44.485314+00:00",
+   "epl": "2026-12-09T15:46:02.049567+00:00",
+   "ucl": "2026-12-09T15:46:02.049567+00:00"
   }
  },
  "rules": {
@@ -3654,7 +3656,7 @@
    "units": 0,
    "roi": 0.0,
    "expected_w": 0,
-   "pending": 20
+   "pending": 7
   },
   "by_market": {
    "Anytime Goal": {
@@ -3664,7 +3666,7 @@
     "units": 0,
     "roi": 0.0,
     "expected_w": 0,
-    "pending": 20
+    "pending": 7
    }
   },
   "by_book": {
@@ -3675,7 +3677,7 @@
     "units": 0,
     "roi": 0.0,
     "expected_w": 0,
-    "pending": 8
+    "pending": 2
    },
    "BetRivers": {
     "n": 0,
@@ -3693,7 +3695,7 @@
     "units": 0,
     "roi": 0.0,
     "expected_w": 0,
-    "pending": 2
+    "pending": 1
    },
    "FanDuel": {
     "n": 0,
@@ -3702,7 +3704,7 @@
     "units": 0,
     "roi": 0.0,
     "expected_w": 0,
-    "pending": 9
+    "pending": 3
    }
   },
   "open": [
@@ -3933,702 +3935,2880 @@
   "board": [
    {
     "event_id": "1d1338a5a4c07d81b0447543512eebc0",
-    "sport": "nhl",
     "game": "Detroit Red Wings @ New Jersey Devils",
-    "start": "2026-12-10T00:10:00Z",
     "players": [
      {
       "player": "Jack Hughes",
       "player_goal_scorer_anytime": {
-       "fair": 0.4258,
-       "n": 9,
        "best": {
         "book": "betmgm",
         "book_name": "BetMGM",
-        "price": 130,
+        "books_ex": 0.4264,
         "ev": -0.0193,
         "fair_ex": 0.4264,
-        "books_ex": 0.4264,
-        "n": 8
-       }
+        "n": 8,
+        "price": 130
+       },
+       "fair": 0.4258,
+       "n": 9
       }
      },
      {
       "player": "Nico Hischier",
       "player_goal_scorer_anytime": {
-       "fair": 0.3505,
-       "n": 10,
        "best": {
         "book": "betmgm",
         "book_name": "BetMGM",
-        "price": 200,
+        "books_ex": 0.3525,
         "ev": 0.0575,
         "fair_ex": 0.3525,
-        "books_ex": 0.3525,
-        "n": 9
-       }
+        "n": 9,
+        "price": 200
+       },
+       "fair": 0.3505,
+       "n": 10
       }
      },
      {
       "player": "Timo Meier",
       "player_goal_scorer_anytime": {
-       "fair": 0.3363,
-       "n": 10,
        "best": {
         "book": "draftkings",
         "book_name": "DraftKings",
-        "price": 190,
+        "books_ex": 0.3374,
         "ev": -0.0216,
         "fair_ex": 0.3374,
-        "books_ex": 0.3374,
-        "n": 9
-       }
+        "n": 9,
+        "price": 190
+       },
+       "fair": 0.3363,
+       "n": 10
       }
      },
      {
       "player": "Alex DeBrincat",
       "player_goal_scorer_anytime": {
-       "fair": 0.3114,
-       "n": 10,
        "best": {
         "book": "betmgm",
         "book_name": "BetMGM",
-        "price": 230,
+        "books_ex": 0.313,
         "ev": 0.0328,
         "fair_ex": 0.313,
-        "books_ex": 0.313,
-        "n": 9
-       }
+        "n": 9,
+        "price": 230
+       },
+       "fair": 0.3114,
+       "n": 10
       }
      },
      {
       "player": "Connor Brown",
       "player_goal_scorer_anytime": {
-       "fair": 0.2927,
-       "n": 10,
        "best": {
         "book": "fanduel",
         "book_name": "FanDuel",
-        "price": 230,
+        "books_ex": 0.2948,
         "ev": -0.0271,
         "fair_ex": 0.2948,
-        "books_ex": 0.2948,
-        "n": 9
-       }
+        "n": 9,
+        "price": 230
+       },
+       "fair": 0.2927,
+       "n": 10
       }
      },
      {
       "player": "Lucas Raymond",
       "player_goal_scorer_anytime": {
-       "fair": 0.2721,
-       "n": 10,
        "best": {
         "book": "betmgm",
         "book_name": "BetMGM",
-        "price": 270,
+        "books_ex": 0.2733,
         "ev": 0.0111,
         "fair_ex": 0.2733,
-        "books_ex": 0.2733,
-        "n": 9
-       }
+        "n": 9,
+        "price": 270
+       },
+       "fair": 0.2721,
+       "n": 10
       }
      },
      {
       "player": "Viktor Arvidsson",
       "player_goal_scorer_anytime": {
-       "fair": 0.26,
-       "n": 10,
        "best": {
         "book": "coolbet",
         "book_name": "coolbet",
-        "price": 260,
+        "books_ex": 0.26,
         "ev": -0.0639,
         "fair_ex": 0.26,
-        "books_ex": 0.26,
-        "n": 9
-       }
+        "n": 9,
+        "price": 260
+       },
+       "fair": 0.26,
+       "n": 10
       }
      },
      {
       "player": "Arseny Gritsyuk",
       "player_goal_scorer_anytime": {
-       "fair": 0.2534,
-       "n": 10,
        "best": {
         "book": "draftkings",
         "book_name": "DraftKings",
-        "price": 300,
+        "books_ex": 0.2551,
         "ev": 0.0203,
         "fair_ex": 0.2551,
-        "books_ex": 0.2551,
-        "n": 9
-       }
+        "n": 9,
+        "price": 300
+       },
+       "fair": 0.2534,
+       "n": 10
       }
      },
      {
       "player": "Luke Evangelista",
       "player_goal_scorer_anytime": {
-       "fair": 0.2363,
-       "n": 10,
        "best": {
         "book": "betmgm",
         "book_name": "BetMGM",
-        "price": 320,
+        "books_ex": 0.2371,
         "ev": -0.004,
         "fair_ex": 0.2371,
-        "books_ex": 0.2371,
-        "n": 9
-       }
+        "n": 9,
+        "price": 320
+       },
+       "fair": 0.2363,
+       "n": 10
       }
      },
      {
       "player": "Emmitt Finnie",
       "player_goal_scorer_anytime": {
-       "fair": 0.2251,
-       "n": 10,
        "best": {
         "book": "betmgm",
         "book_name": "BetMGM",
-        "price": 325,
+        "books_ex": 0.2255,
         "ev": -0.0416,
         "fair_ex": 0.2255,
-        "books_ex": 0.2255,
-        "n": 9
-       }
+        "n": 9,
+        "price": 325
+       },
+       "fair": 0.2251,
+       "n": 10
       }
      },
      {
       "player": "Luke Hughes",
       "player_goal_scorer_anytime": {
-       "fair": 0.1958,
-       "n": 9,
        "best": {
         "book": "betrivers",
         "book_name": "BetRivers",
-        "price": 460,
+        "books_ex": 0.1982,
         "ev": 0.1097,
         "fair_ex": 0.1982,
-        "books_ex": 0.1982,
-        "n": 8
-       }
+        "n": 8,
+        "price": 460
+       },
+       "fair": 0.1958,
+       "n": 9
       }
      },
      {
       "player": "Evan Rodrigues",
       "player_goal_scorer_anytime": {
-       "fair": 0.1778,
-       "n": 10,
        "best": {
         "book": "fanduel",
         "book_name": "FanDuel",
-        "price": 430,
+        "books_ex": 0.1792,
         "ev": -0.0504,
         "fair_ex": 0.1792,
-        "books_ex": 0.1792,
-        "n": 9
-       }
+        "n": 9,
+        "price": 430
+       },
+       "fair": 0.1778,
+       "n": 10
       }
      },
      {
       "player": "Andrew Copp",
       "player_goal_scorer_anytime": {
-       "fair": 0.1621,
-       "n": 9,
        "best": {
         "book": "betrivers",
         "book_name": "BetRivers",
-        "price": 500,
+        "books_ex": 0.1645,
         "ev": -0.0129,
         "fair_ex": 0.1645,
-        "books_ex": 0.1645,
-        "n": 8
-       }
+        "n": 8,
+        "price": 500
+       },
+       "fair": 0.1621,
+       "n": 9
       }
      },
      {
       "player": "Stefan Noesen",
       "player_goal_scorer_anytime": {
-       "fair": 0.1515,
-       "n": 8,
        "best": {
         "book": "fanduel",
         "book_name": "FanDuel",
-        "price": 525,
+        "books_ex": 0.1556,
         "ev": -0.0276,
         "fair_ex": 0.1556,
-        "books_ex": 0.1556,
-        "n": 7
-       }
+        "n": 7,
+        "price": 525
+       },
+       "fair": 0.1515,
+       "n": 8
       }
      }
-    ]
+    ],
+    "sport": "nhl",
+    "start": "2026-12-10T00:10:00Z"
    },
    {
     "event_id": "7d0518c089c23ed9ebc53e6595221fd4",
-    "sport": "nhl",
     "game": "Toronto Maple Leafs @ Dallas Stars",
-    "start": "2026-12-10T00:40:00Z",
     "players": [
      {
       "player": "Jason Robertson",
       "player_goal_scorer_anytime": {
-       "fair": 0.4114,
-       "n": 9,
        "best": {
         "book": "betmgm",
         "book_name": "BetMGM",
-        "price": 150,
+        "books_ex": 0.4132,
         "ev": 0.0329,
         "fair_ex": 0.4132,
-        "books_ex": 0.4132,
-        "n": 8
-       }
+        "n": 8,
+        "price": 150
+       },
+       "fair": 0.4114,
+       "n": 9
       }
      },
      {
       "player": "Mikko Rantanen",
       "player_goal_scorer_anytime": {
-       "fair": 0.3829,
-       "n": 9,
        "best": {
         "book": "betmgm",
         "book_name": "BetMGM",
-        "price": 170,
+        "books_ex": 0.3848,
         "ev": 0.0389,
         "fair_ex": 0.3848,
-        "books_ex": 0.3848,
-        "n": 8
-       }
+        "n": 8,
+        "price": 170
+       },
+       "fair": 0.3829,
+       "n": 9
       }
      },
      {
       "player": "Wyatt Johnston",
       "player_goal_scorer_anytime": {
-       "fair": 0.3811,
-       "n": 10,
        "best": {
         "book": "betmgm",
         "book_name": "BetMGM",
-        "price": 160,
+        "books_ex": 0.3819,
         "ev": -0.0071,
         "fair_ex": 0.3819,
-        "books_ex": 0.3819,
-        "n": 9
-       }
+        "n": 9,
+        "price": 160
+       },
+       "fair": 0.3811,
+       "n": 10
       }
      },
      {
       "player": "Auston Matthews",
       "player_goal_scorer_anytime": {
-       "fair": 0.3685,
-       "n": 10,
        "best": {
         "book": "williamhill_us",
         "book_name": "Caesars",
-        "price": 156,
+        "books_ex": 0.3701,
         "ev": -0.0525,
         "fair_ex": 0.3701,
-        "books_ex": 0.3701,
-        "n": 9
-       }
+        "n": 9,
+        "price": 156
+       },
+       "fair": 0.3685,
+       "n": 10
       }
      },
      {
       "player": "Roope Hintz",
       "player_goal_scorer_anytime": {
-       "fair": 0.3129,
-       "n": 10,
        "best": {
         "book": "draftkings",
         "book_name": "DraftKings",
-        "price": 210,
+        "books_ex": 0.3138,
         "ev": -0.0273,
         "fair_ex": 0.3138,
-        "books_ex": 0.3138,
-        "n": 9
-       }
+        "n": 9,
+        "price": 210
+       },
+       "fair": 0.3129,
+       "n": 10
       }
      },
      {
       "player": "William Nylander",
       "player_goal_scorer_anytime": {
-       "fair": 0.266,
-       "n": 10,
        "best": {
         "book": "betmgm",
         "book_name": "BetMGM",
-        "price": 280,
+        "books_ex": 0.2671,
         "ev": 0.0151,
         "fair_ex": 0.2671,
-        "books_ex": 0.2671,
-        "n": 9
-       }
+        "n": 9,
+        "price": 280
+       },
+       "fair": 0.266,
+       "n": 10
       }
      },
      {
       "player": "Kirill Marchenko",
       "player_goal_scorer_anytime": {
-       "fair": 0.2549,
-       "n": 10,
        "best": {
         "book": "betmgm",
         "book_name": "BetMGM",
-        "price": 275,
+        "books_ex": 0.2552,
         "ev": -0.043,
         "fair_ex": 0.2552,
-        "books_ex": 0.2552,
-        "n": 9
-       }
+        "n": 9,
+        "price": 275
+       },
+       "fair": 0.2549,
+       "n": 10
       }
      },
      {
       "player": "John Tavares",
       "player_goal_scorer_anytime": {
-       "fair": 0.2545,
-       "n": 10,
        "best": {
         "book": "coolbet",
         "book_name": "coolbet",
-        "price": 285,
+        "books_ex": 0.2554,
         "ev": -0.0167,
         "fair_ex": 0.2554,
-        "books_ex": 0.2554,
-        "n": 9
-       }
+        "n": 9,
+        "price": 285
+       },
+       "fair": 0.2545,
+       "n": 10
       }
      },
      {
       "player": "Tyler Seguin",
       "player_goal_scorer_anytime": {
-       "fair": 0.2165,
-       "n": 10,
        "best": {
         "book": "betrivers",
         "book_name": "BetRivers",
-        "price": 350,
+        "books_ex": 0.2179,
         "ev": -0.0195,
         "fair_ex": 0.2179,
-        "books_ex": 0.2179,
-        "n": 9
-       }
+        "n": 9,
+        "price": 350
+       },
+       "fair": 0.2165,
+       "n": 10
       }
      },
      {
       "player": "Jack Roslovic",
       "player_goal_scorer_anytime": {
-       "fair": 0.1986,
-       "n": 10,
        "best": {
         "book": "betmgm",
         "book_name": "BetMGM",
-        "price": 425,
+        "books_ex": 0.1999,
         "ev": 0.0496,
         "fair_ex": 0.1999,
-        "books_ex": 0.1999,
-        "n": 9
-       }
+        "n": 9,
+        "price": 425
+       },
+       "fair": 0.1986,
+       "n": 10
       }
      },
      {
       "player": "Jamie Benn",
       "player_goal_scorer_anytime": {
-       "fair": 0.18,
-       "n": 9,
        "best": {
         "book": "fanduel",
         "book_name": "FanDuel",
-        "price": 440,
+        "books_ex": 0.1821,
         "ev": -0.0169,
         "fair_ex": 0.1821,
-        "books_ex": 0.1821,
-        "n": 8
-       }
+        "n": 8,
+        "price": 440
+       },
+       "fair": 0.18,
+       "n": 9
       }
      },
      {
       "player": "Miro Heiskanen",
       "player_goal_scorer_anytime": {
-       "fair": 0.174,
-       "n": 10,
        "best": {
         "book": "betmgm",
         "book_name": "BetMGM",
-        "price": 475,
+        "books_ex": 0.1748,
         "ev": 0.0052,
         "fair_ex": 0.1748,
-        "books_ex": 0.1748,
-        "n": 9
-       }
+        "n": 9,
+        "price": 475
+       },
+       "fair": 0.174,
+       "n": 10
       }
      },
      {
       "player": "Easton Cowan",
       "player_goal_scorer_anytime": {
-       "fair": 0.151,
-       "n": 8,
        "best": {
         "book": "betmgm",
         "book_name": "BetMGM",
-        "price": 600,
+        "books_ex": 0.1536,
         "ev": 0.0751,
         "fair_ex": 0.1536,
-        "books_ex": 0.1536,
-        "n": 7
-       }
+        "n": 7,
+        "price": 600
+       },
+       "fair": 0.151,
+       "n": 8
       }
      },
      {
       "player": "Justin Hryckowian",
       "player_goal_scorer_anytime": {
-       "fair": 0.1492,
-       "n": 8,
        "best": {
         "book": "draftkings",
         "book_name": "DraftKings",
-        "price": 550,
+        "books_ex": 0.151,
         "ev": -0.0184,
         "fair_ex": 0.151,
-        "books_ex": 0.151,
-        "n": 7
-       }
+        "n": 7,
+        "price": 550
+       },
+       "fair": 0.1492,
+       "n": 8
       }
      }
-    ]
+    ],
+    "sport": "nhl",
+    "start": "2026-12-10T00:40:00Z"
    },
    {
     "event_id": "9d1fd3f54c81ab258ef6e2ffb752b346",
-    "sport": "nhl",
     "game": "San Jose Sharks @ Los Angeles Kings",
-    "start": "2026-12-10T02:40:00Z",
     "players": [
      {
       "player": "Macklin Celebrini",
       "player_goal_scorer_anytime": {
-       "fair": 0.3863,
-       "n": 9,
        "best": {
         "book": "betmgm",
         "book_name": "BetMGM",
-        "price": 150,
+        "books_ex": 0.3859,
         "ev": -0.0352,
         "fair_ex": 0.3859,
-        "books_ex": 0.3859,
-        "n": 8
-       }
+        "n": 8,
+        "price": 150
+       },
+       "fair": 0.3863,
+       "n": 9
       }
      },
      {
       "player": "Adrian Kempe",
       "player_goal_scorer_anytime": {
-       "fair": 0.3712,
-       "n": 9,
        "best": {
         "book": "draftkings",
         "book_name": "DraftKings",
-        "price": 170,
+        "books_ex": 0.3735,
         "ev": 0.0085,
         "fair_ex": 0.3735,
-        "books_ex": 0.3735,
-        "n": 8
-       }
+        "n": 8,
+        "price": 170
+       },
+       "fair": 0.3712,
+       "n": 9
       }
      },
      {
       "player": "Artemi Panarin",
       "player_goal_scorer_anytime": {
-       "fair": 0.3574,
-       "n": 10,
        "best": {
         "book": "betmgm",
         "book_name": "BetMGM",
-        "price": 165,
+        "books_ex": 0.3567,
         "ev": -0.0548,
         "fair_ex": 0.3567,
-        "books_ex": 0.3567,
-        "n": 9
-       }
+        "n": 9,
+        "price": 165
+       },
+       "fair": 0.3574,
+       "n": 10
       }
      },
      {
       "player": "Alex Laferriere",
       "player_goal_scorer_anytime": {
-       "fair": 0.3471,
-       "n": 9,
        "best": {
         "book": "betrivers",
         "book_name": "BetRivers",
-        "price": 175,
+        "books_ex": 0.3488,
         "ev": -0.0408,
         "fair_ex": 0.3488,
-        "books_ex": 0.3488,
-        "n": 8
-       }
+        "n": 8,
+        "price": 175
+       },
+       "fair": 0.3471,
+       "n": 9
       }
      },
      {
       "player": "Quinton Byfield",
       "player_goal_scorer_anytime": {
-       "fair": 0.3028,
-       "n": 9,
        "best": {
         "book": "draftkings",
         "book_name": "DraftKings",
-        "price": 220,
+        "books_ex": 0.3044,
         "ev": -0.0259,
         "fair_ex": 0.3044,
-        "books_ex": 0.3044,
-        "n": 8
-       }
+        "n": 8,
+        "price": 220
+       },
+       "fair": 0.3028,
+       "n": 9
       }
      },
      {
       "player": "Kevin Fiala",
       "player_goal_scorer_anytime": {
-       "fair": 0.2484,
-       "n": 10,
        "best": {
         "book": "fanduel",
         "book_name": "FanDuel",
-        "price": 275,
+        "books_ex": 0.2506,
         "ev": -0.0602,
         "fair_ex": 0.2506,
-        "books_ex": 0.2506,
-        "n": 9
-       }
+        "n": 9,
+        "price": 275
+       },
+       "fair": 0.2484,
+       "n": 10
       }
      },
      {
       "player": "Ivar Stenberg",
       "player_goal_scorer_anytime": {
-       "fair": 0.248,
-       "n": 9,
        "best": {
         "book": "betmgm",
         "book_name": "BetMGM",
-        "price": 300,
+        "books_ex": 0.2484,
         "ev": -0.0065,
         "fair_ex": 0.2484,
-        "books_ex": 0.2484,
-        "n": 8
-       }
+        "n": 8,
+        "price": 300
+       },
+       "fair": 0.248,
+       "n": 9
       }
      },
      {
       "player": "Will Smith",
       "player_goal_scorer_anytime": {
-       "fair": 0.2424,
-       "n": 9,
        "best": {
         "book": "betmgm",
         "book_name": "BetMGM",
-        "price": 325,
+        "books_ex": 0.2432,
         "ev": 0.0338,
         "fair_ex": 0.2432,
-        "books_ex": 0.2432,
-        "n": 8
-       }
+        "n": 8,
+        "price": 325
+       },
+       "fair": 0.2424,
+       "n": 9
       }
      },
      {
       "player": "Tyler Toffoli",
       "player_goal_scorer_anytime": {
-       "fair": 0.2209,
-       "n": 10,
        "best": {
         "book": "fanatics",
         "book_name": "Fanatics",
-        "price": 340,
+        "books_ex": 0.2223,
         "ev": -0.0217,
         "fair_ex": 0.2223,
-        "books_ex": 0.2223,
-        "n": 9
-       }
+        "n": 9,
+        "price": 340
+       },
+       "fair": 0.2209,
+       "n": 10
       }
      },
      {
       "player": "Trevor Moore",
       "player_goal_scorer_anytime": {
-       "fair": 0.1959,
-       "n": 10,
        "best": {
         "book": "fanatics",
         "book_name": "Fanatics",
-        "price": 390,
+        "books_ex": 0.1971,
         "ev": -0.0342,
         "fair_ex": 0.1971,
-        "books_ex": 0.1971,
-        "n": 9
-       }
+        "n": 9,
+        "price": 390
+       },
+       "fair": 0.1959,
+       "n": 10
       }
      },
      {
       "player": "Mats Zuccarello",
       "player_goal_scorer_anytime": {
-       "fair": 0.1952,
-       "n": 9,
        "best": {
         "book": "betmgm",
         "book_name": "BetMGM",
-        "price": 390,
+        "books_ex": 0.1951,
         "ev": -0.0441,
         "fair_ex": 0.1951,
-        "books_ex": 0.1951,
-        "n": 8
-       }
+        "n": 8,
+        "price": 390
+       },
+       "fair": 0.1952,
+       "n": 9
       }
      },
      {
       "player": "Erik Haula",
       "player_goal_scorer_anytime": {
-       "fair": 0.1895,
-       "n": 8,
        "best": {
         "book": "betmgm",
         "book_name": "BetMGM",
-        "price": 375,
+        "books_ex": 0.1885,
         "ev": -0.1045,
         "fair_ex": 0.1885,
-        "books_ex": 0.1885,
-        "n": 7
-       }
+        "n": 7,
+        "price": 375
+       },
+       "fair": 0.1895,
+       "n": 8
       }
      },
      {
       "player": "Alexander Wennberg",
       "player_goal_scorer_anytime": {
-       "fair": 0.1799,
-       "n": 4,
        "best": {
         "book": "betrivers",
         "book_name": "BetRivers",
-        "price": 440,
+        "books_ex": 0.1904,
         "ev": 0.028,
         "fair_ex": 0.1904,
-        "books_ex": 0.1904,
-        "n": 3
-       }
+        "n": 3,
+        "price": 440
+       },
+       "fair": 0.1799,
+       "n": 4
       }
      },
      {
       "player": "Alex Wennberg",
       "player_goal_scorer_anytime": {
-       "fair": 0.1676,
-       "n": 4,
        "best": {
         "book": "betmgm",
         "book_name": "BetMGM",
-        "price": 450,
+        "books_ex": 0.1661,
         "ev": -0.0865,
         "fair_ex": 0.1661,
-        "books_ex": 0.1661,
+        "n": 3,
+        "price": 450
+       },
+       "fair": 0.1676,
+       "n": 4
+      }
+     }
+    ],
+    "sport": "nhl",
+    "start": "2026-12-10T02:40:00Z"
+   }
+  ],
+  "scanned_at": "2026-12-09T13:41:44.485314+00:00",
+  "recent": []
+ },
+ "soccer": {
+  "record": {
+   "n": 0,
+   "w": 0,
+   "l": 0,
+   "units": 0,
+   "roi": 0.0,
+   "expected_w": 0,
+   "pending": 1
+  },
+  "by_market": {
+   "Anytime Goal": {
+    "n": 0,
+    "w": 0,
+    "l": 0,
+    "units": 0,
+    "roi": 0.0,
+    "expected_w": 0,
+    "pending": 1
+   }
+  },
+  "by_book": {
+   "DraftKings": {
+    "n": 0,
+    "w": 0,
+    "l": 0,
+    "units": 0,
+    "roi": 0.0,
+    "expected_w": 0,
+    "pending": 1
+   }
+  },
+  "open": [
+   {
+    "id": "d4ac366d8f-Dominik Szoboszlai-player_goal_scorer_anytime",
+    "event_id": "d4ac366d8f949adc772695474ea5487e",
+    "sport": "ucl",
+    "game": "Porto @ Liverpool",
+    "start": "2026-12-09T20:00:00Z",
+    "player": "Dominik Szoboszlai",
+    "market": "player_goal_scorer_anytime",
+    "stat": "Anytime Goal",
+    "book": "draftkings",
+    "book_name": "DraftKings",
+    "price": 380,
+    "fair_p": 0.2257,
+    "fair_odds": "+343",
+    "edge": 0.0832,
+    "sources": 5,
+    "model_p": null,
+    "books_p": 0.2257,
+    "grade": "B",
+    "quotes": {
+     "FanDuel": 260,
+     "onexbet": 260,
+     "MyBookie": 242,
+     "williamhill": 320,
+     "DraftKings": 380,
+     "BetRivers": 240
+    },
+    "found_at": "2026-12-09T15:46:02.049567+00:00",
+    "result": null
+   }
+  ],
+  "board": [
+   {
+    "event_id": "8742d72bd33f03a724809542a766f7d4",
+    "sport": "ucl",
+    "game": "Como @ Real Betis",
+    "start": "2026-12-09T17:45:00Z",
+    "players": [
+     {
+      "player": "Anastasios Douvikas",
+      "player_goal_scorer_anytime": {
+       "fair": 0.2948,
+       "n": 4,
+       "best": {
+        "book": "draftkings",
+        "book_name": "DraftKings",
+        "price": 155,
+        "ev": -0.2561,
+        "fair_ex": 0.2917,
+        "books_ex": 0.2917,
+        "n": 3
+       }
+      }
+     },
+     {
+      "player": "Troy Parrott",
+      "player_goal_scorer_anytime": {
+       "fair": 0.2886,
+       "n": 6,
+       "best": {
+        "book": "draftkings",
+        "book_name": "DraftKings",
+        "price": 170,
+        "ev": -0.2168,
+        "fair_ex": 0.2901,
+        "books_ex": 0.2901,
+        "n": 5
+       }
+      }
+     },
+     {
+      "player": "Antony Matheus dos Santos",
+      "player_goal_scorer_anytime": {
+       "fair": 0.2072,
+       "n": 6,
+       "best": {
+        "book": "draftkings",
+        "book_name": "DraftKings",
+        "price": 270,
+        "ev": -0.2206,
+        "fair_ex": 0.2106,
+        "books_ex": 0.2106,
+        "n": 5
+       }
+      }
+     },
+     {
+      "player": "Isco",
+      "player_goal_scorer_anytime": {
+       "fair": 0.1867,
+       "n": 6,
+       "best": {
+        "book": "draftkings",
+        "book_name": "DraftKings",
+        "price": 285,
+        "ev": -0.2751,
+        "fair_ex": 0.1883,
+        "books_ex": 0.1883,
+        "n": 5
+       }
+      }
+     },
+     {
+      "player": "Rodrigo Riquelme Reche",
+      "player_goal_scorer_anytime": {
+       "fair": 0.1831,
+       "n": 6,
+       "best": {
+        "book": "betrivers",
+        "book_name": "BetRivers",
+        "price": 300,
+        "ev": -0.2728,
+        "fair_ex": 0.1818,
+        "books_ex": 0.1818,
+        "n": 5
+       }
+      }
+     },
+     {
+      "player": "Martin Baturina",
+      "player_goal_scorer_anytime": {
+       "fair": 0.172,
+       "n": 6,
+       "best": {
+        "book": "draftkings",
+        "book_name": "DraftKings",
+        "price": 320,
+        "ev": -0.268,
+        "fair_ex": 0.1743,
+        "books_ex": 0.1743,
+        "n": 5
+       }
+      }
+     },
+     {
+      "player": "Aitor Ruibal Garcia",
+      "player_goal_scorer_anytime": {
+       "fair": 0.1713,
+       "n": 5,
+       "best": {
+        "book": "draftkings",
+        "book_name": "DraftKings",
+        "price": 300,
+        "ev": -0.3129,
+        "fair_ex": 0.1718,
+        "books_ex": 0.1718,
+        "n": 4
+       }
+      }
+     },
+     {
+      "player": "Mattia Liberali",
+      "player_goal_scorer_anytime": {
+       "fair": 0.1607,
+       "n": 6,
+       "best": {
+        "book": "draftkings",
+        "book_name": "DraftKings",
+        "price": 340,
+        "ev": -0.2847,
+        "fair_ex": 0.1626,
+        "books_ex": 0.1626,
+        "n": 5
+       }
+      }
+     },
+     {
+      "player": "Lucas Da Cunha",
+      "player_goal_scorer_anytime": {
+       "fair": 0.1555,
+       "n": 6,
+       "best": {
+        "book": "betrivers",
+        "book_name": "BetRivers",
+        "price": 400,
+        "ev": -0.2198,
+        "fair_ex": 0.156,
+        "books_ex": 0.156,
+        "n": 5
+       }
+      }
+     },
+     {
+      "player": "Maxence Caqueret",
+      "player_goal_scorer_anytime": {
+       "fair": 0.1385,
+       "n": 6,
+       "best": {
+        "book": "betrivers",
+        "book_name": "BetRivers",
+        "price": 600,
+        "ev": -0.003,
+        "fair_ex": 0.1424,
+        "books_ex": 0.1424,
+        "n": 5
+       }
+      }
+     },
+     {
+      "player": "Nelson Deossa",
+      "player_goal_scorer_anytime": {
+       "fair": 0.1385,
+       "n": 6,
+       "best": {
+        "book": "draftkings",
+        "book_name": "DraftKings",
+        "price": 370,
+        "ev": -0.3483,
+        "fair_ex": 0.1387,
+        "books_ex": 0.1387,
+        "n": 5
+       }
+      }
+     },
+     {
+      "player": "Jose Antonio Morante",
+      "player_goal_scorer_anytime": {
+       "fair": 0.1139,
+       "n": 4,
+       "best": {
+        "book": "draftkings",
+        "book_name": "DraftKings",
+        "price": 450,
+        "ev": -0.3717,
+        "fair_ex": 0.1142,
+        "books_ex": 0.1142,
+        "n": 3
+       }
+      }
+     },
+     {
+      "player": "Matteo Oliveira Papaccioli",
+      "player_goal_scorer_anytime": {
+       "fair": 0.0937,
+       "n": 5,
+       "best": {
+        "book": "draftkings",
+        "book_name": "DraftKings",
+        "price": 700,
+        "ev": -0.2138,
+        "fair_ex": 0.0983,
+        "books_ex": 0.0983,
+        "n": 4
+       }
+      }
+     },
+     {
+      "player": "Kaiki Bruno da Silva",
+      "player_goal_scorer_anytime": {
+       "fair": 0.0902,
+       "n": 6,
+       "best": {
+        "book": "draftkings",
+        "book_name": "DraftKings",
+        "price": 950,
+        "ev": 0.0191,
+        "fair_ex": 0.0971,
+        "books_ex": 0.0971,
+        "n": 5
+       }
+      }
+     }
+    ],
+    "xg": {
+     "goals": 3.34,
+     "scorers": 2.91,
+     "source": "Pinnacle total"
+    }
+   },
+   {
+    "event_id": "02ef18ded1d7ed2c53c83802f1b260a4",
+    "sport": "ucl",
+    "game": "Shakhtar Donetsk @ \u0160K Slovan Bratislava",
+    "start": "2026-12-09T17:45:00Z",
+    "players": [
+     {
+      "player": "Lucas Meirelles",
+      "player_goal_scorer_anytime": {
+       "fair": 0.361,
+       "n": 4,
+       "best": {
+        "book": "draftkings",
+        "book_name": "DraftKings",
+        "price": 140,
+        "ev": -0.1214,
+        "fair_ex": 0.3661,
+        "books_ex": 0.3661,
+        "n": 3
+       }
+      }
+     },
+     {
+      "player": "Lassina Traore",
+      "player_goal_scorer_anytime": {
+       "fair": 0.3499,
+       "n": 5,
+       "best": {
+        "book": "draftkings",
+        "book_name": "DraftKings",
+        "price": 155,
+        "ev": -0.09,
+        "fair_ex": 0.3569,
+        "books_ex": 0.3569,
+        "n": 4
+       }
+      }
+     },
+     {
+      "player": "Newerton Martins Da Silva",
+      "player_goal_scorer_anytime": {
+       "fair": 0.2697,
+       "n": 5,
+       "best": {
+        "book": "betrivers",
+        "book_name": "BetRivers",
+        "price": 270,
+        "ev": 0.0084,
+        "fair_ex": 0.2725,
+        "books_ex": 0.2725,
+        "n": 4
+       }
+      }
+     },
+     {
+      "player": "Alisson Santana",
+      "player_goal_scorer_anytime": {
+       "fair": 0.2485,
+       "n": 5,
+       "best": {
+        "book": "draftkings",
+        "book_name": "DraftKings",
+        "price": 245,
+        "ev": -0.1213,
+        "fair_ex": 0.2547,
+        "books_ex": 0.2547,
+        "n": 4
+       }
+      }
+     },
+     {
+      "player": "Isaque Severino Silva",
+      "player_goal_scorer_anytime": {
+       "fair": 0.2072,
+       "n": 4,
+       "best": {
+        "book": "draftkings",
+        "book_name": "DraftKings",
+        "price": 300,
+        "ev": -0.147,
+        "fair_ex": 0.2133,
+        "books_ex": 0.2133,
+        "n": 3
+       }
+      }
+     },
+     {
+      "player": "Gleiker Mendoza",
+      "player_goal_scorer_anytime": {
+       "fair": 0.2055,
+       "n": 4,
+       "best": {
+        "book": "draftkings",
+        "book_name": "DraftKings",
+        "price": 300,
+        "ev": -0.1552,
+        "fair_ex": 0.2112,
+        "books_ex": 0.2112,
+        "n": 3
+       }
+      }
+     },
+     {
+      "player": "Lucas Dos Santos Ferreira",
+      "player_goal_scorer_anytime": {
+       "fair": 0.2031,
+       "n": 4,
+       "best": {
+        "book": "draftkings",
+        "book_name": "DraftKings",
+        "price": 300,
+        "ev": -0.167,
+        "fair_ex": 0.2082,
+        "books_ex": 0.2082,
+        "n": 3
+       }
+      }
+     },
+     {
+      "player": "Gabriel Carvalho Teixeira",
+      "player_goal_scorer_anytime": {
+       "fair": 0.1779,
+       "n": 4,
+       "best": {
+        "book": "draftkings",
+        "book_name": "DraftKings",
+        "price": 360,
+        "ev": -0.1545,
+        "fair_ex": 0.1838,
+        "books_ex": 0.1838,
+        "n": 3
+       }
+      }
+     },
+     {
+      "player": "Dmytro Kryskiv",
+      "player_goal_scorer_anytime": {
+       "fair": 0.1319,
+       "n": 4,
+       "best": {
+        "book": "draftkings",
+        "book_name": "DraftKings",
+        "price": 500,
+        "ev": -0.1782,
+        "fair_ex": 0.137,
+        "books_ex": 0.137,
+        "n": 3
+       }
+      }
+     },
+     {
+      "player": "Oleg Ocheretko",
+      "player_goal_scorer_anytime": {
+       "fair": 0.1168,
+       "n": 3,
+       "best": null
+      }
+     },
+     {
+      "player": "Marlon Gomes",
+      "player_goal_scorer_anytime": {
+       "fair": 0.1166,
+       "n": 5,
+       "best": {
+        "book": "fanduel",
+        "book_name": "FanDuel",
+        "price": 700,
+        "ev": -0.04,
+        "fair_ex": 0.12,
+        "books_ex": 0.12,
+        "n": 4
+       }
+      }
+     },
+     {
+      "player": "Viktor Tsukanov",
+      "player_goal_scorer_anytime": {
+       "fair": 0.0909,
+       "n": 4,
+       "best": {
+        "book": "draftkings",
+        "book_name": "DraftKings",
+        "price": 700,
+        "ev": -0.2465,
+        "fair_ex": 0.0942,
+        "books_ex": 0.0942,
+        "n": 3
+       }
+      }
+     },
+     {
+      "player": "Mykola Matviyenko",
+      "player_goal_scorer_anytime": {
+       "fair": 0.0506,
+       "n": 4,
+       "best": {
+        "book": "draftkings",
+        "book_name": "DraftKings",
+        "price": 1700,
+        "ev": 0.1177,
+        "fair_ex": 0.0621,
+        "books_ex": 0.0621,
+        "n": 3
+       }
+      }
+     },
+     {
+      "player": "Alaa Ghram",
+      "player_goal_scorer_anytime": {
+       "fair": 0.0464,
+       "n": 4,
+       "best": {
+        "book": "draftkings",
+        "book_name": "DraftKings",
+        "price": 1400,
+        "ev": -0.2673,
+        "fair_ex": 0.0488,
+        "books_ex": 0.0488,
         "n": 3
        }
       }
      }
-    ]
+    ],
+    "xg": {
+     "goals": 2.76,
+     "scorers": 2.41,
+     "source": "Pinnacle total"
+    }
+   },
+   {
+    "event_id": "90941f0ac4b961cf3e119d5dce65ccfa",
+    "sport": "ucl",
+    "game": "Real Madrid @ Arsenal",
+    "start": "2026-12-09T20:00:00Z",
+    "players": [
+     {
+      "player": "Kylian Mbapp\u00e9",
+      "player_goal_scorer_anytime": {
+       "fair": 0.3859,
+       "n": 7,
+       "best": {
+        "book": "betrivers",
+        "book_name": "BetRivers",
+        "price": 130,
+        "ev": -0.1044,
+        "fair_ex": 0.3894,
+        "books_ex": 0.3894,
+        "n": 6
+       }
+      }
+     },
+     {
+      "player": "Viktor Gyokeres",
+      "player_goal_scorer_anytime": {
+       "fair": 0.2924,
+       "n": 7,
+       "best": {
+        "book": "fanduel",
+        "book_name": "FanDuel",
+        "price": 190,
+        "ev": -0.0991,
+        "fair_ex": 0.3106,
+        "books_ex": 0.3106,
+        "n": 6
+       }
+      }
+     },
+     {
+      "player": "Kai Havertz",
+      "player_goal_scorer_anytime": {
+       "fair": 0.2759,
+       "n": 7,
+       "best": {
+        "book": "draftkings",
+        "book_name": "DraftKings",
+        "price": 205,
+        "ev": -0.1382,
+        "fair_ex": 0.2825,
+        "books_ex": 0.2825,
+        "n": 6
+       }
+      }
+     },
+     {
+      "player": "Carlos Espi",
+      "player_goal_scorer_anytime": {
+       "fair": 0.2075,
+       "n": 4,
+       "best": {
+        "book": "draftkings",
+        "book_name": "DraftKings",
+        "price": 185,
+        "ev": -0.4008,
+        "fair_ex": 0.2102,
+        "books_ex": 0.2102,
+        "n": 3
+       }
+      }
+     },
+     {
+      "player": "Vin\u00edcius J\u00fanior",
+      "player_goal_scorer_anytime": {
+       "fair": 0.1562,
+       "n": 5,
+       "best": {
+        "book": "betrivers",
+        "book_name": "BetRivers",
+        "price": 260,
+        "ev": -0.4415,
+        "fair_ex": 0.1551,
+        "books_ex": 0.1551,
+        "n": 4
+       }
+      }
+     },
+     {
+      "player": "Noni Madueke",
+      "player_goal_scorer_anytime": {
+       "fair": 0.1453,
+       "n": 6,
+       "best": {
+        "book": "betrivers",
+        "book_name": "BetRivers",
+        "price": 330,
+        "ev": -0.3676,
+        "fair_ex": 0.1471,
+        "books_ex": 0.1471,
+        "n": 5
+       }
+      }
+     },
+     {
+      "player": "Christos Tzolis",
+      "player_goal_scorer_anytime": {
+       "fair": 0.1256,
+       "n": 6,
+       "best": {
+        "book": "draftkings",
+        "book_name": "DraftKings",
+        "price": 330,
+        "ev": -0.4474,
+        "fair_ex": 0.1285,
+        "books_ex": 0.1285,
+        "n": 5
+       }
+      }
+     },
+     {
+      "player": "Eberechi Eze",
+      "player_goal_scorer_anytime": {
+       "fair": 0.1222,
+       "n": 6,
+       "best": {
+        "book": "draftkings",
+        "book_name": "DraftKings",
+        "price": 340,
+        "ev": -0.4493,
+        "fair_ex": 0.1252,
+        "books_ex": 0.1252,
+        "n": 5
+       }
+      }
+     },
+     {
+      "player": "Martin \u00d8degaard",
+      "player_goal_scorer_anytime": {
+       "fair": 0.1217,
+       "n": 6,
+       "best": {
+        "book": "draftkings",
+        "book_name": "DraftKings",
+        "price": 320,
+        "ev": -0.4819,
+        "fair_ex": 0.1234,
+        "books_ex": 0.1234,
+        "n": 5
+       }
+      }
+     },
+     {
+      "player": "Max Dowman",
+      "player_goal_scorer_anytime": {
+       "fair": 0.1193,
+       "n": 5,
+       "best": {
+        "book": "draftkings",
+        "book_name": "DraftKings",
+        "price": 330,
+        "ev": -0.4777,
+        "fair_ex": 0.1215,
+        "books_ex": 0.1215,
+        "n": 4
+       }
+      }
+     },
+     {
+      "player": "Endrick",
+      "player_goal_scorer_anytime": {
+       "fair": 0.1183,
+       "n": 4,
+       "best": {
+        "book": "draftkings",
+        "book_name": "DraftKings",
+        "price": 310,
+        "ev": -0.5105,
+        "fair_ex": 0.1194,
+        "books_ex": 0.1194,
+        "n": 3
+       }
+      }
+     },
+     {
+      "player": "Yan Diomande",
+      "player_goal_scorer_anytime": {
+       "fair": 0.117,
+       "n": 6,
+       "best": {
+        "book": "draftkings",
+        "book_name": "DraftKings",
+        "price": 425,
+        "ev": -0.3529,
+        "fair_ex": 0.1233,
+        "books_ex": 0.1233,
+        "n": 5
+       }
+      }
+     },
+     {
+      "player": "Jude Bellingham",
+      "player_goal_scorer_anytime": {
+       "fair": 0.1068,
+       "n": 6,
+       "best": {
+        "book": "draftkings",
+        "book_name": "DraftKings",
+        "price": 360,
+        "ev": -0.5014,
+        "fair_ex": 0.1084,
+        "books_ex": 0.1084,
+        "n": 5
+       }
+      }
+     },
+     {
+      "player": "Mikel Merino",
+      "player_goal_scorer_anytime": {
+       "fair": 0.1006,
+       "n": 6,
+       "best": {
+        "book": "draftkings",
+        "book_name": "DraftKings",
+        "price": 390,
+        "ev": -0.4971,
+        "fair_ex": 0.1026,
+        "books_ex": 0.1026,
+        "n": 5
+       }
+      }
+     }
+    ],
+    "xg": {
+     "goals": 3.08,
+     "scorers": 2.68,
+     "source": "Pinnacle total"
+    }
+   },
+   {
+    "event_id": "30e99708798a975dc6d3c7ae8f72062f",
+    "sport": "ucl",
+    "game": "Atl\u00e9tico Madrid @ PSV Eindhoven",
+    "start": "2026-12-09T20:00:00Z",
+    "players": [
+     {
+      "player": "Juli\u00e1n \u00c1lvarez",
+      "player_goal_scorer_anytime": {
+       "fair": 0.3342,
+       "n": 6,
+       "best": {
+        "book": "draftkings",
+        "book_name": "DraftKings",
+        "price": 200,
+        "ev": 0.0265,
+        "fair_ex": 0.3422,
+        "books_ex": 0.3422,
+        "n": 5
+       }
+      }
+     },
+     {
+      "player": "Jonathan David",
+      "player_goal_scorer_anytime": {
+       "fair": 0.2786,
+       "n": 4,
+       "best": {
+        "book": "draftkings",
+        "book_name": "DraftKings",
+        "price": 155,
+        "ev": -0.292,
+        "fair_ex": 0.2776,
+        "books_ex": 0.2776,
+        "n": 3
+       }
+      }
+     },
+     {
+      "player": "Ricardo Pepi",
+      "player_goal_scorer_anytime": {
+       "fair": 0.204,
+       "n": 5,
+       "best": {
+        "book": "draftkings",
+        "book_name": "DraftKings",
+        "price": 245,
+        "ev": -0.2861,
+        "fair_ex": 0.2069,
+        "books_ex": 0.2069,
+        "n": 4
+       }
+      }
+     },
+     {
+      "player": "Arnau Ortiz",
+      "player_goal_scorer_anytime": {
+       "fair": 0.1983,
+       "n": 4,
+       "best": {
+        "book": "draftkings",
+        "book_name": "DraftKings",
+        "price": 220,
+        "ev": -0.3722,
+        "fair_ex": 0.1962,
+        "books_ex": 0.1962,
+        "n": 3
+       }
+      }
+     },
+     {
+      "player": "Guus Til",
+      "player_goal_scorer_anytime": {
+       "fair": 0.1931,
+       "n": 5,
+       "best": {
+        "book": "draftkings",
+        "book_name": "DraftKings",
+        "price": 255,
+        "ev": -0.3066,
+        "fair_ex": 0.1953,
+        "books_ex": 0.1953,
+        "n": 4
+       }
+      }
+     },
+     {
+      "player": "Kangin Lee",
+      "player_goal_scorer_anytime": {
+       "fair": 0.1921,
+       "n": 5,
+       "best": {
+        "book": "draftkings",
+        "book_name": "DraftKings",
+        "price": 235,
+        "ev": -0.3589,
+        "fair_ex": 0.1914,
+        "books_ex": 0.1914,
+        "n": 4
+       }
+      }
+     },
+     {
+      "player": "Mikkel Bro Hansen",
+      "player_goal_scorer_anytime": {
+       "fair": 0.1526,
+       "n": 4,
+       "best": {
+        "book": "draftkings",
+        "book_name": "DraftKings",
+        "price": 300,
+        "ev": -0.3909,
+        "fair_ex": 0.1523,
+        "books_ex": 0.1523,
+        "n": 3
+       }
+      }
+     },
+     {
+      "player": "Giuliano Simeone",
+      "player_goal_scorer_anytime": {
+       "fair": 0.1437,
+       "n": 5,
+       "best": {
+        "book": "fanduel",
+        "book_name": "FanDuel",
+        "price": 310,
+        "ev": -0.4028,
+        "fair_ex": 0.1457,
+        "books_ex": 0.1457,
+        "n": 4
+       }
+      }
+     },
+     {
+      "player": "Rodrigo Mendoza Martinez Moya",
+      "player_goal_scorer_anytime": {
+       "fair": 0.1323,
+       "n": 4,
+       "best": {
+        "book": "fanduel",
+        "book_name": "FanDuel",
+        "price": 330,
+        "ev": -0.4339,
+        "fair_ex": 0.1317,
+        "books_ex": 0.1317,
+        "n": 3
+       }
+      }
+     },
+     {
+      "player": "Ivan Perisic",
+      "player_goal_scorer_anytime": {
+       "fair": 0.1239,
+       "n": 5,
+       "best": {
+        "book": "draftkings",
+        "book_name": "DraftKings",
+        "price": 380,
+        "ev": -0.4025,
+        "fair_ex": 0.1245,
+        "books_ex": 0.1245,
+        "n": 4
+       }
+      }
+     },
+     {
+      "player": "Ruben Van Bommel",
+      "player_goal_scorer_anytime": {
+       "fair": 0.1232,
+       "n": 5,
+       "best": {
+        "book": "fanduel",
+        "book_name": "FanDuel",
+        "price": 380,
+        "ev": -0.3596,
+        "fair_ex": 0.1334,
+        "books_ex": 0.1334,
+        "n": 4
+       }
+      }
+     },
+     {
+      "player": "Esmir Bajraktarevic",
+      "player_goal_scorer_anytime": {
+       "fair": 0.0975,
+       "n": 5,
+       "best": {
+        "book": "fanduel",
+        "book_name": "FanDuel",
+        "price": 460,
+        "ev": -0.421,
+        "fair_ex": 0.1034,
+        "books_ex": 0.1034,
+        "n": 4
+       }
+      }
+     },
+     {
+      "player": "Dennis Man",
+      "player_goal_scorer_anytime": {
+       "fair": 0.0908,
+       "n": 4,
+       "best": {
+        "book": "draftkings",
+        "book_name": "DraftKings",
+        "price": 475,
+        "ev": -0.4825,
+        "fair_ex": 0.09,
+        "books_ex": 0.09,
+        "n": 3
+       }
+      }
+     },
+     {
+      "player": "Paul Wanner",
+      "player_goal_scorer_anytime": {
+       "fair": 0.0669,
+       "n": 5,
+       "best": {
+        "book": "fanduel",
+        "book_name": "FanDuel",
+        "price": 650,
+        "ev": -0.4533,
+        "fair_ex": 0.0729,
+        "books_ex": 0.0729,
+        "n": 4
+       }
+      }
+     }
+    ],
+    "xg": {
+     "goals": 3.35,
+     "scorers": 2.92,
+     "source": "Pinnacle total"
+    }
+   },
+   {
+    "event_id": "a0b196dc9126e2ff5b24e07f0b7cbad1",
+    "sport": "ucl",
+    "game": "Bod\u00f8/Glimt @ RC Lens",
+    "start": "2026-12-09T20:00:00Z",
+    "players": [
+     {
+      "player": "Florian Thauvin",
+      "player_goal_scorer_anytime": {
+       "fair": 0.2456,
+       "n": 6,
+       "best": {
+        "book": "draftkings",
+        "book_name": "DraftKings",
+        "price": 175,
+        "ev": -0.3196,
+        "fair_ex": 0.2474,
+        "books_ex": 0.2474,
+        "n": 5
+       }
+      }
+     },
+     {
+      "player": "Andreas Helmersen",
+      "player_goal_scorer_anytime": {
+       "fair": 0.2416,
+       "n": 6,
+       "best": {
+        "book": "fanduel",
+        "book_name": "FanDuel",
+        "price": 180,
+        "ev": -0.292,
+        "fair_ex": 0.2529,
+        "books_ex": 0.2529,
+        "n": 5
+       }
+      }
+     },
+     {
+      "player": "Franjo Ivanovic",
+      "player_goal_scorer_anytime": {
+       "fair": 0.2212,
+       "n": 5,
+       "best": {
+        "book": "draftkings",
+        "book_name": "DraftKings",
+        "price": 195,
+        "ev": -0.3427,
+        "fair_ex": 0.2228,
+        "books_ex": 0.2228,
+        "n": 4
+       }
+      }
+     },
+     {
+      "player": "Ole Didrik Blomberg",
+      "player_goal_scorer_anytime": {
+       "fair": 0.196,
+       "n": 6,
+       "best": {
+        "book": "draftkings",
+        "book_name": "DraftKings",
+        "price": 225,
+        "ev": -0.3568,
+        "fair_ex": 0.1979,
+        "books_ex": 0.1979,
+        "n": 5
+       }
+      }
+     },
+     {
+      "player": "Florian Sotoca",
+      "player_goal_scorer_anytime": {
+       "fair": 0.1951,
+       "n": 6,
+       "best": {
+        "book": "betrivers",
+        "book_name": "BetRivers",
+        "price": 260,
+        "ev": -0.2993,
+        "fair_ex": 0.1946,
+        "books_ex": 0.1946,
+        "n": 5
+       }
+      }
+     },
+     {
+      "player": "Thorgan Hazard",
+      "player_goal_scorer_anytime": {
+       "fair": 0.1889,
+       "n": 6,
+       "best": {
+        "book": "draftkings",
+        "book_name": "DraftKings",
+        "price": 230,
+        "ev": -0.3722,
+        "fair_ex": 0.1902,
+        "books_ex": 0.1902,
+        "n": 5
+       }
+      }
+     },
+     {
+      "player": "Ola Brynhildsen",
+      "player_goal_scorer_anytime": {
+       "fair": 0.1847,
+       "n": 5,
+       "best": {
+        "book": "draftkings",
+        "book_name": "DraftKings",
+        "price": 230,
+        "ev": -0.388,
+        "fair_ex": 0.1855,
+        "books_ex": 0.1855,
+        "n": 4
+       }
+      }
+     },
+     {
+      "player": "Jens Petter Hauge",
+      "player_goal_scorer_anytime": {
+       "fair": 0.1403,
+       "n": 6,
+       "best": {
+        "book": "fanduel",
+        "book_name": "FanDuel",
+        "price": 310,
+        "ev": -0.397,
+        "fair_ex": 0.1471,
+        "books_ex": 0.1471,
+        "n": 5
+       }
+      }
+     },
+     {
+      "player": "Junior Kadile",
+      "player_goal_scorer_anytime": {
+       "fair": 0.13,
+       "n": 5,
+       "best": {
+        "book": "draftkings",
+        "book_name": "DraftKings",
+        "price": 330,
+        "ev": -0.4358,
+        "fair_ex": 0.1312,
+        "books_ex": 0.1312,
+        "n": 4
+       }
+      }
+     },
+     {
+      "player": "Joel Mvuka",
+      "player_goal_scorer_anytime": {
+       "fair": 0.1088,
+       "n": 5,
+       "best": {
+        "book": "draftkings",
+        "book_name": "DraftKings",
+        "price": 360,
+        "ev": -0.5029,
+        "fair_ex": 0.1081,
+        "books_ex": 0.1081,
+        "n": 4
+       }
+      }
+     },
+     {
+      "player": "Michael Cuisance",
+      "player_goal_scorer_anytime": {
+       "fair": 0.1042,
+       "n": 5,
+       "best": {
+        "book": "draftkings",
+        "book_name": "DraftKings",
+        "price": 380,
+        "ev": -0.5012,
+        "fair_ex": 0.1039,
+        "books_ex": 0.1039,
+        "n": 4
+       }
+      }
+     },
+     {
+      "player": "Mezian Soares",
+      "player_goal_scorer_anytime": {
+       "fair": 0.1025,
+       "n": 3,
+       "best": null
+      }
+     },
+     {
+      "player": "Ulrik Saltnes",
+      "player_goal_scorer_anytime": {
+       "fair": 0.1025,
+       "n": 6,
+       "best": {
+        "book": "fanduel",
+        "book_name": "FanDuel",
+        "price": 400,
+        "ev": -0.4764,
+        "fair_ex": 0.1047,
+        "books_ex": 0.1047,
+        "n": 5
+       }
+      }
+     },
+     {
+      "player": "Sondre Auklend",
+      "player_goal_scorer_anytime": {
+       "fair": 0.0911,
+       "n": 6,
+       "best": {
+        "book": "betrivers",
+        "book_name": "BetRivers",
+        "price": 500,
+        "ev": -0.462,
+        "fair_ex": 0.0897,
+        "books_ex": 0.0897,
+        "n": 5
+       }
+      }
+     }
+    ],
+    "xg": {
+     "goals": 3.39,
+     "scorers": 2.96,
+     "source": "Pinnacle total"
+    }
+   },
+   {
+    "event_id": "035ff956c73ea2a9700fef5aaa880268",
+    "sport": "ucl",
+    "game": "Inter Milan @ Borussia Dortmund",
+    "start": "2026-12-09T20:00:00Z",
+    "players": [
+     {
+      "player": "Lautaro Martinez",
+      "player_goal_scorer_anytime": {
+       "fair": 0.3221,
+       "n": 6,
+       "best": {
+        "book": "fanduel",
+        "book_name": "FanDuel",
+        "price": 160,
+        "ev": -0.1024,
+        "fair_ex": 0.3452,
+        "books_ex": 0.3452,
+        "n": 5
+       }
+      }
+     },
+     {
+      "player": "Serhou Guirassy",
+      "player_goal_scorer_anytime": {
+       "fair": 0.2945,
+       "n": 5,
+       "best": {
+        "book": "draftkings",
+        "book_name": "DraftKings",
+        "price": 140,
+        "ev": -0.2868,
+        "fair_ex": 0.2971,
+        "books_ex": 0.2971,
+        "n": 4
+       }
+      }
+     },
+     {
+      "player": "Marcus Thuram",
+      "player_goal_scorer_anytime": {
+       "fair": 0.2478,
+       "n": 5,
+       "best": {
+        "book": "fanduel",
+        "book_name": "FanDuel",
+        "price": 165,
+        "ev": -0.3179,
+        "fair_ex": 0.2574,
+        "books_ex": 0.2574,
+        "n": 4
+       }
+      }
+     },
+     {
+      "player": "Francesco Pio Esposito",
+      "player_goal_scorer_anytime": {
+       "fair": 0.2431,
+       "n": 5,
+       "best": {
+        "book": "betrivers",
+        "book_name": "BetRivers",
+        "price": 185,
+        "ev": -0.3034,
+        "fair_ex": 0.2444,
+        "books_ex": 0.2444,
+        "n": 4
+       }
+      }
+     },
+     {
+      "player": "Ange-Yoan Bonny",
+      "player_goal_scorer_anytime": {
+       "fair": 0.2313,
+       "n": 4,
+       "best": {
+        "book": "draftkings",
+        "book_name": "DraftKings",
+        "price": 170,
+        "ev": -0.3783,
+        "fair_ex": 0.2303,
+        "books_ex": 0.2303,
+        "n": 3
+       }
+      }
+     },
+     {
+      "player": "Fabio Silva",
+      "player_goal_scorer_anytime": {
+       "fair": 0.2045,
+       "n": 5,
+       "best": {
+        "book": "draftkings",
+        "book_name": "DraftKings",
+        "price": 210,
+        "ev": -0.3595,
+        "fair_ex": 0.2066,
+        "books_ex": 0.2066,
+        "n": 4
+       }
+      }
+     },
+     {
+      "player": "Maximilian Beier",
+      "player_goal_scorer_anytime": {
+       "fair": 0.1725,
+       "n": 5,
+       "best": {
+        "book": "draftkings",
+        "book_name": "DraftKings",
+        "price": 245,
+        "ev": -0.4002,
+        "fair_ex": 0.1739,
+        "books_ex": 0.1739,
+        "n": 4
+       }
+      }
+     },
+     {
+      "player": "Felix Nmecha",
+      "player_goal_scorer_anytime": {
+       "fair": 0.1104,
+       "n": 5,
+       "best": {
+        "book": "draftkings",
+        "book_name": "DraftKings",
+        "price": 360,
+        "ev": -0.4911,
+        "fair_ex": 0.1106,
+        "books_ex": 0.1106,
+        "n": 4
+       }
+      }
+     },
+     {
+      "player": "Ethan Nwaneri",
+      "player_goal_scorer_anytime": {
+       "fair": 0.1084,
+       "n": 4,
+       "best": {
+        "book": "draftkings",
+        "book_name": "DraftKings",
+        "price": 360,
+        "ev": -0.5018,
+        "fair_ex": 0.1083,
+        "books_ex": 0.1083,
+        "n": 3
+       }
+      }
+     },
+     {
+      "player": "Petar Sucic",
+      "player_goal_scorer_anytime": {
+       "fair": 0.0935,
+       "n": 5,
+       "best": {
+        "book": "betrivers",
+        "book_name": "BetRivers",
+        "price": 420,
+        "ev": -0.5177,
+        "fair_ex": 0.0928,
+        "books_ex": 0.0928,
+        "n": 4
+       }
+      }
+     },
+     {
+      "player": "Henrikh Mkhitaryan",
+      "player_goal_scorer_anytime": {
+       "fair": 0.0925,
+       "n": 5,
+       "best": {
+        "book": "betrivers",
+        "book_name": "BetRivers",
+        "price": 525,
+        "ev": -0.411,
+        "fair_ex": 0.0942,
+        "books_ex": 0.0942,
+        "n": 4
+       }
+      }
+     },
+     {
+      "player": "Carney Chukwuemeka",
+      "player_goal_scorer_anytime": {
+       "fair": 0.0895,
+       "n": 5,
+       "best": {
+        "book": "betrivers",
+        "book_name": "BetRivers",
+        "price": 480,
+        "ev": -0.4785,
+        "fair_ex": 0.0899,
+        "books_ex": 0.0899,
+        "n": 4
+       }
+      }
+     },
+     {
+      "player": "Marcel Sabitzer",
+      "player_goal_scorer_anytime": {
+       "fair": 0.0862,
+       "n": 5,
+       "best": {
+        "book": "betrivers",
+        "book_name": "BetRivers",
+        "price": 700,
+        "ev": -0.2807,
+        "fair_ex": 0.0899,
+        "books_ex": 0.0899,
+        "n": 4
+       }
+      }
+     },
+     {
+      "player": "Mathis Albert",
+      "player_goal_scorer_anytime": {
+       "fair": 0.079,
+       "n": 4,
+       "best": {
+        "book": "draftkings",
+        "book_name": "DraftKings",
+        "price": 475,
+        "ev": -0.5453,
+        "fair_ex": 0.0791,
+        "books_ex": 0.0791,
+        "n": 3
+       }
+      }
+     }
+    ],
+    "xg": {
+     "goals": 3.29,
+     "scorers": 2.87,
+     "source": "Pinnacle total"
+    }
+   },
+   {
+    "event_id": "1acb765b628f5ee04071df556d5fe842",
+    "sport": "ucl",
+    "game": "Fenerbahce @ LASK",
+    "start": "2026-12-09T20:00:00Z",
+    "players": [
+     {
+      "player": "Samuel Adeniran",
+      "player_goal_scorer_anytime": {
+       "fair": 0.3514,
+       "n": 5,
+       "best": {
+        "book": "betrivers",
+        "book_name": "BetRivers",
+        "price": 175,
+        "ev": -0.0269,
+        "fair_ex": 0.3538,
+        "books_ex": 0.3538,
+        "n": 4
+       }
+      }
+     },
+     {
+      "player": "Christoph Lang",
+      "player_goal_scorer_anytime": {
+       "fair": 0.3321,
+       "n": 5,
+       "best": {
+        "book": "betrivers",
+        "book_name": "BetRivers",
+        "price": 200,
+        "ev": 0.0065,
+        "fair_ex": 0.3355,
+        "books_ex": 0.3355,
+        "n": 4
+       }
+      }
+     },
+     {
+      "player": "Sasa Kalajdzic",
+      "player_goal_scorer_anytime": {
+       "fair": 0.3064,
+       "n": 5,
+       "best": {
+        "book": "draftkings",
+        "book_name": "DraftKings",
+        "price": 190,
+        "ev": -0.1086,
+        "fair_ex": 0.3074,
+        "books_ex": 0.3074,
+        "n": 4
+       }
+      }
+     },
+     {
+      "player": "Moses Usor",
+      "player_goal_scorer_anytime": {
+       "fair": 0.3011,
+       "n": 5,
+       "best": {
+        "book": "draftkings",
+        "book_name": "DraftKings",
+        "price": 200,
+        "ev": -0.0904,
+        "fair_ex": 0.3032,
+        "books_ex": 0.3032,
+        "n": 4
+       }
+      }
+     },
+     {
+      "player": "Nael Kane",
+      "player_goal_scorer_anytime": {
+       "fair": 0.1771,
+       "n": 4,
+       "best": {
+        "book": "draftkings",
+        "book_name": "DraftKings",
+        "price": 360,
+        "ev": -0.1872,
+        "fair_ex": 0.1767,
+        "books_ex": 0.1767,
+        "n": 3
+       }
+      }
+     },
+     {
+      "player": "Irfan Can Kahveci",
+      "player_goal_scorer_anytime": {
+       "fair": 0.1757,
+       "n": 5,
+       "best": {
+        "book": "betrivers",
+        "book_name": "BetRivers",
+        "price": 450,
+        "ev": -0.0269,
+        "fair_ex": 0.1769,
+        "books_ex": 0.1769,
+        "n": 4
+       }
+      }
+     },
+     {
+      "player": "Kasper Jorgensen",
+      "player_goal_scorer_anytime": {
+       "fair": 0.1592,
+       "n": 4,
+       "best": {
+        "book": "fanduel",
+        "book_name": "FanDuel",
+        "price": 420,
+        "ev": -0.1574,
+        "fair_ex": 0.162,
+        "books_ex": 0.162,
+        "n": 3
+       }
+      }
+     },
+     {
+      "player": "Alessandro Schopf",
+      "player_goal_scorer_anytime": {
+       "fair": 0.1443,
+       "n": 4,
+       "best": {
+        "book": "fanduel",
+        "book_name": "FanDuel",
+        "price": 460,
+        "ev": -0.1946,
+        "fair_ex": 0.1438,
+        "books_ex": 0.1438,
+        "n": 3
+       }
+      }
+     },
+     {
+      "player": "Krystof Danek",
+      "player_goal_scorer_anytime": {
+       "fair": 0.1225,
+       "n": 5,
+       "best": {
+        "book": "fanduel",
+        "book_name": "FanDuel",
+        "price": 600,
+        "ev": -0.065,
+        "fair_ex": 0.1336,
+        "books_ex": 0.1336,
+        "n": 4
+       }
+      }
+     },
+     {
+      "player": "Florian Flecker",
+      "player_goal_scorer_anytime": {
+       "fair": 0.1198,
+       "n": 4,
+       "best": {
+        "book": "draftkings",
+        "book_name": "DraftKings",
+        "price": 550,
+        "ev": -0.2237,
+        "fair_ex": 0.1194,
+        "books_ex": 0.1194,
+        "n": 3
+       }
+      }
+     },
+     {
+      "player": "Robert Ljubicic",
+      "player_goal_scorer_anytime": {
+       "fair": 0.1015,
+       "n": 5,
+       "best": {
+        "book": "fanduel",
+        "book_name": "FanDuel",
+        "price": 750,
+        "ev": -0.0331,
+        "fair_ex": 0.1138,
+        "books_ex": 0.1138,
+        "n": 4
+       }
+      }
+     },
+     {
+      "player": "Sascha Horvath",
+      "player_goal_scorer_anytime": {
+       "fair": 0.0925,
+       "n": 5,
+       "best": {
+        "book": "fanduel",
+        "book_name": "FanDuel",
+        "price": 800,
+        "ev": -0.0915,
+        "fair_ex": 0.1009,
+        "books_ex": 0.1009,
+        "n": 4
+       }
+      }
+     },
+     {
+      "player": "Andres Andrade",
+      "player_goal_scorer_anytime": {
+       "fair": 0.0827,
+       "n": 4,
+       "best": {
+        "book": "fanduel",
+        "book_name": "FanDuel",
+        "price": 850,
+        "ev": -0.1762,
+        "fair_ex": 0.0867,
+        "books_ex": 0.0867,
+        "n": 3
+       }
+      }
+     },
+     {
+      "player": "Xavier Mbuyamba",
+      "player_goal_scorer_anytime": {
+       "fair": 0.0804,
+       "n": 5,
+       "best": {
+        "book": "fanduel",
+        "book_name": "FanDuel",
+        "price": 850,
+        "ev": -0.2304,
+        "fair_ex": 0.081,
+        "books_ex": 0.081,
+        "n": 4
+       }
+      }
+     }
+    ],
+    "xg": {
+     "goals": 3.39,
+     "scorers": 2.96,
+     "source": "Pinnacle total"
+    }
+   },
+   {
+    "event_id": "2de9daab886f1298c62e23c7439b5a81",
+    "sport": "ucl",
+    "game": "Lille @ VfB Stuttgart",
+    "start": "2026-12-09T20:00:00Z",
+    "players": [
+     {
+      "player": "Deniz Undav",
+      "player_goal_scorer_anytime": {
+       "fair": 0.3013,
+       "n": 5,
+       "best": {
+        "book": "draftkings",
+        "book_name": "DraftKings",
+        "price": 160,
+        "ev": -0.1878,
+        "fair_ex": 0.3124,
+        "books_ex": 0.3124,
+        "n": 4
+       }
+      }
+     },
+     {
+      "player": "Ermedin Demirovic",
+      "player_goal_scorer_anytime": {
+       "fair": 0.2938,
+       "n": 5,
+       "best": {
+        "book": "draftkings",
+        "book_name": "DraftKings",
+        "price": 140,
+        "ev": -0.2853,
+        "fair_ex": 0.2978,
+        "books_ex": 0.2978,
+        "n": 4
+       }
+      }
+     },
+     {
+      "player": "Ayase Ueda",
+      "player_goal_scorer_anytime": {
+       "fair": 0.2339,
+       "n": 5,
+       "best": {
+        "book": "fanduel",
+        "book_name": "FanDuel",
+        "price": 170,
+        "ev": -0.3342,
+        "fair_ex": 0.2466,
+        "books_ex": 0.2466,
+        "n": 4
+       }
+      }
+     },
+     {
+      "player": "Dzenan Pejcinovic",
+      "player_goal_scorer_anytime": {
+       "fair": 0.2291,
+       "n": 4,
+       "best": {
+        "book": "draftkings",
+        "book_name": "DraftKings",
+        "price": 180,
+        "ev": -0.3512,
+        "fair_ex": 0.2317,
+        "books_ex": 0.2317,
+        "n": 3
+       }
+      }
+     },
+     {
+      "player": "Olivier Giroud",
+      "player_goal_scorer_anytime": {
+       "fair": 0.1948,
+       "n": 4,
+       "best": {
+        "book": "fanduel",
+        "book_name": "FanDuel",
+        "price": 195,
+        "ev": -0.4239,
+        "fair_ex": 0.1953,
+        "books_ex": 0.1953,
+        "n": 3
+       }
+      }
+     },
+     {
+      "player": "Bilal El Khannous",
+      "player_goal_scorer_anytime": {
+       "fair": 0.158,
+       "n": 5,
+       "best": {
+        "book": "draftkings",
+        "book_name": "DraftKings",
+        "price": 280,
+        "ev": -0.3849,
+        "fair_ex": 0.1619,
+        "books_ex": 0.1619,
+        "n": 4
+       }
+      }
+     },
+     {
+      "player": "Gaetan Perrin",
+      "player_goal_scorer_anytime": {
+       "fair": 0.1404,
+       "n": 4,
+       "best": {
+        "book": "fanduel",
+        "book_name": "FanDuel",
+        "price": 270,
+        "ev": -0.4679,
+        "fair_ex": 0.1438,
+        "books_ex": 0.1438,
+        "n": 3
+       }
+      }
+     },
+     {
+      "player": "Soriba Diaoune",
+      "player_goal_scorer_anytime": {
+       "fair": 0.136,
+       "n": 5,
+       "best": {
+        "book": "fanduel",
+        "book_name": "FanDuel",
+        "price": 320,
+        "ev": -0.3263,
+        "fair_ex": 0.1604,
+        "books_ex": 0.1604,
+        "n": 4
+       }
+      }
+     },
+     {
+      "player": "Leo Sauer",
+      "player_goal_scorer_anytime": {
+       "fair": 0.1189,
+       "n": 4,
+       "best": {
+        "book": "draftkings",
+        "book_name": "DraftKings",
+        "price": 330,
+        "ev": -0.4846,
+        "fair_ex": 0.1199,
+        "books_ex": 0.1199,
+        "n": 3
+       }
+      }
+     },
+     {
+      "player": "Chris Fuhrich",
+      "player_goal_scorer_anytime": {
+       "fair": 0.1181,
+       "n": 4,
+       "best": {
+        "book": "draftkings",
+        "book_name": "DraftKings",
+        "price": 330,
+        "ev": -0.4889,
+        "fair_ex": 0.1189,
+        "books_ex": 0.1189,
+        "n": 3
+       }
+      }
+     },
+     {
+      "player": "Jamie Leweling",
+      "player_goal_scorer_anytime": {
+       "fair": 0.1109,
+       "n": 5,
+       "best": {
+        "book": "fanduel",
+        "book_name": "FanDuel",
+        "price": 370,
+        "ev": -0.4019,
+        "fair_ex": 0.1273,
+        "books_ex": 0.1273,
+        "n": 4
+       }
+      }
+     },
+     {
+      "player": "Hakon Arnar Haraldsson",
+      "player_goal_scorer_anytime": {
+       "fair": 0.108,
+       "n": 4,
+       "best": {
+        "book": "fanduel",
+        "book_name": "FanDuel",
+        "price": 340,
+        "ev": -0.5136,
+        "fair_ex": 0.1105,
+        "books_ex": 0.1105,
+        "n": 3
+       }
+      }
+     },
+     {
+      "player": "Dilane Bakwa",
+      "player_goal_scorer_anytime": {
+       "fair": 0.0974,
+       "n": 4,
+       "best": {
+        "book": "fanduel",
+        "book_name": "FanDuel",
+        "price": 370,
+        "ev": -0.534,
+        "fair_ex": 0.0991,
+        "books_ex": 0.0991,
+        "n": 3
+       }
+      }
+     },
+     {
+      "player": "Nikolas Nartey",
+      "player_goal_scorer_anytime": {
+       "fair": 0.0833,
+       "n": 5,
+       "best": {
+        "book": "fanduel",
+        "book_name": "FanDuel",
+        "price": 490,
+        "ev": -0.4089,
+        "fair_ex": 0.1002,
+        "books_ex": 0.1002,
+        "n": 4
+       }
+      }
+     }
+    ],
+    "xg": {
+     "goals": 3.38,
+     "scorers": 2.95,
+     "source": "Pinnacle total"
+    }
+   },
+   {
+    "event_id": "d4ac366d8f949adc772695474ea5487e",
+    "sport": "ucl",
+    "game": "Porto @ Liverpool",
+    "start": "2026-12-09T20:00:00Z",
+    "players": [
+     {
+      "player": "Alexander Isak",
+      "player_goal_scorer_anytime": {
+       "fair": 0.456,
+       "n": 7,
+       "best": {
+        "book": "betrivers",
+        "book_name": "BetRivers",
+        "price": 105,
+        "ev": -0.064,
+        "fair_ex": 0.4566,
+        "books_ex": 0.4566,
+        "n": 6
+       }
+      }
+     },
+     {
+      "player": "Lewis Koumas",
+      "player_goal_scorer_anytime": {
+       "fair": 0.3641,
+       "n": 6,
+       "best": {
+        "book": "betrivers",
+        "book_name": "BetRivers",
+        "price": 160,
+        "ev": -0.0493,
+        "fair_ex": 0.3657,
+        "books_ex": 0.3657,
+        "n": 5
+       }
+      }
+     },
+     {
+      "player": "Bradley Barcola",
+      "player_goal_scorer_anytime": {
+       "fair": 0.2748,
+       "n": 6,
+       "best": {
+        "book": "draftkings",
+        "book_name": "DraftKings",
+        "price": 270,
+        "ev": 0.0617,
+        "fair_ex": 0.2869,
+        "books_ex": 0.2869,
+        "n": 5
+       }
+      }
+     },
+     {
+      "player": "Jayden Danns",
+      "player_goal_scorer_anytime": {
+       "fair": 0.2705,
+       "n": 4,
+       "best": {
+        "book": "draftkings",
+        "book_name": "DraftKings",
+        "price": 195,
+        "ev": -0.196,
+        "fair_ex": 0.2725,
+        "books_ex": 0.2725,
+        "n": 3
+       }
+      }
+     },
+     {
+      "player": "Florian Wirtz",
+      "player_goal_scorer_anytime": {
+       "fair": 0.2469,
+       "n": 6,
+       "best": {
+        "book": "draftkings",
+        "book_name": "DraftKings",
+        "price": 285,
+        "ev": -0.0144,
+        "fair_ex": 0.256,
+        "books_ex": 0.256,
+        "n": 5
+       }
+      }
+     },
+     {
+      "player": "Cody Gakpo",
+      "player_goal_scorer_anytime": {
+       "fair": 0.2415,
+       "n": 3,
+       "best": null
+      }
+     },
+     {
+      "player": "Rio Ngumoha",
+      "player_goal_scorer_anytime": {
+       "fair": 0.2311,
+       "n": 6,
+       "best": {
+        "book": "draftkings",
+        "book_name": "DraftKings",
+        "price": 295,
+        "ev": -0.0576,
+        "fair_ex": 0.2386,
+        "books_ex": 0.2386,
+        "n": 5
+       }
+      }
+     },
+     {
+      "player": "Victor Munoz",
+      "player_goal_scorer_anytime": {
+       "fair": 0.2295,
+       "n": 5,
+       "best": {
+        "book": "draftkings",
+        "book_name": "DraftKings",
+        "price": 260,
+        "ev": -0.16,
+        "fair_ex": 0.2333,
+        "books_ex": 0.2333,
+        "n": 4
+       }
+      }
+     },
+     {
+      "player": "Dominik Szoboszlai",
+      "player_goal_scorer_anytime": {
+       "fair": 0.2144,
+       "n": 6,
+       "best": {
+        "book": "draftkings",
+        "book_name": "DraftKings",
+        "price": 380,
+        "ev": 0.0832,
+        "fair_ex": 0.2257,
+        "books_ex": 0.2257,
+        "n": 5
+       }
+      }
+     },
+     {
+      "player": "Alexis Mac Allister",
+      "player_goal_scorer_anytime": {
+       "fair": 0.1568,
+       "n": 6,
+       "best": {
+        "book": "draftkings",
+        "book_name": "DraftKings",
+        "price": 475,
+        "ev": -0.0612,
+        "fair_ex": 0.1633,
+        "books_ex": 0.1633,
+        "n": 5
+       }
+      }
+     },
+     {
+      "player": "Trey Nyoni",
+      "player_goal_scorer_anytime": {
+       "fair": 0.1335,
+       "n": 4,
+       "best": {
+        "book": "draftkings",
+        "book_name": "DraftKings",
+        "price": 475,
+        "ev": -0.2133,
+        "fair_ex": 0.1368,
+        "books_ex": 0.1368,
+        "n": 3
+       }
+      }
+     },
+     {
+      "player": "James McConnell",
+      "player_goal_scorer_anytime": {
+       "fair": 0.089,
+       "n": 4,
+       "best": {
+        "book": "draftkings",
+        "book_name": "DraftKings",
+        "price": 650,
+        "ev": -0.3176,
+        "fair_ex": 0.091,
+        "books_ex": 0.091,
+        "n": 3
+       }
+      }
+     },
+     {
+      "player": "Virgil van Dijk",
+      "player_goal_scorer_anytime": {
+       "fair": 0.0837,
+       "n": 6,
+       "best": {
+        "book": "draftkings",
+        "book_name": "DraftKings",
+        "price": 850,
+        "ev": -0.1731,
+        "fair_ex": 0.087,
+        "books_ex": 0.087,
+        "n": 5
+       }
+      }
+     },
+     {
+      "player": "Jeremie Frimpong",
+      "player_goal_scorer_anytime": {
+       "fair": 0.0737,
+       "n": 6,
+       "best": {
+        "book": "draftkings",
+        "book_name": "DraftKings",
+        "price": 1100,
+        "ev": -0.0644,
+        "fair_ex": 0.078,
+        "books_ex": 0.078,
+        "n": 5
+       }
+      }
+     }
+    ],
+    "xg": {
+     "goals": 3.28,
+     "scorers": 2.86,
+     "source": "Pinnacle total"
+    }
    }
   ],
-  "scanned_at": "2026-12-09T13:41:44.485314+00:00",
+  "scanned_at": "2026-12-09T15:46:02.049567+00:00",
   "recent": []
  }
 }
