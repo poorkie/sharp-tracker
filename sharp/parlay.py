@@ -28,7 +28,7 @@ from . import ev, matchup
 
 log = logging.getLogger(__name__)
 
-APPS = {"prizepicks": "PrizePicks", "underdog": "Underdog"}
+APPS = {"prizepicks": "PrizePicks"}          # add "underdog": "Underdog" to build Underdog tickets too
 MIN_FAIR = 0.535         # leg's sharp no-vig chance (tickets still need positive expected return)
 LOG_FAIR = 0.53          # log legs from here for the record (even if not used)
 MIN_SCORE = 2

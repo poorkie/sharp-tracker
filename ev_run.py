@@ -74,7 +74,7 @@ def parlay_alert(new: list[dict], state: dict, cfg: dict) -> None:
         legs = [by_id[i] for i in t["legs"] if i in by_id]
         lines = [f"{l['player']} {l['side']} {l['line']:g} {l['stat']} ({l['fair_p']:.0%}; {l['ctx_line']})" for l in legs]
         kind = "Power" if t["kind"] == "power" else "Flex"
-        title = f"Parlay: {t['app_name']} {t['n']}-pick {kind} (+{t['ev']:.0%} exp.)"
+        title = f"PrizePicks parlay: {t['n']}-pick {kind} (+{t['ev']:.0%} exp.)"
         body = f"Cashes ~{t['cash_p']:.0%} of the time\n\n" + "\n".join(lines)
         notify.send(["ntfy"], title, body, "https://sharpersharp.com/#parlay")
         t["alerted"] = True

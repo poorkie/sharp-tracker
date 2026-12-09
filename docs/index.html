@@ -109,7 +109,7 @@ footer{color:var(--dim);font-size:12px;margin-top:40px;border-top:1px solid var(
   <nav>
     <button data-tab="live" class="on">Live<span class="ct" id="ct-live"></span></button>
     <button data-tab="ev">+EV Props<span class="ct" id="ct-ev"></span></button>
-    <button data-tab="parlay">Parlays<span class="ct" id="ct-parlay"></span></button>
+    <button data-tab="parlay">PrizePicks Parlays<span class="ct" id="ct-parlay"></span></button>
     <button data-tab="firsttd">First TD<span class="ct" id="ct-firsttd"></span></button>
     <button data-tab="anytimetd">Anytime TD<span class="ct" id="ct-anytimetd"></span></button>
     <button data-tab="anytimegoal">Anytime Goal<span class="ct" id="ct-anytimegoal"></span></button>
@@ -145,7 +145,7 @@ footer{color:var(--dim);font-size:12px;margin-top:40px;border-top:1px solid var(
 
   <section id="tab-parlay" class="hide">
     <div class="stats" id="parlay-stats"></div>
-    <p class="note"><b>How tickets are built.</b> Legs are picked on <b>price</b>: the sharp books (Pinnacle, Circa, FanDuel, liquid Novig) give that side a better chance than your app's line needs. Tickets combine the best of them, <b>one leg per game</b> (legs from one game rise and fall together), at each app's standard payouts, and are shown only when the <b>expected return</b> (per $1, if the sharp prices are right) is positive. Each leg also shows its <b>matchup and hit-rate context</b>: last 10, season, home/road, vs this opponent, the opponent's defense for that stat, and a projection. A season backtest of 16,732 Kalshi props found those checks don't beat the price on their own, so they're there to read, not to filter. The record below keeps testing that on PrizePicks and Underdog lines.</p>
+    <p class="note"><b>How tickets are built.</b> Legs are picked on <b>price</b>: the sharp books (Pinnacle, Circa, FanDuel, liquid Novig) give that side a better chance than the PrizePicks line needs. Tickets combine the best of them, <b>one leg per game</b> (legs from one game rise and fall together), at PrizePicks' standard payouts (Power 2-pick 3x, 3-pick 6x; Flex 5-pick 10x/2x/0.4x, 6-pick 25x/2x/0.4x), and are shown only when the <b>expected return</b> (per $1, if the sharp prices are right) is positive. Each leg also shows its <b>matchup and hit-rate context</b>: last 10, season, home/road, vs this opponent, the opponent's defense for that stat, and a projection. A season backtest of 16,732 Kalshi props found those checks don't beat the price on their own, so they're there to read, not to filter. The record below keeps testing that on PrizePicks lines.</p>
     <h2>Today's tickets</h2>
     <div class="cards" id="parlay-open"></div>
     <h2>Build your own: every leg with a price edge</h2>
