@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T00:31:47.472720+00:00",
+ "updated": "2026-12-09T10:01:24.612916+00:00",
  "meta": {
   "credits_remaining": 14619,
   "fb_backtest": {
@@ -3435,34 +3435,34 @@
  },
  "nba": {
   "record": {
-   "n": 4,
+   "n": 5,
    "w": 0,
-   "l": 4,
-   "units": -4.0,
+   "l": 5,
+   "units": -5.0,
    "roi": -1.0,
-   "expected_w": 0.39,
-   "pending": 1
+   "expected_w": 0.53,
+   "pending": 0
   },
   "by_market": {
    "First Basket": {
-    "n": 4,
+    "n": 5,
     "w": 0,
-    "l": 4,
-    "units": -4.0,
+    "l": 5,
+    "units": -5.0,
     "roi": -1.0,
-    "expected_w": 0.39,
-    "pending": 1
+    "expected_w": 0.53,
+    "pending": 0
    }
   },
   "by_book": {
    "BetMGM": {
-    "n": 2,
+    "n": 3,
     "w": 0,
-    "l": 2,
-    "units": -2.0,
+    "l": 3,
+    "units": -3.0,
     "roi": -1.0,
-    "expected_w": 0.21,
-    "pending": 1
+    "expected_w": 0.34,
+    "pending": 0
    },
    "DraftKings": {
     "n": 2,
@@ -3475,218 +3475,42 @@
    }
   },
   "open": [],
-  "board": [
-   {
-    "event_id": "c3b57d1696c9a70238a581ec77f73205",
-    "game": "San Antonio Spurs @ Memphis Grizzlies",
-    "model": {
-     "home_first": 0.3578,
-     "jumpers": {
-      "Memphis Grizzlies": "Zach Edey",
-      "San Antonio Spurs": "Victor Wembanyama"
-     },
-     "starters": {
-      "Memphis Grizzlies": [
-       "Cedric Coward",
-       "Jaylen Wells",
-       "Zach Edey",
-       "Kris Murray",
-       "Ty Jerome"
-      ],
-      "San Antonio Spurs": [
-       "Devin Vassell",
-       "Stephon Castle",
-       "De'Aaron Fox",
-       "Victor Wembanyama",
-       "Julian Champagnie"
-      ]
-     },
-     "tip_home": 0.2241
-    },
-    "players": [
-     {
-      "player": "Victor Wembanyama",
-      "player_first_basket": {
-       "best": {
-        "book": "draftkings",
-        "book_name": "DraftKings",
-        "books_ex": 0.1991,
-        "ev": -0.0903,
-        "fair_ex": 0.1991,
-        "n": 6,
-        "price": 357
-       },
-       "books": 0.1973,
-       "fair": 0.1973,
-       "model": 0.2144,
-       "n": 7
-      }
-     },
-     {
-      "player": "De'Aaron Fox",
-      "player_first_basket": {
-       "best": {
-        "book": "betmgm",
-        "book_name": "BetMGM",
-        "books_ex": 0.1111,
-        "ev": -0.0559,
-        "fair_ex": 0.1111,
-        "n": 6,
-        "price": 750
-       },
-       "books": 0.1091,
-       "fair": 0.1091,
-       "model": 0.1461,
-       "n": 7
-      }
-     },
-     {
-      "player": "Dylan Harper",
-      "player_first_basket": {
-       "best": {
-        "book": "draftkings",
-        "book_name": "DraftKings",
-        "books_ex": 0.1068,
-        "ev": 0.0038,
-        "fair_ex": 0.1068,
-        "n": 6,
-        "price": 840
-       },
-       "fair": 0.1047,
-       "n": 7
-      }
-     },
-     {
-      "player": "Cam Spencer",
-      "player_first_basket": {
-       "best": {
-        "book": "draftkings",
-        "book_name": "DraftKings",
-        "books_ex": 0.1025,
-        "ev": -0.0061,
-        "fair_ex": 0.1025,
-        "n": 5,
-        "price": 870
-       },
-       "fair": 0.1004,
-       "n": 6
-      }
-     },
-     {
-      "player": "Stephon Castle",
-      "player_first_basket": {
-       "best": {
-        "book": "draftkings",
-        "book_name": "DraftKings",
-        "books_ex": 0.0976,
-        "ev": 0.0343,
-        "fair_ex": 0.0976,
-        "n": 6,
-        "price": 960
-       },
-       "books": 0.0953,
-       "fair": 0.0953,
-       "model": 0.088,
-       "n": 7
-      }
-     },
-     {
-      "player": "Zach Edey",
-      "player_first_basket": {
-       "best": {
-        "book": "fanduel",
-        "book_name": "FanDuel",
-        "books_ex": 0.0912,
-        "ev": -0.0878,
-        "fair_ex": 0.0912,
-        "n": 6,
-        "price": 900
-       },
-       "books": 0.0894,
-       "fair": 0.0894,
-       "model": 0.0819,
-       "n": 7
-      }
-     },
-     {
-      "player": "Devin Vassell",
-      "player_first_basket": {
-       "best": {
-        "book": "fanduel",
-        "book_name": "FanDuel",
-        "books_ex": 0.0877,
-        "ev": -0.1225,
-        "fair_ex": 0.0877,
-        "n": 6,
-        "price": 900
-       },
-       "books": 0.0874,
-       "fair": 0.0874,
-       "model": 0.0964,
-       "n": 7
-      }
-     },
-     {
-      "player": "Cedric Coward",
-      "player_first_basket": {
-       "best": {
-        "book": "fanduel",
-        "book_name": "FanDuel",
-        "books_ex": 0.0903,
-        "ev": -0.0072,
-        "fair_ex": 0.0903,
-        "n": 6,
-        "price": 1000
-       },
-       "books": 0.0856,
-       "fair": 0.0856,
-       "model": 0.0804,
-       "n": 7
-      }
-     },
-     {
-      "player": "Jaylen Wells",
-      "player_first_basket": {
-       "best": {
-        "book": "betrivers",
-        "book_name": "BetRivers",
-        "books_ex": 0.0737,
-        "ev": 0.032,
-        "fair_ex": 0.0737,
-        "n": 6,
-        "price": 1300
-       },
-       "books": 0.0727,
-       "fair": 0.0727,
-       "model": 0.0578,
-       "n": 7
-      }
-     },
-     {
-      "player": "Kris Murray",
-      "player_first_basket": {
-       "best": {
-        "book": "betmgm",
-        "book_name": "BetMGM",
-        "books_ex": 0.0681,
-        "ev": -0.0128,
-        "fair_ex": 0.0681,
-        "n": 6,
-        "price": 1350
-       },
-       "books": 0.0665,
-       "fair": 0.0665,
-       "model": 0.0575,
-       "n": 7
-      }
-     }
-    ],
-    "sport": "nba",
-    "start": "2026-12-09T02:40:00Z"
-   }
-  ],
+  "board": [],
   "scanned_at": "2026-12-08T22:11:31.149825+00:00",
   "recent": [
+   {
+    "book": "betmgm",
+    "book_name": "BetMGM",
+    "books_p": 0.135,
+    "edge": 0.0803,
+    "event_id": "d227a4aed470de9d15141e0e5fd3191e",
+    "fair_now": 0.1337,
+    "fair_now_at": "2026-12-08T22:11:31.149825+00:00",
+    "fair_odds": "+641",
+    "fair_p": 0.135,
+    "found_at": "2026-12-08T16:31:45.530388+00:00",
+    "game": "Boston Celtics @ Atlanta Hawks",
+    "grade": "B",
+    "id": "d227a4aed4-Paul George-player_first_basket",
+    "market": "player_first_basket",
+    "model_p": 0.2261,
+    "player": "Paul George",
+    "price": 700,
+    "quotes": {
+     "BetMGM": 700,
+     "BetRivers": 550,
+     "Bovada": 550,
+     "Caesars": 525,
+     "DraftKings": 524,
+     "FanDuel": 550,
+     "Fanatics": 525
+    },
+    "result": "LOSS",
+    "sources": 6,
+    "sport": "nba",
+    "start": "2026-12-09T00:10:00Z",
+    "stat": "First Basket"
+   },
    {
     "book": "betmgm",
     "book_name": "BetMGM",

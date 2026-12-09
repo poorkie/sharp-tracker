@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-09T00:31:47.472720+00:00",
+ "updated": "2026-12-09T10:01:24.612916+00:00",
  "meta": {
   "credits_remaining": 14598,
   "dispersion": {
-   "player_points": 3.0,
+   "player_points": 2.99,
    "player_rebounds": 1.29,
    "player_assists": 1.14,
    "player_threes": 1.08,
-   "player_points_rebounds_assists": 3.17,
+   "player_points_rebounds_assists": 3.16,
    "player_receptions": 1.03,
    "player_reception_yds": 16.67,
    "player_rush_yds": 13.6,
@@ -16,54 +16,54 @@
   },
   "ladders": [
    {
-    "sport": "nba",
+    "best_ev": 0.0671,
     "game": "San Antonio Spurs @ Memphis Grizzlies",
-    "start": "2026-12-09T02:40:00Z",
-    "player": "De'Aaron Fox",
-    "market": "player_points_rebounds_assists",
-    "stat": "Pts+Reb+Ast",
-    "mean": 24.11,
     "main_line": 23.5,
     "main_p": 0.4871,
+    "market": "player_points_rebounds_assists",
+    "mean": 24.11,
+    "player": "De'Aaron Fox",
     "rungs": [
      {
-      "x": 20,
-      "line": 19.5,
+      "book": null,
       "fair": 0.6754,
-      "book": null,
       "kalshi": {
+       "buy": false,
        "cost": 0.705,
-       "size": 1242.0,
        "ev": -0.042,
-       "buy": false
-      }
+       "size": 1242.0
+      },
+      "line": 19.5,
+      "x": 20
      },
      {
-      "x": 25,
-      "line": 24.5,
+      "book": null,
       "fair": 0.4418,
-      "book": null,
       "kalshi": {
+       "buy": false,
        "cost": 0.4572,
-       "size": 786.57,
        "ev": -0.0337,
-       "buy": false
-      }
+       "size": 786.57
+      },
+      "line": 24.5,
+      "x": 25
      },
      {
-      "x": 30,
-      "line": 29.5,
-      "fair": 0.2476,
       "book": null,
+      "fair": 0.2476,
       "kalshi": {
+       "buy": true,
        "cost": 0.232,
-       "size": 11.44,
        "ev": 0.0671,
-       "buy": true
-      }
+       "size": 11.44
+      },
+      "line": 29.5,
+      "x": 30
      }
     ],
-    "best_ev": 0.0671
+    "sport": "nba",
+    "start": "2026-12-09T02:40:00Z",
+    "stat": "Pts+Reb+Ast"
    }
   ],
   "scans": [
@@ -519,82 +519,31 @@
    },
    {
     "at": "2026-12-09T00:31:47.472720+00:00",
-    "sport": "nba",
+    "events": 1,
     "remaining": 14598,
-    "events": 1
+    "sport": "nba"
    }
   ],
   "slots_done": {
    "closing": "2026-12-08",
-   "grade": "2026-12-08",
+   "grade": "2026-12-09",
    "morning": "2026-12-08",
    "pretip": "2026-12-08"
   }
  },
  "record": {
-  "n": 341,
-  "w": 200,
-  "l": 141,
-  "hit": 0.5865,
-  "expected_hit": 0.6362,
-  "units": 1.72,
-  "roi": 0.005,
-  "pending": 4,
+  "n": 345,
+  "w": 201,
+  "l": 144,
+  "hit": 0.5826,
+  "expected_hit": 0.6335,
+  "units": -0.23,
+  "roi": -0.0007,
+  "pending": 0,
   "moved_our_way_pp": -1.48,
   "moved_n": 18
  },
- "ladders": [
-  {
-   "sport": "nba",
-   "game": "San Antonio Spurs @ Memphis Grizzlies",
-   "start": "2026-12-09T02:40:00Z",
-   "player": "De'Aaron Fox",
-   "market": "player_points_rebounds_assists",
-   "stat": "Pts+Reb+Ast",
-   "mean": 24.11,
-   "main_line": 23.5,
-   "main_p": 0.4871,
-   "rungs": [
-    {
-     "x": 20,
-     "line": 19.5,
-     "fair": 0.6754,
-     "book": null,
-     "kalshi": {
-      "cost": 0.705,
-      "size": 1242.0,
-      "ev": -0.042,
-      "buy": false
-     }
-    },
-    {
-     "x": 25,
-     "line": 24.5,
-     "fair": 0.4418,
-     "book": null,
-     "kalshi": {
-      "cost": 0.4572,
-      "size": 786.57,
-      "ev": -0.0337,
-      "buy": false
-     }
-    },
-    {
-     "x": 30,
-     "line": 29.5,
-     "fair": 0.2476,
-     "book": null,
-     "kalshi": {
-      "cost": 0.232,
-      "size": 11.44,
-      "ev": 0.0671,
-      "buy": true
-     }
-    }
-   ],
-   "best_ev": 0.0671
-  }
- ],
+ "ladders": [],
  "by_grade": {
   "A": {
    "n": 24,
@@ -609,14 +558,14 @@
    "moved_n": 3
   },
   "B": {
-   "n": 317,
-   "w": 197,
-   "l": 120,
-   "hit": 0.6215,
-   "expected_hit": 0.6721,
-   "units": 9.96,
-   "roi": 0.0314,
-   "pending": 4,
+   "n": 321,
+   "w": 198,
+   "l": 123,
+   "hit": 0.6168,
+   "expected_hit": 0.6688,
+   "units": 8.01,
+   "roi": 0.025,
+   "pending": 0,
    "moved_our_way_pp": -1.69,
    "moved_n": 15
   }
@@ -635,26 +584,26 @@
    "moved_n": 2
   },
   "exchange": {
-   "n": 24,
-   "w": 7,
+   "n": 25,
+   "w": 8,
    "l": 17,
-   "hit": 0.2917,
-   "expected_hit": 0.3822,
-   "units": -7.69,
-   "roi": -0.3204,
-   "pending": 1,
+   "hit": 0.32,
+   "expected_hit": 0.3873,
+   "units": -6.64,
+   "roi": -0.2656,
+   "pending": 0,
    "moved_our_way_pp": -0.84,
    "moved_n": 13
   },
   "rung": {
-   "n": 312,
+   "n": 315,
    "w": 192,
-   "l": 120,
-   "hit": 0.6154,
-   "expected_hit": 0.657,
-   "units": 12.57,
-   "roi": 0.0403,
-   "pending": 3,
+   "l": 123,
+   "hit": 0.6095,
+   "expected_hit": 0.6543,
+   "units": 9.57,
+   "roi": 0.0304,
+   "pending": 0,
    "moved_our_way_pp": -4.74,
    "moved_n": 3
   }
@@ -673,14 +622,14 @@
    "moved_n": 0
   },
   "Kalshi": {
-   "n": 268,
-   "w": 182,
-   "l": 86,
-   "hit": 0.6791,
-   "expected_hit": 0.7391,
-   "units": -6.58,
-   "roi": -0.0246,
-   "pending": 4,
+   "n": 272,
+   "w": 183,
+   "l": 89,
+   "hit": 0.6728,
+   "expected_hit": 0.7342,
+   "units": -8.53,
+   "roi": -0.0314,
+   "pending": 0,
    "moved_our_way_pp": -2.55,
    "moved_n": 3
   },
@@ -735,14 +684,14 @@
  },
  "by_sport": {
   "nba": {
-   "n": 89,
-   "w": 22,
-   "l": 67,
-   "hit": 0.2472,
-   "expected_hit": 0.2266,
-   "units": 17.39,
-   "roi": 0.1954,
-   "pending": 4,
+   "n": 93,
+   "w": 23,
+   "l": 70,
+   "hit": 0.2473,
+   "expected_hit": 0.2345,
+   "units": 15.44,
+   "roi": 0.166,
+   "pending": 0,
    "moved_our_way_pp": -2.51,
    "moved_n": 10
   },
@@ -761,14 +710,14 @@
  },
  "by_stat": {
   "3-Pointers": {
-   "n": 7,
+   "n": 8,
    "w": 2,
-   "l": 5,
-   "hit": 0.2857,
-   "expected_hit": 0.4141,
-   "units": -2.41,
-   "roi": -0.345,
-   "pending": 1,
+   "l": 6,
+   "hit": 0.25,
+   "expected_hit": 0.4486,
+   "units": -3.41,
+   "roi": -0.4269,
+   "pending": 0,
    "moved_our_way_pp": -5.42,
    "moved_n": 3
   },
@@ -809,26 +758,26 @@
    "moved_n": 0
   },
   "Points": {
-   "n": 55,
+   "n": 56,
    "w": 13,
-   "l": 42,
-   "hit": 0.2364,
-   "expected_hit": 0.2064,
-   "units": 18.13,
-   "roi": 0.3297,
-   "pending": 1,
+   "l": 43,
+   "hit": 0.2321,
+   "expected_hit": 0.2061,
+   "units": 17.13,
+   "roi": 0.3059,
+   "pending": 0,
    "moved_our_way_pp": -1.59,
    "moved_n": 5
   },
   "Pts+Reb+Ast": {
-   "n": 19,
-   "w": 4,
-   "l": 15,
-   "hit": 0.2105,
-   "expected_hit": 0.159,
-   "units": 2.89,
-   "roi": 0.1519,
-   "pending": 2,
+   "n": 21,
+   "w": 5,
+   "l": 16,
+   "hit": 0.2381,
+   "expected_hit": 0.18,
+   "units": 2.94,
+   "roi": 0.1398,
+   "pending": 0,
    "moved_our_way_pp": null,
    "moved_n": 0
   },
@@ -883,33 +832,34 @@
  },
  "by_side": {
   "Over": {
-   "n": 332,
+   "n": 335,
    "w": 197,
-   "l": 135,
-   "hit": 0.5934,
-   "expected_hit": 0.6393,
-   "units": 4.35,
-   "roi": 0.0131,
-   "pending": 3,
+   "l": 138,
+   "hit": 0.5881,
+   "expected_hit": 0.637,
+   "units": 1.35,
+   "roi": 0.004,
+   "pending": 0,
    "moved_our_way_pp": -1.65,
    "moved_n": 15
   },
   "Under": {
-   "n": 9,
-   "w": 3,
+   "n": 10,
+   "w": 4,
    "l": 6,
-   "hit": 0.3333,
-   "expected_hit": 0.5188,
-   "units": -2.62,
-   "roi": -0.2917,
-   "pending": 1,
+   "hit": 0.4,
+   "expected_hit": 0.518,
+   "units": -1.57,
+   "roi": -0.1575,
+   "pending": 0,
    "moved_our_way_pp": -0.63,
    "moved_n": 3
   }
  },
- "open": [
+ "open": [],
+ "recent": [
   {
-   "actual": null,
+   "actual": 0.0,
    "app": "kalshi",
    "app_name": "Kalshi",
    "books": [
@@ -928,6 +878,8 @@
    ],
    "edge": 0.0688,
    "event_id": "c3b57d1696c9a70238a581ec77f73205",
+   "fair_now": 0.6225,
+   "fair_now_at": "2026-12-09T00:31:47.472720+00:00",
    "fair_odds": "-223",
    "fair_p": 0.6908,
    "form": {
@@ -952,7 +904,7 @@
    "market": "player_threes",
    "player": "Taylor Hendricks",
    "price": -183,
-   "result": null,
+   "result": "LOSS",
    "rung": {
     "book": {
      "book": "draftkings",
@@ -969,138 +921,37 @@
    "sport": "nba",
    "start": "2026-12-09T02:40:00Z",
    "stat": "3-Pointers",
-   "why": "Sharp books put Taylor Hendricks Over 1.5 3-Pointers at 34%, which works out to an average of about 1.22 tonight. That makes 1+ about a 69% chance. Kalshi sells 1+ at -183 (1.55x, after Kalshi's fee), worth about +7% per bet. Cheaper than the sportsbooks too (Draftkings -200).",
-   "fair_now": 0.6225,
-   "fair_now_at": "2026-12-09T00:31:47.472720+00:00"
+   "why": "Sharp books put Taylor Hendricks Over 1.5 3-Pointers at 34%, which works out to an average of about 1.22 tonight. That makes 1+ about a 69% chance. Kalshi sells 1+ at -183 (1.55x, after Kalshi's fee), worth about +7% per bet. Cheaper than the sportsbooks too (Draftkings -200)."
   },
   {
-   "sport": "nba",
-   "event_id": "c3b57d1696c9a70238a581ec77f73205",
-   "game": "San Antonio Spurs @ Memphis Grizzlies",
-   "start": "2026-12-09T02:40:00Z",
-   "player": "De'Aaron Fox",
-   "market": "player_points_rebounds_assists",
-   "stat": "Pts+Reb+Ast",
-   "line": 29.5,
-   "side": "Over",
+   "actual": 14.0,
    "app": "kalshi",
    "app_name": "Kalshi",
-   "price": 331,
-   "size_usd": 11.44,
-   "fair_p": 0.2476,
-   "fair_odds": "+304",
-   "kind": "rung",
-   "edge": 0.0671,
-   "grade": "B",
-   "rung": {
-    "need": 30,
-    "mean": 24.11,
-    "main_line": 23.5,
-    "main_p": 0.4871,
-    "book": null
-   },
-   "books": [
-    {
-     "book": "pinnacle",
-     "over": -107,
-     "under": -124,
-     "p": 0.4829
-    },
-    {
-     "book": "fanduel",
-     "over": -113,
-     "under": -113,
-     "p": 0.5
-    },
-    {
-     "book": "draftkings",
-     "over": -105,
-     "under": -125,
-     "p": 0.4797
-    },
-    {
-     "book": "betrivers",
-     "over": -103,
-     "under": -132,
-     "p": 0.4714
-    },
-    {
-     "book": "bovada",
-     "over": -105,
-     "under": -125,
-     "p": 0.4797
-    },
-    {
-     "book": "betonlineag",
-     "over": -105,
-     "under": -123,
-     "p": 0.4815
-    }
-   ],
-   "id": "c3b57d1696-De'Aaron Fox-player_points_rebounds_assists-29.5-Over-kalshi-rung",
-   "found_at": "2026-12-09T00:31:47.472720+00:00",
-   "result": null,
-   "actual": null,
-   "form": {
-    "n": 10,
-    "avg": 20.6,
-    "avg5": 23.8,
-    "hits": 2,
-    "last": [
-     19.0,
-     5.0,
-     26.0,
-     27.0,
-     42.0
-    ]
-   },
-   "why": "Sharp books put De'Aaron Fox Over 23.5 Pts+Reb+Ast at 49%, which works out to an average of about 24.11 tonight. That makes 30+ about a 25% chance. Kalshi sells 30+ at +331 (4.31x, after Kalshi's fee), worth about +7% per bet."
-  },
-  {
-   "sport": "nba",
-   "event_id": "c3b57d1696c9a70238a581ec77f73205",
-   "game": "San Antonio Spurs @ Memphis Grizzlies",
-   "start": "2026-12-09T02:40:00Z",
-   "player": "Isaiah Stewart",
-   "market": "player_points_rebounds_assists",
-   "stat": "Pts+Reb+Ast",
-   "line": 14.5,
-   "side": "Under",
-   "app": "kalshi",
-   "app_name": "Kalshi",
-   "price": 105,
-   "fair_p": 0.5107,
-   "fair_odds": "-104",
    "books": [
     {
      "book": "draftkings",
      "over": -110,
-     "under": -120,
-     "p": 0.5101
+     "p": 0.5101,
+     "under": -120
     },
     {
      "book": "bovada",
      "over": -110,
-     "under": -120,
-     "p": 0.5101
+     "p": 0.5101,
+     "under": -120
     },
     {
      "book": "betonlineag",
      "over": -108,
-     "under": -120,
-     "p": 0.5123
+     "p": 0.5123,
+     "under": -120
     }
    ],
-   "size_usd": 846.0,
-   "kind": "exchange",
    "edge": 0.047,
-   "grade": "B",
-   "id": "c3b57d1696-Isaiah Stewart-player_points_rebounds_assists-14.5-Under-kalshi",
-   "found_at": "2026-12-09T00:31:47.472720+00:00",
-   "result": null,
-   "actual": null,
+   "event_id": "c3b57d1696c9a70238a581ec77f73205",
+   "fair_odds": "-104",
+   "fair_p": 0.5107,
    "form": {
-    "n": 10,
     "avg": 15.9,
     "avg5": 16.8,
     "hits": 4,
@@ -1110,12 +961,196 @@
      16.0,
      11.0,
      22.0
-    ]
+    ],
+    "n": 10
    },
+   "found_at": "2026-12-09T00:31:47.472720+00:00",
+   "game": "San Antonio Spurs @ Memphis Grizzlies",
+   "grade": "B",
+   "id": "c3b57d1696-Isaiah Stewart-player_points_rebounds_assists-14.5-Under-kalshi",
+   "kind": "exchange",
+   "line": 14.5,
+   "market": "player_points_rebounds_assists",
+   "player": "Isaiah Stewart",
+   "price": 105,
+   "result": "WIN",
+   "side": "Under",
+   "size_usd": 846.0,
+   "sport": "nba",
+   "start": "2026-12-09T02:40:00Z",
+   "stat": "Pts+Reb+Ast",
    "why": "Sharp books make Under 14.5 about 51% (Draftkings -120, Bovada -120, Betonline -120). Kalshi pays +105 (2.05x, after Kalshi's fee), worth about +5% per bet at that chance. Form: averaging 16.8 over his last 5 and 15.9 over 10; under 14.5 in 4 of 10."
-  }
- ],
- "recent": [
+  },
+  {
+   "actual": 24.0,
+   "app": "kalshi",
+   "app_name": "Kalshi",
+   "books": [
+    {
+     "book": "pinnacle",
+     "over": -107,
+     "p": 0.4829,
+     "under": -124
+    },
+    {
+     "book": "fanduel",
+     "over": -113,
+     "p": 0.5,
+     "under": -113
+    },
+    {
+     "book": "draftkings",
+     "over": -105,
+     "p": 0.4797,
+     "under": -125
+    },
+    {
+     "book": "betrivers",
+     "over": -103,
+     "p": 0.4714,
+     "under": -132
+    },
+    {
+     "book": "bovada",
+     "over": -105,
+     "p": 0.4797,
+     "under": -125
+    },
+    {
+     "book": "betonlineag",
+     "over": -105,
+     "p": 0.4815,
+     "under": -123
+    }
+   ],
+   "edge": 0.0671,
+   "event_id": "c3b57d1696c9a70238a581ec77f73205",
+   "fair_odds": "+304",
+   "fair_p": 0.2476,
+   "form": {
+    "avg": 20.6,
+    "avg5": 23.8,
+    "hits": 2,
+    "last": [
+     19.0,
+     5.0,
+     26.0,
+     27.0,
+     42.0
+    ],
+    "n": 10
+   },
+   "found_at": "2026-12-09T00:31:47.472720+00:00",
+   "game": "San Antonio Spurs @ Memphis Grizzlies",
+   "grade": "B",
+   "id": "c3b57d1696-De'Aaron Fox-player_points_rebounds_assists-29.5-Over-kalshi-rung",
+   "kind": "rung",
+   "line": 29.5,
+   "market": "player_points_rebounds_assists",
+   "player": "De'Aaron Fox",
+   "price": 331,
+   "result": "LOSS",
+   "rung": {
+    "book": null,
+    "main_line": 23.5,
+    "main_p": 0.4871,
+    "mean": 24.11,
+    "need": 30
+   },
+   "side": "Over",
+   "size_usd": 11.44,
+   "sport": "nba",
+   "start": "2026-12-09T02:40:00Z",
+   "stat": "Pts+Reb+Ast",
+   "why": "Sharp books put De'Aaron Fox Over 23.5 Pts+Reb+Ast at 49%, which works out to an average of about 24.11 tonight. That makes 30+ about a 25% chance. Kalshi sells 30+ at +331 (4.31x, after Kalshi's fee), worth about +7% per bet."
+  },
+  {
+   "actual": 33.0,
+   "app": "kalshi",
+   "app_name": "Kalshi",
+   "books": [
+    {
+     "book": "pinnacle",
+     "over": -131,
+     "p": 0.5302,
+     "under": -101
+    },
+    {
+     "book": "fanduel",
+     "over": -122,
+     "p": 0.5142,
+     "under": -108
+    },
+    {
+     "book": "betmgm",
+     "over": -120,
+     "p": 0.5101,
+     "under": -110
+    },
+    {
+     "book": "bovada",
+     "over": -130,
+     "p": 0.5306,
+     "under": 100
+    },
+    {
+     "book": "betonlineag",
+     "over": -123,
+     "p": 0.5185,
+     "under": -105
+    },
+    {
+     "book": "williamhill_us",
+     "over": -122,
+     "p": 0.5142,
+     "under": -108
+    }
+   ],
+   "edge": 0.1026,
+   "event_id": "d227a4aed470de9d15141e0e5fd3191e",
+   "fair_odds": "+435",
+   "fair_p": 0.1868,
+   "form": {
+    "avg": 25.7,
+    "avg5": 21.8,
+    "hits": 1,
+    "last": [
+     20.0,
+     23.0,
+     22.0,
+     17.0,
+     27.0
+    ],
+    "n": 10
+   },
+   "found_at": "2026-12-08T16:31:45.530388+00:00",
+   "game": "Boston Celtics @ Atlanta Hawks",
+   "grade": "B",
+   "id": "d227a4aed4-Jayson Tatum-player_points-34.5-Over-kalshi-rung",
+   "kind": "rung",
+   "line": 34.5,
+   "market": "player_points",
+   "player": "Jayson Tatum",
+   "price": 490,
+   "result": "LOSS",
+   "rung": {
+    "book": {
+     "book": "fanduel",
+     "p": 0.1724,
+     "price": 480
+    },
+    "main_line": 25.5,
+    "main_p": 0.5213,
+    "mean": 26.8,
+    "need": 35
+   },
+   "side": "Over",
+   "size_usd": 412.16,
+   "sport": "nba",
+   "start": "2026-12-09T00:10:00Z",
+   "stat": "Points",
+   "why": "Sharp books put Jayson Tatum Over 25.5 Points at 52%, which works out to an average of about 26.8 tonight. That makes 35+ about a 19% chance. Kalshi sells 35+ at +490 (5.90x, after Kalshi's fee), worth about +10% per bet. Cheaper than the sportsbooks too (Fanduel +480)."
+  },
   {
    "actual": 0.0,
    "app": "novig",
@@ -12378,302 +12413,6 @@
    "start": "2026-12-06T21:05:00Z",
    "stat": "Rec Yds",
    "why": "Sharp books put Greg Dulcich Over 26.5 Rec Yds at 50%, which works out to an average of about 31 tonight. That makes 25+ about a 55% chance. Kalshi sells 25+ at -103 (1.97x, after Kalshi's fee), worth about +8% per bet. Cheaper than the sportsbooks too (Fanduel -104)."
-  },
-  {
-   "actual": 20.0,
-   "app": "kalshi",
-   "app_name": "Kalshi",
-   "books": [
-    {
-     "book": "draftkings",
-     "over": -114,
-     "p": 0.5042,
-     "under": -110
-    },
-    {
-     "book": "bovada",
-     "over": -115,
-     "p": 0.5,
-     "under": -115
-    },
-    {
-     "book": "betonlineag",
-     "over": -115,
-     "p": 0.5031,
-     "under": -112
-    }
-   ],
-   "edge": 0.0872,
-   "event_id": "9a55467e1cd6310ae2af20d8154612e1",
-   "fair_odds": "+126",
-   "fair_p": 0.4422,
-   "form": {
-    "avg": 23.4,
-    "avg5": 23.4,
-    "hits": 2,
-    "last": [
-     43.0,
-     14.0,
-     0.0,
-     12.0,
-     48.0
-    ],
-    "n": 5
-   },
-   "found_at": "2026-12-06T16:32:06.249801+00:00",
-   "game": "Miami Dolphins @ Denver Broncos",
-   "grade": "B",
-   "id": "9a55467e1c-Greg Dulcich-player_reception_yds-29.5-Over-kalshi-rung",
-   "kind": "rung",
-   "line": 29.5,
-   "market": "player_reception_yds",
-   "player": "Greg Dulcich",
-   "price": 146,
-   "result": "LOSS",
-   "rung": {
-    "book": {
-     "book": "fanduel",
-     "p": 0.4132,
-     "price": 142
-    },
-    "main_line": 26.5,
-    "main_p": 0.5027,
-    "mean": 31.0,
-    "need": 30
-   },
-   "side": "Over",
-   "size_usd": 1021.02,
-   "sport": "nfl",
-   "start": "2026-12-06T21:05:00Z",
-   "stat": "Rec Yds",
-   "why": "Sharp books put Greg Dulcich Over 26.5 Rec Yds at 50%, which works out to an average of about 31 tonight. That makes 30+ about a 44% chance. Kalshi sells 30+ at +146 (2.46x, after Kalshi's fee), worth about +9% per bet. Cheaper than the sportsbooks too (Fanduel +142)."
-  },
-  {
-   "actual": null,
-   "app": "kalshi",
-   "app_name": "Kalshi",
-   "books": [
-    {
-     "book": "pinnacle",
-     "over": -121,
-     "p": 0.5227,
-     "under": 100
-    },
-    {
-     "book": "fanduel",
-     "over": -113,
-     "p": 0.5,
-     "under": -113
-    }
-   ],
-   "edge": 0.0729,
-   "event_id": "9a55467e1cd6310ae2af20d8154612e1",
-   "fair_odds": "-523",
-   "fair_p": 0.8394,
-   "form": {
-    "avg": 25.5,
-    "avg5": 25.5,
-    "hits": 2,
-    "last": [
-     53.0,
-     45.0,
-     0.0,
-     4.0
-    ],
-    "n": 4
-   },
-   "found_at": "2026-12-06T16:32:06.249801+00:00",
-   "game": "Miami Dolphins @ Denver Broncos",
-   "grade": "B",
-   "id": "9a55467e1c-Courtland Sutton-player_reception_yds-9.5-Over-kalshi-rung",
-   "kind": "rung",
-   "line": 9.5,
-   "market": "player_reception_yds",
-   "player": "Courtland Sutton",
-   "price": -360,
-   "result": "VOID",
-   "rung": {
-    "book": {
-     "book": "williamhill_us",
-     "p": 0.8,
-     "price": -400
-    },
-    "main_line": 22.5,
-    "main_p": 0.5124,
-    "mean": 27.4,
-    "need": 10
-   },
-   "side": "Over",
-   "size_usd": 3213.9,
-   "sport": "nfl",
-   "start": "2026-12-06T21:05:00Z",
-   "stat": "Rec Yds",
-   "why": "Sharp books put Courtland Sutton Over 22.5 Rec Yds at 51%, which works out to an average of about 27.4 tonight. That makes 10+ about a 84% chance. Kalshi sells 10+ at -360 (1.28x, after Kalshi's fee), worth about +7% per bet. Cheaper than the sportsbooks too (Williamhill_Us -400)."
-  },
-  {
-   "actual": 33.0,
-   "app": "kalshi",
-   "app_name": "Kalshi",
-   "books": [
-    {
-     "book": "fanduel",
-     "over": -113,
-     "p": 0.5,
-     "under": -113
-    },
-    {
-     "book": "draftkings",
-     "over": -115,
-     "p": 0.5063,
-     "under": -109
-    },
-    {
-     "book": "betrivers",
-     "over": -115,
-     "p": 0.5,
-     "under": -115
-    },
-    {
-     "book": "bovada",
-     "over": -120,
-     "p": 0.5101,
-     "under": -110
-    },
-    {
-     "book": "betonlineag",
-     "over": -115,
-     "p": 0.5031,
-     "under": -112
-    },
-    {
-     "book": "williamhill_us",
-     "over": -122,
-     "p": 0.512,
-     "under": -110
-    }
-   ],
-   "edge": 0.1078,
-   "event_id": "9a55467e1cd6310ae2af20d8154612e1",
-   "fair_odds": "-316",
-   "fair_p": 0.7594,
-   "form": {
-    "avg": 15.8,
-    "avg5": 15.8,
-    "hits": 2,
-    "last": [
-     31.0,
-     0.0,
-     8.0,
-     24.0
-    ],
-    "n": 4
-   },
-   "found_at": "2026-12-06T16:32:06.249801+00:00",
-   "game": "Miami Dolphins @ Denver Broncos",
-   "grade": "B",
-   "id": "9a55467e1c-Chris Bell-player_reception_yds-9.5-Over-kalshi-rung",
-   "kind": "rung",
-   "line": 9.5,
-   "market": "player_reception_yds",
-   "player": "Chris Bell",
-   "price": -218,
-   "result": "WIN",
-   "rung": {
-    "book": {
-     "book": "betrivers",
-     "p": 0.7143,
-     "price": -250
-    },
-    "main_line": 18.5,
-    "main_p": 0.5033,
-    "mean": 22.95,
-    "need": 10
-   },
-   "side": "Over",
-   "size_usd": 2010.56,
-   "sport": "nfl",
-   "start": "2026-12-06T21:05:00Z",
-   "stat": "Rec Yds",
-   "why": "Sharp books put Chris Bell Over 18.5 Rec Yds at 50%, which works out to an average of about 22.95 tonight. That makes 10+ about a 76% chance. Kalshi sells 10+ at -218 (1.46x, after Kalshi's fee), worth about +11% per bet. Cheaper than the sportsbooks too (Betrivers -250)."
-  },
-  {
-   "actual": 115.0,
-   "app": "kalshi",
-   "app_name": "Kalshi",
-   "books": [
-    {
-     "book": "pinnacle",
-     "over": -110,
-     "p": 0.5,
-     "under": -110
-    },
-    {
-     "book": "fanduel",
-     "over": -113,
-     "p": 0.5,
-     "under": -113
-    },
-    {
-     "book": "betmgm",
-     "over": -115,
-     "p": 0.5,
-     "under": -115
-    },
-    {
-     "book": "betonlineag",
-     "over": -115,
-     "p": 0.5031,
-     "under": -112
-    },
-    {
-     "book": "williamhill_us",
-     "over": -112,
-     "p": 0.4949,
-     "under": -117
-    }
-   ],
-   "edge": 0.1161,
-   "event_id": "9a55467e1cd6310ae2af20d8154612e1",
-   "fair_odds": "-689",
-   "fair_p": 0.8732,
-   "form": {
-    "avg": 43.3,
-    "avg5": 43.3,
-    "hits": 3,
-    "last": [
-     56.0,
-     32.0,
-     42.0
-    ],
-    "n": 3
-   },
-   "found_at": "2026-12-06T16:32:06.249801+00:00",
-   "game": "Miami Dolphins @ Denver Broncos",
-   "grade": "B",
-   "id": "9a55467e1c-Pat Bryant-player_reception_yds-9.5-Over-kalshi-rung",
-   "kind": "rung",
-   "line": 9.5,
-   "market": "player_reception_yds",
-   "player": "Pat Bryant",
-   "price": -360,
-   "result": "WIN",
-   "rung": {
-    "book": {
-     "book": "betrivers",
-     "p": 0.8,
-     "price": -400
-    },
-    "main_line": 25.5,
-    "main_p": 0.4999,
-    "mean": 29.86,
-    "need": 10
-   },
-   "side": "Over",
-   "size_usd": 478.94,
-   "sport": "nfl",
-   "start": "2026-12-06T21:05:00Z",
-   "stat": "Rec Yds",
-   "why": "Sharp books put Pat Bryant Over 25.5 Rec Yds at 50%, which works out to an average of about 29.86 tonight. That makes 10+ about a 87% chance. Kalshi sells 10+ at -360 (1.28x, after Kalshi's fee), worth about +12% per bet. Cheaper than the sportsbooks too (Betrivers -400)."
   }
  ],
  "rules": {
