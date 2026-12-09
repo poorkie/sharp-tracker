@@ -115,6 +115,12 @@ def quotes(event: dict) -> dict:
                 if o.get("price") is None:
                     continue
                 out.setdefault(m["key"], {}).setdefault(player, {}).setdefault(bk["key"], {})[side] = o["price"]
+    # Placeholder quotes (an empty exchange book shows Yes at -25000): a Yes shorter than
+    # -1000 (91%+) isn't a real scorer price, and its No isn't either. Drop both.
+    for board in out.values():
+        for player, books in board.items():
+            for b in [b for b, s in books.items() if s.get("Yes") is not None and s["Yes"] <= -1000]:
+                del books[b]
     return out
 
 

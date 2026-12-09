@@ -165,3 +165,14 @@ def test_nhl_box_and_grade(monkeypatch):
     assert scorers.result_for(pk | {"player": "Jack Hughes"}) == "WIN"
     assert scorers.result_for(pk | {"player": "Nico Hischier"}) == "LOSS"
     assert scorers.result_for(pk | {"player": "Someone Else"}) == "VOID"
+
+
+def test_placeholder_quotes_dropped():
+    e = _nhl_event()
+    e["bookmakers"].append({"key": "prophetx", "markets": [{"key": "player_goal_scorer_anytime", "outcomes": [
+        {"name": "Yes", "description": "Dougie Hamilton", "price": -25000},
+        {"name": "No", "description": "Dougie Hamilton", "price": 1500}]}]})
+    q = scorers.quotes(e)["player_goal_scorer_anytime"]["Dougie Hamilton"]
+    assert "prophetx" not in q
+    picks, _ = scorers.analyze([e])
+    assert not [p for p in picks if p["player"] == "Dougie Hamilton"]
