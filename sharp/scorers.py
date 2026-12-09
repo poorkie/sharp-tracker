@@ -22,6 +22,7 @@ by its own book's rule.
 from __future__ import annotations
 
 import logging
+import math
 import re
 import statistics
 from datetime import datetime, timedelta
@@ -134,8 +135,32 @@ def _cost(book: str, price: float) -> float:
     return p + KALSHI_FEE * p * (1 - p) if book == "kalshi" else p
 
 
-def anytime_estimates(board: dict) -> dict:
-    """{player: [(book, weight, fair_p)]} for a Yes/No market (anytime TD)."""
+# NHL anytime goal: expected number of different goal scorers in a game (about 6.1 goals a
+# game incl. empty-netters, minus players who score twice). Used to take each Yes-only book's
+# cut out of its whole board.
+SCORERS_PER_GAME = {"player_goal_scorer_anytime": 5.4}
+MIN_BOARD = 20          # players a book must list for the whole-board method
+
+
+def power_k(probs: list[float], target: float) -> float | None:
+    """k with sum(p**k) == target (k >= 1). Big k = the book pads long shots more."""
+    if len(probs) < MIN_BOARD or sum(probs) <= target:
+        return None
+    lo, hi = 1.0, 4.0
+    for _ in range(50):
+        mid = (lo + hi) / 2
+        if sum(p ** mid for p in probs) > target:
+            lo = mid
+        else:
+            hi = mid
+    return (lo + hi) / 2
+
+
+def anytime_estimates(board: dict, target: float | None = None) -> dict:
+    """{player: [(book, weight, fair_p)]} for a Yes/No market (anytime TD / goal).
+    target: expected number of different scorers per game. When given, each Yes-only book's
+    cut is removed with the power method over its whole board (pads long shots more than
+    favourites, which is how books price these), instead of one flat margin."""
     two_way: dict = {}
     for player, books in board.items():
         for b, s in books.items():
@@ -152,12 +177,23 @@ def anytime_estimates(board: dict) -> dict:
             if "Yes" in s and "No" not in s:
                 margins.setdefault(b, []).append(american_to_prob(s["Yes"]) / ref[player] - 1)
     margin = {b: min(0.30, max(0.02, statistics.median(v))) for b, v in margins.items() if len(v) >= 3}
+    kpow: dict = {}
+    if target:
+        yes_only: dict = {}
+        for player, books in board.items():
+            if not _is_player(player):
+                continue
+            for b, s in books.items():
+                if "Yes" in s and "No" not in s:
+                    yes_only.setdefault(b, []).append(american_to_prob(s["Yes"]))
+        kpow = {b: k for b, ps in yes_only.items() if (k := power_k(ps, target))}
     out: dict = {}
     for player, books in board.items():
         est = list(two_way.get(player, []))
         for b, s in books.items():
             if "Yes" in s and "No" not in s:
-                q = american_to_prob(s["Yes"]) / (1 + margin.get(b, DEFAULT_ANY_MARGIN))
+                p = american_to_prob(s["Yes"])
+                q = p ** kpow[b] if b in kpow else p / (1 + margin.get(b, DEFAULT_ANY_MARGIN))
                 est.append((b, WEIGHT.get(b, DEFAULT_W) * YES_ONLY_W, q))
         if est:
             out[player] = est
@@ -215,7 +251,7 @@ def analyze(events: list[dict], model_fn=None, model_weight: float = MODEL_WEIGH
             except Exception as ex:
                 log.warning("first basket model %s: %s", game, ex)
         for mk in SPORTS[sport]["markets"]:
-            est = field_estimates(q.get(mk, {}), mk) if mk in FIELD else anytime_estimates(q.get(mk, {}))
+            est = field_estimates(q.get(mk, {}), mk) if mk in FIELD else anytime_estimates(q.get(mk, {}), SCORERS_PER_GAME.get(mk))
             mp = (model or {}).get("players", {}) if mk == "player_first_basket" else {}
             for player, e in est.items():
                 if not _is_player(player):

@@ -9,6 +9,10 @@ on:
         description: "Grade only (no odds credits)"
         type: boolean
         default: false
+      scorers_only:
+        description: "Scorer tabs only (anytime TD / goal, first TD / basket)"
+        type: boolean
+        default: false
 permissions:
   contents: write
 concurrency:
@@ -30,7 +34,9 @@ jobs:
           ODDS_API_KEY: ${{ secrets.ODDS_API_KEY }}
           NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
         run: |
-          if [ "${{ inputs.grade_only }}" = "true" ]; then
+          if [ "${{ inputs.scorers_only }}" = "true" ]; then
+            python ev_run.py --scorers
+          elif [ "${{ inputs.grade_only }}" = "true" ]; then
             python ev_run.py --grade
           else
             python ev_run.py

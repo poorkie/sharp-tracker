@@ -144,9 +144,13 @@ def main():
                     help="called every 10 min by the main scan: run whichever daily slot is due, once")
     ap.add_argument("--closing", action="store_true",
                     help="near tip-off: re-check only games with open picks (line movement), no alt lines")
+    ap.add_argument("--scorers", action="store_true", help="scorer tabs only (anytime TD / goal, first TD / basket)")
     args = ap.parse_args()
     cfg = (yaml.safe_load((ROOT / "config.yaml").read_text()) or {}).get("ev", {})
     now = datetime.now(timezone.utc)
+    if args.scorers:
+        run_scorers(cfg, now, os.environ.get("ODDS_API_KEY"), scan=True)
+        return
     if args.auto:
         slot = due_slot(now, cfg, load("ev_meta.json", {}))
         if not slot:

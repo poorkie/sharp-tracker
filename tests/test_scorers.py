@@ -176,3 +176,12 @@ def test_placeholder_quotes_dropped():
     assert "prophetx" not in q
     picks, _ = scorers.analyze([e])
     assert not [p for p in picks if p["player"] == "Dougie Hamilton"]
+
+
+def test_power_k_pads_long_shots():
+    probs = [0.45, 0.40, 0.35] + [0.25] * 7 + [0.15] * 10 + [0.09] * 12      # sums well over 5.4
+    k = scorers.power_k(probs, 5.4)
+    assert k and k > 1
+    assert abs(sum(p ** k for p in probs) - 5.4) < 1e-6
+    assert 0.09 ** k / 0.09 < 0.45 ** k / 0.45          # long shots shaded more than favourites
+    assert scorers.power_k(probs[:10], 5.4) is None     # too few players listed
