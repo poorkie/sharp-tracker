@@ -28,7 +28,7 @@ from . import ev, matchup
 
 log = logging.getLogger(__name__)
 
-APPS = {"prizepicks": "PrizePicks"}          # add "underdog": "Underdog" to build Underdog tickets too
+APPS = {"prizepicks": "PrizePicks", "underdog": "Underdog"}     # one site tab each
 MIN_FAIR = 0.535         # leg's sharp no-vig chance (tickets still need positive expected return)
 LOG_FAIR = 0.53          # log legs from here for the record (even if not used)
 MIN_SCORE = 2
@@ -209,7 +209,16 @@ def near_miss(legs: list[dict]) -> list[dict]:
     return out
 
 
-def site_data(state: dict, now: datetime, near: list[dict] | None = None) -> dict:
+def site_all(state: dict, now: datetime, near: list[dict] | None = None) -> dict:
+    """{"prizepicks": {...}, "underdog": {...}}: one block per app tab."""
+    return {"updated": now.isoformat(), **{a: site_data(state, now, near, app=a) for a in APPS}}
+
+
+def site_data(state: dict, now: datetime, near: list[dict] | None = None, app: str | None = None) -> dict:
+    if app:
+        state = {"legs": [l for l in state.get("legs", []) if l["app"] == app],
+                 "tickets": [t for t in state.get("tickets", []) if t["app"] == app]}
+        near = [t for t in near or [] if t["app"] == app]
     legs = state.get("legs", [])
     by_id = {l["id"]: l for l in legs}
     future = lambda iso: datetime.fromisoformat(iso.replace("Z", "+00:00")) > now

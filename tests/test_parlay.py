@@ -80,3 +80,16 @@ def test_build_one_leg_per_game_and_grade():
     assert n > 0 and tk["result"] == "WIN" and tk["payout"] == 3
     sd = parlay.site_data(state, NOW + timedelta(days=2))
     assert sd["tickets"]["n"] >= 1
+
+
+def test_site_all_splits_by_app():
+    legs = []
+    for i, app in enumerate(["prizepicks", "underdog", "underdog"]):
+        l = _leg(fair=0.6, ev_id=f"e{i}")
+        l.update(id=f"x{i}", app=app, player=f"P{i}", strong=True, score=2, against=[], ctx_line="")
+        legs.append(l)
+    state = {}
+    parlay.record(state, legs, [], NOW)
+    d = parlay.site_all(state, NOW)
+    assert {l["app"] for l in d["underdog"]["pool"]} == {"underdog"} and len(d["underdog"]["pool"]) == 2
+    assert [l["app"] for l in d["prizepicks"]["pool"]] == ["prizepicks"]

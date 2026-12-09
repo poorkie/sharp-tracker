@@ -74,9 +74,9 @@ def parlay_alert(new: list[dict], state: dict, cfg: dict) -> None:
         legs = [by_id[i] for i in t["legs"] if i in by_id]
         lines = [f"{l['player']} {l['side']} {l['line']:g} {l['stat']} ({l['fair_p']:.0%}; {l['ctx_line']})" for l in legs]
         kind = "Power" if t["kind"] == "power" else "Flex"
-        title = f"PrizePicks parlay: {t['n']}-pick {kind} (+{t['ev']:.0%} exp.)"
+        title = f"{t['app_name']} parlay: {t['n']}-pick {kind} (+{t['ev']:.0%} exp.)"
         body = f"Cashes ~{t['cash_p']:.0%} of the time\n\n" + "\n".join(lines)
-        notify.send(["ntfy"], title, body, "https://sharpersharp.com/#parlay")
+        notify.send(["ntfy"], title, body, "https://sharpersharp.com/#" + ("parlay" if t["app"] == "prizepicks" else "udparlay"))
         t["alerted"] = True
 
 
@@ -234,7 +234,7 @@ def main():
             parlay_alert(new_t, pstate, cfg)
         near = parlay.near_miss(plegs) if plegs else []
         save("parlays.json", pstate)
-        (ROOT / "docs" / "parlay.json").write_text(json.dumps(parlay.site_data(pstate, now, near), indent=1))
+        (ROOT / "docs" / "parlay.json").write_text(json.dumps(parlay.site_all(pstate, now, near), indent=1))
     except Exception:
         log.exception("parlay builder failed (props scan unaffected)")
 
