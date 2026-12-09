@@ -14,7 +14,8 @@ import requests
 
 log = logging.getLogger(__name__)
 BASE = "https://site.api.espn.com/apis/site/v2/sports"
-PATH = {"nba": "basketball/nba", "nfl": "football/nfl", "nhl": "hockey/nhl"}
+PATH = {"nba": "basketball/nba", "nfl": "football/nfl", "nhl": "hockey/nhl",
+        "epl": "soccer/eng.1", "ucl": "soccer/uefa.champions"}
 _s = requests.Session()
 _s.headers["User-Agent"] = "Mozilla/5.0 sharp-tracker"
 _cache: dict = {}

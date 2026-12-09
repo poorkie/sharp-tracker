@@ -29,7 +29,7 @@ from datetime import datetime, timedelta
 
 import requests
 
-from . import espn
+from . import espn, soccer
 from .ev import ODDS, SHARP, _get
 from .odds import american_to_prob, prob_to_american
 
@@ -39,7 +39,12 @@ SPORTS = {
     "nfl": {"key": "americanfootball_nfl", "markets": ["player_anytime_td", "player_1st_td"]},
     "nba": {"key": "basketball_nba", "markets": ["player_first_basket"]},
     "nhl": {"key": "icehockey_nhl", "markets": ["player_goal_scorer_anytime"]},
+    # soccer also pulls the match goal total (sets how many scorers each board should add up to)
+    "epl": {"key": "soccer_epl", "markets": ["player_goal_scorer_anytime"], "extra": ["totals"]},
+    "ucl": {"key": "soccer_uefa_champs_league", "markets": ["player_goal_scorer_anytime"], "extra": ["totals"]},
 }
+TAB = {"epl": "soccer", "ucl": "soccer"}       # site tab per sport (default: the sport itself)
+SOCCER = set(soccer.LEAGUES)
 REGIONS = "us,us_ex,eu"
 NAMES = {"player_anytime_td": "Anytime TD", "player_1st_td": "First TD", "player_first_basket": "First Basket",
          "player_goal_scorer_anytime": "Anytime Goal"}
@@ -79,7 +84,8 @@ def fetch(sport: str, api_key: str, now: datetime, hours: float, reserve: int,
     remaining = int(hdr.get("x-requests-remaining") or 0)
     soon = [e for e in evs if now < datetime.fromisoformat(e["commence_time"].replace("Z", "+00:00"))
             <= now + timedelta(hours=hours)][:max_events]
-    cost = len(cfg["markets"]) * len(REGIONS.split(","))
+    mkts = cfg["markets"] + cfg.get("extra", [])
+    cost = len(mkts) * len(REGIONS.split(","))
     out = []
     for e in soon:
         if remaining - cost < reserve:
@@ -87,7 +93,7 @@ def fetch(sport: str, api_key: str, now: datetime, hours: float, reserve: int,
             break
         try:
             body, hdr = _get(f"{ODDS}/sports/{cfg['key']}/events/{e['id']}/odds", {
-                "apiKey": api_key, "regions": REGIONS, "markets": ",".join(cfg["markets"]), "oddsFormat": "american"})
+                "apiKey": api_key, "regions": REGIONS, "markets": ",".join(mkts), "oddsFormat": "american"})
         except requests.HTTPError as ex:
             log.warning("scorers %s: %s", e["id"], ex)
             continue
@@ -251,8 +257,13 @@ def analyze(events: list[dict], model_fn=None, model_weight: float = MODEL_WEIGH
                 model = model_fn(ev, [p for p in q["player_first_basket"] if _is_player(p)])
             except Exception as ex:
                 log.warning("first basket model %s: %s", game, ex)
+        xg = None
+        if sport in SOCCER:
+            tgt, lam, src = soccer.target_scorers(ev)
+            xg = {"goals": round(lam, 2), "scorers": round(tgt, 2), "source": src}
         for mk in SPORTS[sport]["markets"]:
-            est = field_estimates(q.get(mk, {}), mk) if mk in FIELD else anytime_estimates(q.get(mk, {}), SCORERS_PER_GAME.get(mk))
+            target = xg["scorers"] if xg else SCORERS_PER_GAME.get(mk)
+            est = field_estimates(q.get(mk, {}), mk) if mk in FIELD else anytime_estimates(q.get(mk, {}), target)
             mp = (model or {}).get("players", {}) if mk == "player_first_basket" else {}
             for player, e in est.items():
                 if not _is_player(player):
@@ -294,6 +305,8 @@ def analyze(events: list[dict], model_fn=None, model_weight: float = MODEL_WEIGH
         top = [r for r in top if r.get(lead)][:14] or top[:14]
         if top:
             g_ = {"event_id": ev["id"], "sport": sport, "game": game, "start": start, "players": top}
+            if xg:
+                g_["xg"] = xg
             if model:
                 g_["model"] = {k: v for k, v in model.items() if k != "players"}
             board.append(g_)
@@ -370,6 +383,8 @@ def first_baskets(game_id: str) -> tuple[str | None, str | None] | None:
 
 def result_for(pick: dict) -> str | None:
     sport = pick.get("sport", "nfl")
+    if sport in SOCCER:
+        return soccer.result_for(pick)
     g = espn.find_game(sport, pick["game"], pick["start"])
     if not g or not g["final"]:
         return None
@@ -437,8 +452,10 @@ def site_data(book: list, boards: dict, now: datetime, meta: dict) -> dict:
     """{"nfl": {...}, "nba": {...}} one block per tab."""
     future = lambda iso: datetime.fromisoformat(iso.replace("Z", "+00:00")) > now
     out = {"updated": now.isoformat(), "meta": meta, "rules": RULES}
-    for sport in SPORTS:
-        rows = [r for r in book if r.get("sport", "nfl") == sport]
+    for tab in dict.fromkeys(TAB.get(sp, sp) for sp in SPORTS):
+        sports = {sp for sp in SPORTS if TAB.get(sp, sp) == tab}
+        sport = tab
+        rows = [r for r in book if r.get("sport", "nfl") in sports]
         by: dict = {}
         for r in rows:
             by.setdefault(r["stat"], []).append(r)
@@ -450,8 +467,8 @@ def site_data(book: list, boards: dict, now: datetime, meta: dict) -> dict:
             "by_book": {k: summary(v) for k, v in sorted(bk.items())},
             "open": sorted([r for r in rows if r["result"] is None and future(r["start"])],
                            key=lambda r: (-r["edge"], r["start"])),
-            "board": [g for g in boards.get(sport, []) if future(g["start"])],
-            "scanned_at": (meta.get("scanned_at") or {}).get(sport),
+            "board": sorted([g for sp in sports for g in boards.get(sp, []) if future(g["start"])], key=lambda g: g["start"]),
+            "scanned_at": max([v for sp in sports if (v := (meta.get("scanned_at") or {}).get(sp))] or [None], key=lambda v: v or ""),
             "recent": sorted([r for r in rows if r["result"] is not None],
                              key=lambda r: r["start"], reverse=True)[:150]}
     return out

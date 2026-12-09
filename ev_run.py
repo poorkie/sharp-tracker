@@ -31,7 +31,7 @@ def save(name, data):
 
 
 # Central-time windows; each runs once per day (the main scan calls us every ~10 min)
-SLOTS = [("grade", 4, 0, 9, 59), ("morning", 10, 30, 12, 59), ("pretip", 16, 10, 17, 59), ("closing", 18, 25, 19, 59)]
+SLOTS = [("grade", 4, 0, 9, 59), ("soccer", 5, 30, 9, 59), ("morning", 10, 30, 12, 59), ("pretip", 16, 10, 17, 59), ("closing", 18, 25, 19, 59)]
 
 
 def due_slot(now: datetime, cfg: dict, meta: dict) -> str | None:
@@ -96,7 +96,7 @@ def first_basket_model(state: dict, now: datetime):
     return lambda ev_, players: firstbasket.for_event(m, ev_.get("home_team", ""), ev_.get("away_team", ""), players)
 
 
-def run_scorers(cfg: dict, now: datetime, key: str | None, scan: bool) -> None:
+def run_scorers(cfg: dict, now: datetime, key: str | None, scan: bool, only: list | None = None) -> None:
     """First TD / anytime TD / first basket: grade, scan (if due), write docs/scorers.json.
     Website only; never alerts, never bets. A failure here never stops the props scan."""
     sc = cfg.get("scorers") or {}
@@ -108,7 +108,8 @@ def run_scorers(cfg: dict, now: datetime, key: str | None, scan: bool) -> None:
         log.info("scorers: graded %d", scorers.grade(book, now))
         boards = state.setdefault("boards", {})
         state["fb_backtest"] = load("fb_backtest.json", None)
-        for sport in (sc.get("sports") or list(scorers.SPORTS)) if scan else []:
+        sports = [sp for sp in (sc.get("sports") or list(scorers.SPORTS)) if not only or sp in only]
+        for sport in sports if scan else []:
             try:
                 events, info = scorers.fetch(sport, key, now, sc.get("hours_ahead", cfg.get("hours_ahead", 14)),
                                              cfg.get("reserve_credits", 300), cfg.get("max_events", 20))
@@ -157,6 +158,12 @@ def main():
             log.info("no props slot due")
             return
         log.info("props slot due: %s", slot)
+        if slot == "soccer":            # early kickoffs (Europe): soccer scorers only, before the morning props slot
+            run_scorers(cfg, now, os.environ.get("ODDS_API_KEY"), scan=True, only=sorted(scorers.SOCCER))
+            meta = load("ev_meta.json", {})
+            meta.setdefault("slots_done", {})[slot] = now.astimezone(ZoneInfo("America/Chicago")).date().isoformat()
+            save("ev_meta.json", meta)
+            return
         args.grade = slot == "grade"
         args.closing = slot == "closing"
     book = load("ev.json", [])
