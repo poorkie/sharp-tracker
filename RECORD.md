@@ -1,18 +1,18 @@
 # Sharp Tracker: graded record
 
-Updated 2026-12-09 03:50 UTC. Every alert is logged at the price when it fired and graded automatically, losses included. CLV = price at game start minus alert price; consistently positive CLV is the strongest sign of real edge.
+Updated 2026-12-09 04:00 UTC. Every alert is logged at the price when it fired and graded automatically, losses included. CLV = price at game start minus alert price; consistently positive CLV is the strongest sign of real edge.
 
 ## Overall
 | | Record | Units ($100 = 1u) | ROI | Avg CLV | Beat close | Pending |
 |---|---|---|---|---|---|---|
-| All alerts | 90-85 | -3.05u | -1.7% | -0.1¢ | 36% | 2 |
+| All alerts | 91-85 | -1.64u | -0.9% | -0.1¢ | 36% | 1 |
 
 ## By signal
 | | Record | Units ($100 = 1u) | ROI | Avg CLV | Beat close | Pending |
 |---|---|---|---|---|---|---|
 | CONSENSUS | 5-5 | -1.90u | -19.0% | +0.4¢ | 30% | 0 |
 | ELITE | 9-12 | -5.00u | -23.8% | -0.6¢ | 29% | 0 |
-| ELITE_CONSENSUS | 76-68 | +3.85u | +2.7% | -0.0¢ | 38% | 2 |
+| ELITE_CONSENSUS | 77-68 | +5.26u | +3.6% | -0.0¢ | 38% | 1 |
 
 ## By sport
 | | Record | Units ($100 = 1u) | ROI | Avg CLV | Beat close | Pending |
@@ -24,13 +24,13 @@ Updated 2026-12-09 03:50 UTC. Every alert is logged at the price when it fired a
 | LOL | 1-0 | +1.67u | +166.7% | +1.0¢ | 100% | 0 |
 | NBA | 52-47 | +4.04u | +4.1% | -0.1¢ | 46% | 0 |
 | NFL | 22-23 | -7.22u | -16.1% | -0.1¢ | 22% | 0 |
-| NHL | 10-13 | -5.06u | -22.0% | -0.2¢ | 22% | 2 |
+| NHL | 11-13 | -3.66u | -15.2% | -0.2¢ | 21% | 1 |
 | WTA | 1-0 | +1.53u | +153.2% | +0.0¢ | 0% | 0 |
 
 ## Last 50 alerts
 | Alerted (UTC) | Sport | Pick | Entry | Close | Books fair | Sharps | Result |
 |---|---|---|---|---|---|---|---|
-| 2026-12-09 00:50 | NHL | [Flames: Predators vs. Flames](https://polymarket.com/event/nhl-nsh-cal-2026-12-08) | 0.41 | 0.41 | 43% | 3 / $2,914 | pending |
+| 2026-12-09 00:50 | NHL | [Flames: Predators vs. Flames](https://polymarket.com/event/nhl-nsh-cal-2026-12-08) | 0.41 | 0.41 | 43% | 3 / $2,914 | WIN (+141) |
 | 2026-12-08 23:40 | NHL | [Jets: Flyers vs. Jets](https://polymarket.com/event/nhl-phi-wpg-2026-12-08) | 0.53 | 0.53 | 53% | 3 / $4,701 | WIN (+90) |
 | 2026-12-08 18:20 | NBA | [Over 218.5: Celtics vs. Hawks](https://polymarket.com/event/nba-bos-atl-2026-12-08) | 0.47 | 0.48 | – | 3 / $2,072 | LOSS (-100) |
 | 2026-12-08 13:30 | NHL | [Kraken: Kraken vs. Sharks](https://polymarket.com/event/nhl-sea-sj-2026-12-08) | 0.45 | 0.41 | 45% | 6 / $9,082 | pending |
