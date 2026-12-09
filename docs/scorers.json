@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-09T13:34:38.061541+00:00",
+ "updated": "2026-12-09T13:38:24.017293+00:00",
  "meta": {
-  "credits_remaining": 14585,
+  "credits_remaining": 14576,
   "fb_backtest": {
    "games": 206,
    "log_loss_model": 2.3101,
@@ -64,16 +64,16 @@
   },
   "fb_model": {
    "games": 342,
-   "added": 2,
+   "added": 0,
    "q": 0.5974,
    "bench": 0.0052,
-   "fit_at": "2026-12-09T13:34:38.061541+00:00"
+   "fit_at": "2026-12-09T13:38:24.017293+00:00"
   },
   "fb_weight": 0.0,
   "scanned_at": {
-   "nba": "2026-12-09T13:34:38.061541+00:00",
-   "nfl": "2026-12-09T13:34:38.061541+00:00",
-   "nhl": "2026-12-09T13:34:38.061541+00:00"
+   "nba": "2026-12-09T13:38:24.017293+00:00",
+   "nfl": "2026-12-09T13:38:24.017293+00:00",
+   "nhl": "2026-12-09T13:38:24.017293+00:00"
   }
  },
  "rules": {
@@ -212,7 +212,7 @@
   },
   "open": [],
   "board": [],
-  "scanned_at": "2026-12-09T13:34:38.061541+00:00",
+  "scanned_at": "2026-12-09T13:38:24.017293+00:00",
   "recent": [
    {
     "book": "novig",
@@ -3484,7 +3484,7 @@
   },
   "open": [],
   "board": [],
-  "scanned_at": "2026-12-09T13:34:38.061541+00:00",
+  "scanned_at": "2026-12-09T13:38:24.017293+00:00",
   "recent": [
    {
     "book": "betmgm",
@@ -3654,7 +3654,7 @@
    "units": 0,
    "roi": 0.0,
    "expected_w": 0,
-   "pending": 43
+   "pending": 55
   },
   "by_market": {
    "Anytime Goal": {
@@ -3664,7 +3664,7 @@
     "units": 0,
     "roi": 0.0,
     "expected_w": 0,
-    "pending": 43
+    "pending": 55
    }
   },
   "by_book": {
@@ -3675,7 +3675,7 @@
     "units": 0,
     "roi": 0.0,
     "expected_w": 0,
-    "pending": 13
+    "pending": 17
    },
    "BetRivers": {
     "n": 0,
@@ -3684,7 +3684,7 @@
     "units": 0,
     "roi": 0.0,
     "expected_w": 0,
-    "pending": 3
+    "pending": 4
    },
    "DraftKings": {
     "n": 0,
@@ -3693,7 +3693,7 @@
     "units": 0,
     "roi": 0.0,
     "expected_w": 0,
-    "pending": 9
+    "pending": 12
    },
    "FanDuel": {
     "n": 0,
@@ -3702,81 +3702,37 @@
     "units": 0,
     "roi": 0.0,
     "expected_w": 0,
-    "pending": 17
-   },
-   "Fanatics": {
-    "n": 0,
-    "w": 0,
-    "l": 0,
-    "units": 0,
-    "roi": 0.0,
-    "expected_w": 0,
-    "pending": 1
+    "pending": 22
    }
   },
   "open": [
    {
-    "id": "9d1fd3f54c-Brandt Clarke-player_goal_scorer_anytime",
-    "event_id": "9d1fd3f54c81ab258ef6e2ffb752b346",
+    "id": "1d1338a5a4-Anton Silaev-player_goal_scorer_anytime",
+    "event_id": "1d1338a5a4c07d81b0447543512eebc0",
     "sport": "nhl",
-    "game": "San Jose Sharks @ Los Angeles Kings",
-    "start": "2026-12-10T02:40:00Z",
-    "player": "Brandt Clarke",
+    "game": "Detroit Red Wings @ New Jersey Devils",
+    "start": "2026-12-10T00:10:00Z",
+    "player": "Anton Silaev",
     "market": "player_goal_scorer_anytime",
     "stat": "Anytime Goal",
-    "book": "draftkings",
-    "book_name": "DraftKings",
-    "price": 700,
-    "fair_p": 0.1918,
-    "fair_odds": "+421",
-    "edge": 0.534,
-    "sources": 8,
+    "book": "fanduel",
+    "book_name": "FanDuel",
+    "price": 1500,
+    "fair_p": 0.0856,
+    "fair_odds": "+1068",
+    "edge": 0.3698,
+    "sources": 4,
     "model_p": null,
-    "books_p": 0.1918,
+    "books_p": 0.0856,
     "grade": "A",
     "quotes": {
-     "DraftKings": 700,
-     "Fanatics": 600,
-     "Caesars": 475,
-     "prophetx": -25000,
-     "BetMGM": 650,
-     "BetRivers": 450,
-     "FanDuel": 575,
-     "Bovada": 600,
-     "coolbet": 460
+     "DraftKings": 1500,
+     "Caesars": 800,
+     "FanDuel": 1500,
+     "BetRivers": 600,
+     "Bovada": 1500
     },
-    "found_at": "2026-12-09T13:34:38.061541+00:00",
-    "result": null
-   },
-   {
-    "id": "9d1fd3f54c-Alex Turcotte-player_goal_scorer_anytime",
-    "event_id": "9d1fd3f54c81ab258ef6e2ffb752b346",
-    "sport": "nhl",
-    "game": "San Jose Sharks @ Los Angeles Kings",
-    "start": "2026-12-10T02:40:00Z",
-    "player": "Alex Turcotte",
-    "market": "player_goal_scorer_anytime",
-    "stat": "Anytime Goal",
-    "book": "draftkings",
-    "book_name": "DraftKings",
-    "price": 550,
-    "fair_p": 0.2336,
-    "fair_odds": "+328",
-    "edge": 0.5181,
-    "sources": 6,
-    "model_p": null,
-    "books_p": 0.2336,
-    "grade": "A",
-    "quotes": {
-     "DraftKings": 550,
-     "Fanatics": 500,
-     "Caesars": 400,
-     "prophetx": -25000,
-     "BetRivers": 390,
-     "FanDuel": 440,
-     "Bovada": 460
-    },
-    "found_at": "2026-12-09T13:34:38.061541+00:00",
+    "found_at": "2026-12-09T13:38:24.017293+00:00",
     "result": null
    },
    {
@@ -3791,23 +3747,23 @@
     "book": "fanduel",
     "book_name": "FanDuel",
     "price": 1400,
-    "fair_p": 0.0896,
-    "fair_odds": "+1016",
-    "edge": 0.3437,
+    "fair_p": 0.089,
+    "fair_odds": "+1024",
+    "edge": 0.3348,
     "sources": 6,
     "model_p": null,
-    "books_p": 0.0896,
+    "books_p": 0.089,
     "grade": "A",
     "quotes": {
      "DraftKings": 1000,
-     "Fanatics": 1000,
+     "Fanatics": 1100,
      "Caesars": 750,
      "prophetx": 1050,
      "FanDuel": 1400,
      "BetRivers": 750,
      "Bovada": 1200
     },
-    "found_at": "2026-12-09T13:34:38.061541+00:00",
+    "found_at": "2026-12-09T13:38:24.017293+00:00",
     "result": null
    },
    {
@@ -3822,25 +3778,24 @@
     "book": "betmgm",
     "book_name": "BetMGM",
     "price": 950,
-    "fair_p": 0.1253,
-    "fair_odds": "+698",
-    "edge": 0.3156,
+    "fair_p": 0.1241,
+    "fair_odds": "+706",
+    "edge": 0.3033,
     "sources": 7,
     "model_p": null,
-    "books_p": 0.1253,
+    "books_p": 0.1241,
     "grade": "A",
     "quotes": {
-     "DraftKings": 700,
-     "Fanatics": 650,
+     "DraftKings": 750,
+     "Fanatics": 700,
      "Caesars": 550,
-     "prophetx": -25000,
      "BetMGM": 950,
      "FanDuel": 725,
      "BetRivers": 650,
      "Bovada": 675,
      "coolbet": 580
     },
-    "found_at": "2026-12-09T13:34:38.061541+00:00",
+    "found_at": "2026-12-09T13:38:24.017293+00:00",
     "result": null
    },
    {
@@ -3855,12 +3810,12 @@
     "book": "fanduel",
     "book_name": "FanDuel",
     "price": 1400,
-    "fair_p": 0.086,
-    "fair_odds": "+1063",
-    "edge": 0.2893,
+    "fair_p": 0.0861,
+    "fair_odds": "+1061",
+    "edge": 0.2915,
     "sources": 5,
     "model_p": null,
-    "books_p": 0.086,
+    "books_p": 0.0861,
     "grade": "A",
     "quotes": {
      "DraftKings": 1000,
@@ -3870,7 +3825,39 @@
      "FanDuel": 1400,
      "Bovada": 1200
     },
-    "found_at": "2026-12-09T13:34:38.061541+00:00",
+    "found_at": "2026-12-09T13:38:24.017293+00:00",
+    "result": null
+   },
+   {
+    "id": "9d1fd3f54c-Luca Cagnoni-player_goal_scorer_anytime",
+    "event_id": "9d1fd3f54c81ab258ef6e2ffb752b346",
+    "sport": "nhl",
+    "game": "San Jose Sharks @ Los Angeles Kings",
+    "start": "2026-12-10T02:40:00Z",
+    "player": "Luca Cagnoni",
+    "market": "player_goal_scorer_anytime",
+    "stat": "Anytime Goal",
+    "book": "betmgm",
+    "book_name": "BetMGM",
+    "price": 1050,
+    "fair_p": 0.112,
+    "fair_odds": "+793",
+    "edge": 0.2876,
+    "sources": 7,
+    "model_p": null,
+    "books_p": 0.112,
+    "grade": "A",
+    "quotes": {
+     "DraftKings": 850,
+     "Fanatics": 800,
+     "Caesars": 550,
+     "BetMGM": 1050,
+     "BetRivers": 600,
+     "FanDuel": 800,
+     "Bovada": 775,
+     "coolbet": 670
+    },
+    "found_at": "2026-12-09T13:38:24.017293+00:00",
     "result": null
    },
    {
@@ -3885,12 +3872,12 @@
     "book": "betmgm",
     "book_name": "BetMGM",
     "price": 1100,
-    "fair_p": 0.1066,
-    "fair_odds": "+838",
-    "edge": 0.279,
+    "fair_p": 0.1069,
+    "fair_odds": "+835",
+    "edge": 0.2825,
     "sources": 7,
     "model_p": null,
-    "books_p": 0.1066,
+    "books_p": 0.1069,
     "grade": "A",
     "quotes": {
      "DraftKings": 850,
@@ -3902,7 +3889,7 @@
      "BetRivers": 750,
      "Bovada": 850
     },
-    "found_at": "2026-12-09T13:34:38.061541+00:00",
+    "found_at": "2026-12-09T13:38:24.017293+00:00",
     "result": null
    },
    {
@@ -3928,13 +3915,12 @@
      "DraftKings": 475,
      "Fanatics": 525,
      "Caesars": 450,
-     "prophetx": -25000,
      "BetMGM": 450,
      "BetRivers": 480,
      "FanDuel": 700,
      "Bovada": 575
     },
-    "found_at": "2026-12-09T13:34:38.061541+00:00",
+    "found_at": "2026-12-09T13:38:24.017293+00:00",
     "result": null
    },
    {
@@ -3949,12 +3935,12 @@
     "book": "fanduel",
     "book_name": "FanDuel",
     "price": 1300,
-    "fair_p": 0.0909,
-    "fair_odds": "+1000",
-    "edge": 0.2726,
+    "fair_p": 0.091,
+    "fair_odds": "+999",
+    "edge": 0.274,
     "sources": 7,
     "model_p": null,
-    "books_p": 0.0909,
+    "books_p": 0.091,
     "grade": "A",
     "quotes": {
      "DraftKings": 850,
@@ -3966,7 +3952,7 @@
      "FanDuel": 1300,
      "Bovada": 1000
     },
-    "found_at": "2026-12-09T13:34:38.061541+00:00",
+    "found_at": "2026-12-09T13:38:24.017293+00:00",
     "result": null
    },
    {
@@ -3981,12 +3967,12 @@
     "book": "fanduel",
     "book_name": "FanDuel",
     "price": 1300,
-    "fair_p": 0.0906,
-    "fair_odds": "+1004",
-    "edge": 0.269,
+    "fair_p": 0.0907,
+    "fair_odds": "+1003",
+    "edge": 0.2702,
     "sources": 7,
     "model_p": null,
-    "books_p": 0.0906,
+    "books_p": 0.0907,
     "grade": "A",
     "quotes": {
      "DraftKings": 1000,
@@ -3998,7 +3984,7 @@
      "FanDuel": 1300,
      "Bovada": 1100
     },
-    "found_at": "2026-12-09T13:34:38.061541+00:00",
+    "found_at": "2026-12-09T13:38:24.017293+00:00",
     "result": null
    },
    {
@@ -4013,12 +3999,12 @@
     "book": "fanduel",
     "book_name": "FanDuel",
     "price": 1200,
-    "fair_p": 0.0974,
-    "fair_odds": "+927",
-    "edge": 0.2666,
+    "fair_p": 0.0975,
+    "fair_odds": "+926",
+    "edge": 0.2676,
     "sources": 7,
     "model_p": null,
-    "books_p": 0.0974,
+    "books_p": 0.0975,
     "grade": "A",
     "quotes": {
      "DraftKings": 1000,
@@ -4030,7 +4016,7 @@
      "FanDuel": 1200,
      "Bovada": 1100
     },
-    "found_at": "2026-12-09T13:34:38.061541+00:00",
+    "found_at": "2026-12-09T13:38:24.017293+00:00",
     "result": null
    },
    {
@@ -4045,12 +4031,12 @@
     "book": "betmgm",
     "book_name": "BetMGM",
     "price": 1250,
-    "fair_p": 0.0929,
-    "fair_odds": "+976",
-    "edge": 0.2535,
+    "fair_p": 0.0932,
+    "fair_odds": "+973",
+    "edge": 0.2588,
     "sources": 8,
     "model_p": null,
-    "books_p": 0.0929,
+    "books_p": 0.0932,
     "grade": "A",
     "quotes": {
      "DraftKings": 1000,
@@ -4063,71 +4049,7 @@
      "Bovada": 1000,
      "coolbet": 830
     },
-    "found_at": "2026-12-09T13:34:38.061541+00:00",
-    "result": null
-   },
-   {
-    "id": "7d0518c089-Colton Sissons-player_goal_scorer_anytime",
-    "event_id": "7d0518c089c23ed9ebc53e6595221fd4",
-    "sport": "nhl",
-    "game": "Toronto Maple Leafs @ Dallas Stars",
-    "start": "2026-12-10T00:40:00Z",
-    "player": "Colton Sissons",
-    "market": "player_goal_scorer_anytime",
-    "stat": "Anytime Goal",
-    "book": "fanduel",
-    "book_name": "FanDuel",
-    "price": 950,
-    "fair_p": 0.1189,
-    "fair_odds": "+741",
-    "edge": 0.2485,
-    "sources": 6,
-    "model_p": null,
-    "books_p": 0.1189,
-    "grade": "A",
-    "quotes": {
-     "DraftKings": 750,
-     "Fanatics": 800,
-     "Caesars": 600,
-     "prophetx": -25000,
-     "BetMGM": 700,
-     "BetRivers": 510,
-     "FanDuel": 950,
-     "Bovada": 850
-    },
-    "found_at": "2026-12-09T13:34:38.061541+00:00",
-    "result": null
-   },
-   {
-    "id": "7d0518c089-Joel Kiviranta-player_goal_scorer_anytime",
-    "event_id": "7d0518c089c23ed9ebc53e6595221fd4",
-    "sport": "nhl",
-    "game": "Toronto Maple Leafs @ Dallas Stars",
-    "start": "2026-12-10T00:40:00Z",
-    "player": "Joel Kiviranta",
-    "market": "player_goal_scorer_anytime",
-    "stat": "Anytime Goal",
-    "book": "fanduel",
-    "book_name": "FanDuel",
-    "price": 1000,
-    "fair_p": 0.1127,
-    "fair_odds": "+787",
-    "edge": 0.2394,
-    "sources": 7,
-    "model_p": null,
-    "books_p": 0.1127,
-    "grade": "A",
-    "quotes": {
-     "DraftKings": 750,
-     "Fanatics": 900,
-     "Caesars": 600,
-     "prophetx": 740,
-     "BetMGM": 700,
-     "BetRivers": 650,
-     "FanDuel": 1000,
-     "Bovada": 850
-    },
-    "found_at": "2026-12-09T13:34:38.061541+00:00",
+    "found_at": "2026-12-09T13:38:24.017293+00:00",
     "result": null
    },
    {
@@ -4142,16 +4064,16 @@
     "book": "draftkings",
     "book_name": "DraftKings",
     "price": 900,
-    "fair_p": 0.1237,
-    "fair_odds": "+708",
-    "edge": 0.2372,
+    "fair_p": 0.1251,
+    "fair_odds": "+699",
+    "edge": 0.2509,
     "sources": 7,
     "model_p": null,
-    "books_p": 0.1237,
+    "books_p": 0.1251,
     "grade": "A",
     "quotes": {
      "DraftKings": 900,
-     "Fanatics": 800,
+     "Fanatics": 700,
      "Caesars": 550,
      "prophetx": 560,
      "BetMGM": 600,
@@ -4159,71 +4081,99 @@
      "BetRivers": 600,
      "Bovada": 750
     },
-    "found_at": "2026-12-09T13:34:38.061541+00:00",
+    "found_at": "2026-12-09T13:38:24.017293+00:00",
     "result": null
    },
    {
-    "id": "1d1338a5a4-Keegan Kolesar-player_goal_scorer_anytime",
-    "event_id": "1d1338a5a4c07d81b0447543512eebc0",
-    "sport": "nhl",
-    "game": "Detroit Red Wings @ New Jersey Devils",
-    "start": "2026-12-10T00:10:00Z",
-    "player": "Keegan Kolesar",
-    "market": "player_goal_scorer_anytime",
-    "stat": "Anytime Goal",
-    "book": "betmgm",
-    "book_name": "BetMGM",
-    "price": 1200,
-    "fair_p": 0.0932,
-    "fair_odds": "+973",
-    "edge": 0.2113,
-    "sources": 7,
-    "model_p": null,
-    "books_p": 0.0932,
-    "grade": "A",
-    "quotes": {
-     "DraftKings": 1000,
-     "Fanatics": 1000,
-     "Caesars": 675,
-     "prophetx": 680,
-     "BetMGM": 1200,
-     "FanDuel": 1100,
-     "BetRivers": 800,
-     "Bovada": 1000
-    },
-    "found_at": "2026-12-09T13:34:38.061541+00:00",
-    "result": null
-   },
-   {
-    "id": "7d0518c089-Esa Lindell-player_goal_scorer_anytime",
+    "id": "7d0518c089-Colton Sissons-player_goal_scorer_anytime",
     "event_id": "7d0518c089c23ed9ebc53e6595221fd4",
     "sport": "nhl",
     "game": "Toronto Maple Leafs @ Dallas Stars",
     "start": "2026-12-10T00:40:00Z",
-    "player": "Esa Lindell",
+    "player": "Colton Sissons",
     "market": "player_goal_scorer_anytime",
     "stat": "Anytime Goal",
-    "book": "draftkings",
-    "book_name": "DraftKings",
-    "price": 1400,
-    "fair_p": 0.0806,
-    "fair_odds": "+1141",
-    "edge": 0.2094,
-    "sources": 7,
+    "book": "fanduel",
+    "book_name": "FanDuel",
+    "price": 950,
+    "fair_p": 0.119,
+    "fair_odds": "+740",
+    "edge": 0.2499,
+    "sources": 6,
     "model_p": null,
-    "books_p": 0.0806,
+    "books_p": 0.119,
     "grade": "A",
     "quotes": {
-     "DraftKings": 1400,
-     "Fanatics": 1400,
-     "Caesars": 700,
-     "prophetx": 880,
-     "BetMGM": 1200,
-     "BetRivers": 750,
-     "FanDuel": 1200,
-     "Bovada": 1200
+     "DraftKings": 750,
+     "Fanatics": 800,
+     "Caesars": 600,
+     "BetMGM": 700,
+     "BetRivers": 510,
+     "FanDuel": 950,
+     "Bovada": 850
     },
-    "found_at": "2026-12-09T13:34:38.061541+00:00",
+    "found_at": "2026-12-09T13:38:24.017293+00:00",
+    "result": null
+   },
+   {
+    "id": "9d1fd3f54c-Zack Ostapchuk-player_goal_scorer_anytime",
+    "event_id": "9d1fd3f54c81ab258ef6e2ffb752b346",
+    "sport": "nhl",
+    "game": "San Jose Sharks @ Los Angeles Kings",
+    "start": "2026-12-10T02:40:00Z",
+    "player": "Zack Ostapchuk",
+    "market": "player_goal_scorer_anytime",
+    "stat": "Anytime Goal",
+    "book": "fanduel",
+    "book_name": "FanDuel",
+    "price": 1300,
+    "fair_p": 0.0889,
+    "fair_odds": "+1025",
+    "edge": 0.2444,
+    "sources": 4,
+    "model_p": null,
+    "books_p": 0.0889,
+    "grade": "A",
+    "quotes": {
+     "DraftKings": 1000,
+     "Fanatics": 1000,
+     "Caesars": 700,
+     "FanDuel": 1300,
+     "Bovada": 1100
+    },
+    "found_at": "2026-12-09T13:38:24.017293+00:00",
+    "result": null
+   },
+   {
+    "id": "7d0518c089-Joel Kiviranta-player_goal_scorer_anytime",
+    "event_id": "7d0518c089c23ed9ebc53e6595221fd4",
+    "sport": "nhl",
+    "game": "Toronto Maple Leafs @ Dallas Stars",
+    "start": "2026-12-10T00:40:00Z",
+    "player": "Joel Kiviranta",
+    "market": "player_goal_scorer_anytime",
+    "stat": "Anytime Goal",
+    "book": "fanduel",
+    "book_name": "FanDuel",
+    "price": 1000,
+    "fair_p": 0.1128,
+    "fair_odds": "+787",
+    "edge": 0.2406,
+    "sources": 7,
+    "model_p": null,
+    "books_p": 0.1128,
+    "grade": "A",
+    "quotes": {
+     "DraftKings": 750,
+     "Fanatics": 900,
+     "Caesars": 600,
+     "prophetx": 740,
+     "BetMGM": 700,
+     "BetRivers": 650,
+     "FanDuel": 1000,
+     "Bovada": 850
+    },
+    "found_at": "2026-12-09T13:38:24.017293+00:00",
     "result": null
    },
    {
@@ -4238,24 +4188,179 @@
     "book": "betmgm",
     "book_name": "BetMGM",
     "price": 700,
-    "fair_p": 0.1508,
-    "fair_odds": "+563",
-    "edge": 0.2064,
+    "fair_p": 0.1544,
+    "fair_odds": "+548",
+    "edge": 0.2356,
     "sources": 7,
     "model_p": null,
-    "books_p": 0.1508,
+    "books_p": 0.1544,
     "grade": "A",
     "quotes": {
      "DraftKings": 500,
      "Fanatics": 575,
      "Caesars": 425,
-     "prophetx": 490,
+     "prophetx": 520,
      "BetMGM": 700,
-     "FanDuel": 600,
+     "FanDuel": 550,
      "BetRivers": 480,
      "Bovada": 550
     },
-    "found_at": "2026-12-09T13:34:38.061541+00:00",
+    "found_at": "2026-12-09T13:38:24.017293+00:00",
+    "result": null
+   },
+   {
+    "id": "9d1fd3f54c-Jacob Trouba-player_goal_scorer_anytime",
+    "event_id": "9d1fd3f54c81ab258ef6e2ffb752b346",
+    "sport": "nhl",
+    "game": "San Jose Sharks @ Los Angeles Kings",
+    "start": "2026-12-10T02:40:00Z",
+    "player": "Jacob Trouba",
+    "market": "player_goal_scorer_anytime",
+    "stat": "Anytime Goal",
+    "book": "betmgm",
+    "book_name": "BetMGM",
+    "price": 1450,
+    "fair_p": 0.0793,
+    "fair_odds": "+1161",
+    "edge": 0.229,
+    "sources": 6,
+    "model_p": null,
+    "books_p": 0.0793,
+    "grade": "A",
+    "quotes": {
+     "DraftKings": 1200,
+     "Fanatics": 1200,
+     "Caesars": 700,
+     "BetMGM": 1450,
+     "BetRivers": 850,
+     "FanDuel": 1200,
+     "Bovada": 1100
+    },
+    "found_at": "2026-12-09T13:38:24.017293+00:00",
+    "result": null
+   },
+   {
+    "id": "9d1fd3f54c-Dmitry Orlov-player_goal_scorer_anytime",
+    "event_id": "9d1fd3f54c81ab258ef6e2ffb752b346",
+    "sport": "nhl",
+    "game": "San Jose Sharks @ Los Angeles Kings",
+    "start": "2026-12-10T02:40:00Z",
+    "player": "Dmitry Orlov",
+    "market": "player_goal_scorer_anytime",
+    "stat": "Anytime Goal",
+    "book": "betmgm",
+    "book_name": "BetMGM",
+    "price": 1500,
+    "fair_p": 0.0765,
+    "fair_odds": "+1207",
+    "edge": 0.2246,
+    "sources": 6,
+    "model_p": null,
+    "books_p": 0.0765,
+    "grade": "A",
+    "quotes": {
+     "DraftKings": 1400,
+     "Fanatics": 1200,
+     "Caesars": 700,
+     "BetMGM": 1500,
+     "BetRivers": 700,
+     "FanDuel": 1300,
+     "Bovada": 1200
+    },
+    "found_at": "2026-12-09T13:38:24.017293+00:00",
+    "result": null
+   },
+   {
+    "id": "7d0518c089-Esa Lindell-player_goal_scorer_anytime",
+    "event_id": "7d0518c089c23ed9ebc53e6595221fd4",
+    "sport": "nhl",
+    "game": "Toronto Maple Leafs @ Dallas Stars",
+    "start": "2026-12-10T00:40:00Z",
+    "player": "Esa Lindell",
+    "market": "player_goal_scorer_anytime",
+    "stat": "Anytime Goal",
+    "book": "draftkings",
+    "book_name": "DraftKings",
+    "price": 1400,
+    "fair_p": 0.0811,
+    "fair_odds": "+1133",
+    "edge": 0.2159,
+    "sources": 7,
+    "model_p": null,
+    "books_p": 0.0811,
+    "grade": "A",
+    "quotes": {
+     "DraftKings": 1400,
+     "Fanatics": 1400,
+     "Caesars": 700,
+     "prophetx": 880,
+     "BetMGM": 1200,
+     "BetRivers": 750,
+     "FanDuel": 1200,
+     "Bovada": 1200
+    },
+    "found_at": "2026-12-09T13:38:24.017293+00:00",
+    "result": null
+   },
+   {
+    "id": "1d1338a5a4-Keegan Kolesar-player_goal_scorer_anytime",
+    "event_id": "1d1338a5a4c07d81b0447543512eebc0",
+    "sport": "nhl",
+    "game": "Detroit Red Wings @ New Jersey Devils",
+    "start": "2026-12-10T00:10:00Z",
+    "player": "Keegan Kolesar",
+    "market": "player_goal_scorer_anytime",
+    "stat": "Anytime Goal",
+    "book": "betmgm",
+    "book_name": "BetMGM",
+    "price": 1200,
+    "fair_p": 0.0934,
+    "fair_odds": "+971",
+    "edge": 0.2143,
+    "sources": 7,
+    "model_p": null,
+    "books_p": 0.0934,
+    "grade": "A",
+    "quotes": {
+     "DraftKings": 1000,
+     "Fanatics": 1000,
+     "Caesars": 675,
+     "prophetx": 680,
+     "BetMGM": 1200,
+     "FanDuel": 1100,
+     "BetRivers": 800,
+     "Bovada": 1000
+    },
+    "found_at": "2026-12-09T13:38:24.017293+00:00",
+    "result": null
+   },
+   {
+    "id": "9d1fd3f54c-Ty Dellandrea-player_goal_scorer_anytime",
+    "event_id": "9d1fd3f54c81ab258ef6e2ffb752b346",
+    "sport": "nhl",
+    "game": "San Jose Sharks @ Los Angeles Kings",
+    "start": "2026-12-10T02:40:00Z",
+    "player": "Ty Dellandrea",
+    "market": "player_goal_scorer_anytime",
+    "stat": "Anytime Goal",
+    "book": "betmgm",
+    "book_name": "BetMGM",
+    "price": 1050,
+    "fair_p": 0.1038,
+    "fair_odds": "+863",
+    "edge": 0.1933,
+    "sources": 4,
+    "model_p": null,
+    "books_p": 0.1038,
+    "grade": "A",
+    "quotes": {
+     "Fanatics": 1000,
+     "Caesars": 650,
+     "BetMGM": 1050,
+     "BetRivers": 650,
+     "Bovada": 900
+    },
+    "found_at": "2026-12-09T13:38:24.017293+00:00",
     "result": null
    },
    {
@@ -4270,12 +4375,12 @@
     "book": "fanduel",
     "book_name": "FanDuel",
     "price": 1300,
-    "fair_p": 0.0847,
-    "fair_odds": "+1081",
-    "edge": 0.1863,
+    "fair_p": 0.0848,
+    "fair_odds": "+1079",
+    "edge": 0.1874,
     "sources": 7,
     "model_p": null,
-    "books_p": 0.0847,
+    "books_p": 0.0848,
     "grade": "A",
     "quotes": {
      "DraftKings": 1200,
@@ -4287,7 +4392,7 @@
      "FanDuel": 1300,
      "Bovada": 1200
     },
-    "found_at": "2026-12-09T13:34:38.061541+00:00",
+    "found_at": "2026-12-09T13:38:24.017293+00:00",
     "result": null
    },
    {
@@ -4302,15 +4407,15 @@
     "book": "fanduel",
     "book_name": "FanDuel",
     "price": 800,
-    "fair_p": 0.1311,
-    "fair_odds": "+663",
-    "edge": 0.1802,
+    "fair_p": 0.1306,
+    "fair_odds": "+666",
+    "edge": 0.175,
     "sources": 7,
     "model_p": null,
-    "books_p": 0.1311,
+    "books_p": 0.1306,
     "grade": "A",
     "quotes": {
-     "DraftKings": 650,
+     "DraftKings": 700,
      "Fanatics": 650,
      "Caesars": 525,
      "prophetx": 670,
@@ -4319,73 +4424,71 @@
      "BetRivers": 540,
      "Bovada": 700
     },
-    "found_at": "2026-12-09T13:34:38.061541+00:00",
+    "found_at": "2026-12-09T13:38:24.017293+00:00",
     "result": null
    },
    {
-    "id": "1d1338a5a4-Luke Hughes-player_goal_scorer_anytime",
-    "event_id": "1d1338a5a4c07d81b0447543512eebc0",
+    "id": "9d1fd3f54c-Drew Doughty-player_goal_scorer_anytime",
+    "event_id": "9d1fd3f54c81ab258ef6e2ffb752b346",
     "sport": "nhl",
-    "game": "Detroit Red Wings @ New Jersey Devils",
-    "start": "2026-12-10T00:10:00Z",
-    "player": "Luke Hughes",
+    "game": "San Jose Sharks @ Los Angeles Kings",
+    "start": "2026-12-10T02:40:00Z",
+    "player": "Drew Doughty",
     "market": "player_goal_scorer_anytime",
     "stat": "Anytime Goal",
-    "book": "betrivers",
-    "book_name": "BetRivers",
-    "price": 460,
-    "fair_p": 0.2066,
-    "fair_odds": "+384",
-    "edge": 0.1567,
-    "sources": 8,
-    "model_p": null,
-    "books_p": 0.2066,
-    "grade": "A",
-    "quotes": {
-     "DraftKings": 360,
-     "Fanatics": 350,
-     "Caesars": 340,
-     "prophetx": -25000,
-     "BetMGM": 400,
-     "FanDuel": 370,
-     "BetRivers": 460,
-     "Bovada": 360,
-     "Pinnacle": 350,
-     "coolbet": 365
-    },
-    "found_at": "2026-12-09T13:34:38.061541+00:00",
-    "result": null
-   },
-   {
-    "id": "7d0518c089-Easton Cowan-player_goal_scorer_anytime",
-    "event_id": "7d0518c089c23ed9ebc53e6595221fd4",
-    "sport": "nhl",
-    "game": "Toronto Maple Leafs @ Dallas Stars",
-    "start": "2026-12-10T00:40:00Z",
-    "player": "Easton Cowan",
-    "market": "player_goal_scorer_anytime",
-    "stat": "Anytime Goal",
-    "book": "betmgm",
-    "book_name": "BetMGM",
-    "price": 600,
-    "fair_p": 0.1639,
-    "fair_odds": "+510",
-    "edge": 0.1472,
+    "book": "fanduel",
+    "book_name": "FanDuel",
+    "price": 950,
+    "fair_p": 0.1112,
+    "fair_odds": "+799",
+    "edge": 0.1679,
     "sources": 7,
     "model_p": null,
-    "books_p": 0.1639,
+    "books_p": 0.1112,
     "grade": "A",
     "quotes": {
-     "DraftKings": 475,
-     "Fanatics": 525,
-     "Caesars": 400,
-     "prophetx": 410,
-     "BetMGM": 600,
-     "BetRivers": 500,
-     "FanDuel": 500,
-     "Bovada": 475
+     "DraftKings": 750,
+     "Fanatics": 850,
+     "Caesars": 600,
+     "BetMGM": 950,
+     "BetRivers": 550,
+     "FanDuel": 950,
+     "Bovada": 825,
+     "coolbet": 710
     },
-    "found_at": "2026-12-09T13:34:38.061541+00:00",
+    "found_at": "2026-12-09T13:38:24.017293+00:00",
+    "result": null
+   },
+   {
+    "id": "9d1fd3f54c-Brandt Clarke-player_goal_scorer_anytime",
+    "event_id": "9d1fd3f54c81ab258ef6e2ffb752b346",
+    "sport": "nhl",
+    "game": "San Jose Sharks @ Los Angeles Kings",
+    "start": "2026-12-10T02:40:00Z",
+    "player": "Brandt Clarke",
+    "market": "player_goal_scorer_anytime",
+    "stat": "Anytime Goal",
+    "book": "draftkings",
+    "book_name": "DraftKings",
+    "price": 700,
+    "fair_p": 0.1458,
+    "fair_odds": "+586",
+    "edge": 0.1664,
+    "sources": 7,
+    "model_p": null,
+    "books_p": 0.1458,
+    "grade": "A",
+    "quotes": {
+     "DraftKings": 700,
+     "Fanatics": 600,
+     "Caesars": 475,
+     "BetMGM": 650,
+     "BetRivers": 450,
+     "FanDuel": 575,
+     "Bovada": 600,
+     "coolbet": 460
+    },
+    "found_at": "2026-12-09T13:38:24.017293+00:00",
     "result": null
    },
    {
@@ -4400,12 +4503,12 @@
     "book": "betmgm",
     "book_name": "BetMGM",
     "price": 650,
-    "fair_p": 0.152,
-    "fair_odds": "+558",
-    "edge": 0.14,
+    "fair_p": 0.1547,
+    "fair_odds": "+546",
+    "edge": 0.16,
     "sources": 7,
     "model_p": null,
-    "books_p": 0.152,
+    "books_p": 0.1547,
     "grade": "A",
     "quotes": {
      "DraftKings": 500,
@@ -4413,11 +4516,106 @@
      "Caesars": 450,
      "prophetx": 445,
      "BetMGM": 650,
-     "FanDuel": 575,
+     "FanDuel": 550,
      "BetRivers": 600,
      "Bovada": 525
     },
-    "found_at": "2026-12-09T13:34:38.061541+00:00",
+    "found_at": "2026-12-09T13:38:24.017293+00:00",
+    "result": null
+   },
+   {
+    "id": "1d1338a5a4-Luke Hughes-player_goal_scorer_anytime",
+    "event_id": "1d1338a5a4c07d81b0447543512eebc0",
+    "sport": "nhl",
+    "game": "Detroit Red Wings @ New Jersey Devils",
+    "start": "2026-12-10T00:10:00Z",
+    "player": "Luke Hughes",
+    "market": "player_goal_scorer_anytime",
+    "stat": "Anytime Goal",
+    "book": "betrivers",
+    "book_name": "BetRivers",
+    "price": 460,
+    "fair_p": 0.2069,
+    "fair_odds": "+383",
+    "edge": 0.1584,
+    "sources": 8,
+    "model_p": null,
+    "books_p": 0.2069,
+    "grade": "A",
+    "quotes": {
+     "DraftKings": 360,
+     "Fanatics": 350,
+     "Caesars": 340,
+     "BetMGM": 400,
+     "FanDuel": 370,
+     "BetRivers": 460,
+     "Bovada": 360,
+     "Pinnacle": 350,
+     "coolbet": 365
+    },
+    "found_at": "2026-12-09T13:38:24.017293+00:00",
+    "result": null
+   },
+   {
+    "id": "7d0518c089-Easton Cowan-player_goal_scorer_anytime",
+    "event_id": "7d0518c089c23ed9ebc53e6595221fd4",
+    "sport": "nhl",
+    "game": "Toronto Maple Leafs @ Dallas Stars",
+    "start": "2026-12-10T00:40:00Z",
+    "player": "Easton Cowan",
+    "market": "player_goal_scorer_anytime",
+    "stat": "Anytime Goal",
+    "book": "betmgm",
+    "book_name": "BetMGM",
+    "price": 600,
+    "fair_p": 0.1649,
+    "fair_odds": "+506",
+    "edge": 0.1541,
+    "sources": 7,
+    "model_p": null,
+    "books_p": 0.1649,
+    "grade": "A",
+    "quotes": {
+     "DraftKings": 475,
+     "Fanatics": 525,
+     "Caesars": 400,
+     "prophetx": 410,
+     "BetMGM": 600,
+     "BetRivers": 500,
+     "FanDuel": 500,
+     "Bovada": 475
+    },
+    "found_at": "2026-12-09T13:38:24.017293+00:00",
+    "result": null
+   },
+   {
+    "id": "9d1fd3f54c-Adam Gaudette-player_goal_scorer_anytime",
+    "event_id": "9d1fd3f54c81ab258ef6e2ffb752b346",
+    "sport": "nhl",
+    "game": "San Jose Sharks @ Los Angeles Kings",
+    "start": "2026-12-10T02:40:00Z",
+    "player": "Adam Gaudette",
+    "market": "player_goal_scorer_anytime",
+    "stat": "Anytime Goal",
+    "book": "fanduel",
+    "book_name": "FanDuel",
+    "price": 700,
+    "fair_p": 0.1434,
+    "fair_odds": "+597",
+    "edge": 0.147,
+    "sources": 5,
+    "model_p": null,
+    "books_p": 0.1434,
+    "grade": "A",
+    "quotes": {
+     "DraftKings": 600,
+     "Fanatics": 600,
+     "Caesars": 450,
+     "BetRivers": 450,
+     "FanDuel": 700,
+     "Bovada": 625
+    },
+    "found_at": "2026-12-09T13:38:24.017293+00:00",
     "result": null
    },
    {
@@ -4432,24 +4630,53 @@
     "book": "draftkings",
     "book_name": "DraftKings",
     "price": 650,
-    "fair_p": 0.1513,
-    "fair_odds": "+561",
-    "edge": 0.1346,
+    "fair_p": 0.1523,
+    "fair_odds": "+557",
+    "edge": 0.1419,
     "sources": 6,
     "model_p": null,
-    "books_p": 0.1513,
+    "books_p": 0.1523,
     "grade": "A",
     "quotes": {
      "DraftKings": 650,
      "Fanatics": 575,
      "Caesars": 450,
-     "prophetx": -25000,
      "BetMGM": 500,
      "BetRivers": 460,
      "FanDuel": 550,
      "Bovada": 550
     },
-    "found_at": "2026-12-09T13:34:38.061541+00:00",
+    "found_at": "2026-12-09T13:38:24.017293+00:00",
+    "result": null
+   },
+   {
+    "id": "9d1fd3f54c-Alex Turcotte-player_goal_scorer_anytime",
+    "event_id": "9d1fd3f54c81ab258ef6e2ffb752b346",
+    "sport": "nhl",
+    "game": "San Jose Sharks @ Los Angeles Kings",
+    "start": "2026-12-10T02:40:00Z",
+    "player": "Alex Turcotte",
+    "market": "player_goal_scorer_anytime",
+    "stat": "Anytime Goal",
+    "book": "draftkings",
+    "book_name": "DraftKings",
+    "price": 550,
+    "fair_p": 0.1744,
+    "fair_odds": "+473",
+    "edge": 0.1334,
+    "sources": 5,
+    "model_p": null,
+    "books_p": 0.1744,
+    "grade": "A",
+    "quotes": {
+     "DraftKings": 550,
+     "Fanatics": 500,
+     "Caesars": 400,
+     "BetRivers": 390,
+     "FanDuel": 440,
+     "Bovada": 460
+    },
+    "found_at": "2026-12-09T13:38:24.017293+00:00",
     "result": null
    },
    {
@@ -4464,12 +4691,12 @@
     "book": "fanduel",
     "book_name": "FanDuel",
     "price": 550,
-    "fair_p": 0.1732,
+    "fair_p": 0.1733,
     "fair_odds": "+477",
-    "edge": 0.1258,
+    "edge": 0.1268,
     "sources": 7,
     "model_p": null,
-    "books_p": 0.1732,
+    "books_p": 0.1733,
     "grade": "A",
     "quotes": {
      "DraftKings": 500,
@@ -4481,39 +4708,7 @@
      "BetRivers": 390,
      "Bovada": 500
     },
-    "found_at": "2026-12-09T13:34:38.061541+00:00",
-    "result": null
-   },
-   {
-    "id": "7d0518c089-Sam Steel-player_goal_scorer_anytime",
-    "event_id": "7d0518c089c23ed9ebc53e6595221fd4",
-    "sport": "nhl",
-    "game": "Toronto Maple Leafs @ Dallas Stars",
-    "start": "2026-12-10T00:40:00Z",
-    "player": "Sam Steel",
-    "market": "player_goal_scorer_anytime",
-    "stat": "Anytime Goal",
-    "book": "draftkings",
-    "book_name": "DraftKings",
-    "price": 850,
-    "fair_p": 0.1184,
-    "fair_odds": "+745",
-    "edge": 0.1245,
-    "sources": 7,
-    "model_p": null,
-    "books_p": 0.1184,
-    "grade": "A",
-    "quotes": {
-     "DraftKings": 850,
-     "Fanatics": 800,
-     "Caesars": 575,
-     "prophetx": 520,
-     "BetMGM": 750,
-     "BetRivers": 540,
-     "FanDuel": 800,
-     "Bovada": 800
-    },
-    "found_at": "2026-12-09T13:34:38.061541+00:00",
+    "found_at": "2026-12-09T13:38:24.017293+00:00",
     "result": null
    },
    {
@@ -4528,16 +4723,16 @@
     "book": "draftkings",
     "book_name": "DraftKings",
     "price": 700,
-    "fair_p": 0.1397,
-    "fair_odds": "+616",
-    "edge": 0.1179,
+    "fair_p": 0.1408,
+    "fair_odds": "+610",
+    "edge": 0.1267,
     "sources": 7,
     "model_p": null,
-    "books_p": 0.1397,
+    "books_p": 0.1408,
     "grade": "A",
     "quotes": {
      "DraftKings": 700,
-     "Fanatics": 650,
+     "Fanatics": 600,
      "Caesars": 500,
      "prophetx": 540,
      "BetMGM": 500,
@@ -4545,7 +4740,38 @@
      "BetRivers": 525,
      "Bovada": 625
     },
-    "found_at": "2026-12-09T13:34:38.061541+00:00",
+    "found_at": "2026-12-09T13:38:24.017293+00:00",
+    "result": null
+   },
+   {
+    "id": "9d1fd3f54c-Cameron Lund-player_goal_scorer_anytime",
+    "event_id": "9d1fd3f54c81ab258ef6e2ffb752b346",
+    "sport": "nhl",
+    "game": "San Jose Sharks @ Los Angeles Kings",
+    "start": "2026-12-10T02:40:00Z",
+    "player": "Cameron Lund",
+    "market": "player_goal_scorer_anytime",
+    "stat": "Anytime Goal",
+    "book": "betmgm",
+    "book_name": "BetMGM",
+    "price": 950,
+    "fair_p": 0.1066,
+    "fair_odds": "+838",
+    "edge": 0.1197,
+    "sources": 6,
+    "model_p": null,
+    "books_p": 0.1066,
+    "grade": "A",
+    "quotes": {
+     "DraftKings": 700,
+     "Fanatics": 700,
+     "Caesars": 600,
+     "BetMGM": 950,
+     "BetRivers": 950,
+     "FanDuel": 850,
+     "Bovada": 750
+    },
+    "found_at": "2026-12-09T13:38:24.017293+00:00",
     "result": null
    },
    {
@@ -4560,23 +4786,86 @@
     "book": "fanduel",
     "book_name": "FanDuel",
     "price": 700,
-    "fair_p": 0.1374,
-    "fair_odds": "+628",
-    "edge": 0.0995,
+    "fair_p": 0.1399,
+    "fair_odds": "+615",
+    "edge": 0.1195,
     "sources": 5,
     "model_p": null,
-    "books_p": 0.1374,
-    "grade": "B",
+    "books_p": 0.1399,
+    "grade": "A",
     "quotes": {
      "DraftKings": 650,
-     "Fanatics": 650,
+     "Fanatics": 600,
      "Caesars": 525,
-     "prophetx": -25000,
      "FanDuel": 700,
      "BetRivers": 480,
      "Bovada": 650
     },
-    "found_at": "2026-12-09T13:34:38.061541+00:00",
+    "found_at": "2026-12-09T13:38:24.017293+00:00",
+    "result": null
+   },
+   {
+    "id": "1d1338a5a4-J.T. Compher-player_goal_scorer_anytime",
+    "event_id": "1d1338a5a4c07d81b0447543512eebc0",
+    "sport": "nhl",
+    "game": "Detroit Red Wings @ New Jersey Devils",
+    "start": "2026-12-10T00:10:00Z",
+    "player": "J.T. Compher",
+    "market": "player_goal_scorer_anytime",
+    "stat": "Anytime Goal",
+    "book": "fanduel",
+    "book_name": "FanDuel",
+    "price": 650,
+    "fair_p": 0.1484,
+    "fair_odds": "+574",
+    "edge": 0.1133,
+    "sources": 7,
+    "model_p": null,
+    "books_p": 0.1484,
+    "grade": "A",
+    "quotes": {
+     "DraftKings": 550,
+     "Fanatics": 600,
+     "Caesars": 450,
+     "prophetx": 570,
+     "BetMGM": 525,
+     "FanDuel": 650,
+     "BetRivers": 525,
+     "Bovada": 600
+    },
+    "found_at": "2026-12-09T13:38:24.017293+00:00",
+    "result": null
+   },
+   {
+    "id": "7d0518c089-Sam Steel-player_goal_scorer_anytime",
+    "event_id": "7d0518c089c23ed9ebc53e6595221fd4",
+    "sport": "nhl",
+    "game": "Toronto Maple Leafs @ Dallas Stars",
+    "start": "2026-12-10T00:40:00Z",
+    "player": "Sam Steel",
+    "market": "player_goal_scorer_anytime",
+    "stat": "Anytime Goal",
+    "book": "draftkings",
+    "book_name": "DraftKings",
+    "price": 850,
+    "fair_p": 0.1159,
+    "fair_odds": "+763",
+    "edge": 0.1009,
+    "sources": 7,
+    "model_p": null,
+    "books_p": 0.1159,
+    "grade": "A",
+    "quotes": {
+     "DraftKings": 850,
+     "Fanatics": 800,
+     "Caesars": 575,
+     "prophetx": 630,
+     "BetMGM": 750,
+     "BetRivers": 540,
+     "FanDuel": 800,
+     "Bovada": 800
+    },
+    "found_at": "2026-12-09T13:38:24.017293+00:00",
     "result": null
    },
    {
@@ -4604,7 +4893,38 @@
      "Bovada": 415,
      "coolbet": 325
     },
-    "found_at": "2026-12-09T13:34:38.061541+00:00",
+    "found_at": "2026-12-09T13:38:24.017293+00:00",
+    "result": null
+   },
+   {
+    "id": "9d1fd3f54c-Scott Laughton-player_goal_scorer_anytime",
+    "event_id": "9d1fd3f54c81ab258ef6e2ffb752b346",
+    "sport": "nhl",
+    "game": "San Jose Sharks @ Los Angeles Kings",
+    "start": "2026-12-10T02:40:00Z",
+    "player": "Scott Laughton",
+    "market": "player_goal_scorer_anytime",
+    "stat": "Anytime Goal",
+    "book": "fanduel",
+    "book_name": "FanDuel",
+    "price": 650,
+    "fair_p": 0.1454,
+    "fair_odds": "+588",
+    "edge": 0.0902,
+    "sources": 6,
+    "model_p": null,
+    "books_p": 0.1454,
+    "grade": "B",
+    "quotes": {
+     "DraftKings": 550,
+     "Fanatics": 575,
+     "Caesars": 450,
+     "BetMGM": 525,
+     "BetRivers": 575,
+     "FanDuel": 650,
+     "Bovada": 600
+    },
+    "found_at": "2026-12-09T13:38:24.017293+00:00",
     "result": null
    },
    {
@@ -4630,44 +4950,11 @@
      "DraftKings": 550,
      "Fanatics": 575,
      "Caesars": 500,
-     "prophetx": -25000,
      "BetRivers": 700,
      "FanDuel": 700,
      "Bovada": 600
     },
-    "found_at": "2026-12-09T13:34:38.061541+00:00",
-    "result": null
-   },
-   {
-    "id": "1d1338a5a4-Marco Kasper-player_goal_scorer_anytime",
-    "event_id": "1d1338a5a4c07d81b0447543512eebc0",
-    "sport": "nhl",
-    "game": "Detroit Red Wings @ New Jersey Devils",
-    "start": "2026-12-10T00:10:00Z",
-    "player": "Marco Kasper",
-    "market": "player_goal_scorer_anytime",
-    "stat": "Anytime Goal",
-    "book": "betrivers",
-    "book_name": "BetRivers",
-    "price": 650,
-    "fair_p": 0.145,
-    "fair_odds": "+590",
-    "edge": 0.0872,
-    "sources": 7,
-    "model_p": null,
-    "books_p": 0.145,
-    "grade": "B",
-    "quotes": {
-     "DraftKings": 600,
-     "Fanatics": 525,
-     "Caesars": 475,
-     "prophetx": 445,
-     "BetMGM": 600,
-     "FanDuel": 625,
-     "BetRivers": 650,
-     "Bovada": 575
-    },
-    "found_at": "2026-12-09T13:34:38.061541+00:00",
+    "found_at": "2026-12-09T13:38:24.017293+00:00",
     "result": null
    },
    {
@@ -4682,12 +4969,12 @@
     "book": "fanduel",
     "book_name": "FanDuel",
     "price": 750,
-    "fair_p": 0.1277,
-    "fair_odds": "+683",
-    "edge": 0.0858,
+    "fair_p": 0.1279,
+    "fair_odds": "+682",
+    "edge": 0.0868,
     "sources": 7,
     "model_p": null,
-    "books_p": 0.1277,
+    "books_p": 0.1279,
     "grade": "B",
     "quotes": {
      "DraftKings": 700,
@@ -4699,7 +4986,7 @@
      "FanDuel": 750,
      "Bovada": 700
     },
-    "found_at": "2026-12-09T13:34:38.061541+00:00",
+    "found_at": "2026-12-09T13:38:24.017293+00:00",
     "result": null
    },
    {
@@ -4714,16 +5001,16 @@
     "book": "betmgm",
     "book_name": "BetMGM",
     "price": 200,
-    "fair_p": 0.3608,
-    "fair_odds": "+177",
-    "edge": 0.0825,
+    "fair_p": 0.3619,
+    "fair_odds": "+176",
+    "edge": 0.0856,
     "sources": 9,
     "model_p": null,
-    "books_p": 0.3608,
+    "books_p": 0.3619,
     "grade": "B",
     "quotes": {
      "DraftKings": 180,
-     "Fanatics": 165,
+     "Fanatics": 155,
      "Caesars": 163,
      "prophetx": 166,
      "BetMGM": 200,
@@ -4733,7 +5020,38 @@
      "Pinnacle": 155,
      "coolbet": 159
     },
-    "found_at": "2026-12-09T13:34:38.061541+00:00",
+    "found_at": "2026-12-09T13:38:24.017293+00:00",
+    "result": null
+   },
+   {
+    "id": "9d1fd3f54c-Barclay Goodrow-player_goal_scorer_anytime",
+    "event_id": "9d1fd3f54c81ab258ef6e2ffb752b346",
+    "sport": "nhl",
+    "game": "San Jose Sharks @ Los Angeles Kings",
+    "start": "2026-12-10T02:40:00Z",
+    "player": "Barclay Goodrow",
+    "market": "player_goal_scorer_anytime",
+    "stat": "Anytime Goal",
+    "book": "draftkings",
+    "book_name": "DraftKings",
+    "price": 1200,
+    "fair_p": 0.0834,
+    "fair_odds": "+1099",
+    "edge": 0.0843,
+    "sources": 6,
+    "model_p": null,
+    "books_p": 0.0834,
+    "grade": "B",
+    "quotes": {
+     "DraftKings": 1200,
+     "Fanatics": 1200,
+     "Caesars": 700,
+     "BetMGM": 1100,
+     "BetRivers": 850,
+     "FanDuel": 1100,
+     "Bovada": 1100
+    },
+    "found_at": "2026-12-09T13:38:24.017293+00:00",
     "result": null
    },
    {
@@ -4745,15 +5063,15 @@
     "player": "Dougie Hamilton",
     "market": "player_goal_scorer_anytime",
     "stat": "Anytime Goal",
-    "book": "fanatics",
-    "book_name": "Fanatics",
+    "book": "betrivers",
+    "book_name": "BetRivers",
     "price": 575,
-    "fair_p": 0.1603,
-    "fair_odds": "+524",
-    "edge": 0.0819,
+    "fair_p": 0.1606,
+    "fair_odds": "+523",
+    "edge": 0.0841,
     "sources": 8,
     "model_p": null,
-    "books_p": 0.1603,
+    "books_p": 0.1606,
     "grade": "B",
     "quotes": {
      "DraftKings": 550,
@@ -4766,7 +5084,7 @@
      "Bovada": 525,
      "coolbet": 450
     },
-    "found_at": "2026-12-09T13:34:38.061541+00:00",
+    "found_at": "2026-12-09T13:38:24.017293+00:00",
     "result": null
    },
    {
@@ -4781,12 +5099,12 @@
     "book": "betmgm",
     "book_name": "BetMGM",
     "price": 425,
-    "fair_p": 0.2046,
-    "fair_odds": "+389",
-    "edge": 0.0743,
+    "fair_p": 0.2052,
+    "fair_odds": "+387",
+    "edge": 0.0772,
     "sources": 9,
     "model_p": null,
-    "books_p": 0.2046,
+    "books_p": 0.2052,
     "grade": "B",
     "quotes": {
      "DraftKings": 340,
@@ -4800,7 +5118,7 @@
      "Pinnacle": 370,
      "coolbet": 370
     },
-    "found_at": "2026-12-09T13:34:38.061541+00:00",
+    "found_at": "2026-12-09T13:38:24.017293+00:00",
     "result": null
    },
    {
@@ -4826,7 +5144,6 @@
      "DraftKings": 265,
      "Fanatics": 260,
      "Caesars": 250,
-     "prophetx": -25000,
      "BetMGM": 325,
      "BetRivers": 275,
      "FanDuel": 280,
@@ -4834,40 +5151,40 @@
      "coolbet": 270,
      "Pinnacle": 270
     },
-    "found_at": "2026-12-09T13:34:38.061541+00:00",
+    "found_at": "2026-12-09T13:38:24.017293+00:00",
     "result": null
    },
    {
-    "id": "7d0518c089-Thomas Harley-player_goal_scorer_anytime",
+    "id": "7d0518c089-Darren Raddysh-player_goal_scorer_anytime",
     "event_id": "7d0518c089c23ed9ebc53e6595221fd4",
     "sport": "nhl",
     "game": "Toronto Maple Leafs @ Dallas Stars",
     "start": "2026-12-10T00:40:00Z",
-    "player": "Thomas Harley",
+    "player": "Darren Raddysh",
     "market": "player_goal_scorer_anytime",
     "stat": "Anytime Goal",
-    "book": "betmgm",
-    "book_name": "BetMGM",
-    "price": 700,
-    "fair_p": 0.134,
-    "fair_odds": "+646",
-    "edge": 0.0716,
+    "book": "draftkings",
+    "book_name": "DraftKings",
+    "price": 650,
+    "fair_p": 0.1424,
+    "fair_odds": "+602",
+    "edge": 0.0678,
     "sources": 8,
     "model_p": null,
-    "books_p": 0.134,
+    "books_p": 0.1424,
     "grade": "B",
     "quotes": {
      "DraftKings": 650,
      "Fanatics": 600,
-     "Caesars": 500,
-     "prophetx": 470,
-     "BetMGM": 700,
-     "BetRivers": 650,
-     "FanDuel": 650,
-     "Bovada": 625,
-     "coolbet": 600
+     "Caesars": 475,
+     "prophetx": 600,
+     "BetMGM": 650,
+     "BetRivers": 550,
+     "FanDuel": 625,
+     "Bovada": 600,
+     "coolbet": 410
     },
-    "found_at": "2026-12-09T13:34:38.061541+00:00",
+    "found_at": "2026-12-09T13:38:24.017293+00:00",
     "result": null
    },
    {
@@ -4893,80 +5210,44 @@
      "DraftKings": 400,
      "Fanatics": 430,
      "Caesars": 375,
-     "prophetx": -25000,
      "BetMGM": 550,
      "BetRivers": 500,
      "FanDuel": 525,
      "Bovada": 475
     },
-    "found_at": "2026-12-09T13:34:38.061541+00:00",
+    "found_at": "2026-12-09T13:38:24.017293+00:00",
     "result": null
    },
    {
-    "id": "7d0518c089-Darren Raddysh-player_goal_scorer_anytime",
+    "id": "7d0518c089-Arttu Hyry-player_goal_scorer_anytime",
     "event_id": "7d0518c089c23ed9ebc53e6595221fd4",
     "sport": "nhl",
     "game": "Toronto Maple Leafs @ Dallas Stars",
     "start": "2026-12-10T00:40:00Z",
-    "player": "Darren Raddysh",
+    "player": "Arttu Hyry",
     "market": "player_goal_scorer_anytime",
     "stat": "Anytime Goal",
-    "book": "draftkings",
-    "book_name": "DraftKings",
-    "price": 650,
-    "fair_p": 0.1417,
-    "fair_odds": "+606",
-    "edge": 0.0629,
-    "sources": 8,
+    "book": "fanduel",
+    "book_name": "FanDuel",
+    "price": 550,
+    "fair_p": 0.1636,
+    "fair_odds": "+511",
+    "edge": 0.0632,
+    "sources": 7,
     "model_p": null,
-    "books_p": 0.1417,
+    "books_p": 0.1636,
     "grade": "B",
     "quotes": {
-     "DraftKings": 650,
-     "Fanatics": 600,
-     "Caesars": 475,
-     "prophetx": 600,
-     "BetMGM": 650,
-     "BetRivers": 550,
-     "FanDuel": 625,
-     "Bovada": 600,
-     "coolbet": 410
+     "DraftKings": 500,
+     "Fanatics": 475,
+     "Caesars": 425,
+     "prophetx": 465,
+     "BetMGM": 450,
+     "BetRivers": 525,
+     "FanDuel": 550,
+     "Bovada": 500
     },
-    "found_at": "2026-12-09T13:34:38.061541+00:00",
-    "result": null
-   },
-   {
-    "id": "1d1338a5a4-Arseny Gritsyuk-player_goal_scorer_anytime",
-    "event_id": "1d1338a5a4c07d81b0447543512eebc0",
-    "sport": "nhl",
-    "game": "Detroit Red Wings @ New Jersey Devils",
-    "start": "2026-12-10T00:10:00Z",
-    "player": "Arseny Gritsyuk",
-    "market": "player_goal_scorer_anytime",
-    "stat": "Anytime Goal",
-    "book": "draftkings",
-    "book_name": "DraftKings",
-    "price": 300,
-    "fair_p": 0.2657,
-    "fair_odds": "+276",
-    "edge": 0.0626,
-    "sources": 9,
-    "model_p": null,
-    "books_p": 0.2657,
-    "grade": "B",
-    "quotes": {
-     "DraftKings": 300,
-     "Fanatics": 250,
-     "Caesars": 255,
-     "prophetx": 260,
-     "BetMGM": 275,
-     "FanDuel": 250,
-     "BetRivers": 265,
-     "Bovada": 265,
-     "Pinnacle": 250,
-     "coolbet": 260
-    },
-    "found_at": "2026-12-09T13:34:38.061541+00:00",
+    "found_at": "2026-12-09T13:38:24.017293+00:00",
     "result": null
    },
    {
@@ -4983,14 +5264,14 @@
     "price": 490,
     "fair_p": 0.1797,
     "fair_odds": "+456",
-    "edge": 0.0605,
+    "edge": 0.0602,
     "sources": 8,
     "model_p": null,
     "books_p": 0.1797,
     "grade": "B",
     "quotes": {
      "DraftKings": 450,
-     "Fanatics": 430,
+     "Fanatics": 450,
      "Caesars": 375,
      "prophetx": 455,
      "BetMGM": 425,
@@ -4999,7 +5280,105 @@
      "Bovada": 460,
      "coolbet": 370
     },
-    "found_at": "2026-12-09T13:34:38.061541+00:00",
+    "found_at": "2026-12-09T13:38:24.017293+00:00",
+    "result": null
+   },
+   {
+    "id": "1d1338a5a4-Arseny Gritsyuk-player_goal_scorer_anytime",
+    "event_id": "1d1338a5a4c07d81b0447543512eebc0",
+    "sport": "nhl",
+    "game": "Detroit Red Wings @ New Jersey Devils",
+    "start": "2026-12-10T00:10:00Z",
+    "player": "Arseny Gritsyuk",
+    "market": "player_goal_scorer_anytime",
+    "stat": "Anytime Goal",
+    "book": "draftkings",
+    "book_name": "DraftKings",
+    "price": 300,
+    "fair_p": 0.265,
+    "fair_odds": "+277",
+    "edge": 0.0598,
+    "sources": 8,
+    "model_p": null,
+    "books_p": 0.265,
+    "grade": "B",
+    "quotes": {
+     "DraftKings": 300,
+     "Fanatics": 275,
+     "Caesars": 255,
+     "prophetx": 260,
+     "BetMGM": 275,
+     "FanDuel": 260,
+     "BetRivers": 265,
+     "Bovada": 265,
+     "Pinnacle": 250,
+     "coolbet": 260
+    },
+    "found_at": "2026-12-09T13:38:24.017293+00:00",
+    "result": null
+   },
+   {
+    "id": "1d1338a5a4-Justin Faulk-player_goal_scorer_anytime",
+    "event_id": "1d1338a5a4c07d81b0447543512eebc0",
+    "sport": "nhl",
+    "game": "Detroit Red Wings @ New Jersey Devils",
+    "start": "2026-12-10T00:10:00Z",
+    "player": "Justin Faulk",
+    "market": "player_goal_scorer_anytime",
+    "stat": "Anytime Goal",
+    "book": "draftkings",
+    "book_name": "DraftKings",
+    "price": 900,
+    "fair_p": 0.1059,
+    "fair_odds": "+844",
+    "edge": 0.059,
+    "sources": 7,
+    "model_p": null,
+    "books_p": 0.1059,
+    "grade": "B",
+    "quotes": {
+     "DraftKings": 900,
+     "Fanatics": 850,
+     "Caesars": 600,
+     "prophetx": 770,
+     "BetMGM": 850,
+     "FanDuel": 850,
+     "BetRivers": 750,
+     "Bovada": 850
+    },
+    "found_at": "2026-12-09T13:38:24.017293+00:00",
+    "result": null
+   },
+   {
+    "id": "1d1338a5a4-Marco Kasper-player_goal_scorer_anytime",
+    "event_id": "1d1338a5a4c07d81b0447543512eebc0",
+    "sport": "nhl",
+    "game": "Detroit Red Wings @ New Jersey Devils",
+    "start": "2026-12-10T00:10:00Z",
+    "player": "Marco Kasper",
+    "market": "player_goal_scorer_anytime",
+    "stat": "Anytime Goal",
+    "book": "betrivers",
+    "book_name": "BetRivers",
+    "price": 650,
+    "fair_p": 0.1411,
+    "fair_odds": "+609",
+    "edge": 0.0582,
+    "sources": 7,
+    "model_p": null,
+    "books_p": 0.1411,
+    "grade": "B",
+    "quotes": {
+     "DraftKings": 600,
+     "Fanatics": 600,
+     "Caesars": 475,
+     "prophetx": 530,
+     "BetMGM": 600,
+     "FanDuel": 625,
+     "BetRivers": 650,
+     "Bovada": 575
+    },
+    "found_at": "2026-12-09T13:38:24.017293+00:00",
     "result": null
    },
    {
@@ -5014,16 +5393,16 @@
     "book": "betmgm",
     "book_name": "BetMGM",
     "price": 230,
-    "fair_p": 0.3206,
+    "fair_p": 0.3205,
     "fair_odds": "+212",
-    "edge": 0.0581,
+    "edge": 0.0578,
     "sources": 9,
     "model_p": null,
-    "books_p": 0.3206,
+    "books_p": 0.3205,
     "grade": "B",
     "quotes": {
-     "DraftKings": 180,
-     "Fanatics": 180,
+     "DraftKings": 185,
+     "Fanatics": 185,
      "Caesars": 185,
      "prophetx": 196,
      "BetMGM": 230,
@@ -5033,71 +5412,39 @@
      "Pinnacle": 195,
      "coolbet": 195
     },
-    "found_at": "2026-12-09T13:34:38.061541+00:00",
+    "found_at": "2026-12-09T13:38:24.017293+00:00",
     "result": null
    },
    {
-    "id": "1d1338a5a4-Justin Faulk-player_goal_scorer_anytime",
-    "event_id": "1d1338a5a4c07d81b0447543512eebc0",
-    "sport": "nhl",
-    "game": "Detroit Red Wings @ New Jersey Devils",
-    "start": "2026-12-10T00:10:00Z",
-    "player": "Justin Faulk",
-    "market": "player_goal_scorer_anytime",
-    "stat": "Anytime Goal",
-    "book": "fanduel",
-    "book_name": "FanDuel",
-    "price": 900,
-    "fair_p": 0.1057,
-    "fair_odds": "+846",
-    "edge": 0.0569,
-    "sources": 7,
-    "model_p": null,
-    "books_p": 0.1057,
-    "grade": "B",
-    "quotes": {
-     "DraftKings": 900,
-     "Fanatics": 850,
-     "Caesars": 600,
-     "prophetx": 770,
-     "BetMGM": 850,
-     "FanDuel": 900,
-     "BetRivers": 750,
-     "Bovada": 850
-    },
-    "found_at": "2026-12-09T13:34:38.061541+00:00",
-    "result": null
-   },
-   {
-    "id": "7d0518c089-Arttu Hyry-player_goal_scorer_anytime",
+    "id": "7d0518c089-Justin Hryckowian-player_goal_scorer_anytime",
     "event_id": "7d0518c089c23ed9ebc53e6595221fd4",
     "sport": "nhl",
     "game": "Toronto Maple Leafs @ Dallas Stars",
     "start": "2026-12-10T00:40:00Z",
-    "player": "Arttu Hyry",
+    "player": "Justin Hryckowian",
     "market": "player_goal_scorer_anytime",
     "stat": "Anytime Goal",
-    "book": "fanduel",
-    "book_name": "FanDuel",
+    "book": "draftkings",
+    "book_name": "DraftKings",
     "price": 550,
-    "fair_p": 0.1623,
-    "fair_odds": "+516",
-    "edge": 0.0551,
+    "fair_p": 0.162,
+    "fair_odds": "+517",
+    "edge": 0.0529,
     "sources": 7,
     "model_p": null,
-    "books_p": 0.1623,
+    "books_p": 0.162,
     "grade": "B",
     "quotes": {
-     "DraftKings": 500,
-     "Fanatics": 475,
+     "DraftKings": 550,
+     "Fanatics": 525,
      "Caesars": 425,
-     "prophetx": 485,
-     "BetMGM": 450,
-     "BetRivers": 525,
-     "FanDuel": 550,
+     "prophetx": 480,
+     "BetMGM": 475,
+     "BetRivers": 460,
+     "FanDuel": 500,
      "Bovada": 500
     },
-    "found_at": "2026-12-09T13:34:38.061541+00:00",
+    "found_at": "2026-12-09T13:38:24.017293+00:00",
     "result": null
    }
   ],
@@ -5111,15 +5458,15 @@
      {
       "player": "Jack Hughes",
       "player_goal_scorer_anytime": {
-       "fair": 0.4353,
+       "fair": 0.4348,
        "n": 9,
        "best": {
         "book": "betmgm",
         "book_name": "BetMGM",
         "price": 130,
-        "ev": 0.0024,
-        "fair_ex": 0.4358,
-        "books_ex": 0.4358,
+        "ev": 0.0012,
+        "fair_ex": 0.4353,
+        "books_ex": 0.4353,
         "n": 8
        }
       }
@@ -5127,15 +5474,15 @@
      {
       "player": "Nico Hischier",
       "player_goal_scorer_anytime": {
-       "fair": 0.359,
+       "fair": 0.36,
        "n": 10,
        "best": {
         "book": "betmgm",
         "book_name": "BetMGM",
         "price": 200,
-        "ev": 0.0825,
-        "fair_ex": 0.3608,
-        "books_ex": 0.3608,
+        "ev": 0.0856,
+        "fair_ex": 0.3619,
+        "books_ex": 0.3619,
         "n": 9
        }
       }
@@ -5143,15 +5490,15 @@
      {
       "player": "Timo Meier",
       "player_goal_scorer_anytime": {
-       "fair": 0.3442,
+       "fair": 0.3439,
        "n": 10,
        "best": {
         "book": "draftkings",
         "book_name": "DraftKings",
         "price": 190,
-        "ev": -0.0009,
-        "fair_ex": 0.3445,
-        "books_ex": 0.3445,
+        "ev": -0.0016,
+        "fair_ex": 0.3443,
+        "books_ex": 0.3443,
         "n": 9
        }
       }
@@ -5159,15 +5506,15 @@
      {
       "player": "Alex DeBrincat",
       "player_goal_scorer_anytime": {
-       "fair": 0.3194,
+       "fair": 0.3193,
        "n": 10,
        "best": {
         "book": "betmgm",
         "book_name": "BetMGM",
         "price": 230,
-        "ev": 0.0581,
-        "fair_ex": 0.3206,
-        "books_ex": 0.3206,
+        "ev": 0.0578,
+        "fair_ex": 0.3205,
+        "books_ex": 0.3205,
         "n": 9
        }
       }
@@ -5175,15 +5522,15 @@
      {
       "player": "Connor Brown",
       "player_goal_scorer_anytime": {
-       "fair": 0.3003,
+       "fair": 0.3014,
        "n": 10,
        "best": {
         "book": "fanduel",
         "book_name": "FanDuel",
         "price": 230,
-        "ev": -0.0065,
-        "fair_ex": 0.3011,
-        "books_ex": 0.3011,
+        "ev": -0.0024,
+        "fair_ex": 0.3023,
+        "books_ex": 0.3023,
         "n": 9
        }
       }
@@ -5191,15 +5538,15 @@
      {
       "player": "Lucas Raymond",
       "player_goal_scorer_anytime": {
-       "fair": 0.2787,
+       "fair": 0.2795,
        "n": 10,
        "best": {
         "book": "betmgm",
         "book_name": "BetMGM",
         "price": 270,
-        "ev": 0.034,
-        "fair_ex": 0.2795,
-        "books_ex": 0.2795,
+        "ev": 0.0371,
+        "fair_ex": 0.2803,
+        "books_ex": 0.2803,
         "n": 9
        }
       }
@@ -5207,15 +5554,15 @@
      {
       "player": "Viktor Arvidsson",
       "player_goal_scorer_anytime": {
-       "fair": 0.2682,
+       "fair": 0.2677,
        "n": 10,
        "best": {
         "book": "coolbet",
         "book_name": "coolbet",
         "price": 260,
-        "ev": -0.0322,
-        "fair_ex": 0.2688,
-        "books_ex": 0.2688,
+        "ev": -0.0341,
+        "fair_ex": 0.2683,
+        "books_ex": 0.2683,
         "n": 9
        }
       }
@@ -5223,31 +5570,31 @@
      {
       "player": "Arseny Gritsyuk",
       "player_goal_scorer_anytime": {
-       "fair": 0.2646,
-       "n": 10,
+       "fair": 0.2638,
+       "n": 9,
        "best": {
         "book": "draftkings",
         "book_name": "DraftKings",
         "price": 300,
-        "ev": 0.0626,
-        "fair_ex": 0.2657,
-        "books_ex": 0.2657,
-        "n": 9
+        "ev": 0.0598,
+        "fair_ex": 0.265,
+        "books_ex": 0.265,
+        "n": 8
        }
       }
      },
      {
       "player": "Luke Evangelista",
       "player_goal_scorer_anytime": {
-       "fair": 0.2453,
+       "fair": 0.2442,
        "n": 10,
        "best": {
         "book": "betmgm",
         "book_name": "BetMGM",
         "price": 320,
-        "ev": 0.033,
-        "fair_ex": 0.246,
-        "books_ex": 0.246,
+        "ev": 0.0281,
+        "fair_ex": 0.2448,
+        "books_ex": 0.2448,
         "n": 9
        }
       }
@@ -5255,15 +5602,15 @@
      {
       "player": "Emmitt Finnie",
       "player_goal_scorer_anytime": {
-       "fair": 0.2337,
+       "fair": 0.2343,
        "n": 10,
        "best": {
         "book": "prophetx",
         "book_name": "prophetx",
         "price": 320,
-        "ev": -0.0052,
-        "fair_ex": 0.2369,
-        "books_ex": 0.2369,
+        "ev": -0.0027,
+        "fair_ex": 0.2375,
+        "books_ex": 0.2375,
         "n": 9
        }
       }
@@ -5271,47 +5618,31 @@
      {
       "player": "Luke Hughes",
       "player_goal_scorer_anytime": {
-       "fair": 0.2051,
+       "fair": 0.2054,
        "n": 9,
        "best": {
         "book": "betrivers",
         "book_name": "BetRivers",
         "price": 460,
-        "ev": 0.1567,
-        "fair_ex": 0.2066,
-        "books_ex": 0.2066,
+        "ev": 0.1584,
+        "fair_ex": 0.2069,
+        "books_ex": 0.2069,
         "n": 8
-       }
-      }
-     },
-     {
-      "player": "J.T. Compher",
-      "player_goal_scorer_anytime": {
-       "fair": 0.2005,
-       "n": 8,
-       "best": {
-        "book": "fanduel",
-        "book_name": "FanDuel",
-        "price": 650,
-        "ev": 0.8306,
-        "fair_ex": 0.2441,
-        "books_ex": 0.2441,
-        "n": 7
        }
       }
      },
      {
       "player": "Evan Rodrigues",
       "player_goal_scorer_anytime": {
-       "fair": 0.1863,
+       "fair": 0.1868,
        "n": 10,
        "best": {
         "book": "coolbet",
         "book_name": "coolbet",
         "price": 420,
-        "ev": -0.0288,
-        "fair_ex": 0.1868,
-        "books_ex": 0.1868,
+        "ev": -0.0258,
+        "fair_ex": 0.1874,
+        "books_ex": 0.1874,
         "n": 9
        }
       }
@@ -5325,10 +5656,26 @@
         "book": "fanduel",
         "book_name": "FanDuel",
         "price": 490,
-        "ev": 0.0605,
+        "ev": 0.0602,
         "fair_ex": 0.1797,
         "books_ex": 0.1797,
         "n": 8
+       }
+      }
+     },
+     {
+      "player": "Stefan Noesen",
+      "player_goal_scorer_anytime": {
+       "fair": 0.1653,
+       "n": 8,
+       "best": {
+        "book": "fanduel",
+        "book_name": "FanDuel",
+        "price": 550,
+        "ev": 0.1268,
+        "fair_ex": 0.1733,
+        "books_ex": 0.1733,
+        "n": 7
        }
       }
      }
@@ -5343,15 +5690,15 @@
      {
       "player": "Jason Robertson",
       "player_goal_scorer_anytime": {
-       "fair": 0.4128,
+       "fair": 0.414,
        "n": 9,
        "best": {
         "book": "betmgm",
         "book_name": "BetMGM",
         "price": 150,
-        "ev": 0.0353,
-        "fair_ex": 0.4141,
-        "books_ex": 0.4141,
+        "ev": 0.0383,
+        "fair_ex": 0.4153,
+        "books_ex": 0.4153,
         "n": 8
        }
       }
@@ -5359,31 +5706,31 @@
      {
       "player": "Mikko Rantanen",
       "player_goal_scorer_anytime": {
-       "fair": 0.3836,
-       "n": 10,
+       "fair": 0.3863,
+       "n": 9,
        "best": {
         "book": "betmgm",
         "book_name": "BetMGM",
         "price": 170,
-        "ev": 0.0388,
-        "fair_ex": 0.3847,
-        "books_ex": 0.3847,
-        "n": 9
+        "ev": 0.0468,
+        "fair_ex": 0.3877,
+        "books_ex": 0.3877,
+        "n": 8
        }
       }
      },
      {
       "player": "Wyatt Johnston",
       "player_goal_scorer_anytime": {
-       "fair": 0.3831,
+       "fair": 0.3842,
        "n": 10,
        "best": {
         "book": "betmgm",
         "book_name": "BetMGM",
         "price": 160,
-        "ev": -0.0031,
-        "fair_ex": 0.3834,
-        "books_ex": 0.3834,
+        "ev": -0.0,
+        "fair_ex": 0.3846,
+        "books_ex": 0.3846,
         "n": 9
        }
       }
@@ -5391,15 +5738,15 @@
      {
       "player": "Auston Matthews",
       "player_goal_scorer_anytime": {
-       "fair": 0.3711,
+       "fair": 0.3715,
        "n": 10,
        "best": {
         "book": "williamhill_us",
         "book_name": "Caesars",
         "price": 156,
-        "ev": -0.0471,
-        "fair_ex": 0.3722,
-        "books_ex": 0.3722,
+        "ev": -0.0458,
+        "fair_ex": 0.3727,
+        "books_ex": 0.3727,
         "n": 9
        }
       }
@@ -5407,15 +5754,15 @@
      {
       "player": "Roope Hintz",
       "player_goal_scorer_anytime": {
-       "fair": 0.3169,
+       "fair": 0.3173,
        "n": 10,
        "best": {
         "book": "draftkings",
         "book_name": "DraftKings",
         "price": 210,
-        "ev": -0.0159,
-        "fair_ex": 0.3174,
-        "books_ex": 0.3174,
+        "ev": -0.0146,
+        "fair_ex": 0.3179,
+        "books_ex": 0.3179,
         "n": 9
        }
       }
@@ -5423,15 +5770,15 @@
      {
       "player": "William Nylander",
       "player_goal_scorer_anytime": {
-       "fair": 0.2715,
+       "fair": 0.2711,
        "n": 10,
        "best": {
         "book": "betmgm",
         "book_name": "BetMGM",
         "price": 280,
-        "ev": 0.0345,
-        "fair_ex": 0.2722,
-        "books_ex": 0.2722,
+        "ev": 0.0328,
+        "fair_ex": 0.2718,
+        "books_ex": 0.2718,
         "n": 9
        }
       }
@@ -5439,15 +5786,15 @@
      {
       "player": "Kirill Marchenko",
       "player_goal_scorer_anytime": {
-       "fair": 0.2595,
+       "fair": 0.2601,
        "n": 10,
        "best": {
         "book": "betmgm",
         "book_name": "BetMGM",
         "price": 275,
-        "ev": -0.0274,
-        "fair_ex": 0.2594,
-        "books_ex": 0.2594,
+        "ev": -0.0247,
+        "fair_ex": 0.2601,
+        "books_ex": 0.2601,
         "n": 9
        }
       }
@@ -5455,15 +5802,15 @@
      {
       "player": "John Tavares",
       "player_goal_scorer_anytime": {
-       "fair": 0.2591,
+       "fair": 0.2597,
        "n": 10,
        "best": {
         "book": "coolbet",
         "book_name": "coolbet",
         "price": 285,
-        "ev": 0.0022,
-        "fair_ex": 0.2603,
-        "books_ex": 0.2603,
+        "ev": 0.005,
+        "fair_ex": 0.261,
+        "books_ex": 0.261,
         "n": 9
        }
       }
@@ -5471,15 +5818,15 @@
      {
       "player": "Tyler Seguin",
       "player_goal_scorer_anytime": {
-       "fair": 0.2201,
+       "fair": 0.2207,
        "n": 9,
        "best": {
         "book": "betrivers",
         "book_name": "BetRivers",
         "price": 350,
-        "ev": -0.0077,
-        "fair_ex": 0.2205,
-        "books_ex": 0.2205,
+        "ev": -0.0048,
+        "fair_ex": 0.2212,
+        "books_ex": 0.2212,
         "n": 8
        }
       }
@@ -5487,47 +5834,31 @@
      {
       "player": "Jack Roslovic",
       "player_goal_scorer_anytime": {
-       "fair": 0.2037,
+       "fair": 0.2042,
        "n": 10,
        "best": {
         "book": "betmgm",
         "book_name": "BetMGM",
         "price": 425,
-        "ev": 0.0743,
-        "fair_ex": 0.2046,
-        "books_ex": 0.2046,
+        "ev": 0.0772,
+        "fair_ex": 0.2052,
+        "books_ex": 0.2052,
         "n": 9
-       }
-      }
-     },
-     {
-      "player": "David Perron",
-      "player_goal_scorer_anytime": {
-       "fair": 0.1925,
-       "n": 6,
-       "best": {
-        "book": "fanduel",
-        "book_name": "FanDuel",
-        "price": 750,
-        "ev": 1.2537,
-        "fair_ex": 0.2651,
-        "books_ex": 0.2651,
-        "n": 5
        }
       }
      },
      {
       "player": "Jamie Benn",
       "player_goal_scorer_anytime": {
-       "fair": 0.1854,
+       "fair": 0.1861,
        "n": 9,
        "best": {
         "book": "fanduel",
         "book_name": "FanDuel",
         "price": 440,
-        "ev": 0.0115,
-        "fair_ex": 0.1873,
-        "books_ex": 0.1873,
+        "ev": 0.0136,
+        "fair_ex": 0.1877,
+        "books_ex": 0.1877,
         "n": 8
        }
       }
@@ -5535,32 +5866,48 @@
      {
       "player": "Miro Heiskanen",
       "player_goal_scorer_anytime": {
-       "fair": 0.1788,
+       "fair": 0.1797,
        "n": 10,
        "best": {
         "book": "betmgm",
         "book_name": "BetMGM",
         "price": 475,
-        "ev": 0.0306,
-        "fair_ex": 0.1792,
-        "books_ex": 0.1792,
+        "ev": 0.0365,
+        "fair_ex": 0.1803,
+        "books_ex": 0.1803,
         "n": 9
        }
       }
      },
      {
-      "player": "Tyler Myers",
+      "player": "Easton Cowan",
       "player_goal_scorer_anytime": {
-       "fair": 0.1659,
-       "n": 7,
+       "fair": 0.1622,
+       "n": 8,
+       "best": {
+        "book": "betmgm",
+        "book_name": "BetMGM",
+        "price": 600,
+        "ev": 0.1541,
+        "fair_ex": 0.1649,
+        "books_ex": 0.1649,
+        "n": 7
+       }
+      }
+     },
+     {
+      "player": "Justin Hryckowian",
+      "player_goal_scorer_anytime": {
+       "fair": 0.1604,
+       "n": 8,
        "best": {
         "book": "draftkings",
         "book_name": "DraftKings",
-        "price": 2200,
-        "ev": 3.475,
-        "fair_ex": 0.1946,
-        "books_ex": 0.1946,
-        "n": 6
+        "price": 550,
+        "ev": 0.0529,
+        "fair_ex": 0.162,
+        "books_ex": 0.162,
+        "n": 7
        }
       }
      }
@@ -5717,22 +6064,6 @@
       }
      },
      {
-      "player": "Alex Turcotte",
-      "player_goal_scorer_anytime": {
-       "fair": 0.2222,
-       "n": 7,
-       "best": {
-        "book": "draftkings",
-        "book_name": "DraftKings",
-        "price": 550,
-        "ev": 0.5181,
-        "fair_ex": 0.2336,
-        "books_ex": 0.2336,
-        "n": 6
-       }
-      }
-     },
-     {
       "player": "Mats Zuccarello",
       "player_goal_scorer_anytime": {
        "fair": 0.2045,
@@ -5765,22 +6096,6 @@
       }
      },
      {
-      "player": "Ty Dellandrea",
-      "player_goal_scorer_anytime": {
-       "fair": 0.2013,
-       "n": 6,
-       "best": {
-        "book": "betmgm",
-        "book_name": "BetMGM",
-        "price": 1050,
-        "ev": 1.7168,
-        "fair_ex": 0.2362,
-        "books_ex": 0.2362,
-        "n": 5
-       }
-      }
-     },
-     {
       "player": "Erik Haula",
       "player_goal_scorer_anytime": {
        "fair": 0.1995,
@@ -5795,11 +6110,43 @@
         "n": 7
        }
       }
+     },
+     {
+      "player": "Alexander Wennberg",
+      "player_goal_scorer_anytime": {
+       "fair": 0.1955,
+       "n": 4,
+       "best": {
+        "book": "betrivers",
+        "book_name": "BetRivers",
+        "price": 440,
+        "ev": 0.0907,
+        "fair_ex": 0.202,
+        "books_ex": 0.202,
+        "n": 3
+       }
+      }
+     },
+     {
+      "player": "Alex Wennberg",
+      "player_goal_scorer_anytime": {
+       "fair": 0.1854,
+       "n": 4,
+       "best": {
+        "book": "betmgm",
+        "book_name": "BetMGM",
+        "price": 450,
+        "ev": 0.0284,
+        "fair_ex": 0.187,
+        "books_ex": 0.187,
+        "n": 3
+       }
+      }
      }
     ]
    }
   ],
-  "scanned_at": "2026-12-09T13:34:38.061541+00:00",
+  "scanned_at": "2026-12-09T13:38:24.017293+00:00",
   "recent": []
  }
 }
