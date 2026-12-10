@@ -3,6 +3,9 @@ histories (nba-, ucl-, cs2-, ...), grade on games before the cutoff and
 measure results after it, plus market size.
 
     python sports_check.py --cutoff 2026-09-01
+
+Re-run Dec 10 2026 under the current grading rules (positions under 3c skipped,
+$1,000+ staked in a sport to be Elite), with results through December.
 """
 from __future__ import annotations
 
