@@ -1,36 +1,34 @@
 # Sharp Tracker: graded record
 
-Updated 2026-12-10 13:10 UTC. Every alert is logged at the price when it fired and graded automatically, losses included. CLV = price at game start minus alert price; consistently positive CLV is the strongest sign of real edge.
+Updated 2026-12-10 13:16 UTC. Every alert is logged at the price when it fired and graded automatically, losses included. CLV = price at game start minus alert price; consistently positive CLV is the strongest sign of real edge.
 
 ## Overall
 | | Record | Units ($100 = 1u) | ROI | Avg CLV | Beat close | Pending |
 |---|---|---|---|---|---|---|
-| All alerts | 91-87 | -3.64u | -2.1% | -0.1¢ | 36% | 1 |
+| All alerts | 73-61 | +6.17u | +4.6% | -0.1¢ | 37% | 1 |
 
 ## By signal
 | | Record | Units ($100 = 1u) | ROI | Avg CLV | Beat close | Pending |
 |---|---|---|---|---|---|---|
 | CONSENSUS | 5-5 | -1.90u | -19.0% | +0.4¢ | 30% | 0 |
-| ELITE | 9-12 | -5.00u | -23.8% | -0.6¢ | 29% | 0 |
-| ELITE_CONSENSUS | 77-70 | +3.26u | +2.2% | -0.0¢ | 37% | 1 |
+| ELITE | 0-3 | -3.00u | -100.0% | -1.3¢ | 33% | 0 |
+| ELITE_CONSENSUS | 68-53 | +11.07u | +9.2% | -0.1¢ | 38% | 1 |
 
 ## By sport
 | | Record | Units ($100 = 1u) | ROI | Avg CLV | Beat close | Pending |
 |---|---|---|---|---|---|---|
-| ATP | 2-0 | +1.94u | +97.0% | +1.2¢ | 33% | 0 |
+| ATP | 1-0 | +0.96u | +96.1% | +2.2¢ | 50% | 0 |
 | CBB | 0-1 | -1.00u | -100.0% | +0.0¢ | 0% | 0 |
 | CFB | 1-0 | +1.60u | +159.7% | +4.0¢ | 100% | 0 |
 | DOTA2 | 1-2 | -1.54u | -51.3% | -0.3¢ | 0% | 0 |
-| LOL | 1-0 | +1.67u | +166.7% | +1.0¢ | 100% | 0 |
-| NBA | 52-47 | +4.04u | +4.1% | -0.1¢ | 46% | 1 |
-| NFL | 22-23 | -7.22u | -16.1% | -0.1¢ | 22% | 0 |
-| NHL | 11-14 | -4.66u | -18.6% | -0.4¢ | 20% | 0 |
-| WTA | 1-0 | +1.53u | +153.2% | +0.0¢ | 0% | 0 |
+| NBA | 44-33 | +10.45u | +13.6% | -0.1¢ | 49% | 1 |
+| NFL | 16-15 | -2.70u | -8.7% | -0.0¢ | 26% | 0 |
+| NHL | 10-10 | -1.60u | -8.0% | -0.7¢ | 10% | 0 |
 
 ## Last 50 alerts
 | Alerted (UTC) | Sport | Pick | Entry | Close | Books fair | Sharps | Result |
 |---|---|---|---|---|---|---|---|
-| 2026-12-10 13:10 | NBA | [Pistons +4.5: Pistons vs. 76ers](https://polymarket.com/event/nba-det-phi-2026-12-10) | 0.47 | 0.47 | – | 3 / $2,732 | pending |
+| 2026-12-10 13:10 | NBA | [Pistons +4.5: Pistons vs. 76ers](https://polymarket.com/event/nba-det-phi-2026-12-10) | 0.47 | 0.47 | – | 4 / $4,164 | pending |
 | 2026-12-09 13:20 | DOTA2 | [DO KONCA: Dota 2: Team Yandex vs DO KONCA (BO3) - DreamLeague Playoffs](https://polymarket.com/event/dota2-ty-konca-2026-12-09) | 0.12 | 0.10 | – | 3 / $2,564 | LOSS (-100) |
 | 2026-12-09 00:50 | NHL | [Flames: Predators vs. Flames](https://polymarket.com/event/nhl-nsh-cal-2026-12-08) | 0.41 | 0.41 | 43% | 3 / $2,914 | WIN (+141) |
 | 2026-12-08 23:40 | NHL | [Jets: Flyers vs. Jets](https://polymarket.com/event/nhl-phi-wpg-2026-12-08) | 0.53 | 0.53 | 53% | 3 / $4,701 | WIN (+90) |
