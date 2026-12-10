@@ -319,22 +319,27 @@ function lockIn(r) {
   const mins = Math.round((new Date(r.game_start) - Date.now()) / 60000) - (D.stats.lock_minutes || 15);
   return mins <= 0 ? "locking" : mins < 90 ? `locks in ${mins}m` : `locks in ${Math.round(mins / 60)}h`;
 }
-function gradeBadge(g, why) {
+function gradeBadge(g, why, plus) {
   if (!g) return "";
-  return `<span class="pill ${g === "A" ? "go" : "build"}" title="${esc((why || []).join("; ") || (g === "A" ? "Meets all Grade A rules" : ""))}">Grade ${g}</span>`;
+  const lab = g === "A" && plus ? "A+" : g;
+  const tip = (why || []).join("; ") || (lab === "A+" ? "Meets all Grade A rules, with 4+ Elite bettors" : g === "A" ? "Meets all Grade A rules" : "");
+  return `<span class="pill ${g === "A" ? "go" : "build"}" ${lab === "A+" ? 'style="background:#b8860b;color:#fff"' : ""} title="${esc(tip)}">Grade ${lab}</span>`;
 }
+const isPlus = e => e.grade === "A" && (e.n_people ?? e.n_wallets ?? 0) >= 4;
 function gradeRows(G) {
   if (!G) return "";
   const row = (g, s) => `<tr><td>${gradeBadge(g)}</td><td>${s.n ? s.w + "-" + s.l : "–"}</td>
     <td class="${sign(s.units)}">${s.n ? (s.units >= 0 ? "+" : "") + s.units.toFixed(2) + "u" : "–"}</td>
     <td class="${sign(s.roi)}">${s.n ? pct(s.roi) : "–"}</td><td>${s.pending}</td></tr>`;
-  return `<tr><th></th><th>Record</th><th>Units</th><th>ROI</th><th>Pending</th></tr>` + row("A", G.A) + row("B", G.B);
+  const rowL = (g, s, plus, note) => row(g, s).replace(gradeBadge(g), gradeBadge(g, null, plus) + (note ? ` <span class="mute">${note}</span>` : ""));
+  return `<tr><th></th><th>Record</th><th>Units</th><th>ROI</th><th>Pending</th></tr>` +
+    (G["A+"] ? rowL("A", G["A+"], true, "4+ Elite bettors (part of Grade A)") : "") + rowL("A", G.A, false, G["A+"] ? "all Grade A" : "") + row("B", G.B);
 }
 function pill(r, need) {
   if (r.lock) return r.lock.verdict === "PLAY"
-    ? `${gradeBadge(r.grade, r.grade_why)} <span class="pill go">🔒 PLAY @ ${cents(r.lock.price)}</span>`
+    ? `${gradeBadge(r.grade, r.grade_why, r.plus)} <span class="pill go">🔒 PLAY @ ${cents(r.lock.price)}</span>`
     : `<span class="pill pass" title="${esc(r.lock.reason)}">🔒 PASS</span>`;
-  if (r.alerted) return `${gradeBadge(r.grade, r.grade_why)} <span class="pill go">PICK · ${lockIn(r)}</span>`;
+  if (r.alerted) return `${gradeBadge(r.grade, r.grade_why, r.plus)} <span class="pill go">PICK · ${lockIn(r)}</span>`;
   return `<span class="pill build">${r.elite_people ?? r.elites ?? 0}/${need} ELITE</span>`;
 }
 
@@ -404,7 +409,7 @@ function renderRecord() {
     `<tr><td colspan="7" class="mute">No alerts yet</td></tr>`);
   $("#rec-alerts").innerHTML = `<tr><th>Alerted</th><th>Sport</th><th>Pick</th><th>Entry</th><th>Close</th><th>Best book</th><th>Sharps</th><th>Lock</th><th>Result</th></tr>` +
     (D.alerts.map(e => `<tr><td>${new Date(e.alerted_at).toLocaleString([], {month:"short", day:"numeric", hour:"numeric", minute:"2-digit"})}</td>
-      <td>${e.sport.toUpperCase()}</td><td class="pk"><a href="${esc(e.url)}" target="_blank" rel="noopener"><b>${esc(e.outcome)}</b></a> ${gradeBadge(e.grade, e.grade_why)} <span class="mute">${esc(e.event_title)}</span></td>
+      <td>${e.sport.toUpperCase()}</td><td class="pk"><a href="${esc(e.url)}" target="_blank" rel="noopener"><b>${esc(e.outcome)}</b></a> ${gradeBadge(e.grade, e.grade_why, isPlus(e))} <span class="mute">${esc(e.event_title)}</span></td>
       <td>${cents(e.entry_price)}</td><td class="${sign(e.close_price - e.entry_price)}">${cents(e.close_price)}</td>
       <td>${e.books && e.books.length ? esc(e.books[0].book) + " " + (e.books[0].price > 0 ? "+" : "") + e.books[0].price : "–"}</td><td>${e.n_wallets} · ${money(e.sharp_usd)}</td>
       <td>${e.lock ? (e.lock.verdict === "PLAY" ? `<span class="pos">PLAY ${cents(e.lock.price)}</span>` : `<span class="neg" title="${esc(e.lock.reason)}">PASS</span>`) : "–"}</td>

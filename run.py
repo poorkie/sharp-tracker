@@ -19,6 +19,7 @@ from collections import Counter
 
 import yaml
 
+from sharp import grades as grades_mod
 from sharp import autobet, activity, api, clusters, grading, holders, ingame, ledger, markets, notify, odds, signals, site
 
 ROOT = Path(__file__).parent
@@ -339,7 +340,7 @@ def main():
         if entry.get("max_prob") is None and max_prob is not None:
             entry["max_prob"] = max_prob
         ledger.apply_grade(entry)
-        title = f"Grade {entry['grade']} · " + title
+        title = f"Grade {grades_mod.label(entry)} · " + title
         if is_update:
             title = "UPDATE · " + title
         if entry["grade"] in cfg["consensus"].get("alert_grades", ["A", "B"]):

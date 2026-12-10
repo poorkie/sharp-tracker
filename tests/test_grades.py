@@ -28,3 +28,11 @@ def test_grade_summary_uses_upgrade_price():
             {"result": None, "a_price": 0.5, "grade": "A"}]
     s = grades.summary(rows, "a_price")
     assert s["w"] == 1 and s["l"] == 1 and s["units"] == 0.0 and s["pending"] == 1
+
+
+def test_a_plus_label():
+    from sharp.grades import is_plus, label
+    assert label({"grade": "A", "n_people": 4}) == "A+"
+    assert label({"grade": "A", "n_wallets": 5}) == "A+"
+    assert label({"grade": "A", "n_people": 3}) == "A"
+    assert label({"grade": "B", "n_people": 6}) == "B" and not is_plus({"grade": "B", "n_people": 6})

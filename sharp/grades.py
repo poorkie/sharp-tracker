@@ -31,6 +31,18 @@ def pregame(e: dict) -> tuple[str, list[str]]:
     return ("B" if why else "A"), why
 
 
+PLUS_MIN = 4      # Grade A with this many Elite bettors or more is shown as A+
+
+
+def is_plus(e: dict) -> bool:
+    """A+ = a Grade A pre-game pick with 4+ Elite bettors (a label, not a separate rule set)."""
+    return e.get("grade") == "A" and e.get("n_people", e.get("n_wallets", 0)) >= PLUS_MIN
+
+
+def label(e: dict) -> str | None:
+    return "A+" if is_plus(e) else e.get("grade")
+
+
 def ingame_upgrade(e: dict, n_elites: int, price: float, joining_elite_price: float) -> bool:
     """Should this in-game pick become Grade A now?"""
     if e.get("grade") == "A":
