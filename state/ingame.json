@@ -25745,8 +25745,8 @@
   "idx": 1,
   "market_type": "moneyline",
   "pick": "Pittsburgh Panthers",
-  "pnl_100": null,
-  "result": null,
+  "pnl_100": -100.0,
+  "result": "LOSS",
   "sport": "cbb",
   "url": "https://polymarket.com/event/cbb-wvir-pitt-2026-12-09",
   "venues": {
@@ -25754,6 +25754,7 @@
     "ask": 0.18,
     "ask_size": 16738.37,
     "fee": 0.0103,
+    "pnl_100": -100.0,
     "status": "ok",
     "team": "Pittsburgh",
     "ticker": "KXNCAAMBGAME-26DEC09WVUPITT-PITT",
@@ -25763,6 +25764,7 @@
     "ask": 0.18,
     "fee": 0.014,
     "market": "aec-cbb-wvir-pitt-2026-12-09",
+    "pnl_100": -100.0,
     "raw_ask": 0.83,
     "raw_bid": 0.82,
     "side": 1,
@@ -25905,6 +25907,53 @@
     "side": 0,
     "status": "ok",
     "url": "https://polymarket.us/event/cbb-cabap-utah-2026-12-09"
+   }
+  }
+ },
+ {
+  "alerted_at": "2026-12-10T03:06:20.197376+00:00",
+  "cid": "0xc3cacaeb8241781b4ec240e46877ee535322c777e46a51e8c77a2d80599ddcbc",
+  "delay_s": 166,
+  "elite_n": 178,
+  "elite_price": 0.75,
+  "elite_roi": 0.121,
+  "elite_ts": "2026-12-10T03:03:34+00:00",
+  "elite_usd": 1417.47,
+  "elite_wallets": [
+   "0x13afac4389b343c6b2709ec7789b5f95f0ccc63a"
+  ],
+  "event_title": "Michigan State Spartans vs. Maryland Terrapins",
+  "fill_price": 0.8,
+  "fill_usd_available": 963.87,
+  "grade": "B",
+  "id": "0xc3cacaeb-0-1796871980",
+  "idx": 0,
+  "market_type": "moneyline",
+  "pick": "Michigan State Spartans",
+  "pnl_100": null,
+  "result": null,
+  "source": "live",
+  "sport": "cbb",
+  "url": "https://polymarket.com/event/cbb-mst-mary-2026-12-09",
+  "venues": {
+   "kalshi": {
+    "ask": 0.8,
+    "ask_size": 8336.12,
+    "fee": 0.0112,
+    "status": "ok",
+    "team": "Michigan St.",
+    "ticker": "KXNCAAMBGAME-26DEC09MSUMD-MSU",
+    "url": "https://kalshi.com/markets/kxncaambgame"
+   },
+   "pmus": {
+    "ask": 0.8,
+    "fee": 0.0152,
+    "market": "aec-cbb-mst-mary-2026-12-09",
+    "raw_ask": 0.8,
+    "raw_bid": 0.79,
+    "side": 0,
+    "status": "ok",
+    "url": "https://polymarket.us/event/cbb-mst-mary-2026-12-09"
    }
   }
  }
