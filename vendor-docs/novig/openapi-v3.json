@@ -1433,6 +1433,27 @@
         ],
         "type": "string"
       },
+      "ExchangeLocks": {
+        "description": "The request for the locked events and markets in the catalog:\n`GET /exchange/locks`. Every filter must match. A comma-separated value\nmatches any one of its items. An absent filter matches every lock.",
+        "properties": {
+          "event": {
+            "description": "Comma-separated event IDs. A market lock matches on its market's event.",
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "league": {
+            "description": "Comma-separated canonical league names.",
+            "example": "NFL,NBA",
+            "type": [
+              "string",
+              "null"
+            ]
+          }
+        },
+        "type": "object"
+      },
       "ExchangeLocksResponse": {
         "description": "The events and markets that refuse new orders.",
         "properties": {
@@ -1673,6 +1694,28 @@
           "eventId",
           "description",
           "status"
+        ],
+        "type": "object"
+      },
+      "HistoricalLockResponse": {
+        "description": "One lock in force on an event or market that has left the catalog.",
+        "properties": {
+          "eventId": {
+            "description": "The locked event, or the locked market's event.",
+            "format": "uuid",
+            "type": "string"
+          },
+          "marketId": {
+            "description": "The locked market. Absent for an event lock.",
+            "format": "uuid",
+            "type": [
+              "string",
+              "null"
+            ]
+          }
+        },
+        "required": [
+          "eventId"
         ],
         "type": "object"
       },
@@ -2360,11 +2403,11 @@
             "type": "object"
           },
           {
-            "description": "List the locked events and markets, as `GET /exchange/locks` does.\nReplies under `locks` and changes no subscription.",
+            "description": "List the locked events and markets, as `GET /exchange/locks` does, with\nits filters. Replies under `locks` and changes no subscription.",
             "properties": {
               "query_locks": {
-                "description": "List the locked events and markets, as `GET /exchange/locks` does.\nReplies under `locks` and changes no subscription.",
-                "type": "object"
+                "$ref": "#/components/schemas/ExchangeLocks",
+                "description": "List the locked events and markets, as `GET /exchange/locks` does, with\nits filters. Replies under `locks` and changes no subscription."
               }
             },
             "required": [
@@ -2905,12 +2948,16 @@
             "type": "string"
           },
           "name": {
-            "description": "Display name. Not a contract.",
+            "description": "Display name. Not a contract; read `side`.",
             "type": "string"
           },
           "outcomeId": {
             "format": "uuid",
             "type": "string"
+          },
+          "side": {
+            "$ref": "#/components/schemas/OutcomeSide",
+            "description": "The side of the market this outcome takes."
           },
           "status": {
             "description": "`TBD`, `WIN`, `LOSS`, `PUSH`, **or a decimal price string** between `\"0.000\"` and\n`\"1.000\"` when the market settles at fair market value. Not an enum. Branch on the four\nkeywords. Treat anything else as a price.",
@@ -2925,9 +2972,23 @@
         "required": [
           "outcomeId",
           "name",
+          "side",
           "status"
         ],
         "type": "object"
+      },
+      "OutcomeSide": {
+        "description": "The side of its market an outcome takes: `HOME` and `AWAY` on head-to-head\nand spread markets, `YES` and `NO` on yes/no markets, and `OVER` and `UNDER`\non over/under markets. `DRAW` is the draw of a `1X2` market.",
+        "enum": [
+          "HOME",
+          "AWAY",
+          "OVER",
+          "UNDER",
+          "YES",
+          "NO",
+          "DRAW"
+        ],
+        "type": "string"
       },
       "PageCursor": {
         "description": "Where a page starts, and how many items it holds.",
@@ -3172,6 +3233,47 @@
                     "eventId",
                     "description",
                     "status"
+                  ],
+                  "type": "object"
+                },
+                "type": "array"
+              }
+            },
+            "required": [
+              "items"
+            ],
+            "type": "object"
+          }
+        ],
+        "description": "One page of a listing: the items in the listing's order, then the link to\nthe next page. Every paged route answers this shape."
+      },
+      "Page_HistoricalLockResponse": {
+        "allOf": [
+          {
+            "$ref": "#/components/schemas/PageCursorResponse"
+          },
+          {
+            "properties": {
+              "items": {
+                "items": {
+                  "description": "One lock in force on an event or market that has left the catalog.",
+                  "properties": {
+                    "eventId": {
+                      "description": "The locked event, or the locked market's event.",
+                      "format": "uuid",
+                      "type": "string"
+                    },
+                    "marketId": {
+                      "description": "The locked market. Absent for an event lock.",
+                      "format": "uuid",
+                      "type": [
+                        "string",
+                        "null"
+                      ]
+                    }
+                  },
+                  "required": [
+                    "eventId"
                   ],
                   "type": "object"
                 },
@@ -9846,8 +9948,29 @@
     },
     "/v3/exchange/locks": {
       "get": {
-        "description": "| | |\n| --- | --- |\n| **Key** | `any` |\n| **Throttle** | `read` |\n| **Cost** | `1 /request` |\n| **Answers** | <span class=\"st st-ok\">200</span> <span class=\"st st-warn\">401</span> <span class=\"st st-warn\">403</span> <span class=\"st st-hold\">423</span> <span class=\"st st-hold\">429</span> <span class=\"st st-warn\">451</span> |\n| **Idempotent** | `true` |",
+        "description": "| | |\n| --- | --- |\n| **Key** | `any` |\n| **Throttle** | `read` |\n| **Cost** | `1 /request` |\n| **Answers** | <span class=\"st st-ok\">200</span> <span class=\"st st-warn\">400</span> <span class=\"st st-warn\">401</span> <span class=\"st st-warn\">403</span> <span class=\"st st-hold\">423</span> <span class=\"st st-hold\">429</span> <span class=\"st st-warn\">451</span> |\n| **Idempotent** | `true` |",
         "operationId": "getExchangeLocks",
+        "parameters": [
+          {
+            "description": "Comma-separated canonical league names.",
+            "example": "NFL,NBA",
+            "in": "query",
+            "name": "league",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "description": "Comma-separated event IDs. A market lock matches on its market's event.",
+            "in": "query",
+            "name": "event",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
         "responses": {
           "200": {
             "content": {
@@ -9857,7 +9980,17 @@
                 }
               }
             },
-            "description": "The events and markets that refuse new orders. The lists trail a lock by up to 10 seconds, as the order gate does."
+            "description": "The events and markets that refuse new orders and match the filters. The lists trail a lock by up to 10 seconds, as the order gate does."
+          },
+          "400": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorBody"
+                }
+              }
+            },
+            "description": "The request is malformed."
           },
           "401": {
             "content": {
@@ -9944,19 +10077,19 @@
         "x-codeSamples": [
           {
             "lang": "bash",
-            "source": "HOST=https://api.paper.novig.com\nKEY_ID=2c9a7e1d-5b3f-4e8a-a6d0-9f1b3c5e7a24\nPEM=novig-api-key-mgmt-1.pem\n\nREQ_PATH=\"/v3/exchange/locks\"\nQUERY=\"\"\nBODY=''\nTS=$(date +%s000)\nHASH=$(printf %s \"$BODY\" \\\n  | openssl dgst -sha256 -r | cut -d\" \" -f1)\n\n# openssl signs a file, not a pipe. base64 -A never wraps.\nprintf 'NOVIG-V3\\n%s\\nGET\\n%s\\n%s\\n%s' \\\n  \"$TS\" \"$REQ_PATH\" \"$QUERY\" \"$HASH\" > canon.bin\nSIG=$(openssl pkeyutl -sign -rawin -inkey \"$PEM\" \\\n  -in canon.bin | openssl base64 -A)\n\ncurl -s -X GET \"$HOST$REQ_PATH${QUERY:+?$QUERY}\" \\\n  -H \"Novig-Key-Id: $KEY_ID\" \\\n  -H \"Novig-Timestamp: $TS\" \\\n  -H \"Novig-Signature: $SIG\"\n"
+            "source": "HOST=https://api.paper.novig.com\nKEY_ID=2c9a7e1d-5b3f-4e8a-a6d0-9f1b3c5e7a24\nPEM=novig-api-key-mgmt-1.pem\n\nREQ_PATH=\"/v3/exchange/locks\"\nQUERY=\"league=NFL\"\nBODY=''\nTS=$(date +%s000)\nHASH=$(printf %s \"$BODY\" \\\n  | openssl dgst -sha256 -r | cut -d\" \" -f1)\n\n# openssl signs a file, not a pipe. base64 -A never wraps.\nprintf 'NOVIG-V3\\n%s\\nGET\\n%s\\n%s\\n%s' \\\n  \"$TS\" \"$REQ_PATH\" \"$QUERY\" \"$HASH\" > canon.bin\nSIG=$(openssl pkeyutl -sign -rawin -inkey \"$PEM\" \\\n  -in canon.bin | openssl base64 -A)\n\ncurl -s -X GET \"$HOST$REQ_PATH${QUERY:+?$QUERY}\" \\\n  -H \"Novig-Key-Id: $KEY_ID\" \\\n  -H \"Novig-Timestamp: $TS\" \\\n  -H \"Novig-Signature: $SIG\"\n"
           },
           {
             "lang": "rust",
-            "source": "use base64::prelude::*;\nuse ed25519_dalek::pkcs8::DecodePrivateKey;\nuse ed25519_dalek::{Signer, SigningKey};\nuse reqwest::blocking::{Client, Request};\nuse reqwest::{Method, Url};\nuse sha2::{Digest, Sha256};\nuse std::time::{SystemTime, UNIX_EPOCH};\n\nconst HOST: &str = \"https://api.paper.novig.com\";\nconst KEY_ID: &str =\n    \"2c9a7e1d-5b3f-4e8a-a6d0-9f1b3c5e7a24\";\nconst PEM: &str = \"novig-api-key-mgmt-1.pem\";\n\nfn main() -> anyhow::Result<()> {\n    let key = Key::load(KEY_ID, PEM)?;\n    let client = Client::new();\n    let path = \"/v3/exchange/locks\";\n    let url = format!(\"{HOST}{path}\");\n    let req = client\n        .get(url)\n        .build()?\n        .sign(&key)?;\n    println!(\"{}\", client.execute(req)?.text()?);\n    Ok(())\n}\n\n/// An API key: the id the server looks up, and the\n/// private half that signs.\nstruct Key {\n    id: &'static str,\n    signer: SigningKey,\n}\n\nimpl Key {\n    fn load(id: &'static str, pem: &str) -> anyhow::Result<Self> {\n        let signer =\n            SigningKey::read_pkcs8_pem_file(pem)?;\n        Ok(Self { id, signer })\n    }\n}\n\n/// Signs a built request over the method, path, query and\n/// body it will send, so the two can never disagree.\ntrait Sign: Sized {\n    fn sign(self, key: &Key) -> anyhow::Result<Self>;\n}\n\nimpl Sign for Request {\n    fn sign(mut self, key: &Key) -> anyhow::Result<Self> {\n        let ts = SystemTime::now()\n            .duration_since(UNIX_EPOCH)?\n            .as_millis()\n            .to_string();\n        let body = self.body().and_then(|b| b.as_bytes());\n        let body = body.unwrap_or_default();\n        let canon = Canonical::new(\n            &ts,\n            self.method(),\n            self.url(),\n            body,\n        );\n        let sig = key.signer.sign(canon.0.as_bytes());\n        let sig = BASE64_STANDARD.encode(sig.to_bytes());\n        let headers = self.headers_mut();\n        headers.insert(\"Novig-Key-Id\", key.id.parse()?);\n        headers.insert(\"Novig-Timestamp\", ts.parse()?);\n        headers.insert(\"Novig-Signature\", sig.parse()?);\n        Ok(self)\n    }\n}\n\n/// The six NOVIG-V3 lines, joined by LF.\nstruct Canonical(String);\n\nimpl Canonical {\n    fn new(\n        ts: &str,\n        method: &Method,\n        url: &Url,\n        body: &[u8],\n    ) -> Self {\n        let query =\n            Query::from(url.query().unwrap_or(\"\"));\n        let hash = format!(\"{:x}\", Sha256::digest(body));\n        let method = method.as_str();\n        let path = url.path();\n        let lines = [\n            \"NOVIG-V3\", ts, method, path, &query.0, &hash,\n        ];\n        Self(lines.join(\"\\n\"))\n    }\n}\n\n/// Each part decoded and re-encoded, then sorted by\n/// name and value.\nstruct Query(String);\n\nimpl From<&str> for Query {\n    fn from(raw: &str) -> Self {\n        let mut pairs = raw\n            .split('&')\n            .filter(|pair| !pair.is_empty())\n            .map(|pair| {\n                pair.split_once('=').unwrap_or((pair, \"\"))\n            })\n            .map(|(k, v)| {\n                (Self::encode(k), Self::encode(v))\n            })\n            .collect::<Vec<_>>();\n        pairs.sort();\n        let pairs =\n            pairs.iter().map(|(k, v)| format!(\"{k}={v}\"));\n        Self(pairs.collect::<Vec<_>>().join(\"&\"))\n    }\n}\n\nimpl Query {\n    fn encode(part: &str) -> String {\n        Self::decode(part)\n            .iter()\n            .map(|&b| match b {\n                b'-' | b'.' | b'_' | b'~' => {\n                    (b as char).to_string()\n                }\n                _ if b.is_ascii_alphanumeric() => {\n                    (b as char).to_string()\n                }\n                _ => format!(\"%{b:02X}\"),\n            })\n            .collect()\n    }\n\n    /// Only `%XX` decodes. A bare `+` stays a `+`.\n    fn decode(part: &str) -> Vec<u8> {\n        let raw = part.as_bytes();\n        let mut out = Vec::with_capacity(raw.len());\n        let mut i = 0;\n        while i < raw.len() {\n            let escape =\n                raw.get(i + 1..i + 3).and_then(Self::hex);\n            match (raw[i], escape) {\n                (b'%', Some(byte)) => {\n                    out.push(byte);\n                    i += 3;\n                }\n                (byte, _) => {\n                    out.push(byte);\n                    i += 1;\n                }\n            }\n        }\n        out\n    }\n\n    fn hex(pair: &[u8]) -> Option<u8> {\n        let hi = (pair[0] as char).to_digit(16)?;\n        let lo = (pair[1] as char).to_digit(16)?;\n        Some((hi * 16 + lo) as u8)\n    }\n}\n"
+            "source": "use base64::prelude::*;\nuse ed25519_dalek::pkcs8::DecodePrivateKey;\nuse ed25519_dalek::{Signer, SigningKey};\nuse reqwest::blocking::{Client, Request};\nuse reqwest::{Method, Url};\nuse sha2::{Digest, Sha256};\nuse std::time::{SystemTime, UNIX_EPOCH};\n\nconst HOST: &str = \"https://api.paper.novig.com\";\nconst KEY_ID: &str =\n    \"2c9a7e1d-5b3f-4e8a-a6d0-9f1b3c5e7a24\";\nconst PEM: &str = \"novig-api-key-mgmt-1.pem\";\n\nfn main() -> anyhow::Result<()> {\n    let key = Key::load(KEY_ID, PEM)?;\n    let client = Client::new();\n    let path = \"/v3/exchange/locks\";\n    let url = format!(\"{HOST}{path}?league=NFL\");\n    let req = client\n        .get(url)\n        .build()?\n        .sign(&key)?;\n    println!(\"{}\", client.execute(req)?.text()?);\n    Ok(())\n}\n\n/// An API key: the id the server looks up, and the\n/// private half that signs.\nstruct Key {\n    id: &'static str,\n    signer: SigningKey,\n}\n\nimpl Key {\n    fn load(id: &'static str, pem: &str) -> anyhow::Result<Self> {\n        let signer =\n            SigningKey::read_pkcs8_pem_file(pem)?;\n        Ok(Self { id, signer })\n    }\n}\n\n/// Signs a built request over the method, path, query and\n/// body it will send, so the two can never disagree.\ntrait Sign: Sized {\n    fn sign(self, key: &Key) -> anyhow::Result<Self>;\n}\n\nimpl Sign for Request {\n    fn sign(mut self, key: &Key) -> anyhow::Result<Self> {\n        let ts = SystemTime::now()\n            .duration_since(UNIX_EPOCH)?\n            .as_millis()\n            .to_string();\n        let body = self.body().and_then(|b| b.as_bytes());\n        let body = body.unwrap_or_default();\n        let canon = Canonical::new(\n            &ts,\n            self.method(),\n            self.url(),\n            body,\n        );\n        let sig = key.signer.sign(canon.0.as_bytes());\n        let sig = BASE64_STANDARD.encode(sig.to_bytes());\n        let headers = self.headers_mut();\n        headers.insert(\"Novig-Key-Id\", key.id.parse()?);\n        headers.insert(\"Novig-Timestamp\", ts.parse()?);\n        headers.insert(\"Novig-Signature\", sig.parse()?);\n        Ok(self)\n    }\n}\n\n/// The six NOVIG-V3 lines, joined by LF.\nstruct Canonical(String);\n\nimpl Canonical {\n    fn new(\n        ts: &str,\n        method: &Method,\n        url: &Url,\n        body: &[u8],\n    ) -> Self {\n        let query =\n            Query::from(url.query().unwrap_or(\"\"));\n        let hash = format!(\"{:x}\", Sha256::digest(body));\n        let method = method.as_str();\n        let path = url.path();\n        let lines = [\n            \"NOVIG-V3\", ts, method, path, &query.0, &hash,\n        ];\n        Self(lines.join(\"\\n\"))\n    }\n}\n\n/// Each part decoded and re-encoded, then sorted by\n/// name and value.\nstruct Query(String);\n\nimpl From<&str> for Query {\n    fn from(raw: &str) -> Self {\n        let mut pairs = raw\n            .split('&')\n            .filter(|pair| !pair.is_empty())\n            .map(|pair| {\n                pair.split_once('=').unwrap_or((pair, \"\"))\n            })\n            .map(|(k, v)| {\n                (Self::encode(k), Self::encode(v))\n            })\n            .collect::<Vec<_>>();\n        pairs.sort();\n        let pairs =\n            pairs.iter().map(|(k, v)| format!(\"{k}={v}\"));\n        Self(pairs.collect::<Vec<_>>().join(\"&\"))\n    }\n}\n\nimpl Query {\n    fn encode(part: &str) -> String {\n        Self::decode(part)\n            .iter()\n            .map(|&b| match b {\n                b'-' | b'.' | b'_' | b'~' => {\n                    (b as char).to_string()\n                }\n                _ if b.is_ascii_alphanumeric() => {\n                    (b as char).to_string()\n                }\n                _ => format!(\"%{b:02X}\"),\n            })\n            .collect()\n    }\n\n    /// Only `%XX` decodes. A bare `+` stays a `+`.\n    fn decode(part: &str) -> Vec<u8> {\n        let raw = part.as_bytes();\n        let mut out = Vec::with_capacity(raw.len());\n        let mut i = 0;\n        while i < raw.len() {\n            let escape =\n                raw.get(i + 1..i + 3).and_then(Self::hex);\n            match (raw[i], escape) {\n                (b'%', Some(byte)) => {\n                    out.push(byte);\n                    i += 3;\n                }\n                (byte, _) => {\n                    out.push(byte);\n                    i += 1;\n                }\n            }\n        }\n        out\n    }\n\n    fn hex(pair: &[u8]) -> Option<u8> {\n        let hi = (pair[0] as char).to_digit(16)?;\n        let lo = (pair[1] as char).to_digit(16)?;\n        Some((hi * 16 + lo) as u8)\n    }\n}\n"
           },
           {
             "lang": "python",
-            "source": "import base64, hashlib, time, urllib.request\nfrom cryptography.hazmat.primitives.serialization import (\n    load_pem_private_key)\n\nHOST = \"https://api.paper.novig.com\"\nKEY_ID = \"2c9a7e1d-5b3f-4e8a-a6d0-9f1b3c5e7a24\"\nPEM = \"novig-api-key-mgmt-1.pem\"\n\npath = \"/v3/exchange/locks\"\nquery = \"\"\nbody = b\"\"\n\nts = str(int(time.time() * 1000))\ncanon = \"\\n\".join([\"NOVIG-V3\", ts, \"GET\", path, query,\n                   hashlib.sha256(body).hexdigest()])\nkey = load_pem_private_key(open(PEM, \"rb\").read(), None)\nheaders = {\n    \"Novig-Key-Id\": KEY_ID,\n    \"Novig-Timestamp\": ts,\n    \"Novig-Signature\": base64.b64encode(\n        key.sign(canon.encode())).decode(),\n}\nurl = f\"{HOST}{path}\"\nreq = urllib.request.Request(\n    url, data=body or None,\n    method=\"GET\", headers=headers)\nprint(urllib.request.urlopen(req).read().decode())\n"
+            "source": "import base64, hashlib, time, urllib.request\nfrom cryptography.hazmat.primitives.serialization import (\n    load_pem_private_key)\n\nHOST = \"https://api.paper.novig.com\"\nKEY_ID = \"2c9a7e1d-5b3f-4e8a-a6d0-9f1b3c5e7a24\"\nPEM = \"novig-api-key-mgmt-1.pem\"\n\npath = \"/v3/exchange/locks\"\nquery = \"league=NFL\"\nbody = b\"\"\n\nts = str(int(time.time() * 1000))\ncanon = \"\\n\".join([\"NOVIG-V3\", ts, \"GET\", path, query,\n                   hashlib.sha256(body).hexdigest()])\nkey = load_pem_private_key(open(PEM, \"rb\").read(), None)\nheaders = {\n    \"Novig-Key-Id\": KEY_ID,\n    \"Novig-Timestamp\": ts,\n    \"Novig-Signature\": base64.b64encode(\n        key.sign(canon.encode())).decode(),\n}\nurl = f\"{HOST}{path}?{query}\"\nreq = urllib.request.Request(\n    url, data=body or None,\n    method=\"GET\", headers=headers)\nprint(urllib.request.urlopen(req).read().decode())\n"
           },
           {
             "lang": "typescript",
-            "source": "import {\n  createHash, createPrivateKey, sign,\n} from \"node:crypto\";\nimport { readFileSync } from \"node:fs\";\n\nconst HOST = \"https://api.paper.novig.com\";\nconst KEY_ID = \"2c9a7e1d-5b3f-4e8a-a6d0-9f1b3c5e7a24\";\nconst PEM = \"novig-api-key-mgmt-1.pem\";\n\nconst path = \"/v3/exchange/locks\";\nconst query = \"\";\nconst body = \"\";\n\nconst ts = Date.now().toString();\nconst hash =\n  createHash(\"sha256\").update(body).digest(\"hex\");\nconst canon = [\n  \"NOVIG-V3\", ts, \"GET\", path, query, hash,\n].join(\"\\n\");\nconst key = createPrivateKey(readFileSync(PEM));\nconst headers: Record<string, string> = {\n  \"Novig-Key-Id\": KEY_ID,\n  \"Novig-Timestamp\": ts,\n  \"Novig-Signature\": sign(null, Buffer.from(canon), key)\n    .toString(\"base64\"),\n};\nconst url = `${HOST}${path}`;\nconst r = await fetch(url, {\n  method: \"GET\",\n  headers,\n});\nconsole.log(await r.text());\n"
+            "source": "import {\n  createHash, createPrivateKey, sign,\n} from \"node:crypto\";\nimport { readFileSync } from \"node:fs\";\n\nconst HOST = \"https://api.paper.novig.com\";\nconst KEY_ID = \"2c9a7e1d-5b3f-4e8a-a6d0-9f1b3c5e7a24\";\nconst PEM = \"novig-api-key-mgmt-1.pem\";\n\nconst path = \"/v3/exchange/locks\";\nconst query = \"league=NFL\";\nconst body = \"\";\n\nconst ts = Date.now().toString();\nconst hash =\n  createHash(\"sha256\").update(body).digest(\"hex\");\nconst canon = [\n  \"NOVIG-V3\", ts, \"GET\", path, query, hash,\n].join(\"\\n\");\nconst key = createPrivateKey(readFileSync(PEM));\nconst headers: Record<string, string> = {\n  \"Novig-Key-Id\": KEY_ID,\n  \"Novig-Timestamp\": ts,\n  \"Novig-Signature\": sign(null, Buffer.from(canon), key)\n    .toString(\"base64\"),\n};\nconst url = `${HOST}${path}?${query}`;\nconst r = await fetch(url, {\n  method: \"GET\",\n  headers,\n});\nconsole.log(await r.text());\n"
           }
         ]
       }
@@ -10461,6 +10594,180 @@
           {
             "lang": "typescript",
             "source": "import {\n  createHash, createPrivateKey, sign,\n} from \"node:crypto\";\nimport { readFileSync } from \"node:fs\";\n\nconst HOST = \"https://api.paper.novig.com\";\nconst KEY_ID = \"2c9a7e1d-5b3f-4e8a-a6d0-9f1b3c5e7a24\";\nconst PEM = \"novig-api-key-mgmt-1.pem\";\nconst ID = \"6f9619ff-8b86-d011-b42d-00c04fc964ff\";\n\nconst path = `/v3/history/events/${ID}`;\nconst query = \"\";\nconst body = \"\";\n\nconst ts = Date.now().toString();\nconst hash =\n  createHash(\"sha256\").update(body).digest(\"hex\");\nconst canon = [\n  \"NOVIG-V3\", ts, \"GET\", path, query, hash,\n].join(\"\\n\");\nconst key = createPrivateKey(readFileSync(PEM));\nconst headers: Record<string, string> = {\n  \"Novig-Key-Id\": KEY_ID,\n  \"Novig-Timestamp\": ts,\n  \"Novig-Signature\": sign(null, Buffer.from(canon), key)\n    .toString(\"base64\"),\n};\nconst url = `${HOST}${path}`;\nconst r = await fetch(url, {\n  method: \"GET\",\n  headers,\n});\nconsole.log(await r.text());\n"
+          }
+        ]
+      }
+    },
+    "/v3/history/locks": {
+      "get": {
+        "description": "| | |\n| --- | --- |\n| **Key** | `any` |\n| **Throttle** | `history` |\n| **Cost** | `4 + 1 per 100 rows` |\n| **Answers** | <span class=\"st st-ok\">200</span> <span class=\"st st-warn\">400</span> <span class=\"st st-warn\">401</span> <span class=\"st st-warn\">403</span> <span class=\"st st-hold\">423</span> <span class=\"st st-hold\">429</span> <span class=\"st st-warn\">451</span> |\n| **Idempotent** | `true` |",
+        "operationId": "listHistoricalLocks",
+        "parameters": [
+          {
+            "description": "Comma-separated canonical league names.",
+            "example": "NFL,NBA",
+            "in": "query",
+            "name": "league",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "description": "Comma-separated event IDs. A market lock matches on its market's event.",
+            "in": "query",
+            "name": "event",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "description": "Page size. Defaults to **500**, not the maximum. 1 to 5000. A value outside that range\nanswers `400`.",
+            "in": "query",
+            "name": "limit",
+            "required": false,
+            "schema": {
+              "default": 500,
+              "format": "int32",
+              "maximum": 5000,
+              "minimum": 1,
+              "type": "integer"
+            }
+          },
+          {
+            "description": "The `next` cursor from the previous page. Opaque.",
+            "in": "query",
+            "name": "after",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Page_HistoricalLockResponse"
+                }
+              }
+            },
+            "description": "One page of locks in force on events and markets that left the catalog, in descending id order."
+          },
+          "400": {
+            "content": {
+              "application/json": {
+                "example": {
+                  "code": "PAGE_LIMIT_OUT_OF_RANGE",
+                  "message": "Limit must be between 1 and 5000"
+                },
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorBody"
+                }
+              }
+            },
+            "description": "The request is malformed."
+          },
+          "401": {
+            "content": {
+              "application/json": {
+                "example": {
+                  "code": "SIGNATURE_REJECTED",
+                  "message": "signature verification failed"
+                },
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorBody"
+                }
+              }
+            },
+            "description": "The signature is absent or invalid, or the key is unknown, revoked, or expired."
+          },
+          "403": {
+            "content": {
+              "application/json": {
+                "example": {
+                  "code": "SCOPE_INSUFFICIENT",
+                  "message": "api key scope is insufficient for this route"
+                },
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorBody"
+                }
+              }
+            },
+            "description": "The key's scope does not grant this route."
+          },
+          "423": {
+            "content": {
+              "application/json": {
+                "example": {
+                  "code": "ACCOUNT_LOCKED",
+                  "message": "The account is locked out of trading."
+                },
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorBody"
+                }
+              }
+            },
+            "description": "The account is locked out of trading."
+          },
+          "429": {
+            "content": {
+              "application/json": {
+                "example": {
+                  "code": "RATE_LIMIT_EXCEEDED",
+                  "message": "Rate limit exceeded. Please wait before retrying."
+                },
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorBody"
+                }
+              }
+            },
+            "description": "The throttle is empty. Wait the number of seconds in `Retry-After`. Then retry."
+          },
+          "451": {
+            "content": {
+              "application/json": {
+                "example": {
+                  "code": "ANONYMIZED_NETWORK",
+                  "message": "The request came over a VPN, a proxy, or a Tor exit."
+                },
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorBody"
+                }
+              }
+            },
+            "description": "Geolocation refused the request: an anonymized network, a restricted region, or, for a placement, no device geolocation in the last 3 days."
+          }
+        },
+        "security": [
+          {
+            "keyId": [],
+            "signature": [],
+            "timestamp": []
+          }
+        ],
+        "summary": "List lock history",
+        "tags": [
+          "History"
+        ],
+        "x-codeSamples": [
+          {
+            "lang": "bash",
+            "source": "HOST=https://api.paper.novig.com\nKEY_ID=2c9a7e1d-5b3f-4e8a-a6d0-9f1b3c5e7a24\nPEM=novig-api-key-mgmt-1.pem\n\nREQ_PATH=\"/v3/history/locks\"\nQUERY=\"league=NFL\"\nBODY=''\nTS=$(date +%s000)\nHASH=$(printf %s \"$BODY\" \\\n  | openssl dgst -sha256 -r | cut -d\" \" -f1)\n\n# openssl signs a file, not a pipe. base64 -A never wraps.\nprintf 'NOVIG-V3\\n%s\\nGET\\n%s\\n%s\\n%s' \\\n  \"$TS\" \"$REQ_PATH\" \"$QUERY\" \"$HASH\" > canon.bin\nSIG=$(openssl pkeyutl -sign -rawin -inkey \"$PEM\" \\\n  -in canon.bin | openssl base64 -A)\n\ncurl -s -X GET \"$HOST$REQ_PATH${QUERY:+?$QUERY}\" \\\n  -H \"Novig-Key-Id: $KEY_ID\" \\\n  -H \"Novig-Timestamp: $TS\" \\\n  -H \"Novig-Signature: $SIG\"\n"
+          },
+          {
+            "lang": "rust",
+            "source": "use base64::prelude::*;\nuse ed25519_dalek::pkcs8::DecodePrivateKey;\nuse ed25519_dalek::{Signer, SigningKey};\nuse reqwest::blocking::{Client, Request};\nuse reqwest::{Method, Url};\nuse sha2::{Digest, Sha256};\nuse std::time::{SystemTime, UNIX_EPOCH};\n\nconst HOST: &str = \"https://api.paper.novig.com\";\nconst KEY_ID: &str =\n    \"2c9a7e1d-5b3f-4e8a-a6d0-9f1b3c5e7a24\";\nconst PEM: &str = \"novig-api-key-mgmt-1.pem\";\n\nfn main() -> anyhow::Result<()> {\n    let key = Key::load(KEY_ID, PEM)?;\n    let client = Client::new();\n    let path = \"/v3/history/locks\";\n    let url = format!(\"{HOST}{path}?league=NFL\");\n    let req = client\n        .get(url)\n        .build()?\n        .sign(&key)?;\n    println!(\"{}\", client.execute(req)?.text()?);\n    Ok(())\n}\n\n/// An API key: the id the server looks up, and the\n/// private half that signs.\nstruct Key {\n    id: &'static str,\n    signer: SigningKey,\n}\n\nimpl Key {\n    fn load(id: &'static str, pem: &str) -> anyhow::Result<Self> {\n        let signer =\n            SigningKey::read_pkcs8_pem_file(pem)?;\n        Ok(Self { id, signer })\n    }\n}\n\n/// Signs a built request over the method, path, query and\n/// body it will send, so the two can never disagree.\ntrait Sign: Sized {\n    fn sign(self, key: &Key) -> anyhow::Result<Self>;\n}\n\nimpl Sign for Request {\n    fn sign(mut self, key: &Key) -> anyhow::Result<Self> {\n        let ts = SystemTime::now()\n            .duration_since(UNIX_EPOCH)?\n            .as_millis()\n            .to_string();\n        let body = self.body().and_then(|b| b.as_bytes());\n        let body = body.unwrap_or_default();\n        let canon = Canonical::new(\n            &ts,\n            self.method(),\n            self.url(),\n            body,\n        );\n        let sig = key.signer.sign(canon.0.as_bytes());\n        let sig = BASE64_STANDARD.encode(sig.to_bytes());\n        let headers = self.headers_mut();\n        headers.insert(\"Novig-Key-Id\", key.id.parse()?);\n        headers.insert(\"Novig-Timestamp\", ts.parse()?);\n        headers.insert(\"Novig-Signature\", sig.parse()?);\n        Ok(self)\n    }\n}\n\n/// The six NOVIG-V3 lines, joined by LF.\nstruct Canonical(String);\n\nimpl Canonical {\n    fn new(\n        ts: &str,\n        method: &Method,\n        url: &Url,\n        body: &[u8],\n    ) -> Self {\n        let query =\n            Query::from(url.query().unwrap_or(\"\"));\n        let hash = format!(\"{:x}\", Sha256::digest(body));\n        let method = method.as_str();\n        let path = url.path();\n        let lines = [\n            \"NOVIG-V3\", ts, method, path, &query.0, &hash,\n        ];\n        Self(lines.join(\"\\n\"))\n    }\n}\n\n/// Each part decoded and re-encoded, then sorted by\n/// name and value.\nstruct Query(String);\n\nimpl From<&str> for Query {\n    fn from(raw: &str) -> Self {\n        let mut pairs = raw\n            .split('&')\n            .filter(|pair| !pair.is_empty())\n            .map(|pair| {\n                pair.split_once('=').unwrap_or((pair, \"\"))\n            })\n            .map(|(k, v)| {\n                (Self::encode(k), Self::encode(v))\n            })\n            .collect::<Vec<_>>();\n        pairs.sort();\n        let pairs =\n            pairs.iter().map(|(k, v)| format!(\"{k}={v}\"));\n        Self(pairs.collect::<Vec<_>>().join(\"&\"))\n    }\n}\n\nimpl Query {\n    fn encode(part: &str) -> String {\n        Self::decode(part)\n            .iter()\n            .map(|&b| match b {\n                b'-' | b'.' | b'_' | b'~' => {\n                    (b as char).to_string()\n                }\n                _ if b.is_ascii_alphanumeric() => {\n                    (b as char).to_string()\n                }\n                _ => format!(\"%{b:02X}\"),\n            })\n            .collect()\n    }\n\n    /// Only `%XX` decodes. A bare `+` stays a `+`.\n    fn decode(part: &str) -> Vec<u8> {\n        let raw = part.as_bytes();\n        let mut out = Vec::with_capacity(raw.len());\n        let mut i = 0;\n        while i < raw.len() {\n            let escape =\n                raw.get(i + 1..i + 3).and_then(Self::hex);\n            match (raw[i], escape) {\n                (b'%', Some(byte)) => {\n                    out.push(byte);\n                    i += 3;\n                }\n                (byte, _) => {\n                    out.push(byte);\n                    i += 1;\n                }\n            }\n        }\n        out\n    }\n\n    fn hex(pair: &[u8]) -> Option<u8> {\n        let hi = (pair[0] as char).to_digit(16)?;\n        let lo = (pair[1] as char).to_digit(16)?;\n        Some((hi * 16 + lo) as u8)\n    }\n}\n"
+          },
+          {
+            "lang": "python",
+            "source": "import base64, hashlib, time, urllib.request\nfrom cryptography.hazmat.primitives.serialization import (\n    load_pem_private_key)\n\nHOST = \"https://api.paper.novig.com\"\nKEY_ID = \"2c9a7e1d-5b3f-4e8a-a6d0-9f1b3c5e7a24\"\nPEM = \"novig-api-key-mgmt-1.pem\"\n\npath = \"/v3/history/locks\"\nquery = \"league=NFL\"\nbody = b\"\"\n\nts = str(int(time.time() * 1000))\ncanon = \"\\n\".join([\"NOVIG-V3\", ts, \"GET\", path, query,\n                   hashlib.sha256(body).hexdigest()])\nkey = load_pem_private_key(open(PEM, \"rb\").read(), None)\nheaders = {\n    \"Novig-Key-Id\": KEY_ID,\n    \"Novig-Timestamp\": ts,\n    \"Novig-Signature\": base64.b64encode(\n        key.sign(canon.encode())).decode(),\n}\nurl = f\"{HOST}{path}?{query}\"\nreq = urllib.request.Request(\n    url, data=body or None,\n    method=\"GET\", headers=headers)\nprint(urllib.request.urlopen(req).read().decode())\n"
+          },
+          {
+            "lang": "typescript",
+            "source": "import {\n  createHash, createPrivateKey, sign,\n} from \"node:crypto\";\nimport { readFileSync } from \"node:fs\";\n\nconst HOST = \"https://api.paper.novig.com\";\nconst KEY_ID = \"2c9a7e1d-5b3f-4e8a-a6d0-9f1b3c5e7a24\";\nconst PEM = \"novig-api-key-mgmt-1.pem\";\n\nconst path = \"/v3/history/locks\";\nconst query = \"league=NFL\";\nconst body = \"\";\n\nconst ts = Date.now().toString();\nconst hash =\n  createHash(\"sha256\").update(body).digest(\"hex\");\nconst canon = [\n  \"NOVIG-V3\", ts, \"GET\", path, query, hash,\n].join(\"\\n\");\nconst key = createPrivateKey(readFileSync(PEM));\nconst headers: Record<string, string> = {\n  \"Novig-Key-Id\": KEY_ID,\n  \"Novig-Timestamp\": ts,\n  \"Novig-Signature\": sign(null, Buffer.from(canon), key)\n    .toString(\"base64\"),\n};\nconst url = `${HOST}${path}?${query}`;\nconst r = await fetch(url, {\n  method: \"GET\",\n  headers,\n});\nconsole.log(await r.text());\n"
           }
         ]
       }
