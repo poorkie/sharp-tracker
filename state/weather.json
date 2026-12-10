@@ -16,6 +16,13 @@
      "rain": 0.0,
      "snow": 0.0,
      "temp": 39.17
+    },
+    "2026-12-10": {
+     "wind": 5.12,
+     "gust": 10.8,
+     "rain": 0.0,
+     "snow": 0.0,
+     "temp": 34.6
     }
    }
   },
@@ -35,6 +42,13 @@
      "rain": 0.05,
      "snow": 0.0,
      "temp": 46.2
+    },
+    "2026-12-10": {
+     "wind": 11.35,
+     "gust": 26.45,
+     "rain": 0.01,
+     "snow": 0.0,
+     "temp": 47.92
     }
    }
   },
@@ -54,6 +68,13 @@
      "rain": 0.01,
      "snow": 0.0,
      "temp": 79.7
+    },
+    "2026-12-10": {
+     "wind": 18.9,
+     "gust": 23.57,
+     "rain": 0.0,
+     "snow": 0.0,
+     "temp": 80.2
     }
    }
   },
@@ -73,6 +94,13 @@
      "rain": 0.0,
      "snow": 0.0,
      "temp": 54.75
+    },
+    "2026-12-10": {
+     "wind": 9.15,
+     "gust": 18.98,
+     "rain": 0.0,
+     "snow": 0.0,
+     "temp": 54.02
     }
    }
   },
@@ -92,6 +120,13 @@
      "rain": 0.0,
      "snow": 0.0,
      "temp": 53.7
+    },
+    "2026-12-10": {
+     "wind": 8.53,
+     "gust": 15.78,
+     "rain": 0.0,
+     "snow": 0.0,
+     "temp": 53.45
     }
    }
   },
@@ -111,6 +146,13 @@
      "rain": 0.06,
      "snow": 0.0,
      "temp": 44.33
+    },
+    "2026-12-10": {
+     "wind": 3.8,
+     "gust": 13.48,
+     "rain": 0.0,
+     "snow": 0.0,
+     "temp": 47.05
     }
    }
   },
@@ -130,6 +172,13 @@
      "rain": 0.0,
      "snow": 0.0,
      "temp": 56.38
+    },
+    "2026-12-10": {
+     "wind": 5.28,
+     "gust": 13.22,
+     "rain": 0.0,
+     "snow": 0.0,
+     "temp": 55.3
     }
    }
   },
@@ -149,6 +198,13 @@
      "rain": 0.0,
      "snow": 0.0,
      "temp": 54.9
+    },
+    "2026-12-10": {
+     "wind": 9.12,
+     "gust": 17.9,
+     "rain": 0.0,
+     "snow": 0.0,
+     "temp": 54.0
     }
    }
   },
@@ -162,7 +218,8 @@
    "name": "TEN @ DET",
    "espn_id": "401873117",
    "forecasts": {
-    "2026-12-09": null
+    "2026-12-09": null,
+    "2026-12-10": null
    }
   },
   "KXNFLTOTAL-26DEC13BUFGB": {
@@ -181,6 +238,13 @@
      "rain": 0.0,
      "snow": 0.0,
      "temp": 29.45
+    },
+    "2026-12-10": {
+     "wind": 6.6,
+     "gust": 16.88,
+     "rain": 0.0,
+     "snow": 0.0,
+     "temp": 28.0
     }
    }
   },
@@ -200,6 +264,13 @@
      "rain": 0.01,
      "snow": 0.0,
      "temp": 62.92
+    },
+    "2026-12-10": {
+     "wind": 9.38,
+     "gust": 23.38,
+     "rain": 0.0,
+     "snow": 0.0,
+     "temp": 64.65
     }
    }
   },
@@ -219,6 +290,13 @@
      "rain": 0.0,
      "snow": 0.0,
      "temp": 45.7
+    },
+    "2026-12-10": {
+     "wind": 6.97,
+     "gust": 13.07,
+     "rain": 0.0,
+     "snow": 0.0,
+     "temp": 46.1
     }
    }
   },
@@ -230,7 +308,16 @@
    "city": "Montgomery",
    "state": "AL",
    "name": "KENN VS TLSA",
-   "espn_id": "401874403"
+   "espn_id": "401874403",
+   "forecasts": {
+    "2026-12-10": {
+     "wind": 5.67,
+     "gust": 8.15,
+     "rain": 0.0,
+     "snow": 0.0,
+     "temp": 45.12
+    }
+   }
   },
   "KXNCAAFTOTAL-26DEC15UNTBUFF": {
    "sport": "cfb",
@@ -240,7 +327,20 @@
    "city": "Frisco",
    "state": "TX",
    "name": "BUFF VS UNT",
-   "espn_id": "401874404"
+   "espn_id": "401874404",
+   "forecasts": {
+    "2026-12-10": null
+   }
+  },
+  "KXNCAAFTOTAL-26DEC16USAFRES": {
+   "sport": "cfb",
+   "kickoff": "2026-12-17T00:30Z",
+   "indoor": false,
+   "venue": "Hiram Bithorn Stadium",
+   "city": "San Juan",
+   "state": null,
+   "name": "USA VS FRES",
+   "espn_id": "401932016"
   }
  },
  "geo": {
@@ -287,6 +387,10 @@
   "East Rutherford|NJ": [
    40.83399,
    -74.09709
+  ],
+  "Montgomery|AL": [
+   32.36681,
+   -86.29997
   ]
  },
  "entries": [
@@ -703,7 +807,57 @@
    "total_out": null,
    "result": null,
    "points": null
+  },
+  {
+   "event": "KXNCAAFTOTAL-26DEC15KENNTLSA",
+   "kind": "first",
+   "sport": "cfb",
+   "game": "KENN VS TLSA",
+   "venue": "Cramton Bowl",
+   "indoor": false,
+   "kickoff": "2026-12-15T22:30Z",
+   "logged_at": "2026-12-10T15:01:16.004698+00:00",
+   "days_out": 5.3,
+   "forecast": {
+    "wind": 5.67,
+    "gust": 8.15,
+    "rain": 0.0,
+    "snow": 0.0,
+    "temp": 45.12
+   },
+   "bad": false,
+   "why": "",
+   "ticker": "KXNCAAFTOTAL-26DEC15KENNTLSA-54",
+   "strike": 53.5,
+   "total_in": 53.2,
+   "cost": 0.5375,
+   "exit": null,
+   "total_out": null,
+   "result": null,
+   "points": null
+  },
+  {
+   "event": "KXNCAAFTOTAL-26DEC15UNTBUFF",
+   "kind": "first",
+   "sport": "cfb",
+   "game": "BUFF VS UNT",
+   "venue": "Ford Center At The Star",
+   "indoor": true,
+   "kickoff": "2026-12-16T02:00Z",
+   "logged_at": "2026-12-10T15:01:16.004698+00:00",
+   "days_out": 5.5,
+   "forecast": null,
+   "bad": false,
+   "why": "",
+   "ticker": "KXNCAAFTOTAL-26DEC15UNTBUFF-59",
+   "strike": 58.5,
+   "total_in": 58.5,
+   "cost": 0.5474,
+   "exit": null,
+   "total_out": null,
+   "result": null,
+   "points": null
   }
  ],
- "last_daily": "2026-12-09T18:14:48.700337+00:00"
+ "last_daily": "2026-12-10T15:01:16.004698+00:00"
 }
