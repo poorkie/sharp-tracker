@@ -1,11 +1,912 @@
 {
- "updated": "2026-12-10T10:01:41.475514+00:00",
+ "updated": "2026-12-10T16:31:18.614053+00:00",
  "prizepicks": {
-  "updated": "2026-12-10T10:01:41.475514+00:00",
+  "updated": "2026-12-10T16:31:18.614053+00:00",
   "open": [],
-  "near": [],
+  "near": [
+   {
+    "app": "prizepicks",
+    "app_name": "PrizePicks",
+    "kind": "flex",
+    "n": 5,
+    "legs": [
+     "b7805ab746-Derik Queen-player_rebounds-5.5-Over-prizepicks",
+     "0127f11f2b-John Collins-player_points-14.5-Under-prizepicks",
+     "478c873076-Walker Kessler-player_points-13.5-Under-prizepicks",
+     "8f37fc9887-Klay Thompson-player_threes-3.5-Under-prizepicks",
+     "082229b340-Julian Strawther-player_points-6.5-Over-prizepicks"
+    ],
+    "ev": -0.0265,
+    "cash_p": 0.5718,
+    "start": "2026-12-11T00:10:00Z",
+    "legs_full": [
+     {
+      "id": "b7805ab746-Derik Queen-player_rebounds-5.5-Over-prizepicks",
+      "sport": "nba",
+      "event_id": "b7805ab7469f9b223ebcc6617187b894",
+      "game": "New Orleans Pelicans @ Brooklyn Nets",
+      "start": "2026-12-11T00:40:00Z",
+      "player": "Derik Queen",
+      "market": "player_rebounds",
+      "stat": "Rebounds",
+      "line": 5.5,
+      "side": "Over",
+      "app": "prizepicks",
+      "app_name": "PrizePicks",
+      "fair_p": 0.5381,
+      "score": 3,
+      "against": [],
+      "ctx_line": "L10 7/10 \u00b7 season 15/24 \u00b7 road 7/10 \u00b7 vs opp 0/1 \u00b7 opp D -4% vs usual (5th toughest) \u00b7 proj 7.5",
+      "strong": true,
+      "l10": {
+       "hits": 7,
+       "n": 10,
+       "pct": 0.7
+      },
+      "season": {
+       "hits": 15,
+       "n": 24,
+       "pct": 0.625
+      },
+      "vs_opp": {
+       "hits": 0,
+       "n": 1,
+       "pct": 0.0,
+       "vals": [
+        0.0
+       ]
+      },
+      "split": {
+       "hits": 7,
+       "n": 10,
+       "pct": 0.7
+      },
+      "home": false,
+      "opp": "Brooklyn Nets",
+      "defense": {
+       "f": 0.957,
+       "n": 22,
+       "rank": 5,
+       "of": 30,
+       "team": "Brooklyn Nets"
+      },
+      "proj": 7.5,
+      "last": [
+       8.0,
+       12.0,
+       4.0,
+       10.0,
+       4.0
+      ],
+      "avg": 7.1,
+      "avg10": 8.4,
+      "signals": {
+       "l10": true,
+       "season": true,
+       "proj": true,
+       "matchup": false
+      }
+     },
+     {
+      "id": "0127f11f2b-John Collins-player_points-14.5-Under-prizepicks",
+      "sport": "nba",
+      "event_id": "0127f11f2b5ec6f56a381eb4782930f2",
+      "game": "Detroit Pistons @ Philadelphia 76ers",
+      "start": "2026-12-11T00:10:00Z",
+      "player": "John Collins",
+      "market": "player_points",
+      "stat": "Points",
+      "line": 14.5,
+      "side": "Under",
+      "app": "prizepicks",
+      "app_name": "PrizePicks",
+      "fair_p": 0.5375,
+      "score": 3,
+      "against": [],
+      "ctx_line": "L10 7/10 \u00b7 season 15/22 \u00b7 road 7/11 \u00b7 vs opp 0/2 \u00b7 opp D -3% vs usual (7th toughest) \u00b7 proj 12.6",
+      "strong": true,
+      "l10": {
+       "hits": 7,
+       "n": 10,
+       "pct": 0.7
+      },
+      "season": {
+       "hits": 15,
+       "n": 22,
+       "pct": 0.682
+      },
+      "vs_opp": {
+       "hits": 0,
+       "n": 2,
+       "pct": 0.0,
+       "vals": [
+        16.0,
+        16.0
+       ]
+      },
+      "split": {
+       "hits": 7,
+       "n": 11,
+       "pct": 0.636
+      },
+      "home": false,
+      "opp": "Philadelphia 76ers",
+      "defense": {
+       "f": 0.974,
+       "n": 24,
+       "rank": 7,
+       "of": 30,
+       "team": "Philadelphia 76ers"
+      },
+      "proj": 12.6,
+      "last": [
+       12.0,
+       5.0,
+       33.0,
+       8.0,
+       14.0
+      ],
+      "avg": 11.9,
+      "avg10": 13.6,
+      "signals": {
+       "l10": true,
+       "season": true,
+       "proj": true,
+       "matchup": false
+      }
+     },
+     {
+      "id": "478c873076-Walker Kessler-player_points-13.5-Under-prizepicks",
+      "sport": "nba",
+      "event_id": "478c873076947541deaa246014de6935",
+      "game": "Utah Jazz @ Los Angeles Lakers",
+      "start": "2026-12-11T03:10:00Z",
+      "player": "Walker Kessler",
+      "market": "player_points",
+      "stat": "Points",
+      "line": 13.5,
+      "side": "Under",
+      "app": "prizepicks",
+      "app_name": "PrizePicks",
+      "fair_p": 0.5375,
+      "score": 3,
+      "against": [],
+      "ctx_line": "L10 8/10 \u00b7 season 13/22 \u00b7 home 3/9 \u00b7 vs opp 3/3 \u00b7 opp D -1% vs usual (14th toughest) \u00b7 proj 11.6",
+      "strong": true,
+      "l10": {
+       "hits": 8,
+       "n": 10,
+       "pct": 0.8
+      },
+      "season": {
+       "hits": 13,
+       "n": 22,
+       "pct": 0.591
+      },
+      "vs_opp": {
+       "hits": 3,
+       "n": 3,
+       "pct": 1.0,
+       "vals": [
+        2.0,
+        10.0,
+        10.0
+       ]
+      },
+      "split": {
+       "hits": 3,
+       "n": 9,
+       "pct": 0.333
+      },
+      "home": true,
+      "opp": "Utah Jazz",
+      "defense": {
+       "f": 0.995,
+       "n": 24,
+       "rank": 14,
+       "of": 30,
+       "team": "Utah Jazz"
+      },
+      "proj": 11.6,
+      "last": [
+       10.0,
+       11.0,
+       10.0,
+       11.0,
+       6.0
+      ],
+      "avg": 13.0,
+      "avg10": 10.7,
+      "signals": {
+       "l10": true,
+       "season": true,
+       "proj": true,
+       "matchup": false
+      }
+     },
+     {
+      "id": "8f37fc9887-Klay Thompson-player_threes-3.5-Under-prizepicks",
+      "sport": "nba",
+      "event_id": "8f37fc98874409376b3906a21cdd96fe",
+      "game": "Cleveland Cavaliers @ Miami Heat",
+      "start": "2026-12-11T00:40:00Z",
+      "player": "Klay Thompson",
+      "market": "player_threes",
+      "stat": "3-Pointers",
+      "line": 3.5,
+      "side": "Under",
+      "app": "prizepicks",
+      "app_name": "PrizePicks",
+      "fair_p": 0.5401,
+      "score": 2,
+      "against": [],
+      "ctx_line": "L10 6/10 \u00b7 season 12/21 \u00b7 home 5/10 \u00b7 vs opp 1/1 \u00b7 opp D +4% vs usual (7th softest) \u00b7 proj 3.6",
+      "strong": true,
+      "l10": {
+       "hits": 6,
+       "n": 10,
+       "pct": 0.6
+      },
+      "season": {
+       "hits": 12,
+       "n": 21,
+       "pct": 0.571
+      },
+      "vs_opp": {
+       "hits": 1,
+       "n": 1,
+       "pct": 1.0,
+       "vals": [
+        3.0
+       ]
+      },
+      "split": {
+       "hits": 5,
+       "n": 10,
+       "pct": 0.5
+      },
+      "home": true,
+      "opp": "Cleveland Cavaliers",
+      "defense": {
+       "f": 1.039,
+       "n": 23,
+       "rank": 24,
+       "of": 30,
+       "team": "Cleveland Cavaliers"
+      },
+      "proj": 3.6,
+      "last": [
+       2.0,
+       3.0,
+       7.0,
+       3.0,
+       0.0
+      ],
+      "avg": 3.6,
+      "avg10": 3.4,
+      "signals": {
+       "l10": true,
+       "season": true,
+       "proj": false,
+       "matchup": false
+      }
+     },
+     {
+      "id": "082229b340-Julian Strawther-player_points-6.5-Over-prizepicks",
+      "sport": "nba",
+      "event_id": "082229b34046755cce9df8b6652744d5",
+      "game": "Denver Nuggets @ Golden State Warriors",
+      "start": "2026-12-11T03:10:00Z",
+      "player": "Julian Strawther",
+      "market": "player_points",
+      "stat": "Points",
+      "line": 6.5,
+      "side": "Over",
+      "app": "prizepicks",
+      "app_name": "PrizePicks",
+      "fair_p": 0.539,
+      "score": 2,
+      "against": [],
+      "ctx_line": "L10 3/5 \u00b7 season 3/5 \u00b7 road 2/4 \u00b7 opp D -0% vs usual (16th toughest) \u00b7 proj 8.8",
+      "strong": true,
+      "l10": {
+       "hits": 3,
+       "n": 5,
+       "pct": 0.6
+      },
+      "season": {
+       "hits": 3,
+       "n": 5,
+       "pct": 0.6
+      },
+      "vs_opp": null,
+      "split": {
+       "hits": 2,
+       "n": 4,
+       "pct": 0.5
+      },
+      "home": false,
+      "opp": "Golden State Warriors",
+      "defense": {
+       "f": 0.998,
+       "n": 22,
+       "rank": 16,
+       "of": 30,
+       "team": "Golden State Warriors"
+      },
+      "proj": 8.8,
+      "last": [
+       5.0,
+       12.0,
+       16.0,
+       4.0,
+       7.0
+      ],
+      "avg": 8.8,
+      "avg10": 8.8,
+      "signals": {
+       "l10": true,
+       "season": false,
+       "proj": true,
+       "matchup": false
+      }
+     }
+    ]
+   }
+  ],
   "recent": [],
-  "pool": [],
+  "pool": [
+   {
+    "id": "8f37fc9887-Klay Thompson-player_threes-3.5-Under-prizepicks",
+    "sport": "nba",
+    "event_id": "8f37fc98874409376b3906a21cdd96fe",
+    "game": "Cleveland Cavaliers @ Miami Heat",
+    "start": "2026-12-11T00:40:00Z",
+    "player": "Klay Thompson",
+    "market": "player_threes",
+    "stat": "3-Pointers",
+    "line": 3.5,
+    "side": "Under",
+    "app": "prizepicks",
+    "app_name": "PrizePicks",
+    "fair_p": 0.5401,
+    "score": 2,
+    "against": [],
+    "ctx_line": "L10 6/10 \u00b7 season 12/21 \u00b7 home 5/10 \u00b7 vs opp 1/1 \u00b7 opp D +4% vs usual (7th softest) \u00b7 proj 3.6",
+    "strong": true,
+    "l10": {
+     "hits": 6,
+     "n": 10,
+     "pct": 0.6
+    },
+    "season": {
+     "hits": 12,
+     "n": 21,
+     "pct": 0.571
+    },
+    "vs_opp": {
+     "hits": 1,
+     "n": 1,
+     "pct": 1.0,
+     "vals": [
+      3.0
+     ]
+    },
+    "split": {
+     "hits": 5,
+     "n": 10,
+     "pct": 0.5
+    },
+    "home": true,
+    "opp": "Cleveland Cavaliers",
+    "defense": {
+     "f": 1.039,
+     "n": 23,
+     "rank": 24,
+     "of": 30,
+     "team": "Cleveland Cavaliers"
+    },
+    "proj": 3.6,
+    "last": [
+     2.0,
+     3.0,
+     7.0,
+     3.0,
+     0.0
+    ],
+    "avg": 3.6,
+    "avg10": 3.4,
+    "signals": {
+     "l10": true,
+     "season": true,
+     "proj": false,
+     "matchup": false
+    },
+    "found_at": "2026-12-10T16:31:18.614053+00:00",
+    "result": null,
+    "actual": null
+   },
+   {
+    "id": "082229b340-Julian Strawther-player_points-6.5-Over-prizepicks",
+    "sport": "nba",
+    "event_id": "082229b34046755cce9df8b6652744d5",
+    "game": "Denver Nuggets @ Golden State Warriors",
+    "start": "2026-12-11T03:10:00Z",
+    "player": "Julian Strawther",
+    "market": "player_points",
+    "stat": "Points",
+    "line": 6.5,
+    "side": "Over",
+    "app": "prizepicks",
+    "app_name": "PrizePicks",
+    "fair_p": 0.539,
+    "score": 2,
+    "against": [],
+    "ctx_line": "L10 3/5 \u00b7 season 3/5 \u00b7 road 2/4 \u00b7 opp D -0% vs usual (16th toughest) \u00b7 proj 8.8",
+    "strong": true,
+    "l10": {
+     "hits": 3,
+     "n": 5,
+     "pct": 0.6
+    },
+    "season": {
+     "hits": 3,
+     "n": 5,
+     "pct": 0.6
+    },
+    "vs_opp": null,
+    "split": {
+     "hits": 2,
+     "n": 4,
+     "pct": 0.5
+    },
+    "home": false,
+    "opp": "Golden State Warriors",
+    "defense": {
+     "f": 0.998,
+     "n": 22,
+     "rank": 16,
+     "of": 30,
+     "team": "Golden State Warriors"
+    },
+    "proj": 8.8,
+    "last": [
+     5.0,
+     12.0,
+     16.0,
+     4.0,
+     7.0
+    ],
+    "avg": 8.8,
+    "avg10": 8.8,
+    "signals": {
+     "l10": true,
+     "season": false,
+     "proj": true,
+     "matchup": false
+    },
+    "found_at": "2026-12-10T16:31:18.614053+00:00",
+    "result": null,
+    "actual": null
+   },
+   {
+    "id": "b7805ab746-Derik Queen-player_rebounds-5.5-Over-prizepicks",
+    "sport": "nba",
+    "event_id": "b7805ab7469f9b223ebcc6617187b894",
+    "game": "New Orleans Pelicans @ Brooklyn Nets",
+    "start": "2026-12-11T00:40:00Z",
+    "player": "Derik Queen",
+    "market": "player_rebounds",
+    "stat": "Rebounds",
+    "line": 5.5,
+    "side": "Over",
+    "app": "prizepicks",
+    "app_name": "PrizePicks",
+    "fair_p": 0.5381,
+    "score": 3,
+    "against": [],
+    "ctx_line": "L10 7/10 \u00b7 season 15/24 \u00b7 road 7/10 \u00b7 vs opp 0/1 \u00b7 opp D -4% vs usual (5th toughest) \u00b7 proj 7.5",
+    "strong": true,
+    "l10": {
+     "hits": 7,
+     "n": 10,
+     "pct": 0.7
+    },
+    "season": {
+     "hits": 15,
+     "n": 24,
+     "pct": 0.625
+    },
+    "vs_opp": {
+     "hits": 0,
+     "n": 1,
+     "pct": 0.0,
+     "vals": [
+      0.0
+     ]
+    },
+    "split": {
+     "hits": 7,
+     "n": 10,
+     "pct": 0.7
+    },
+    "home": false,
+    "opp": "Brooklyn Nets",
+    "defense": {
+     "f": 0.957,
+     "n": 22,
+     "rank": 5,
+     "of": 30,
+     "team": "Brooklyn Nets"
+    },
+    "proj": 7.5,
+    "last": [
+     8.0,
+     12.0,
+     4.0,
+     10.0,
+     4.0
+    ],
+    "avg": 7.1,
+    "avg10": 8.4,
+    "signals": {
+     "l10": true,
+     "season": true,
+     "proj": true,
+     "matchup": false
+    },
+    "found_at": "2026-12-10T16:31:18.614053+00:00",
+    "result": null,
+    "actual": null
+   },
+   {
+    "id": "0127f11f2b-John Collins-player_points-14.5-Under-prizepicks",
+    "sport": "nba",
+    "event_id": "0127f11f2b5ec6f56a381eb4782930f2",
+    "game": "Detroit Pistons @ Philadelphia 76ers",
+    "start": "2026-12-11T00:10:00Z",
+    "player": "John Collins",
+    "market": "player_points",
+    "stat": "Points",
+    "line": 14.5,
+    "side": "Under",
+    "app": "prizepicks",
+    "app_name": "PrizePicks",
+    "fair_p": 0.5375,
+    "score": 3,
+    "against": [],
+    "ctx_line": "L10 7/10 \u00b7 season 15/22 \u00b7 road 7/11 \u00b7 vs opp 0/2 \u00b7 opp D -3% vs usual (7th toughest) \u00b7 proj 12.6",
+    "strong": true,
+    "l10": {
+     "hits": 7,
+     "n": 10,
+     "pct": 0.7
+    },
+    "season": {
+     "hits": 15,
+     "n": 22,
+     "pct": 0.682
+    },
+    "vs_opp": {
+     "hits": 0,
+     "n": 2,
+     "pct": 0.0,
+     "vals": [
+      16.0,
+      16.0
+     ]
+    },
+    "split": {
+     "hits": 7,
+     "n": 11,
+     "pct": 0.636
+    },
+    "home": false,
+    "opp": "Philadelphia 76ers",
+    "defense": {
+     "f": 0.974,
+     "n": 24,
+     "rank": 7,
+     "of": 30,
+     "team": "Philadelphia 76ers"
+    },
+    "proj": 12.6,
+    "last": [
+     12.0,
+     5.0,
+     33.0,
+     8.0,
+     14.0
+    ],
+    "avg": 11.9,
+    "avg10": 13.6,
+    "signals": {
+     "l10": true,
+     "season": true,
+     "proj": true,
+     "matchup": false
+    },
+    "found_at": "2026-12-10T16:31:18.614053+00:00",
+    "result": null,
+    "actual": null
+   },
+   {
+    "id": "478c873076-Walker Kessler-player_points-13.5-Under-prizepicks",
+    "sport": "nba",
+    "event_id": "478c873076947541deaa246014de6935",
+    "game": "Utah Jazz @ Los Angeles Lakers",
+    "start": "2026-12-11T03:10:00Z",
+    "player": "Walker Kessler",
+    "market": "player_points",
+    "stat": "Points",
+    "line": 13.5,
+    "side": "Under",
+    "app": "prizepicks",
+    "app_name": "PrizePicks",
+    "fair_p": 0.5375,
+    "score": 3,
+    "against": [],
+    "ctx_line": "L10 8/10 \u00b7 season 13/22 \u00b7 home 3/9 \u00b7 vs opp 3/3 \u00b7 opp D -1% vs usual (14th toughest) \u00b7 proj 11.6",
+    "strong": true,
+    "l10": {
+     "hits": 8,
+     "n": 10,
+     "pct": 0.8
+    },
+    "season": {
+     "hits": 13,
+     "n": 22,
+     "pct": 0.591
+    },
+    "vs_opp": {
+     "hits": 3,
+     "n": 3,
+     "pct": 1.0,
+     "vals": [
+      2.0,
+      10.0,
+      10.0
+     ]
+    },
+    "split": {
+     "hits": 3,
+     "n": 9,
+     "pct": 0.333
+    },
+    "home": true,
+    "opp": "Utah Jazz",
+    "defense": {
+     "f": 0.995,
+     "n": 24,
+     "rank": 14,
+     "of": 30,
+     "team": "Utah Jazz"
+    },
+    "proj": 11.6,
+    "last": [
+     10.0,
+     11.0,
+     10.0,
+     11.0,
+     6.0
+    ],
+    "avg": 13.0,
+    "avg10": 10.7,
+    "signals": {
+     "l10": true,
+     "season": true,
+     "proj": true,
+     "matchup": false
+    },
+    "found_at": "2026-12-10T16:31:18.614053+00:00",
+    "result": null,
+    "actual": null
+   },
+   {
+    "id": "0127f11f2b-Kevin Huerter-player_points-10.5-Under-prizepicks",
+    "sport": "nba",
+    "event_id": "0127f11f2b5ec6f56a381eb4782930f2",
+    "game": "Detroit Pistons @ Philadelphia 76ers",
+    "start": "2026-12-11T00:10:00Z",
+    "player": "Kevin Huerter",
+    "market": "player_points",
+    "stat": "Points",
+    "line": 10.5,
+    "side": "Under",
+    "app": "prizepicks",
+    "app_name": "PrizePicks",
+    "fair_p": 0.5354,
+    "score": 1,
+    "against": [],
+    "ctx_line": "L10 5/10 \u00b7 season 13/21 \u00b7 road 7/11 \u00b7 vs opp 2/2 \u00b7 opp D -3% vs usual (7th toughest) \u00b7 proj 10.2",
+    "strong": true,
+    "l10": {
+     "hits": 5,
+     "n": 10,
+     "pct": 0.5
+    },
+    "season": {
+     "hits": 13,
+     "n": 21,
+     "pct": 0.619
+    },
+    "vs_opp": {
+     "hits": 2,
+     "n": 2,
+     "pct": 1.0,
+     "vals": [
+      9.0,
+      8.0
+     ]
+    },
+    "split": {
+     "hits": 7,
+     "n": 11,
+     "pct": 0.636
+    },
+    "home": false,
+    "opp": "Philadelphia 76ers",
+    "defense": {
+     "f": 0.974,
+     "n": 24,
+     "rank": 7,
+     "of": 30,
+     "team": "Philadelphia 76ers"
+    },
+    "proj": 10.2,
+    "last": [
+     13.0,
+     6.0,
+     12.0,
+     6.0,
+     9.0
+    ],
+    "avg": 9.9,
+    "avg10": 10.8,
+    "signals": {
+     "l10": false,
+     "season": true,
+     "proj": false,
+     "matchup": false
+    },
+    "found_at": "2026-12-10T16:31:18.614053+00:00",
+    "result": null,
+    "actual": null
+   },
+   {
+    "id": "08522dc3db-Tristan da Silva-player_rebounds-3.5-Over-prizepicks",
+    "sport": "nba",
+    "event_id": "08522dc3db2b639b91f104d6bfb17fc4",
+    "game": "Chicago Bulls @ Orlando Magic",
+    "start": "2026-12-11T00:10:00Z",
+    "player": "Tristan da Silva",
+    "market": "player_rebounds",
+    "stat": "Rebounds",
+    "line": 3.5,
+    "side": "Over",
+    "app": "prizepicks",
+    "app_name": "PrizePicks",
+    "fair_p": 0.5352,
+    "score": 1,
+    "against": [],
+    "ctx_line": "L10 5/10 \u00b7 season 8/19 \u00b7 home 3/7 \u00b7 opp D -1% vs usual (11th toughest) \u00b7 proj 3.9",
+    "strong": true,
+    "l10": {
+     "hits": 5,
+     "n": 10,
+     "pct": 0.5
+    },
+    "season": {
+     "hits": 8,
+     "n": 19,
+     "pct": 0.421
+    },
+    "vs_opp": null,
+    "split": {
+     "hits": 3,
+     "n": 7,
+     "pct": 0.429
+    },
+    "home": true,
+    "opp": "Chicago Bulls",
+    "defense": {
+     "f": 0.988,
+     "n": 22,
+     "rank": 11,
+     "of": 30,
+     "team": "Chicago Bulls"
+    },
+    "proj": 3.9,
+    "last": [
+     3.0,
+     4.0,
+     4.0,
+     8.0,
+     3.0
+    ],
+    "avg": 3.8,
+    "avg10": 4.0,
+    "signals": {
+     "l10": false,
+     "season": false,
+     "proj": true,
+     "matchup": false
+    },
+    "found_at": "2026-12-10T16:31:18.614053+00:00",
+    "result": null,
+    "actual": null
+   },
+   {
+    "id": "082229b340-Stephen Curry-player_assists-4.5-Under-prizepicks",
+    "sport": "nba",
+    "event_id": "082229b34046755cce9df8b6652744d5",
+    "game": "Denver Nuggets @ Golden State Warriors",
+    "start": "2026-12-11T03:10:00Z",
+    "player": "Stephen Curry",
+    "market": "player_assists",
+    "stat": "Assists",
+    "line": 4.5,
+    "side": "Under",
+    "app": "prizepicks",
+    "app_name": "PrizePicks",
+    "fair_p": 0.5351,
+    "score": 3,
+    "against": [],
+    "ctx_line": "L10 6/10 \u00b7 season 7/11 \u00b7 home 3/6 \u00b7 vs opp 1/1 \u00b7 opp D +3% vs usual (9th softest) \u00b7 proj 4.1",
+    "strong": true,
+    "l10": {
+     "hits": 6,
+     "n": 10,
+     "pct": 0.6
+    },
+    "season": {
+     "hits": 7,
+     "n": 11,
+     "pct": 0.636
+    },
+    "vs_opp": {
+     "hits": 1,
+     "n": 1,
+     "pct": 1.0,
+     "vals": [
+      3.0
+     ]
+    },
+    "split": {
+     "hits": 3,
+     "n": 6,
+     "pct": 0.5
+    },
+    "home": true,
+    "opp": "Denver Nuggets",
+    "defense": {
+     "f": 1.031,
+     "n": 21,
+     "rank": 22,
+     "of": 30,
+     "team": "Denver Nuggets"
+    },
+    "proj": 4.1,
+    "last": [
+     4.0,
+     6.0,
+     2.0,
+     0.0,
+     3.0
+    ],
+    "avg": 3.8,
+    "avg10": 4.1,
+    "signals": {
+     "l10": true,
+     "season": true,
+     "proj": true,
+     "matchup": false
+    },
+    "found_at": "2026-12-10T16:31:18.614053+00:00",
+    "result": null,
+    "actual": null
+   }
+  ],
   "tickets": {
    "n": 0,
    "w": 0,
@@ -18,28 +919,28 @@
     "w": 1,
     "hit": 0.333,
     "expected": 0.533,
-    "pending": 0
+    "pending": 4
    },
    "1": {
     "n": 3,
     "w": 1,
     "hit": 0.333,
     "expected": 0.537,
-    "pending": 0
+    "pending": 5
    },
    "2": {
     "n": 2,
     "w": 2,
     "hit": 1.0,
     "expected": 0.536,
-    "pending": 0
+    "pending": 6
    },
    "3": {
     "n": 3,
     "w": 0,
     "hit": 0.0,
     "expected": 0.532,
-    "pending": 0
+    "pending": 5
    },
    "4": {
     "n": 2,
@@ -54,7 +955,7 @@
    "w": 2,
    "hit": 0.667,
    "expected": 0.541,
-   "pending": 0
+   "pending": 8
   },
   "legs_weak": {
    "n": 0,
@@ -128,9 +1029,159 @@
   }
  },
  "underdog": {
-  "updated": "2026-12-10T10:01:41.475514+00:00",
+  "updated": "2026-12-10T16:31:18.614053+00:00",
   "open": [],
-  "near": [],
+  "near": [
+   {
+    "app": "underdog",
+    "app_name": "Underdog",
+    "kind": "power",
+    "n": 2,
+    "legs": [
+     "97c753cd14-Kyshawn George-player_points-15.5-Over-underdog",
+     "082229b340-Nikola Jokic-player_rebounds-11.5-Over-underdog"
+    ],
+    "ev": -0.0076,
+    "cash_p": 0.2836,
+    "start": "2026-12-11T00:10:00Z",
+    "legs_full": [
+     {
+      "id": "97c753cd14-Kyshawn George-player_points-15.5-Over-underdog",
+      "sport": "nba",
+      "event_id": "97c753cd144d320869fe16855811442c",
+      "game": "Indiana Pacers @ Washington Wizards",
+      "start": "2026-12-11T00:10:00Z",
+      "player": "Kyshawn George",
+      "market": "player_points",
+      "stat": "Points",
+      "line": 15.5,
+      "side": "Over",
+      "app": "underdog",
+      "app_name": "Underdog",
+      "fair_p": 0.532,
+      "score": 3,
+      "against": [],
+      "ctx_line": "L10 6/10 \u00b7 season 13/23 \u00b7 home 5/10 \u00b7 vs opp 1/1 \u00b7 opp D +1% vs usual (10th softest) \u00b7 proj 18.4",
+      "strong": false,
+      "l10": {
+       "hits": 6,
+       "n": 10,
+       "pct": 0.6
+      },
+      "season": {
+       "hits": 13,
+       "n": 23,
+       "pct": 0.565
+      },
+      "vs_opp": {
+       "hits": 1,
+       "n": 1,
+       "pct": 1.0,
+       "vals": [
+        25.0
+       ]
+      },
+      "split": {
+       "hits": 5,
+       "n": 10,
+       "pct": 0.5
+      },
+      "home": true,
+      "opp": "Indiana Pacers",
+      "defense": {
+       "f": 1.015,
+       "n": 23,
+       "rank": 21,
+       "of": 30,
+       "team": "Indiana Pacers"
+      },
+      "proj": 18.4,
+      "last": [
+       24.0,
+       13.0,
+       13.0,
+       28.0,
+       19.0
+      ],
+      "avg": 18.1,
+      "avg10": 18.1,
+      "signals": {
+       "l10": true,
+       "season": true,
+       "proj": true,
+       "matchup": false
+      }
+     },
+     {
+      "id": "082229b340-Nikola Jokic-player_rebounds-11.5-Over-underdog",
+      "sport": "nba",
+      "event_id": "082229b34046755cce9df8b6652744d5",
+      "game": "Denver Nuggets @ Golden State Warriors",
+      "start": "2026-12-11T03:10:00Z",
+      "player": "Nikola Jokic",
+      "market": "player_rebounds",
+      "stat": "Rebounds",
+      "line": 11.5,
+      "side": "Over",
+      "app": "underdog",
+      "app_name": "Underdog",
+      "fair_p": 0.533,
+      "score": 0,
+      "against": [],
+      "ctx_line": "L10 5/10 \u00b7 season 9/21 \u00b7 road 6/12 \u00b7 vs opp 0/1 \u00b7 opp D +0% vs usual (14th softest) \u00b7 proj 11.7",
+      "strong": false,
+      "l10": {
+       "hits": 5,
+       "n": 10,
+       "pct": 0.5
+      },
+      "season": {
+       "hits": 9,
+       "n": 21,
+       "pct": 0.429
+      },
+      "vs_opp": {
+       "hits": 0,
+       "n": 1,
+       "pct": 0.0,
+       "vals": [
+        7.0
+       ]
+      },
+      "split": {
+       "hits": 6,
+       "n": 12,
+       "pct": 0.5
+      },
+      "home": false,
+      "opp": "Golden State Warriors",
+      "defense": {
+       "f": 1.003,
+       "n": 22,
+       "rank": 17,
+       "of": 30,
+       "team": "Golden State Warriors"
+      },
+      "proj": 11.7,
+      "last": [
+       9.0,
+       8.0,
+       18.0,
+       13.0,
+       13.0
+      ],
+      "avg": 11.2,
+      "avg10": 12.0,
+      "signals": {
+       "l10": false,
+       "season": false,
+       "proj": false,
+       "matchup": false
+      }
+     }
+    ]
+   }
+  ],
   "recent": [],
   "pool": [],
   "tickets": {
@@ -145,7 +1196,7 @@
     "w": 0,
     "hit": null,
     "expected": null,
-    "pending": 0
+    "pending": 1
    },
    "1": {
     "n": 2,
@@ -166,7 +1217,7 @@
     "w": 1,
     "hit": 1.0,
     "expected": 0.532,
-    "pending": 0
+    "pending": 1
    },
    "4": {
     "n": 0,
