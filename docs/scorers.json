@@ -209,7 +209,7 @@
     "units": -7.5,
     "roi": -0.375,
     "expected_w": 2.14,
-    "pending": 1
+    "pending": 2
    }
   },
   "open": [
@@ -4433,6 +4433,38 @@
     },
     "found_at": "2026-12-10T22:58:48.303324+00:00",
     "result": null
+   },
+   {
+    "book": "draftkings",
+    "book_name": "DraftKings",
+    "books_p": 0.136,
+    "edge": 0.088,
+    "event_id": "b7805ab7469f9b223ebcc6617187b894",
+    "fair_odds": "+635",
+    "fair_p": 0.136,
+    "found_at": "2026-12-10T16:31:18.614053+00:00",
+    "game": "New Orleans Pelicans @ Brooklyn Nets",
+    "grade": "B",
+    "id": "b7805ab746-Julius Randle-player_first_basket",
+    "market": "player_first_basket",
+    "model_p": 0.1187,
+    "player": "Julius Randle",
+    "price": 700,
+    "quotes": {
+     "BetMGM": 575,
+     "BetRivers": 550,
+     "Bovada": 550,
+     "Caesars": 550,
+     "DraftKings": 700,
+     "FanDuel": 500
+    },
+    "result": null,
+    "sources": 5,
+    "sport": "nba",
+    "start": "2026-12-11T00:40:00Z",
+    "stat": "First Basket",
+    "fair_now": 0.1414,
+    "fair_now_at": "2026-12-10T23:04:15.100357+00:00"
    }
   ],
   "board": [
@@ -5134,7 +5166,7 @@
       "player": "Pascal Siakam",
       "player_first_basket": {
        "fair": 0.1098,
-       "n": 7,
+       "n": 8,
        "best": {
         "book": "fanduel",
         "book_name": "FanDuel",
@@ -5845,7 +5877,9 @@
         "fair_ex": 0.0907,
         "books_ex": 0.0907,
         "n": 6
-       }
+       },
+       "model": 0.137,
+       "books": 0.0849
       }
      },
      {
@@ -6243,7 +6277,7 @@
       }
      },
      {
-      "player": "Isaiah Hartenstein",
+      "player": "Collin Gillespie",
       "player_first_basket": {
        "fair": 0.0872,
        "n": 7,
@@ -8246,7 +8280,7 @@
       }
      },
      {
-      "player": "Jakob Pelletier",
+      "player": "John Carlson",
       "player_goal_scorer_anytime": {
        "fair": 0.1887,
        "n": 7,
@@ -8262,7 +8296,7 @@
       }
      },
      {
-      "player": "John Carlson",
+      "player": "Yanni Gourde",
       "player_goal_scorer_anytime": {
        "fair": 0.1844,
        "n": 8,

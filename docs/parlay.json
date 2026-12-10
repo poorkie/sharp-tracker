@@ -374,11 +374,11 @@
      "pct": 0.6
     },
     "last": [
-     2.0,
-     3.0,
-     7.0,
-     3.0,
-     0.0
+     4.0,
+     0.0,
+     1.0,
+     5.0,
+     4.0
     ],
     "line": 3.5,
     "market": "player_threes",
@@ -1428,7 +1428,73 @@
    }
   ],
   "recent": [],
-  "pool": [],
+  "pool": [
+   {
+    "id": "9cfc9baa97-Miles McBride-player_threes-1.5-Under-underdog",
+    "sport": "nba",
+    "event_id": "9cfc9baa9752f981c0113b26b79b944b",
+    "game": "New York Knicks @ Charlotte Hornets",
+    "start": "2026-12-11T00:10:00Z",
+    "player": "Miles McBride",
+    "market": "player_threes",
+    "stat": "3-Pointers",
+    "line": 1.5,
+    "side": "Under",
+    "app": "underdog",
+    "app_name": "Underdog",
+    "fair_p": 0.5429,
+    "score": 2,
+    "against": [
+     "projection 1.9 is on the wrong side of 1.5"
+    ],
+    "ctx_line": "L10 6/10 \u00b7 season 11/20 \u00b7 road 6/10 \u00b7 opp D +3% vs usual (9th softest) \u00b7 proj 1.9",
+    "strong": true,
+    "l10": {
+     "hits": 6,
+     "n": 10,
+     "pct": 0.6
+    },
+    "season": {
+     "hits": 11,
+     "n": 20,
+     "pct": 0.55
+    },
+    "vs_opp": null,
+    "split": {
+     "hits": 6,
+     "n": 10,
+     "pct": 0.6
+    },
+    "home": false,
+    "opp": "Charlotte Hornets",
+    "defense": {
+     "f": 1.033,
+     "n": 21,
+     "rank": 22,
+     "of": 30,
+     "team": "Charlotte Hornets"
+    },
+    "proj": 1.9,
+    "last": [
+     1.0,
+     3.0,
+     1.0,
+     2.0,
+     1.0
+    ],
+    "avg": 1.8,
+    "avg10": 1.8,
+    "signals": {
+     "l10": true,
+     "season": true,
+     "proj": false,
+     "matchup": false
+    },
+    "found_at": "2026-12-10T23:04:15.100357+00:00",
+    "result": null,
+    "actual": null
+   }
+  ],
   "tickets": {
    "n": 0,
    "w": 0,
@@ -1477,7 +1543,7 @@
    "w": 0,
    "hit": 0.0,
    "expected": 0.547,
-   "pending": 0
+   "pending": 1
   },
   "legs_weak": {
    "n": 0,
