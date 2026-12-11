@@ -1,18 +1,22 @@
 {
- "updated": "2026-12-11T14:51:29.455861+00:00",
+ "updated": "2026-12-11T16:31:17.391013+00:00",
  "meta": {
-  "credits_remaining": 11769,
+  "credit_day": {
+   "date": "2026-12-11",
+   "start": 11769
+  },
+  "credits_remaining": 11574,
   "dispersion": {
-   "player_anytime_td": 1.0,
-   "player_assists": 1.14,
-   "player_pass_yds": 18.91,
    "player_points": 3.01,
-   "player_points_rebounds_assists": 3.18,
    "player_rebounds": 1.27,
-   "player_reception_yds": 16.71,
+   "player_assists": 1.14,
+   "player_threes": 1.08,
+   "player_points_rebounds_assists": 3.18,
    "player_receptions": 1.03,
+   "player_reception_yds": 16.71,
    "player_rush_yds": 13.71,
-   "player_threes": 1.08
+   "player_pass_yds": 18.91,
+   "player_anytime_td": 1.0
   },
   "ladders": [],
   "scans": [
@@ -555,12 +559,24 @@
     "events": 1,
     "remaining": 11769,
     "sport": "nfl"
+   },
+   {
+    "at": "2026-12-11T16:31:17.391013+00:00",
+    "sport": "nba",
+    "remaining": 11574,
+    "events": 1
+   },
+   {
+    "at": "2026-12-11T16:31:17.391013+00:00",
+    "sport": "nfl",
+    "remaining": 11574,
+    "events": 0
    }
   ],
   "slots_done": {
    "closing": "2026-12-10",
    "grade": "2026-12-11",
-   "morning": "2026-12-10",
+   "morning": "2026-12-11",
    "pretip": "2026-12-10",
    "soccer": "2026-12-11"
   }
@@ -573,7 +589,7 @@
   "expected_hit": 0.4929,
   "units": -0.21,
   "roi": -0.021,
-  "pending": 0,
+  "pending": 1,
   "moved_our_way_pp": -4.56,
   "moved_n": 2
  },
@@ -587,7 +603,7 @@
    "expected_hit": 0.4929,
    "units": -0.21,
    "roi": -0.021,
-   "pending": 0,
+   "pending": 1,
    "moved_our_way_pp": -4.56,
    "moved_n": 2
   }
@@ -613,7 +629,7 @@
    "expected_hit": 0.4657,
    "units": 2.79,
    "roi": 0.3986,
-   "pending": 0,
+   "pending": 1,
    "moved_our_way_pp": -4.56,
    "moved_n": 2
   }
@@ -651,7 +667,7 @@
    "expected_hit": 0.51,
    "units": -1.94,
    "roi": -0.485,
-   "pending": 0,
+   "pending": 1,
    "moved_our_way_pp": -0.65,
    "moved_n": 1
   },
@@ -689,7 +705,7 @@
    "expected_hit": 0.496,
    "units": -0.86,
    "roi": -0.1433,
-   "pending": 0,
+   "pending": 1,
    "moved_our_way_pp": -4.56,
    "moved_n": 2
   },
@@ -739,7 +755,7 @@
    "expected_hit": 0.5511,
    "units": -1.0,
    "roi": -1.0,
-   "pending": 0,
+   "pending": 1,
    "moved_our_way_pp": null,
    "moved_n": 0
   },
@@ -801,7 +817,7 @@
    "expected_hit": 0.4563,
    "units": 3.39,
    "roi": 0.8475,
-   "pending": 0,
+   "pending": 1,
    "moved_our_way_pp": -8.47,
    "moved_n": 1
   },
@@ -818,7 +834,91 @@
    "moved_n": 1
   }
  },
- "open": [],
+ "open": [
+  {
+   "sport": "nba",
+   "event_id": "dbacd94b21acb42d8ed42a76ed0f7a73",
+   "game": "San Antonio Spurs @ Boston Celtics",
+   "start": "2026-12-12T01:10:00Z",
+   "player": "Jordan Walsh",
+   "market": "player_points",
+   "stat": "Points",
+   "line": 4.5,
+   "side": "Over",
+   "app": "novig",
+   "app_name": "Novig",
+   "price": 125,
+   "fair_p": 0.4665,
+   "fair_odds": "+114",
+   "books": [
+    {
+     "book": "fanduel",
+     "over": 102,
+     "under": -136,
+     "p": 0.4621
+    },
+    {
+     "book": "draftkings",
+     "over": 100,
+     "under": -127,
+     "p": 0.4719
+    },
+    {
+     "book": "betmgm",
+     "over": -105,
+     "under": -125,
+     "p": 0.4797
+    },
+    {
+     "book": "betrivers",
+     "over": 100,
+     "under": -136,
+     "p": 0.4646
+    },
+    {
+     "book": "bovada",
+     "over": 100,
+     "under": -130,
+     "p": 0.4694
+    },
+    {
+     "book": "betonlineag",
+     "over": 100,
+     "under": -130,
+     "p": 0.4694
+    },
+    {
+     "book": "williamhill_us",
+     "over": 105,
+     "under": -138,
+     "p": 0.4569
+    }
+   ],
+   "size_usd": 548.74,
+   "kind": "exchange",
+   "edge": 0.0497,
+   "grade": "B",
+   "id": "dbacd94b21-Jordan Walsh-player_points-4.5-Over-novig",
+   "found_at": "2026-12-11T16:31:17.391013+00:00",
+   "result": null,
+   "actual": null,
+   "form": {
+    "n": 10,
+    "avg": 5.8,
+    "avg5": 7.6,
+    "hits": 4,
+    "last": [
+     0.0,
+     17.0,
+     2.0,
+     17.0,
+     2.0
+    ]
+   },
+   "why": "Sharp books make Over 4.5 about 47% (Fanduel +102, Draftkings +100, Betmgm -105). Novig pays +125 (2.25x), worth about +5% per bet at that chance. Form: averaging 7.6 over his last 5 and 5.8 over 10; over 4.5 in 4 of 10.",
+   "also": []
+  }
+ ],
  "recent": [
   {
    "actual": 29.0,
