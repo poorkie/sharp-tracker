@@ -13809,9 +13809,9 @@
   }
  },
  {
-  "alerted_at": "2026-12-11T02:00:26.642229+00:00",
+  "alerted_at": "2026-12-11T02:03:03.270332+00:00",
   "cid": "0x0116b8bcbd538071ecfdbb7b97a4a12699000000000000000000000000000000",
-  "delay_s": 26,
+  "delay_s": 183,
   "elite_n": 1135,
   "elite_price": 0.61,
   "elite_roi": 0.174,
@@ -13821,36 +13821,80 @@
    "0x3e04fbc51adb75418129f6ce2091ae633070564d"
   ],
   "event_title": "Blackhawks vs. Jets",
-  "fill_price": 0.59,
-  "fill_usd_available": 3055.21,
+  "fill_price": 0.6,
+  "fill_usd_available": 3034.8,
   "grade": "B",
-  "id": "0x0116b8bc-1-1796954426",
+  "id": "0x0116b8bc-1-1796954583",
   "idx": 1,
   "market_type": "moneyline",
   "pick": "Jets",
   "pnl_100": null,
+  "replaced_scan_fill": 0.59,
   "result": null,
+  "source": "live",
   "sport": "nhl",
   "url": "https://polymarket.com/event/nhl-chi-wpg-2026-12-10",
   "venues": {
    "kalshi": {
-    "ask": 0.6,
-    "ask_size": 6511.74,
-    "fee": 0.0168,
+    "ask": 0.61,
+    "ask_size": 5512.41,
+    "fee": 0.0167,
     "status": "ok",
     "team": "Winnipeg",
     "ticker": "KXNHLGAME-26DEC10CHIWPG-WPG",
     "url": "https://kalshi.com/markets/kxnhlgame"
    },
    "pmus": {
-    "ask": 0.58,
-    "fee": 0.0231,
+    "ask": 0.62,
+    "fee": 0.0224,
     "market": "aec-nhl-chi-wpg-2026-12-10",
-    "raw_ask": 0.43,
-    "raw_bid": 0.42,
+    "raw_ask": 0.39,
+    "raw_bid": 0.38,
     "side": 1,
     "status": "ok",
     "url": "https://polymarket.us/event/nhl-chi-wpg-2026-12-10"
+   }
+  }
+ },
+ {
+  "alerted_at": "2026-12-11T02:03:03.270332+00:00",
+  "cid": "0x01a65aa3b9a24478a949cbb6c2e0467311000000000000000000000000000000",
+  "delay_s": 54,
+  "elite_n": 1135,
+  "elite_price": 0.5981,
+  "elite_roi": 0.174,
+  "elite_ts": "2026-12-11T02:02:09+00:00",
+  "elite_usd": 2137.94,
+  "elite_wallets": [
+   "0x3e04fbc51adb75418129f6ce2091ae633070564d"
+  ],
+  "event_title": "Ducks vs. Canadiens",
+  "fill_price": 0.6,
+  "fill_usd_available": 4999.19,
+  "grade": "B",
+  "id": "0x01a65aa3-1-1796954583",
+  "idx": 1,
+  "market_type": "moneyline",
+  "pick": "Canadiens",
+  "pnl_100": null,
+  "result": null,
+  "source": "live",
+  "sport": "nhl",
+  "url": "https://polymarket.com/event/nhl-ana-mon-2026-12-10",
+  "venues": {
+   "kalshi": {
+    "reason": "game not found open on Kalshi",
+    "status": "no_match"
+   },
+   "pmus": {
+    "ask": 0.6,
+    "fee": 0.0228,
+    "market": "aec-nhl-ana-mon-2026-12-10",
+    "raw_ask": 0.41,
+    "raw_bid": 0.4,
+    "side": 1,
+    "status": "ok",
+    "url": "https://polymarket.us/event/nhl-ana-mon-2026-12-10"
    }
   }
  }
