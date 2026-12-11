@@ -1,0 +1,22 @@
+name: injury-backtest
+on:
+  push:
+    branches: [main]
+    paths: ["injury_bt.py", ".github/workflows/injury-bt.yml"]
+  workflow_dispatch: {}
+permissions:
+  contents: write
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 240
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install -r requirements.txt
+      - run: python injury_bt.py
+      - run: |
+          git config user.name "sharp-tracker-bot"; git config user.email "actions@users.noreply.github.com"
+          git add INJURY_BT.md; git commit -m "injury bump backtest results" || true
+          for i in 1 2 3 4; do git pull --rebase -X ours -q && git push && break; sleep 5; done
