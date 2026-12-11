@@ -13899,9 +13899,9 @@
   }
  },
  {
-  "alerted_at": "2026-12-11T02:30:22.278264+00:00",
+  "alerted_at": "2026-12-11T02:33:31.623621+00:00",
   "cid": "0x99920ffc34ec07e5e2e3d13fc8851b449819c1d6a5ae635680dc901047ed9ea3",
-  "delay_s": 36,
+  "delay_s": 225,
   "elite_n": 87,
   "elite_price": 0.17,
   "elite_roi": 0.0909,
@@ -13911,36 +13911,79 @@
    "0xc29198ad764bd6adaf7bb971a3757a689ece5d74"
   ],
   "event_title": "Raptors vs. Bucks",
-  "fill_price": 0.13,
-  "fill_usd_available": 323.75,
+  "fill_price": 0.16,
+  "fill_usd_available": 114.99,
   "grade": "B",
-  "id": "0x99920ffc-1-1796956222",
+  "id": "0x99920ffc-1-1796956411",
   "idx": 1,
   "market_type": "moneyline",
   "pick": "Bucks",
   "pnl_100": null,
+  "replaced_scan_fill": 0.13,
   "result": null,
+  "source": "live",
   "sport": "nba",
   "url": "https://polymarket.com/event/nba-tor-mil-2026-12-10",
   "venues": {
    "kalshi": {
-    "ask": 0.14,
-    "ask_size": 37122.97,
-    "fee": 0.0084,
+    "ask": 0.17,
+    "ask_size": 22034.85,
+    "fee": 0.0099,
     "status": "ok",
     "team": "Milwaukee",
     "ticker": "KXNBAGAME-26DEC10TORMIL-MIL",
     "url": "https://kalshi.com/markets/kxnbagame"
    },
    "pmus": {
-    "ask": 0.18,
-    "fee": 0.014,
+    "ask": 0.13,
+    "fee": 0.0107,
     "market": "aec-nba-tor-mil-2026-12-10",
-    "raw_ask": 0.85,
-    "raw_bid": 0.82,
+    "raw_ask": 0.88,
+    "raw_bid": 0.87,
     "side": 1,
     "status": "ok",
     "url": "https://polymarket.us/event/nba-tor-mil-2026-12-10"
+   }
+  }
+ },
+ {
+  "alerted_at": "2026-12-11T02:38:39.478031+00:00",
+  "cid": "0x011dd106f398dc119e946d2be27b036164000000000000000000000000000000",
+  "delay_s": 26,
+  "elite_n": 30,
+  "elite_price": 0.34,
+  "elite_roi": 0.2018,
+  "elite_ts": "2026-12-11T02:38:13+00:00",
+  "elite_usd": 241.74,
+  "elite_wallets": [
+   "0xaacac528e8af87ca25809824b384e169b558f5d5"
+  ],
+  "event_title": "Capitals vs. Kraken",
+  "fill_price": 0.34,
+  "fill_usd_available": 94.85,
+  "grade": "B",
+  "id": "0x011dd106-1-1796956719",
+  "idx": 1,
+  "market_type": "moneyline",
+  "pick": "Kraken",
+  "pnl_100": null,
+  "result": null,
+  "source": "live",
+  "sport": "nhl",
+  "url": "https://polymarket.com/event/nhl-wsh-sea-2026-12-10",
+  "venues": {
+   "kalshi": {
+    "ask": 0.36,
+    "ask_size": 146872.67,
+    "fee": 0.0161,
+    "status": "ok",
+    "team": "Seattle",
+    "ticker": "KXNHLGAME-26DEC10WSHSEA-SEA",
+    "url": "https://kalshi.com/markets/kxnhlgame"
+   },
+   "pmus": {
+    "reason": "404 Client Error: Not Found for url: https://gateway.polymarket.us/v1/events/slug/nhl-wsh-sea-2026-12-10",
+    "status": "not_listed"
    }
   }
  }
