@@ -603,7 +603,25 @@ def summary(rows: list[dict]) -> dict:
             "moved_our_way_pp": round(100 * clv, 2) if clv is not None else None, "moved_n": len(moved)}
 
 
+def dedupe(rows: list[dict]) -> list[dict]:
+    """One row per bet (player, stat, line, side, game): the best-priced app, with the others under "also".
+    The record counts each bet once."""
+    groups: dict = {}
+    for r in rows:
+        groups.setdefault((r["game"], r["player"], r["market"], float(r["line"]), r["side"]), []).append(r)
+    out = []
+    for g in groups.values():
+        g = sorted(g, key=lambda r: (-(r.get("edge") or 0), r.get("found_at") or ""))
+        best = dict(g[0])
+        best["also"] = [{"app_name": r["app_name"], "price": r.get("price"), "edge": r.get("edge"), "kind": r.get("kind")}
+                        for r in g[1:]]
+        out.append(best)
+    return out
+
+
 def site_data(book: list, now: datetime, meta: dict, ladders: list | None = None) -> dict:
+    book = dedupe(book)
+
     def grp(key):
         g: dict = {}
         for r in book:

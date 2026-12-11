@@ -245,3 +245,13 @@ def test_closing_slot_can_be_paused():
     meta = {"slots_done": {"grade": "2026-12-10", "soccer": "2026-12-10", "morning": "2026-12-10", "pretip": "2026-12-10"}}
     assert ev_run.due_slot(t, {}, meta) == "closing"
     assert ev_run.due_slot(t, {"closing": False}, meta) is None
+
+
+def test_dedupe_one_row_per_bet():
+    base = {"game": "A @ B", "player": "X", "market": "player_points", "line": 24.5, "side": "Over", "found_at": "t"}
+    rows = [dict(base, app_name="Kalshi", price=-110, edge=0.04, kind="exchange"),
+            dict(base, app_name="Novig", price=-105, edge=0.06, kind="exchange"),
+            dict(base, side="Under", app_name="Novig", price=100, edge=0.03, kind="exchange")]
+    d = ev.dedupe(rows)
+    over = next(r for r in d if r["side"] == "Over")
+    assert len(d) == 2 and over["app_name"] == "Novig" and over["also"][0]["app_name"] == "Kalshi"

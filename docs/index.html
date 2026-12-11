@@ -547,15 +547,15 @@ function renderEV() {
     ["Expected", r.expected_hit != null ? (r.expected_hit * 100).toFixed(1) + "%" : "–"],
     ["Units", (r.units >= 0 ? "+" : "") + r.units.toFixed(2)],
     ["Moved our way", r.moved_our_way_pp != null ? (r.moved_our_way_pp >= 0 ? "+" : "") + r.moved_our_way_pp.toFixed(1) + " pts" : "–"]]);
-  const apps = ["All", ...new Set(EV.open.map(e => e.app_name))];
+  const apps = ["All", ...new Set(EV.open.flatMap(e => [e.app_name, ...(e.also || []).map(a => a.app_name)]))];
   $("#ev-filter").innerHTML = apps.map(a => `<button class="${a === evApp ? "on" : ""}" data-app="${esc(a)}">${esc(a)}</button>`).join("");
   $("#ev-filter").onclick = e => { const b = e.target.closest("button"); if (b) { evApp = b.dataset.app; renderEV(); } };
-  const open = EV.open.filter(e => evApp === "All" || e.app_name === evApp);
+  const open = EV.open.filter(e => evApp === "All" || e.app_name === evApp || (e.also || []).some(a => a.app_name === evApp));
   $("#ev-open").innerHTML = open.map(e => `<div class="card ${e.grade === "A" ? "alerted" : ""}">
     <div class="top"><span><span class="sport">${esc(e.sport.toUpperCase())}</span> ${esc(e.game)}</span><span>${new Date(e.start).toLocaleString([], {weekday: "short", hour: "numeric", minute: "2-digit"})}</span></div>
     <div class="pick" style="margin-top:10px"><span class="team" style="font-size:24px">${esc(e.player)}</span></div>
     <div class="pick"><span class="px">${esc(pickText(e))}</span><span class="pill ${e.grade === "A" ? "go" : "build"}">${e.kind === "rung" ? "Ladder rung · " : ""}Grade ${e.grade}</span></div>
-    <div class="books" style="margin-top:10px"><span>${e.url ? `<a href="${esc(e.url)}" target="_blank" rel="noopener">${esc(e.app_name)}</a>` : esc(e.app_name)} ${e.kind === "dfs" ? "standard pick" : odds(e.price) + " · " + mult(e.price)}${e.size_usd ? ` <span class="mute">($${Math.round(e.size_usd)} available)</span>` : ""}</span>
+    <div class="books" style="margin-top:10px"><span>${e.url ? `<a href="${esc(e.url)}" target="_blank" rel="noopener">${esc(e.app_name)}</a>` : esc(e.app_name)} ${e.kind === "dfs" ? "standard pick" : odds(e.price) + " · " + mult(e.price)}${e.size_usd ? ` <span class="mute">($${Math.round(e.size_usd)} available)</span>` : ""}</span>${(e.also || []).length ? `<span class="mute" style="font-size:12px"> · also ${e.also.map(a => esc(a.app_name) + " " + (a.kind === "dfs" ? "std" : odds(a.price))).join(", ")}</span>` : ""}
       <span>Fair ${(e.fair_p * 100).toFixed(1)}% (${esc(e.fair_odds)} · ${mult(e.fair_odds)})</span>
       <span class="pos">${e.kind === "dfs" ? "+" + (e.edge * 100).toFixed(1) + " pts vs 54.2%" : "+" + (e.edge * 100).toFixed(1) + "% EV"}</span>
       ${e.fair_now != null ? `<span class="${sign(e.fair_now - e.fair_p)}">fair now ${(e.fair_now * 100).toFixed(1)}%</span>` : ""}</div>
