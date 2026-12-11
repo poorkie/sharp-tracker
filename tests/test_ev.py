@@ -255,3 +255,10 @@ def test_dedupe_one_row_per_bet():
     d = ev.dedupe(rows)
     over = next(r for r in d if r["side"] == "Over")
     assert len(d) == 2 and over["app_name"] == "Novig" and over["also"][0]["app_name"] == "Kalshi"
+
+
+def test_fair_needs_a_sharp_book():
+    soft = {"draftkings": {"Over": -110, "Under": -110}, "betmgm": {"Over": -115, "Under": -105},
+            "bovada": {"Over": -110, "Under": -110}, "williamhill_us": {"Over": -110, "Under": -110}}
+    assert ev.fair_over(soft) is None
+    assert ev.fair_over({**soft, "fanduel": {"Over": -120, "Under": 100}}) is not None

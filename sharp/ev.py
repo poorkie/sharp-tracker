@@ -405,6 +405,9 @@ def novig_fair(novig: dict | None, player: str, mk: str, line: float, start: str
     return [("novig", NOVIG_WEIGHT, o[0] / (o[0] + u[0]), _american(o[0]), _american(u[0]))]
 
 
+SHARP_ANCHORS = {"pinnacle", "fanduel", "circasports"}     # at least one must be in every fair price (Dec 11)
+
+
 def fair_over(books: dict, extra: list | None = None, yes_no: bool = False) -> tuple[float, list] | None:
     """Weighted no-vig chance of the Over from the sharp books at this line."""
     used = list(extra or [])
@@ -417,6 +420,8 @@ def fair_over(books: dict, extra: list | None = None, yes_no: bool = False) -> t
     if len(used) < MIN_BOOKS and not (len(used) >= 2 and any(u[0] == "pinnacle" for u in used)) \
             and not (yes_no and sum(u[1] for u in used) >= 3):
         return None
+    if not any(u[0] in SHARP_ANCHORS for u in used):
+        return None                     # soft books only (DraftKings, BetMGM, Bovada...): no fair price
     p = sum(w * q for _, w, q, _, _ in used) / sum(w for _, w, _, _, _ in used)
     return p, used
 
