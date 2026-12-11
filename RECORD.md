@@ -1,18 +1,18 @@
 # Sharp Tracker: graded record
 
-Updated 2026-12-11 02:50 UTC. Every alert is logged at the price when it fired and graded automatically, losses included. CLV = price at game start minus alert price; consistently positive CLV is the strongest sign of real edge.
+Updated 2026-12-11 03:00 UTC. Every alert is logged at the price when it fired and graded automatically, losses included. CLV = price at game start minus alert price; consistently positive CLV is the strongest sign of real edge.
 
 ## Overall
 | | Record | Units ($100 = 1u) | ROI | Avg CLV | Beat close | Pending |
 |---|---|---|---|---|---|---|
-| All alerts | 73-62 | +5.17u | +3.8% | -0.1¢ | 37% | 10 |
+| All alerts | 75-63 | +6.30u | +4.6% | -0.1¢ | 37% | 7 |
 
 ## By signal
 | | Record | Units ($100 = 1u) | ROI | Avg CLV | Beat close | Pending |
 |---|---|---|---|---|---|---|
 | CONSENSUS | 5-5 | -1.90u | -19.0% | +0.4¢ | 30% | 0 |
 | ELITE | 0-3 | -3.00u | -100.0% | -1.3¢ | 33% | 0 |
-| ELITE_CONSENSUS | 68-54 | +10.07u | +8.2% | -0.1¢ | 37% | 10 |
+| ELITE_CONSENSUS | 70-55 | +11.20u | +9.0% | -0.1¢ | 37% | 7 |
 
 ## By sport
 | | Record | Units ($100 = 1u) | ROI | Avg CLV | Beat close | Pending |
@@ -21,7 +21,7 @@ Updated 2026-12-11 02:50 UTC. Every alert is logged at the price when it fired a
 | CBB | 0-1 | -1.00u | -100.0% | +0.0¢ | 0% | 0 |
 | CFB | 1-0 | +1.60u | +159.7% | +4.0¢ | 100% | 0 |
 | DOTA2 | 1-3 | -2.54u | -63.5% | -0.2¢ | 0% | 0 |
-| NBA | 44-33 | +10.45u | +13.6% | -0.1¢ | 49% | 8 |
+| NBA | 46-34 | +11.58u | +14.5% | -0.0¢ | 49% | 5 |
 | NFL | 16-15 | -2.70u | -8.7% | -0.0¢ | 26% | 0 |
 | NHL | 10-10 | -1.60u | -8.0% | -0.7¢ | 10% | 2 |
 
@@ -32,13 +32,13 @@ Updated 2026-12-11 02:50 UTC. Every alert is logged at the price when it fired a
 | 2026-12-11 00:10 | NBA | [Pelicans: Pelicans vs. Nets](https://polymarket.com/event/nba-nop-bkn-2026-12-10) | 0.51 | 0.51 | 52% | 3 / $17,758 | pending |
 | 2026-12-10 23:40 | NHL | [Wild: Wild vs. Blue Jackets](https://polymarket.com/event/nhl-min-cbj-2026-12-10) | 0.55 | 0.55 | 55% | 3 / $4,629 | pending |
 | 2026-12-10 23:40 | NBA | [Pistons: Pistons vs. 76ers](https://polymarket.com/event/nba-det-phi-2026-12-10) | 0.35 | 0.35 | 37% | 8 / $3,747 | pending |
-| 2026-12-10 23:30 | NBA | [Under 214.5: Pistons vs. 76ers](https://polymarket.com/event/nba-det-phi-2026-12-10) | 0.51 | 0.51 | – | 4 / $2,008 | pending |
+| 2026-12-10 23:30 | NBA | [Under 214.5: Pistons vs. 76ers](https://polymarket.com/event/nba-det-phi-2026-12-10) | 0.51 | 0.51 | – | 4 / $2,008 | WIN (+98) |
 | 2026-12-10 23:20 | NHL | [Blues: Blues vs. Utah](https://polymarket.com/event/nhl-stl-utah-2026-12-10) | 0.41 | 0.40 | 42% | 3 / $2,747 | pending |
 | 2026-12-10 23:20 | NBA | [Cavaliers +1.5: Cavaliers vs. Heat](https://polymarket.com/event/nba-cle-mia-2026-12-10) | 0.51 | 0.47 | – | 4 / $2,585 | pending |
 | 2026-12-10 21:50 | NBA | [Under 237.5: Cavaliers vs. Heat](https://polymarket.com/event/nba-cle-mia-2026-12-10) | 0.62 | 0.57 | – | 3 / $4,405 | pending |
-| 2026-12-10 21:50 | NBA | [Over 221.5: Bulls vs. Magic](https://polymarket.com/event/nba-chi-orl-2026-12-10) | 0.48 | 0.48 | – | 5 / $2,037 | pending |
+| 2026-12-10 21:50 | NBA | [Over 221.5: Bulls vs. Magic](https://polymarket.com/event/nba-chi-orl-2026-12-10) | 0.48 | 0.48 | – | 5 / $2,037 | LOSS (-100) |
 | 2026-12-10 14:20 | DOTA2 | [1win: Dota 2: Team Yandex vs 1win (BO3) - DreamLeague Playoffs](https://polymarket.com/event/dota2-ty-1win-2026-12-10) | 0.23 | 0.23 | – | 3 / $2,102 | LOSS (-100) |
-| 2026-12-10 13:10 | NBA | [Pistons +4.5: Pistons vs. 76ers](https://polymarket.com/event/nba-det-phi-2026-12-10) | 0.47 | 0.51 | – | 4 / $4,164 | pending |
+| 2026-12-10 13:10 | NBA | [Pistons +4.5: Pistons vs. 76ers](https://polymarket.com/event/nba-det-phi-2026-12-10) | 0.47 | 0.51 | – | 4 / $4,164 | WIN (+115) |
 | 2026-12-09 13:20 | DOTA2 | [DO KONCA: Dota 2: Team Yandex vs DO KONCA (BO3) - DreamLeague Playoffs](https://polymarket.com/event/dota2-ty-konca-2026-12-09) | 0.12 | 0.10 | – | 3 / $2,564 | LOSS (-100) |
 | 2026-12-09 00:50 | NHL | [Flames: Predators vs. Flames](https://polymarket.com/event/nhl-nsh-cal-2026-12-08) | 0.41 | 0.41 | 43% | 3 / $2,914 | WIN (+141) |
 | 2026-12-08 23:40 | NHL | [Jets: Flyers vs. Jets](https://polymarket.com/event/nhl-phi-wpg-2026-12-08) | 0.53 | 0.53 | 53% | 3 / $4,701 | WIN (+90) |

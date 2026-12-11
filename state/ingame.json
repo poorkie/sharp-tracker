@@ -13415,9 +13415,9 @@
   "idx": 1,
   "market_type": "moneyline",
   "pick": "Hornets",
-  "pnl_100": null,
+  "pnl_100": -100.0,
   "replaced_scan_fill": 0.33,
-  "result": null,
+  "result": "LOSS",
   "source": "live",
   "sport": "nba",
   "url": "https://polymarket.com/event/nba-nyk-cha-2026-12-10",
@@ -13426,6 +13426,7 @@
     "ask": 0.38,
     "ask_size": 12334.58,
     "fee": 0.0165,
+    "pnl_100": -100.0,
     "status": "ok",
     "team": "Charlotte",
     "ticker": "KXNBAGAME-26DEC10NYKCHA-CHA",
@@ -13988,6 +13989,52 @@
    "pmus": {
     "reason": "404 Client Error: Not Found for url: https://gateway.polymarket.us/v1/events/slug/nhl-wsh-sea-2026-12-10",
     "status": "not_listed"
+   }
+  }
+ },
+ {
+  "alerted_at": "2026-12-11T03:00:30.474085+00:00",
+  "cid": "0x1475b3de8098cb5d7c2ba889465cde091e32bbbdafa80b75896ab9635a1ab235",
+  "delay_s": -18,
+  "elite_n": 904,
+  "elite_price": 0.68,
+  "elite_roi": 0.1058,
+  "elite_ts": "2026-12-11T03:00:48+00:00",
+  "elite_usd": 2040.0,
+  "elite_wallets": [
+   "0xf9dcbb0a9b740625738cdd7cf83db99c7deaaba7"
+  ],
+  "event_title": "Jazz vs. Lakers",
+  "fill_price": 0.68,
+  "fill_usd_available": 23660.91,
+  "grade": "B",
+  "id": "0x1475b3de-1-1796958030",
+  "idx": 1,
+  "market_type": "moneyline",
+  "pick": "Lakers",
+  "pnl_100": null,
+  "result": null,
+  "sport": "nba",
+  "url": "https://polymarket.com/event/nba-uta-lal-2026-12-10",
+  "venues": {
+   "kalshi": {
+    "ask": 0.68,
+    "ask_size": 333289.47,
+    "fee": 0.0152,
+    "status": "ok",
+    "team": "Los Angeles L",
+    "ticker": "KXNBAGAME-26DEC10UTALAL-LAL",
+    "url": "https://kalshi.com/markets/kxnbagame"
+   },
+   "pmus": {
+    "ask": 0.69,
+    "fee": 0.0203,
+    "market": "aec-nba-uta-lal-2026-12-10",
+    "raw_ask": 0.32,
+    "raw_bid": 0.31,
+    "side": 1,
+    "status": "ok",
+    "url": "https://polymarket.us/event/nba-uta-lal-2026-12-10"
    }
   }
  }
