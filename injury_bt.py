@@ -1,7 +1,8 @@
 """Injury-bump ladders backtest (Kalshi, this season).
 
 When a team's top option is out (NFL: most receptions per game; NBA: most points
-per game), do teammates' Kalshi Over ladders (6+, 7+, 8+ ...) hit more often than
+per game), do teammates' Kalshi Over ladders (all teammates, only the next man up, or only
+the teammate whose numbers jumped most in past games without the star) (6+, 7+, 8+ ...) hit more often than
 their prices said? Prices ~30 min before kickoff/tip, when inactives are known.
 
   - bump game: the top option (3+ games played, in most of the team's games) is not
@@ -104,8 +105,20 @@ def bumps(logs, sport):
             if star in present:
                 continue
             fresh = any(star in pl for _, _, pl in before[-2:])
+            mates = [nm for nm in present if nm != star]
+            # next man up: the best remaining option by season numbers
+            ranked = sorted(((a, nm) for a, nm in cands if nm != star and nm in present), reverse=True)
+            next_up = ranked[0][1] if ranked else None
+            # biggest past jump without the star (2+ earlier games without him)
+            jumps = []
+            for nm in mates:
+                w = [pl[nm][stat] for _, _, pl in before if nm in pl and star not in pl and pl[nm].get(stat) is not None]
+                wi = [pl[nm][stat] for _, _, pl in before if nm in pl and star in pl and pl[nm].get(stat) is not None]
+                if len(w) >= 2 and len(wi) >= 3:
+                    jumps.append((sum(w) / len(w) - sum(wi) / len(wi), nm))
+            best_jump = max(jumps)[1] if jumps and max(jumps)[0] > 0 else None
             out.append({"team": team, "game": game, "date": date, "star": star, "star_avg": round(avg, 1),
-                        "fresh": fresh, "mates": [nm for nm in present if nm != star]})
+                        "fresh": fresh, "mates": mates, "next_up": next_up, "best_jump": best_jump})
     return out
 
 
@@ -197,6 +210,7 @@ def main():
                         continue
                     cost = ask + FEE * ask * (1 - ask)
                     rows.append({"sport": sport, "market": mk, "kind": kind, "fresh": b["fresh"], "player": key[0],
+                                 "next_up": key[0] == b.get("next_up"), "best_jump": key[0] == b.get("best_jump"),
                                  "game": key[1], "star": b["star"], "line": float(m["floor_strike"]), "cost": cost,
                                  "win": m["result"] == "yes", "actual": r.get(mk)})
         print(sport, "rung bets so far", len(rows))
@@ -249,6 +263,11 @@ def report(rows, summary, now):
                   "| Group | Rung bets | Hit | Needed | Flat | By price | Equal to-win | z |", "|---|---|---|---|---|---|---|---|"]
             for name, sel in (("Teammates, star out (all)", lambda r: r["kind"] == "bump"),
                               ("Teammates, star out (fresh news)", lambda r: r["kind"] == "bump" and r["fresh"]),
+                              ("**Next man up only**, star out", lambda r: r["kind"] == "bump" and r["next_up"]),
+                              ("**Next man up only**, fresh news", lambda r: r["kind"] == "bump" and r["next_up"] and r["fresh"]),
+                              ("**Biggest past jump only**, star out", lambda r: r["kind"] == "bump" and r["best_jump"]),
+                              ("**Biggest past jump only**, fresh news", lambda r: r["kind"] == "bump" and r["best_jump"] and r["fresh"]),
+                              ("Next man up, star playing (control)", lambda r: r["kind"] == "control" and r["next_up"]),
                               ("Same teammates, star playing (control)", lambda r: r["kind"] == "control")):
                 L.append(line(name, [r for r in rr if sel(r)]))
             fresh = [r for r in rr if r["kind"] == "bump" and r["fresh"]]
@@ -259,6 +278,8 @@ def report(rows, summary, now):
     allb = [r for r in rows if r["kind"] == "bump" and r["fresh"]]
     L += ["## All fresh star-out ladders together", "", "| Group | Rung bets | Hit | Needed | Flat | By price | Equal to-win | z |",
           "|---|---|---|---|---|---|---|---|", line("All sports, fresh", allb),
+          line("All sports, next man up (star out)", [r for r in rows if r["kind"] == "bump" and r["next_up"]]),
+          line("All sports, biggest past jump (star out)", [r for r in rows if r["kind"] == "bump" and r["best_jump"]]),
           line("All sports, control", [r for r in rows if r["kind"] == "control"]), ""]
     # whole ladders that hit top to bottom
     lad = defaultdict(list)
