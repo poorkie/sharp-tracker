@@ -13316,8 +13316,8 @@
   "idx": 0,
   "market_type": "moneyline",
   "pick": "Lamar Cardinals",
-  "pnl_100": null,
-  "result": null,
+  "pnl_100": -100.0,
+  "result": "LOSS",
   "source": "live",
   "sport": "cbb",
   "url": "https://polymarket.com/event/cbb-lamar-port-2026-12-10",
@@ -13326,6 +13326,7 @@
     "ask": 0.54,
     "ask_size": 222.11,
     "fee": 0.0174,
+    "pnl_100": -100.0,
     "status": "ok",
     "team": "Lamar",
     "ticker": "KXNCAAMBGAME-26DEC10LAMPORT-LAM",
@@ -13335,6 +13336,7 @@
     "ask": 0.53,
     "fee": 0.0237,
     "market": "aec-cbb-lamar-port-2026-12-10",
+    "pnl_100": -100.0,
     "raw_ask": 0.53,
     "raw_bid": 0.52,
     "side": 0,
@@ -13709,6 +13711,100 @@
    "pmus": {
     "reason": "404 Client Error: Not Found for url: https://gateway.polymarket.us/v1/events/slug/nba-nop-bkn-2026-12-10",
     "status": "not_listed"
+   }
+  }
+ },
+ {
+  "alerted_at": "2026-12-11T01:07:06.445086+00:00",
+  "cid": "0x6b6498e383cd73bd549a39bd6dd9645e1761991e33d449e9db195475e19f651a",
+  "delay_s": 20,
+  "elite_n": 87,
+  "elite_price": 0.36,
+  "elite_roi": 0.0909,
+  "elite_ts": "2026-12-11T01:06:46+00:00",
+  "elite_usd": 646.81,
+  "elite_wallets": [
+   "0xc29198ad764bd6adaf7bb971a3757a689ece5d74"
+  ],
+  "event_title": "Pacers vs. Wizards",
+  "fill_price": 0.36,
+  "fill_usd_available": 3709.53,
+  "grade": "B",
+  "id": "0x6b6498e3-1-1796951226",
+  "idx": 1,
+  "market_type": "moneyline",
+  "pick": "Wizards",
+  "pnl_100": null,
+  "result": null,
+  "source": "live",
+  "sport": "nba",
+  "url": "https://polymarket.com/event/nba-ind-was-2026-12-10",
+  "venues": {
+   "kalshi": {
+    "ask": 0.35,
+    "ask_size": 47739.15,
+    "fee": 0.0159,
+    "status": "ok",
+    "team": "Washington",
+    "ticker": "KXNBAGAME-26DEC10INDWAS-WAS",
+    "url": "https://kalshi.com/markets/kxnbagame"
+   },
+   "pmus": {
+    "ask": 0.41,
+    "fee": 0.023,
+    "market": "aec-nba-ind-was-2026-12-10",
+    "raw_ask": 0.6,
+    "raw_bid": 0.59,
+    "side": 1,
+    "status": "ok",
+    "url": "https://polymarket.us/event/nba-ind-was-2026-12-10"
+   }
+  }
+ },
+ {
+  "alerted_at": "2026-12-11T01:12:10.615197+00:00",
+  "cid": "0x81629bc8c145aa7405e338aefce04580106807c93e6aa1992e360d49caf26da2",
+  "delay_s": 300,
+  "elite_n": 315,
+  "elite_price": 0.78,
+  "elite_roi": 0.2414,
+  "elite_ts": "2026-12-11T01:07:10+00:00",
+  "elite_usd": 1542.55,
+  "elite_wallets": [
+   "0x0d6a1ada6d7ff785ab4b7263d9ce8e2baa85aa98"
+  ],
+  "event_title": "Iowa State Cyclones vs. Iowa Hawkeyes",
+  "fill_price": 0.74,
+  "fill_usd_available": 866.94,
+  "grade": "B",
+  "id": "0x81629bc8-0-1796951530",
+  "idx": 0,
+  "market_type": "moneyline",
+  "pick": "Iowa State Cyclones",
+  "pnl_100": null,
+  "result": null,
+  "source": "live",
+  "sport": "cbb",
+  "url": "https://polymarket.com/event/cbb-iowast-iowa-2026-12-10",
+  "venues": {
+   "kalshi": {
+    "ask": 0.74,
+    "ask_size": 4036.91,
+    "fee": 0.0135,
+    "status": "ok",
+    "team": "Iowa St.",
+    "ticker": "KXNCAAMBGAME-26DEC10ISUIOWA-ISU",
+    "url": "https://kalshi.com/markets/kxncaambgame"
+   },
+   "pmus": {
+    "ask": 0.76,
+    "fee": 0.0173,
+    "market": "aec-cbb-iowast-iowa-2026-12-10",
+    "raw_ask": 0.76,
+    "raw_bid": 0.75,
+    "side": 0,
+    "status": "ok",
+    "url": "https://polymarket.us/event/cbb-iowast-iowa-2026-12-10"
    }
   }
  }
