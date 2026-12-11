@@ -220,7 +220,7 @@ def main():
             meta.setdefault("scans", []).append({"at": now.isoformat(), "sport": sport, **info})
             meta["scans"] = meta["scans"][-200:]
             found = ev.find(events, now, novig, kalshi, pmus)
-            if not args.closing:
+            if not args.closing and cfg.get("parlays", True):
                 try:
                     plegs += parlay.candidates(events, novig)
                 except Exception as ex:
@@ -252,9 +252,10 @@ def main():
             log.info("parlays: %d candidate legs (%d strong), %d tickets, %d new",
                      len(plegs), sum(l["strong"] for l in plegs), len(tickets), len(new_t))
             parlay_alert(new_t, pstate, cfg)
-        near = parlay.near_miss(plegs) if plegs else []
-        save("parlays.json", pstate)
-        (ROOT / "docs" / "parlay.json").write_text(json.dumps(parlay.site_all(pstate, now, near), indent=1))
+        if cfg.get("parlays", True):
+            near = parlay.near_miss(plegs) if plegs else []
+            save("parlays.json", pstate)
+            (ROOT / "docs" / "parlay.json").write_text(json.dumps(parlay.site_all(pstate, now, near), indent=1))
     except Exception:
         log.exception("parlay builder failed (props scan unaffected)")
 

@@ -190,6 +190,7 @@ ev:
   hours_ahead: 14            # props for games starting in the next 14 hours
   max_events: 20
   reserve_credits: 1500       # never spend the Odds API balance below this
+  parlays: false              # PrizePicks / Underdog parlay builder (tabs removed Dec 11)
   daily_credit_cap: 1000      # odds credits per day (Central time); later slots that day are skipped
   backfill_days: {nba: 50, nfl: 100}   # whole season so far (matchup stats need it)
   # First TD / anytime TD (NFL) and first basket (NBA): website tabs only,
