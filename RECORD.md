@@ -1,6 +1,6 @@
 # Sharp Tracker: graded record
 
-Updated 2026-12-11 22:10 UTC. Every alert is logged at the price when it fired and graded automatically, losses included. CLV = price at game start minus alert price; consistently positive CLV is the strongest sign of real edge.
+Updated 2026-12-11 22:20 UTC. Every alert is logged at the price when it fired and graded automatically, losses included. CLV = price at game start minus alert price; consistently positive CLV is the strongest sign of real edge.
 
 ## Overall
 | | Record | Units ($100 = 1u) | ROI | Avg CLV | Beat close | Pending |
@@ -28,7 +28,7 @@ Updated 2026-12-11 22:10 UTC. Every alert is logged at the price when it fired a
 ## Last 50 alerts
 | Alerted (UTC) | Sport | Pick | Entry | Close | Books fair | Sharps | Result |
 |---|---|---|---|---|---|---|---|
-| 2026-12-11 16:40 | NHL | [Rangers: Rangers vs. Red Wings](https://polymarket.com/event/nhl-nyr-det-2026-12-11) | 0.46 | 0.46 | 47% | 4 / $3,323 | pending |
+| 2026-12-11 16:40 | NHL | [Rangers: Rangers vs. Red Wings](https://polymarket.com/event/nhl-nyr-det-2026-12-11) | 0.46 | 0.47 | 47% | 4 / $3,323 | pending |
 | 2026-12-11 00:40 | NBA | [Over 233.5: Nuggets vs. Warriors](https://polymarket.com/event/nba-den-gsw-2026-12-10) | 0.49 | 0.53 | – | 3 / $10,199 | WIN (+102) |
 | 2026-12-11 00:10 | NBA | [Pelicans: Pelicans vs. Nets](https://polymarket.com/event/nba-nop-bkn-2026-12-10) | 0.51 | 0.51 | 52% | 3 / $17,758 | LOSS (-100) |
 | 2026-12-10 23:40 | NHL | [Wild: Wild vs. Blue Jackets](https://polymarket.com/event/nhl-min-cbj-2026-12-10) | 0.55 | 0.55 | 55% | 3 / $4,629 | LOSS (-100) |
