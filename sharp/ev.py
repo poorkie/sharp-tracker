@@ -37,7 +37,7 @@ SPORTS = {
             "markets": ["player_pass_yds", "player_rush_yds", "player_reception_yds", "player_receptions",
                         "player_anytime_td"]},
 }
-REGIONS = "us,us_dfs,us_ex,eu"
+REGIONS = "us,us_ex,eu"          # us_dfs (PrizePicks / Underdog / Pick6) dropped Dec 11 to save credits
 STAT_NAME = {"player_points": "Points", "player_rebounds": "Rebounds", "player_assists": "Assists",
              "player_threes": "3-Pointers", "player_points_rebounds_assists": "Pts+Reb+Ast",
              "player_pass_yds": "Pass Yds", "player_rush_yds": "Rush Yds",

@@ -236,3 +236,12 @@ def test_espn_td_sum(monkeypatch):
     assert b[espn.norm("Bijan Robinson")]["player_anytime_td"] == 2
     assert b[espn.norm("Drake London")]["player_anytime_td"] == 0
     assert b[espn.norm("Kirk Cousins")]["player_anytime_td"] == 0   # passing TDs don't count
+
+
+def test_closing_slot_can_be_paused():
+    from datetime import datetime, timezone
+    import ev_run
+    t = datetime(2026, 12, 11, 0, 40, tzinfo=timezone.utc)          # 6:40pm Central: closing window
+    meta = {"slots_done": {"grade": "2026-12-10", "soccer": "2026-12-10", "morning": "2026-12-10", "pretip": "2026-12-10"}}
+    assert ev_run.due_slot(t, {}, meta) == "closing"
+    assert ev_run.due_slot(t, {"closing": False}, meta) is None

@@ -39,6 +39,8 @@ def due_slot(now: datetime, cfg: dict, meta: dict) -> str | None:
     mins = ct.hour * 60 + ct.minute
     done = meta.get("slots_done", {})
     for name, h1, m1, h2, m2 in cfg.get("slots") and [tuple(x) for x in cfg["slots"]] or SLOTS:
+        if name == "closing" and not cfg.get("closing", True):
+            continue                            # closing-line check paused (config ev.closing)
         if h1 * 60 + m1 <= mins <= h2 * 60 + m2 and done.get(name) != ct.date().isoformat():
             return name
     return None
