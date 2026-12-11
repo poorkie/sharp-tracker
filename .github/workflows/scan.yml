@@ -47,6 +47,13 @@ jobs:
           ODDS_API_KEY: ${{ secrets.ODDS_API_KEY }}
         timeout-minutes: 9
         run: python ev_run.py --auto
+      - name: Ladder Challenge practice ($10 -> $1K / $10K, no money)
+        continue-on-error: true
+        timeout-minutes: 3
+        env:
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+          ODDS_API_KEY: ${{ secrets.ODDS_API_KEY }}
+        run: python climb_run.py
       - name: Weather unders practice tracker (no money, no credits)
         continue-on-error: true
         timeout-minutes: 3

@@ -1,0 +1,84 @@
+from datetime import datetime, timedelta, timezone
+
+from sharp import climb
+
+NOW = datetime(2026, 12, 11, 15, 0, tzinfo=timezone.utc)
+START = (NOW + timedelta(hours=5)).isoformat().replace("+00:00", "Z")
+
+
+def _game(pin_home=-120, pin_away=104, nv_home=-108, nv_away=-112, total=(227.5, -105, -115), nv_total=(227.5, 100, -125)):
+    def bk(key, h, a, t):
+        return {"key": key, "markets": [
+            {"key": "h2h", "outcomes": [{"name": "Celtics", "price": h}, {"name": "Knicks", "price": a}]},
+            {"key": "totals", "outcomes": [{"name": "Over", "price": t[1], "point": t[0]},
+                                           {"name": "Under", "price": t[2], "point": t[0]}]}]}
+    return {"id": "g1", "sport_key": "basketball_nba", "commence_time": START, "home_team": "Celtics", "away_team": "Knicks",
+            "bookmakers": [bk("pinnacle", pin_home, pin_away, total), bk("novig", nv_home, nv_away, nv_total),
+                           bk("draftkings", -200, 170, total)]}
+
+
+def test_candidates_band_and_edge():
+    c = climb.candidates([_game()], NOW)
+    names = [(x["label"], x["book"]) for x in c]
+    # Pinnacle Celtics -120 / +104 -> ~53.6% fair; Novig -108 = 51.9% to pay: +3% edge, in band
+    assert ("Celtics to win", "novig") in names
+    assert all(x["book"] in climb.BOOKS for x in c)                  # never DraftKings
+    assert all(climb.LO <= x["price"] <= -100 or 100 <= x["price"] <= climb.HI for x in c)
+    assert all(x["ev"] >= climb.MIN_EV for x in c)
+    assert c == sorted(c, key=lambda x: (-x["fair"], -x["ev"]))
+    # Novig Over 227.5 +100 vs Pinnacle fair ~48.9%: negative, not listed
+    assert ("Over 227.5", "novig") not in names
+
+
+def test_out_of_band_and_started():
+    assert climb.candidates([_game(nv_home=-150, nv_away=125)], NOW) == [] or all(
+        x["label"] != "Celtics to win" for x in climb.candidates([_game(nv_home=-150, nv_away=125)], NOW))
+    g = _game()
+    g["commence_time"] = (NOW + timedelta(minutes=5)).isoformat()
+    assert climb.candidates([g], NOW) == []
+
+
+def test_fee_lowers_payout():
+    assert climb.cost_dec("polymarket_us", 100) < climb.cost_dec("novig", 100) == 2.0
+
+
+def test_settle():
+    st = {"home": "Celtics", "away": "Knicks"}
+    sc = {"completed": True, "scores": [{"name": "Celtics", "score": "110"}, {"name": "Knicks", "score": "104"}]}
+    assert climb.settle({**st, "market": "h2h", "name": "Celtics"}, sc) == "WIN"
+    assert climb.settle({**st, "market": "h2h", "name": "Knicks"}, sc) == "LOSS"
+    assert climb.settle({**st, "market": "spreads", "name": "Knicks", "point": 6.0}, sc) == "PUSH"
+    assert climb.settle({**st, "market": "spreads", "name": "Celtics", "point": -5.5}, sc) == "WIN"
+    assert climb.settle({**st, "market": "totals", "name": "Under", "point": 213.5}, sc) == "LOSS"
+    assert climb.settle({**st, "market": "totals", "name": "Over", "point": 213.5}, sc) == "WIN"
+    assert climb.settle({**st, "market": "h2h", "name": "Celtics"}, {"completed": False}) is None
+
+
+def test_climb_flow(monkeypatch):
+    def game_at(now):
+        g = _game()
+        g["commence_time"] = (now + timedelta(hours=5)).isoformat()
+        return g
+    monkeypatch.setattr(climb, "look", lambda key, now, sports=None: (climb.candidates([game_at(now)], now), 9000))
+    sent = []
+    st = {}
+    assert climb.run(st, NOW, "k", lambda t, b: sent.append(t))
+    a = st["attempts"][-1]
+    s1 = a["steps"][0]
+    assert s1["stake"] == 10.0 and s1["result"] is None and "step 1" in sent[0]
+    assert not climb.run(st, NOW + timedelta(minutes=30), "k")          # riding, game not over: nothing
+    win = {"id": "g1", "completed": True, "scores": [{"name": "Celtics", "score": "110"}, {"name": "Knicks", "score": "100"}]}
+    monkeypatch.setattr(climb, "scores", lambda key, sk: [win])
+    later = NOW + timedelta(hours=8)
+    climb.run(st, later, "k")
+    assert s1["result"] == "WIN" and a["bank"] == round(10 * s1["dec"], 2) and a["status"] == "climbing"
+    climb.run(st, later + timedelta(hours=2), "k")                     # next step rolls the whole bank
+    assert a["steps"][1]["stake"] == a["bank"]
+    lose = {"id": "g1", "completed": True, "scores": [{"name": "Celtics", "score": "90"}, {"name": "Knicks", "score": "100"}]}
+    monkeypatch.setattr(climb, "scores", lambda key, sk: [lose])
+    climb.run(st, later + timedelta(hours=10), "k")
+    assert a["status"] == "busted" and a["bank"] == 0
+    climb.run(st, later + timedelta(hours=11), "k")                    # a fresh $10 climb
+    assert st["attempts"][-1]["n"] == 2 and st["attempts"][-1]["steps"][0]["stake"] == 10.0
+    sd = climb.site_data(st, later + timedelta(hours=11))
+    assert sd["stats"]["climbs"] == 1 and sd["stats"]["longest"] == 1 and sd["current"]["n"] == 2
