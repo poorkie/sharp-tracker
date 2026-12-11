@@ -1,0 +1,99 @@
+{
+ "updated": "2026-12-11T12:07:48.302072+00:00",
+ "start": 10.0,
+ "goals": [
+  100.0,
+  1000.0,
+  10000.0
+ ],
+ "band": [
+  -115,
+  115
+ ],
+ "min_ev": 0.01,
+ "current": {
+  "n": 1,
+  "started": "2026-12-11T12:07:48.302072+00:00",
+  "steps": [
+   {
+    "event_id": "adf01c25c0ca7bdb5fbf0f78b54f5fe9",
+    "sport_key": "basketball_ncaab",
+    "game": "Wyoming Cowboys @ Colorado St Rams",
+    "home": "Colorado St Rams",
+    "away": "Wyoming Cowboys",
+    "start": "2026-12-12T01:00:00Z",
+    "market": "h2h",
+    "name": "Colorado St Rams",
+    "point": null,
+    "label": "Colorado St Rams to win",
+    "book": "novig",
+    "book_name": "Novig",
+    "price": 108,
+    "dec": 2.08,
+    "fair": 0.4889,
+    "ev": 0.0168,
+    "stake": 10.0,
+    "to_win": 20.8,
+    "placed_at": "2026-12-11T12:07:48.302072+00:00",
+    "result": null
+   }
+  ],
+  "status": "climbing",
+  "bank": 10.0,
+  "peak": 10.0,
+  "goals": []
+ },
+ "history": [],
+ "stats": {
+  "climbs": 0,
+  "steps_graded": 0,
+  "step_wins": 0,
+  "expected_wins": 0,
+  "spent": 10.0,
+  "reached": {
+   "$100": 0,
+   "$1,000": 0,
+   "$10,000": 0
+  },
+  "best_peak": 10.0,
+  "longest": 0
+ },
+ "next_look": [
+  {
+   "event_id": "adf01c25c0ca7bdb5fbf0f78b54f5fe9",
+   "sport_key": "basketball_ncaab",
+   "game": "Wyoming Cowboys @ Colorado St Rams",
+   "home": "Colorado St Rams",
+   "away": "Wyoming Cowboys",
+   "start": "2026-12-12T01:00:00Z",
+   "market": "h2h",
+   "name": "Colorado St Rams",
+   "point": null,
+   "label": "Colorado St Rams to win",
+   "book": "novig",
+   "book_name": "Novig",
+   "price": 108,
+   "dec": 2.08,
+   "fair": 0.4889,
+   "ev": 0.0168
+  },
+  {
+   "event_id": "adf01c25c0ca7bdb5fbf0f78b54f5fe9",
+   "sport_key": "basketball_ncaab",
+   "game": "Wyoming Cowboys @ Colorado St Rams",
+   "home": "Colorado St Rams",
+   "away": "Wyoming Cowboys",
+   "start": "2026-12-12T01:00:00Z",
+   "market": "spreads",
+   "name": "Wyoming Cowboys",
+   "point": -1.5,
+   "label": "Wyoming Cowboys -1.5",
+   "book": "novig",
+   "book_name": "Novig",
+   "price": 111,
+   "dec": 2.11,
+   "fair": 0.4878,
+   "ev": 0.0293
+  }
+ ]
+}
