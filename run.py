@@ -340,6 +340,12 @@ def main():
         if entry.get("max_prob") is None and max_prob is not None:
             entry["max_prob"] = max_prob
         ledger.apply_grade(entry)
+        if not is_update and entry["grade"] not in cfg["consensus"].get("keep_grades", ["A", "B"]):
+            # Dropped grade (Grade B since Dec 11): don't record or alert it, and
+            # don't mark it sent, so it can come back as Grade A if the price improves.
+            book.remove(entry)
+            log.info("skip %s: Grade %s (%s)", sig["outcome"], entry["grade"], "; ".join(entry.get("grade_why") or []))
+            continue
         title = f"Grade {grades_mod.label(entry)} · " + title
         if is_update:
             title = "UPDATE · " + title

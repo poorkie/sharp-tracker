@@ -92,6 +92,9 @@ consensus:
   # ...and sharp money on the OTHER side is at most this fraction
   # of the money on our side (0.35 = 35%).
   max_opposing_ratio: 0.35
+  # Pre-game grades that become picks. Grade B dropped Dec 11, 2026:
+  # 4-4, -2.1 units live (Dec 2-11) while Grade A was 31-23, +9.8.
+  keep_grades: [A]
 
 single_elite:
   # Also alert when one ELITE wallet makes a big bet on its own.

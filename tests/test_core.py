@@ -586,3 +586,9 @@ def test_grading_skips_near_zero_cost_positions_and_needs_stake():
     assert grading.bets_from_positions(rows, sports, True) == []
     real = [dict(r, avg_price=0.45) for r in rows]
     assert len(grading.bets_from_positions(real, sports, True)) == 60
+
+
+def test_live_config_drops_pregame_grade_b():
+    import yaml, pathlib
+    cfg = yaml.safe_load((pathlib.Path(__file__).parent.parent / "config.yaml").read_text())
+    assert cfg["consensus"]["keep_grades"] == ["A"]
