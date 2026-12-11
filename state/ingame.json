@@ -14718,13 +14718,14 @@
   "elite_price": 0.6641,
   "elite_roi": 0.2278,
   "elite_ts": "2026-12-11T15:12:58+00:00",
-  "elite_usd": 13196.11,
+  "elite_usd": 13486.73,
   "elite_wallets": [
    "0x80bac5c17aec3f5b3d0f01166b639cd453a02e78",
    "0xe16d3f2a5807999b358affd9445c3a09e45e5e30",
    "0x0d6a1ada6d7ff785ab4b7263d9ce8e2baa85aa98",
    "0xecc1a819084d80c7e53191eb2a59c1f6c2589717",
-   "0x5b100dbef7ec223acf02717598789ef90b679659"
+   "0x5b100dbef7ec223acf02717598789ef90b679659",
+   "0x076daa87c4fe1a85402a9b6b8e0a866224388d4c"
   ],
   "event_title": "Dota 2: Team Spirit vs LGD Gaming (BO3) - DreamLeague Playoffs",
   "fill_price": 0.61,
@@ -14800,6 +14801,53 @@
    "pmus": {
     "reason": "404 Client Error: Not Found for url: https://gateway.polymarket.us/v1/events/slug/dota2-ts8-lgd-2026-12-11",
     "status": "not_listed"
+   }
+  }
+ },
+ {
+  "alerted_at": "2026-12-11T17:24:10.696822+00:00",
+  "cid": "0x7ceab8086db7133210f1646a514307de530a7f8ae285bf00894c0b80aef368be",
+  "delay_s": 217,
+  "elite_n": 198,
+  "elite_price": 0.34,
+  "elite_roi": 0.2175,
+  "elite_ts": "2026-12-11T17:20:33+00:00",
+  "elite_usd": 250.0,
+  "elite_wallets": [
+   "0xe2160eb837cd17de5915d460b1d69b5ba2ac7448"
+  ],
+  "event_title": "Denver Pioneers vs. UTSA Roadrunners",
+  "fill_price": 0.24,
+  "fill_usd_available": 518.37,
+  "grade": "B",
+  "id": "0x7ceab808-1-1797009850",
+  "idx": 1,
+  "market_type": "moneyline",
+  "pick": "UTSA Roadrunners",
+  "pnl_100": null,
+  "result": null,
+  "source": "live",
+  "sport": "cbb",
+  "url": "https://polymarket.com/event/cbb-den-utsa-2026-12-11",
+  "venues": {
+   "kalshi": {
+    "ask": 0.24,
+    "ask_size": 42403.03,
+    "fee": 0.0128,
+    "status": "ok",
+    "team": "UTSA",
+    "ticker": "KXNCAAMBGAME-26DEC11DENUTSA-UTSA",
+    "url": "https://kalshi.com/markets/kxncaambgame"
+   },
+   "pmus": {
+    "ask": 0.24,
+    "fee": 0.0173,
+    "market": "aec-cbb-den-utsa-2026-12-11",
+    "raw_ask": 0.77,
+    "raw_bid": 0.76,
+    "side": 1,
+    "status": "ok",
+    "url": "https://polymarket.us/event/cbb-den-utsa-2026-12-11"
    }
   }
  }
