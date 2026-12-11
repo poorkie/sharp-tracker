@@ -18,7 +18,7 @@ concurrency:
 jobs:
   scan:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 25
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -38,17 +38,21 @@ jobs:
           SMTP_PASS: ${{ secrets.SMTP_PASS }}
           ALERT_EMAIL_TO: ${{ secrets.ALERT_EMAIL_TO }}
           NOVIG_TRADING_SEED: ${{ secrets.NOVIG_TRADING_SEED }}
+        timeout-minutes: 10
         run: python run.py
       - name: Props (+EV) when a daily slot is due
         continue-on-error: true
         env:
           NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
           ODDS_API_KEY: ${{ secrets.ODDS_API_KEY }}
+        timeout-minutes: 9
         run: python ev_run.py --auto
       - name: Weather unders practice tracker (no money, no credits)
         continue-on-error: true
+        timeout-minutes: 3
         run: python weather_run.py
       - name: Save state
+        if: always()
         run: |
           git config user.name "sharp-tracker-bot"
           git config user.email "actions@users.noreply.github.com"

@@ -158,6 +158,19 @@ def main():
             log.info("no props slot due")
             return
         log.info("props slot due: %s", slot)
+        # Claim the slot before doing anything, so a run that gets cut off can't be repeated
+        # every 10 minutes (Dec 10: the pre-tip slot ran ~5 times, ~2,000 credits).
+        meta = load("ev_meta.json", {})
+        today = now.astimezone(ZoneInfo("America/Chicago")).date().isoformat()
+        meta.setdefault("slots_done", {})[slot] = today
+        cd = meta.get("credit_day") or {}
+        if cd.get("date") != today:
+            cd = meta["credit_day"] = {"date": today, "start": meta.get("credits_remaining")}
+        save("ev_meta.json", meta)
+        used = (cd.get("start") or 0) - (meta.get("credits_remaining") or 0)
+        if slot != "grade" and cd.get("start") and used >= cfg.get("daily_credit_cap", 1000):
+            log.warning("daily credit cap reached (%d used today): skipping the %s slot", used, slot)
+            return
         if slot == "soccer":            # early kickoffs (Europe): soccer scorers only, before the morning props slot
             run_scorers(cfg, now, os.environ.get("ODDS_API_KEY"), scan=True, only=sorted(scorers.SOCCER))
             meta = load("ev_meta.json", {})

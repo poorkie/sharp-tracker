@@ -242,6 +242,10 @@ PMUS_STATS = [("combined points, rebounds and assists", "player_points_rebounds_
               ("touchdown", "player_anytime_td"), ("points", "player_points")]
 
 
+PMUS_MAX_PROPS = 1500
+PMUS_VERIFY_MAX = 40          # order-book checks per run (each waits ~1s): keeps a scan well under its time limit
+
+
 def pmus_book(sports=("nba", "nfl"), now: datetime | None = None, hours: float = 30) -> dict:
     """Polymarket US player props ("Will X record at least N points?").
     Yes = Over N-0.5 at the best ask; No = Under at 1 - best bid. Taker fee included."""
@@ -288,9 +292,11 @@ def pmus_book(sports=("nba", "nfl"), now: datetime | None = None, hours: float =
             bid = float((m.get("bestBidQuote") or {}).get("value") or 0)
             theta = max(float(m.get("feeCoefficient") or 0), PMUS_FEE_MIN)
             sides = {}
-            if 0.02 < ask < 0.98 and (not bid or ask - bid <= 0.10):
+            if not (0.02 < bid < ask < 0.98) or ask - bid > 0.10:
+                continue                      # one-sided or empty book: not a real price
+            if 0.02 < ask < 0.98:
                 sides["Over"] = (round(ask + theta * ask * (1 - ask), 4), None)
-            if 0.02 < bid < 0.98 and (not ask or ask - bid <= 0.10):
+            if 0.02 < bid < 0.98:
                 na = 1 - bid
                 sides["Under"] = (round(na + theta * na * (1 - na), 4), None)
             if sides:
@@ -298,6 +304,9 @@ def pmus_book(sports=("nba", "nfl"), now: datetime | None = None, hours: float =
                 out.setdefault(key, []).append({**sides, "when": st.timestamp(),
                                                 "url": f"https://polymarket.us/event/{slug}", "market": m.get("slug")})
     log.info("polymarket US: %d games, %d props", len(games), len(out))
+    if len(out) > PMUS_MAX_PROPS:                 # broken feed (Dec 10: 3,603 props, all at 3c)
+        log.warning("polymarket US: %d props looks broken, skipping it this run", len(out))
+        return {}
     return out
 
 
@@ -314,6 +323,8 @@ def pmus_verify(picks: list[dict], min_usd: float = MIN_SIZE_USD, pause: float =
         slug = pk.get("pm_market")
         if not slug:
             continue
+        if slug not in cache and len(cache) >= PMUS_VERIFY_MAX:
+            continue                          # out of checks this run: unverified = not a pick
         if slug not in cache:
             time.sleep(pause)
             try:
