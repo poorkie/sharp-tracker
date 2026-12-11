@@ -49,6 +49,13 @@
      "rain": 0.01,
      "snow": 0.0,
      "temp": 47.92
+    },
+    "2026-12-11": {
+     "wind": 10.72,
+     "gust": 22.0,
+     "rain": 0.02,
+     "snow": 0.0,
+     "temp": 45.65
     }
    }
   },
@@ -75,6 +82,13 @@
      "rain": 0.0,
      "snow": 0.0,
      "temp": 80.2
+    },
+    "2026-12-11": {
+     "wind": 20.7,
+     "gust": 26.27,
+     "rain": 0.01,
+     "snow": 0.0,
+     "temp": 79.92
     }
    }
   },
@@ -101,6 +115,13 @@
      "rain": 0.0,
      "snow": 0.0,
      "temp": 54.02
+    },
+    "2026-12-11": {
+     "wind": 9.4,
+     "gust": 20.23,
+     "rain": 0.0,
+     "snow": 0.0,
+     "temp": 56.03
     }
    }
   },
@@ -127,6 +148,13 @@
      "rain": 0.0,
      "snow": 0.0,
      "temp": 53.45
+    },
+    "2026-12-11": {
+     "wind": 9.48,
+     "gust": 18.93,
+     "rain": 0.0,
+     "snow": 0.0,
+     "temp": 54.27
     }
    }
   },
@@ -153,6 +181,13 @@
      "rain": 0.0,
      "snow": 0.0,
      "temp": 47.05
+    },
+    "2026-12-11": {
+     "wind": 3.45,
+     "gust": 19.75,
+     "rain": 0.01,
+     "snow": 0.0,
+     "temp": 45.6
     }
    }
   },
@@ -179,6 +214,13 @@
      "rain": 0.0,
      "snow": 0.0,
      "temp": 55.3
+    },
+    "2026-12-11": {
+     "wind": 3.48,
+     "gust": 8.97,
+     "rain": 0.0,
+     "snow": 0.0,
+     "temp": 55.65
     }
    }
   },
@@ -205,6 +247,13 @@
      "rain": 0.0,
      "snow": 0.0,
      "temp": 54.0
+    },
+    "2026-12-11": {
+     "wind": 8.82,
+     "gust": 17.3,
+     "rain": 0.0,
+     "snow": 0.0,
+     "temp": 55.3
     }
    }
   },
@@ -219,7 +268,8 @@
    "espn_id": "401873117",
    "forecasts": {
     "2026-12-09": null,
-    "2026-12-10": null
+    "2026-12-10": null,
+    "2026-12-11": null
    }
   },
   "KXNFLTOTAL-26DEC13BUFGB": {
@@ -245,6 +295,13 @@
      "rain": 0.0,
      "snow": 0.0,
      "temp": 28.0
+    },
+    "2026-12-11": {
+     "wind": 6.53,
+     "gust": 16.4,
+     "rain": 0.0,
+     "snow": 0.0,
+     "temp": 29.88
     }
    }
   },
@@ -271,6 +328,13 @@
      "rain": 0.0,
      "snow": 0.0,
      "temp": 64.65
+    },
+    "2026-12-11": {
+     "wind": 11.18,
+     "gust": 26.0,
+     "rain": 0.01,
+     "snow": 0.0,
+     "temp": 65.65
     }
    }
   },
@@ -297,6 +361,13 @@
      "rain": 0.0,
      "snow": 0.0,
      "temp": 46.1
+    },
+    "2026-12-11": {
+     "wind": 5.55,
+     "gust": 8.85,
+     "rain": 0.0,
+     "snow": 0.0,
+     "temp": 42.98
     }
    }
   },
@@ -316,6 +387,13 @@
      "rain": 0.0,
      "snow": 0.0,
      "temp": 45.12
+    },
+    "2026-12-11": {
+     "wind": 6.05,
+     "gust": 12.2,
+     "rain": 0.0,
+     "snow": 0.0,
+     "temp": 46.58
     }
    }
   },
@@ -329,7 +407,8 @@
    "name": "BUFF VS UNT",
    "espn_id": "401874404",
    "forecasts": {
-    "2026-12-10": null
+    "2026-12-10": null,
+    "2026-12-11": null
    }
   },
   "KXNCAAFTOTAL-26DEC16USAFRES": {
@@ -340,7 +419,16 @@
    "city": "San Juan",
    "state": null,
    "name": "USA VS FRES",
-   "espn_id": "401932016"
+   "espn_id": "401932016",
+   "forecasts": {
+    "2026-12-11": {
+     "wind": 13.68,
+     "gust": 26.9,
+     "rain": 0.0,
+     "snow": 0.0,
+     "temp": 70.58
+    }
+   }
   }
  },
  "geo": {
@@ -391,6 +479,10 @@
   "Montgomery|AL": [
    32.36681,
    -86.29997
+  ],
+  "San Juan|None": [
+   26.18924,
+   -98.15529
   ]
  },
  "entries": [
@@ -858,7 +950,35 @@
    "total_out": null,
    "result": null,
    "points": null
+  },
+  {
+   "event": "KXNCAAFTOTAL-26DEC16USAFRES",
+   "kind": "first",
+   "sport": "cfb",
+   "game": "USA VS FRES",
+   "venue": "Hiram Bithorn Stadium",
+   "indoor": false,
+   "kickoff": "2026-12-17T00:30Z",
+   "logged_at": "2026-12-11T15:01:16.874825+00:00",
+   "days_out": 5.4,
+   "forecast": {
+    "wind": 13.68,
+    "gust": 26.9,
+    "rain": 0.0,
+    "snow": 0.0,
+    "temp": 70.58
+   },
+   "bad": false,
+   "why": "",
+   "ticker": "KXNCAAFTOTAL-26DEC16USAFRES-56",
+   "strike": 55.5,
+   "total_in": 55.5,
+   "cost": 0.5474,
+   "exit": null,
+   "total_out": null,
+   "result": null,
+   "points": null
   }
  ],
- "last_daily": "2026-12-10T15:01:16.004698+00:00"
+ "last_daily": "2026-12-11T15:01:16.874825+00:00"
 }
