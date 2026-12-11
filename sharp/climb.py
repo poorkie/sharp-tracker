@@ -24,6 +24,10 @@ log = logging.getLogger(__name__)
 START = 10.0
 GOALS = (100.0, 1000.0, 10000.0)
 LO, HI = -115, 115                      # price band (American), after fees
+SINGLE_BANDS = ((LO, -100), (100, HI))
+FAV_BANDS = ((-240, -165),)             # parlay ladder legs: favourites around -200
+ALL_BANDS = SINGLE_BANDS + FAV_BANDS
+ROLL_GAP = timedelta(hours=3)           # leg 2 starts 3h+ after leg 1 (shown on the ticket)
 MIN_EV = 0.01                           # at least +1% vs Pinnacle's no-vig price
 LOOK_EVERY = timedelta(minutes=60)
 # When to look for the next bet (Eastern time, [start, end) hours): morning for European soccer,
@@ -86,7 +90,11 @@ def pinnacle_fair(game: dict) -> dict:
     return out
 
 
-def candidates(games: list[dict], now: datetime) -> list[dict]:
+def in_band(am: int, bands) -> bool:
+    return any(lo <= am <= hi for lo, hi in bands)
+
+
+def candidates(games: list[dict], now: datetime, bands=SINGLE_BANDS) -> list[dict]:
     out = []
     for g in games:
         st = _ts(g["commence_time"])
@@ -105,7 +113,7 @@ def candidates(games: list[dict], now: datetime) -> list[dict]:
                         continue
                     dec = cost_dec(b["key"], o["price"])
                     am = to_american(dec)
-                    if not (LO <= am <= -100 or 100 <= am <= HI):
+                    if not in_band(am, bands):
                         continue
                     ev = fp * dec - 1
                     if ev < MIN_EV:
@@ -124,8 +132,8 @@ def candidates(games: list[dict], now: datetime) -> list[dict]:
     return sorted(out, key=lambda c: (-c["fair"], -c["ev"]))
 
 
-def look(api_key: str, now: datetime, sports: list[str] | None = None) -> tuple[list[dict], int | None]:
-    """Best near-even bets across sports. Skips sports with no games soon (the event list is free)."""
+def look(api_key: str, now: datetime, sports: list[str] | None = None, bands=ALL_BANDS) -> tuple[list[dict], int | None]:
+    """Every +EV main-line bet in the bands across sports. Skips sports with no games soon (event list is free)."""
     found, left = [], None
     for name in sports or list(SPORTS):
         key = SPORTS[name]
@@ -147,8 +155,31 @@ def look(api_key: str, now: datetime, sports: list[str] | None = None) -> tuple[
             log.info("climb: %s odds: %s", name, e)
             continue
         left = int(hdr.get("x-requests-remaining", 0) or 0) or left
-        found += candidates(games or [], now)
+        found += candidates(games or [], now, bands)
     return sorted(found, key=lambda c: (-c["fair"], -c["ev"])), left
+
+
+def make_ticket(found: list[dict]) -> dict | None:
+    """Parlay ladder: the two most likely +EV favourites (about -200) from different games."""
+    favs = [c for c in found if in_band(c["price"], FAV_BANDS)][:20]
+    best = None
+    for a, b in ((x, y) for i, x in enumerate(favs) for y in favs[i + 1:]):
+        if a["event_id"] == b["event_id"] or a["book"] != b["book"]:
+            continue                            # different games, same app (a parlay lives on one app)
+        score = a["fair"] * b["fair"]
+        if best is None or score > best[0]:
+            best = (score, a, b)
+    if not best:
+        return None
+    legs = sorted(best[1:], key=lambda c: c["start"])
+    dec = round(legs[0]["dec"] * legs[1]["dec"], 4)
+    fair = round(legs[0]["fair"] * legs[1]["fair"], 4)
+    books = {l["book_name"] for l in legs}
+    return {"legs": [dict(l, result=None) for l in legs], "label": " + ".join(l["label"] for l in legs),
+            "game": " / ".join(l["game"] for l in legs), "start": legs[1]["start"], "first_start": legs[0]["start"],
+            "dec": dec, "price": to_american(dec), "fair": fair, "ev": round(fair * dec - 1, 4),
+            "book_name": books.pop() if len(books) == 1 else " / ".join(sorted(books)),
+            "rollable": _ts(legs[1]["start"]) >= _ts(legs[0]["start"]) + ROLL_GAP}
 
 
 def settle(step: dict, score: dict) -> str | None:
@@ -181,6 +212,11 @@ def scores(api_key: str, sport_key: str) -> list[dict]:
 
 # ---------------- the climb ----------------
 
+MODES = {"single": {"name": "Ladder", "bet": "near-even bet"},
+         "parlay": {"name": "Parlay ladder", "bet": "pair of -200 favourites"}}
+GRADE_AFTER = timedelta(hours=2, minutes=15)
+
+
 def current(state: dict) -> dict:
     att = state.setdefault("attempts", [])
     if not att or att[-1]["status"] != "climbing":
@@ -189,31 +225,55 @@ def current(state: dict) -> dict:
     return att[-1]
 
 
-def run(state: dict, now: datetime, api_key: str | None, notify=None, look_hours=None) -> bool:
-    """Grade the riding step if its game is over; otherwise place the next step. Returns True if changed."""
+def _grade(step: dict, api_key: str, now: datetime) -> tuple[str | None, float]:
+    """(result, payout multiple) for a single bet or a 2-leg ticket; None while undecided."""
+    legs = step.get("legs") or [step]
+    cache: dict = {}
+    for leg in legs:
+        if leg.get("result") or now < _ts(leg["start"]) + GRADE_AFTER:
+            continue
+        if leg["sport_key"] not in cache:
+            cache[leg["sport_key"]] = scores(api_key, leg["sport_key"])
+        row = next((s for s in cache[leg["sport_key"]] if s["id"] == leg["event_id"]), None)
+        leg["result"] = settle(leg, row)
+    if "legs" not in step:
+        r = step.get("result")
+        step["result"] = None                       # set by the caller
+        return r, (step["dec"] if r == "WIN" else 1.0 if r == "PUSH" else 0.0)
+    rs = [l.get("result") for l in legs]
+    if "LOSS" in rs:
+        return "LOSS", 0.0
+    if None in rs:
+        return None, 0.0
+    mult = 1.0
+    for l in legs:
+        if l["result"] == "WIN":
+            mult *= l["dec"]
+    return ("PUSH" if mult == 1.0 else "WIN"), round(mult, 4)
+
+
+def run(state: dict, now: datetime, api_key: str | None, notify=None, look_hours=None,
+        mode: str = "single", looker=None) -> bool:
+    """Grade the riding step if decided; otherwise place the next step. Returns True if changed."""
     a = current(state)
-    changed = False
+    nm = MODES[mode]["name"]
     step = a["steps"][-1] if a["steps"] and a["steps"][-1]["result"] is None else None
     if step:
-        if not api_key or now < _ts(step["start"]) + timedelta(hours=2, minutes=15):
+        legs = step.get("legs") or [step]
+        if not api_key or not any(now >= _ts(l["start"]) + GRADE_AFTER for l in legs if not l.get("result")):
             return False
         last = state.get("last_grade_try")
         if last and now - _ts(last) < timedelta(minutes=30):
             return False
         state["last_grade_try"] = now.isoformat()
-        row = next((s for s in scores(api_key, step["sport_key"]) if s["id"] == step["event_id"]), None)
-        res = settle(step, row)
+        res, mult = _grade(step, api_key, now)
         if not res:
             return True
         step["result"], step["graded_at"] = res, now.isoformat()
-        if res == "WIN":
-            a["bank"] = round(step["stake"] * step["dec"], 2)
-        elif res == "PUSH":
-            a["bank"] = step["stake"]
+        if res == "LOSS":
+            a["bank"], a["status"], a["ended"] = 0.0, "busted", now.isoformat()
         else:
-            a["bank"] = 0.0
-            a["status"] = "busted"
-            a["ended"] = now.isoformat()
+            a["bank"] = round(step["stake"] * mult, 2)
         a["peak"] = max(a["peak"], a["bank"])
         for g in GOALS:
             if a["bank"] >= g and g not in a["goals"]:
@@ -221,47 +281,58 @@ def run(state: dict, now: datetime, api_key: str | None, notify=None, look_hours
         if a["bank"] >= GOALS[-1]:
             a["status"], a["ended"] = "done", now.isoformat()
         if notify:
-            notify(f"Ladder {res}: step {len(a['steps'])}", f"{step['label']} ({step['game']}). "
+            notify(f"{nm} {res}: step {len(a['steps'])}", f"{step['label']} ({step['game']}). "
                    + (f"Climb #{a['n']} now at ${a['bank']:,.2f}." if a["status"] == "climbing"
                       else f"Climb #{a['n']} ended at step {len(a['steps'])}; peak ${a['peak']:,.2f}. New climb starts at $10."
                       if a["status"] == "busted" else f"Climb #{a['n']} hit ${a['bank']:,.0f}!"))
         return True
     # nothing riding: look for the next step
     if not api_key:
-        return changed
+        return False
     from zoneinfo import ZoneInfo
     hour = now.astimezone(ZoneInfo("America/New_York")).hour
     if not any(h1 <= hour < h2 for h1, h2 in (look_hours or LOOK_HOURS_ET)):
-        return changed                          # outside the look windows (Eastern time)
+        return False                            # outside the look windows (Eastern time)
     last = state.get("last_look")
     if last and now - _ts(last) < LOOK_EVERY:
-        return changed
+        return False
     state["last_look"] = now.isoformat()
-    found, left = look(api_key, now)
+    found, left = (looker or (lambda n: look(api_key, n)))(now)
     state["credits_left"] = left
-    state["last_found"] = found[:15]
-    if not found:
-        log.info("climb: no near-even bet with an edge right now")
+    if mode == "parlay":
+        favs = [c for c in found if in_band(c["price"], FAV_BANDS)]
+        state["last_found"] = favs[:15]
+        c = make_ticket(found)
+    else:
+        single = [c for c in found if in_band(c["price"], SINGLE_BANDS)]
+        state["last_found"] = single[:15]
+        c = single[0] if single else None
+    if not c:
+        log.info("climb (%s): nothing qualified right now", mode)
         return True
-    c = found[0]
     stake = a["bank"]
     a["started"] = a["started"] or now.isoformat()
     a["steps"].append({**c, "stake": stake, "to_win": round(stake * c["dec"], 2), "placed_at": now.isoformat(),
                        "result": None})
-    log.info("climb #%d step %d: $%.2f on %s (%s %+d, fair %.1f%%)", a["n"], len(a["steps"]), stake, c["label"],
-             c["book_name"], c["price"], c["fair"] * 100)
+    log.info("climb %s #%d step %d: $%.2f on %s (%+d, fair %.1f%%)", mode, a["n"], len(a["steps"]), stake,
+             c["label"], c["price"], c["fair"] * 100)
     if notify:
-        notify(f"Ladder step {len(a['steps'])}: ${stake:,.2f}",
+        roll = ""
+        if mode == "parlay":
+            roll = (f" Parlay both legs on {c['book_name']}; its parlay price may differ a little from the "
+                    f"two prices multiplied, so check it pays about {c['dec']:.2f}x.")
+        notify(f"{nm} step {len(a['steps'])}: ${stake:,.2f}",
                f"{c['label']} ({c['game']}) on {c['book_name']} at {c['price']:+d}. "
-               f"Pinnacle fair {c['fair']:.1%} (+{c['ev']:.1%}). Pays ${stake * c['dec']:,.2f}.")
+               f"Pinnacle fair {c['fair']:.1%} (+{c['ev']:.1%}). Pays ${stake * c['dec']:,.2f}.{roll}")
     return True
 
 
-def site_data(state: dict, now: datetime) -> dict:
+def site_data(state: dict, now: datetime, mode: str = "single") -> dict:
     att = state.get("attempts", [])
     done = [a for a in att if a["status"] != "climbing"]
     steps = [s for a in att for s in a["steps"] if s["result"] in ("WIN", "LOSS")]
-    return {"updated": now.isoformat(), "start": START, "goals": GOALS, "band": [LO, HI], "min_ev": MIN_EV,
+    return {"updated": now.isoformat(), "mode": mode, "start": START, "goals": GOALS, "min_ev": MIN_EV,
+            "band": SINGLE_BANDS if mode == "single" else FAV_BANDS,
             "current": att[-1] if att and att[-1]["status"] == "climbing" else None,
             "history": list(reversed(done))[:50],
             "stats": {"climbs": len(done), "steps_graded": len(steps),

@@ -221,3 +221,4 @@ climb:
   alerts: true
   min_credits: 2000          # stop looking if the Odds API balance drops below this
   look_hours_et: [[8, 10], [14, 20]]   # look for the next bet only in these Eastern-time windows
+  parlay: true               # second ladder: each step is a 2-leg parlay of +EV favourites around -200

@@ -91,3 +91,40 @@ def test_look_windows(monkeypatch):
     assert not climb.run(st, datetime(2026, 12, 11, 17, 0, tzinfo=timezone.utc), "k")   # noon ET: no look
     assert "last_look" not in st
     assert climb.run(st, datetime(2026, 12, 11, 13, 30, tzinfo=timezone.utc), "k")      # 8:30am ET: looks
+
+
+def _fav_game(gid, home, away, pin_h, pin_a, nv_h, start):
+    def bk(key, h, a):
+        return {"key": key, "markets": [{"key": "h2h", "outcomes": [{"name": home, "price": h}, {"name": away, "price": a}]}]}
+    return {"id": gid, "sport_key": "icehockey_nhl", "commence_time": start, "home_team": home, "away_team": away,
+            "bookmakers": [bk("pinnacle", pin_h, pin_a), bk("novig", nv_h, 150)]}
+
+
+def test_parlay_ticket_and_grading(monkeypatch):
+    t1 = (NOW + timedelta(hours=1)).isoformat()
+    t2 = (NOW + timedelta(hours=5)).isoformat()
+    games = [_fav_game("a", "Jets", "Sharks", -230, 205, -195, t1), _fav_game("b", "Stars", "Ducks", -220, 196, -190, t2),
+             _fav_game("c", "Oilers", "Kraken", -150, 135, -150, t1)]
+    found = climb.candidates(games, NOW, climb.ALL_BANDS)
+    tk = climb.make_ticket(found)
+    assert tk and [l["event_id"] for l in tk["legs"]] == ["a", "b"] and tk["rollable"]
+    assert abs(tk["dec"] - tk["legs"][0]["dec"] * tk["legs"][1]["dec"]) < 1e-3 and 100 < tk["price"] < 160
+    monkeypatch.setattr(climb, "LOOK_HOURS_ET", ((0, 24),))
+    st = {}
+    climb.run(st, NOW, "k", mode="parlay", looker=lambda n: (found, 9000))
+    step = st["attempts"][-1]["steps"][0]
+    assert step["legs"] and step["stake"] == 10.0
+    sc = {"a": {"id": "a", "completed": True, "scores": [{"name": "Jets", "score": "4"}, {"name": "Sharks", "score": "1"}]},
+          "b": {"id": "b", "completed": True, "scores": [{"name": "Stars", "score": "2"}, {"name": "Ducks", "score": "3"}]}}
+    monkeypatch.setattr(climb, "scores", lambda key, sk: list(sc.values()))
+    climb.run(st, NOW + timedelta(hours=4), "k", mode="parlay")       # leg 1 won, leg 2 not started: still riding
+    assert step["result"] is None and step["legs"][0]["result"] == "WIN"
+    climb.run(st, NOW + timedelta(hours=9), "k", mode="parlay")
+    assert step["result"] == "LOSS" and st["attempts"][-1]["status"] == "busted"
+
+
+def test_parlay_same_app_only():
+    t = (NOW + timedelta(hours=2)).isoformat()
+    a = climb.candidates([_fav_game("a", "Jets", "Sharks", -230, 205, -195, t)], NOW, climb.ALL_BANDS)
+    b = [dict(x, book="polymarket_us", book_name="Polymarket US", event_id="b") for x in a]
+    assert climb.make_ticket(a + b) is None                            # Novig leg + Polymarket leg: no ticket
