@@ -1,6 +1,6 @@
 # Sharp Tracker: graded record
 
-Updated 2026-12-10 23:50 UTC. Every alert is logged at the price when it fired and graded automatically, losses included. CLV = price at game start minus alert price; consistently positive CLV is the strongest sign of real edge.
+Updated 2026-12-11 00:00 UTC. Every alert is logged at the price when it fired and graded automatically, losses included. CLV = price at game start minus alert price; consistently positive CLV is the strongest sign of real edge.
 
 ## Overall
 | | Record | Units ($100 = 1u) | ROI | Avg CLV | Beat close | Pending |
@@ -33,7 +33,7 @@ Updated 2026-12-10 23:50 UTC. Every alert is logged at the price when it fired a
 | 2026-12-10 23:30 | NBA | [Under 214.5: Pistons vs. 76ers](https://polymarket.com/event/nba-det-phi-2026-12-10) | 0.51 | 0.51 | – | 4 / $2,008 | pending |
 | 2026-12-10 23:20 | NHL | [Blues: Blues vs. Utah](https://polymarket.com/event/nhl-stl-utah-2026-12-10) | 0.41 | 0.41 | 42% | 3 / $2,747 | pending |
 | 2026-12-10 23:20 | NBA | [Cavaliers +1.5: Cavaliers vs. Heat](https://polymarket.com/event/nba-cle-mia-2026-12-10) | 0.51 | 0.47 | – | 4 / $2,585 | pending |
-| 2026-12-10 21:50 | NBA | [Under 237.5: Cavaliers vs. Heat](https://polymarket.com/event/nba-cle-mia-2026-12-10) | 0.62 | 0.56 | – | 3 / $4,405 | pending |
+| 2026-12-10 21:50 | NBA | [Under 237.5: Cavaliers vs. Heat](https://polymarket.com/event/nba-cle-mia-2026-12-10) | 0.62 | 0.57 | – | 3 / $4,405 | pending |
 | 2026-12-10 21:50 | NBA | [Over 221.5: Bulls vs. Magic](https://polymarket.com/event/nba-chi-orl-2026-12-10) | 0.48 | 0.48 | – | 5 / $2,037 | pending |
 | 2026-12-10 14:20 | DOTA2 | [1win: Dota 2: Team Yandex vs 1win (BO3) - DreamLeague Playoffs](https://polymarket.com/event/dota2-ty-1win-2026-12-10) | 0.23 | 0.23 | – | 3 / $2,102 | LOSS (-100) |
 | 2026-12-10 13:10 | NBA | [Pistons +4.5: Pistons vs. 76ers](https://polymarket.com/event/nba-det-phi-2026-12-10) | 0.47 | 0.51 | – | 4 / $4,164 | pending |
