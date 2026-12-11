@@ -2,7 +2,7 @@ from datetime import datetime, timedelta, timezone
 
 from sharp import climb
 
-NOW = datetime(2026, 12, 11, 15, 0, tzinfo=timezone.utc)
+NOW = datetime(2026, 12, 11, 19, 0, tzinfo=timezone.utc)      # 2pm Eastern: inside a look window
 START = (NOW + timedelta(hours=5)).isoformat().replace("+00:00", "Z")
 
 
@@ -55,6 +55,7 @@ def test_settle():
 
 
 def test_climb_flow(monkeypatch):
+    monkeypatch.setattr(climb, "LOOK_HOURS_ET", ((0, 24),))           # look any hour in this test
     def game_at(now):
         g = _game()
         g["commence_time"] = (now + timedelta(hours=5)).isoformat()
@@ -82,3 +83,11 @@ def test_climb_flow(monkeypatch):
     assert st["attempts"][-1]["n"] == 2 and st["attempts"][-1]["steps"][0]["stake"] == 10.0
     sd = climb.site_data(st, later + timedelta(hours=11))
     assert sd["stats"]["climbs"] == 1 and sd["stats"]["longest"] == 1 and sd["current"]["n"] == 2
+
+
+def test_look_windows(monkeypatch):
+    monkeypatch.setattr(climb, "look", lambda key, now, sports=None: ([], 9000))
+    st = {}
+    assert not climb.run(st, datetime(2026, 12, 11, 17, 0, tzinfo=timezone.utc), "k")   # noon ET: no look
+    assert "last_look" not in st
+    assert climb.run(st, datetime(2026, 12, 11, 13, 30, tzinfo=timezone.utc), "k")      # 8:30am ET: looks

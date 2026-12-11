@@ -26,7 +26,7 @@ def main():
         logging.warning("climb: credits low, not looking")
         key = None
     send = (lambda t, b: notify.send(["ntfy"], t, b, "https://sharpersharp.com/#climb")) if os.environ.get("NTFY_TOPIC") and cfg.get("alerts", True) else None
-    if climb.run(state, now, key, send) or not (ROOT / "docs" / "climb.json").exists():
+    if climb.run(state, now, key, send, [tuple(x) for x in cfg['look_hours_et']] if cfg.get('look_hours_et') else None) or not (ROOT / "docs" / "climb.json").exists():
         p.write_text(json.dumps(state, indent=1))
         (ROOT / "docs" / "climb.json").write_text(json.dumps(climb.site_data(state, now), indent=1))
 

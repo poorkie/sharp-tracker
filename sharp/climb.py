@@ -26,6 +26,9 @@ GOALS = (100.0, 1000.0, 10000.0)
 LO, HI = -115, 115                      # price band (American), after fees
 MIN_EV = 0.01                           # at least +1% vs Pinnacle's no-vig price
 LOOK_EVERY = timedelta(minutes=60)
+# When to look for the next bet (Eastern time, [start, end) hours): morning for European soccer,
+# then 2pm on, when the night slate is posted and Pinnacle's lines have settled.
+LOOK_HOURS_ET = ((8, 10), (14, 20))
 WINDOW = timedelta(hours=14)            # bets starting within the next 14 hours
 MIN_LEAD = timedelta(minutes=20)        # and at least 20 minutes from now
 SPORTS = {"nba": "basketball_nba", "ncaab": "basketball_ncaab", "nfl": "americanfootball_nfl",
@@ -186,7 +189,7 @@ def current(state: dict) -> dict:
     return att[-1]
 
 
-def run(state: dict, now: datetime, api_key: str | None, notify=None) -> bool:
+def run(state: dict, now: datetime, api_key: str | None, notify=None, look_hours=None) -> bool:
     """Grade the riding step if its game is over; otherwise place the next step. Returns True if changed."""
     a = current(state)
     changed = False
@@ -226,6 +229,10 @@ def run(state: dict, now: datetime, api_key: str | None, notify=None) -> bool:
     # nothing riding: look for the next step
     if not api_key:
         return changed
+    from zoneinfo import ZoneInfo
+    hour = now.astimezone(ZoneInfo("America/New_York")).hour
+    if not any(h1 <= hour < h2 for h1, h2 in (look_hours or LOOK_HOURS_ET)):
+        return changed                          # outside the look windows (Eastern time)
     last = state.get("last_look")
     if last and now - _ts(last) < LOOK_EVERY:
         return changed
