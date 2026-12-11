@@ -13648,8 +13648,8 @@
   "idx": 1,
   "market_type": "moneyline",
   "pick": "76ers",
-  "pnl_100": null,
-  "result": null,
+  "pnl_100": -100.0,
+  "result": "LOSS",
   "source": "live",
   "sport": "nba",
   "url": "https://polymarket.com/event/nba-det-phi-2026-12-10",
@@ -13658,6 +13658,7 @@
     "ask": 0.54,
     "ask_size": 100536.74,
     "fee": 0.0174,
+    "pnl_100": -100.0,
     "status": "ok",
     "team": "Philadelphia",
     "ticker": "KXNBAGAME-26DEC10DETPHI-PHI",
@@ -13667,6 +13668,7 @@
     "ask": 0.54,
     "fee": 0.0236,
     "market": "aec-nba-det-phi-2026-12-10",
+    "pnl_100": -100.0,
     "raw_ask": 0.47,
     "raw_bid": 0.46,
     "side": 1,
@@ -14035,6 +14037,93 @@
     "side": 1,
     "status": "ok",
     "url": "https://polymarket.us/event/nba-uta-lal-2026-12-10"
+   }
+  }
+ },
+ {
+  "alerted_at": "2026-12-11T03:09:24.033942+00:00",
+  "cid": "0xc527fbe1ea6a691c85a1bace10f1037b48ff918e8c9161411a7fbe4e2d8dd7a4",
+  "delay_s": 84,
+  "elite_n": 904,
+  "elite_price": 0.54,
+  "elite_roi": 0.1058,
+  "elite_ts": "2026-12-11T03:08:00+00:00",
+  "elite_usd": 441.21,
+  "elite_wallets": [
+   "0xf9dcbb0a9b740625738cdd7cf83db99c7deaaba7"
+  ],
+  "event_title": "Nuggets vs. Warriors",
+  "fill_price": 0.55,
+  "fill_usd_available": 26052.97,
+  "grade": "B",
+  "id": "0xc527fbe1-0-1796958564",
+  "idx": 0,
+  "market_type": "moneyline",
+  "pick": "Nuggets",
+  "pnl_100": null,
+  "result": null,
+  "source": "live",
+  "sport": "nba",
+  "url": "https://polymarket.com/event/nba-den-gsw-2026-12-10",
+  "venues": {
+   "kalshi": {
+    "ask": 0.55,
+    "ask_size": 329014.52,
+    "fee": 0.0173,
+    "status": "ok",
+    "team": "Denver",
+    "ticker": "KXNBAGAME-26DEC10DENGSW-DEN",
+    "url": "https://kalshi.com/markets/kxnbagame"
+   },
+   "pmus": {
+    "reason": "404 Client Error: Not Found for url: https://gateway.polymarket.us/v1/events/slug/nba-den-gsw-2026-12-10",
+    "status": "not_listed"
+   }
+  }
+ },
+ {
+  "alerted_at": "2026-12-11T03:10:31.721967+00:00",
+  "cid": "0xb9fcde68b41f6fb2369ec356837c652eacec3c9c662728ab1916192e309bb10a",
+  "delay_s": 52,
+  "elite_n": 904,
+  "elite_price": 0.2,
+  "elite_roi": 0.1058,
+  "elite_ts": "2026-12-11T03:09:39+00:00",
+  "elite_usd": 493.12,
+  "elite_wallets": [
+   "0xf9dcbb0a9b740625738cdd7cf83db99c7deaaba7"
+  ],
+  "event_title": "Timberwolves vs. Kings",
+  "fill_price": 0.21,
+  "fill_usd_available": 92.19,
+  "grade": "B",
+  "id": "0xb9fcde68-1-1796958631",
+  "idx": 1,
+  "market_type": "moneyline",
+  "pick": "Kings",
+  "pnl_100": null,
+  "result": null,
+  "sport": "nba",
+  "url": "https://polymarket.com/event/nba-min-sac-2026-12-10",
+  "venues": {
+   "kalshi": {
+    "ask": 0.23,
+    "ask_size": 186170.77,
+    "fee": 0.0124,
+    "status": "ok",
+    "team": "Sacramento",
+    "ticker": "KXNBAGAME-26DEC10MINSAC-SAC",
+    "url": "https://kalshi.com/markets/kxnbagame"
+   },
+   "pmus": {
+    "ask": 0.22,
+    "fee": 0.0163,
+    "market": "aec-nba-min-sac-2026-12-10",
+    "raw_ask": 0.79,
+    "raw_bid": 0.78,
+    "side": 1,
+    "status": "ok",
+    "url": "https://polymarket.us/event/nba-min-sac-2026-12-10"
    }
   }
  }
