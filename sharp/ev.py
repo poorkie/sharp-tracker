@@ -34,8 +34,8 @@ SPORTS = {
             "markets": ["player_points", "player_rebounds", "player_assists", "player_threes",
                         "player_points_rebounds_assists"]},
     "nfl": {"key": "americanfootball_nfl",
-            "markets": ["player_pass_yds", "player_rush_yds", "player_reception_yds", "player_receptions",
-                        "player_anytime_td"]},
+            "markets": ["player_pass_yds", "player_rush_yds", "player_reception_yds", "player_receptions"]},
+            # anytime TD dropped Dec 11 (0-10 here; the Anytime TD tab covers it with a better long-shot method)
 }
 REGIONS = "us,us_ex,eu"          # us_dfs (PrizePicks / Underdog / Pick6) dropped Dec 11 to save credits
 STAT_NAME = {"player_points": "Points", "player_rebounds": "Rebounds", "player_assists": "Assists",

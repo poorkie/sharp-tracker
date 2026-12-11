@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T14:13:38.669854+00:00",
+ "updated": "2026-12-11T14:50:27.281093+00:00",
  "meta": {
   "credits_remaining": 11769,
   "dispersion": {
@@ -566,42 +566,42 @@
   }
  },
  "record": {
-  "n": 31,
+  "n": 21,
   "w": 8,
-  "l": 23,
-  "hit": 0.2581,
-  "expected_hit": 0.4143,
-  "units": -11.87,
-  "roi": -0.3829,
+  "l": 13,
+  "hit": 0.381,
+  "expected_hit": 0.4652,
+  "units": -1.87,
+  "roi": -0.089,
   "pending": 0,
-  "moved_our_way_pp": -0.86,
-  "moved_n": 13
+  "moved_our_way_pp": -1.6,
+  "moved_n": 5
  },
  "ladders": [],
  "by_grade": {
   "A": {
-   "n": 4,
+   "n": 2,
    "w": 0,
-   "l": 4,
+   "l": 2,
    "hit": 0.0,
-   "expected_hit": 0.2986,
-   "units": -4.0,
+   "expected_hit": 0.3494,
+   "units": -2.0,
    "roi": -1.0,
    "pending": 0,
-   "moved_our_way_pp": -0.03,
-   "moved_n": 2
+   "moved_our_way_pp": null,
+   "moved_n": 0
   },
   "B": {
-   "n": 27,
+   "n": 19,
    "w": 8,
-   "l": 19,
-   "hit": 0.2963,
-   "expected_hit": 0.4315,
-   "units": -7.87,
-   "roi": -0.2915,
+   "l": 11,
+   "hit": 0.4211,
+   "expected_hit": 0.4773,
+   "units": 0.13,
+   "roi": 0.0068,
    "pending": 0,
-   "moved_our_way_pp": -1.01,
-   "moved_n": 11
+   "moved_our_way_pp": -1.6,
+   "moved_n": 5
   }
  },
  "by_kind": {
@@ -618,16 +618,16 @@
    "moved_n": 0
   },
   "exchange": {
-   "n": 28,
+   "n": 18,
    "w": 8,
-   "l": 20,
-   "hit": 0.2857,
-   "expected_hit": 0.3991,
-   "units": -8.87,
-   "roi": -0.3168,
+   "l": 10,
+   "hit": 0.4444,
+   "expected_hit": 0.4499,
+   "units": 1.13,
+   "roi": 0.0628,
    "pending": 0,
-   "moved_our_way_pp": -0.86,
-   "moved_n": 13
+   "moved_our_way_pp": -1.6,
+   "moved_n": 5
   }
  },
  "by_app": {
@@ -656,16 +656,16 @@
    "moved_n": 0
   },
   "Novig": {
-   "n": 19,
+   "n": 9,
    "w": 3,
-   "l": 16,
-   "hit": 0.1579,
-   "expected_hit": 0.3851,
-   "units": -12.46,
-   "roi": -0.6558,
+   "l": 6,
+   "hit": 0.3333,
+   "expected_hit": 0.4711,
+   "units": -2.46,
+   "roi": -0.2733,
    "pending": 0,
-   "moved_our_way_pp": -0.23,
-   "moved_n": 12
+   "moved_our_way_pp": 0.11,
+   "moved_n": 4
   },
   "Polymarket US": {
    "n": 1,
@@ -706,16 +706,16 @@
    "moved_n": 5
   },
   "nfl": {
-   "n": 16,
+   "n": 6,
    "w": 2,
-   "l": 14,
-   "hit": 0.125,
-   "expected_hit": 0.3718,
-   "units": -11.35,
-   "roi": -0.7094,
+   "l": 4,
+   "hit": 0.3333,
+   "expected_hit": 0.4789,
+   "units": -1.35,
+   "roi": -0.225,
    "pending": 0,
-   "moved_our_way_pp": -0.39,
-   "moved_n": 8
+   "moved_our_way_pp": null,
+   "moved_n": 0
   }
  },
  "by_stat": {
@@ -730,18 +730,6 @@
    "pending": 0,
    "moved_our_way_pp": -8.47,
    "moved_n": 1
-  },
-  "Anytime TD": {
-   "n": 10,
-   "w": 0,
-   "l": 10,
-   "hit": 0.0,
-   "expected_hit": 0.3076,
-   "units": -10.0,
-   "roi": -1.0,
-   "pending": 0,
-   "moved_our_way_pp": -0.39,
-   "moved_n": 8
   },
   "Assists": {
    "n": 2,
@@ -818,16 +806,16 @@
  },
  "by_side": {
   "Over": {
-   "n": 21,
+   "n": 11,
    "w": 4,
-   "l": 17,
-   "hit": 0.1905,
-   "expected_hit": 0.3764,
-   "units": -11.26,
-   "roi": -0.5362,
+   "l": 7,
+   "hit": 0.3636,
+   "expected_hit": 0.4389,
+   "units": -1.26,
+   "roi": -0.1145,
    "pending": 0,
-   "moved_our_way_pp": -0.92,
-   "moved_n": 11
+   "moved_our_way_pp": -2.32,
+   "moved_n": 3
   },
   "Under": {
    "n": 10,
@@ -983,114 +971,6 @@
    "start": "2026-12-11T03:10:00Z",
    "stat": "Pts+Reb+Ast",
    "why": "Sharp books make Under 22.5 about 50% (Fanduel -114, Draftkings -111, Bovada -110). Novig pays +111 (2.11x), worth about +5% per bet at that chance. Form: averaging 13.2 over his last 5 and 22.7 over 10; under 22.5 in 6 of 10.",
-   "also": []
-  },
-  {
-   "actual": 0.0,
-   "app": "novig",
-   "app_name": "Novig",
-   "books": [
-    {
-     "book": "pinnacle",
-     "over": 102,
-     "p": 0.473,
-     "under": -123
-    },
-    {
-     "book": "circasports",
-     "over": 115,
-     "p": 0.4474,
-     "under": -135
-    }
-   ],
-   "edge": 0.0381,
-   "event_id": "01548e41e7ba5318bb25c9bc2a32f73d",
-   "fair_now": 0.4581,
-   "fair_now_at": "2026-12-11T00:41:27.425419+00:00",
-   "fair_odds": "+117",
-   "fair_p": 0.4614,
-   "form": {
-    "avg": 0.8,
-    "avg5": 1.0,
-    "hits": 5,
-    "last": [
-     0.0,
-     1.0,
-     0.0,
-     4.0,
-     0.0
-    ],
-    "n": 10
-   },
-   "found_at": "2026-12-10T16:31:18.614053+00:00",
-   "game": "Minnesota Vikings @ New England Patriots",
-   "grade": "B",
-   "id": "01548e41e7-Rhamondre Stevenson-player_anytime_td-0.5-Over-novig",
-   "kind": "exchange",
-   "line": 0.5,
-   "market": "player_anytime_td",
-   "player": "Rhamondre Stevenson",
-   "price": 125,
-   "result": "LOSS",
-   "side": "Over",
-   "sport": "nfl",
-   "start": "2026-12-11T01:15:00Z",
-   "stat": "Anytime TD",
-   "why": "Sharp books make him scoring a TD about 46% (Pinnacle +102, Circasports +115). Novig pays +125 (2.25x), worth about +4% per bet at that chance. Form: averaging 1 over his last 5 and 0.8 over 10; scored in 5 of 10.",
-   "also": []
-  },
-  {
-   "actual": 0.0,
-   "app": "novig",
-   "app_name": "Novig",
-   "books": [
-    {
-     "book": "pinnacle",
-     "over": 137,
-     "p": 0.4028,
-     "under": -167
-    },
-    {
-     "book": "circasports",
-     "over": 145,
-     "p": 0.396,
-     "under": -165
-    }
-   ],
-   "edge": 0.0513,
-   "event_id": "01548e41e7ba5318bb25c9bc2a32f73d",
-   "fair_now": 0.3787,
-   "fair_now_at": "2026-12-11T00:41:27.425419+00:00",
-   "fair_odds": "+150",
-   "fair_p": 0.3997,
-   "form": {
-    "avg": 0.5,
-    "avg5": 0.8,
-    "hits": 5,
-    "last": [
-     0.0,
-     1.0,
-     1.0,
-     1.0,
-     1.0
-    ],
-    "n": 10
-   },
-   "found_at": "2026-12-10T16:31:18.614053+00:00",
-   "game": "Minnesota Vikings @ New England Patriots",
-   "grade": "B",
-   "id": "01548e41e7-Aaron Jones-player_anytime_td-0.5-Over-novig",
-   "kind": "exchange",
-   "line": 0.5,
-   "market": "player_anytime_td",
-   "player": "Aaron Jones",
-   "price": 163,
-   "result": "LOSS",
-   "side": "Over",
-   "sport": "nfl",
-   "start": "2026-12-11T01:15:00Z",
-   "stat": "Anytime TD",
-   "why": "Sharp books make him scoring a TD about 40% (Pinnacle +137, Circasports +145). Novig pays +163 (2.63x), worth about +5% per bet at that chance. Form: averaging 0.8 over his last 5 and 0.5 over 10; scored in 5 of 10.",
    "also": []
   },
   {
@@ -1401,96 +1281,6 @@
    "also": []
   },
   {
-   "actual": 0.0,
-   "app": "novig",
-   "app_name": "Novig",
-   "books": [
-    {
-     "book": "pinnacle",
-     "over": 278,
-     "p": 0.2525,
-     "under": -361
-    }
-   ],
-   "edge": 0.053,
-   "event_id": "0db4646c964ecdff19957373fe707546",
-   "fair_now": 0.2428,
-   "fair_now_at": "2026-12-08T00:31:16.201023+00:00",
-   "fair_odds": "+296",
-   "fair_p": 0.2525,
-   "form": {
-    "n": 0
-   },
-   "found_at": "2026-12-07T16:31:22.365180+00:00",
-   "game": "Dallas Cowboys @ Seattle Seahawks",
-   "grade": "B",
-   "id": "0db4646c96-Rashid Shaheed-player_anytime_td-0.5-Over-novig",
-   "kind": "exchange",
-   "line": 0.5,
-   "market": "player_anytime_td",
-   "player": "Rashid Shaheed",
-   "price": 317,
-   "result": "LOSS",
-   "side": "Over",
-   "sport": "nfl",
-   "start": "2026-12-08T01:15:00Z",
-   "stat": "Anytime TD",
-   "why": "Sharp books make him scoring a TD about 25% (Pinnacle +278). Novig pays +317 (4.17x), worth about +5% per bet at that chance.",
-   "also": [
-    {
-     "app_name": "Kalshi",
-     "price": 313,
-     "edge": 0.0345,
-     "kind": "exchange"
-    }
-   ]
-  },
-  {
-   "actual": 0.0,
-   "app": "novig",
-   "app_name": "Novig",
-   "books": [
-    {
-     "book": "pinnacle",
-     "over": 318,
-     "p": 0.2284,
-     "under": -422
-    }
-   ],
-   "edge": 0.0869,
-   "event_id": "0db4646c964ecdff19957373fe707546",
-   "fair_now": 0.2278,
-   "fair_now_at": "2026-12-08T00:31:16.201023+00:00",
-   "fair_odds": "+338",
-   "fair_p": 0.2284,
-   "form": {
-    "n": 0
-   },
-   "found_at": "2026-12-07T16:31:22.365180+00:00",
-   "game": "Dallas Cowboys @ Seattle Seahawks",
-   "grade": "A",
-   "id": "0db4646c96-Emanuel Wilson-player_anytime_td-0.5-Over-novig",
-   "kind": "exchange",
-   "line": 0.5,
-   "market": "player_anytime_td",
-   "player": "Emanuel Wilson",
-   "price": 376,
-   "result": "LOSS",
-   "side": "Over",
-   "sport": "nfl",
-   "start": "2026-12-08T01:15:00Z",
-   "stat": "Anytime TD",
-   "why": "Sharp books make him scoring a TD about 23% (Pinnacle +318). Novig pays +376 (4.76x), worth about +9% per bet at that chance.",
-   "also": [
-    {
-     "app_name": "Kalshi",
-     "price": 351,
-     "edge": 0.0302,
-     "kind": "exchange"
-    }
-   ]
-  },
-  {
    "actual": 22.0,
    "app": "novig",
    "app_name": "Novig",
@@ -1547,58 +1337,6 @@
    "start": "2026-12-08T01:15:00Z",
    "stat": "Rec Yds",
    "why": "Sharp books make Under 17.5 about 50% (Fanduel -113, Draftkings -114, Williamhill_Us -114). Novig pays +106 (2.06x), worth about +3% per bet at that chance. Form: averaging 19.6 over his last 5 and 19 over 9; under 17.5 in 5 of 9.",
-   "also": []
-  },
-  {
-   "actual": 0.0,
-   "app": "novig",
-   "app_name": "Novig",
-   "books": [
-    {
-     "book": "pinnacle",
-     "over": 357,
-     "p": 0.2088,
-     "under": -485
-    },
-    {
-     "book": "circasports",
-     "over": 375,
-     "p": 0.2037,
-     "under": -465
-    }
-   ],
-   "edge": 0.0325,
-   "event_id": "0db4646c964ecdff19957373fe707546",
-   "fair_odds": "+384",
-   "fair_p": 0.2065,
-   "form": {
-    "avg": 0.3,
-    "avg5": 0.4,
-    "hits": 3,
-    "last": [
-     0.0,
-     1.0,
-     0.0,
-     1.0,
-     0.0
-    ],
-    "n": 10
-   },
-   "found_at": "2026-12-08T00:31:16.201023+00:00",
-   "game": "Dallas Cowboys @ Seattle Seahawks",
-   "grade": "B",
-   "id": "0db4646c96-Ryan Flournoy-player_anytime_td-0.5-Over-novig",
-   "kind": "exchange",
-   "line": 0.5,
-   "market": "player_anytime_td",
-   "player": "Ryan Flournoy",
-   "price": 400,
-   "result": "LOSS",
-   "side": "Over",
-   "sport": "nfl",
-   "start": "2026-12-08T01:15:00Z",
-   "stat": "Anytime TD",
-   "why": "Sharp books make him scoring a TD about 21% (Pinnacle +357, Circasports +375). Novig pays +400 (5.00x), worth about +3% per bet at that chance. Form: averaging 0.4 over his last 5 and 0.3 over 10; scored in 3 of 10.",
    "also": []
   },
   {
@@ -1824,212 +1562,6 @@
    "stat": "3-Pointers",
    "url": "https://polymarket.us/event/nba-cha-tor-2026-12-07",
    "why": "Sharp books make Over 2.5 about 38% (Pinnacle +144, Fanduel +152, Betmgm +130). Polymarket US pays +174 (2.74x, after Polymarket US's fee), worth about +4% per bet at that chance. Form: averaging 1.8 over his last 5 and 2.3 over 10; over 2.5 in 4 of 10.",
-   "also": []
-  },
-  {
-   "actual": 0.0,
-   "app": "novig",
-   "app_name": "Novig",
-   "books": [
-    {
-     "book": "pinnacle",
-     "over": 174,
-     "p": 0.3455,
-     "under": -224
-    },
-    {
-     "book": "circasports",
-     "over": 170,
-     "p": 0.3591,
-     "under": -195
-    }
-   ],
-   "edge": 0.034,
-   "event_id": "26bf8e165d2d273ed0772a355f07ab16",
-   "fair_now": 0.3517,
-   "fair_now_at": "2026-12-07T00:31:08.671317+00:00",
-   "fair_odds": "+184",
-   "fair_p": 0.3517,
-   "form": {
-    "n": 0
-   },
-   "found_at": "2026-12-06T22:11:16.959957+00:00",
-   "game": "Houston Texans @ Pittsburgh Steelers",
-   "grade": "B",
-   "id": "26bf8e165d-David Montgomery-player_anytime_td-0.5-Over-novig",
-   "kind": "exchange",
-   "line": 0.5,
-   "market": "player_anytime_td",
-   "player": "David Montgomery",
-   "price": 194,
-   "result": "LOSS",
-   "side": "Over",
-   "sport": "nfl",
-   "start": "2026-12-07T01:20:00Z",
-   "stat": "Anytime TD",
-   "why": "Sharp books make him scoring a TD about 35% (Pinnacle +174, Circasports +170). Novig pays +194 (2.94x), worth about +3% per bet at that chance.",
-   "also": []
-  },
-  {
-   "actual": 0.0,
-   "app": "novig",
-   "app_name": "Novig",
-   "books": [
-    {
-     "book": "pinnacle",
-     "over": 214,
-     "p": 0.3014,
-     "under": -282
-    },
-    {
-     "book": "circasports",
-     "over": 220,
-     "p": 0.302,
-     "under": -260
-    }
-   ],
-   "edge": 0.0408,
-   "event_id": "26bf8e165d2d273ed0772a355f07ab16",
-   "fair_now": 0.3017,
-   "fair_now_at": "2026-12-07T00:31:08.671317+00:00",
-   "fair_odds": "+231",
-   "fair_p": 0.3017,
-   "form": {
-    "n": 0
-   },
-   "found_at": "2026-12-06T22:11:16.959957+00:00",
-   "game": "Houston Texans @ Pittsburgh Steelers",
-   "grade": "B",
-   "id": "26bf8e165d-Nico Collins-player_anytime_td-0.5-Over-novig",
-   "kind": "exchange",
-   "line": 0.5,
-   "market": "player_anytime_td",
-   "player": "Nico Collins",
-   "price": 245,
-   "result": "LOSS",
-   "side": "Over",
-   "sport": "nfl",
-   "start": "2026-12-07T01:20:00Z",
-   "stat": "Anytime TD",
-   "why": "Sharp books make him scoring a TD about 30% (Pinnacle +214, Circasports +220). Novig pays +245 (3.45x), worth about +4% per bet at that chance.",
-   "also": []
-  },
-  {
-   "actual": 0.0,
-   "app": "novig",
-   "app_name": "Novig",
-   "books": [
-    {
-     "book": "pinnacle",
-     "over": 254,
-     "p": 0.2673,
-     "under": -343
-    }
-   ],
-   "edge": 0.1147,
-   "event_id": "26bf8e165d2d273ed0772a355f07ab16",
-   "fair_now": 0.2673,
-   "fair_now_at": "2026-12-07T00:31:08.671317+00:00",
-   "fair_odds": "+274",
-   "fair_p": 0.2673,
-   "form": {
-    "n": 0
-   },
-   "found_at": "2026-12-06T22:11:16.959957+00:00",
-   "game": "Houston Texans @ Pittsburgh Steelers",
-   "grade": "A",
-   "id": "26bf8e165d-Rico Dowdle-player_anytime_td-0.5-Over-novig",
-   "kind": "exchange",
-   "line": 0.5,
-   "market": "player_anytime_td",
-   "player": "Rico Dowdle",
-   "price": 317,
-   "result": "LOSS",
-   "side": "Over",
-   "sport": "nfl",
-   "start": "2026-12-07T01:20:00Z",
-   "stat": "Anytime TD",
-   "why": "Sharp books make him scoring a TD about 27% (Pinnacle +254). Novig pays +317 (4.17x), worth about +11% per bet at that chance.",
-   "also": []
-  },
-  {
-   "actual": 0.0,
-   "app": "novig",
-   "app_name": "Novig",
-   "books": [
-    {
-     "book": "pinnacle",
-     "over": 345,
-     "p": 0.2126,
-     "under": -496
-    }
-   ],
-   "edge": 0.0376,
-   "event_id": "26bf8e165d2d273ed0772a355f07ab16",
-   "fair_now": 0.2156,
-   "fair_now_at": "2026-12-07T00:31:08.671317+00:00",
-   "fair_odds": "+370",
-   "fair_p": 0.2126,
-   "form": {
-    "n": 0
-   },
-   "found_at": "2026-12-06T22:11:16.959957+00:00",
-   "game": "Houston Texans @ Pittsburgh Steelers",
-   "grade": "B",
-   "id": "26bf8e165d-Woody Marks-player_anytime_td-0.5-Over-novig",
-   "kind": "exchange",
-   "line": 0.5,
-   "market": "player_anytime_td",
-   "player": "Woody Marks",
-   "price": 388,
-   "result": "LOSS",
-   "side": "Over",
-   "sport": "nfl",
-   "start": "2026-12-07T01:20:00Z",
-   "stat": "Anytime TD",
-   "why": "Sharp books make him scoring a TD about 21% (Pinnacle +345). Novig pays +388 (4.88x), worth about +4% per bet at that chance.",
-   "also": []
-  },
-  {
-   "actual": 0.0,
-   "app": "novig",
-   "app_name": "Novig",
-   "books": [
-    {
-     "book": "pinnacle",
-     "over": 141,
-     "p": 0.3927,
-     "under": -179
-    },
-    {
-     "book": "circasports",
-     "over": 145,
-     "p": 0.396,
-     "under": -165
-    }
-   ],
-   "edge": 0.0368,
-   "event_id": "26bf8e165d2d273ed0772a355f07ab16",
-   "fair_odds": "+154",
-   "fair_p": 0.3942,
-   "form": {
-    "n": 0
-   },
-   "found_at": "2026-12-07T00:31:08.671317+00:00",
-   "game": "Houston Texans @ Pittsburgh Steelers",
-   "grade": "B",
-   "id": "26bf8e165d-Jaylen Warren-player_anytime_td-0.5-Over-novig",
-   "kind": "exchange",
-   "line": 0.5,
-   "market": "player_anytime_td",
-   "player": "Jaylen Warren",
-   "price": 163,
-   "result": "LOSS",
-   "side": "Over",
-   "sport": "nfl",
-   "start": "2026-12-07T01:20:00Z",
-   "stat": "Anytime TD",
-   "why": "Sharp books make him scoring a TD about 39% (Pinnacle +141, Circasports +145). Novig pays +163 (2.63x), worth about +4% per bet at that chance.",
    "also": []
   },
   {
