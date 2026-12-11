@@ -214,7 +214,7 @@ def main():
                     continue
                 events, info = ev.fetch(sport, key, now, cfg.get("hours_ahead", 14),
                                         cfg.get("reserve_credits", 300), cfg.get("max_events", 20),
-                                        only=only, alt=not args.closing)
+                                        only=only, alt=not args.closing and cfg.get("ladders", True))
             except ev.Budget as e:
                 log.error("odds api refused: %s", e)
                 break
@@ -227,7 +227,7 @@ def main():
                     plegs += parlay.candidates(events, novig)
                 except Exception as ex:
                     log.warning("parlay candidates: %s", ex)
-            lads, rung_picks = ladder.build(events, kalshi, novig, ratios, pmus)
+            lads, rung_picks = ladder.build(events, kalshi, novig, ratios, pmus) if cfg.get("ladders", True) else ([], [])
             ladders_all.extend(lads)
             found += rung_picks
             have = {e["id"] for e in book}
@@ -270,7 +270,7 @@ def main():
     save("ev.json", book)
     save("ev_logs.json", logs)
     save("ev_meta.json", meta)
-    if ladders_all:
+    if ladders_all or not cfg.get("ladders", True):
         meta["ladders"] = sorted(ladders_all, key=lambda l: -l["best_ev"])[:40]
         save("ev_meta.json", meta)
     (ROOT / "docs" / "ev.json").write_text(json.dumps(ev.site_data(book, now, meta, meta.get("ladders")), indent=1))

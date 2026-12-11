@@ -191,6 +191,7 @@ ev:
   max_events: 20
   reserve_credits: 1500       # never spend the Odds API balance below this
   parlays: false              # PrizePicks / Underdog parlay builder (tabs removed Dec 11)
+  ladders: false              # X+ rung ladder check + sportsbook alternate lines (dropped Dec 11)
   closing: false              # closing-line check before games (paused Dec 11 to save credits; set true to resume)
   daily_credit_cap: 1000      # odds credits per day (Central time); later slots that day are skipped
   backfill_days: {nba: 50, nfl: 100}   # whole season so far (matchup stats need it)
@@ -219,7 +220,7 @@ autobet:
 # Ladder Challenge (practice): $10 rolled on the best near-even main line (-115..+115, Novig / Polymarket US,
 # +1% or better vs Pinnacle no-vig) toward $1K / $10K. Looks at most hourly, only when nothing is riding.
 climb:
-  enabled: true
+  enabled: false             # Ladder Challenge / Parlay Ladder (dropped Dec 11)
   alerts: true
   min_credits: 2000          # stop looking if the Odds API balance drops below this
   look_hours_et: [[8, 10], [14, 20]]   # look for the next bet only in these Eastern-time windows
