@@ -16163,9 +16163,9 @@
   }
  },
  {
-  "alerted_at": "2026-12-12T19:30:21.470862+00:00",
+  "alerted_at": "2026-12-12T19:34:15.091006+00:00",
   "cid": "0xcb72618c2c429f91909105df97801caff91cca65b50367e393f45babea574afb",
-  "delay_s": 41,
+  "delay_s": 275,
   "elite_n": 315,
   "elite_price": 0.17,
   "elite_roi": 0.2414,
@@ -16176,20 +16176,22 @@
   ],
   "event_title": "SMU Mustangs vs. Minnesota Golden Gophers",
   "fill_price": 0.18,
-  "fill_usd_available": 81.8,
+  "fill_usd_available": 45.91,
   "grade": "B",
-  "id": "0xcb72618c-1-1797103821",
+  "id": "0xcb72618c-1-1797104055",
   "idx": 1,
   "market_type": "moneyline",
   "pick": "Minnesota Golden Gophers",
   "pnl_100": null,
+  "replaced_scan_fill": 0.18,
   "result": null,
+  "source": "live",
   "sport": "cbb",
   "url": "https://polymarket.com/event/cbb-smu-minnst-2026-12-12",
   "venues": {
    "kalshi": {
     "ask": 0.18,
-    "ask_size": 27538.26,
+    "ask_size": 30261.83,
     "fee": 0.0103,
     "status": "ok",
     "team": "Minnesota",
@@ -16203,34 +16205,36 @@
   }
  },
  {
-  "alerted_at": "2026-12-12T19:30:21.470862+00:00",
+  "alerted_at": "2026-12-12T19:34:15.091006+00:00",
   "cid": "0x012c475b22923fad4ed0ded21d90612b76000000000000000000000000000000",
-  "delay_s": -112,
+  "delay_s": 106,
   "elite_n": 2227,
-  "elite_price": 0.2287,
+  "elite_price": 0.2339,
   "elite_roi": 0.112,
-  "elite_ts": "2026-12-12T19:32:13+00:00",
-  "elite_usd": 1099.94,
+  "elite_ts": "2026-12-12T19:32:29+00:00",
+  "elite_usd": 1399.94,
   "elite_wallets": [
    "0xe16d3f2a5807999b358affd9445c3a09e45e5e30"
   ],
   "event_title": "Dota 2: Team Synapse vs PuckChamp (BO3) - EPL Masters Play-In Group A",
-  "fill_price": 0.25,
-  "fill_usd_available": 40.0,
+  "fill_price": 0.2,
+  "fill_usd_available": 8.0,
   "grade": "B",
-  "id": "0x012c475b-1-1797103821",
+  "id": "0x012c475b-1-1797104055",
   "idx": 1,
   "market_type": "child_moneyline",
   "pick": "PuckChamp (Map 1)",
   "pnl_100": null,
+  "replaced_scan_fill": 0.25,
   "result": null,
+  "source": "live",
   "sport": "dota2",
   "url": "https://polymarket.com/event/dota2-synaps-pckcp-2026-12-12",
   "venues": {
    "kalshi": {
-    "ask": 0.24,
-    "ask_size": 693.0,
-    "fee": 0.0128,
+    "ask": 0.23,
+    "ask_size": 61.0,
+    "fee": 0.0124,
     "status": "ok",
     "team": "PuckChamp",
     "ticker": "KXDOTA2MAP-26DEC121400PCKCPSYN-1-PCKCP",
@@ -16239,6 +16243,52 @@
    "pmus": {
     "reason": "404 Client Error: Not Found for url: https://gateway.polymarket.us/v1/events/slug/dota2-synaps-pckcp-2026-12-12",
     "status": "not_listed"
+   }
+  }
+ },
+ {
+  "alerted_at": "2026-12-12T19:40:28.104170+00:00",
+  "cid": "0x01f241c5ccf2c767533ed518186d93cb8a000000000000000000000000000000",
+  "delay_s": 62,
+  "elite_n": 2227,
+  "elite_price": 0.1698,
+  "elite_roi": 0.112,
+  "elite_ts": "2026-12-12T19:39:26+00:00",
+  "elite_usd": 1000.0,
+  "elite_wallets": [
+   "0xe16d3f2a5807999b358affd9445c3a09e45e5e30"
+  ],
+  "event_title": "Dota 2: DO KONCA vs 1win (BO3) - DreamLeague Playoffs",
+  "fill_price": 0.17,
+  "fill_usd_available": 3351.47,
+  "grade": "B",
+  "id": "0x01f241c5-0-1797104428",
+  "idx": 0,
+  "market_type": "moneyline",
+  "pick": "DO KONCA",
+  "pnl_100": null,
+  "result": null,
+  "sport": "dota2",
+  "url": "https://polymarket.com/event/dota2-konca-1win-2026-12-12",
+  "venues": {
+   "kalshi": {
+    "ask": 0.16,
+    "ask_size": 4.23,
+    "fee": 0.0094,
+    "status": "ok",
+    "team": "DO KONCA",
+    "ticker": "KXDOTA2GAME-26DEC1213001WINKONCA-KONCA",
+    "url": "https://kalshi.com/markets/kxdota2game"
+   },
+   "pmus": {
+    "ask": 0.16,
+    "fee": 0.0128,
+    "market": "aec-dota2-konca-1win-2026-12-12",
+    "raw_ask": 0.16,
+    "raw_bid": 0.15,
+    "side": 0,
+    "status": "ok",
+    "url": "https://polymarket.us/event/dota2-konca-1win-2026-12-12"
    }
   }
  }
