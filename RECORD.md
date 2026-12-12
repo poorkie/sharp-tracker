@@ -1,6 +1,6 @@
 # Sharp Tracker: graded record
 
-Updated 2026-12-12 22:00 UTC. Every alert is logged at the price when it fired and graded automatically, losses included. CLV = price at game start minus alert price; consistently positive CLV is the strongest sign of real edge.
+Updated 2026-12-12 22:10 UTC. Every alert is logged at the price when it fired and graded automatically, losses included. CLV = price at game start minus alert price; consistently positive CLV is the strongest sign of real edge.
 
 ## Overall
 | | Record | Units ($100 = 1u) | ROI | Avg CLV | Beat close | Pending |
@@ -28,7 +28,7 @@ Updated 2026-12-12 22:00 UTC. Every alert is logged at the price when it fired a
 ## Last 50 alerts
 | Alerted (UTC) | Sport | Pick | Entry | Close | Books fair | Sharps | Result |
 |---|---|---|---|---|---|---|---|
-| 2026-12-12 22:00 | NBA | [Magic: Magic vs. 76ers](https://polymarket.com/event/nba-orl-phi-2026-12-12) | 0.45 | 0.45 | 46% | 3 / $7,191 | pending |
+| 2026-12-12 22:00 | NBA | [Magic: Magic vs. 76ers](https://polymarket.com/event/nba-orl-phi-2026-12-12) | 0.45 | 0.46 | 46% | 3 / $7,191 | pending |
 | 2026-12-12 21:20 | NBA | [Under 213.5: Magic vs. 76ers](https://polymarket.com/event/nba-orl-phi-2026-12-12) | 0.51 | 0.51 | – | 3 / $12,331 | pending |
 | 2026-12-12 18:40 | NBA | [Hornets: Hornets vs. Wizards](https://polymarket.com/event/nba-cha-was-2026-12-12) | 0.51 | 0.52 | 51% | 4 / $10,045 | pending |
 | 2026-12-12 18:40 | NHL | [Lightning: Penguins vs. Lightning](https://polymarket.com/event/nhl-pit-tb-2026-12-12) | 0.56 | 0.56 | 57% | 3 / $2,970 | pending |
