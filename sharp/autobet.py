@@ -146,13 +146,21 @@ def day_stats(log_: list, now: datetime) -> tuple[int, float]:
     return len(rows), max(0.0, loss) + open_risk
 
 
+def side_key(pick_id: str) -> str:
+    """Pick ids are "<cid[:10]>-<idx>-<time>". The scan and the watcher can log
+    the same market side under two ids (merge_live swaps one for the other), so
+    match bets on the market side, not the full id."""
+    parts = str(pick_id).split("-")
+    return "-".join(parts[:2]) if len(parts) == 3 else str(pick_id)
+
+
 def maybe_bet(pick: dict, market: dict | None, cfg: dict, log_: list, client: "Kalshi | None",
               now: datetime | None = None, quote_fn=None) -> dict | None:
     """Bet (or practice-bet) one pick. Returns the log entry, or None if skipped silently."""
     a = cfg.get("autobet") or {}
     if not a.get("enabled") or not market:
         return None
-    if any(b["pick_id"] == pick["id"] for b in log_):
+    if any(b["pick_id"] == pick["id"] or side_key(b["pick_id"]) == side_key(pick["id"]) for b in log_):
         return None
     why = eligible(pick, cfg)
     if why:
@@ -220,11 +228,12 @@ def maybe_bet(pick: dict, market: dict | None, cfg: dict, log_: list, client: "K
 def grade(log_: list, book: list) -> int:
     """Settle bets from the in-game pick results."""
     res = {e["id"]: e.get("result") for e in book}
+    by_side = {side_key(e["id"]): e.get("result") for e in book}
     n = 0
     for b in log_:
         if b.get("result") is not None or not b.get("filled"):
             continue
-        r = res.get(b["pick_id"])
+        r = res.get(b["pick_id"]) if b["pick_id"] in res else by_side.get(side_key(b["pick_id"]))
         if r not in ("WIN", "LOSS", "VOID"):
             continue
         b["result"] = r

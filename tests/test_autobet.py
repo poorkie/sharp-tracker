@@ -167,3 +167,17 @@ def test_problem_alert_cooldown(monkeypatch):
     worker.problem("GitHub token", "401")
     assert sent == ["⚠️ Watcher problem: Kalshi order", "⚠️ Watcher problem: GitHub token"]
     worker._CHANNELS[:] = []
+
+
+def test_grade_and_dedupe_follow_replaced_pick_id():
+    # the scan logged the pick, the bet used its id, then the watcher's copy
+    # (same market side, new id) replaced it in the book
+    b = {"pick_id": "0x010d8ad1-1-1797018617", "filled": 25, "cost": 10.0, "fees": 0.42,
+         "result": None, "pnl": None, "mode": "live"}
+    book = [{"id": "0x010d8ad1-1-1797018678", "result": "WIN"},
+            {"id": "0x010d8ad1-0-1797018600", "result": "LOSS"}]
+    assert autobet.grade([b], book) == 1
+    assert b["result"] == "WIN" and b["pnl"] == round(25 - 10.0 - 0.42, 2)
+    assert autobet.side_key("p1") == "p1"
+    same_side = pick(id="0x010d8ad1-1-1797018678")
+    assert autobet.maybe_bet(same_side, MKT, CFG, [b], None, NOW, q()) is None
