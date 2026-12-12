@@ -15576,9 +15576,9 @@
   "idx": 0,
   "market_type": "moneyline",
   "pick": "Inner Circle",
-  "pnl_100": null,
+  "pnl_100": -100.0,
   "replaced_scan_fill": 0.65,
-  "result": null,
+  "result": "LOSS",
   "source": "live",
   "sport": "dota2",
   "url": "https://polymarket.com/event/dota2-ic-z10-2026-12-12",
@@ -15587,6 +15587,7 @@
     "ask": 0.68,
     "ask_size": 68.57,
     "fee": 0.0152,
+    "pnl_100": -100.0,
     "status": "ok",
     "team": "Inner Circle",
     "ticker": "KXDOTA2GAME-26DEC120800Z10IC-IC",
@@ -16063,6 +16064,53 @@
     "side": 1,
     "status": "ok",
     "url": "https://polymarket.us/event/dota2-konca-1win-2026-12-12"
+   }
+  }
+ },
+ {
+  "alerted_at": "2026-12-12T19:19:04.447101+00:00",
+  "cid": "0xf110cdb4d13b5c889457ce8b7194cf53d3aee08ca0f586d3076042549d24876c",
+  "delay_s": 45,
+  "elite_n": 315,
+  "elite_price": 0.9,
+  "elite_roi": 0.2414,
+  "elite_ts": "2026-12-12T19:18:19+00:00",
+  "elite_usd": 279.81,
+  "elite_wallets": [
+   "0x0d6a1ada6d7ff785ab4b7263d9ce8e2baa85aa98"
+  ],
+  "event_title": "George Washington Revolutionaries vs. Boston College Eagles",
+  "fill_price": 0.92,
+  "fill_usd_available": 2062.87,
+  "grade": "B",
+  "id": "0xf110cdb4-0-1797103144",
+  "idx": 0,
+  "market_type": "moneyline",
+  "pick": "George Washington Revolutionaries",
+  "pnl_100": null,
+  "result": null,
+  "source": "live",
+  "sport": "cbb",
+  "url": "https://polymarket.com/event/cbb-geows-boscol-2026-12-12",
+  "venues": {
+   "kalshi": {
+    "ask": 0.92,
+    "ask_size": 19140.25,
+    "fee": 0.0052,
+    "status": "ok",
+    "team": "George Washington",
+    "ticker": "KXNCAAMBGAME-26DEC12GWBC-GW",
+    "url": "https://kalshi.com/markets/kxncaambgame"
+   },
+   "pmus": {
+    "ask": 0.92,
+    "fee": 0.007,
+    "market": "aec-cbb-geows-boscol-2026-12-12",
+    "raw_ask": 0.92,
+    "raw_bid": 0.91,
+    "side": 0,
+    "status": "ok",
+    "url": "https://polymarket.us/event/cbb-geows-boscol-2026-12-12"
    }
   }
  }
