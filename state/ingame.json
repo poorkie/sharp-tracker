@@ -16153,8 +16153,8 @@
   "idx": 0,
   "market_type": "moneyline",
   "pick": "Longwood Lancers",
-  "pnl_100": null,
-  "result": null,
+  "pnl_100": -100.0,
+  "result": "LOSS",
   "source": "live",
   "sport": "cbb",
   "url": "https://polymarket.com/event/cbb-longwd-delst-2026-12-12",
@@ -16163,6 +16163,7 @@
     "ask": 0.33,
     "ask_size": 131.55,
     "fee": 0.0155,
+    "pnl_100": -100.0,
     "status": "ok",
     "team": "Longwood",
     "ticker": "KXNCAAMBGAME-26DEC12LONGDSU-LONG",
@@ -16172,6 +16173,7 @@
     "ask": 0.32,
     "fee": 0.0207,
     "market": "aec-cbb-longwd-delst-2026-12-12",
+    "pnl_100": -100.0,
     "raw_ask": 0.32,
     "raw_bid": 0.31,
     "side": 0,
@@ -16558,9 +16560,9 @@
   }
  },
  {
-  "alerted_at": "2026-12-12T22:50:19.735771+00:00",
+  "alerted_at": "2026-12-12T22:51:48.171841+00:00",
   "cid": "0xa6cde8e9bc3cf81a401f1476c3fa83abf0f36e939eebe9aa07eb8a340778c3d7",
-  "delay_s": 95,
+  "delay_s": 184,
   "elite_n": 315,
   "elite_price": 0.35,
   "elite_roi": 0.2414,
@@ -16570,15 +16572,17 @@
    "0x0d6a1ada6d7ff785ab4b7263d9ce8e2baa85aa98"
   ],
   "event_title": "Montana Grizzlies vs. Cal Poly Mustangs",
-  "fill_price": 0.4,
-  "fill_usd_available": 292.48,
+  "fill_price": 0.41,
+  "fill_usd_available": 295.83,
   "grade": "B",
-  "id": "0xa6cde8e9-0-1797115819",
+  "id": "0xa6cde8e9-0-1797115908",
   "idx": 0,
   "market_type": "moneyline",
   "pick": "Montana Grizzlies",
   "pnl_100": null,
+  "replaced_scan_fill": 0.4,
   "result": null,
+  "source": "live",
   "sport": "cbb",
   "url": "https://polymarket.com/event/cbb-mont-calpol-2026-12-12",
   "venues": {
@@ -16592,14 +16596,61 @@
     "url": "https://kalshi.com/markets/kxncaambgame"
    },
    "pmus": {
-    "ask": 0.41,
-    "fee": 0.023,
+    "ask": 0.32,
+    "fee": 0.0207,
     "market": "aec-cbb-mont-calpol-2026-12-12",
-    "raw_ask": 0.41,
-    "raw_bid": 0.4,
+    "raw_ask": 0.32,
+    "raw_bid": 0.3,
     "side": 0,
     "status": "ok",
     "url": "https://polymarket.us/event/cbb-mont-calpol-2026-12-12"
+   }
+  }
+ },
+ {
+  "alerted_at": "2026-12-12T22:56:52.366881+00:00",
+  "cid": "0x34d01c0aed6f40ff09b01d44ab67c16abf39a5959f0b8b1cdc8818ce1bcd17cb",
+  "delay_s": 208,
+  "elite_n": 81,
+  "elite_price": 0.9,
+  "elite_roi": 0.084,
+  "elite_ts": "2026-12-12T22:53:24+00:00",
+  "elite_usd": 500.0,
+  "elite_wallets": [
+   "0x5d636ffd7d0a613b8af6d481d14ddd96be562cbf"
+  ],
+  "event_title": "Bucks vs. Grizzlies",
+  "fill_price": 0.93,
+  "fill_usd_available": 89691.73,
+  "grade": "B",
+  "id": "0x34d01c0a-1-1797116212",
+  "idx": 1,
+  "market_type": "moneyline",
+  "pick": "Grizzlies",
+  "pnl_100": null,
+  "result": null,
+  "source": "live",
+  "sport": "nba",
+  "url": "https://polymarket.com/event/nba-mil-mem-2026-12-12",
+  "venues": {
+   "kalshi": {
+    "ask": 0.93,
+    "ask_size": 232604.11,
+    "fee": 0.0046,
+    "status": "ok",
+    "team": "Memphis",
+    "ticker": "KXNBAGAME-26DEC12MILMEM-MEM",
+    "url": "https://kalshi.com/markets/kxnbagame"
+   },
+   "pmus": {
+    "ask": 0.93,
+    "fee": 0.0062,
+    "market": "aec-nba-mil-mem-2026-12-12",
+    "raw_ask": 0.08,
+    "raw_bid": 0.07,
+    "side": 1,
+    "status": "ok",
+    "url": "https://polymarket.us/event/nba-mil-mem-2026-12-12"
    }
   }
  }
