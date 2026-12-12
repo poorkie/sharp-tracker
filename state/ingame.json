@@ -15860,9 +15860,10 @@
   "elite_price": 0.77,
   "elite_roi": 0.0794,
   "elite_ts": "2026-12-12T17:45:05+00:00",
-  "elite_usd": 318.81,
+  "elite_usd": 965.62,
   "elite_wallets": [
-   "0x7c1ee865a785de4c00ee90ed86a38489fb8bbab3"
+   "0x7c1ee865a785de4c00ee90ed86a38489fb8bbab3",
+   "0x52d93dcf81444f793dda7fedc370f7a35101fb1a"
   ],
   "event_title": "Manchester City FC vs. Chelsea FC",
   "fill_price": 0.78,
@@ -16111,6 +16112,133 @@
     "side": 0,
     "status": "ok",
     "url": "https://polymarket.us/event/cbb-geows-boscol-2026-12-12"
+   }
+  }
+ },
+ {
+  "alerted_at": "2026-12-12T19:24:08.731678+00:00",
+  "cid": "0xc9bcee802984da72e2fe371e508d63357efe0cee57e4440f40c3679afc2bf2c7",
+  "delay_s": 145,
+  "elite_n": 315,
+  "elite_price": 0.3,
+  "elite_roi": 0.2414,
+  "elite_ts": "2026-12-12T19:21:43+00:00",
+  "elite_usd": 266.68,
+  "elite_wallets": [
+   "0x0d6a1ada6d7ff785ab4b7263d9ce8e2baa85aa98"
+  ],
+  "event_title": "Longwood Lancers vs. Delaware State Hornets",
+  "fill_price": 0.33,
+  "fill_usd_available": 217.8,
+  "grade": "B",
+  "id": "0xc9bcee80-0-1797103448",
+  "idx": 0,
+  "market_type": "moneyline",
+  "pick": "Longwood Lancers",
+  "pnl_100": null,
+  "result": null,
+  "source": "live",
+  "sport": "cbb",
+  "url": "https://polymarket.com/event/cbb-longwd-delst-2026-12-12",
+  "venues": {
+   "kalshi": {
+    "ask": 0.33,
+    "ask_size": 131.55,
+    "fee": 0.0155,
+    "status": "ok",
+    "team": "Longwood",
+    "ticker": "KXNCAAMBGAME-26DEC12LONGDSU-LONG",
+    "url": "https://kalshi.com/markets/kxncaambgame"
+   },
+   "pmus": {
+    "ask": 0.32,
+    "fee": 0.0207,
+    "market": "aec-cbb-longwd-delst-2026-12-12",
+    "raw_ask": 0.32,
+    "raw_bid": 0.31,
+    "side": 0,
+    "status": "ok",
+    "url": "https://polymarket.us/event/cbb-longwd-delst-2026-12-12"
+   }
+  }
+ },
+ {
+  "alerted_at": "2026-12-12T19:30:21.470862+00:00",
+  "cid": "0xcb72618c2c429f91909105df97801caff91cca65b50367e393f45babea574afb",
+  "delay_s": 41,
+  "elite_n": 315,
+  "elite_price": 0.17,
+  "elite_roi": 0.2414,
+  "elite_ts": "2026-12-12T19:29:40+00:00",
+  "elite_usd": 231.65,
+  "elite_wallets": [
+   "0x0d6a1ada6d7ff785ab4b7263d9ce8e2baa85aa98"
+  ],
+  "event_title": "SMU Mustangs vs. Minnesota Golden Gophers",
+  "fill_price": 0.18,
+  "fill_usd_available": 81.8,
+  "grade": "B",
+  "id": "0xcb72618c-1-1797103821",
+  "idx": 1,
+  "market_type": "moneyline",
+  "pick": "Minnesota Golden Gophers",
+  "pnl_100": null,
+  "result": null,
+  "sport": "cbb",
+  "url": "https://polymarket.com/event/cbb-smu-minnst-2026-12-12",
+  "venues": {
+   "kalshi": {
+    "ask": 0.18,
+    "ask_size": 27538.26,
+    "fee": 0.0103,
+    "status": "ok",
+    "team": "Minnesota",
+    "ticker": "KXNCAAMBGAME-26DEC12MINNSMU-MINN",
+    "url": "https://kalshi.com/markets/kxncaambgame"
+   },
+   "pmus": {
+    "reason": "404 Client Error: Not Found for url: https://gateway.polymarket.us/v1/events/slug/cbb-smu-minnst-2026-12-12",
+    "status": "not_listed"
+   }
+  }
+ },
+ {
+  "alerted_at": "2026-12-12T19:30:21.470862+00:00",
+  "cid": "0x012c475b22923fad4ed0ded21d90612b76000000000000000000000000000000",
+  "delay_s": -112,
+  "elite_n": 2227,
+  "elite_price": 0.2287,
+  "elite_roi": 0.112,
+  "elite_ts": "2026-12-12T19:32:13+00:00",
+  "elite_usd": 1099.94,
+  "elite_wallets": [
+   "0xe16d3f2a5807999b358affd9445c3a09e45e5e30"
+  ],
+  "event_title": "Dota 2: Team Synapse vs PuckChamp (BO3) - EPL Masters Play-In Group A",
+  "fill_price": 0.25,
+  "fill_usd_available": 40.0,
+  "grade": "B",
+  "id": "0x012c475b-1-1797103821",
+  "idx": 1,
+  "market_type": "child_moneyline",
+  "pick": "PuckChamp (Map 1)",
+  "pnl_100": null,
+  "result": null,
+  "sport": "dota2",
+  "url": "https://polymarket.com/event/dota2-synaps-pckcp-2026-12-12",
+  "venues": {
+   "kalshi": {
+    "ask": 0.24,
+    "ask_size": 693.0,
+    "fee": 0.0128,
+    "status": "ok",
+    "team": "PuckChamp",
+    "ticker": "KXDOTA2MAP-26DEC121400PCKCPSYN-1-PCKCP",
+    "url": "https://kalshi.com/markets/kxdota2map"
+   },
+   "pmus": {
+    "reason": "404 Client Error: Not Found for url: https://gateway.polymarket.us/v1/events/slug/dota2-synaps-pckcp-2026-12-12",
+    "status": "not_listed"
    }
   }
  }
