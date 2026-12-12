@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T15:01:16.874825+00:00",
+ "updated": "2026-12-12T15:02:33.820137+00:00",
  "rules": {
   "wind": 15.0,
   "rain": 0.05,
@@ -34,11 +34,11 @@
    "result": null,
    "points": null,
    "latest_forecast": {
-    "wind": 10.72,
-    "gust": 22.0,
-    "rain": 0.02,
+    "wind": 7.08,
+    "gust": 13.0,
+    "rain": 0.0,
     "snow": 0.0,
-    "temp": 45.65
+    "temp": 43.8
    }
   },
   {
@@ -69,11 +69,11 @@
    "result": null,
    "points": null,
    "latest_forecast": {
-    "wind": 20.7,
-    "gust": 26.27,
-    "rain": 0.01,
+    "wind": 14.23,
+    "gust": 23.4,
+    "rain": 0.0,
     "snow": 0.0,
-    "temp": 79.92
+    "temp": 81.1
    }
   },
   {
@@ -104,22 +104,57 @@
    "result": null,
    "points": null,
    "latest_forecast": {
-    "wind": 3.45,
-    "gust": 19.75,
-    "rain": 0.01,
+    "wind": 4.15,
+    "gust": 9.05,
+    "rain": 0.07,
     "snow": 0.0,
     "temp": 45.6
+   }
+  },
+  {
+   "event": "KXNFLTOTAL-26DEC14PITJAC",
+   "kind": "flag",
+   "sport": "nfl",
+   "game": "PIT @ JAX",
+   "venue": "EverBank Stadium",
+   "indoor": false,
+   "kickoff": "2026-12-15T01:15Z",
+   "logged_at": "2026-12-12T15:02:33.820137+00:00",
+   "days_out": 2.4,
+   "forecast": {
+    "wind": 5.0,
+    "gust": 8.32,
+    "rain": 0.11,
+    "snow": 0.0,
+    "temp": 61.12
+   },
+   "bad": true,
+   "why": "rain 0.11 in/hr",
+   "ticker": "KXNFLTOTAL-26DEC14PITJAC-39",
+   "strike": 38.5,
+   "total_in": 38.1,
+   "cost": 0.5375,
+   "exit": null,
+   "total_out": null,
+   "result": null,
+   "points": null,
+   "latest_forecast": {
+    "wind": 5.0,
+    "gust": 8.32,
+    "rain": 0.11,
+    "snow": 0.0,
+    "temp": 61.12
    }
   }
  ],
  "groups": {
   "Bad-weather forecast (flagged)": {
    "n": 0,
-   "pending": 3
+   "pending": 4
   },
   "Bad weather, NFL only": {
    "n": 0,
-   "pending": 3
+   "pending": 4
   },
   "Bad weather, college only": {
    "n": 0,
