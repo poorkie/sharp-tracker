@@ -2,16 +2,73 @@
  "attempts": [
   {
    "n": 1,
-   "started": null,
-   "steps": [],
+   "started": "2026-12-12T20:11:57.513038+00:00",
+   "steps": [
+    {
+     "legs": [
+      {
+       "event_id": "9b364c91baaa73e1c8f6e30294dcaf0e",
+       "sport_key": "icehockey_nhl",
+       "game": "Edmonton Oilers @ Ottawa Senators",
+       "home": "Ottawa Senators",
+       "away": "Edmonton Oilers",
+       "start": "2026-12-13T00:10:00Z",
+       "market": "spreads",
+       "name": "Edmonton Oilers",
+       "point": 1.5,
+       "label": "Edmonton Oilers +1.5",
+       "book": "novig",
+       "book_name": "Novig",
+       "price": -190,
+       "dec": 1.5263,
+       "fair": 0.666,
+       "ev": 0.0165,
+       "result": null
+      },
+      {
+       "event_id": "d64d91fa755cd70d0be7edd0c70a9376",
+       "sport_key": "basketball_ncaab",
+       "game": "Kansas Jayhawks @ UConn Huskies",
+       "home": "UConn Huskies",
+       "away": "Kansas Jayhawks",
+       "start": "2026-12-13T01:00:00Z",
+       "market": "h2h",
+       "name": "UConn Huskies",
+       "point": null,
+       "label": "UConn Huskies to win",
+       "book": "novig",
+       "book_name": "Novig",
+       "price": -182,
+       "dec": 1.5495,
+       "fair": 0.6562,
+       "ev": 0.0167,
+       "result": null
+      }
+     ],
+     "label": "Edmonton Oilers +1.5 + UConn Huskies to win",
+     "game": "Edmonton Oilers @ Ottawa Senators / Kansas Jayhawks @ UConn Huskies",
+     "start": "2026-12-13T01:00:00Z",
+     "first_start": "2026-12-13T00:10:00Z",
+     "dec": 2.365,
+     "price": 137,
+     "fair": 0.437,
+     "ev": 0.0335,
+     "book_name": "Novig",
+     "rollable": false,
+     "stake": 10.0,
+     "to_win": 23.65,
+     "placed_at": "2026-12-12T20:11:57.513038+00:00",
+     "result": null
+    }
+   ],
    "status": "climbing",
    "bank": 10.0,
    "peak": 10.0,
    "goals": []
   }
  ],
- "last_look": "2026-12-12T19:02:23.364938+00:00",
- "credits_left": 11021,
+ "last_look": "2026-12-12T20:11:57.513038+00:00",
+ "credits_left": 11003,
  "last_found": [
   {
    "event_id": "9b364c91baaa73e1c8f6e30294dcaf0e",
@@ -28,8 +85,26 @@
    "book_name": "Novig",
    "price": -190,
    "dec": 1.5263,
-   "fair": 0.6657,
-   "ev": 0.016
+   "fair": 0.666,
+   "ev": 0.0165
+  },
+  {
+   "event_id": "d64d91fa755cd70d0be7edd0c70a9376",
+   "sport_key": "basketball_ncaab",
+   "game": "Kansas Jayhawks @ UConn Huskies",
+   "home": "UConn Huskies",
+   "away": "Kansas Jayhawks",
+   "start": "2026-12-13T01:00:00Z",
+   "market": "h2h",
+   "name": "UConn Huskies",
+   "point": null,
+   "label": "UConn Huskies to win",
+   "book": "novig",
+   "book_name": "Novig",
+   "price": -182,
+   "dec": 1.5495,
+   "fair": 0.6562,
+   "ev": 0.0167
   }
  ]
 }
