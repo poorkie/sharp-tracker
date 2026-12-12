@@ -16297,9 +16297,9 @@
   }
  },
  {
-  "alerted_at": "2026-12-12T19:50:19.292825+00:00",
+  "alerted_at": "2026-12-12T19:54:34.480702+00:00",
   "cid": "0xf8d4bc9ecd61412fd076b04a8392ad4dcd6984374128ce69418b03a49f744272",
-  "delay_s": -52,
+  "delay_s": 203,
   "elite_n": 315,
   "elite_price": 0.58,
   "elite_roi": 0.2414,
@@ -16310,20 +16310,22 @@
   ],
   "event_title": "Ohio State Buckeyes vs. Notre Dame Fighting Irish",
   "fill_price": 0.6,
-  "fill_usd_available": 43.34,
+  "fill_usd_available": 486.41,
   "grade": "B",
-  "id": "0xf8d4bc9e-0-1797105019",
+  "id": "0xf8d4bc9e-0-1797105274",
   "idx": 0,
   "market_type": "moneyline",
   "pick": "Ohio State Buckeyes",
   "pnl_100": null,
+  "replaced_scan_fill": 0.6,
   "result": null,
+  "source": "live",
   "sport": "cbb",
   "url": "https://polymarket.com/event/cbb-ohiost-nd-2026-12-12",
   "venues": {
    "kalshi": {
     "ask": 0.6,
-    "ask_size": 100.49,
+    "ask_size": 8641.23,
     "fee": 0.0168,
     "status": "ok",
     "team": "Ohio St.",
@@ -16339,6 +16341,58 @@
     "side": 0,
     "status": "ok",
     "url": "https://polymarket.us/event/cbb-ohiost-nd-2026-12-12"
+   }
+  }
+ },
+ {
+  "a_at": "2026-12-12T20:00:27.275501+00:00",
+  "a_elites": 2,
+  "a_price": 0.54,
+  "alerted_at": "2026-12-12T19:59:36.039766+00:00",
+  "cid": "0x01482fc00b312b03e5876c925125f6e0cc000000000000000000000000000000",
+  "delay_s": 62,
+  "elite_n": 1045,
+  "elite_price": 0.59,
+  "elite_roi": 0.2278,
+  "elite_ts": "2026-12-12T19:58:34+00:00",
+  "elite_usd": 2289.67,
+  "elite_wallets": [
+   "0x80bac5c17aec3f5b3d0f01166b639cd453a02e78",
+   "0x076daa87c4fe1a85402a9b6b8e0a866224388d4c",
+   "0xeebb46fe81e5195f4b34f207a44d4d2b7a890b96"
+  ],
+  "event_title": "Dota 2: DO KONCA vs 1win (BO3) - DreamLeague Playoffs",
+  "fill_price": 0.58,
+  "fill_usd_available": 1106.7,
+  "grade": "A",
+  "id": "0x01482fc0-1-1797105576",
+  "idx": 1,
+  "market_type": "child_moneyline",
+  "pick": "1win (Map 2)",
+  "pnl_100": null,
+  "result": null,
+  "source": "live",
+  "sport": "dota2",
+  "url": "https://polymarket.com/event/dota2-konca-1win-2026-12-12",
+  "venues": {
+   "kalshi": {
+    "ask": 0.59,
+    "ask_size": 30.0,
+    "fee": 0.0169,
+    "status": "ok",
+    "team": "1win",
+    "ticker": "KXDOTA2MAP-26DEC1213001WINKONCA-2-1WIN",
+    "url": "https://kalshi.com/markets/kxdota2map"
+   },
+   "pmus": {
+    "ask": 0.62,
+    "fee": 0.0224,
+    "market": "astatc-dota2-konca-1win-2026-12-12-game2",
+    "raw_ask": 0.39,
+    "raw_bid": 0.38,
+    "side": 1,
+    "status": "ok",
+    "url": "https://polymarket.us/event/dota2-konca-1win-2026-12-12"
    }
   }
  }
