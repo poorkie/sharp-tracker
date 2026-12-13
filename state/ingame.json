@@ -16539,9 +16539,9 @@
   "idx": 0,
   "market_type": "moneyline",
   "pick": "Louisville Cardinals",
-  "pnl_100": null,
+  "pnl_100": -100.0,
   "replaced_scan_fill": 0.52,
-  "result": null,
+  "result": "LOSS",
   "source": "live",
   "sport": "cbb",
   "url": "https://polymarket.com/event/cbb-lou-uk-2026-12-12",
@@ -16550,6 +16550,7 @@
     "ask": 0.52,
     "ask_size": 45575.16,
     "fee": 0.0175,
+    "pnl_100": -100.0,
     "status": "ok",
     "team": "Louisville",
     "ticker": "KXNCAAMBGAME-26DEC12LOUUK-LOU",
@@ -16559,6 +16560,7 @@
     "ask": 0.52,
     "fee": 0.0237,
     "market": "aec-cbb-lou-uk-2026-12-12",
+    "pnl_100": -100.0,
     "raw_ask": 0.52,
     "raw_bid": 0.51,
     "side": 0,
@@ -16879,6 +16881,47 @@
    "pmus": {
     "reason": "404 Client Error: Not Found for url: https://gateway.polymarket.us/v1/events/slug/nba-gsw-cle-2026-12-12",
     "status": "not_listed"
+   }
+  }
+ },
+ {
+  "alerted_at": "2026-12-13T01:20:15.847721+00:00",
+  "cid": "0x968416f2008fb8d5d967e71d30f702c6339ce186463d365740d483760cc425d0",
+  "delay_s": 76,
+  "elite_n": 315,
+  "elite_price": 0.46,
+  "elite_roi": 0.2414,
+  "elite_ts": "2026-12-13T01:18:59+00:00",
+  "elite_usd": 1008.36,
+  "elite_wallets": [
+   "0x0d6a1ada6d7ff785ab4b7263d9ce8e2baa85aa98"
+  ],
+  "event_title": "Kansas Jayhawks vs. Connecticut Huskies",
+  "fill_price": 0.47,
+  "fill_usd_available": 97.76,
+  "grade": "B",
+  "id": "0x968416f2-0-1797124815",
+  "idx": 0,
+  "market_type": "moneyline",
+  "pick": "Kansas Jayhawks",
+  "pnl_100": null,
+  "result": null,
+  "sport": "cbb",
+  "url": "https://polymarket.com/event/cbb-kan-uconn-2026-12-12",
+  "venues": {
+   "kalshi": {
+    "reason": "game not found open on Kalshi",
+    "status": "no_match"
+   },
+   "pmus": {
+    "ask": 0.48,
+    "fee": 0.0237,
+    "market": "aec-cbb-kan-uconn-2026-12-12",
+    "raw_ask": 0.48,
+    "raw_bid": 0.47,
+    "side": 0,
+    "status": "ok",
+    "url": "https://polymarket.us/event/cbb-kan-uconn-2026-12-12"
    }
   }
  }
