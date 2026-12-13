@@ -76,3 +76,17 @@ def test_soccer_board_uses_match_total():
     fair = {p["player"]: p["player_goal_scorer_anytime"]["fair"] for p in board[0]["players"]}
     assert fair["Player 0"] < 1 / 3                     # de-vigged below the posted +200
     assert [p["player"] for p in picks] == ["Player 1"] and picks[0]["book"] == "betmgm"
+
+
+def test_pick_label_soccer_yes_no_is_readable():
+    from sharp.markets import pick_label
+    m = {"outcomes": ["Yes", "No"], "market_type": "moneyline",
+         "question": "Will Coventry City FC win on 2026-12-13?"}
+    assert pick_label(m, 0) == "Coventry City FC to win"
+    assert pick_label(m, 1) == "Coventry City FC not to win"
+    d = {"outcomes": ["Yes", "No"], "market_type": "moneyline",
+         "question": "Will Coventry City FC vs. Aston Villa FC end in a draw?"}
+    assert pick_label(d, 0) == "Draw"
+    assert pick_label(d, 1) == "No draw"
+    # team moneylines are unchanged
+    assert pick_label({"outcomes": ["Knicks", "Nets"], "question": "Knicks vs. Nets"}, 0) == "Knicks"

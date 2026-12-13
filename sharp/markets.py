@@ -69,6 +69,14 @@ def pick_label(m: dict, idx: int, outcome: str | None = None) -> str:
             if team.lower() not in name.lower() and name.lower() not in team.lower():
                 line = -line
             return f"{name} {line:+g}"
+    if name in ("Yes", "No") and q:
+        # soccer 3-way markets are Yes/No questions; a bare "No" is unreadable
+        w = re.search(r"^Will (.+?) win\b", q, re.I)
+        if w:
+            team = w.group(1).strip()
+            return f"{team} to win" if name == "Yes" else f"{team} not to win"
+        if re.search(r"\bdraw\b", q, re.I):
+            return "Draw" if name == "Yes" else "No draw"
     return name
 
 
