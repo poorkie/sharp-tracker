@@ -17595,8 +17595,8 @@
   "idx": 1,
   "market_type": "moneyline",
   "pick": "No",
-  "pnl_100": null,
-  "result": null,
+  "pnl_100": -100.0,
+  "result": "LOSS",
   "source": "live",
   "sport": "epl",
   "url": "https://polymarket.com/event/epl-bri-eve-2026-12-13",
@@ -17846,6 +17846,42 @@
     "side": 1,
     "status": "ok",
     "url": "https://polymarket.us/event/dota2-ty-liquid-2026-12-13"
+   }
+  }
+ },
+ {
+  "alerted_at": "2026-12-13T16:30:01.698159+00:00",
+  "cid": "0x01770fb448954f3b7ad6ccdeb7b82b8a2e000000000000000000000000000000",
+  "delay_s": 33,
+  "elite_n": 337,
+  "elite_price": 0.92,
+  "elite_roi": 0.0868,
+  "elite_ts": "2026-12-13T16:29:28+00:00",
+  "elite_usd": 1104.0,
+  "elite_wallets": [
+   "0x1d6819679e37b51fc1d01ac7691cb4f408dd4354"
+  ],
+  "event_title": "Blumenau: Joao Hinsching vs Ignacio Carou",
+  "fill_price": 0.89,
+  "fill_usd_available": 139.67,
+  "grade": "B",
+  "id": "0x01770fb4-1-1797179401",
+  "idx": 1,
+  "market_type": "moneyline",
+  "pick": "Ignacio Carou",
+  "pnl_100": null,
+  "result": null,
+  "source": "live",
+  "sport": "atp",
+  "url": "https://polymarket.com/event/atp-hinschi-carou-2026-12-13",
+  "venues": {
+   "kalshi": {
+    "reason": "game not found open on Kalshi",
+    "status": "no_match"
+   },
+   "pmus": {
+    "reason": "404 Client Error: Not Found for url: https://gateway.polymarket.us/v1/events/slug/atp-hinschi-carou-2026-12-13",
+    "status": "not_listed"
    }
   }
  }
