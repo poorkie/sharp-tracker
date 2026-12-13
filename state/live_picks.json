@@ -10915,5 +10915,88 @@
     "url": "https://polymarket.us/event/cbb-mia-tx-2026-12-12"
    }
   }
+ },
+ {
+  "alerted_at": "2026-12-13T00:02:42.154163+00:00",
+  "cid": "0x01c8714bdff14fff181db2cb97170988fe000000000000000000000000000000",
+  "delay_s": 154,
+  "elite_n": 184,
+  "elite_price": 0.46,
+  "elite_roi": 0.1708,
+  "elite_ts": "2026-12-13T00:00:08+00:00",
+  "elite_usd": 262.66,
+  "elite_wallets": [
+   "0x126266f57f9812c42daaf69767f622ad36ce056f"
+  ],
+  "event_title": "Golden Knights vs. Maple Leafs",
+  "fill_price": 0.46,
+  "fill_usd_available": 20387.31,
+  "grade": "B",
+  "id": "0x01c8714b-1-1797120162",
+  "idx": 1,
+  "market_type": "moneyline",
+  "pick": "Maple Leafs",
+  "pnl_100": null,
+  "result": null,
+  "source": "live",
+  "sport": "nhl",
+  "url": "https://polymarket.com/event/nhl-las-tor-2026-12-12",
+  "venues": {
+   "kalshi": {
+    "reason": "game not found open on Kalshi",
+    "status": "no_match"
+   },
+   "pmus": {
+    "reason": "404 Client Error: Not Found for url: https://gateway.polymarket.us/v1/events/slug/nhl-las-tor-2026-12-12",
+    "status": "not_listed"
+   }
+  }
+ },
+ {
+  "alerted_at": "2026-12-13T00:02:42.154163+00:00",
+  "cid": "0x57e659e9661f7f5336db59a83b8a6aa244e6543ec74743c79239d72c2d740bc2",
+  "delay_s": 13,
+  "elite_n": 904,
+  "elite_price": 0.52,
+  "elite_roi": 0.1058,
+  "elite_ts": "2026-12-13T00:02:29+00:00",
+  "elite_usd": 1443.77,
+  "elite_wallets": [
+   "0xf9dcbb0a9b740625738cdd7cf83db99c7deaaba7"
+  ],
+  "event_title": "Hornets vs. Wizards",
+  "fill_price": 0.53,
+  "fill_usd_available": 3952.11,
+  "grade": "B",
+  "id": "0x57e659e9-0-1797120162",
+  "idx": 0,
+  "market_type": "moneyline",
+  "pick": "Hornets",
+  "pnl_100": null,
+  "result": null,
+  "source": "live",
+  "sport": "nba",
+  "url": "https://polymarket.com/event/nba-cha-was-2026-12-12",
+  "venues": {
+   "kalshi": {
+    "ask": 0.53,
+    "ask_size": 35.23,
+    "fee": 0.0174,
+    "status": "ok",
+    "team": "Charlotte",
+    "ticker": "KXNBAGAME-26DEC12CHAWAS-CHA",
+    "url": "https://kalshi.com/markets/kxnbagame"
+   },
+   "pmus": {
+    "ask": 0.53,
+    "fee": 0.0237,
+    "market": "aec-nba-cha-was-2026-12-12",
+    "raw_ask": 0.53,
+    "raw_bid": 0.52,
+    "side": 0,
+    "status": "ok",
+    "url": "https://polymarket.us/event/nba-cha-was-2026-12-12"
+   }
+  }
  }
 ]
