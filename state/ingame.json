@@ -17516,9 +17516,9 @@
   "idx": 1,
   "market_type": "moneyline",
   "pick": "Inner Circle",
-  "pnl_100": null,
+  "pnl_100": 38.12,
   "replaced_scan_fill": 0.724,
-  "result": null,
+  "result": "WIN",
   "source": "live",
   "sport": "dota2",
   "url": "https://polymarket.com/event/dota2-iac-ic-2026-12-12",
@@ -17527,6 +17527,7 @@
     "ask": 0.71,
     "ask_size": 3.39,
     "fee": 0.0144,
+    "pnl_100": 38.05,
     "status": "ok",
     "team": "Inner Circle",
     "ticker": "KXDOTA2GAME-26DEC120800ICIAP-IC",
@@ -17882,6 +17883,118 @@
    "pmus": {
     "reason": "404 Client Error: Not Found for url: https://gateway.polymarket.us/v1/events/slug/atp-hinschi-carou-2026-12-13",
     "status": "not_listed"
+   }
+  }
+ },
+ {
+  "alerted_at": "2026-12-13T16:35:07.162393+00:00",
+  "cid": "0x02269b2d92357f374bc7e5e430d6728dc4000300000000000000000000000200",
+  "delay_s": 17,
+  "elite_n": 58,
+  "elite_price": 0.5,
+  "elite_roi": 0.0794,
+  "elite_ts": "2026-12-13T16:34:50+00:00",
+  "elite_usd": 292.38,
+  "elite_wallets": [
+   "0x7c1ee865a785de4c00ee90ed86a38489fb8bbab3"
+  ],
+  "event_title": "Coventry City FC vs. Aston Villa FC",
+  "fill_price": 0.51,
+  "fill_usd_available": 5.28,
+  "grade": "B",
+  "id": "0x02269b2d-1-1797179707",
+  "idx": 1,
+  "market_type": "moneyline",
+  "pick": "No",
+  "pnl_100": null,
+  "result": null,
+  "source": "live",
+  "sport": "epl",
+  "url": "https://polymarket.com/event/epl-cov-ast-2026-12-13",
+  "venues": {
+   "kalshi": {
+    "reason": "Kalshi has no matching market type",
+    "status": "not_offered"
+   },
+   "pmus": {
+    "reason": "no match-winner market",
+    "status": "no_market"
+   }
+  }
+ },
+ {
+  "alerted_at": "2026-12-13T16:40:16.929609+00:00",
+  "cid": "0x02269b2d92357f374bc7e5e430d6728dc4000300000000000000000000000100",
+  "delay_s": 257,
+  "elite_n": 58,
+  "elite_price": 0.73,
+  "elite_roi": 0.0794,
+  "elite_ts": "2026-12-13T16:35:59+00:00",
+  "elite_usd": 2190.0,
+  "elite_wallets": [
+   "0x7c1ee865a785de4c00ee90ed86a38489fb8bbab3"
+  ],
+  "event_title": "Coventry City FC vs. Aston Villa FC",
+  "fill_price": 0.72,
+  "fill_usd_available": 8916.8,
+  "grade": "B",
+  "id": "0x02269b2d-1-1797180016",
+  "idx": 1,
+  "market_type": "moneyline",
+  "pick": "No",
+  "pnl_100": null,
+  "result": null,
+  "sport": "epl",
+  "url": "https://polymarket.com/event/epl-cov-ast-2026-12-13",
+  "venues": {
+   "kalshi": {
+    "reason": "Kalshi has no matching market type",
+    "status": "not_offered"
+   },
+   "pmus": {
+    "reason": "no match-winner market",
+    "status": "no_market"
+   }
+  }
+ },
+ {
+  "alerted_at": "2026-12-13T16:40:16.929609+00:00",
+  "cid": "0x01ae3071b64111bb377acb4bb62a6cca01000000000000000000000000000000",
+  "delay_s": 62,
+  "elite_n": 1045,
+  "elite_price": 0.61,
+  "elite_roi": 0.2278,
+  "elite_ts": "2026-12-13T16:39:14+00:00",
+  "elite_usd": 6100.0,
+  "elite_wallets": [
+   "0x80bac5c17aec3f5b3d0f01166b639cd453a02e78"
+  ],
+  "event_title": "Dota 2: Team Yandex vs Team Liquid (BO5) - DreamLeague Playoffs",
+  "fill_price": 0.63,
+  "fill_usd_available": 15259.8,
+  "grade": "B",
+  "id": "0x01ae3071-0-1797180016",
+  "idx": 0,
+  "market_type": "child_moneyline",
+  "pick": "Team Yandex (Map 2)",
+  "pnl_100": null,
+  "result": null,
+  "sport": "dota2",
+  "url": "https://polymarket.com/event/dota2-ty-liquid-2026-12-13",
+  "venues": {
+   "kalshi": {
+    "reason": "game not found open on Kalshi",
+    "status": "no_match"
+   },
+   "pmus": {
+    "ask": 0.64,
+    "fee": 0.0219,
+    "market": "astatc-dota2-ty-liquid-2026-12-13-game2",
+    "raw_ask": 0.64,
+    "raw_bid": 0.62,
+    "side": 0,
+    "status": "ok",
+    "url": "https://polymarket.us/event/dota2-ty-liquid-2026-12-13"
    }
   }
  }
