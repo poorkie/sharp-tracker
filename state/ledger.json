@@ -9604,6 +9604,14 @@
   "grade_why": [],
   "id": "0x81442d61-0-1797193217",
   "kind": "ELITE_CONSENSUS",
+  "lock": {
+   "at": "2026-12-13T20:50:23.290585+00:00",
+   "late": false,
+   "price": 0.375,
+   "reason": "Elite still in",
+   "rule": 2,
+   "verdict": "PLAY"
+  },
   "market_type": "spreads",
   "max_prob": 0.41,
   "n_people": 3,
@@ -9764,6 +9772,89 @@
   "question": "Spread: Pacers (-2.5)",
   "result": null,
   "sharp_usd": 2082.38,
+  "sport": "nba",
+  "url": "https://polymarket.com/event/nba-det-ind-2026-12-13"
+ },
+ {
+  "alerted_at": "2026-12-13T20:50:23.290585+00:00",
+  "book_fair": 0.5108,
+  "books": [
+   {
+    "book": "FanDuel",
+    "price": -108,
+    "prob": 0.5192
+   },
+   {
+    "book": "MyBookie.ag",
+    "price": -111,
+    "prob": 0.5261
+   },
+   {
+    "book": "BetRivers",
+    "price": -112,
+    "prob": 0.5283
+   },
+   {
+    "book": "BetMGM",
+    "price": -112,
+    "prob": 0.5283
+   },
+   {
+    "book": "LowVig.ag",
+    "price": -113,
+    "prob": 0.5305
+   },
+   {
+    "book": "Caesars",
+    "price": -114,
+    "prob": 0.5327
+   },
+   {
+    "book": "DraftKings",
+    "price": -115,
+    "prob": 0.5349
+   },
+   {
+    "book": "BetOnline.ag",
+    "price": -115,
+    "prob": 0.5349
+   },
+   {
+    "book": "Fanatics",
+    "price": -115,
+    "prob": 0.5349
+   },
+   {
+    "book": "Bovada",
+    "price": -115,
+    "prob": 0.5349
+   },
+   {
+    "book": "Circa Sports",
+    "price": -115,
+    "prob": 0.5349
+   }
+  ],
+  "close_price": 0.505,
+  "clv": null,
+  "condition_id": "0xf131604b7e3ad7504178d36ef9b2b5d80d549e8fe121f08134cc9331507b431a",
+  "entry_price": 0.505,
+  "event_title": "Pistons vs. Pacers",
+  "game_start": "2026-12-13T22:00:00+00:00",
+  "grade": "A",
+  "grade_why": [],
+  "id": "0xf131604b-0-1797195023",
+  "kind": "ELITE_CONSENSUS",
+  "market_type": "moneyline",
+  "max_prob": 0.5301,
+  "n_people": 7,
+  "n_wallets": 7,
+  "outcome": "Pistons",
+  "outcome_index": 0,
+  "pnl_100": null,
+  "question": "Pistons vs. Pacers",
+  "result": null,
+  "sharp_usd": 22636.9,
   "sport": "nba",
   "url": "https://polymarket.com/event/nba-det-ind-2026-12-13"
  }
