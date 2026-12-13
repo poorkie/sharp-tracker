@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T23:31:43.307183+00:00",
+ "updated": "2026-12-13T15:01:55.676996+00:00",
  "rules": {
   "wind": 15.0,
   "rain": 0.05,
@@ -34,11 +34,11 @@
    "result": null,
    "points": null,
    "latest_forecast": {
-    "wind": 7.08,
-    "gust": 13.0,
-    "rain": 0.0,
+    "wind": 9.1,
+    "gust": 16.32,
+    "rain": 0.02,
     "snow": 0.0,
-    "temp": 43.8
+    "temp": 48.55
    }
   },
   {
@@ -69,11 +69,11 @@
    "result": null,
    "points": null,
    "latest_forecast": {
-    "wind": 14.23,
-    "gust": 23.4,
+    "wind": 15.07,
+    "gust": 25.85,
     "rain": 0.0,
     "snow": 0.0,
-    "temp": 81.1
+    "temp": 80.1
    }
   },
   {
@@ -104,11 +104,11 @@
    "result": null,
    "points": null,
    "latest_forecast": {
-    "wind": 4.15,
-    "gust": 9.05,
-    "rain": 0.07,
+    "wind": 3.75,
+    "gust": 10.95,
+    "rain": 0.02,
     "snow": 0.0,
-    "temp": 45.6
+    "temp": 46.77
    }
   },
   {
@@ -139,18 +139,53 @@
    "result": null,
    "points": null,
    "latest_forecast": {
-    "wind": 5.0,
-    "gust": 8.32,
-    "rain": 0.11,
+    "wind": 1.45,
+    "gust": 3.93,
+    "rain": 0.02,
     "snow": 0.0,
-    "temp": 61.12
+    "temp": 62.17
+   }
+  },
+  {
+   "event": "KXNCAAFTOTAL-26DEC18CONNFAU",
+   "kind": "flag",
+   "sport": "cfb",
+   "game": "CONN @ FAU",
+   "venue": "Flagler Credit Union Stadium",
+   "indoor": false,
+   "kickoff": "2026-12-18T16:00Z",
+   "logged_at": "2026-12-13T15:01:55.676996+00:00",
+   "days_out": 5.0,
+   "forecast": {
+    "wind": 15.05,
+    "gust": 14.43,
+    "rain": 0.0,
+    "snow": 0.0,
+    "temp": 74.25
+   },
+   "bad": true,
+   "why": "wind 15 mph",
+   "ticker": "KXNCAAFTOTAL-26DEC18CONNFAU-66",
+   "strike": 65.5,
+   "total_in": 65.3,
+   "cost": 0.5375,
+   "exit": null,
+   "total_out": null,
+   "result": null,
+   "points": null,
+   "latest_forecast": {
+    "wind": 15.05,
+    "gust": 14.43,
+    "rain": 0.0,
+    "snow": 0.0,
+    "temp": 74.25
    }
   }
  ],
  "groups": {
   "Bad-weather forecast (flagged)": {
    "n": 0,
-   "pending": 4
+   "pending": 5
   },
   "Bad weather, NFL only": {
    "n": 0,
@@ -158,11 +193,11 @@
   },
   "Bad weather, college only": {
    "n": 0,
-   "pending": 0
+   "pending": 1
   },
   "Outdoor, calm (comparison)": {
    "n": 2,
-   "pending": 8,
+   "pending": 10,
    "under_hit": 0.5,
    "hold": -0.0338,
    "sell": -0.1755,
