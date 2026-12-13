@@ -9341,7 +9341,7 @@
    }
   ],
   "close_price": 0.185,
-  "clv": null,
+  "clv": 0.0,
   "condition_id": "0x5ff20b6ea51a62cc0e8775b36d704e392f115f86748c5b83789e4a6cb1d99a18",
   "entry_price": 0.185,
   "event_title": "Titans vs. Lions",
@@ -9353,6 +9353,7 @@
   "lock": {
    "at": "2026-12-13T17:50:18.279239+00:00",
    "late": false,
+   "pnl_100": -100.0,
    "price": 0.185,
    "reason": "Elite still in",
    "rule": 2,
@@ -9364,9 +9365,9 @@
   "n_wallets": 3,
   "outcome": "Titans",
   "outcome_index": 0,
-  "pnl_100": null,
+  "pnl_100": -100.0,
   "question": "Titans vs. Lions",
-  "result": null,
+  "result": "LOSS",
   "sharp_usd": 22314.68,
   "sport": "nfl",
   "url": "https://polymarket.com/event/nfl-ten-det-2026-12-13"
@@ -9752,7 +9753,7 @@
   "alerted_at": "2026-12-13T20:30:21.963943+00:00",
   "book_fair": null,
   "books": [],
-  "close_price": 0.435,
+  "close_price": 0.425,
   "clv": null,
   "condition_id": "0x540da02d65c30782492e9e606e83f85116a5eeccaeace3ce86d15ff8e51b3f33",
   "entry_price": 0.435,
@@ -9857,5 +9858,93 @@
   "sharp_usd": 22636.9,
   "sport": "nba",
   "url": "https://polymarket.com/event/nba-det-ind-2026-12-13"
+ },
+ {
+  "alerted_at": "2026-12-13T21:20:18.189617+00:00",
+  "book_fair": 0.6185,
+  "books": [
+   {
+    "book": "LowVig.ag",
+    "price": -175,
+    "prob": 0.6364
+   },
+   {
+    "book": "BetOnline.ag",
+    "price": -175,
+    "prob": 0.6364
+   },
+   {
+    "book": "Bovada",
+    "price": -175,
+    "prob": 0.6364
+   },
+   {
+    "book": "DraftKings",
+    "price": -179,
+    "prob": 0.6416
+   },
+   {
+    "book": "Fanatics",
+    "price": -180,
+    "prob": 0.6429
+   },
+   {
+    "book": "BetUS",
+    "price": -180,
+    "prob": 0.6429
+   },
+   {
+    "book": "Circa Sports",
+    "price": -180,
+    "prob": 0.6429
+   },
+   {
+    "book": "Caesars",
+    "price": -182,
+    "prob": 0.6454
+   },
+   {
+    "book": "MyBookie.ag",
+    "price": -185,
+    "prob": 0.6491
+   },
+   {
+    "book": "BetRivers",
+    "price": -186,
+    "prob": 0.6503
+   },
+   {
+    "book": "FanDuel",
+    "price": -188,
+    "prob": 0.6528
+   },
+   {
+    "book": "BetMGM",
+    "price": -190,
+    "prob": 0.6552
+   }
+  ],
+  "close_price": 0.615,
+  "clv": null,
+  "condition_id": "0x83b027b6ef94f3b05ee5967fbc06a633607e122c10f765068eb00a1121864630",
+  "entry_price": 0.615,
+  "event_title": "Pelicans vs. Kings",
+  "game_start": "2026-12-14T02:00:00+00:00",
+  "grade": "A",
+  "grade_why": [],
+  "id": "0x83b027b6-0-1797196818",
+  "kind": "ELITE_CONSENSUS",
+  "market_type": "moneyline",
+  "max_prob": 0.6513,
+  "n_people": 3,
+  "n_wallets": 3,
+  "outcome": "Pelicans",
+  "outcome_index": 0,
+  "pnl_100": null,
+  "question": "Pelicans vs. Kings",
+  "result": null,
+  "sharp_usd": 3649.73,
+  "sport": "nba",
+  "url": "https://polymarket.com/event/nba-nop-sac-2026-12-13"
  }
 ]
