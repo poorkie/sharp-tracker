@@ -17910,8 +17910,8 @@
   "idx": 1,
   "market_type": "moneyline",
   "pick": "No",
-  "pnl_100": null,
-  "result": null,
+  "pnl_100": -100.0,
+  "result": "LOSS",
   "source": "live",
   "sport": "epl",
   "url": "https://polymarket.com/event/epl-cov-ast-2026-12-13",
@@ -18215,6 +18215,52 @@
    "pmus": {
     "reason": "404 Client Error: Not Found for url: https://gateway.polymarket.us/v1/events/slug/epl-cry-mun-2026-12-13",
     "status": "not_listed"
+   }
+  }
+ },
+ {
+  "alerted_at": "2026-12-13T20:00:23.851304+00:00",
+  "cid": "0x8cdc6211f055dc11e8cb92d8c41c70fe05ed4cd0b517c91c7b45378aefa97f2c",
+  "delay_s": -32,
+  "elite_n": 881,
+  "elite_price": 0.72,
+  "elite_roi": 0.0819,
+  "elite_ts": "2026-12-13T20:00:55+00:00",
+  "elite_usd": 819.24,
+  "elite_wallets": [
+   "0xf9dcbb0a9b740625738cdd7cf83db99c7deaaba7"
+  ],
+  "event_title": "Celtics vs. Nets",
+  "fill_price": 0.73,
+  "fill_usd_available": 28260.01,
+  "grade": "B",
+  "id": "0x8cdc6211-0-1797192023",
+  "idx": 0,
+  "market_type": "moneyline",
+  "pick": "Celtics",
+  "pnl_100": null,
+  "result": null,
+  "sport": "nba",
+  "url": "https://polymarket.com/event/nba-bos-bkn-2026-12-13",
+  "venues": {
+   "kalshi": {
+    "ask": 0.73,
+    "ask_size": 13514.92,
+    "fee": 0.0138,
+    "status": "ok",
+    "team": "Boston",
+    "ticker": "KXNBAGAME-26DEC13BOSBKN-BOS",
+    "url": "https://kalshi.com/markets/kxnbagame"
+   },
+   "pmus": {
+    "ask": 0.73,
+    "fee": 0.0187,
+    "market": "aec-nba-bos-bkn-2026-12-13",
+    "raw_ask": 0.73,
+    "raw_bid": 0.72,
+    "side": 0,
+    "status": "ok",
+    "url": "https://polymarket.us/event/nba-bos-bkn-2026-12-13"
    }
   }
  }
