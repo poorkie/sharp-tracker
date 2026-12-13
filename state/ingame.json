@@ -16885,9 +16885,9 @@
   }
  },
  {
-  "alerted_at": "2026-12-13T01:20:15.847721+00:00",
+  "alerted_at": "2026-12-13T01:21:41.730161+00:00",
   "cid": "0x968416f2008fb8d5d967e71d30f702c6339ce186463d365740d483760cc425d0",
-  "delay_s": 76,
+  "delay_s": 162,
   "elite_n": 315,
   "elite_price": 0.46,
   "elite_roi": 0.2414,
@@ -16897,15 +16897,17 @@
    "0x0d6a1ada6d7ff785ab4b7263d9ce8e2baa85aa98"
   ],
   "event_title": "Kansas Jayhawks vs. Connecticut Huskies",
-  "fill_price": 0.47,
-  "fill_usd_available": 97.76,
+  "fill_price": 0.48,
+  "fill_usd_available": 537.6,
   "grade": "B",
-  "id": "0x968416f2-0-1797124815",
+  "id": "0x968416f2-0-1797124901",
   "idx": 0,
   "market_type": "moneyline",
   "pick": "Kansas Jayhawks",
   "pnl_100": null,
+  "replaced_scan_fill": 0.47,
   "result": null,
+  "source": "live",
   "sport": "cbb",
   "url": "https://polymarket.com/event/cbb-kan-uconn-2026-12-12",
   "venues": {
@@ -16922,6 +16924,46 @@
     "side": 0,
     "status": "ok",
     "url": "https://polymarket.us/event/cbb-kan-uconn-2026-12-12"
+   }
+  }
+ },
+ {
+  "alerted_at": "2026-12-13T01:30:20.035852+00:00",
+  "cid": "0x918d485dd26943ff75a9f1771f3f8e4d04992c2292a0ff141312453d21bc1641",
+  "delay_s": -41,
+  "elite_n": 904,
+  "elite_price": 0.48,
+  "elite_roi": 0.1058,
+  "elite_ts": "2026-12-13T01:31:01+00:00",
+  "elite_usd": 1439.52,
+  "elite_wallets": [
+   "0xf9dcbb0a9b740625738cdd7cf83db99c7deaaba7"
+  ],
+  "event_title": "Knicks vs. Heat",
+  "fill_price": 0.48,
+  "fill_usd_available": 31220.32,
+  "grade": "B",
+  "id": "0x918d485d-0-1797125420",
+  "idx": 0,
+  "market_type": "moneyline",
+  "pick": "Knicks",
+  "pnl_100": null,
+  "result": null,
+  "sport": "nba",
+  "url": "https://polymarket.com/event/nba-nyk-mia-2026-12-12",
+  "venues": {
+   "kalshi": {
+    "ask": 0.49,
+    "ask_size": 467691.89,
+    "fee": 0.0175,
+    "status": "ok",
+    "team": "New York",
+    "ticker": "KXNBAGAME-26DEC12NYKMIA-NYK",
+    "url": "https://kalshi.com/markets/kxnbagame"
+   },
+   "pmus": {
+    "reason": "404 Client Error: Not Found for url: https://gateway.polymarket.us/v1/events/slug/nba-nyk-mia-2026-12-12",
+    "status": "not_listed"
    }
   }
  }
