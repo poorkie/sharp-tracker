@@ -1,6 +1,6 @@
 # Sharp Tracker: graded record
 
-Updated 2026-12-13 01:40 UTC. Every alert is logged at the price when it fired and graded automatically, losses included. CLV = price at game start minus alert price; consistently positive CLV is the strongest sign of real edge.
+Updated 2026-12-13 01:50 UTC. Every alert is logged at the price when it fired and graded automatically, losses included. CLV = price at game start minus alert price; consistently positive CLV is the strongest sign of real edge.
 
 ## Overall
 | | Record | Units ($100 = 1u) | ROI | Avg CLV | Beat close | Pending |
@@ -38,7 +38,7 @@ Updated 2026-12-13 01:40 UTC. Every alert is logged at the price when it fired a
 | 2026-12-12 18:40 | NBA | [Hornets: Hornets vs. Wizards](https://polymarket.com/event/nba-cha-was-2026-12-12) | 0.51 | 0.53 | 51% | 4 / $10,045 | pending |
 | 2026-12-12 18:40 | NHL | [Lightning: Penguins vs. Lightning](https://polymarket.com/event/nhl-pit-tb-2026-12-12) | 0.56 | 0.56 | 57% | 3 / $2,970 | LOSS (-100) |
 | 2026-12-12 17:10 | NHL | [Devils: Devils vs. Bruins](https://polymarket.com/event/nhl-nj-bos-2026-12-12) | 0.58 | 0.58 | 59% | 3 / $8,396 | WIN (+71) |
-| 2026-12-12 15:40 | NHL | [Avalanche: Capitals vs. Avalanche](https://polymarket.com/event/nhl-wsh-col-2026-12-12) | 0.56 | 0.56 | 56% | 3 / $61,052 | pending |
+| 2026-12-12 15:40 | NHL | [Avalanche: Capitals vs. Avalanche](https://polymarket.com/event/nhl-wsh-col-2026-12-12) | 0.56 | 0.55 | 56% | 3 / $61,052 | pending |
 | 2026-12-12 14:50 | NBA | [Cavaliers: Warriors vs. Cavaliers](https://polymarket.com/event/nba-gsw-cle-2026-12-12) | 0.56 | 0.56 | 56% | 3 / $4,704 | pending |
 | 2026-12-12 14:20 | NHL | [Golden Knights: Golden Knights vs. Maple Leafs](https://polymarket.com/event/nhl-las-tor-2026-12-12) | 0.56 | 0.56 | 57% | 3 / $4,000 | pending |
 | 2026-12-12 10:50 | DOTA2 | [Team Spirit: Dota 2: 1win vs Team Spirit (BO3) - DreamLeague Playoffs](https://polymarket.com/event/dota2-1win-ts8-2026-12-12) | 0.55 | 0.55 | – | 3 / $13,511 | LOSS (-100) |
