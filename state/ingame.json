@@ -18406,9 +18406,10 @@
   "elite_price": 0.59,
   "elite_roi": 0.1931,
   "elite_ts": "2026-12-13T20:36:17+00:00",
-  "elite_usd": 289.1,
+  "elite_usd": 499.14,
   "elite_wallets": [
-   "0xdc41c39b95453c943174f369926018f6963bdd7e"
+   "0xdc41c39b95453c943174f369926018f6963bdd7e",
+   "0xc29198ad764bd6adaf7bb971a3757a689ece5d74"
   ],
   "event_title": "Raptors vs. Thunder",
   "fill_price": 0.59,
@@ -18494,9 +18495,9 @@
   }
  },
  {
-  "alerted_at": "2026-12-13T22:00:23.439883+00:00",
+  "alerted_at": "2026-12-13T22:00:24.363686+00:00",
   "cid": "0x03f5b00cafefcc7880c54c0100affd4ffe20b50dcb2da4b0c5933fe1b9d20216",
-  "delay_s": 199,
+  "delay_s": 200,
   "elite_n": 315,
   "elite_price": 0.59,
   "elite_roi": 0.2414,
@@ -18506,22 +18507,24 @@
    "0x0d6a1ada6d7ff785ab4b7263d9ce8e2baa85aa98"
   ],
   "event_title": "LSU Tigers vs. Houston Cougars",
-  "fill_price": 0.51,
-  "fill_usd_available": 237.15,
+  "fill_price": 0.56,
+  "fill_usd_available": 451.92,
   "grade": "B",
-  "id": "0x03f5b00c-1-1797199223",
+  "id": "0x03f5b00c-1-1797199224",
   "idx": 1,
   "market_type": "moneyline",
   "pick": "Houston Cougars",
   "pnl_100": null,
+  "replaced_scan_fill": 0.51,
   "result": null,
+  "source": "live",
   "sport": "cbb",
   "url": "https://polymarket.com/event/cbb-lsu-hou-2026-12-13",
   "venues": {
    "kalshi": {
-    "ask": 0.51,
-    "ask_size": 1935.59,
-    "fee": 0.0175,
+    "ask": 0.56,
+    "ask_size": 1522.93,
+    "fee": 0.0172,
     "status": "ok",
     "team": "Houston",
     "ticker": "KXNCAAMBGAME-26DEC13LSUHOU-HOU",
@@ -18536,6 +18539,53 @@
     "side": 1,
     "status": "ok",
     "url": "https://polymarket.us/event/cbb-lsu-hou-2026-12-13"
+   }
+  }
+ },
+ {
+  "alerted_at": "2026-12-13T22:05:28.556516+00:00",
+  "cid": "0xf131604b7e3ad7504178d36ef9b2b5d80d549e8fe121f08134cc9331507b431a",
+  "delay_s": 287,
+  "elite_n": 881,
+  "elite_price": 0.52,
+  "elite_roi": 0.0819,
+  "elite_ts": "2026-12-13T22:00:41+00:00",
+  "elite_usd": 3117.79,
+  "elite_wallets": [
+   "0xf9dcbb0a9b740625738cdd7cf83db99c7deaaba7"
+  ],
+  "event_title": "Pistons vs. Pacers",
+  "fill_price": 0.54,
+  "fill_usd_available": 39504.2,
+  "grade": "B",
+  "id": "0xf131604b-0-1797199528",
+  "idx": 0,
+  "market_type": "moneyline",
+  "pick": "Pistons",
+  "pnl_100": null,
+  "result": null,
+  "source": "live",
+  "sport": "nba",
+  "url": "https://polymarket.com/event/nba-det-ind-2026-12-13",
+  "venues": {
+   "kalshi": {
+    "ask": 0.54,
+    "ask_size": 389907.87,
+    "fee": 0.0174,
+    "status": "ok",
+    "team": "Detroit",
+    "ticker": "KXNBAGAME-26DEC13DETIND-DET",
+    "url": "https://kalshi.com/markets/kxnbagame"
+   },
+   "pmus": {
+    "ask": 0.54,
+    "fee": 0.0236,
+    "market": "aec-nba-det-ind-2026-12-13",
+    "raw_ask": 0.54,
+    "raw_bid": 0.53,
+    "side": 0,
+    "status": "ok",
+    "url": "https://polymarket.us/event/nba-det-ind-2026-12-13"
    }
   }
  }
