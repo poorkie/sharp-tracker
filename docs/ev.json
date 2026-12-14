@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-14T16:31:27.688156+00:00",
+ "updated": "2026-12-14T22:11:17.260259+00:00",
  "meta": {
   "credit_day": {
    "date": "2026-12-14",
    "start": 10177
   },
-  "credits_remaining": 9819,
+  "credits_remaining": 9489,
   "dispersion": {
    "player_points": 3.06,
    "player_rebounds": 1.3,
@@ -634,14 +634,26 @@
    },
    {
     "at": "2026-12-14T16:31:27.688156+00:00",
-    "sport": "nba",
+    "events": 11,
     "remaining": 9831,
-    "events": 11
+    "sport": "nba"
    },
    {
     "at": "2026-12-14T16:31:27.688156+00:00",
-    "sport": "nfl",
+    "events": 1,
     "remaining": 9819,
+    "sport": "nfl"
+   },
+   {
+    "at": "2026-12-14T22:11:17.260259+00:00",
+    "sport": "nba",
+    "remaining": 9501,
+    "events": 11
+   },
+   {
+    "at": "2026-12-14T22:11:17.260259+00:00",
+    "sport": "nfl",
+    "remaining": 9489,
     "events": 1
    }
   ],
@@ -649,7 +661,7 @@
    "closing": "2026-12-10",
    "grade": "2026-12-14",
    "morning": "2026-12-14",
-   "pretip": "2026-12-13",
+   "pretip": "2026-12-14",
    "soccer": "2026-12-14"
   }
  },
@@ -662,8 +674,8 @@
   "units": -3.21,
   "roi": -0.2469,
   "pending": 2,
-  "moved_our_way_pp": -4.56,
-  "moved_n": 2
+  "moved_our_way_pp": -3.12,
+  "moved_n": 4
  },
  "ladders": [],
  "by_grade": {
@@ -676,8 +688,8 @@
    "units": 0,
    "roi": 0.0,
    "pending": 1,
-   "moved_our_way_pp": null,
-   "moved_n": 0
+   "moved_our_way_pp": -2.17,
+   "moved_n": 1
   },
   "B": {
    "n": 13,
@@ -688,8 +700,8 @@
    "units": -3.21,
    "roi": -0.2469,
    "pending": 1,
-   "moved_our_way_pp": -4.56,
-   "moved_n": 2
+   "moved_our_way_pp": -3.44,
+   "moved_n": 3
   }
  },
  "by_kind": {
@@ -714,8 +726,8 @@
    "units": -0.21,
    "roi": -0.021,
    "pending": 2,
-   "moved_our_way_pp": -4.56,
-   "moved_n": 2
+   "moved_our_way_pp": -3.12,
+   "moved_n": 4
   }
  },
  "by_app": {
@@ -752,8 +764,8 @@
    "units": -3.94,
    "roi": -0.6567,
    "pending": 2,
-   "moved_our_way_pp": -0.65,
-   "moved_n": 1
+   "moved_our_way_pp": -1.34,
+   "moved_n": 3
   },
   "Polymarket US": {
    "n": 1,
@@ -790,8 +802,8 @@
    "units": -3.86,
    "roi": -0.4289,
    "pending": 2,
-   "moved_our_way_pp": -4.56,
-   "moved_n": 2
+   "moved_our_way_pp": -3.12,
+   "moved_n": 4
   },
   "nfl": {
    "n": 4,
@@ -852,8 +864,8 @@
    "units": -1.0,
    "roi": -1.0,
    "pending": 1,
-   "moved_our_way_pp": -0.65,
-   "moved_n": 1
+   "moved_our_way_pp": -1.41,
+   "moved_n": 2
   },
   "Rebounds": {
    "n": 1,
@@ -864,8 +876,8 @@
    "units": 1.4,
    "roi": 1.4,
    "pending": 1,
-   "moved_our_way_pp": null,
-   "moved_n": 0
+   "moved_our_way_pp": -1.2,
+   "moved_n": 1
   },
   "Rec Yds": {
    "n": 2,
@@ -902,8 +914,8 @@
    "units": 0.39,
    "roi": 0.0557,
    "pending": 1,
-   "moved_our_way_pp": -8.47,
-   "moved_n": 1
+   "moved_our_way_pp": -4.84,
+   "moved_n": 2
   },
   "Under": {
    "n": 6,
@@ -914,56 +926,40 @@
    "units": -3.6,
    "roi": -0.6,
    "pending": 1,
-   "moved_our_way_pp": -0.65,
-   "moved_n": 1
+   "moved_our_way_pp": -1.41,
+   "moved_n": 2
   }
  },
  "open": [
   {
-   "sport": "nba",
-   "event_id": "c4840ea749393e514e5c22fa27b3ee75",
-   "game": "Miami Heat @ Chicago Bulls",
-   "start": "2026-12-15T01:10:00Z",
-   "player": "Norman Powell",
-   "market": "player_points_rebounds_assists",
-   "stat": "Pts+Reb+Ast",
-   "line": 23.5,
-   "side": "Under",
+   "actual": null,
    "app": "novig",
    "app_name": "Novig",
-   "price": 108,
-   "fair_p": 0.5122,
-   "fair_odds": "-105",
    "books": [
     {
      "book": "fanduel",
      "over": -112,
-     "under": -118,
-     "p": 0.5061
+     "p": 0.5061,
+     "under": -118
     },
     {
      "book": "draftkings",
      "over": -105,
-     "under": -125,
-     "p": 0.5203
+     "p": 0.5203,
+     "under": -125
     },
     {
      "book": "bovada",
      "over": 100,
-     "under": -130,
-     "p": 0.5306
+     "p": 0.5306,
+     "under": -130
     }
    ],
-   "size_usd": 2698.45,
-   "kind": "exchange",
    "edge": 0.0654,
-   "grade": "A",
-   "id": "c4840ea749-Norman Powell-player_points_rebounds_assists-23.5-Under-novig",
-   "found_at": "2026-12-14T16:31:27.688156+00:00",
-   "result": null,
-   "actual": null,
+   "event_id": "c4840ea749393e514e5c22fa27b3ee75",
+   "fair_odds": "-105",
+   "fair_p": 0.5122,
    "form": {
-    "n": 10,
     "avg": 25.9,
     "avg5": 25.8,
     "hits": 5,
@@ -973,62 +969,64 @@
      24.0,
      21.0,
      17.0
-    ]
+    ],
+    "n": 10
    },
+   "found_at": "2026-12-14T16:31:27.688156+00:00",
+   "game": "Miami Heat @ Chicago Bulls",
+   "grade": "A",
+   "id": "c4840ea749-Norman Powell-player_points_rebounds_assists-23.5-Under-novig",
+   "kind": "exchange",
+   "line": 23.5,
+   "market": "player_points_rebounds_assists",
+   "player": "Norman Powell",
+   "price": 108,
+   "result": null,
+   "side": "Under",
+   "size_usd": 2698.45,
+   "sport": "nba",
+   "start": "2026-12-15T01:10:00Z",
+   "stat": "Pts+Reb+Ast",
    "why": "Sharp books make Under 23.5 about 51% (Fanduel -118, Draftkings -125, Bovada -130). Novig pays +108 (2.08x), worth about +7% per bet at that chance. Form: averaging 25.8 over his last 5 and 25.9 over 10; under 23.5 in 5 of 10.",
+   "fair_now": 0.4905,
+   "fair_now_at": "2026-12-14T22:11:17.260259+00:00",
    "also": []
   },
   {
-   "sport": "nba",
-   "event_id": "ed41f375a2f17a48806f9238016f5ff9",
-   "game": "New York Knicks @ Houston Rockets",
-   "start": "2026-12-15T01:40:00Z",
-   "player": "Josh Hart",
-   "market": "player_rebounds",
-   "stat": "Rebounds",
-   "line": 6.5,
-   "side": "Over",
+   "actual": null,
    "app": "novig",
    "app_name": "Novig",
-   "price": -106,
-   "fair_p": 0.5377,
-   "fair_odds": "-116",
    "books": [
     {
      "book": "fanduel",
      "over": -132,
-     "under": 100,
-     "p": 0.5323
+     "p": 0.5323,
+     "under": 100
     },
     {
      "book": "bovada",
      "over": -160,
-     "under": 120,
-     "p": 0.5752
+     "p": 0.5752,
+     "under": 120
     },
     {
      "book": "betonlineag",
      "over": -123,
-     "under": -105,
-     "p": 0.5185
+     "p": 0.5185,
+     "under": -105
     },
     {
      "book": "williamhill_us",
      "over": -141,
-     "under": 106,
-     "p": 0.5465
+     "p": 0.5465,
+     "under": 106
     }
    ],
-   "size_usd": 225.24,
-   "kind": "exchange",
    "edge": 0.0449,
-   "grade": "B",
-   "id": "ed41f375a2-Josh Hart-player_rebounds-6.5-Over-novig",
-   "found_at": "2026-12-14T16:31:27.688156+00:00",
-   "result": null,
-   "actual": null,
+   "event_id": "ed41f375a2f17a48806f9238016f5ff9",
+   "fair_odds": "-116",
+   "fair_p": 0.5377,
    "form": {
-    "n": 10,
     "avg": 6.5,
     "avg5": 5.8,
     "hits": 5,
@@ -1038,9 +1036,27 @@
      8.0,
      2.0,
      5.0
-    ]
+    ],
+    "n": 10
    },
+   "found_at": "2026-12-14T16:31:27.688156+00:00",
+   "game": "New York Knicks @ Houston Rockets",
+   "grade": "B",
+   "id": "ed41f375a2-Josh Hart-player_rebounds-6.5-Over-novig",
+   "kind": "exchange",
+   "line": 6.5,
+   "market": "player_rebounds",
+   "player": "Josh Hart",
+   "price": -106,
+   "result": null,
+   "side": "Over",
+   "size_usd": 225.24,
+   "sport": "nba",
+   "start": "2026-12-15T01:40:00Z",
+   "stat": "Rebounds",
    "why": "Sharp books make Over 6.5 about 54% (Fanduel -132, Bovada -160, Betonline -123). Novig pays -106 (1.94x), worth about +4% per bet at that chance. Form: averaging 5.8 over his last 5 and 6.5 over 10; over 6.5 in 5 of 10.",
+   "fair_now": 0.5257,
+   "fair_now_at": "2026-12-14T22:11:17.260259+00:00",
    "also": []
   }
  ],
