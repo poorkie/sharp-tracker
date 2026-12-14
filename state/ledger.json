@@ -10323,7 +10323,7 @@
     "prob": 0.6667
    }
   ],
-  "close_price": 0.545,
+  "close_price": 0.555,
   "clv": null,
   "condition_id": "0x707560d7f159dca9b12aaa9d60ed20923a9c72c331f09ee197a9ddb9b10c51e9",
   "entry_price": 0.605,
@@ -10448,6 +10448,14 @@
   "grade_why": [],
   "id": "0x96e5cafb-1-1797282622",
   "kind": "ELITE_CONSENSUS",
+  "lock": {
+   "at": "2026-12-14T23:50:21.635942+00:00",
+   "late": false,
+   "price": 0.495,
+   "reason": "Elite still in",
+   "rule": 2,
+   "verdict": "PLAY"
+  },
   "market_type": "moneyline",
   "max_prob": 0.5297,
   "n_people": 4,
@@ -10565,5 +10573,158 @@
   "sharp_usd": 12486.8,
   "sport": "cbb",
   "url": "https://polymarket.com/event/cbb-char-belm-2026-12-14"
+ },
+ {
+  "alerted_at": "2026-12-14T23:50:21.635942+00:00",
+  "book_fair": 0.7472,
+  "books": [
+   {
+    "book": "Bovada",
+    "price": -330,
+    "prob": 0.7674
+   },
+   {
+    "book": "Fanatics",
+    "price": -340,
+    "prob": 0.7727
+   },
+   {
+    "book": "LowVig.ag",
+    "price": -345,
+    "prob": 0.7753
+   },
+   {
+    "book": "Caesars",
+    "price": -345,
+    "prob": 0.7753
+   },
+   {
+    "book": "FanDuel",
+    "price": -350,
+    "prob": 0.7778
+   },
+   {
+    "book": "BetOnline.ag",
+    "price": -350,
+    "prob": 0.7778
+   },
+   {
+    "book": "BetMGM",
+    "price": -350,
+    "prob": 0.7778
+   },
+   {
+    "book": "BetUS",
+    "price": -350,
+    "prob": 0.7778
+   },
+   {
+    "book": "DraftKings",
+    "price": -357,
+    "prob": 0.7812
+   },
+   {
+    "book": "MyBookie.ag",
+    "price": -360,
+    "prob": 0.7826
+   },
+   {
+    "book": "BetRivers",
+    "price": -375,
+    "prob": 0.7895
+   }
+  ],
+  "close_price": 0.745,
+  "clv": null,
+  "condition_id": "0x56600d2cc3bbf07828af97d29a46b02a12edf2044edb16a4464103134e591259",
+  "entry_price": 0.745,
+  "event_title": "Nets vs. Pistons",
+  "game_start": "2026-12-15T00:00:00+00:00",
+  "grade": "A",
+  "grade_why": [],
+  "id": "0x56600d2c-1-1797292221",
+  "kind": "ELITE_CONSENSUS",
+  "lock": {
+   "at": "2026-12-14T23:50:21.635942+00:00",
+   "late": false,
+   "price": 0.745,
+   "reason": "Elite still in",
+   "rule": 2,
+   "verdict": "PLAY"
+  },
+  "market_type": "moneyline",
+  "max_prob": 0.7778,
+  "n_people": 7,
+  "n_wallets": 8,
+  "outcome": "Pistons",
+  "outcome_index": 1,
+  "pnl_100": null,
+  "question": "Nets vs. Pistons",
+  "result": null,
+  "sharp_usd": 34890.64,
+  "sport": "nba",
+  "url": "https://polymarket.com/event/nba-bkn-det-2026-12-14"
+ },
+ {
+  "alerted_at": "2026-12-14T23:50:21.635942+00:00",
+  "book_fair": null,
+  "books": [],
+  "close_price": 0.495,
+  "clv": null,
+  "condition_id": "0x7be47d37ef497885fe601a220b36e6854ba32f11e7be15e6462d34e22da6f178",
+  "entry_price": 0.495,
+  "event_title": "Wizards vs. Celtics",
+  "game_start": "2026-12-15T00:30:00+00:00",
+  "grade": "A",
+  "grade_why": [],
+  "id": "0x7be47d37-1-1797292221",
+  "kind": "ELITE_CONSENSUS",
+  "market_type": "totals",
+  "max_prob": 0.5103,
+  "n_people": 3,
+  "n_wallets": 3,
+  "outcome": "Under 211.5",
+  "outcome_index": 1,
+  "pnl_100": null,
+  "question": "Wizards vs. Celtics: O/U 211.5",
+  "result": null,
+  "sharp_usd": 7134.85,
+  "sport": "nba",
+  "url": "https://polymarket.com/event/nba-was-bos-2026-12-14"
+ },
+ {
+  "alerted_at": "2026-12-14T23:50:21.635942+00:00",
+  "book_fair": null,
+  "books": [],
+  "close_price": 0.525,
+  "clv": null,
+  "condition_id": "0xfe0e72abf9bbaf3c78388bdcffe177e177346ea67adf17634330f2e97915db38",
+  "entry_price": 0.525,
+  "event_title": "76ers vs. Magic",
+  "game_start": "2026-12-15T00:00:00+00:00",
+  "grade": "A",
+  "grade_why": [],
+  "id": "0xfe0e72ab-1-1797292221",
+  "kind": "ELITE_CONSENSUS",
+  "lock": {
+   "at": "2026-12-14T23:50:21.635942+00:00",
+   "late": false,
+   "price": 0.525,
+   "reason": "Elite still in",
+   "rule": 2,
+   "verdict": "PLAY"
+  },
+  "market_type": "spreads",
+  "max_prob": 0.5504,
+  "n_people": 3,
+  "n_wallets": 3,
+  "outcome": "Magic +2.5",
+  "outcome_index": 1,
+  "pnl_100": null,
+  "question": "Spread: 76ers (-2.5)",
+  "result": null,
+  "sharp_usd": 6151.7,
+  "sport": "nba",
+  "url": "https://polymarket.com/event/nba-phi-orl-2026-12-14"
  }
 ]
