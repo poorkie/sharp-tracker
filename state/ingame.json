@@ -18477,9 +18477,9 @@
   "idx": 0,
   "market_type": "moneyline",
   "pick": "New Orleans Privateers",
-  "pnl_100": null,
+  "pnl_100": -100.0,
   "replaced_scan_fill": 0.669,
-  "result": null,
+  "result": "LOSS",
   "source": "live",
   "sport": "cbb",
   "url": "https://polymarket.com/event/cbb-no-grmbst-2026-12-13",
@@ -18488,6 +18488,7 @@
     "ask": 0.66,
     "ask_size": 2.43,
     "fee": 0.0157,
+    "pnl_100": -100.0,
     "status": "ok",
     "team": "New Orleans",
     "ticker": "KXNCAAMBGAME-26DEC13UNOGRAM-UNO",
@@ -18497,6 +18498,7 @@
     "ask": 0.67,
     "fee": 0.021,
     "market": "aec-cbb-no-grmbst-2026-12-13",
+    "pnl_100": -100.0,
     "raw_ask": 0.67,
     "raw_bid": 0.62,
     "side": 0,
@@ -18561,10 +18563,11 @@
   "elite_price": 0.52,
   "elite_roi": 0.0819,
   "elite_ts": "2026-12-13T22:00:41+00:00",
-  "elite_usd": 3369.66,
+  "elite_usd": 3693.83,
   "elite_wallets": [
    "0xf9dcbb0a9b740625738cdd7cf83db99c7deaaba7",
-   "0xd089af0b330d6e755e99150bda51f842d174087f"
+   "0xd089af0b330d6e755e99150bda51f842d174087f",
+   "0xc29198ad764bd6adaf7bb971a3757a689ece5d74"
   ],
   "event_title": "Pistons vs. Pacers",
   "fill_price": 0.54,
@@ -18693,6 +18696,46 @@
     "side": 1,
     "status": "ok",
     "url": "https://polymarket.us/event/nba-hou-chi-2026-12-13"
+   }
+  }
+ },
+ {
+  "alerted_at": "2026-12-14T00:00:26.778754+00:00",
+  "cid": "0x39801c351648b08ba814d709d6651212b174520f8f3a2bb6d379ddf1e281ae15",
+  "delay_s": -38,
+  "elite_n": 282,
+  "elite_price": 0.2142,
+  "elite_roi": 0.0861,
+  "elite_ts": "2026-12-14T00:01:04+00:00",
+  "elite_usd": 530.99,
+  "elite_wallets": [
+   "0xafe4272b4fb0bcc1d734ee2cdec3e78cdc94f3f7"
+  ],
+  "event_title": "Clippers vs. Spurs",
+  "fill_price": 0.22,
+  "fill_usd_available": 9803.89,
+  "grade": "B",
+  "id": "0x39801c35-0-1797206426",
+  "idx": 0,
+  "market_type": "moneyline",
+  "pick": "Clippers",
+  "pnl_100": null,
+  "result": null,
+  "sport": "nba",
+  "url": "https://polymarket.com/event/nba-lac-sas-2026-12-13",
+  "venues": {
+   "kalshi": {
+    "ask": 0.22,
+    "ask_size": 85918.76,
+    "fee": 0.012,
+    "status": "ok",
+    "team": "Los Angeles C",
+    "ticker": "KXNBAGAME-26DEC13LACSAS-LAC",
+    "url": "https://kalshi.com/markets/kxnbagame"
+   },
+   "pmus": {
+    "reason": "404 Client Error: Not Found for url: https://gateway.polymarket.us/v1/events/slug/nba-lac-sas-2026-12-13",
+    "status": "not_listed"
    }
   }
  }
