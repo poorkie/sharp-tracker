@@ -1,6 +1,6 @@
 # Sharp Tracker: graded record
 
-Updated 2026-12-14 21:50 UTC. Every alert is logged at the price when it fired and graded automatically, losses included. CLV = price at game start minus alert price; consistently positive CLV is the strongest sign of real edge.
+Updated 2026-12-14 22:00 UTC. Every alert is logged at the price when it fired and graded automatically, losses included. CLV = price at game start minus alert price; consistently positive CLV is the strongest sign of real edge.
 
 ## Overall
 | | Record | Units ($100 = 1u) | ROI | Avg CLV | Beat close | Pending |
@@ -29,7 +29,7 @@ Updated 2026-12-14 21:50 UTC. Every alert is logged at the price when it fired a
 | Alerted (UTC) | Sport | Pick | Entry | Close | Books fair | Sharps | Result |
 |---|---|---|---|---|---|---|---|
 | 2026-12-14 21:43 | NBA | [Mavericks -7.5: Bucks vs. Mavericks](https://polymarket.com/event/nba-mil-dal-2026-12-14) | 0.47 | 0.48 | – | 4 / $8,287 | pending |
-| 2026-12-14 21:10 | NBA | [Over 226.5: Timberwolves vs. Jazz](https://polymarket.com/event/nba-min-uta-2026-12-14) | 0.54 | 0.54 | – | 4 / $13,563 | pending |
+| 2026-12-14 21:10 | NBA | [Over 226.5: Timberwolves vs. Jazz](https://polymarket.com/event/nba-min-uta-2026-12-14) | 0.54 | 0.56 | – | 4 / $13,563 | pending |
 | 2026-12-14 21:10 | NBA | [Hornets: Raptors vs. Hornets](https://polymarket.com/event/nba-tor-cha-2026-12-14) | 0.49 | 0.48 | 50% | 4 / $2,290 | pending |
 | 2026-12-14 18:40 | NBA | [Rockets: Knicks vs. Rockets](https://polymarket.com/event/nba-nyk-hou-2026-12-14) | 0.60 | 0.58 | 61% | 4 / $2,174 | pending |
 | 2026-12-14 17:40 | NBA | [Hawks: Hawks vs. Suns](https://polymarket.com/event/nba-atl-phx-2026-12-14) | 0.47 | 0.48 | 48% | 4 / $2,481 | pending |
