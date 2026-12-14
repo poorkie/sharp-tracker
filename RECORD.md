@@ -1,18 +1,18 @@
 # Sharp Tracker: graded record
 
-Updated 2026-12-14 00:20 UTC. Every alert is logged at the price when it fired and graded automatically, losses included. CLV = price at game start minus alert price; consistently positive CLV is the strongest sign of real edge.
+Updated 2026-12-14 00:30 UTC. Every alert is logged at the price when it fired and graded automatically, losses included. CLV = price at game start minus alert price; consistently positive CLV is the strongest sign of real edge.
 
 ## Overall
 | | Record | Units ($100 = 1u) | ROI | Avg CLV | Beat close | Pending |
 |---|---|---|---|---|---|---|
-| All alerts | 92-77 | +8.28u | +4.9% | -0.1¢ | 35% | 10 |
+| All alerts | 93-77 | +9.94u | +5.9% | -0.1¢ | 35% | 9 |
 
 ## By signal
 | | Record | Units ($100 = 1u) | ROI | Avg CLV | Beat close | Pending |
 |---|---|---|---|---|---|---|
 | CONSENSUS | 5-5 | -1.90u | -19.0% | +0.4¢ | 30% | 0 |
 | ELITE | 0-3 | -3.00u | -100.0% | -1.3¢ | 33% | 0 |
-| ELITE_CONSENSUS | 87-69 | +13.18u | +8.5% | -0.1¢ | 36% | 10 |
+| ELITE_CONSENSUS | 88-69 | +14.85u | +9.5% | -0.1¢ | 35% | 9 |
 
 ## By sport
 | | Record | Units ($100 = 1u) | ROI | Avg CLV | Beat close | Pending |
@@ -22,7 +22,7 @@ Updated 2026-12-14 00:20 UTC. Every alert is logged at the price when it fired a
 | CFB | 1-0 | +1.60u | +159.7% | +4.0¢ | 100% | 0 |
 | DOTA2 | 1-4 | -3.54u | -70.8% | -0.2¢ | 0% | 0 |
 | NBA | 59-40 | +18.21u | +18.4% | +0.0¢ | 48% | 6 |
-| NFL | 16-17 | -4.70u | -14.2% | -0.0¢ | 24% | 1 |
+| NFL | 17-17 | -3.04u | -8.9% | -0.0¢ | 24% | 0 |
 | NHL | 14-15 | -3.25u | -11.2% | -0.6¢ | 10% | 2 |
 
 ## Last 50 alerts
@@ -34,7 +34,7 @@ Updated 2026-12-14 00:20 UTC. Every alert is logged at the price when it fired a
 | 2026-12-13 20:50 | NBA | [Pistons: Pistons vs. Pacers](https://polymarket.com/event/nba-det-ind-2026-12-13) | 0.51 | 0.53 | 51% | 7 / $22,637 | pending |
 | 2026-12-13 20:30 | NHL | [Rangers: Blue Jackets vs. Rangers](https://polymarket.com/event/nhl-cbj-nyr-2026-12-13) | 0.54 | 0.54 | 54% | 5 / $4,920 | pending |
 | 2026-12-13 20:30 | NBA | [Pacers -2.5: Pistons vs. Pacers](https://polymarket.com/event/nba-det-ind-2026-12-13) | 0.43 | 0.42 | – | 4 / $2,082 | pending |
-| 2026-12-13 20:20 | NFL | [Chargers -1.5: Chargers vs. Raiders](https://polymarket.com/event/nfl-lac-lv-2026-12-13) | 0.38 | 0.38 | – | 3 / $4,352 | pending |
+| 2026-12-13 20:20 | NFL | [Chargers -1.5: Chargers vs. Raiders](https://polymarket.com/event/nfl-lac-lv-2026-12-13) | 0.38 | 0.38 | – | 3 / $4,352 | WIN (+167) |
 | 2026-12-13 20:20 | NBA | [Over 221.5: Raptors vs. Thunder](https://polymarket.com/event/nba-tor-okc-2026-12-13) | 0.53 | 0.53 | – | 3 / $2,471 | WIN (+90) |
 | 2026-12-13 20:10 | NBA | [Thunder -4.5: Raptors vs. Thunder](https://polymarket.com/event/nba-tor-okc-2026-12-13) | 0.48 | 0.48 | – | 3 / $7,546 | WIN (+106) |
 | 2026-12-13 20:10 | CBB | [Houston Cougars: LSU Tigers vs. Houston Cougars](https://polymarket.com/event/cbb-lsu-hou-2026-12-13) | 0.83 | 0.83 | 84% | 3 / $4,816 | pending |
