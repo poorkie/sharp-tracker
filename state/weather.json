@@ -463,6 +463,13 @@
      "rain": 0.02,
      "snow": 0.0,
      "temp": 62.17
+    },
+    "2026-12-14": {
+     "wind": 7.03,
+     "gust": 15.73,
+     "rain": 0.01,
+     "snow": 0.0,
+     "temp": 66.8
     }
    }
   },
@@ -543,6 +550,13 @@
      "rain": 0.0,
      "snow": 0.0,
      "temp": 44.6
+    },
+    "2026-12-14": {
+     "wind": 8.53,
+     "gust": 16.23,
+     "rain": 0.0,
+     "snow": 0.0,
+     "temp": 43.38
     }
    }
   },
@@ -559,7 +573,8 @@
     "2026-12-10": null,
     "2026-12-11": null,
     "2026-12-12": null,
-    "2026-12-13": null
+    "2026-12-13": null,
+    "2026-12-14": null
    }
   },
   "KXNCAAFTOTAL-26DEC16USAFRES": {
@@ -592,6 +607,13 @@
      "rain": 0.0,
      "snow": 0.0,
      "temp": 66.42
+    },
+    "2026-12-14": {
+     "wind": 11.15,
+     "gust": 21.15,
+     "rain": 0.0,
+     "snow": 0.0,
+     "temp": 67.28
     }
    }
   },
@@ -611,6 +633,13 @@
      "rain": 0.0,
      "snow": 0.0,
      "temp": 74.25
+    },
+    "2026-12-14": {
+     "wind": 15.0,
+     "gust": 15.32,
+     "rain": 0.0,
+     "snow": 0.0,
+     "temp": 72.25
     }
    }
   },
@@ -630,6 +659,13 @@
      "rain": 0.0,
      "snow": 0.0,
      "temp": 67.75
+    },
+    "2026-12-14": {
+     "wind": 9.02,
+     "gust": 10.9,
+     "rain": 0.0,
+     "snow": 0.0,
+     "temp": 64.83
     }
    }
   },
@@ -649,6 +685,13 @@
      "rain": 0.0,
      "snow": 0.0,
      "temp": 33.17
+    },
+    "2026-12-14": {
+     "wind": 2.35,
+     "gust": 2.62,
+     "rain": 0.0,
+     "snow": 0.0,
+     "temp": 35.73
     }
    }
   },
@@ -660,7 +703,16 @@
    "city": "Philadelphia",
    "state": "PA",
    "name": "SEA @ PHI",
-   "espn_id": "401873125"
+   "espn_id": "401873125",
+   "forecasts": {
+    "2026-12-14": {
+     "wind": 2.73,
+     "gust": 4.33,
+     "rain": 0.0,
+     "snow": 0.0,
+     "temp": 40.75
+    }
+   }
   },
   "KXNFLTOTAL-26DEC19CHIBUF": {
    "sport": "nfl",
@@ -670,7 +722,16 @@
    "city": "Orchard Park",
    "state": "NY",
    "name": "CHI @ BUF",
-   "espn_id": "401873126"
+   "espn_id": "401873126",
+   "forecasts": {
+    "2026-12-14": {
+     "wind": 6.4,
+     "gust": 15.33,
+     "rain": 0.0,
+     "snow": 0.0,
+     "temp": 28.3
+    }
+   }
   },
   "KXNCAAFTOTAL-26DEC19IOWATENN": {
    "sport": "cfb",
@@ -680,7 +741,16 @@
    "city": "Knoxville",
    "state": "TN",
    "name": "IOWA @ TENN",
-   "espn_id": "401874296"
+   "espn_id": "401874296",
+   "forecasts": {
+    "2026-12-14": {
+     "wind": 2.8,
+     "gust": 2.58,
+     "rain": 0.0,
+     "snow": 0.0,
+     "temp": 42.92
+    }
+   }
   },
   "KXNCAAFTOTAL-26DEC19BSUTEX": {
    "sport": "cfb",
@@ -690,7 +760,106 @@
    "city": "Austin",
    "state": "TX",
    "name": "BOIS @ TEX",
-   "espn_id": "401874297"
+   "espn_id": "401874297",
+   "forecasts": {
+    "2026-12-14": {
+     "wind": 7.92,
+     "gust": 11.75,
+     "rain": 0.0,
+     "snow": 0.0,
+     "temp": 60.6
+    }
+   }
+  },
+  "KXNFLTOTAL-26DEC20ATLWAS": {
+   "sport": "nfl",
+   "kickoff": "2026-12-20T18:00Z",
+   "indoor": false,
+   "venue": "Northwest Stadium",
+   "city": "Landover",
+   "state": "MD",
+   "name": "ATL @ WSH",
+   "espn_id": "401873127"
+  },
+  "KXNFLTOTAL-26DEC20BALPIT": {
+   "sport": "nfl",
+   "kickoff": "2026-12-20T18:00Z",
+   "indoor": false,
+   "venue": "Acrisure Stadium",
+   "city": "Pittsburgh",
+   "state": "PA",
+   "name": "BAL @ PIT",
+   "espn_id": "401873128"
+  },
+  "KXNFLTOTAL-26DEC20CINCAR": {
+   "sport": "nfl",
+   "kickoff": "2026-12-20T18:00Z",
+   "indoor": false,
+   "venue": "Bank of America Stadium",
+   "city": "Charlotte",
+   "state": "NC",
+   "name": "CIN @ CAR",
+   "espn_id": "401873129"
+  },
+  "KXNFLTOTAL-26DEC20INDTEN": {
+   "sport": "nfl",
+   "kickoff": "2026-12-20T18:00Z",
+   "indoor": false,
+   "venue": "Nissan Stadium",
+   "city": "Nashville",
+   "state": "TN",
+   "name": "IND @ TEN",
+   "espn_id": "401873131"
+  },
+  "KXNFLTOTAL-26DEC20JACHOU": {
+   "sport": "nfl",
+   "kickoff": "2026-12-20T18:00Z",
+   "indoor": true,
+   "venue": "Reliant Stadium",
+   "city": "Houston",
+   "state": "TX",
+   "name": "JAX @ HOU",
+   "espn_id": "401873132"
+  },
+  "KXNFLTOTAL-26DEC20MIAGB": {
+   "sport": "nfl",
+   "kickoff": "2026-12-20T18:00Z",
+   "indoor": false,
+   "venue": "Lambeau Field",
+   "city": "Green Bay",
+   "state": "WI",
+   "name": "MIA @ GB",
+   "espn_id": "401873133"
+  },
+  "KXNFLTOTAL-26DEC20NOTB": {
+   "sport": "nfl",
+   "kickoff": "2026-12-20T18:00Z",
+   "indoor": false,
+   "venue": "Raymond James Stadium",
+   "city": "Tampa",
+   "state": "FL",
+   "name": "NO @ TB",
+   "espn_id": "401873134"
+  },
+  "KXNFLTOTAL-26DEC20DENLV": {
+   "sport": "nfl",
+   "kickoff": "2026-12-20T21:25Z",
+   "indoor": true,
+   "venue": "Allegiant Stadium",
+   "city": "Las Vegas",
+   "state": "NV",
+   "name": "DEN @ LV",
+   "espn_id": "401873137"
+  },
+  "KXNFLTOTAL-26DEC20DETMIN": {
+   "sport": "nfl",
+   "kickoff": "2026-12-21T01:20Z",
+   "indoor": true,
+   "venue": "U.S. Bank Stadium",
+   "city": "Minneapolis",
+   "state": "MN",
+   "name": "DET @ MIN",
+   "espn_id": "401873138"
   }
  },
  "geo": {
@@ -757,6 +926,18 @@
   "Provo|UT": [
    40.23384,
    -111.65853
+  ],
+  "Orchard Park|NY": [
+   42.76756,
+   -78.74392
+  ],
+  "Knoxville|TN": [
+   35.96064,
+   -83.92074
+  ],
+  "Austin|TX": [
+   30.26715,
+   -97.74306
   ]
  },
  "entries": [
@@ -1405,7 +1586,119 @@
    "total_out": null,
    "result": null,
    "points": null
+  },
+  {
+   "event": "KXNFLTOTAL-26DEC19SEAPHI",
+   "kind": "first",
+   "sport": "nfl",
+   "game": "SEA @ PHI",
+   "venue": "Lincoln Financial Field",
+   "indoor": false,
+   "kickoff": "2026-12-19T22:00Z",
+   "logged_at": "2026-12-14T15:01:27.556916+00:00",
+   "days_out": 5.3,
+   "forecast": {
+    "wind": 2.73,
+    "gust": 4.33,
+    "rain": 0.0,
+    "snow": 0.0,
+    "temp": 40.75
+   },
+   "bad": false,
+   "why": "",
+   "ticker": "KXNFLTOTAL-26DEC19SEAPHI-40",
+   "strike": 39.5,
+   "total_in": 39.6,
+   "cost": 0.5175,
+   "exit": null,
+   "total_out": null,
+   "result": null,
+   "points": null
+  },
+  {
+   "event": "KXNFLTOTAL-26DEC19CHIBUF",
+   "kind": "first",
+   "sport": "nfl",
+   "game": "CHI @ BUF",
+   "venue": "Highmark Stadium",
+   "indoor": false,
+   "kickoff": "2026-12-20T01:20Z",
+   "logged_at": "2026-12-14T15:01:27.556916+00:00",
+   "days_out": 5.4,
+   "forecast": {
+    "wind": 6.4,
+    "gust": 15.33,
+    "rain": 0.0,
+    "snow": 0.0,
+    "temp": 28.3
+   },
+   "bad": false,
+   "why": "",
+   "ticker": "KXNFLTOTAL-26DEC19CHIBUF-56",
+   "strike": 55.5,
+   "total_in": 55.2,
+   "cost": 0.5375,
+   "exit": null,
+   "total_out": null,
+   "result": null,
+   "points": null
+  },
+  {
+   "event": "KXNCAAFTOTAL-26DEC19IOWATENN",
+   "kind": "first",
+   "sport": "cfb",
+   "game": "IOWA @ TENN",
+   "venue": "Neyland Stadium",
+   "indoor": false,
+   "kickoff": "2026-12-19T17:00Z",
+   "logged_at": "2026-12-14T15:01:27.556916+00:00",
+   "days_out": 5.1,
+   "forecast": {
+    "wind": 2.8,
+    "gust": 2.58,
+    "rain": 0.0,
+    "snow": 0.0,
+    "temp": 42.92
+   },
+   "bad": false,
+   "why": "",
+   "ticker": "KXNCAAFTOTAL-26DEC19IOWATENN-37",
+   "strike": 36.5,
+   "total_in": 36.6,
+   "cost": 0.5175,
+   "exit": null,
+   "total_out": null,
+   "result": null,
+   "points": null
+  },
+  {
+   "event": "KXNCAAFTOTAL-26DEC19BSUTEX",
+   "kind": "first",
+   "sport": "cfb",
+   "game": "BOIS @ TEX",
+   "venue": "DKR-Texas Memorial Stadium",
+   "indoor": false,
+   "kickoff": "2026-12-19T20:30Z",
+   "logged_at": "2026-12-14T15:01:27.556916+00:00",
+   "days_out": 5.2,
+   "forecast": {
+    "wind": 7.92,
+    "gust": 11.75,
+    "rain": 0.0,
+    "snow": 0.0,
+    "temp": 60.6
+   },
+   "bad": false,
+   "why": "",
+   "ticker": "KXNCAAFTOTAL-26DEC19BSUTEX-52",
+   "strike": 51.5,
+   "total_in": 51.3,
+   "cost": 0.5275,
+   "exit": null,
+   "total_out": null,
+   "result": null,
+   "points": null
   }
  ],
- "last_daily": "2026-12-13T15:01:55.676996+00:00"
+ "last_daily": "2026-12-14T15:01:27.556916+00:00"
 }
