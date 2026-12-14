@@ -5,14 +5,14 @@ Updated 2026-12-14 21:40 UTC. Every alert is logged at the price when it fired a
 ## Overall
 | | Record | Units ($100 = 1u) | ROI | Avg CLV | Beat close | Pending |
 |---|---|---|---|---|---|---|
-| All alerts | 98-81 | +10.26u | +5.7% | +0.1¢ | 36% | 5 |
+| All alerts | 98-81 | +10.26u | +5.7% | +0.1¢ | 36% | 6 |
 
 ## By signal
 | | Record | Units ($100 = 1u) | ROI | Avg CLV | Beat close | Pending |
 |---|---|---|---|---|---|---|
 | CONSENSUS | 5-5 | -1.90u | -19.0% | +0.4¢ | 30% | 0 |
 | ELITE | 0-3 | -3.00u | -100.0% | -1.3¢ | 33% | 0 |
-| ELITE_CONSENSUS | 93-73 | +15.16u | +9.1% | +0.1¢ | 36% | 5 |
+| ELITE_CONSENSUS | 93-73 | +15.16u | +9.1% | +0.1¢ | 36% | 6 |
 
 ## By sport
 | | Record | Units ($100 = 1u) | ROI | Avg CLV | Beat close | Pending |
@@ -21,7 +21,7 @@ Updated 2026-12-14 21:40 UTC. Every alert is logged at the price when it fired a
 | CBB | 0-2 | -2.00u | -100.0% | +0.0¢ | 0% | 0 |
 | CFB | 1-0 | +1.60u | +159.7% | +4.0¢ | 100% | 0 |
 | DOTA2 | 1-4 | -3.54u | -70.8% | -0.2¢ | 0% | 0 |
-| NBA | 63-42 | +19.66u | +18.7% | +0.2¢ | 50% | 5 |
+| NBA | 63-42 | +19.66u | +18.7% | +0.2¢ | 50% | 6 |
 | NFL | 17-17 | -3.04u | -8.9% | -0.0¢ | 24% | 0 |
 | NHL | 15-16 | -3.38u | -10.9% | -0.7¢ | 10% | 0 |
 
@@ -77,4 +77,3 @@ Updated 2026-12-14 21:40 UTC. Every alert is logged at the price when it fired a
 | 2026-12-10 21:50 | NBA | [Under 237.5: Cavaliers vs. Heat](https://polymarket.com/event/nba-cle-mia-2026-12-10) | 0.62 | 0.57 | – | 3 / $4,405 | WIN (+60) |
 | 2026-12-10 21:50 | NBA | [Over 221.5: Bulls vs. Magic](https://polymarket.com/event/nba-chi-orl-2026-12-10) | 0.48 | 0.48 | – | 5 / $2,037 | LOSS (-100) |
 | 2026-12-10 14:20 | DOTA2 | [1win: Dota 2: Team Yandex vs 1win (BO3) - DreamLeague Playoffs](https://polymarket.com/event/dota2-ty-1win-2026-12-10) | 0.23 | 0.23 | – | 3 / $2,102 | LOSS (-100) |
-| 2026-12-10 13:10 | NBA | [Pistons +4.5: Pistons vs. 76ers](https://polymarket.com/event/nba-det-phi-2026-12-10) | 0.47 | 0.51 | – | 4 / $4,164 | WIN (+115) |
