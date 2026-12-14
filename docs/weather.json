@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T00:21:00.684511+00:00",
+ "updated": "2026-12-14T04:51:01.618478+00:00",
  "rules": {
   "wind": 15.0,
   "rain": 0.05,
@@ -101,13 +101,13 @@
    "pending": 1
   },
   "Outdoor, calm (comparison)": {
-   "n": 6,
-   "pending": 6,
-   "under_hit": 0.5,
-   "hold": -0.0338,
-   "sell": -0.1193,
-   "half": -0.0766,
-   "move": 0.55
+   "n": 7,
+   "pending": 5,
+   "under_hit": 0.429,
+   "hold": -0.1718,
+   "sell": -0.136,
+   "half": -0.1539,
+   "move": 0.77
   },
   "Indoor (comparison)": {
    "n": 1,
@@ -120,6 +120,35 @@
   }
  },
  "graded": [
+  {
+   "event": "KXNFLTOTAL-26DEC13BUFGB",
+   "kind": "first",
+   "sport": "nfl",
+   "game": "BUF @ GB",
+   "venue": "Lambeau Field",
+   "indoor": false,
+   "kickoff": "2026-12-14T01:20Z",
+   "logged_at": "2026-12-09T18:14:48.700337+00:00",
+   "days_out": 4.3,
+   "forecast": {
+    "wind": 9.57,
+    "gust": 20.48,
+    "rain": 0.0,
+    "snow": 0.0,
+    "temp": 29.45
+   },
+   "bad": false,
+   "why": "",
+   "ticker": "KXNFLTOTAL-26DEC13BUFGB-50",
+   "strike": 49.5,
+   "total_in": 49.5,
+   "cost": 0.5275,
+   "exit": 0.4029,
+   "total_out": 51.6,
+   "result": "LOSS",
+   "points": null,
+   "exit_at": "2026-12-14T00:21:00.684511+00:00"
+  },
   {
    "event": "KXNFLTOTAL-26DEC13ATLCLE",
    "kind": "first",
