@@ -18856,8 +18856,8 @@
   "idx": 0,
   "market_type": "child_moneyline",
   "pick": "Level UP (Map 1)",
-  "pnl_100": null,
-  "result": null,
+  "pnl_100": -100.0,
+  "result": "LOSS",
   "source": "live",
   "sport": "dota2",
   "url": "https://polymarket.com/event/dota2-lvlup1-4p-2026-12-14",
@@ -18866,6 +18866,7 @@
     "ask": 0.23,
     "ask_size": 80.0,
     "fee": 0.0124,
+    "pnl_100": -100.0,
     "status": "ok",
     "team": "Level UP",
     "ticker": "KXDOTA2MAP-26DEC1406004PLVLUP-1-LVLUP",
@@ -18897,8 +18898,8 @@
   "idx": 0,
   "market_type": "child_moneyline",
   "pick": "Level UP (Map 2)",
-  "pnl_100": null,
-  "result": null,
+  "pnl_100": -100.0,
+  "result": "LOSS",
   "sport": "dota2",
   "url": "https://polymarket.com/event/dota2-lvlup1-4p-2026-12-14",
   "venues": {
@@ -18906,6 +18907,7 @@
     "ask": 0.68,
     "ask_size": 1.0,
     "fee": 0.0152,
+    "pnl_100": -100.0,
     "status": "ok",
     "team": "Level UP",
     "ticker": "KXDOTA2MAP-26DEC1406004PLVLUP-2-LVLUP",
@@ -19037,6 +19039,47 @@
    },
    "pmus": {
     "reason": "404 Client Error: Not Found for url: https://gateway.polymarket.us/v1/events/slug/dota2-spirit1-modus-2026-12-14",
+    "status": "not_listed"
+   }
+  }
+ },
+ {
+  "alerted_at": "2026-12-14T17:08:35.608157+00:00",
+  "cid": "0x01bbb647bce6bc35320b643871b497fa19000000000000000000000000000000",
+  "delay_s": 137,
+  "elite_n": 357,
+  "elite_price": 0.41,
+  "elite_roi": 0.1869,
+  "elite_ts": "2026-12-14T17:06:18+00:00",
+  "elite_usd": 325.43,
+  "elite_wallets": [
+   "0xeebb46fe81e5195f4b34f207a44d4d2b7a890b96"
+  ],
+  "event_title": "Dota 2: 7Hope eSports vs Level UP (BO3) - CIS Battle Group Stage",
+  "fill_price": 0.47,
+  "fill_usd_available": 61.57,
+  "grade": "B",
+  "id": "0x01bbb647-1-1797268115",
+  "idx": 1,
+  "market_type": "moneyline",
+  "pick": "Level UP",
+  "pnl_100": null,
+  "result": null,
+  "source": "live",
+  "sport": "dota2",
+  "url": "https://polymarket.com/event/dota2-7hopee-lvlup1-2026-12-14",
+  "venues": {
+   "kalshi": {
+    "ask": 0.41,
+    "ask_size": 1.0,
+    "fee": 0.0169,
+    "status": "ok",
+    "team": "Level UP",
+    "ticker": "KXDOTA2GAME-26DEC141200LVLUPHOP-LVLUP",
+    "url": "https://kalshi.com/markets/kxdota2game"
+   },
+   "pmus": {
+    "reason": "404 Client Error: Not Found for url: https://gateway.polymarket.us/v1/events/slug/dota2-7hopee-lvlup1-2026-12-14",
     "status": "not_listed"
    }
   }
