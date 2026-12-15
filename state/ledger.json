@@ -10157,6 +10157,14 @@
   "grade_why": [],
   "id": "0xca22ae32-1-1797232219",
   "kind": "ELITE_CONSENSUS",
+  "lock": {
+   "at": "2026-12-15T00:50:19.407698+00:00",
+   "late": false,
+   "price": 0.505,
+   "reason": "Polymarket 2\u00a2 above books' fair price",
+   "rule": 2,
+   "verdict": "PASS"
+  },
   "market_type": "moneyline",
   "max_prob": 0.5315,
   "n_people": 3,
@@ -10323,7 +10331,7 @@
     "prob": 0.6667
    }
   ],
-  "close_price": 0.515,
+  "close_price": 0.525,
   "clv": null,
   "condition_id": "0x707560d7f159dca9b12aaa9d60ed20923a9c72c331f09ee197a9ddb9b10c51e9",
   "entry_price": 0.605,
@@ -10483,6 +10491,14 @@
   "grade_why": [],
   "id": "0xe65f0314-0-1797284595",
   "kind": "ELITE_CONSENSUS",
+  "lock": {
+   "at": "2026-12-15T00:50:19.407698+00:00",
+   "late": false,
+   "price": 0.485,
+   "reason": "Elite still in; market moved their way",
+   "rule": 2,
+   "verdict": "PLAY"
+  },
   "market_type": "spreads",
   "max_prob": 0.5001,
   "n_people": 4,
@@ -10743,5 +10759,101 @@
   "sharp_usd": 6151.7,
   "sport": "nba",
   "url": "https://polymarket.com/event/nba-phi-orl-2026-12-14"
+ },
+ {
+  "alerted_at": "2026-12-15T00:50:19.407698+00:00",
+  "book_fair": 0.2834,
+  "books": [
+   {
+    "book": "BetRivers",
+    "price": 245,
+    "prob": 0.2899
+   },
+   {
+    "book": "LowVig.ag",
+    "price": 241,
+    "prob": 0.2933
+   },
+   {
+    "book": "FanDuel",
+    "price": 240,
+    "prob": 0.2941
+   },
+   {
+    "book": "Fanatics",
+    "price": 240,
+    "prob": 0.2941
+   },
+   {
+    "book": "BetMGM",
+    "price": 240,
+    "prob": 0.2941
+   },
+   {
+    "book": "Circa Sports",
+    "price": 240,
+    "prob": 0.2941
+   },
+   {
+    "book": "Bovada",
+    "price": 240,
+    "prob": 0.2941
+   },
+   {
+    "book": "BetUS",
+    "price": 240,
+    "prob": 0.2941
+   },
+   {
+    "book": "DraftKings",
+    "price": 239,
+    "prob": 0.295
+   },
+   {
+    "book": "BetOnline.ag",
+    "price": 237,
+    "prob": 0.2967
+   },
+   {
+    "book": "MyBookie.ag",
+    "price": 236,
+    "prob": 0.2976
+   },
+   {
+    "book": "Caesars",
+    "price": 235,
+    "prob": 0.2985
+   }
+  ],
+  "close_price": 0.255,
+  "clv": null,
+  "condition_id": "0x3f3db8a9ecb6443de9aa10f91573b19badeccb3d8f286e82b3f4720633c6226d",
+  "entry_price": 0.255,
+  "event_title": "Bucks vs. Mavericks",
+  "game_start": "2026-12-15T01:00:00+00:00",
+  "grade": "A",
+  "grade_why": [],
+  "id": "0x3f3db8a9-0-1797295819",
+  "kind": "ELITE_CONSENSUS",
+  "lock": {
+   "at": "2026-12-15T00:50:19.407698+00:00",
+   "late": false,
+   "price": 0.255,
+   "reason": "Elite still in",
+   "rule": 2,
+   "verdict": "PLAY"
+  },
+  "market_type": "moneyline",
+  "max_prob": 0.2828,
+  "n_people": 5,
+  "n_wallets": 5,
+  "outcome": "Bucks",
+  "outcome_index": 0,
+  "pnl_100": null,
+  "question": "Bucks vs. Mavericks",
+  "result": null,
+  "sharp_usd": 4832.7,
+  "sport": "nba",
+  "url": "https://polymarket.com/event/nba-mil-dal-2026-12-14"
  }
 ]
