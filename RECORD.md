@@ -1,18 +1,18 @@
 # Sharp Tracker: graded record
 
-Updated 2026-12-15 02:50 UTC. Every alert is logged at the price when it fired and graded automatically, losses included. CLV = price at game start minus alert price; consistently positive CLV is the strongest sign of real edge.
+Updated 2026-12-15 03:00 UTC. Every alert is logged at the price when it fired and graded automatically, losses included. CLV = price at game start minus alert price; consistently positive CLV is the strongest sign of real edge.
 
 ## Overall
 | | Record | Units ($100 = 1u) | ROI | Avg CLV | Beat close | Pending |
 |---|---|---|---|---|---|---|
-| All alerts | 98-81 | +10.26u | +5.7% | +0.1¢ | 36% | 13 |
+| All alerts | 100-82 | +11.19u | +6.2% | +0.1¢ | 36% | 10 |
 
 ## By signal
 | | Record | Units ($100 = 1u) | ROI | Avg CLV | Beat close | Pending |
 |---|---|---|---|---|---|---|
 | CONSENSUS | 5-5 | -1.90u | -19.0% | +0.4¢ | 30% | 0 |
 | ELITE | 0-3 | -3.00u | -100.0% | -1.3¢ | 33% | 0 |
-| ELITE_CONSENSUS | 93-73 | +15.16u | +9.1% | +0.1¢ | 36% | 13 |
+| ELITE_CONSENSUS | 95-74 | +16.09u | +9.5% | +0.1¢ | 36% | 10 |
 
 ## By sport
 | | Record | Units ($100 = 1u) | ROI | Avg CLV | Beat close | Pending |
@@ -21,7 +21,7 @@ Updated 2026-12-15 02:50 UTC. Every alert is logged at the price when it fired a
 | CBB | 0-2 | -2.00u | -100.0% | +0.0¢ | 0% | 1 |
 | CFB | 1-0 | +1.60u | +159.7% | +4.0¢ | 100% | 0 |
 | DOTA2 | 1-4 | -3.54u | -70.8% | -0.2¢ | 0% | 0 |
-| NBA | 63-42 | +19.66u | +18.7% | +0.2¢ | 50% | 12 |
+| NBA | 65-43 | +20.58u | +19.1% | +0.2¢ | 48% | 9 |
 | NFL | 17-17 | -3.04u | -8.9% | -0.0¢ | 24% | 0 |
 | NHL | 15-16 | -3.38u | -10.9% | -0.7¢ | 10% | 0 |
 
@@ -31,13 +31,13 @@ Updated 2026-12-15 02:50 UTC. Every alert is logged at the price when it fired a
 | 2026-12-15 02:50 | NBA | [Pelicans: Pelicans vs. Lakers](https://polymarket.com/event/nba-nop-lal-2026-12-14) | 0.28 | 0.28 | 28% | 4 / $5,622 | pending |
 | 2026-12-15 01:40 | NBA | [Over 223.5: Hawks vs. Suns](https://polymarket.com/event/nba-atl-phx-2026-12-14) | 0.46 | 0.47 | – | 3 / $10,867 | pending |
 | 2026-12-15 00:50 | NBA | [Bucks: Bucks vs. Mavericks](https://polymarket.com/event/nba-mil-dal-2026-12-14) | 0.26 | 0.26 | 28% | 5 / $4,833 | pending |
-| 2026-12-14 23:50 | NBA | [Pistons: Nets vs. Pistons](https://polymarket.com/event/nba-bkn-det-2026-12-14) | 0.74 | 0.74 | 75% | 8 / $34,891 | pending |
+| 2026-12-14 23:50 | NBA | [Pistons: Nets vs. Pistons](https://polymarket.com/event/nba-bkn-det-2026-12-14) | 0.74 | 0.74 | 75% | 8 / $34,891 | LOSS (-100) |
 | 2026-12-14 23:50 | NBA | [Under 211.5: Wizards vs. Celtics](https://polymarket.com/event/nba-was-bos-2026-12-14) | 0.49 | 0.51 | – | 3 / $16,935 | pending |
-| 2026-12-14 23:50 | NBA | [Magic +2.5: 76ers vs. Magic](https://polymarket.com/event/nba-phi-orl-2026-12-14) | 0.53 | 0.53 | – | 3 / $6,152 | pending |
+| 2026-12-14 23:50 | NBA | [Magic +2.5: 76ers vs. Magic](https://polymarket.com/event/nba-phi-orl-2026-12-14) | 0.53 | 0.53 | – | 3 / $6,152 | WIN (+90) |
 | 2026-12-14 23:20 | CBB | [Belmont Bruins: Charleston Cougars vs. Belmont Bruins](https://polymarket.com/event/cbb-char-belm-2026-12-14) | 0.48 | 0.47 | 49% | 5 / $12,487 | pending |
 | 2026-12-14 21:43 | NBA | [Mavericks -7.5: Bucks vs. Mavericks](https://polymarket.com/event/nba-mil-dal-2026-12-14) | 0.47 | 0.48 | – | 4 / $8,287 | pending |
 | 2026-12-14 21:10 | NBA | [Over 226.5: Timberwolves vs. Jazz](https://polymarket.com/event/nba-min-uta-2026-12-14) | 0.54 | 0.55 | – | 4 / $13,563 | pending |
-| 2026-12-14 21:10 | NBA | [Hornets: Raptors vs. Hornets](https://polymarket.com/event/nba-tor-cha-2026-12-14) | 0.49 | 0.49 | 50% | 4 / $2,290 | pending |
+| 2026-12-14 21:10 | NBA | [Hornets: Raptors vs. Hornets](https://polymarket.com/event/nba-tor-cha-2026-12-14) | 0.49 | 0.49 | 50% | 4 / $2,290 | WIN (+102) |
 | 2026-12-14 18:40 | NBA | [Rockets: Knicks vs. Rockets](https://polymarket.com/event/nba-nyk-hou-2026-12-14) | 0.60 | 0.52 | 61% | 4 / $2,174 | pending |
 | 2026-12-14 17:40 | NBA | [Hawks: Hawks vs. Suns](https://polymarket.com/event/nba-atl-phx-2026-12-14) | 0.47 | 0.48 | 48% | 4 / $2,481 | pending |
 | 2026-12-14 07:10 | NBA | [Grizzlies: Warriors vs. Grizzlies](https://polymarket.com/event/nba-gsw-mem-2026-12-14) | 0.47 | 0.51 | 48% | 3 / $2,228 | pending |
