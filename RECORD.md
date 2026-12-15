@@ -1,6 +1,6 @@
 # Sharp Tracker: graded record
 
-Updated 2026-12-15 00:10 UTC. Every alert is logged at the price when it fired and graded automatically, losses included. CLV = price at game start minus alert price; consistently positive CLV is the strongest sign of real edge.
+Updated 2026-12-15 00:20 UTC. Every alert is logged at the price when it fired and graded automatically, losses included. CLV = price at game start minus alert price; consistently positive CLV is the strongest sign of real edge.
 
 ## Overall
 | | Record | Units ($100 = 1u) | ROI | Avg CLV | Beat close | Pending |
@@ -29,7 +29,7 @@ Updated 2026-12-15 00:10 UTC. Every alert is logged at the price when it fired a
 | Alerted (UTC) | Sport | Pick | Entry | Close | Books fair | Sharps | Result |
 |---|---|---|---|---|---|---|---|
 | 2026-12-14 23:50 | NBA | [Pistons: Nets vs. Pistons](https://polymarket.com/event/nba-bkn-det-2026-12-14) | 0.74 | 0.74 | 75% | 8 / $34,891 | pending |
-| 2026-12-14 23:50 | NBA | [Under 211.5: Wizards vs. Celtics](https://polymarket.com/event/nba-was-bos-2026-12-14) | 0.49 | 0.49 | – | 3 / $16,935 | pending |
+| 2026-12-14 23:50 | NBA | [Under 211.5: Wizards vs. Celtics](https://polymarket.com/event/nba-was-bos-2026-12-14) | 0.49 | 0.51 | – | 3 / $16,935 | pending |
 | 2026-12-14 23:50 | NBA | [Magic +2.5: 76ers vs. Magic](https://polymarket.com/event/nba-phi-orl-2026-12-14) | 0.53 | 0.53 | – | 3 / $6,152 | pending |
 | 2026-12-14 23:20 | CBB | [Belmont Bruins: Charleston Cougars vs. Belmont Bruins](https://polymarket.com/event/cbb-char-belm-2026-12-14) | 0.48 | 0.47 | 49% | 5 / $12,487 | pending |
 | 2026-12-14 21:43 | NBA | [Mavericks -7.5: Bucks vs. Mavericks](https://polymarket.com/event/nba-mil-dal-2026-12-14) | 0.47 | 0.48 | – | 4 / $8,287 | pending |
