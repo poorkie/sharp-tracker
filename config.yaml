@@ -212,8 +212,10 @@ ev:
 autobet:
   enabled: true
   mode: live                   # real orders once KALSHI_KEY_ID + KALSHI_PRIVATE_KEY are on Railway
-  sports: [dota2, lol, atp, wta]
+  sports: [dota2, lol, atp, wta, epl]
   min_elites: 3                # 3+ Elite wallets on the same side
+  sport_rules:                 # per-sport overrides of the rules below
+    epl: {min_elites: 2}       # EPL picks never get 3 Elites; 2 went 7-1 (Dec 2-14). Added Dec 15, real $10 bets
   price_band: [0.35, 0.65]     # near coin flips only
   max_over_ref: 0.03           # pay at most 3c above the price the pick was logged at
   max_under_ref: 0.10          # skip if Kalshi is 10c+ cheaper: likely a mismatch or stale quote

@@ -181,3 +181,70 @@ def test_grade_and_dedupe_follow_replaced_pick_id():
     assert autobet.side_key("p1") == "p1"
     same_side = pick(id="0x010d8ad1-1-1797018678")
     assert autobet.maybe_bet(same_side, MKT, CFG, [b], None, NOW, q()) is None
+
+
+# ---------------- EPL: 2-Elite override, Kalshi soccer mapping, NO orders ----------------
+
+EPL_CFG = {"autobet": {**CFG["autobet"], "sports": ["dota2", "epl"], "sport_rules": {"epl": {"min_elites": 2}}}}
+
+
+def test_epl_two_elites_ok_but_not_dota():
+    p = pick(sport="epl", elite_wallets=["a", "b"], pick="No draw", idx=1)
+    assert autobet.eligible(p, EPL_CFG) is None
+    assert "Elites" in autobet.eligible(pick(elite_wallets=["a", "b"]), EPL_CFG)
+    assert "Elites" in autobet.eligible(pick(sport="epl", elite_wallets=["a"]), EPL_CFG)
+
+
+def test_epl_live_no_order(monkeypatch):
+    seen = {}
+
+    class FakeKalshi:
+        def buy_no_ioc(self, ticker, count, limit, cid):
+            seen.update(ticker=ticker, count=count, limit=limit)
+            return {"order_id": "o2", "filled": 18.0, "avg_price": 0.54, "cost": 9.72, "fees": 0.3, "remaining": 0.0}
+
+        def buy_yes_ioc(self, *a):
+            raise AssertionError("a No pick must buy NO")
+    monkeypatch.setenv("AUTOBET_MODE", "live")
+    cfg = {"autobet": {**EPL_CFG["autobet"], "stake_usd": 10}}
+    quote = lambda m, i: {"status": "ok", "ticker": "KXEPLGAME-26DEC14HULTOT-TIE", "side": "no", "ask": 0.54,
+                          "ask_size": 300, "fee": 0.017}
+    log = []
+    b = autobet.maybe_bet(pick(id="e1", sport="epl", elite_wallets=["a", "b"], pick="No draw", idx=1,
+                               fill_price=0.53), {"sport": "epl"}, cfg, log, FakeKalshi(), NOW, quote)
+    assert seen == {"ticker": "KXEPLGAME-26DEC14HULTOT-TIE", "count": 17, "limit": 0.56}
+    assert b["filled"] == 18 and b["kalshi"]["side"] == "no"
+
+
+def test_buy_no_body():
+    k = autobet.Kalshi.__new__(autobet.Kalshi)
+    sent = {}
+    k.call = lambda method, path, body: sent.update(body) or {"fill_count": "10.00", "average_fill_price": "0.4500",
+                                                              "average_fee_paid": "0.0170"}
+    o = k.buy_no_ioc("T-TIE", 10, 0.56, "cid")
+    assert sent["side"] == "ask" and sent["price"] == "0.4400"
+    assert o["avg_price"] == 0.55 and o["cost"] == 5.5 and o["fees"] == 0.17
+
+
+def test_kalshi_soccer_quote(monkeypatch):
+    from sharp import venues
+    ev = "KXEPLGAME-26DEC14HULTOT"
+    mk = lambda code, name, **kw: {"event_ticker": ev, "ticker": f"{ev}-{code}", "yes_sub_title": name,
+                                   "occurrence_datetime": "2026-12-14T20:00:00Z", **kw}
+    mkts = [mk("HUL", "Hull City", yes_ask_dollars="0.40", yes_ask_size_fp="50", yes_bid_dollars="0.38"),
+            mk("TOT", "Tottenham", yes_ask_dollars="0.35", yes_bid_dollars="0.33", no_ask_dollars="0.67",
+               yes_bid_size_fp="80"),
+            mk("TIE", "Tie", yes_ask_dollars="0.17", yes_bid_dollars="0.15", no_ask_dollars="0.85")]
+    monkeypatch.setattr(venues, "_kalshi_open", lambda s: mkts)
+    monkeypatch.setattr(venues, "_get", lambda url, params=None: {"market": next(x for x in mkts if url.endswith(x["ticker"]))})
+    base = {"sport": "epl", "market_type": "moneyline", "outcomes": ["Yes", "No"],
+            "event_title": "Hull City AFC vs. Tottenham Hotspur FC", "game_start": "2026-12-14T20:00:00+00:00"}
+    r = venues.kalshi_quote({**base, "question": "Will Tottenham Hotspur FC win on 2026-12-14?"}, 1)
+    assert r["status"] == "ok" and r["ticker"].endswith("-TOT") and r["side"] == "no" and r["ask"] == 0.67
+    r = venues.kalshi_quote({**base, "question": "Will Hull City AFC win on 2026-12-14?"}, 0)
+    assert r["ticker"].endswith("-HUL") and r["side"] == "yes" and r["ask"] == 0.40
+    r = venues.kalshi_quote({**base, "question": "Will Hull City AFC vs. Tottenham Hotspur FC end in a draw?"}, 1)
+    assert r["ticker"].endswith("-TIE") and r["ask"] == 0.85
+    r = venues.kalshi_quote({**base, "event_title": "Leeds United FC vs. Everton FC",
+                             "question": "Will Leeds United FC win on 2026-12-14?"}, 0)
+    assert r["status"] == "no_match"

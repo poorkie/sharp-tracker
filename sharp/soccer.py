@@ -28,7 +28,10 @@ DEFAULT_GOALS = 2.7
 TEAM_STOP = {"fc", "cf", "afc", "sc", "sk", "fk", "ss", "cd", "rc", "club", "de", "the", "and", "cp", "bc"}
 TEAM_ALIAS = {"inter milan": "internazionale", "inter": "internazionale", "sporting lisbon": "sporting",
               "sporting cp": "sporting", "psv eindhoven": "psv", "bayern munchen": "bayern munich",
-              "paris saint germain": "paris saint germain", "psg": "paris saint germain"}
+              "paris saint germain": "paris saint germain", "psg": "paris saint germain",
+              "wolves": "wolverhampton wanderers", "man city": "manchester city", "man utd": "manchester united",
+              "man united": "manchester united", "spurs": "tottenham hotspur", "nottm forest": "nottingham forest",
+              "nott m forest": "nottingham forest", "brighton and hove albion": "brighton", "brighton hove albion": "brighton"}
 FOLD = str.maketrans({"ø": "o", "Ø": "o", "æ": "ae", "Æ": "ae", "ß": "ss", "ł": "l", "Ł": "l", "đ": "d", "Đ": "d",
                       "ð": "d", "þ": "th", "œ": "oe", "ı": "i", "&": " and "})
 

@@ -1,7 +1,8 @@
 """Automatic betting on Kalshi for the strictest in-game picks.
 
 Only picks that pass ALL of these are bet:
-  - sport: Dota 2, LoL, ATP or WTA (config autobet.sports)
+  - sport: Dota 2, LoL, ATP, WTA or EPL (config autobet.sports; a sport can
+    override any rule under autobet.sport_rules, e.g. EPL needs only 2 Elites)
   - 3+ Elite wallets on the same side (autobet.min_elites)
   - price between 35c and 65c, a near coin flip (autobet.price_band)
   - Kalshi's current price no more than 3c above the polymarket.com price the
@@ -98,6 +99,21 @@ class Kalshi:
         b = self.call("GET", "/portfolio/balance")
         return float(b.get("balance_dollars") or (b.get("balance") or 0) / 100)
 
+    def buy_no_ioc(self, ticker: str, count: int, limit: float, client_id: str) -> dict:
+        """Buy NO = sell YES at (1 - NO limit) on the V2 endpoint (it quotes YES only).
+        Returns the same shape as buy_yes_ioc with prices on the NO side."""
+        body = {"ticker": ticker, "side": "ask", "count": f"{count:.2f}", "price": f"{1 - limit:.4f}",
+                "time_in_force": "immediate_or_cancel", "self_trade_prevention_type": "taker_at_cross",
+                "client_order_id": client_id}
+        o = self.call("POST", "/portfolio/events/orders", body)
+        filled = float(o.get("fill_count") or 0)
+        yes_avg = float(o.get("average_fill_price") or 0)
+        avg = 1 - yes_avg if filled else 0.0
+        fee = float(o.get("average_fee_paid") or 0)
+        return {"order_id": o.get("order_id"), "filled": filled, "avg_price": round(avg, 4) if filled else None,
+                "cost": round(filled * avg, 2), "fees": round(filled * fee, 2),
+                "remaining": float(o.get("remaining_count") or 0), "raw_yes_avg": yes_avg}
+
     def buy_yes_ioc(self, ticker: str, count: int, limit: float, client_id: str) -> dict:
         """V2 order: side 'bid' = buy YES; fills now or cancels (never rests).
         Returns {order_id, filled, cost, fees, avg_price}."""
@@ -120,10 +136,18 @@ def ref_price(pick: dict) -> float:
     return float(pick.get("a_price") or pick.get("fill_price") or pick["elite_price"])
 
 
+def rules_for(a: dict, sport: str) -> dict:
+    """Global autobet rules with any per-sport overrides (autobet.sport_rules)."""
+    return {**a, **((a.get("sport_rules") or {}).get(sport) or {})}
+
+
 def eligible(pick: dict, cfg: dict) -> str | None:
     """None if the pick passes the strict filter, else the reason it doesn't."""
     a = cfg["autobet"]
     if pick["sport"] not in a["sports"]:
+        return "sport"
+    a = rules_for(a, pick["sport"])
+    if a.get("enabled") is False:
         return "sport"
     if len(pick.get("elite_wallets") or []) < a["min_elites"]:
         return f"{len(pick.get('elite_wallets') or [])} Elites (needs {a['min_elites']}+)"
@@ -165,6 +189,7 @@ def maybe_bet(pick: dict, market: dict | None, cfg: dict, log_: list, client: "K
     why = eligible(pick, cfg)
     if why:
         return None
+    a = rules_for(a, pick["sport"])
     now = now or datetime.now(timezone.utc)
     mode = os.environ.get("AUTOBET_MODE") or a.get("mode", "practice")
     if mode == "live" and client is None:
@@ -182,7 +207,7 @@ def maybe_bet(pick: dict, market: dict | None, cfg: dict, log_: list, client: "K
         log_.append(entry)
         return entry
     q = (quote_fn or venues.kalshi_quote)(market, pick["idx"])
-    entry["kalshi"] = {k: q.get(k) for k in ("status", "ticker", "ask", "ask_size", "fee", "reason")}
+    entry["kalshi"] = {k: q.get(k) for k in ("status", "ticker", "side", "ask", "ask_size", "fee", "reason")}
     if q.get("status") != "ok":
         entry["skipped"] = f"Kalshi: {q.get('status')} {q.get('reason') or ''}".strip()
         log_.append(entry)
@@ -212,7 +237,8 @@ def maybe_bet(pick: dict, market: dict | None, cfg: dict, log_: list, client: "K
         return entry
     cid = hashlib.sha1(pick["id"].encode()).hexdigest()[:24]
     try:
-        o = client.buy_yes_ioc(q["ticker"], count, limit, cid)
+        buy = client.buy_no_ioc if q.get("side") == "no" else client.buy_yes_ioc
+        o = buy(q["ticker"], count, limit, cid)
     except Exception as e:
         entry["skipped"] = f"order error: {str(e)[:200]}"
         log_.append(entry)

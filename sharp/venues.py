@@ -38,6 +38,8 @@ KALSHI_SERIES = {
     ("cbb", "moneyline"): "KXNCAAMBGAME", ("atp", "moneyline"): "KXATPMATCH",
     ("wta", "moneyline"): "KXWTAMATCH",
 }
+# soccer: one event per match with three Yes/No markets (home win, away win, -TIE)
+KALSHI_SOCCER = {"epl": "KXEPLGAME", "ucl": "KXUCLGAME"}
 KALSHI_FEE_RATE = 0.07
 PMUS_FEE_RATE = 0.095          # taker fee ~ 0.07 x P x (1-P) per $1 contract
 
@@ -131,7 +133,73 @@ def _kalshi_team(mk: dict) -> str:
     return r.group(1) if r else (mk.get("yes_sub_title") or "")
 
 
+def kalshi_soccer_quote(m: dict, idx: int) -> dict:
+    """polymarket.com soccer markets are Yes/No questions ("Will Hull City AFC win
+    on ...?", "... end in a draw?"). Map to Kalshi's team or TIE market; a "No"
+    pick buys Kalshi NO. Both teams must match one Kalshi event (fails safe)."""
+    from .soccer import same_team
+    series = KALSHI_SOCCER[m["sport"]]
+    outs = m.get("outcomes") or []
+    if m.get("market_type") != "moneyline" or len(outs) != 2 or outs[idx] not in ("Yes", "No"):
+        return {"status": "not_offered", "reason": "not a soccer Yes/No result market"}
+    side = "yes" if outs[idx] == "Yes" else "no"
+    q = m.get("question") or ""
+    teams = re.split(r"\s+vs\.?\s+", m.get("event_title") or "", flags=re.I)
+    if len(teams) != 2:
+        return {"status": "not_offered", "reason": "can't read the two teams"}
+    w = re.search(r"^Will (.+?) win\b", q, re.I)
+    target = w.group(1).strip() if w else ("TIE" if re.search(r"\bdraw\b", q, re.I) else None)
+    if not target:
+        return {"status": "not_offered", "reason": "not a win/draw market"}
+    try:
+        start = datetime.fromisoformat(m["game_start"]).timestamp()
+        mkts = _kalshi_open(series)
+    except Exception as e:
+        return {"status": "error", "reason": str(e)[:120]}
+    by_event: dict[str, list] = {}
+    for mk in mkts:
+        by_event.setdefault(mk.get("event_ticker", ""), []).append(mk)
+    for ev, group in by_event.items():
+        tie = next((x for x in group if (x.get("ticker") or "").endswith("-TIE")), None)
+        sides = [x for x in group if x is not tie]
+        home = next((x for x in sides if same_team(teams[0], x.get("yes_sub_title") or "")), None)
+        away = next((x for x in sides if x is not home and same_team(teams[1], x.get("yes_sub_title") or "")), None)
+        if not (tie and home and away):
+            continue
+        when = home.get("occurrence_datetime") or home.get("expected_expiration_time")
+        try:
+            t = datetime.fromisoformat(when.replace("Z", "+00:00")).timestamp()
+        except Exception:
+            t = start
+        if abs(t - start) > 12 * 3600:
+            continue
+        if target == "TIE":
+            a = tie
+        else:
+            a = next((x for x in (home, away) if same_team(target, x.get("yes_sub_title") or "")), None)
+            if a is None:
+                return {"status": "no_match", "reason": f"{target} not in Kalshi event {ev}"}
+        try:
+            fresh = _get(f"{KALSHI}/markets/{a['ticker']}").get("market") or a
+        except Exception:
+            fresh = a
+        if side == "yes":
+            ask, size = fresh.get("yes_ask_dollars"), fresh.get("yes_ask_size_fp")
+        else:   # NO is bought from YES bids: NO ask = 1 - YES bid
+            ask = fresh.get("no_ask_dollars") or (1 - float(fresh["yes_bid_dollars"]) if fresh.get("yes_bid_dollars") else None)
+            size = fresh.get("yes_bid_size_fp") or fresh.get("no_ask_size_fp")
+        ask = float(ask or 0)
+        rec = {"ticker": a["ticker"], "team": a.get("yes_sub_title"), "side": side,
+               "ask_size": float(size or 0), "url": f"https://kalshi.com/markets/{series.lower()}"}
+        if not ask or ask >= 0.995:
+            return {**rec, "status": "no_liquidity"}
+        return {**rec, "status": "ok", "ask": round(ask, 4), "fee": round(KALSHI_FEE_RATE * ask * (1 - ask), 4)}
+    return {"status": "no_match", "reason": "match not found open on Kalshi"}
+
+
 def kalshi_quote(m: dict, idx: int) -> dict:
+    if m.get("sport") in KALSHI_SOCCER:
+        return kalshi_soccer_quote(m, idx)
     series = KALSHI_SERIES.get((m["sport"], m["market_type"]))
     if not series:
         return {"status": "not_offered", "reason": "Kalshi has no matching market type"}
