@@ -57,6 +57,9 @@ BOOK_NAME = {"draftkings": "DraftKings", "fanduel": "FanDuel", "betmgm": "BetMGM
              "hardrockbet": "Hard Rock", "ballybet": "Bally Bet", "betparx": "betPARX", "bet365": "bet365",
              "mybookieag": "MyBookie", "lowvig": "LowVig", "fliff": "Fliff", "polymarket": "Polymarket"}
 # can't be bet from the US (polymarket.com) or offshore: count toward the fair price, never a pick
+# Apps the user can bet on (set from config ev.scorers.my_books). Fliff, Onyx and FanDuel Predicts
+# aren't in the odds feed. Empty = any legal US book.
+MY_BOOKS: set = {"novig", "polymarket_us", "kalshi"}
 NOT_BETTABLE = {"polymarket", "bovada", "betonlineag", "mybookieag", "lowvig", "pinnacle", "betfair_ex_eu",
                 "matchbook", "smarkets", "marathonbet", "onexbet", "sport888", "williamhill", "unibet_eu"}
 WEIGHT = {**SHARP, "novig": 2.0, "kalshi": 1.0}
@@ -275,8 +278,8 @@ def analyze(events: list[dict], model_fn=None, model_weight: float = MODEL_WEIGH
                 blend = (lambda books: model_weight * m_p + (1 - model_weight) * books) if m_p is not None else (lambda b: b)
                 best = None
                 for b, s in (q.get(mk, {}).get(player) or {}).items():
-                    if "Yes" not in s or b in NOT_BETTABLE:
-                        continue
+                    if "Yes" not in s or b in NOT_BETTABLE or (MY_BOOKS and b not in MY_BOOKS):
+                        continue                # every book feeds the fair price; picks only on apps you have
                     fx = _fair(e, skip=b)
                     if not fx:
                         continue

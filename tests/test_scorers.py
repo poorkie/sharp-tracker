@@ -185,3 +185,11 @@ def test_power_k_pads_long_shots():
     assert abs(sum(p ** k for p in probs) - 5.4) < 1e-6
     assert 0.09 ** k / 0.09 < 0.45 ** k / 0.45          # long shots shaded more than favourites
     assert scorers.power_k(probs[:10], 5.4) is None     # too few players listed
+
+
+def test_picks_only_on_my_apps(monkeypatch):
+    monkeypatch.setattr(scorers, "MY_BOOKS", {"novig", "polymarket_us", "kalshi"})
+    picks, board = scorers.analyze([_nhl_event(dk_hughes=170)])
+    assert not [p for p in picks if p["book"] == "draftkings"]          # DraftKings still sets the price, no pick
+    assert all((p["player_goal_scorer_anytime"]["best"] or {}).get("book") in (None, "novig", "polymarket_us", "kalshi")
+               for g in board for p in g["players"])

@@ -104,6 +104,8 @@ def run_scorers(cfg: dict, now: datetime, key: str | None, scan: bool, only: lis
     sc = cfg.get("scorers") or {}
     if sc.get("enabled") is False:
         return
+    if "my_books" in sc:
+        scorers.MY_BOOKS = set(sc["my_books"] or [])
     try:
         book = load("scorers.json", [])
         state = load("scorers_meta.json", {})
