@@ -20332,9 +20332,9 @@
   }
  },
  {
-  "alerted_at": "2026-12-15T17:10:17.581810+00:00",
+  "alerted_at": "2026-12-15T17:12:15.389807+00:00",
   "cid": "0x011584ec01ed759f125cbff0092f06fb29000000000000000000000000000000",
-  "delay_s": -39,
+  "delay_s": 79,
   "elite_n": 694,
   "elite_price": 0.88,
   "elite_roi": 0.1863,
@@ -20345,14 +20345,16 @@
   ],
   "event_title": "La Paz 2: Murkel Dellien vs Luciano Emanuel Ambrogi",
   "fill_price": 0.89,
-  "fill_usd_available": 9027.53,
+  "fill_usd_available": 8554.36,
   "grade": "B",
-  "id": "0x011584ec-1-1797354617",
+  "id": "0x011584ec-1-1797354735",
   "idx": 1,
   "market_type": "moneyline",
   "pick": "Luciano Emanuel Ambrogi",
   "pnl_100": null,
+  "replaced_scan_fill": 0.89,
   "result": null,
+  "source": "live",
   "sport": "atp",
   "url": "https://polymarket.com/event/atp-dellie-ambrogi-2026-12-14",
   "venues": {
@@ -20362,6 +20364,42 @@
    },
    "pmus": {
     "reason": "404 Client Error: Not Found for url: https://gateway.polymarket.us/v1/events/slug/atp-dellie-ambrogi-2026-12-14",
+    "status": "not_listed"
+   }
+  }
+ },
+ {
+  "alerted_at": "2026-12-15T17:17:19.160775+00:00",
+  "cid": "0x0112c4ec850211dc17816bd816e60e066a000000000000000000000000000000",
+  "delay_s": 262,
+  "elite_n": 694,
+  "elite_price": 0.27,
+  "elite_roi": 0.1863,
+  "elite_ts": "2026-12-15T17:12:57+00:00",
+  "elite_usd": 202.5,
+  "elite_wallets": [
+   "0x4f29e103339919c4baaea2a60195cf1c8bb27a7e"
+  ],
+  "event_title": "Guanzate: Hugo Grenier vs Federico Iannaccone",
+  "fill_price": 0.35,
+  "fill_usd_available": 192.64,
+  "grade": "B",
+  "id": "0x0112c4ec-0-1797355039",
+  "idx": 0,
+  "market_type": "moneyline",
+  "pick": "Hugo Grenier",
+  "pnl_100": null,
+  "result": null,
+  "source": "live",
+  "sport": "atp",
+  "url": "https://polymarket.com/event/atp-grenier-iannacc-2026-12-15",
+  "venues": {
+   "kalshi": {
+    "reason": "game not found open on Kalshi",
+    "status": "no_match"
+   },
+   "pmus": {
+    "reason": "404 Client Error: Not Found for url: https://gateway.polymarket.us/v1/events/slug/atp-grenier-iannacc-2026-12-15",
     "status": "not_listed"
    }
   }
