@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-16T16:31:44.297621+00:00",
+ "updated": "2026-12-16T22:12:04.813610+00:00",
  "meta": {
   "credit_day": {
    "date": "2026-12-16",
    "start": 9140
   },
-  "credits_remaining": 8777,
+  "credits_remaining": 8458,
   "dispersion": {
    "player_points": 3.04,
    "player_rebounds": 1.31,
@@ -682,14 +682,26 @@
    },
    {
     "at": "2026-12-16T16:31:44.297621+00:00",
-    "sport": "nba",
+    "events": 13,
     "remaining": 8777,
-    "events": 13
+    "sport": "nba"
    },
    {
     "at": "2026-12-16T16:31:44.297621+00:00",
-    "sport": "nfl",
+    "events": 0,
     "remaining": 8777,
+    "sport": "nfl"
+   },
+   {
+    "at": "2026-12-16T22:12:04.813610+00:00",
+    "sport": "nba",
+    "remaining": 8458,
+    "events": 13
+   },
+   {
+    "at": "2026-12-16T22:12:04.813610+00:00",
+    "sport": "nfl",
+    "remaining": 8458,
     "events": 0
    }
   ],
@@ -697,7 +709,7 @@
    "closing": "2026-12-10",
    "grade": "2026-12-16",
    "morning": "2026-12-16",
-   "pretip": "2026-12-15",
+   "pretip": "2026-12-16",
    "soccer": "2026-12-16"
   }
  },
@@ -709,7 +721,7 @@
   "expected_hit": 0.4872,
   "units": -3.27,
   "roi": -0.2178,
-  "pending": 1,
+  "pending": 3,
   "moved_our_way_pp": -3.12,
   "moved_n": 4
  },
@@ -723,7 +735,7 @@
    "expected_hit": 0.5122,
    "units": -1.0,
    "roi": -1.0,
-   "pending": 0,
+   "pending": 1,
    "moved_our_way_pp": -2.17,
    "moved_n": 1
   },
@@ -735,7 +747,7 @@
    "expected_hit": 0.4854,
    "units": -2.27,
    "roi": -0.1619,
-   "pending": 1,
+   "pending": 2,
    "moved_our_way_pp": -3.44,
    "moved_n": 3
   }
@@ -761,7 +773,7 @@
    "expected_hit": 0.4699,
    "units": -0.27,
    "roi": -0.0222,
-   "pending": 1,
+   "pending": 3,
    "moved_our_way_pp": -3.12,
    "moved_n": 4
   }
@@ -787,7 +799,7 @@
    "expected_hit": 0.3951,
    "units": 1.99,
    "roi": 0.6633,
-   "pending": 0,
+   "pending": 2,
    "moved_our_way_pp": null,
    "moved_n": 0
   },
@@ -837,7 +849,7 @@
    "expected_hit": 0.4868,
    "units": -3.92,
    "roi": -0.3561,
-   "pending": 1,
+   "pending": 3,
    "moved_our_way_pp": -3.12,
    "moved_n": 4
   },
@@ -863,7 +875,7 @@
    "expected_hit": 0.4318,
    "units": -0.26,
    "roi": -0.0867,
-   "pending": 0,
+   "pending": 1,
    "moved_our_way_pp": -8.47,
    "moved_n": 1
   },
@@ -887,7 +899,7 @@
    "expected_hit": 0.5112,
    "units": -3.0,
    "roi": -1.0,
-   "pending": 1,
+   "pending": 2,
    "moved_our_way_pp": null,
    "moved_n": 0
   },
@@ -961,7 +973,7 @@
    "expected_hit": 0.5166,
    "units": -4.6,
    "roi": -0.6571,
-   "pending": 1,
+   "pending": 3,
    "moved_our_way_pp": -1.41,
    "moved_n": 2
   }
@@ -969,67 +981,157 @@
  "open": [
   {
    "sport": "nba",
-   "event_id": "acd153129308ebf0636ee9f5f501fb72",
-   "game": "Golden State Warriors @ Indiana Pacers",
-   "start": "2026-12-17T00:10:00Z",
-   "player": "Brandin Podziemski",
-   "market": "player_points",
-   "stat": "Points",
-   "line": 15.5,
+   "event_id": "8f086ea69c49c3442192198a95bc79e8",
+   "game": "San Antonio Spurs @ Toronto Raptors",
+   "start": "2026-12-17T00:40:00Z",
+   "player": "Julian Champagnie",
+   "market": "player_threes",
+   "stat": "3-Pointers",
+   "line": 1.5,
    "side": "Under",
-   "app": "novig",
-   "app_name": "Novig",
-   "price": 104,
-   "fair_p": 0.5055,
-   "fair_odds": "-102",
+   "app": "kalshi",
+   "app_name": "Kalshi",
+   "price": 181,
+   "fair_p": 0.3806,
+   "fair_odds": "+163",
    "books": [
     {
-     "book": "fanduel",
-     "over": -108,
-     "under": -122,
-     "p": 0.5142
-    },
-    {
-     "book": "draftkings",
-     "over": -118,
-     "under": -108,
-     "p": 0.4896
-    },
-    {
-     "book": "betrivers",
-     "over": -108,
-     "under": -127,
-     "p": 0.5187
+     "book": "pinnacle",
+     "over": -192,
+     "under": 143,
+     "p": 0.3849
     },
     {
      "book": "bovada",
-     "over": -120,
-     "under": -110,
-     "p": 0.4899
-    },
-    {
-     "book": "betonlineag",
-     "over": -112,
-     "under": -115,
-     "p": 0.5031
-    },
-    {
-     "book": "williamhill_us",
-     "over": -121,
-     "under": -112,
-     "p": 0.4911
+     "over": -220,
+     "under": 165,
+     "p": 0.3544
     }
    ],
-   "size_usd": 187.85,
+   "size_usd": 514.76,
    "kind": "exchange",
-   "edge": 0.0313,
-   "grade": "B",
-   "id": "acd1531293-Brandin Podziemski-player_points-15.5-Under-novig",
-   "found_at": "2026-12-16T16:31:44.297621+00:00",
+   "edge": 0.0694,
+   "grade": "A",
+   "id": "8f086ea69c-Julian Champagnie-player_threes-1.5-Under-kalshi",
+   "found_at": "2026-12-16T22:12:04.813610+00:00",
    "result": null,
    "actual": null,
    "form": {
     "n": 10,
+    "avg": 1.7,
+    "avg5": 1.2,
+    "hits": 6,
+    "last": [
+     2.0,
+     2.0,
+     1.0,
+     0.0,
+     1.0
+    ]
+   },
+   "why": "Sharp books make Under 1.5 about 38% (Pinnacle +143, Bovada +165). Kalshi pays +181 (2.81x, after Kalshi's fee), worth about +7% per bet at that chance. Form: averaging 1.2 over his last 5 and 1.7 over 10; under 1.5 in 6 of 10.",
+   "also": []
+  },
+  {
+   "sport": "nba",
+   "event_id": "8f086ea69c49c3442192198a95bc79e8",
+   "game": "San Antonio Spurs @ Toronto Raptors",
+   "start": "2026-12-17T00:40:00Z",
+   "player": "Julian Champagnie",
+   "market": "player_points",
+   "stat": "Points",
+   "line": 9.5,
+   "side": "Under",
+   "app": "kalshi",
+   "app_name": "Kalshi",
+   "price": 129,
+   "fair_p": 0.4609,
+   "fair_odds": "+117",
+   "books": [
+    {
+     "book": "pinnacle",
+     "over": -134,
+     "under": 101,
+     "p": 0.4649
+    },
+    {
+     "book": "bovada",
+     "over": -150,
+     "under": 115,
+     "p": 0.4367
+    }
+   ],
+   "size_usd": 193.2,
+   "kind": "exchange",
+   "edge": 0.0554,
+   "grade": "B",
+   "id": "8f086ea69c-Julian Champagnie-player_points-9.5-Under-kalshi",
+   "found_at": "2026-12-16T22:12:04.813610+00:00",
+   "result": null,
+   "actual": null,
+   "form": {
+    "n": 10,
+    "avg": 8.4,
+    "avg5": 5.0,
+    "hits": 7,
+    "last": [
+     6.0,
+     6.0,
+     5.0,
+     2.0,
+     6.0
+    ]
+   },
+   "why": "Sharp books make Under 9.5 about 46% (Pinnacle +101, Bovada +115). Kalshi pays +129 (2.29x, after Kalshi's fee), worth about +6% per bet at that chance. Form: averaging 5 over his last 5 and 8.4 over 10; under 9.5 in 7 of 10.",
+   "also": []
+  },
+  {
+   "actual": null,
+   "app": "novig",
+   "app_name": "Novig",
+   "books": [
+    {
+     "book": "fanduel",
+     "over": -108,
+     "p": 0.5142,
+     "under": -122
+    },
+    {
+     "book": "draftkings",
+     "over": -118,
+     "p": 0.4896,
+     "under": -108
+    },
+    {
+     "book": "betrivers",
+     "over": -108,
+     "p": 0.5187,
+     "under": -127
+    },
+    {
+     "book": "bovada",
+     "over": -120,
+     "p": 0.4899,
+     "under": -110
+    },
+    {
+     "book": "betonlineag",
+     "over": -112,
+     "p": 0.5031,
+     "under": -115
+    },
+    {
+     "book": "williamhill_us",
+     "over": -121,
+     "p": 0.4911,
+     "under": -112
+    }
+   ],
+   "edge": 0.0313,
+   "event_id": "acd153129308ebf0636ee9f5f501fb72",
+   "fair_odds": "-102",
+   "fair_p": 0.5055,
+   "form": {
     "avg": 17.0,
     "avg5": 16.8,
     "hits": 4,
@@ -1039,8 +1141,24 @@
      23.0,
      24.0,
      4.0
-    ]
+    ],
+    "n": 10
    },
+   "found_at": "2026-12-16T16:31:44.297621+00:00",
+   "game": "Golden State Warriors @ Indiana Pacers",
+   "grade": "B",
+   "id": "acd1531293-Brandin Podziemski-player_points-15.5-Under-novig",
+   "kind": "exchange",
+   "line": 15.5,
+   "market": "player_points",
+   "player": "Brandin Podziemski",
+   "price": 104,
+   "result": null,
+   "side": "Under",
+   "size_usd": 187.85,
+   "sport": "nba",
+   "start": "2026-12-17T00:10:00Z",
+   "stat": "Points",
    "why": "Sharp books make Under 15.5 about 51% (Fanduel -122, Draftkings -108, Betrivers -127). Novig pays +104 (2.04x), worth about +3% per bet at that chance. Form: averaging 16.8 over his last 5 and 17 over 10; under 15.5 in 4 of 10.",
    "also": []
   }
