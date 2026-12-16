@@ -206,6 +206,14 @@ def merge_live(book: list, live: list) -> int:
     n = 0
     for lp in live:
         if lp["id"] in ids:
+            # the worker may upgrade a pick to A after the scan merged it as B
+            if lp.get("grade") == "A":
+                cur = next(e for e in book if e["id"] == lp["id"])
+                if cur.get("grade") != "A":
+                    cur.update({k: lp[k] for k in ("grade", "a_price", "a_at", "a_elites") if k in lp})
+                    for w in lp.get("elite_wallets") or []:
+                        if w not in cur["elite_wallets"]:
+                            cur["elite_wallets"].append(w)
             continue
         same = next((e for e in book if e["cid"] == lp["cid"] and e["idx"] == lp["idx"]), None)
         if same:

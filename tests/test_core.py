@@ -536,6 +536,22 @@ def test_merge_live_replaces_slow_scan_pick():
     assert s["live"]["pending"] == 2 and s["scan"]["pending"] == 0
 
 
+def test_merge_live_carries_later_a_upgrade():
+    from sharp import ingame
+    b = {"id": "a-0-9", "cid": "0xa", "idx": 0, "elite_wallets": ["w1", "w2"], "fill_price": 0.58, "sport": "nba",
+         "alerted_at": "2026-12-16T00:00:00+00:00", "elite_price": 0.57, "delay_s": 6, "result": "WIN",
+         "pnl_100": 72.4, "source": "live", "grade": "B"}
+    book = [dict(b, elite_wallets=list(b["elite_wallets"]))]
+    up = dict(b, elite_wallets=["w1", "w2", "w3"], grade="A", a_price=0.42, a_at="2026-12-16T02:00:00+00:00",
+              a_elites=3, result=None, pnl_100=None)
+    assert ingame.merge_live(book, [up]) == 0
+    e = book[0]
+    assert e["grade"] == "A" and e["a_price"] == 0.42 and e["a_elites"] == 3
+    assert set(e["elite_wallets"]) == {"w1", "w2", "w3"}
+    assert e["result"] == "WIN" and e["fill_price"] == 0.58       # result kept
+    assert ingame.site_data(book)["by_grade"]["A"]["n"] == 1
+
+
 def test_venue_quotes_match_kalshi_and_pmus(monkeypatch):
     from sharp import venues
     venues._cache.clear()
