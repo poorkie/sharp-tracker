@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T02:31:50.941109+00:00",
+ "updated": "2026-12-16T03:01:58.699331+00:00",
  "mode": "single",
  "start": 10.0,
  "goals": [
@@ -18,39 +18,42 @@
    115
   ]
  ],
- "current": {
-  "n": 2,
-  "started": "2026-12-15T13:01:21.456526+00:00",
-  "steps": [
-   {
-    "event_id": "18590d9ee1c5a859dfbbdd91312f400b",
-    "sport_key": "icehockey_nhl",
-    "game": "Calgary Flames @ Buffalo Sabres",
-    "home": "Buffalo Sabres",
-    "away": "Calgary Flames",
-    "start": "2026-12-16T00:10:00Z",
-    "market": "totals",
-    "name": "Under",
-    "point": 6.5,
-    "label": "Under 6.5",
-    "book": "novig",
-    "book_name": "Novig",
-    "price": -108,
-    "dec": 1.9259,
-    "fair": 0.526,
-    "ev": 0.013,
-    "stake": 10.0,
-    "to_win": 19.26,
-    "placed_at": "2026-12-15T13:01:21.456526+00:00",
-    "result": null
-   }
-  ],
-  "status": "climbing",
-  "bank": 10.0,
-  "peak": 10.0,
-  "goals": []
- },
+ "current": null,
  "history": [
+  {
+   "n": 2,
+   "started": "2026-12-15T13:01:21.456526+00:00",
+   "steps": [
+    {
+     "event_id": "18590d9ee1c5a859dfbbdd91312f400b",
+     "sport_key": "icehockey_nhl",
+     "game": "Calgary Flames @ Buffalo Sabres",
+     "home": "Buffalo Sabres",
+     "away": "Calgary Flames",
+     "start": "2026-12-16T00:10:00Z",
+     "market": "totals",
+     "name": "Under",
+     "point": 6.5,
+     "label": "Under 6.5",
+     "book": "novig",
+     "book_name": "Novig",
+     "price": -108,
+     "dec": 1.9259,
+     "fair": 0.526,
+     "ev": 0.013,
+     "stake": 10.0,
+     "to_win": 19.26,
+     "placed_at": "2026-12-15T13:01:21.456526+00:00",
+     "result": "LOSS",
+     "graded_at": "2026-12-16T03:01:58.699331+00:00"
+    }
+   ],
+   "status": "busted",
+   "bank": 0.0,
+   "peak": 10.0,
+   "goals": [],
+   "ended": "2026-12-16T03:01:58.699331+00:00"
+  },
   {
    "n": 1,
    "started": "2026-12-11T12:07:48.302072+00:00",
@@ -181,10 +184,10 @@
   }
  ],
  "stats": {
-  "climbs": 1,
-  "steps_graded": 5,
+  "climbs": 2,
+  "steps_graded": 6,
   "step_wins": 4,
-  "expected_wins": 2.6,
+  "expected_wins": 3.1,
   "spent": 20.0,
   "reached": {
    "$100": 1,
