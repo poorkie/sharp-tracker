@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-16T10:02:11.007225+00:00",
+ "updated": "2026-12-16T16:31:44.297621+00:00",
  "meta": {
   "credit_day": {
    "date": "2026-12-16",
    "start": 9140
   },
-  "credits_remaining": 9140,
+  "credits_remaining": 8777,
   "dispersion": {
    "player_points": 3.04,
    "player_rebounds": 1.31,
@@ -679,14 +679,26 @@
     "events": 0,
     "remaining": 9140,
     "sport": "nfl"
+   },
+   {
+    "at": "2026-12-16T16:31:44.297621+00:00",
+    "sport": "nba",
+    "remaining": 8777,
+    "events": 13
+   },
+   {
+    "at": "2026-12-16T16:31:44.297621+00:00",
+    "sport": "nfl",
+    "remaining": 8777,
+    "events": 0
    }
   ],
   "slots_done": {
    "closing": "2026-12-10",
    "grade": "2026-12-16",
-   "morning": "2026-12-15",
+   "morning": "2026-12-16",
    "pretip": "2026-12-15",
-   "soccer": "2026-12-15"
+   "soccer": "2026-12-16"
   }
  },
  "record": {
@@ -697,7 +709,7 @@
   "expected_hit": 0.4872,
   "units": -3.27,
   "roi": -0.2178,
-  "pending": 0,
+  "pending": 1,
   "moved_our_way_pp": -3.12,
   "moved_n": 4
  },
@@ -723,7 +735,7 @@
    "expected_hit": 0.4854,
    "units": -2.27,
    "roi": -0.1619,
-   "pending": 0,
+   "pending": 1,
    "moved_our_way_pp": -3.44,
    "moved_n": 3
   }
@@ -749,7 +761,7 @@
    "expected_hit": 0.4699,
    "units": -0.27,
    "roi": -0.0222,
-   "pending": 0,
+   "pending": 1,
    "moved_our_way_pp": -3.12,
    "moved_n": 4
   }
@@ -787,7 +799,7 @@
    "expected_hit": 0.5091,
    "units": -4.0,
    "roi": -0.4996,
-   "pending": 0,
+   "pending": 1,
    "moved_our_way_pp": -1.34,
    "moved_n": 3
   },
@@ -825,7 +837,7 @@
    "expected_hit": 0.4868,
    "units": -3.92,
    "roi": -0.3561,
-   "pending": 0,
+   "pending": 1,
    "moved_our_way_pp": -3.12,
    "moved_n": 4
   },
@@ -875,7 +887,7 @@
    "expected_hit": 0.5112,
    "units": -3.0,
    "roi": -1.0,
-   "pending": 0,
+   "pending": 1,
    "moved_our_way_pp": null,
    "moved_n": 0
   },
@@ -949,12 +961,90 @@
    "expected_hit": 0.5166,
    "units": -4.6,
    "roi": -0.6571,
-   "pending": 0,
+   "pending": 1,
    "moved_our_way_pp": -1.41,
    "moved_n": 2
   }
  },
- "open": [],
+ "open": [
+  {
+   "sport": "nba",
+   "event_id": "acd153129308ebf0636ee9f5f501fb72",
+   "game": "Golden State Warriors @ Indiana Pacers",
+   "start": "2026-12-17T00:10:00Z",
+   "player": "Brandin Podziemski",
+   "market": "player_points",
+   "stat": "Points",
+   "line": 15.5,
+   "side": "Under",
+   "app": "novig",
+   "app_name": "Novig",
+   "price": 104,
+   "fair_p": 0.5055,
+   "fair_odds": "-102",
+   "books": [
+    {
+     "book": "fanduel",
+     "over": -108,
+     "under": -122,
+     "p": 0.5142
+    },
+    {
+     "book": "draftkings",
+     "over": -118,
+     "under": -108,
+     "p": 0.4896
+    },
+    {
+     "book": "betrivers",
+     "over": -108,
+     "under": -127,
+     "p": 0.5187
+    },
+    {
+     "book": "bovada",
+     "over": -120,
+     "under": -110,
+     "p": 0.4899
+    },
+    {
+     "book": "betonlineag",
+     "over": -112,
+     "under": -115,
+     "p": 0.5031
+    },
+    {
+     "book": "williamhill_us",
+     "over": -121,
+     "under": -112,
+     "p": 0.4911
+    }
+   ],
+   "size_usd": 187.85,
+   "kind": "exchange",
+   "edge": 0.0313,
+   "grade": "B",
+   "id": "acd1531293-Brandin Podziemski-player_points-15.5-Under-novig",
+   "found_at": "2026-12-16T16:31:44.297621+00:00",
+   "result": null,
+   "actual": null,
+   "form": {
+    "n": 10,
+    "avg": 17.0,
+    "avg5": 16.8,
+    "hits": 4,
+    "last": [
+     21.0,
+     12.0,
+     23.0,
+     24.0,
+     4.0
+    ]
+   },
+   "why": "Sharp books make Under 15.5 about 51% (Fanduel -122, Draftkings -108, Betrivers -127). Novig pays +104 (2.04x), worth about +3% per bet at that chance. Form: averaging 16.8 over his last 5 and 17 over 10; under 15.5 in 4 of 10.",
+   "also": []
+  }
+ ],
  "recent": [
   {
    "actual": 7.0,
