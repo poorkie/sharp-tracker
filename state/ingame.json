@@ -20956,9 +20956,9 @@
   }
  },
  {
-  "alerted_at": "2026-12-16T00:10:30.810765+00:00",
+  "alerted_at": "2026-12-16T00:12:23.305181+00:00",
   "cid": "0x01f0b447f1738b06000fe6b89245f01bdf000000000000000000000000000000",
-  "delay_s": -98,
+  "delay_s": 15,
   "elite_n": 1135,
   "elite_price": 0.506,
   "elite_roi": 0.174,
@@ -20969,20 +20969,22 @@
   ],
   "event_title": "Lightning vs. Penguins",
   "fill_price": 0.53,
-  "fill_usd_available": 103.67,
+  "fill_usd_available": 87.45,
   "grade": "B",
-  "id": "0x01f0b447-0-1797379830",
+  "id": "0x01f0b447-0-1797379943",
   "idx": 0,
   "market_type": "moneyline",
   "pick": "Lightning",
   "pnl_100": null,
+  "replaced_scan_fill": 0.53,
   "result": null,
+  "source": "live",
   "sport": "nhl",
   "url": "https://polymarket.com/event/nhl-tb-pit-2026-12-15",
   "venues": {
    "kalshi": {
-    "ask": 0.5,
-    "ask_size": 15.44,
+    "ask": 0.49,
+    "ask_size": 1.33,
     "fee": 0.0175,
     "status": "ok",
     "team": "Tampa Bay",
@@ -20998,6 +21000,53 @@
     "side": 0,
     "status": "ok",
     "url": "https://polymarket.us/event/nhl-tb-pit-2026-12-15"
+   }
+  }
+ },
+ {
+  "alerted_at": "2026-12-16T00:17:27.541931+00:00",
+  "cid": "0x52059503e0be33806b0712be4c09e68bc58846456f08fe10bd7e64c6c7cf1d92",
+  "delay_s": 145,
+  "elite_n": 315,
+  "elite_price": 0.051,
+  "elite_roi": 0.2414,
+  "elite_ts": "2026-12-16T00:15:02+00:00",
+  "elite_usd": 325.62,
+  "elite_wallets": [
+   "0x0d6a1ada6d7ff785ab4b7263d9ce8e2baa85aa98"
+  ],
+  "event_title": "Stony Brook Seawolves vs. Ohio State Buckeyes",
+  "fill_price": 0.064,
+  "fill_usd_available": 2.11,
+  "grade": "B",
+  "id": "0x52059503-0-1797380247",
+  "idx": 0,
+  "market_type": "moneyline",
+  "pick": "Stony Brook Seawolves",
+  "pnl_100": null,
+  "result": null,
+  "source": "live",
+  "sport": "cbb",
+  "url": "https://polymarket.com/event/cbb-stbr-ohiost-2026-12-15",
+  "venues": {
+   "kalshi": {
+    "ask": 0.06,
+    "ask_size": 13560.27,
+    "fee": 0.0039,
+    "status": "ok",
+    "team": "Stony Brook",
+    "ticker": "KXNCAAMBGAME-26DEC15STONOSU-STON",
+    "url": "https://kalshi.com/markets/kxncaambgame"
+   },
+   "pmus": {
+    "ask": 0.07,
+    "fee": 0.0062,
+    "market": "aec-cbb-stbr-ohiost-2026-12-15",
+    "raw_ask": 0.07,
+    "raw_bid": 0.06,
+    "side": 0,
+    "status": "ok",
+    "url": "https://polymarket.us/event/cbb-stbr-ohiost-2026-12-15"
    }
   }
  }
