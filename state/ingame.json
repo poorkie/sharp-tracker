@@ -21627,9 +21627,9 @@
   "idx": 0,
   "market_type": "moneyline",
   "pick": "Thiago Cigarran",
-  "pnl_100": null,
+  "pnl_100": 25.16,
   "replaced_scan_fill": 0.905,
-  "result": null,
+  "result": "WIN",
   "source": "live",
   "sport": "atp",
   "url": "https://polymarket.com/event/atp-cigarra-won-2026-12-15",
@@ -21790,6 +21790,42 @@
    "pmus": {
     "reason": "no map 1 market",
     "status": "no_market"
+   }
+  }
+ },
+ {
+  "alerted_at": "2026-12-16T17:15:07.568663+00:00",
+  "cid": "0x013e8a718f010f087f39efa2ca7087a76c000000000000000000000000000000",
+  "delay_s": 85,
+  "elite_n": 694,
+  "elite_price": 0.93,
+  "elite_roi": 0.1863,
+  "elite_ts": "2026-12-16T17:13:42+00:00",
+  "elite_usd": 749.71,
+  "elite_wallets": [
+   "0x4f29e103339919c4baaea2a60195cf1c8bb27a7e"
+  ],
+  "event_title": "La Paz 2: Juan Pablo Ficovich vs Lorenzo Claverie",
+  "fill_price": 0.949,
+  "fill_usd_available": 284.7,
+  "grade": "B",
+  "id": "0x013e8a71-0-1797441307",
+  "idx": 0,
+  "market_type": "moneyline",
+  "pick": "Juan Pablo Ficovich",
+  "pnl_100": null,
+  "result": null,
+  "source": "live",
+  "sport": "atp",
+  "url": "https://polymarket.com/event/atp-ficovic-claveri-2026-12-16",
+  "venues": {
+   "kalshi": {
+    "reason": "game not found open on Kalshi",
+    "status": "no_match"
+   },
+   "pmus": {
+    "reason": "404 Client Error: Not Found for url: https://gateway.polymarket.us/v1/events/slug/atp-ficovic-claveri-2026-12-16",
+    "status": "not_listed"
    }
   }
  }
