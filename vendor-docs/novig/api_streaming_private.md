@@ -18,7 +18,7 @@ The private stream carries your own orders and positions on two channels.
 The `orders` channel costs 1 token. The `positions` channel costs 1 token.
 
 Name each channel in the `private` field of a subscribe.
-To drop both, unsubscribe the subject `PRIVATE`.
+To drop both, unsubscribe the subject `PRIVATE`. To drop one, unsubscribe `PRIVATE:orders` or `PRIVATE:positions`.
 
 Each channel covers only the subaccount of the key that signed the handshake.
 

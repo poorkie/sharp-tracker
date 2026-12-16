@@ -2312,10 +2312,10 @@
             "type": "object"
           },
           {
-            "description": "Drop each named market, event, or `PRIVATE`.",
+            "description": "Drop each named market, event, private channel, or `PRIVATE`.",
             "properties": {
               "unsubscribe": {
-                "description": "Drop each named market, event, or `PRIVATE`.",
+                "description": "Drop each named market, event, private channel, or `PRIVATE`.",
                 "items": {
                   "$ref": "#/components/schemas/SubscriptionId"
                 },
@@ -5059,7 +5059,7 @@
         "type": "object"
       },
       "PrivateChannel": {
-        "description": "A private feed under the `PRIVATE` subscription. A client names any set of\nthese; they are independent.",
+        "description": "A private feed under the `PRIVATE` subscription. A client names any set of\nthese; they are independent. `PRIVATE:<channel>` unsubscribes one.",
         "enum": [
           "orders",
           "positions"
@@ -5185,7 +5185,7 @@
         "type": "string"
       },
       "SubscriptionId": {
-        "description": "`market:<id>`, `event:<id>`, or `PRIVATE`.",
+        "description": "`market:<id>`, `event:<id>`, `PRIVATE`, `PRIVATE:orders` or `PRIVATE:positions`. `PRIVATE` names all private channels, and `PRIVATE:<channel>` names one.",
         "type": "string"
       },
       "SubscriptionMap": {
