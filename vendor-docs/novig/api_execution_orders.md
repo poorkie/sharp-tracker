@@ -79,6 +79,17 @@ An order names an outcome, a price and a quantity. A trading key signs it. The o
 >
 > **A replayed place always places again.** Send each order once. If you lose an answer, read the [private stream](https://docs.novig.com/api/streaming/private.md) before you resend. Match on `clientId`. No route cancels by `clientId`.
 
+Two answers tell you if the exchange took your request:
+
+| Status | `code` | The exchange | Resend |
+| - | - | - | - |
+| 503 | `EXCHANGE_UNAVAILABLE` | Didn't take it | Yes |
+| 504 | `REQUEST_UNCONFIRMED` | May have taken it | After you check |
+
+After a `504` on a place, match `clientId` on the private stream before you resend. A batch that answers `504` may be placed in part.
+
+A cancel is safe to resend after either answer.
+
 ## Batch
 
 A batch is all or nothing. The exchange checks every order before it places any. One refused order refuses the batch, and the exchange places nothing.

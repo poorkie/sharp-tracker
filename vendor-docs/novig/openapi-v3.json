@@ -1406,7 +1406,7 @@
           },
           "status": {
             "$ref": "#/components/schemas/EventStatus",
-            "description": "Lifecycle status of an event. An `OPEN_INGAME` fill pays the market's `fee.live` rate.\nThe move to `OPEN_INGAME` voids every resting order on the event's markets."
+            "description": "Lifecycle status of an event. The event is live while it is `OPEN_INGAME` or `DELAYED`.\nA live fill pays the market's `fee.live` rate. When the event goes live, every resting\norder on its markets is voided."
           }
         },
         "required": [
@@ -1421,7 +1421,7 @@
         "type": "object"
       },
       "EventStatus": {
-        "description": "Lifecycle status of an event. An `OPEN_INGAME` fill pays the market's `fee.live` rate. The move to `OPEN_INGAME` voids every resting order on the event's markets.",
+        "description": "Lifecycle status of an event. The event is live while it is `OPEN_INGAME` or `DELAYED`. A live fill pays the market's `fee.live` rate. When the event goes live, every resting order on its markets is voided.",
         "enum": [
           "OPEN_PREGAME",
           "CLOSED_PREGAME",
@@ -1687,7 +1687,7 @@
           },
           "status": {
             "$ref": "#/components/schemas/EventStatus",
-            "description": "Lifecycle status of an event. An `OPEN_INGAME` fill pays the market's `fee.live` rate.\nThe move to `OPEN_INGAME` voids every resting order on the event's markets."
+            "description": "Lifecycle status of an event. The event is live while it is `OPEN_INGAME` or `DELAYED`.\nA live fill pays the market's `fee.live` rate. When the event goes live, every resting\norder on its markets is voided."
           }
         },
         "required": [
@@ -2167,7 +2167,7 @@
         "type": "object"
       },
       "MarketFee": {
-        "description": "What a taker pays on this market, before and during live play. A fill matched while the\nevent is `OPEN_INGAME` charges `live`. Every other fill charges `preGame`. Read it per\nmarket. Never derive it from a league list.",
+        "description": "What a taker pays on this market, before and during live play. A fill matched while the\nevent is `OPEN_INGAME` or `DELAYED` charges `live`. Every other fill charges `preGame`.\nRead it per market. Never derive it from a league list.",
         "properties": {
           "charged": {
             "$ref": "#/components/schemas/Chargeability",
@@ -2185,7 +2185,7 @@
               },
               {
                 "$ref": "#/components/schemas/FeeRate",
-                "description": "The terms for a fill matched while the event is `OPEN_INGAME`, or `null` when such a\nfill is not charged."
+                "description": "The terms for a fill matched while the event is `OPEN_INGAME` or `DELAYED`, or `null`\nwhen such a fill is not charged."
               }
             ]
           },
@@ -3160,7 +3160,7 @@
                     },
                     "status": {
                       "$ref": "#/components/schemas/EventStatus",
-                      "description": "Lifecycle status of an event. An `OPEN_INGAME` fill pays the market's `fee.live` rate.\nThe move to `OPEN_INGAME` voids every resting order on the event's markets."
+                      "description": "Lifecycle status of an event. The event is live while it is `OPEN_INGAME` or `DELAYED`.\nA live fill pays the market's `fee.live` rate. When the event goes live, every resting\norder on its markets is voided."
                     }
                   },
                   "required": [
@@ -3226,7 +3226,7 @@
                     },
                     "status": {
                       "$ref": "#/components/schemas/EventStatus",
-                      "description": "Lifecycle status of an event. An `OPEN_INGAME` fill pays the market's `fee.live` rate.\nThe move to `OPEN_INGAME` voids every resting order on the event's markets."
+                      "description": "Lifecycle status of an event. The event is live while it is `OPEN_INGAME` or `DELAYED`.\nA live fill pays the market's `fee.live` rate. When the event goes live, every resting\norder on its markets is voided."
                     }
                   },
                   "required": [
@@ -12423,8 +12423,8 @@
                     "refillPerSec": 16
                   },
                   "stream": {
-                    "capacity": 512,
-                    "refillPerSec": 32
+                    "capacity": 2048,
+                    "refillPerSec": 125
                   },
                   "tier": "BASE"
                 },
@@ -12539,7 +12539,7 @@
     },
     "/v3/orders": {
       "delete": {
-        "description": "| | |\n| --- | --- |\n| **Key** | `trading` |\n| **Throttle** | `cancel` |\n| **Cost** | `1 /request` |\n| **Answers** | <span class=\"st st-ok\">200</span> <span class=\"st st-warn\">400</span> <span class=\"st st-warn\">401</span> <span class=\"st st-warn\">403</span> <span class=\"st st-hold\">423</span> <span class=\"st st-hold\">429</span> |\n| **Idempotent** | `true` |",
+        "description": "| | |\n| --- | --- |\n| **Key** | `trading` |\n| **Throttle** | `cancel` |\n| **Cost** | `1 /request` |\n| **Answers** | <span class=\"st st-ok\">200</span> <span class=\"st st-warn\">400</span> <span class=\"st st-warn\">401</span> <span class=\"st st-warn\">403</span> <span class=\"st st-hold\">423</span> <span class=\"st st-hold\">429</span> <span class=\"st st-bad\">503</span> <span class=\"st st-bad\">504</span> |\n| **Idempotent** | `true` |",
         "operationId": "cancelAll",
         "parameters": [
           {
@@ -12653,6 +12653,34 @@
               }
             },
             "description": "The throttle is empty. Wait the number of seconds in `Retry-After`. Then retry."
+          },
+          "503": {
+            "content": {
+              "application/json": {
+                "example": {
+                  "code": "EXCHANGE_UNAVAILABLE",
+                  "message": "The exchange is not taking requests right now. Nothing changed, so a retry is safe."
+                },
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorBody"
+                }
+              }
+            },
+            "description": "The exchange is not taking requests right now, and answers `EXCHANGE_UNAVAILABLE`. Nothing changed, so a retry is safe."
+          },
+          "504": {
+            "content": {
+              "application/json": {
+                "example": {
+                  "code": "REQUEST_UNCONFIRMED",
+                  "message": "The exchange did not confirm the request, so it may have taken effect. Read your orders before you retry."
+                },
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorBody"
+                }
+              }
+            },
+            "description": "The exchange did not confirm the request, so it may have taken effect. Read your orders before you send it again."
           }
         },
         "security": [
@@ -12888,7 +12916,7 @@
         ]
       },
       "post": {
-        "description": "| | |\n| --- | --- |\n| **Key** | `trading` |\n| **Throttle** | `place` |\n| **Cost** | `1 /request` |\n| **Answers** | <span class=\"st st-ok\">201</span> <span class=\"st st-warn\">400</span> <span class=\"st st-warn\">401</span> <span class=\"st st-warn\">403</span> <span class=\"st st-warn\">404</span> <span class=\"st st-warn\">409</span> <span class=\"st st-warn\">413</span> <span class=\"st st-warn\">422</span> <span class=\"st st-hold\">423</span> <span class=\"st st-hold\">429</span> <span class=\"st st-warn\">451</span> <span class=\"st st-bad\">503</span> |\n| **Idempotent** | `false` |\n\n`201` means queued, not resting. The `open` event on the private stream\nconfirms the order rests.",
+        "description": "| | |\n| --- | --- |\n| **Key** | `trading` |\n| **Throttle** | `place` |\n| **Cost** | `1 /request` |\n| **Answers** | <span class=\"st st-ok\">201</span> <span class=\"st st-warn\">400</span> <span class=\"st st-warn\">401</span> <span class=\"st st-warn\">403</span> <span class=\"st st-warn\">404</span> <span class=\"st st-warn\">409</span> <span class=\"st st-warn\">413</span> <span class=\"st st-warn\">422</span> <span class=\"st st-hold\">423</span> <span class=\"st st-hold\">429</span> <span class=\"st st-warn\">451</span> <span class=\"st st-bad\">503</span> <span class=\"st st-bad\">504</span> |\n| **Idempotent** | `false` |\n\n`201` means queued, not resting. The `open` event on the private stream\nconfirms the order rests.",
         "operationId": "placeOrder",
         "requestBody": {
           "content": {
@@ -13074,7 +13102,21 @@
                 }
               }
             },
-            "description": "Geolocation screening is unavailable, so this route refuses rather than take on exposure it cannot screen. Retriable: reads and cancels still answer."
+            "description": "Geolocation screening is unavailable, so this route refuses rather than take on exposure it cannot screen. Retriable: reads and cancels still answer. The exchange is not taking requests right now, and answers `EXCHANGE_UNAVAILABLE`. Nothing changed, so a retry is safe."
+          },
+          "504": {
+            "content": {
+              "application/json": {
+                "example": {
+                  "code": "REQUEST_UNCONFIRMED",
+                  "message": "The exchange did not confirm the request, so it may have taken effect. Read your orders before you retry."
+                },
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorBody"
+                }
+              }
+            },
+            "description": "The exchange did not confirm the request, so it may have taken effect. Read your orders before you send it again."
           }
         },
         "security": [
@@ -13110,7 +13152,7 @@
     },
     "/v3/orders/batch": {
       "delete": {
-        "description": "| | |\n| --- | --- |\n| **Key** | `trading` |\n| **Throttle** | `cancel` |\n| **Cost** | `1 /order` |\n| **Answers** | <span class=\"st st-ok\">200</span> <span class=\"st st-ok\">207</span> <span class=\"st st-warn\">400</span> <span class=\"st st-warn\">401</span> <span class=\"st st-warn\">403</span> <span class=\"st st-warn\">404</span> <span class=\"st st-warn\">413</span> <span class=\"st st-hold\">423</span> <span class=\"st st-hold\">429</span> |\n| **Idempotent** | `true` |\n\nPartial. One unknown ID does not stop the rest.",
+        "description": "| | |\n| --- | --- |\n| **Key** | `trading` |\n| **Throttle** | `cancel` |\n| **Cost** | `1 /order` |\n| **Answers** | <span class=\"st st-ok\">200</span> <span class=\"st st-ok\">207</span> <span class=\"st st-warn\">400</span> <span class=\"st st-warn\">401</span> <span class=\"st st-warn\">403</span> <span class=\"st st-warn\">404</span> <span class=\"st st-warn\">413</span> <span class=\"st st-hold\">423</span> <span class=\"st st-hold\">429</span> <span class=\"st st-bad\">503</span> <span class=\"st st-bad\">504</span> |\n| **Idempotent** | `true` |\n\nPartial. One unknown ID does not stop the rest.",
         "operationId": "batchCancel",
         "requestBody": {
           "content": {
@@ -13268,6 +13310,34 @@
               }
             },
             "description": "The throttle is empty. Wait the number of seconds in `Retry-After`. Then retry."
+          },
+          "503": {
+            "content": {
+              "application/json": {
+                "example": {
+                  "code": "EXCHANGE_UNAVAILABLE",
+                  "message": "The exchange is not taking requests right now. Nothing changed, so a retry is safe."
+                },
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorBody"
+                }
+              }
+            },
+            "description": "The exchange is not taking requests right now, and answers `EXCHANGE_UNAVAILABLE`. Nothing changed, so a retry is safe."
+          },
+          "504": {
+            "content": {
+              "application/json": {
+                "example": {
+                  "code": "REQUEST_UNCONFIRMED",
+                  "message": "The exchange did not confirm the request, so it may have taken effect. Read your orders before you retry."
+                },
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorBody"
+                }
+              }
+            },
+            "description": "The exchange did not confirm the request, so it may have taken effect. Read your orders before you send it again."
           }
         },
         "security": [
@@ -13301,7 +13371,7 @@
         ]
       },
       "post": {
-        "description": "| | |\n| --- | --- |\n| **Key** | `trading` |\n| **Throttle** | `place` |\n| **Cost** | `1 /order` |\n| **Answers** | <span class=\"st st-ok\">201</span> <span class=\"st st-warn\">400</span> <span class=\"st st-warn\">401</span> <span class=\"st st-warn\">403</span> <span class=\"st st-warn\">413</span> <span class=\"st st-warn\">422</span> <span class=\"st st-hold\">423</span> <span class=\"st st-hold\">429</span> <span class=\"st st-warn\">451</span> <span class=\"st st-bad\">503</span> |\n| **Idempotent** | `false` |\n\nAll or nothing. A resend places the batch again.",
+        "description": "| | |\n| --- | --- |\n| **Key** | `trading` |\n| **Throttle** | `place` |\n| **Cost** | `1 /order` |\n| **Answers** | <span class=\"st st-ok\">201</span> <span class=\"st st-warn\">400</span> <span class=\"st st-warn\">401</span> <span class=\"st st-warn\">403</span> <span class=\"st st-warn\">413</span> <span class=\"st st-warn\">422</span> <span class=\"st st-hold\">423</span> <span class=\"st st-hold\">429</span> <span class=\"st st-warn\">451</span> <span class=\"st st-bad\">503</span> <span class=\"st st-bad\">504</span> |\n| **Idempotent** | `false` |\n\nAll or nothing. A resend places the batch again.",
         "operationId": "batchPlace",
         "requestBody": {
           "content": {
@@ -13491,7 +13561,21 @@
                 }
               }
             },
-            "description": "Geolocation screening is unavailable, so this route refuses rather than take on exposure it cannot screen. Retriable: reads and cancels still answer."
+            "description": "Geolocation screening is unavailable, so this route refuses rather than take on exposure it cannot screen. Retriable: reads and cancels still answer. The exchange is not taking requests right now, and answers `EXCHANGE_UNAVAILABLE`. Nothing changed, so a retry is safe."
+          },
+          "504": {
+            "content": {
+              "application/json": {
+                "example": {
+                  "code": "REQUEST_UNCONFIRMED",
+                  "message": "The exchange did not confirm the request, so it may have taken effect. Read your orders before you retry."
+                },
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorBody"
+                }
+              }
+            },
+            "description": "The exchange did not confirm the request, so it may have taken effect. Read your orders before you send it again."
           }
         },
         "security": [
@@ -13527,7 +13611,7 @@
     },
     "/v3/orders/{id}": {
       "delete": {
-        "description": "| | |\n| --- | --- |\n| **Key** | `trading` |\n| **Throttle** | `cancel` |\n| **Cost** | `1 /request` |\n| **Answers** | <span class=\"st st-ok\">200</span> <span class=\"st st-warn\">401</span> <span class=\"st st-warn\">403</span> <span class=\"st st-warn\">404</span> <span class=\"st st-hold\">423</span> <span class=\"st st-hold\">429</span> |\n| **Idempotent** | `true` |",
+        "description": "| | |\n| --- | --- |\n| **Key** | `trading` |\n| **Throttle** | `cancel` |\n| **Cost** | `1 /request` |\n| **Answers** | <span class=\"st st-ok\">200</span> <span class=\"st st-warn\">401</span> <span class=\"st st-warn\">403</span> <span class=\"st st-warn\">404</span> <span class=\"st st-hold\">423</span> <span class=\"st st-hold\">429</span> <span class=\"st st-bad\">503</span> <span class=\"st st-bad\">504</span> |\n| **Idempotent** | `true` |",
         "operationId": "cancelOrder",
         "parameters": [
           {
@@ -13621,6 +13705,34 @@
               }
             },
             "description": "The throttle is empty. Wait the number of seconds in `Retry-After`. Then retry."
+          },
+          "503": {
+            "content": {
+              "application/json": {
+                "example": {
+                  "code": "EXCHANGE_UNAVAILABLE",
+                  "message": "The exchange is not taking requests right now. Nothing changed, so a retry is safe."
+                },
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorBody"
+                }
+              }
+            },
+            "description": "The exchange is not taking requests right now, and answers `EXCHANGE_UNAVAILABLE`. Nothing changed, so a retry is safe."
+          },
+          "504": {
+            "content": {
+              "application/json": {
+                "example": {
+                  "code": "REQUEST_UNCONFIRMED",
+                  "message": "The exchange did not confirm the request, so it may have taken effect. Read your orders before you retry."
+                },
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorBody"
+                }
+              }
+            },
+            "description": "The exchange did not confirm the request, so it may have taken effect. Read your orders before you send it again."
           }
         },
         "security": [
