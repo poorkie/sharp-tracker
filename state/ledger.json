@@ -12375,6 +12375,14 @@
   "grade_why": [],
   "id": "0x018eef76-1-1797487830",
   "kind": "ELITE_CONSENSUS",
+  "lock": {
+   "at": "2026-12-17T23:50:26.957833+00:00",
+   "late": false,
+   "price": 0.465,
+   "reason": "Elite still in",
+   "rule": 2,
+   "verdict": "PLAY"
+  },
   "market_type": "moneyline",
   "max_prob": 0.4988,
   "n_people": 3,
@@ -12503,6 +12511,14 @@
   "grade_why": [],
   "id": "0x013b4edf-0-1797532223",
   "kind": "ELITE_CONSENSUS",
+  "lock": {
+   "at": "2026-12-17T23:50:26.957833+00:00",
+   "late": false,
+   "price": 0.465,
+   "reason": "Elite money left",
+   "rule": 2,
+   "verdict": "PASS"
+  },
   "market_type": "spreads",
   "max_prob": 0.5212,
   "n_people": 4,
@@ -12520,7 +12536,7 @@
   "alerted_at": "2026-12-17T23:00:37.450227+00:00",
   "book_fair": null,
   "books": [],
-  "close_price": 0.495,
+  "close_price": 0.505,
   "clv": null,
   "condition_id": "0x012479d2b7f93b3529dfd4677cbd8c4e2d000000000000000000000000000000",
   "entry_price": 0.495,
@@ -12542,5 +12558,101 @@
   "sharp_usd": 7311.29,
   "sport": "nfl",
   "url": "https://polymarket.com/event/nfl-sf-lac-2026-12-18"
+ },
+ {
+  "alerted_at": "2026-12-17T23:50:26.957833+00:00",
+  "book_fair": 0.4783,
+  "books": [
+   {
+    "book": "BetRivers",
+    "price": 106,
+    "prob": 0.4854
+   },
+   {
+    "book": "Caesars",
+    "price": 103,
+    "prob": 0.4926
+   },
+   {
+    "book": "BetOnline.ag",
+    "price": 102,
+    "prob": 0.495
+   },
+   {
+    "book": "LowVig.ag",
+    "price": 102,
+    "prob": 0.495
+   },
+   {
+    "book": "Circa Sports",
+    "price": 102,
+    "prob": 0.495
+   },
+   {
+    "book": "Fanatics",
+    "price": 100,
+    "prob": 0.5
+   },
+   {
+    "book": "BetMGM",
+    "price": 100,
+    "prob": 0.5
+   },
+   {
+    "book": "Bovada",
+    "price": 100,
+    "prob": 0.5
+   },
+   {
+    "book": "MyBookie.ag",
+    "price": 100,
+    "prob": 0.5
+   },
+   {
+    "book": "DraftKings",
+    "price": -102,
+    "prob": 0.505
+   },
+   {
+    "book": "FanDuel",
+    "price": -102,
+    "prob": 0.505
+   },
+   {
+    "book": "BetUS",
+    "price": -105,
+    "prob": 0.5122
+   }
+  ],
+  "close_price": 0.475,
+  "clv": null,
+  "condition_id": "0x01b13e66eb744f2549530c460f0db2eadb000000000000000000000000000000",
+  "entry_price": 0.475,
+  "event_title": "Kings vs. Penguins",
+  "game_start": "2026-12-18T00:00:00+00:00",
+  "grade": "A",
+  "grade_why": [],
+  "id": "0x01b13e66-0-1797551426",
+  "kind": "ELITE_CONSENSUS",
+  "lock": {
+   "at": "2026-12-17T23:50:26.957833+00:00",
+   "late": false,
+   "price": 0.475,
+   "reason": "Elite still in",
+   "rule": 2,
+   "verdict": "PLAY"
+  },
+  "market_type": "moneyline",
+  "max_prob": 0.5,
+  "n_people": 3,
+  "n_wallets": 3,
+  "outcome": "Kings",
+  "outcome_index": 0,
+  "pnl_100": null,
+  "question": "Kings vs. Penguins",
+  "result": null,
+  "sharp_usd": 4086.65,
+  "sport": "nhl",
+  "url": "https://polymarket.com/event/nhl-lak-pit-2026-12-17"
  }
 ]
