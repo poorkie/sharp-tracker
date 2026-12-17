@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-17T16:31:22.619526+00:00",
+ "updated": "2026-12-17T22:13:49.044408+00:00",
  "meta": {
   "credit_day": {
    "date": "2026-12-17",
    "start": 8458
   },
-  "credits_remaining": 8231,
+  "credits_remaining": 8038,
   "dispersion": {
    "player_points": 3.03,
    "player_rebounds": 1.3,
@@ -706,14 +706,26 @@
    },
    {
     "at": "2026-12-17T16:31:22.619526+00:00",
-    "sport": "nba",
+    "events": 3,
     "remaining": 8243,
-    "events": 3
+    "sport": "nba"
    },
    {
     "at": "2026-12-17T16:31:22.619526+00:00",
-    "sport": "nfl",
+    "events": 1,
     "remaining": 8231,
+    "sport": "nfl"
+   },
+   {
+    "at": "2026-12-17T22:13:49.044408+00:00",
+    "sport": "nba",
+    "remaining": 8050,
+    "events": 3
+   },
+   {
+    "at": "2026-12-17T22:13:49.044408+00:00",
+    "sport": "nfl",
+    "remaining": 8038,
     "events": 1
    }
   ],
@@ -721,7 +733,7 @@
    "closing": "2026-12-10",
    "grade": "2026-12-17",
    "morning": "2026-12-17",
-   "pretip": "2026-12-16",
+   "pretip": "2026-12-17",
    "soccer": "2026-12-17"
   }
  },
@@ -992,58 +1004,40 @@
  },
  "open": [
   {
-   "sport": "nba",
-   "event_id": "1dd29cca19d34e7c3ce46c2f17be593f",
-   "game": "Atlanta Hawks @ Denver Nuggets",
-   "start": "2026-12-18T02:10:00Z",
-   "player": "Jamal Murray",
-   "market": "player_points",
-   "stat": "Points",
-   "line": 24.5,
-   "side": "Over",
+   "actual": null,
    "app": "pmus",
    "app_name": "Polymarket US",
-   "price": 119,
-   "fair_p": 0.4724,
-   "fair_odds": "+112",
    "books": [
     {
      "book": "pinnacle",
      "over": -103,
-     "under": -129,
-     "p": 0.4739
+     "p": 0.4739,
+     "under": -129
     },
     {
      "book": "betmgm",
      "over": 100,
-     "under": -135,
-     "p": 0.4653
+     "p": 0.4653,
+     "under": -135
     },
     {
      "book": "betrivers",
      "over": -106,
-     "under": -129,
-     "p": 0.4774
+     "p": 0.4774,
+     "under": -129
     },
     {
      "book": "bovada",
      "over": 100,
-     "under": -130,
-     "p": 0.4694
+     "p": 0.4694,
+     "under": -130
     }
    ],
-   "url": "https://polymarket.us/event/nba-atl-den-2026-12-17",
-   "pm_market": "astatc-nba-atl-den-2026-12-17-pts-jammur-gte25",
-   "kind": "exchange",
    "edge": 0.0338,
-   "grade": "B",
-   "id": "1dd29cca19-Jamal Murray-player_points-24.5-Over-pmus",
-   "size_usd": 1455.67,
-   "found_at": "2026-12-17T16:31:22.619526+00:00",
-   "result": null,
-   "actual": null,
+   "event_id": "1dd29cca19d34e7c3ce46c2f17be593f",
+   "fair_odds": "+112",
+   "fair_p": 0.4724,
    "form": {
-    "n": 10,
     "avg": 25.5,
     "avg5": 24.4,
     "hits": 4,
@@ -1053,8 +1047,26 @@
      17.0,
      31.0,
      20.0
-    ]
+    ],
+    "n": 10
    },
+   "found_at": "2026-12-17T16:31:22.619526+00:00",
+   "game": "Atlanta Hawks @ Denver Nuggets",
+   "grade": "B",
+   "id": "1dd29cca19-Jamal Murray-player_points-24.5-Over-pmus",
+   "kind": "exchange",
+   "line": 24.5,
+   "market": "player_points",
+   "player": "Jamal Murray",
+   "pm_market": "astatc-nba-atl-den-2026-12-17-pts-jammur-gte25",
+   "price": 119,
+   "result": null,
+   "side": "Over",
+   "size_usd": 1455.67,
+   "sport": "nba",
+   "start": "2026-12-18T02:10:00Z",
+   "stat": "Points",
+   "url": "https://polymarket.us/event/nba-atl-den-2026-12-17",
    "why": "Sharp books make Over 24.5 about 47% (Pinnacle -103, Betmgm +100, Betrivers -106). Polymarket US pays +119 (2.19x, after Polymarket US's fee), worth about +3% per bet at that chance. Form: averaging 24.4 over his last 5 and 25.5 over 10; over 24.5 in 4 of 10.",
    "also": []
   }
