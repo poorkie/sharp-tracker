@@ -23591,9 +23591,9 @@
   }
  },
  {
-  "alerted_at": "2026-12-17T19:50:25.009411+00:00",
+  "alerted_at": "2026-12-17T19:52:02.702015+00:00",
   "cid": "0x015e008aa56db90c86a0876fa952af422e000000000000000000000000000000",
-  "delay_s": 4,
+  "delay_s": 101,
   "elite_n": 694,
   "elite_price": 0.5543,
   "elite_roi": 0.1863,
@@ -23603,15 +23603,17 @@
    "0x4f29e103339919c4baaea2a60195cf1c8bb27a7e"
   ],
   "event_title": "Blumenau: Lorenzo Joaquin Rodriguez vs Alvaro Guillen Meza",
-  "fill_price": 0.61,
-  "fill_usd_available": 1460.59,
+  "fill_price": 0.6,
+  "fill_usd_available": 75.97,
   "grade": "B",
-  "id": "0x015e008a-1-1797537025",
+  "id": "0x015e008a-1-1797537122",
   "idx": 1,
   "market_type": "moneyline",
   "pick": "Alvaro Guillen Meza",
   "pnl_100": null,
+  "replaced_scan_fill": 0.61,
   "result": null,
+  "source": "live",
   "sport": "atp",
   "url": "https://polymarket.com/event/atp-rodrig-meza-2026-12-16",
   "venues": {
@@ -23622,6 +23624,53 @@
    "pmus": {
     "reason": "404 Client Error: Not Found for url: https://gateway.polymarket.us/v1/events/slug/atp-rodrig-meza-2026-12-16",
     "status": "not_listed"
+   }
+  }
+ },
+ {
+  "alerted_at": "2026-12-17T19:57:09.076485+00:00",
+  "cid": "0x01cb682807b03755beff70dd92a6ef4b55000000000000000000000000000000",
+  "delay_s": 17,
+  "elite_n": 100,
+  "elite_price": 0.8239,
+  "elite_roi": 0.2579,
+  "elite_ts": "2026-12-17T19:56:52+00:00",
+  "elite_usd": 428.11,
+  "elite_wallets": [
+   "0x076daa87c4fe1a85402a9b6b8e0a866224388d4c"
+  ],
+  "event_title": "Dota 2: PuckChamp vs Yellow Submarine (BO3) - EPL Masters Group B",
+  "fill_price": 0.83,
+  "fill_usd_available": 16.6,
+  "grade": "B",
+  "id": "0x01cb6828-1-1797537429",
+  "idx": 1,
+  "market_type": "child_moneyline",
+  "pick": "Yellow Submarine (Map 1)",
+  "pnl_100": null,
+  "result": null,
+  "source": "live",
+  "sport": "dota2",
+  "url": "https://polymarket.com/event/dota2-pckcp-yes-2026-12-17",
+  "venues": {
+   "kalshi": {
+    "ask": 0.84,
+    "ask_size": 63.0,
+    "fee": 0.0094,
+    "status": "ok",
+    "team": "Yellow Submarine",
+    "ticker": "KXDOTA2MAP-26DEC171400YESPCKCP-1-YES",
+    "url": "https://kalshi.com/markets/kxdota2map"
+   },
+   "pmus": {
+    "ask": 0.89,
+    "fee": 0.0093,
+    "market": "astatc-dota2-pckcp-yes-2026-12-17-game1",
+    "raw_ask": 0.19,
+    "raw_bid": 0.11,
+    "side": 1,
+    "status": "ok",
+    "url": "https://polymarket.us/event/dota2-pckcp-yes-2026-12-17"
    }
   }
  }
