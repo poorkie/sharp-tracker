@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T13:02:02.907158+00:00",
+ "updated": "2026-12-17T02:21:30.826360+00:00",
  "mode": "single",
  "start": 10.0,
  "goals": [
@@ -18,39 +18,42 @@
    115
   ]
  ],
- "current": {
-  "n": 3,
-  "started": "2026-12-16T13:02:02.907158+00:00",
-  "steps": [
-   {
-    "event_id": "78863275b7ecddfe7a953429adbabf83",
-    "sport_key": "basketball_ncaab",
-    "game": "Old Dominion Monarchs @ Marshall Thundering Herd",
-    "home": "Marshall Thundering Herd",
-    "away": "Old Dominion Monarchs",
-    "start": "2026-12-17T00:00:00Z",
-    "market": "spreads",
-    "name": "Old Dominion Monarchs",
-    "point": 2.5,
-    "label": "Old Dominion Monarchs +2.5",
-    "book": "novig",
-    "book_name": "Novig",
-    "price": -104,
-    "dec": 1.9615,
-    "fair": 0.5166,
-    "ev": 0.0134,
-    "stake": 10.0,
-    "to_win": 19.62,
-    "placed_at": "2026-12-16T13:02:02.907158+00:00",
-    "result": null
-   }
-  ],
-  "status": "climbing",
-  "bank": 10.0,
-  "peak": 10.0,
-  "goals": []
- },
+ "current": null,
  "history": [
+  {
+   "n": 3,
+   "started": "2026-12-16T13:02:02.907158+00:00",
+   "steps": [
+    {
+     "event_id": "78863275b7ecddfe7a953429adbabf83",
+     "sport_key": "basketball_ncaab",
+     "game": "Old Dominion Monarchs @ Marshall Thundering Herd",
+     "home": "Marshall Thundering Herd",
+     "away": "Old Dominion Monarchs",
+     "start": "2026-12-17T00:00:00Z",
+     "market": "spreads",
+     "name": "Old Dominion Monarchs",
+     "point": 2.5,
+     "label": "Old Dominion Monarchs +2.5",
+     "book": "novig",
+     "book_name": "Novig",
+     "price": -104,
+     "dec": 1.9615,
+     "fair": 0.5166,
+     "ev": 0.0134,
+     "stake": 10.0,
+     "to_win": 19.62,
+     "placed_at": "2026-12-16T13:02:02.907158+00:00",
+     "result": "LOSS",
+     "graded_at": "2026-12-17T02:21:30.826360+00:00"
+    }
+   ],
+   "status": "busted",
+   "bank": 0.0,
+   "peak": 10.0,
+   "goals": [],
+   "ended": "2026-12-17T02:21:30.826360+00:00"
+  },
   {
    "n": 2,
    "started": "2026-12-15T13:01:21.456526+00:00",
@@ -215,10 +218,10 @@
   }
  ],
  "stats": {
-  "climbs": 2,
-  "steps_graded": 6,
+  "climbs": 3,
+  "steps_graded": 7,
   "step_wins": 4,
-  "expected_wins": 3.1,
+  "expected_wins": 3.6,
   "spent": 30.0,
   "reached": {
    "$100": 1,
