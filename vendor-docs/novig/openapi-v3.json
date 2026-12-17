@@ -1297,6 +1297,16 @@
             "description": "Human-readable. Not stable. Never match on it.",
             "type": "string"
           },
+          "missing": {
+            "description": "Each subject of a subscribe or snapshot that left the exchange, as\n`market:<id>` or `event:<id>`. Present only on a refused subscribe or snapshot.",
+            "items": {
+              "$ref": "#/components/schemas/SubscriptionId"
+            },
+            "type": [
+              "array",
+              "null"
+            ]
+          },
           "rejected": {
             "description": "One entry per refused order in a batch. Present only on an error that a batch caused.",
             "items": {
@@ -1484,7 +1494,7 @@
         "description": "Whether the exchange takes orders.",
         "properties": {
           "reason": {
-            "description": "Why trading is paused. Absent while trading is open.",
+            "description": "`Trading is paused.` while trading is paused. Absent while trading is open.\nThe text is fixed. Read `trading` for the state.",
             "type": "string"
           },
           "trading": {
@@ -5256,6 +5266,11 @@
               "null"
             ]
           },
+          "liveRebate": {
+            "description": "The share of your live taker fees rebated on `rebateDay`, as a four-place fraction.",
+            "example": "0.1500",
+            "type": "string"
+          },
           "nextTier": {
             "oneOf": [
               {
@@ -5268,8 +5283,13 @@
             ]
           },
           "parlayRebate": {
-            "description": "The share of your parlay taker fees rebated, as a four-place fraction. `0.1000` is 10%.",
-            "example": "0.1000",
+            "description": "The share of your parlay taker fees rebated on `rebateDay`, as a four-place fraction.",
+            "example": "0.1500",
+            "type": "string"
+          },
+          "preGameRebate": {
+            "description": "The share of your pre-game and futures taker fees rebated on `rebateDay`, as a four-place\nfraction. `0.3300` is 33%.",
+            "example": "0.3300",
             "type": "string"
           },
           "rebateDay": {
@@ -5278,8 +5298,9 @@
             "type": "string"
           },
           "straightRebate": {
-            "description": "The share of your straight-trade taker fees rebated, as a four-place fraction. `0.0500` is 5%.",
-            "example": "0.0500",
+            "deprecated": true,
+            "description": "Deprecated: read `preGameRebate` and `liveRebate`. Repeats `preGameRebate`.",
+            "example": "0.3300",
             "type": "string"
           },
           "tier": {
@@ -5300,8 +5321,10 @@
           "rebateDay",
           "tier",
           "trailingEffectiveVolume",
-          "straightRebate",
+          "preGameRebate",
+          "liveRebate",
           "parlayRebate",
+          "straightRebate",
           "nextTier",
           "computedAt"
         ],
