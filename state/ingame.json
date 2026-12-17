@@ -22246,6 +22246,9 @@
   }
  },
  {
+  "a_at": "2026-12-17T02:40:17.025306+00:00",
+  "a_elites": 3,
+  "a_price": 0.44,
   "alerted_at": "2026-12-17T01:00:37.164510+00:00",
   "cid": "0xa8da8addd1d2564e9922daeeef0da78a354cecc7cd03822fedf2679fe12b58cc",
   "delay_s": -23,
@@ -22253,14 +22256,16 @@
   "elite_price": 0.45,
   "elite_roi": 0.0819,
   "elite_ts": "2026-12-17T01:01:00+00:00",
-  "elite_usd": 716.83,
+  "elite_usd": 12304.54,
   "elite_wallets": [
-   "0xf9dcbb0a9b740625738cdd7cf83db99c7deaaba7"
+   "0xf9dcbb0a9b740625738cdd7cf83db99c7deaaba7",
+   "0xe9dcd584d500a36416c61640d13998ede01cbfe1",
+   "0xc29198ad764bd6adaf7bb971a3757a689ece5d74"
   ],
   "event_title": "Heat vs. Grizzlies",
   "fill_price": 0.46,
   "fill_usd_available": 21867.18,
-  "grade": "B",
+  "grade": "A",
   "id": "0xa8da8add-1-1797469237",
   "idx": 1,
   "market_type": "moneyline",
@@ -22345,9 +22350,10 @@
   "elite_price": 0.69,
   "elite_roi": 0.0819,
   "elite_ts": "2026-12-17T01:09:41+00:00",
-  "elite_usd": 227.7,
+  "elite_usd": 934.56,
   "elite_wallets": [
-   "0xf9dcbb0a9b740625738cdd7cf83db99c7deaaba7"
+   "0xf9dcbb0a9b740625738cdd7cf83db99c7deaaba7",
+   "0xdbdd45150249e229eb4ca8aa48a30dca21faa5de"
   ],
   "event_title": "Knicks vs. Pelicans",
   "fill_price": 0.7,
@@ -22653,6 +22659,53 @@
     "side": 0,
     "status": "ok",
     "url": "https://polymarket.us/event/cbb-port-utah-2026-12-16"
+   }
+  }
+ },
+ {
+  "alerted_at": "2026-12-17T02:39:55.784118+00:00",
+  "cid": "0xf74fbfa2220eb377e6c001015f5ef249941bc3ab4254757fbfdcec06ffecb779",
+  "delay_s": 115,
+  "elite_n": 881,
+  "elite_price": 0.47,
+  "elite_roi": 0.0819,
+  "elite_ts": "2026-12-17T02:38:00+00:00",
+  "elite_usd": 228.04,
+  "elite_wallets": [
+   "0xf9dcbb0a9b740625738cdd7cf83db99c7deaaba7"
+  ],
+  "event_title": "Lakers vs. Timberwolves",
+  "fill_price": 0.48,
+  "fill_usd_available": 292658.13,
+  "grade": "B",
+  "id": "0xf74fbfa2-1-1797475195",
+  "idx": 1,
+  "market_type": "moneyline",
+  "pick": "Timberwolves",
+  "pnl_100": null,
+  "result": null,
+  "source": "live",
+  "sport": "nba",
+  "url": "https://polymarket.com/event/nba-lal-min-2026-12-16",
+  "venues": {
+   "kalshi": {
+    "ask": 0.48,
+    "ask_size": 603364.52,
+    "fee": 0.0175,
+    "status": "ok",
+    "team": "Minnesota",
+    "ticker": "KXNBAGAME-26DEC16LALMIN-MIN",
+    "url": "https://kalshi.com/markets/kxnbagame"
+   },
+   "pmus": {
+    "ask": 0.48,
+    "fee": 0.0237,
+    "market": "aec-nba-lal-min-2026-12-16",
+    "raw_ask": 0.53,
+    "raw_bid": 0.52,
+    "side": 1,
+    "status": "ok",
+    "url": "https://polymarket.us/event/nba-lal-min-2026-12-16"
    }
   }
  }
