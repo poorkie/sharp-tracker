@@ -141,7 +141,7 @@ holders:
 ingame:
   alert_grades: [A]          # phone alerts only for Grade A in-game picks
   enabled: true
-  skip_sports: [nfl, cfb]
+  skip_sports: [nfl, cfb, cbb]   # cbb paused Dec 17: 34-37 (-2%) in-game since Dec 2
   # moneyline = who wins; child_moneyline = esports map/game winners
   market_types: [moneyline, child_moneyline]
   max_hours_after_start: 6
