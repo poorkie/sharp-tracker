@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-17T11:31:21.047641+00:00",
+ "updated": "2026-12-17T16:31:22.619526+00:00",
  "meta": {
-  "credits_remaining": 8337,
+  "credits_remaining": 8192,
   "fb_backtest": {
    "games": 206,
    "log_loss_model": 2.3101,
@@ -63,19 +63,19 @@
    "at": "2026-12-05T23:42:47.241868+00:00"
   },
   "fb_model": {
-   "added": 0,
-   "bench": 0.0047,
-   "fit_at": "2026-12-16T22:12:04.813610+00:00",
-   "games": 383,
-   "q": 0.6056
+   "games": 396,
+   "added": 13,
+   "q": 0.6081,
+   "bench": 0.0046,
+   "fit_at": "2026-12-17T16:31:22.619526+00:00"
   },
   "fb_weight": 0.0,
   "scanned_at": {
-   "epl": "2026-12-17T11:31:21.047641+00:00",
-   "nba": "2026-12-16T22:12:04.813610+00:00",
-   "nfl": "2026-12-16T22:12:04.813610+00:00",
-   "nhl": "2026-12-16T22:12:04.813610+00:00",
-   "ucl": "2026-12-17T11:31:21.047641+00:00"
+   "epl": "2026-12-17T16:31:22.619526+00:00",
+   "nba": "2026-12-17T16:31:22.619526+00:00",
+   "nfl": "2026-12-17T16:31:22.619526+00:00",
+   "nhl": "2026-12-17T16:31:22.619526+00:00",
+   "ucl": "2026-12-17T16:31:22.619526+00:00"
   }
  },
  "rules": {
@@ -116,7 +116,7 @@
    "units": -0.37,
    "roi": -0.0045,
    "expected_w": 12.2,
-   "pending": 0
+   "pending": 4
   },
   "by_market": {
    "Anytime TD": {
@@ -126,7 +126,7 @@
     "units": 2.63,
     "roi": 0.0329,
     "expected_w": 12.06,
-    "pending": 0
+    "pending": 4
    },
    "First TD": {
     "n": 3,
@@ -146,7 +146,7 @@
     "units": 5.99,
     "roi": 0.113,
     "expected_w": 8.66,
-    "pending": 0
+    "pending": 3
    },
    "polymarket_us": {
     "n": 30,
@@ -155,12 +155,568 @@
     "units": -6.36,
     "roi": -0.212,
     "expected_w": 3.54,
-    "pending": 0
+    "pending": 1
    }
   },
-  "open": [],
-  "board": [],
-  "scanned_at": "2026-12-16T22:12:04.813610+00:00",
+  "open": [
+   {
+    "id": "790af23308-Brandin Cooks-player_anytime_td",
+    "event_id": "790af233087803c297861901ffa271d7",
+    "sport": "nfl",
+    "game": "San Francisco 49ers @ Los Angeles Chargers",
+    "start": "2026-12-18T01:15:00Z",
+    "player": "Brandin Cooks",
+    "market": "player_anytime_td",
+    "stat": "Anytime TD",
+    "book": "novig",
+    "book_name": "Novig",
+    "price": 1438,
+    "fair_p": 0.0773,
+    "fair_odds": "+1194",
+    "edge": 0.1896,
+    "sources": 8,
+    "model_p": null,
+    "books_p": 0.0773,
+    "grade": "A",
+    "quotes": {
+     "DraftKings": 1100,
+     "Caesars": 1000,
+     "FanDuel": 1100,
+     "BetOnline": 1000,
+     "Novig": 1438,
+     "BetRivers": 1300,
+     "prophetx": 1050,
+     "Fanatics": 1100,
+     "Bovada": 1100
+    },
+    "found_at": "2026-12-17T16:31:22.619526+00:00",
+    "result": null
+   },
+   {
+    "id": "790af23308-Demarcus Robinson-player_anytime_td",
+    "event_id": "790af233087803c297861901ffa271d7",
+    "sport": "nfl",
+    "game": "San Francisco 49ers @ Los Angeles Chargers",
+    "start": "2026-12-18T01:15:00Z",
+    "player": "Demarcus Robinson",
+    "market": "player_anytime_td",
+    "stat": "Anytime TD",
+    "book": "novig",
+    "book_name": "Novig",
+    "price": 1150,
+    "fair_p": 0.0858,
+    "fair_odds": "+1066",
+    "edge": 0.0728,
+    "sources": 11,
+    "model_p": null,
+    "books_p": 0.0858,
+    "grade": "B",
+    "quotes": {
+     "DraftKings": 1100,
+     "Caesars": 1000,
+     "FanDuel": 1100,
+     "BetOnline": 1000,
+     "Novig": 1150,
+     "BetRivers": 600,
+     "polymarket_us": 1150,
+     "Polymarket": 1011,
+     "prophetx": 1050,
+     "BetMGM": 625,
+     "Fanatics": 1100,
+     "Bovada": 1100
+    },
+    "found_at": "2026-12-17T16:31:22.619526+00:00",
+    "result": null
+   },
+   {
+    "id": "790af23308-Derius Davis-player_anytime_td",
+    "event_id": "790af233087803c297861901ffa271d7",
+    "sport": "nfl",
+    "game": "San Francisco 49ers @ Los Angeles Chargers",
+    "start": "2026-12-18T01:15:00Z",
+    "player": "Derius Davis",
+    "market": "player_anytime_td",
+    "stat": "Anytime TD",
+    "book": "polymarket_us",
+    "book_name": "polymarket_us",
+    "price": 1011,
+    "fair_p": 0.0956,
+    "fair_odds": "+946",
+    "edge": 0.0616,
+    "sources": 11,
+    "model_p": null,
+    "books_p": 0.0956,
+    "grade": "B",
+    "quotes": {
+     "DraftKings": 950,
+     "Caesars": 800,
+     "FanDuel": 900,
+     "BetOnline": 600,
+     "Novig": 953,
+     "BetRivers": 850,
+     "polymarket_us": 1011,
+     "Polymarket": 900,
+     "prophetx": 900,
+     "BetMGM": 700,
+     "Fanatics": 900,
+     "Bovada": 900
+    },
+    "found_at": "2026-12-17T16:31:22.619526+00:00",
+    "result": null
+   },
+   {
+    "id": "790af23308-Keaton Mitchell-player_anytime_td",
+    "event_id": "790af233087803c297861901ffa271d7",
+    "sport": "nfl",
+    "game": "San Francisco 49ers @ Los Angeles Chargers",
+    "start": "2026-12-18T01:15:00Z",
+    "player": "Keaton Mitchell",
+    "market": "player_anytime_td",
+    "stat": "Anytime TD",
+    "book": "novig",
+    "book_name": "Novig",
+    "price": 1329,
+    "fair_p": 0.0737,
+    "fair_odds": "+1257",
+    "edge": 0.0532,
+    "sources": 10,
+    "model_p": null,
+    "books_p": 0.0737,
+    "grade": "B",
+    "quotes": {
+     "DraftKings": 1400,
+     "Caesars": 1100,
+     "FanDuel": 1300,
+     "BetOnline": 1000,
+     "Novig": 1329,
+     "BetRivers": 650,
+     "polymarket_us": 1329,
+     "Polymarket": 1251,
+     "prophetx": 1200,
+     "BetMGM": 900,
+     "Fanatics": 1300
+    },
+    "found_at": "2026-12-17T16:31:22.619526+00:00",
+    "result": null
+   }
+  ],
+  "board": [
+   {
+    "event_id": "790af233087803c297861901ffa271d7",
+    "sport": "nfl",
+    "game": "San Francisco 49ers @ Los Angeles Chargers",
+    "start": "2026-12-18T01:15:00Z",
+    "players": [
+     {
+      "player": "Christian McCaffrey",
+      "player_anytime_td": {
+       "fair": 0.6974,
+       "n": 13,
+       "best": {
+        "book": "polymarket_us",
+        "book_name": "polymarket_us",
+        "price": -245,
+        "ev": -0.0184,
+        "fair_ex": 0.6971,
+        "books_ex": 0.6971,
+        "n": 12
+       }
+      },
+      "player_1st_td": {
+       "fair": 0.1686,
+       "n": 11,
+       "best": {
+        "book": "novig",
+        "book_name": "Novig",
+        "price": 344,
+        "ev": -0.2019,
+        "fair_ex": 0.1798,
+        "books_ex": 0.1798,
+        "n": 10
+       }
+      }
+     },
+     {
+      "player": "George Kittle",
+      "player_anytime_td": {
+       "fair": 0.4593,
+       "n": 13,
+       "best": {
+        "book": "polymarket_us",
+        "book_name": "polymarket_us",
+        "price": 113,
+        "ev": -0.0223,
+        "fair_ex": 0.459,
+        "books_ex": 0.459,
+        "n": 12
+       }
+      },
+      "player_1st_td": {
+       "fair": 0.0841,
+       "n": 11,
+       "best": {
+        "book": "novig",
+        "book_name": "Novig",
+        "price": 770,
+        "ev": -0.2229,
+        "fair_ex": 0.0893,
+        "books_ex": 0.0893,
+        "n": 10
+       }
+      }
+     },
+     {
+      "player": "Omarion Hampton",
+      "player_anytime_td": {
+       "fair": 0.4372,
+       "n": 13,
+       "best": {
+        "book": "novig",
+        "book_name": "Novig",
+        "price": 127,
+        "ev": -0.0031,
+        "fair_ex": 0.4392,
+        "books_ex": 0.4392,
+        "n": 12
+       }
+      },
+      "player_1st_td": {
+       "fair": 0.0731,
+       "n": 11,
+       "best": {
+        "book": "novig",
+        "book_name": "Novig",
+        "price": 953,
+        "ev": -0.1767,
+        "fair_ex": 0.0782,
+        "books_ex": 0.0782,
+        "n": 10
+       }
+      }
+     },
+     {
+      "player": "Mike Evans",
+      "player_anytime_td": {
+       "fair": 0.3999,
+       "n": 11,
+       "best": {
+        "book": "novig",
+        "book_name": "Novig",
+        "price": 144,
+        "ev": -0.026,
+        "fair_ex": 0.3992,
+        "books_ex": 0.3992,
+        "n": 10
+       }
+      },
+      "player_1st_td": {
+       "fair": 0.0713,
+       "n": 10,
+       "best": {
+        "book": "novig",
+        "book_name": "Novig",
+        "price": 1011,
+        "ev": -0.1458,
+        "fair_ex": 0.0769,
+        "books_ex": 0.0769,
+        "n": 9
+       }
+      }
+     },
+     {
+      "player": "Deebo Samuel",
+      "player_anytime_td": {
+       "fair": 0.3231,
+       "n": 11,
+       "best": {
+        "book": "novig",
+        "book_name": "Novig",
+        "price": 203,
+        "ev": -0.0215,
+        "fair_ex": 0.3229,
+        "books_ex": 0.3229,
+        "n": 10
+       }
+      },
+      "player_1st_td": {
+       "fair": 0.0554,
+       "n": 10,
+       "best": {
+        "book": "novig",
+        "book_name": "Novig",
+        "price": 1233,
+        "ev": -0.2109,
+        "fair_ex": 0.0592,
+        "books_ex": 0.0592,
+        "n": 9
+       }
+      }
+     },
+     {
+      "player": "Keenan Allen",
+      "player_anytime_td": {
+       "fair": 0.2803,
+       "n": 13,
+       "best": {
+        "book": "polymarket_us",
+        "book_name": "polymarket_us",
+        "price": 257,
+        "ev": 0.0013,
+        "fair_ex": 0.2805,
+        "books_ex": 0.2805,
+        "n": 12
+       }
+      },
+      "player_1st_td": {
+       "fair": 0.0473,
+       "n": 11,
+       "best": {
+        "book": "novig",
+        "book_name": "Novig",
+        "price": 1438,
+        "ev": -0.2284,
+        "fair_ex": 0.0502,
+        "books_ex": 0.0502,
+        "n": 10
+       }
+      }
+     },
+     {
+      "player": "Ladd McConkey",
+      "player_anytime_td": {
+       "fair": 0.3284,
+       "n": 13,
+       "best": {
+        "book": "polymarket_us",
+        "book_name": "polymarket_us",
+        "price": 194,
+        "ev": -0.0354,
+        "fair_ex": 0.3281,
+        "books_ex": 0.3281,
+        "n": 12
+       }
+      },
+      "player_1st_td": {
+       "fair": 0.0433,
+       "n": 11,
+       "best": {
+        "book": "novig",
+        "book_name": "Novig",
+        "price": 1567,
+        "ev": -0.2335,
+        "fair_ex": 0.046,
+        "books_ex": 0.046,
+        "n": 10
+       }
+      }
+     },
+     {
+      "player": "Kaelon Black",
+      "player_anytime_td": {
+       "fair": 0.2446,
+       "n": 13,
+       "best": {
+        "book": "polymarket_us",
+        "book_name": "polymarket_us",
+        "price": 317,
+        "ev": 0.0221,
+        "fair_ex": 0.2451,
+        "books_ex": 0.2451,
+        "n": 12
+       }
+      },
+      "player_1st_td": {
+       "fair": 0.0381,
+       "n": 11,
+       "best": {
+        "book": "novig",
+        "book_name": "Novig",
+        "price": 1941,
+        "ev": -0.1671,
+        "fair_ex": 0.0408,
+        "books_ex": 0.0408,
+        "n": 10
+       }
+      }
+     },
+     {
+      "player": "Brock Purdy",
+      "player_anytime_td": {
+       "fair": 0.1822,
+       "n": 14,
+       "best": {
+        "book": "polymarket_us",
+        "book_name": "polymarket_us",
+        "price": 456,
+        "ev": 0.0137,
+        "fair_ex": 0.1823,
+        "books_ex": 0.1823,
+        "n": 13
+       }
+      },
+      "player_1st_td": {
+       "fair": 0.0313,
+       "n": 11,
+       "best": {
+        "book": "novig",
+        "book_name": "Novig",
+        "price": 2464,
+        "ev": -0.1356,
+        "fair_ex": 0.0337,
+        "books_ex": 0.0337,
+        "n": 10
+       }
+      }
+     },
+     {
+      "player": "Quentin Johnston",
+      "player_anytime_td": {
+       "fair": 0.2439,
+       "n": 13,
+       "best": {
+        "book": "novig",
+        "book_name": "Novig",
+        "price": 317,
+        "ev": 0.0263,
+        "fair_ex": 0.2461,
+        "books_ex": 0.2461,
+        "n": 12
+       }
+      },
+      "player_1st_td": {
+       "fair": 0.031,
+       "n": 11,
+       "best": {
+        "book": "novig",
+        "book_name": "Novig",
+        "price": 2400,
+        "ev": -0.1694,
+        "fair_ex": 0.0332,
+        "books_ex": 0.0332,
+        "n": 10
+       }
+      }
+     },
+     {
+      "player": "David Njoku",
+      "player_anytime_td": {
+       "fair": 0.1954,
+       "n": 13,
+       "best": {
+        "book": "novig",
+        "book_name": "Novig",
+        "price": 426,
+        "ev": 0.0414,
+        "fair_ex": 0.198,
+        "books_ex": 0.198,
+        "n": 12
+       }
+      },
+      "player_1st_td": {
+       "fair": 0.0248,
+       "n": 11,
+       "best": {
+        "book": "novig",
+        "book_name": "Novig",
+        "price": 2841,
+        "ev": -0.226,
+        "fair_ex": 0.0263,
+        "books_ex": 0.0263,
+        "n": 10
+       }
+      }
+     },
+     {
+      "player": "Tre Harris",
+      "player_anytime_td": {
+       "fair": 0.2171,
+       "n": 7,
+       "best": {
+        "book": "novig",
+        "book_name": "Novig",
+        "price": 208,
+        "ev": -0.3864,
+        "fair_ex": 0.1992,
+        "books_ex": 0.1992,
+        "n": 6
+       }
+      },
+      "player_1st_td": {
+       "fair": 0.0237,
+       "n": 7,
+       "best": {
+        "book": "novig",
+        "book_name": "Novig",
+        "price": 2532,
+        "ev": -0.3348,
+        "fair_ex": 0.0253,
+        "books_ex": 0.0253,
+        "n": 6
+       }
+      }
+     },
+     {
+      "player": "Justin Herbert",
+      "player_anytime_td": {
+       "fair": 0.178,
+       "n": 14,
+       "best": {
+        "book": "polymarket_us",
+        "book_name": "polymarket_us",
+        "price": 456,
+        "ev": -0.0104,
+        "fair_ex": 0.178,
+        "books_ex": 0.178,
+        "n": 13
+       }
+      },
+      "player_1st_td": {
+       "fair": 0.0235,
+       "n": 11,
+       "best": {
+        "book": "novig",
+        "book_name": "Novig",
+        "price": 3025,
+        "ev": -0.2179,
+        "fair_ex": 0.025,
+        "books_ex": 0.025,
+        "n": 10
+       }
+      }
+     },
+     {
+      "player": "Kyle Juszczyk",
+      "player_anytime_td": {
+       "fair": 0.0995,
+       "n": 10,
+       "best": {
+        "book": "novig",
+        "book_name": "Novig",
+        "price": 900,
+        "ev": -0.0057,
+        "fair_ex": 0.0994,
+        "books_ex": 0.0994,
+        "n": 9
+       }
+      },
+      "player_1st_td": {
+       "fair": 0.0154,
+       "n": 10,
+       "best": {
+        "book": "novig",
+        "book_name": "Novig",
+        "price": 5163,
+        "ev": -0.1219,
+        "fair_ex": 0.0167,
+        "books_ex": 0.0167,
+        "n": 9
+       }
+      }
+     }
+    ]
+   }
+  ],
+  "scanned_at": "2026-12-17T16:31:22.619526+00:00",
   "recent": [
    {
     "book": "novig",
@@ -3928,8 +4484,387 @@
   "by_market": {},
   "by_book": {},
   "open": [],
-  "board": [],
-  "scanned_at": "2026-12-16T22:12:04.813610+00:00",
+  "board": [
+   {
+    "event_id": "bbac99a30df5c40cf51a325fe9bc2847",
+    "sport": "nba",
+    "game": "Dallas Mavericks @ Philadelphia 76ers",
+    "start": "2026-12-18T00:10:00Z",
+    "players": [
+     {
+      "player": "Jaylen Brown",
+      "player_first_basket": {
+       "fair": 0.1303,
+       "n": 7,
+       "best": null
+      }
+     },
+     {
+      "player": "Joel Embiid",
+      "player_first_basket": {
+       "fair": 0.1284,
+       "n": 7,
+       "best": null,
+       "model": 0.0793,
+       "books": 0.1284
+      }
+     },
+     {
+      "player": "Tyrese Maxey",
+      "player_first_basket": {
+       "fair": 0.1215,
+       "n": 7,
+       "best": null,
+       "model": 0.1317,
+       "books": 0.1215
+      }
+     },
+     {
+      "player": "Cooper Flagg",
+      "player_first_basket": {
+       "fair": 0.1167,
+       "n": 7,
+       "best": null,
+       "model": 0.1043,
+       "books": 0.1167
+      }
+     },
+     {
+      "player": "LeBron James",
+      "player_first_basket": {
+       "fair": 0.1148,
+       "n": 7,
+       "best": null,
+       "model": 0.1815,
+       "books": 0.1148
+      }
+     },
+     {
+      "player": "Daniel Gafford",
+      "player_first_basket": {
+       "fair": 0.0924,
+       "n": 7,
+       "best": null,
+       "model": 0.0728,
+       "books": 0.0924
+      }
+     },
+     {
+      "player": "VJ Edgecombe",
+      "player_first_basket": {
+       "fair": 0.0901,
+       "n": 7,
+       "best": null,
+       "model": 0.1061,
+       "books": 0.0901
+      }
+     },
+     {
+      "player": "Zaccharie Risacher",
+      "player_first_basket": {
+       "fair": 0.0728,
+       "n": 7,
+       "best": null,
+       "model": 0.0448,
+       "books": 0.0728
+      }
+     },
+     {
+      "player": "Morez Johnson Jr.",
+      "player_first_basket": {
+       "fair": 0.0657,
+       "n": 5,
+       "best": null
+      }
+     },
+     {
+      "player": "Caleb Martin",
+      "player_first_basket": {
+       "fair": 0.0589,
+       "n": 7,
+       "best": null,
+       "model": 0.045,
+       "books": 0.0589
+      }
+     }
+    ],
+    "model": {
+     "tip_home": 0.6338,
+     "home_first": 0.6256,
+     "starters": {
+      "Philadelphia 76ers": [
+       "Tyrese Maxey",
+       "VJ Edgecombe",
+       "LeBron James",
+       "Joel Embiid",
+       "Dominick Barlow"
+      ],
+      "Dallas Mavericks": [
+       "Daniel Gafford",
+       "Cooper Flagg",
+       "Kyrie Irving",
+       "Caleb Martin",
+       "Zaccharie Risacher"
+      ]
+     },
+     "jumpers": {
+      "Philadelphia 76ers": "Joel Embiid",
+      "Dallas Mavericks": "Daniel Gafford"
+     }
+    }
+   },
+   {
+    "event_id": "e70266663a38061d0040939fdb73dfbf",
+    "sport": "nba",
+    "game": "Portland Trail Blazers @ Indiana Pacers",
+    "start": "2026-12-18T00:10:00Z",
+    "players": [
+     {
+      "player": "Deni Avdija",
+      "player_first_basket": {
+       "fair": 0.1433,
+       "n": 7,
+       "best": null,
+       "model": 0.1466,
+       "books": 0.1433
+      }
+     },
+     {
+      "player": "Ja Morant",
+      "player_first_basket": {
+       "fair": 0.135,
+       "n": 7,
+       "best": null,
+       "model": 0.127,
+       "books": 0.135
+      }
+     },
+     {
+      "player": "Donovan Clingan",
+      "player_first_basket": {
+       "fair": 0.1297,
+       "n": 7,
+       "best": null,
+       "model": 0.0932,
+       "books": 0.1297
+      }
+     },
+     {
+      "player": "Ivica Zubac",
+      "player_first_basket": {
+       "fair": 0.1226,
+       "n": 7,
+       "best": null,
+       "model": 0.1392,
+       "books": 0.1226
+      }
+     },
+     {
+      "player": "Pascal Siakam",
+      "player_first_basket": {
+       "fair": 0.1212,
+       "n": 7,
+       "best": null,
+       "model": 0.1319,
+       "books": 0.1212
+      }
+     },
+     {
+      "player": "Andrew Nembhard",
+      "player_first_basket": {
+       "fair": 0.1026,
+       "n": 7,
+       "best": null,
+       "model": 0.1043,
+       "books": 0.1026
+      }
+     },
+     {
+      "player": "Toumani Camara",
+      "player_first_basket": {
+       "fair": 0.0983,
+       "n": 7,
+       "best": null,
+       "model": 0.0602,
+       "books": 0.0983
+      }
+     },
+     {
+      "player": "Kelly Oubre Jr.",
+      "player_first_basket": {
+       "fair": 0.0765,
+       "n": 5,
+       "best": null,
+       "model": 0.0948,
+       "books": 0.0765
+      }
+     },
+     {
+      "player": "Aaron Nesmith",
+      "player_first_basket": {
+       "fair": 0.0679,
+       "n": 7,
+       "best": null,
+       "model": 0.0591,
+       "books": 0.0679
+      }
+     }
+    ],
+    "model": {
+     "tip_home": 0.5172,
+     "home_first": 0.5318,
+     "starters": {
+      "Indiana Pacers": [
+       "Pascal Siakam",
+       "Ivica Zubac",
+       "Andrew Nembhard",
+       "Aaron Nesmith",
+       "Kelly Oubre Jr."
+      ],
+      "Portland Trail Blazers": [
+       "Toumani Camara",
+       "Deni Avdija",
+       "Donovan Clingan",
+       "Ja Morant",
+       "Sidy Cissoko"
+      ]
+     },
+     "jumpers": {
+      "Indiana Pacers": "Ivica Zubac",
+      "Portland Trail Blazers": "Donovan Clingan"
+     }
+    }
+   },
+   {
+    "event_id": "1dd29cca19d34e7c3ce46c2f17be593f",
+    "sport": "nba",
+    "game": "Atlanta Hawks @ Denver Nuggets",
+    "start": "2026-12-18T02:10:00Z",
+    "players": [
+     {
+      "player": "Nikola Jokic",
+      "player_first_basket": {
+       "fair": 0.1626,
+       "n": 7,
+       "best": null,
+       "model": 0.1814,
+       "books": 0.1626
+      }
+     },
+     {
+      "player": "Jamal Murray",
+      "player_first_basket": {
+       "fair": 0.1601,
+       "n": 7,
+       "best": null,
+       "model": 0.1024,
+       "books": 0.1601
+      }
+     },
+     {
+      "player": "Nickeil Alexander-Walker",
+      "player_first_basket": {
+       "fair": 0.11,
+       "n": 7,
+       "best": null,
+       "model": 0.1051,
+       "books": 0.11
+      }
+     },
+     {
+      "player": "Onyeka Okongwu",
+      "player_first_basket": {
+       "fair": 0.0938,
+       "n": 7,
+       "best": null,
+       "model": 0.0854,
+       "books": 0.0938
+      }
+     },
+     {
+      "player": "Cameron Johnson",
+      "player_first_basket": {
+       "fair": 0.0908,
+       "n": 7,
+       "best": null,
+       "model": 0.1158,
+       "books": 0.0908
+      }
+     },
+     {
+      "player": "Dyson Daniels",
+      "player_first_basket": {
+       "fair": 0.0794,
+       "n": 7,
+       "best": null,
+       "model": 0.0731,
+       "books": 0.0794
+      }
+     },
+     {
+      "player": "Trevon Brazile",
+      "player_first_basket": {
+       "fair": 0.0793,
+       "n": 7,
+       "best": null
+      }
+     },
+     {
+      "player": "Christian Braun",
+      "player_first_basket": {
+       "fair": 0.0752,
+       "n": 7,
+       "best": null,
+       "model": 0.0921,
+       "books": 0.0752
+      }
+     },
+     {
+      "player": "Kingston Flemings",
+      "player_first_basket": {
+       "fair": 0.0746,
+       "n": 7,
+       "best": null,
+       "model": 0.0401,
+       "books": 0.0746
+      }
+     },
+     {
+      "player": "Luguentz Dort",
+      "player_first_basket": {
+       "fair": 0.0743,
+       "n": 7,
+       "best": null
+      }
+     }
+    ],
+    "model": {
+     "tip_home": 0.6154,
+     "home_first": 0.5686,
+     "starters": {
+      "Denver Nuggets": [
+       "Nikola Jokic",
+       "Cameron Johnson",
+       "Jamal Murray",
+       "Christian Braun",
+       "Aaron Gordon"
+      ],
+      "Atlanta Hawks": [
+       "Nickeil Alexander-Walker",
+       "Onyeka Okongwu",
+       "Dyson Daniels",
+       "Kingston Flemings",
+       "Jalen Johnson"
+      ]
+     },
+     "jumpers": {
+      "Denver Nuggets": "Nikola Jokic",
+      "Atlanta Hawks": "Onyeka Okongwu"
+     }
+    }
+   }
+  ],
+  "scanned_at": "2026-12-17T16:31:22.619526+00:00",
   "recent": []
  },
  "nhl": {
@@ -3945,8 +4880,1825 @@
   "by_market": {},
   "by_book": {},
   "open": [],
-  "board": [],
-  "scanned_at": "2026-12-16T22:12:04.813610+00:00",
+  "board": [
+   {
+    "event_id": "3b3e455113b3bc8dc82fb33d50601d10",
+    "sport": "nhl",
+    "game": "Calgary Flames @ Tampa Bay Lightning",
+    "start": "2026-12-18T00:00:00Z",
+    "players": [
+     {
+      "player": "Jake Guentzel",
+      "player_goal_scorer_anytime": {
+       "fair": 0.4609,
+       "n": 9,
+       "best": {
+        "book": "kalshi",
+        "book_name": "Kalshi",
+        "price": 122,
+        "ev": -0.0096,
+        "fair_ex": 0.4633,
+        "books_ex": 0.4633,
+        "n": 8
+       }
+      }
+     },
+     {
+      "player": "Nikita Kucherov",
+      "player_goal_scorer_anytime": {
+       "fair": 0.3869,
+       "n": 3,
+       "best": null
+      }
+     },
+     {
+      "player": "Brayden Point",
+      "player_goal_scorer_anytime": {
+       "fair": 0.3814,
+       "n": 9,
+       "best": {
+        "book": "kalshi",
+        "book_name": "Kalshi",
+        "price": 163,
+        "ev": -0.0351,
+        "fair_ex": 0.3828,
+        "books_ex": 0.3828,
+        "n": 8
+       }
+      }
+     },
+     {
+      "player": "Anthony Cirelli",
+      "player_goal_scorer_anytime": {
+       "fair": 0.2831,
+       "n": 9,
+       "best": {
+        "book": "kalshi",
+        "book_name": "Kalshi",
+        "price": 257,
+        "ev": -0.0349,
+        "fair_ex": 0.284,
+        "books_ex": 0.284,
+        "n": 8
+       }
+      }
+     },
+     {
+      "player": "Joel Farabee",
+      "player_goal_scorer_anytime": {
+       "fair": 0.2735,
+       "n": 9,
+       "best": {
+        "book": "kalshi",
+        "book_name": "Kalshi",
+        "price": 270,
+        "ev": -0.0337,
+        "fair_ex": 0.2745,
+        "books_ex": 0.2745,
+        "n": 8
+       }
+      }
+     },
+     {
+      "player": "Matt Coronato",
+      "player_goal_scorer_anytime": {
+       "fair": 0.2621,
+       "n": 9,
+       "best": {
+        "book": "kalshi",
+        "book_name": "Kalshi",
+        "price": 300,
+        "ev": 0.0061,
+        "fair_ex": 0.2647,
+        "books_ex": 0.2647,
+        "n": 8
+       }
+      }
+     },
+     {
+      "player": "Gage Goncalves",
+      "player_goal_scorer_anytime": {
+       "fair": 0.2491,
+       "n": 9,
+       "best": {
+        "book": "kalshi",
+        "book_name": "Kalshi",
+        "price": 300,
+        "ev": -0.0511,
+        "fair_ex": 0.2497,
+        "books_ex": 0.2497,
+        "n": 8
+       }
+      }
+     },
+     {
+      "player": "Morgan Frost",
+      "player_goal_scorer_anytime": {
+       "fair": 0.2153,
+       "n": 9,
+       "best": {
+        "book": "kalshi",
+        "book_name": "Kalshi",
+        "price": 376,
+        "ev": -0.0235,
+        "fair_ex": 0.2165,
+        "books_ex": 0.2165,
+        "n": 8
+       }
+      }
+     },
+     {
+      "player": "Matvei Gridin",
+      "player_goal_scorer_anytime": {
+       "fair": 0.2103,
+       "n": 9,
+       "best": {
+        "book": "kalshi",
+        "book_name": "Kalshi",
+        "price": 376,
+        "ev": -0.0483,
+        "fair_ex": 0.211,
+        "books_ex": 0.211,
+        "n": 8
+       }
+      }
+     },
+     {
+      "player": "Sam O'Reilly",
+      "player_goal_scorer_anytime": {
+       "fair": 0.2092,
+       "n": 6,
+       "best": null
+      }
+     },
+     {
+      "player": "Ilya Mikheyev",
+      "player_goal_scorer_anytime": {
+       "fair": 0.2084,
+       "n": 8,
+       "best": {
+        "book": "kalshi",
+        "book_name": "Kalshi",
+        "price": 355,
+        "ev": -0.1077,
+        "fair_ex": 0.2068,
+        "books_ex": 0.2068,
+        "n": 7
+       }
+      }
+     },
+     {
+      "player": "Yegor Sharangovich",
+      "player_goal_scorer_anytime": {
+       "fair": 0.1905,
+       "n": 9,
+       "best": {
+        "book": "kalshi",
+        "book_name": "Kalshi",
+        "price": 426,
+        "ev": -0.0488,
+        "fair_ex": 0.1911,
+        "books_ex": 0.1911,
+        "n": 8
+       }
+      }
+     },
+     {
+      "player": "Yanni Gourde",
+      "player_goal_scorer_anytime": {
+       "fair": 0.1788,
+       "n": 8,
+       "best": {
+        "book": "kalshi",
+        "book_name": "Kalshi",
+        "price": 488,
+        "ev": 0.0037,
+        "fair_ex": 0.1806,
+        "books_ex": 0.1806,
+        "n": 7
+       }
+      }
+     },
+     {
+      "player": "Mikael Backlund",
+      "player_goal_scorer_anytime": {
+       "fair": 0.1721,
+       "n": 8,
+       "best": {
+        "book": "kalshi",
+        "book_name": "Kalshi",
+        "price": 488,
+        "ev": -0.0378,
+        "fair_ex": 0.1731,
+        "books_ex": 0.1731,
+        "n": 7
+       }
+      }
+     }
+    ]
+   },
+   {
+    "event_id": "bda63b60d7d323a16cece54a23287ede",
+    "sport": "nhl",
+    "game": "St Louis Blues @ Boston Bruins",
+    "start": "2026-12-18T00:10:00Z",
+    "players": [
+     {
+      "player": "David Pastrnak",
+      "player_goal_scorer_anytime": {
+       "fair": 0.3789,
+       "n": 5,
+       "best": null
+      }
+     },
+     {
+      "player": "Jimmy Snuggerud",
+      "player_goal_scorer_anytime": {
+       "fair": 0.3337,
+       "n": 10,
+       "best": {
+        "book": "kalshi",
+        "book_name": "Kalshi",
+        "price": 203,
+        "ev": -0.0297,
+        "fair_ex": 0.3353,
+        "books_ex": 0.3353,
+        "n": 9
+       }
+      }
+     },
+     {
+      "player": "JJ Peterka",
+      "player_goal_scorer_anytime": {
+       "fair": 0.3046,
+       "n": 10,
+       "best": {
+        "book": "kalshi",
+        "book_name": "Kalshi",
+        "price": 212,
+        "ev": -0.0969,
+        "fair_ex": 0.3032,
+        "books_ex": 0.3032,
+        "n": 9
+       }
+      }
+     },
+     {
+      "player": "Morgan Geekie",
+      "player_goal_scorer_anytime": {
+       "fair": 0.3035,
+       "n": 10,
+       "best": {
+        "book": "kalshi",
+        "book_name": "Kalshi",
+        "price": 233,
+        "ev": -0.0337,
+        "fair_ex": 0.3044,
+        "books_ex": 0.3044,
+        "n": 9
+       }
+      }
+     },
+     {
+      "player": "Pavel Zacha",
+      "player_goal_scorer_anytime": {
+       "fair": 0.2783,
+       "n": 10,
+       "best": {
+        "book": "kalshi",
+        "book_name": "Kalshi",
+        "price": 257,
+        "ev": -0.0523,
+        "fair_ex": 0.2788,
+        "books_ex": 0.2788,
+        "n": 9
+       }
+      }
+     },
+     {
+      "player": "Jake Neighbours",
+      "player_goal_scorer_anytime": {
+       "fair": 0.2642,
+       "n": 10,
+       "best": {
+        "book": "kalshi",
+        "book_name": "Kalshi",
+        "price": 285,
+        "ev": -0.0277,
+        "fair_ex": 0.2656,
+        "books_ex": 0.2656,
+        "n": 9
+       }
+      }
+     },
+     {
+      "player": "Dylan Holloway",
+      "player_goal_scorer_anytime": {
+       "fair": 0.258,
+       "n": 10,
+       "best": {
+        "book": "kalshi",
+        "book_name": "Kalshi",
+        "price": 270,
+        "ev": -0.0952,
+        "fair_ex": 0.257,
+        "books_ex": 0.257,
+        "n": 9
+       }
+      }
+     },
+     {
+      "player": "Casey Mittelstadt",
+      "player_goal_scorer_anytime": {
+       "fair": 0.2577,
+       "n": 10,
+       "best": {
+        "book": "kalshi",
+        "book_name": "Kalshi",
+        "price": 300,
+        "ev": -0.0148,
+        "fair_ex": 0.2592,
+        "books_ex": 0.2592,
+        "n": 9
+       }
+      }
+     },
+     {
+      "player": "Mason McTavish",
+      "player_goal_scorer_anytime": {
+       "fair": 0.2528,
+       "n": 10,
+       "best": {
+        "book": "kalshi",
+        "book_name": "Kalshi",
+        "price": 300,
+        "ev": -0.0348,
+        "fair_ex": 0.254,
+        "books_ex": 0.254,
+        "n": 9
+       }
+      }
+     },
+     {
+      "player": "Fraser Minten",
+      "player_goal_scorer_anytime": {
+       "fair": 0.2307,
+       "n": 10,
+       "best": {
+        "book": "kalshi",
+        "book_name": "Kalshi",
+        "price": 335,
+        "ev": -0.0447,
+        "fair_ex": 0.2315,
+        "books_ex": 0.2315,
+        "n": 9
+       }
+      }
+     },
+     {
+      "player": "Pavel Buchnevich",
+      "player_goal_scorer_anytime": {
+       "fair": 0.225,
+       "n": 10,
+       "best": {
+        "book": "kalshi",
+        "book_name": "Kalshi",
+        "price": 355,
+        "ev": -0.0231,
+        "fair_ex": 0.2264,
+        "books_ex": 0.2264,
+        "n": 9
+       }
+      }
+     },
+     {
+      "player": "James Hagens",
+      "player_goal_scorer_anytime": {
+       "fair": 0.2197,
+       "n": 9,
+       "best": {
+        "book": "kalshi",
+        "book_name": "Kalshi",
+        "price": 355,
+        "ev": -0.0492,
+        "fair_ex": 0.2204,
+        "books_ex": 0.2204,
+        "n": 8
+       }
+      }
+     },
+     {
+      "player": "Matthew Poitras",
+      "player_goal_scorer_anytime": {
+       "fair": 0.1897,
+       "n": 9,
+       "best": {
+        "book": "kalshi",
+        "book_name": "Kalshi",
+        "price": 426,
+        "ev": -0.0531,
+        "fair_ex": 0.1902,
+        "books_ex": 0.1902,
+        "n": 8
+       }
+      }
+     },
+     {
+      "player": "Pius Suter",
+      "player_goal_scorer_anytime": {
+       "fair": 0.186,
+       "n": 9,
+       "best": {
+        "book": "kalshi",
+        "book_name": "Kalshi",
+        "price": 456,
+        "ev": -0.0136,
+        "fair_ex": 0.1876,
+        "books_ex": 0.1876,
+        "n": 8
+       }
+      }
+     }
+    ]
+   },
+   {
+    "event_id": "f36d84cfb242735cb3fb2b8cdf3befea",
+    "sport": "nhl",
+    "game": "Seattle Kraken @ Columbus Blue Jackets",
+    "start": "2026-12-18T00:10:00Z",
+    "players": [
+     {
+      "player": "Kent Johnson",
+      "player_goal_scorer_anytime": {
+       "fair": 0.3102,
+       "n": 10,
+       "best": {
+        "book": "kalshi",
+        "book_name": "Kalshi",
+        "price": 223,
+        "ev": -0.0427,
+        "fair_ex": 0.3107,
+        "books_ex": 0.3107,
+        "n": 9
+       }
+      }
+     },
+     {
+      "player": "Adam Fantilli",
+      "player_goal_scorer_anytime": {
+       "fair": 0.3075,
+       "n": 10,
+       "best": {
+        "book": "kalshi",
+        "book_name": "Kalshi",
+        "price": 223,
+        "ev": -0.0523,
+        "fair_ex": 0.3076,
+        "books_ex": 0.3076,
+        "n": 9
+       }
+      }
+     },
+     {
+      "player": "Matthew Knies",
+      "player_goal_scorer_anytime": {
+       "fair": 0.294,
+       "n": 9,
+       "best": {
+        "book": "kalshi",
+        "book_name": "Kalshi",
+        "price": 245,
+        "ev": -0.0289,
+        "fair_ex": 0.2955,
+        "books_ex": 0.2955,
+        "n": 8
+       }
+      }
+     },
+     {
+      "player": "Charlie Coyle",
+      "player_goal_scorer_anytime": {
+       "fair": 0.2762,
+       "n": 10,
+       "best": {
+        "book": "kalshi",
+        "book_name": "Kalshi",
+        "price": 257,
+        "ev": -0.0603,
+        "fair_ex": 0.2765,
+        "books_ex": 0.2765,
+        "n": 9
+       }
+      }
+     },
+     {
+      "player": "Jordan Eberle",
+      "player_goal_scorer_anytime": {
+       "fair": 0.2652,
+       "n": 10,
+       "best": {
+        "book": "kalshi",
+        "book_name": "Kalshi",
+        "price": 285,
+        "ev": -0.0251,
+        "fair_ex": 0.2663,
+        "books_ex": 0.2663,
+        "n": 9
+       }
+      }
+     },
+     {
+      "player": "Luca Del Bel Belluz",
+      "player_goal_scorer_anytime": {
+       "fair": 0.2629,
+       "n": 9,
+       "best": {
+        "book": "kalshi",
+        "book_name": "Kalshi",
+        "price": 300,
+        "ev": 0.0101,
+        "fair_ex": 0.2658,
+        "books_ex": 0.2658,
+        "n": 8
+       }
+      }
+     },
+     {
+      "player": "Zach Werenski",
+      "player_goal_scorer_anytime": {
+       "fair": 0.2512,
+       "n": 9,
+       "best": {
+        "book": "kalshi",
+        "book_name": "Kalshi",
+        "price": 300,
+        "ev": -0.043,
+        "fair_ex": 0.2518,
+        "books_ex": 0.2518,
+        "n": 8
+       }
+      }
+     },
+     {
+      "player": "Matty Beniers",
+      "player_goal_scorer_anytime": {
+       "fair": 0.2451,
+       "n": 9,
+       "best": {
+        "book": "kalshi",
+        "book_name": "Kalshi",
+        "price": 300,
+        "ev": -0.0698,
+        "fair_ex": 0.2448,
+        "books_ex": 0.2448,
+        "n": 8
+       }
+      }
+     },
+     {
+      "player": "Kaapo Kakko",
+      "player_goal_scorer_anytime": {
+       "fair": 0.2211,
+       "n": 10,
+       "best": {
+        "book": "kalshi",
+        "book_name": "Kalshi",
+        "price": 376,
+        "ev": 0.0063,
+        "fair_ex": 0.2231,
+        "books_ex": 0.2231,
+        "n": 9
+       }
+      }
+     },
+     {
+      "player": "Bobby McMann",
+      "player_goal_scorer_anytime": {
+       "fair": 0.2206,
+       "n": 10,
+       "best": {
+        "book": "kalshi",
+        "book_name": "Kalshi",
+        "price": 355,
+        "ev": -0.0466,
+        "fair_ex": 0.221,
+        "books_ex": 0.221,
+        "n": 9
+       }
+      }
+     },
+     {
+      "player": "Valeri Nichushkin",
+      "player_goal_scorer_anytime": {
+       "fair": 0.215,
+       "n": 9,
+       "best": {
+        "book": "kalshi",
+        "book_name": "Kalshi",
+        "price": 355,
+        "ev": -0.0744,
+        "fair_ex": 0.2145,
+        "books_ex": 0.2145,
+        "n": 8
+       }
+      }
+     },
+     {
+      "player": "Dmitri Voronkov",
+      "player_goal_scorer_anytime": {
+       "fair": 0.2008,
+       "n": 10,
+       "best": {
+        "book": "kalshi",
+        "book_name": "Kalshi",
+        "price": 426,
+        "ev": 0.0101,
+        "fair_ex": 0.2029,
+        "books_ex": 0.2029,
+        "n": 9
+       }
+      }
+     },
+     {
+      "player": "Frederick Gaudreau",
+      "player_goal_scorer_anytime": {
+       "fair": 0.1935,
+       "n": 8,
+       "best": {
+        "book": "kalshi",
+        "book_name": "Kalshi",
+        "price": 456,
+        "ev": 0.0324,
+        "fair_ex": 0.1964,
+        "books_ex": 0.1964,
+        "n": 7
+       }
+      }
+     },
+     {
+      "player": "Conor Garland",
+      "player_goal_scorer_anytime": {
+       "fair": 0.1833,
+       "n": 5,
+       "best": null
+      }
+     }
+    ]
+   },
+   {
+    "event_id": "1ff4f5e390985f6c07a0829fa5ff616e",
+    "sport": "nhl",
+    "game": "Detroit Red Wings @ Washington Capitals",
+    "start": "2026-12-18T00:10:00Z",
+    "players": [
+     {
+      "player": "Alex Tuch",
+      "player_goal_scorer_anytime": {
+       "fair": 0.3571,
+       "n": 10,
+       "best": {
+        "book": "kalshi",
+        "book_name": "Kalshi",
+        "price": 178,
+        "ev": -0.0482,
+        "fair_ex": 0.3577,
+        "books_ex": 0.3577,
+        "n": 9
+       }
+      }
+     },
+     {
+      "player": "Alex DeBrincat",
+      "player_goal_scorer_anytime": {
+       "fair": 0.328,
+       "n": 10,
+       "best": {
+        "book": "kalshi",
+        "book_name": "Kalshi",
+        "price": 203,
+        "ev": -0.05,
+        "fair_ex": 0.3283,
+        "books_ex": 0.3283,
+        "n": 9
+       }
+      }
+     },
+     {
+      "player": "Ryan Leonard",
+      "player_goal_scorer_anytime": {
+       "fair": 0.2959,
+       "n": 10,
+       "best": {
+        "book": "kalshi",
+        "book_name": "Kalshi",
+        "price": 245,
+        "ev": -0.0217,
+        "fair_ex": 0.2977,
+        "books_ex": 0.2977,
+        "n": 9
+       }
+      }
+     },
+     {
+      "player": "Lucas Raymond",
+      "player_goal_scorer_anytime": {
+       "fair": 0.2828,
+       "n": 10,
+       "best": {
+        "book": "kalshi",
+        "book_name": "Kalshi",
+        "price": 257,
+        "ev": -0.0346,
+        "fair_ex": 0.284,
+        "books_ex": 0.284,
+        "n": 9
+       }
+      }
+     },
+     {
+      "player": "Cole Hutson",
+      "player_goal_scorer_anytime": {
+       "fair": 0.273,
+       "n": 10,
+       "best": {
+        "book": "kalshi",
+        "book_name": "Kalshi",
+        "price": 270,
+        "ev": -0.036,
+        "fair_ex": 0.2739,
+        "books_ex": 0.2739,
+        "n": 9
+       }
+      }
+     },
+     {
+      "player": "Viktor Arvidsson",
+      "player_goal_scorer_anytime": {
+       "fair": 0.2717,
+       "n": 10,
+       "best": {
+        "book": "kalshi",
+        "book_name": "Kalshi",
+        "price": 285,
+        "ev": 0.0025,
+        "fair_ex": 0.2739,
+        "books_ex": 0.2739,
+        "n": 9
+       }
+      }
+     },
+     {
+      "player": "Pierre-Luc Dubois",
+      "player_goal_scorer_anytime": {
+       "fair": 0.257,
+       "n": 9,
+       "best": {
+        "book": "kalshi",
+        "book_name": "Kalshi",
+        "price": 285,
+        "ev": -0.0594,
+        "fair_ex": 0.257,
+        "books_ex": 0.257,
+        "n": 8
+       }
+      }
+     },
+     {
+      "player": "Tom Wilson",
+      "player_goal_scorer_anytime": {
+       "fair": 0.2344,
+       "n": 9,
+       "best": {
+        "book": "kalshi",
+        "book_name": "Kalshi",
+        "price": 317,
+        "ev": -0.0739,
+        "fair_ex": 0.2339,
+        "books_ex": 0.2339,
+        "n": 8
+       }
+      }
+     },
+     {
+      "player": "Emmitt Finnie",
+      "player_goal_scorer_anytime": {
+       "fair": 0.2343,
+       "n": 10,
+       "best": {
+        "book": "kalshi",
+        "book_name": "Kalshi",
+        "price": 335,
+        "ev": -0.0275,
+        "fair_ex": 0.2356,
+        "books_ex": 0.2356,
+        "n": 9
+       }
+      }
+     },
+     {
+      "player": "Ilya Protas",
+      "player_goal_scorer_anytime": {
+       "fair": 0.2253,
+       "n": 9,
+       "best": {
+        "book": "kalshi",
+        "book_name": "Kalshi",
+        "price": 355,
+        "ev": -0.021,
+        "fair_ex": 0.2269,
+        "books_ex": 0.2269,
+        "n": 8
+       }
+      }
+     },
+     {
+      "player": "Dylan Strome",
+      "player_goal_scorer_anytime": {
+       "fair": 0.2154,
+       "n": 10,
+       "best": {
+        "book": "kalshi",
+        "book_name": "Kalshi",
+        "price": 376,
+        "ev": -0.0233,
+        "fair_ex": 0.2165,
+        "books_ex": 0.2165,
+        "n": 9
+       }
+      }
+     },
+     {
+      "player": "Boone Jenner",
+      "player_goal_scorer_anytime": {
+       "fair": 0.2097,
+       "n": 9,
+       "best": {
+        "book": "kalshi",
+        "book_name": "Kalshi",
+        "price": 376,
+        "ev": -0.0529,
+        "fair_ex": 0.21,
+        "books_ex": 0.21,
+        "n": 8
+       }
+      }
+     },
+     {
+      "player": "Jordan Kyrou",
+      "player_goal_scorer_anytime": {
+       "fair": 0.2085,
+       "n": 3,
+       "best": null
+      }
+     },
+     {
+      "player": "Alex Ovechkin",
+      "player_goal_scorer_anytime": {
+       "fair": 0.1931,
+       "n": 10,
+       "best": {
+        "book": "kalshi",
+        "book_name": "Kalshi",
+        "price": 426,
+        "ev": -0.0354,
+        "fair_ex": 0.1938,
+        "books_ex": 0.1938,
+        "n": 9
+       }
+      }
+     }
+    ]
+   },
+   {
+    "event_id": "9f389d3b654443ab556f79e892f6ae37",
+    "sport": "nhl",
+    "game": "Los Angeles Kings @ Pittsburgh Penguins",
+    "start": "2026-12-18T00:10:00Z",
+    "players": [
+     {
+      "player": "Adrian Kempe",
+      "player_goal_scorer_anytime": {
+       "fair": 0.3305,
+       "n": 10,
+       "best": {
+        "book": "kalshi",
+        "book_name": "Kalshi",
+        "price": 212,
+        "ev": -0.0096,
+        "fair_ex": 0.3325,
+        "books_ex": 0.3325,
+        "n": 9
+       }
+      }
+     },
+     {
+      "player": "Artemi Panarin",
+      "player_goal_scorer_anytime": {
+       "fair": 0.3259,
+       "n": 10,
+       "best": {
+        "book": "kalshi",
+        "book_name": "Kalshi",
+        "price": 212,
+        "ev": -0.0243,
+        "fair_ex": 0.3276,
+        "books_ex": 0.3276,
+        "n": 9
+       }
+      }
+     },
+     {
+      "player": "Rickard Rakell",
+      "player_goal_scorer_anytime": {
+       "fair": 0.3252,
+       "n": 10,
+       "best": {
+        "book": "kalshi",
+        "book_name": "Kalshi",
+        "price": 212,
+        "ev": -0.0266,
+        "fair_ex": 0.3268,
+        "books_ex": 0.3268,
+        "n": 9
+       }
+      }
+     },
+     {
+      "player": "Bryan Rust",
+      "player_goal_scorer_anytime": {
+       "fair": 0.3017,
+       "n": 9,
+       "best": {
+        "book": "kalshi",
+        "book_name": "Kalshi",
+        "price": 245,
+        "ev": 0.0008,
+        "fair_ex": 0.3045,
+        "books_ex": 0.3045,
+        "n": 8
+       }
+      }
+     },
+     {
+      "player": "Alex Laferriere",
+      "player_goal_scorer_anytime": {
+       "fair": 0.2872,
+       "n": 10,
+       "best": {
+        "book": "kalshi",
+        "book_name": "Kalshi",
+        "price": 233,
+        "ev": -0.0929,
+        "fair_ex": 0.2858,
+        "books_ex": 0.2858,
+        "n": 9
+       }
+      }
+     },
+     {
+      "player": "Sidney Crosby",
+      "player_goal_scorer_anytime": {
+       "fair": 0.2841,
+       "n": 10,
+       "best": {
+        "book": "kalshi",
+        "book_name": "Kalshi",
+        "price": 245,
+        "ev": -0.0678,
+        "fair_ex": 0.2836,
+        "books_ex": 0.2836,
+        "n": 9
+       }
+      }
+     },
+     {
+      "player": "Evgeni Malkin",
+      "player_goal_scorer_anytime": {
+       "fair": 0.2814,
+       "n": 10,
+       "best": {
+        "book": "kalshi",
+        "book_name": "Kalshi",
+        "price": 257,
+        "ev": -0.0401,
+        "fair_ex": 0.2824,
+        "books_ex": 0.2824,
+        "n": 9
+       }
+      }
+     },
+     {
+      "player": "Quinton Byfield",
+      "player_goal_scorer_anytime": {
+       "fair": 0.2685,
+       "n": 10,
+       "best": {
+        "book": "kalshi",
+        "book_name": "Kalshi",
+        "price": 257,
+        "ev": -0.0905,
+        "fair_ex": 0.2676,
+        "books_ex": 0.2676,
+        "n": 9
+       }
+      }
+     },
+     {
+      "player": "Tommy Novak",
+      "player_goal_scorer_anytime": {
+       "fair": 0.2229,
+       "n": 9,
+       "best": {
+        "book": "kalshi",
+        "book_name": "Kalshi",
+        "price": 355,
+        "ev": -0.0334,
+        "fair_ex": 0.224,
+        "books_ex": 0.224,
+        "n": 8
+       }
+      }
+     },
+     {
+      "player": "Ben Kindel",
+      "player_goal_scorer_anytime": {
+       "fair": 0.213,
+       "n": 9,
+       "best": {
+        "book": "kalshi",
+        "book_name": "Kalshi",
+        "price": 376,
+        "ev": -0.0356,
+        "fair_ex": 0.2138,
+        "books_ex": 0.2138,
+        "n": 8
+       }
+      }
+     },
+     {
+      "player": "Kevin Fiala",
+      "player_goal_scorer_anytime": {
+       "fair": 0.2083,
+       "n": 10,
+       "best": {
+        "book": "kalshi",
+        "book_name": "Kalshi",
+        "price": 355,
+        "ev": -0.1075,
+        "fair_ex": 0.2069,
+        "books_ex": 0.2069,
+        "n": 9
+       }
+      }
+     },
+     {
+      "player": "Erik Haula",
+      "player_goal_scorer_anytime": {
+       "fair": 0.1633,
+       "n": 10,
+       "best": {
+        "book": "kalshi",
+        "book_name": "Kalshi",
+        "price": 525,
+        "ev": -0.0321,
+        "fair_ex": 0.164,
+        "books_ex": 0.164,
+        "n": 9
+       }
+      }
+     },
+     {
+      "player": "Hendrix Lapierre",
+      "player_goal_scorer_anytime": {
+       "fair": 0.1555,
+       "n": 8,
+       "best": {
+        "book": "kalshi",
+        "book_name": "Kalshi",
+        "price": 567,
+        "ev": -0.0119,
+        "fair_ex": 0.157,
+        "books_ex": 0.157,
+        "n": 7
+       }
+      }
+     },
+     {
+      "player": "Nick Robertson",
+      "player_goal_scorer_anytime": {
+       "fair": 0.1525,
+       "n": 6,
+       "best": {
+        "book": "kalshi",
+        "book_name": "Kalshi",
+        "price": 525,
+        "ev": -0.1068,
+        "fair_ex": 0.1513,
+        "books_ex": 0.1513,
+        "n": 5
+       }
+      }
+     }
+    ]
+   },
+   {
+    "event_id": "c6153628c4406ad7018a23bf1708dc15",
+    "sport": "nhl",
+    "game": "Toronto Maple Leafs @ New Jersey Devils",
+    "start": "2026-12-18T00:40:00Z",
+    "players": [
+     {
+      "player": "Jack Hughes",
+      "player_goal_scorer_anytime": {
+       "fair": 0.4117,
+       "n": 9,
+       "best": {
+        "book": "kalshi",
+        "book_name": "Kalshi",
+        "price": 144,
+        "ev": -0.033,
+        "fair_ex": 0.4127,
+        "books_ex": 0.4127,
+        "n": 8
+       }
+      }
+     },
+     {
+      "player": "Auston Matthews",
+      "player_goal_scorer_anytime": {
+       "fair": 0.3388,
+       "n": 10,
+       "best": {
+        "book": "kalshi",
+        "book_name": "Kalshi",
+        "price": 194,
+        "ev": -0.0455,
+        "fair_ex": 0.3397,
+        "books_ex": 0.3397,
+        "n": 9
+       }
+      }
+     },
+     {
+      "player": "Timo Meier",
+      "player_goal_scorer_anytime": {
+       "fair": 0.3366,
+       "n": 10,
+       "best": {
+        "book": "kalshi",
+        "book_name": "Kalshi",
+        "price": 194,
+        "ev": -0.0541,
+        "fair_ex": 0.3366,
+        "books_ex": 0.3366,
+        "n": 9
+       }
+      }
+     },
+     {
+      "player": "Nico Hischier",
+      "player_goal_scorer_anytime": {
+       "fair": 0.3336,
+       "n": 10,
+       "best": {
+        "book": "kalshi",
+        "book_name": "Kalshi",
+        "price": 203,
+        "ev": -0.0315,
+        "fair_ex": 0.3346,
+        "books_ex": 0.3346,
+        "n": 9
+       }
+      }
+     },
+     {
+      "player": "Connor Brown",
+      "player_goal_scorer_anytime": {
+       "fair": 0.2739,
+       "n": 10,
+       "best": {
+        "book": "kalshi",
+        "book_name": "Kalshi",
+        "price": 270,
+        "ev": -0.0323,
+        "fair_ex": 0.2749,
+        "books_ex": 0.2749,
+        "n": 9
+       }
+      }
+     },
+     {
+      "player": "Kirill Marchenko",
+      "player_goal_scorer_anytime": {
+       "fair": 0.2333,
+       "n": 10,
+       "best": {
+        "book": "kalshi",
+        "book_name": "Kalshi",
+        "price": 335,
+        "ev": -0.0325,
+        "fair_ex": 0.2344,
+        "books_ex": 0.2344,
+        "n": 9
+       }
+      }
+     },
+     {
+      "player": "Arseny Gritsyuk",
+      "player_goal_scorer_anytime": {
+       "fair": 0.2314,
+       "n": 8,
+       "best": {
+        "book": "kalshi",
+        "book_name": "Kalshi",
+        "price": 300,
+        "ev": -0.1313,
+        "fair_ex": 0.2286,
+        "books_ex": 0.2286,
+        "n": 7
+       }
+      }
+     },
+     {
+      "player": "William Nylander",
+      "player_goal_scorer_anytime": {
+       "fair": 0.229,
+       "n": 10,
+       "best": {
+        "book": "kalshi",
+        "book_name": "Kalshi",
+        "price": 335,
+        "ev": -0.0539,
+        "fair_ex": 0.2292,
+        "books_ex": 0.2292,
+        "n": 9
+       }
+      }
+     },
+     {
+      "player": "John Tavares",
+      "player_goal_scorer_anytime": {
+       "fair": 0.2273,
+       "n": 9,
+       "best": {
+        "book": "kalshi",
+        "book_name": "Kalshi",
+        "price": 335,
+        "ev": -0.0622,
+        "fair_ex": 0.2272,
+        "books_ex": 0.2272,
+        "n": 8
+       }
+      }
+     },
+     {
+      "player": "Jesper Bratt",
+      "player_goal_scorer_anytime": {
+       "fair": 0.201,
+       "n": 9,
+       "best": {
+        "book": "kalshi",
+        "book_name": "Kalshi",
+        "price": 400,
+        "ev": -0.0458,
+        "fair_ex": 0.2015,
+        "books_ex": 0.2015,
+        "n": 8
+       }
+      }
+     },
+     {
+      "player": "Luke Evangelista",
+      "player_goal_scorer_anytime": {
+       "fair": 0.2009,
+       "n": 9,
+       "best": {
+        "book": "kalshi",
+        "book_name": "Kalshi",
+        "price": 400,
+        "ev": -0.0466,
+        "fair_ex": 0.2013,
+        "books_ex": 0.2013,
+        "n": 8
+       }
+      }
+     },
+     {
+      "player": "Luke Hughes",
+      "player_goal_scorer_anytime": {
+       "fair": 0.1951,
+       "n": 10,
+       "best": {
+        "book": "kalshi",
+        "book_name": "Kalshi",
+        "price": 426,
+        "ev": -0.0237,
+        "fair_ex": 0.1961,
+        "books_ex": 0.1961,
+        "n": 9
+       }
+      }
+     },
+     {
+      "player": "Anthony Mantha",
+      "player_goal_scorer_anytime": {
+       "fair": 0.1951,
+       "n": 9,
+       "best": {
+        "book": "kalshi",
+        "book_name": "Kalshi",
+        "price": 400,
+        "ev": -0.0784,
+        "fair_ex": 0.1946,
+        "books_ex": 0.1946,
+        "n": 8
+       }
+      }
+     },
+     {
+      "player": "Jack Roslovic",
+      "player_goal_scorer_anytime": {
+       "fair": 0.1912,
+       "n": 10,
+       "best": {
+        "book": "kalshi",
+        "book_name": "Kalshi",
+        "price": 400,
+        "ev": -0.0995,
+        "fair_ex": 0.1902,
+        "books_ex": 0.1902,
+        "n": 9
+       }
+      }
+     }
+    ]
+   },
+   {
+    "event_id": "3c423eb32849c807946625f1a425c92f",
+    "sport": "nhl",
+    "game": "Dallas Stars @ Edmonton Oilers",
+    "start": "2026-12-18T01:10:00Z",
+    "players": [
+     {
+      "player": "Leon Draisaitl",
+      "player_goal_scorer_anytime": {
+       "fair": 0.4304,
+       "n": 10,
+       "best": {
+        "book": "kalshi",
+        "book_name": "Kalshi",
+        "price": 133,
+        "ev": -0.0341,
+        "fair_ex": 0.4311,
+        "books_ex": 0.4311,
+        "n": 9
+       }
+      }
+     },
+     {
+      "player": "Connor McDavid",
+      "player_goal_scorer_anytime": {
+       "fair": 0.4064,
+       "n": 10,
+       "best": {
+        "book": "kalshi",
+        "book_name": "Kalshi",
+        "price": 150,
+        "ev": -0.0213,
+        "fair_ex": 0.4079,
+        "books_ex": 0.4079,
+        "n": 9
+       }
+      }
+     },
+     {
+      "player": "Jason Robertson",
+      "player_goal_scorer_anytime": {
+       "fair": 0.359,
+       "n": 10,
+       "best": {
+        "book": "kalshi",
+        "book_name": "Kalshi",
+        "price": 178,
+        "ev": -0.0423,
+        "fair_ex": 0.3599,
+        "books_ex": 0.3599,
+        "n": 9
+       }
+      }
+     },
+     {
+      "player": "Wyatt Johnston",
+      "player_goal_scorer_anytime": {
+       "fair": 0.3395,
+       "n": 10,
+       "best": {
+        "book": "kalshi",
+        "book_name": "Kalshi",
+        "price": 194,
+        "ev": -0.0448,
+        "fair_ex": 0.3399,
+        "books_ex": 0.3399,
+        "n": 9
+       }
+      }
+     },
+     {
+      "player": "Mikko Rantanen",
+      "player_goal_scorer_anytime": {
+       "fair": 0.3228,
+       "n": 10,
+       "best": {
+        "book": "kalshi",
+        "book_name": "Kalshi",
+        "price": 212,
+        "ev": -0.0347,
+        "fair_ex": 0.3241,
+        "books_ex": 0.3241,
+        "n": 9
+       }
+      }
+     },
+     {
+      "player": "Roope Hintz",
+      "player_goal_scorer_anytime": {
+       "fair": 0.2712,
+       "n": 10,
+       "best": {
+        "book": "kalshi",
+        "book_name": "Kalshi",
+        "price": 285,
+        "ev": 0.0017,
+        "fair_ex": 0.2737,
+        "books_ex": 0.2737,
+        "n": 9
+       }
+      }
+     },
+     {
+      "player": "Vasily Podkolzin",
+      "player_goal_scorer_anytime": {
+       "fair": 0.2658,
+       "n": 10,
+       "best": {
+        "book": "kalshi",
+        "book_name": "Kalshi",
+        "price": 270,
+        "ev": -0.0653,
+        "fair_ex": 0.2655,
+        "books_ex": 0.2655,
+        "n": 9
+       }
+      }
+     },
+     {
+      "player": "Ryan Nugent-Hopkins",
+      "player_goal_scorer_anytime": {
+       "fair": 0.2063,
+       "n": 10,
+       "best": {
+        "book": "kalshi",
+        "book_name": "Kalshi",
+        "price": 400,
+        "ev": -0.0172,
+        "fair_ex": 0.2076,
+        "books_ex": 0.2076,
+        "n": 9
+       }
+      }
+     },
+     {
+      "player": "Evan Bouchard",
+      "player_goal_scorer_anytime": {
+       "fair": 0.2044,
+       "n": 10,
+       "best": {
+        "book": "kalshi",
+        "book_name": "Kalshi",
+        "price": 400,
+        "ev": -0.0266,
+        "fair_ex": 0.2056,
+        "books_ex": 0.2056,
+        "n": 9
+       }
+      }
+     },
+     {
+      "player": "Kasperi Kapanen",
+      "player_goal_scorer_anytime": {
+       "fair": 0.1793,
+       "n": 9,
+       "best": {
+        "book": "kalshi",
+        "book_name": "Kalshi",
+        "price": 488,
+        "ev": 0.0063,
+        "fair_ex": 0.1811,
+        "books_ex": 0.1811,
+        "n": 8
+       }
+      }
+     },
+     {
+      "player": "Tyler Seguin",
+      "player_goal_scorer_anytime": {
+       "fair": 0.1721,
+       "n": 9,
+       "best": {
+        "book": "kalshi",
+        "book_name": "Kalshi",
+        "price": 488,
+        "ev": -0.0387,
+        "fair_ex": 0.173,
+        "books_ex": 0.173,
+        "n": 8
+       }
+      }
+     },
+     {
+      "player": "Jamie Benn",
+      "player_goal_scorer_anytime": {
+       "fair": 0.1525,
+       "n": 9,
+       "best": {
+        "book": "kalshi",
+        "book_name": "Kalshi",
+        "price": 567,
+        "ev": -0.0343,
+        "fair_ex": 0.1534,
+        "books_ex": 0.1534,
+        "n": 8
+       }
+      }
+     },
+     {
+      "player": "Miro Heiskanen",
+      "player_goal_scorer_anytime": {
+       "fair": 0.1473,
+       "n": 10,
+       "best": {
+        "book": "kalshi",
+        "book_name": "Kalshi",
+        "price": 614,
+        "ev": 0.0007,
+        "fair_ex": 0.1486,
+        "books_ex": 0.1486,
+        "n": 9
+       }
+      }
+     },
+     {
+      "player": "Colton Dach",
+      "player_goal_scorer_anytime": {
+       "fair": 0.1426,
+       "n": 7,
+       "best": {
+        "book": "kalshi",
+        "book_name": "Kalshi",
+        "price": 567,
+        "ev": -0.1158,
+        "fair_ex": 0.1404,
+        "books_ex": 0.1404,
+        "n": 6
+       }
+      }
+     }
+    ]
+   },
+   {
+    "event_id": "3bf64a67ae15fbffa53486b06dcd0ffc",
+    "sport": "nhl",
+    "game": "Carolina Hurricanes @ Utah Mammoth",
+    "start": "2026-12-18T02:10:00Z",
+    "players": [
+     {
+      "player": "Sebastian Aho",
+      "player_goal_scorer_anytime": {
+       "fair": 0.3454,
+       "n": 10,
+       "best": {
+        "book": "kalshi",
+        "book_name": "Kalshi",
+        "price": 186,
+        "ev": -0.054,
+        "fair_ex": 0.3458,
+        "books_ex": 0.3458,
+        "n": 9
+       }
+      }
+     },
+     {
+      "player": "Andrei Svechnikov",
+      "player_goal_scorer_anytime": {
+       "fair": 0.3339,
+       "n": 10,
+       "best": {
+        "book": "kalshi",
+        "book_name": "Kalshi",
+        "price": 203,
+        "ev": -0.029,
+        "fair_ex": 0.3355,
+        "books_ex": 0.3355,
+        "n": 9
+       }
+      }
+     },
+     {
+      "player": "Jackson Blake",
+      "player_goal_scorer_anytime": {
+       "fair": 0.3044,
+       "n": 10,
+       "best": {
+        "book": "kalshi",
+        "book_name": "Kalshi",
+        "price": 223,
+        "ev": -0.0606,
+        "fair_ex": 0.3049,
+        "books_ex": 0.3049,
+        "n": 9
+       }
+      }
+     },
+     {
+      "player": "Logan Cooley",
+      "player_goal_scorer_anytime": {
+       "fair": 0.2945,
+       "n": 10,
+       "best": {
+        "book": "kalshi",
+        "book_name": "Kalshi",
+        "price": 233,
+        "ev": -0.065,
+        "fair_ex": 0.2945,
+        "books_ex": 0.2945,
+        "n": 9
+       }
+      }
+     },
+     {
+      "player": "Dylan Guenther",
+      "player_goal_scorer_anytime": {
+       "fair": 0.2901,
+       "n": 10,
+       "best": {
+        "book": "kalshi",
+        "book_name": "Kalshi",
+        "price": 245,
+        "ev": -0.045,
+        "fair_ex": 0.2906,
+        "books_ex": 0.2906,
+        "n": 9
+       }
+      }
+     },
+     {
+      "player": "Nikolaj Ehlers",
+      "player_goal_scorer_anytime": {
+       "fair": 0.2775,
+       "n": 10,
+       "best": {
+        "book": "kalshi",
+        "book_name": "Kalshi",
+        "price": 257,
+        "ev": -0.0555,
+        "fair_ex": 0.2779,
+        "books_ex": 0.2779,
+        "n": 9
+       }
+      }
+     },
+     {
+      "player": "Seth Jarvis",
+      "player_goal_scorer_anytime": {
+       "fair": 0.27,
+       "n": 10,
+       "best": {
+        "book": "kalshi",
+        "book_name": "Kalshi",
+        "price": 270,
+        "ev": -0.0482,
+        "fair_ex": 0.2704,
+        "books_ex": 0.2704,
+        "n": 9
+       }
+      }
+     },
+     {
+      "player": "Logan Stankoven",
+      "player_goal_scorer_anytime": {
+       "fair": 0.2609,
+       "n": 10,
+       "best": {
+        "book": "kalshi",
+        "book_name": "Kalshi",
+        "price": 285,
+        "ev": -0.0417,
+        "fair_ex": 0.2618,
+        "books_ex": 0.2618,
+        "n": 9
+       }
+      }
+     },
+     {
+      "player": "Clayton Keller",
+      "player_goal_scorer_anytime": {
+       "fair": 0.2573,
+       "n": 10,
+       "best": {
+        "book": "kalshi",
+        "book_name": "Kalshi",
+        "price": 285,
+        "ev": -0.0569,
+        "fair_ex": 0.2576,
+        "books_ex": 0.2576,
+        "n": 9
+       }
+      }
+     },
+     {
+      "player": "Nick Schmaltz",
+      "player_goal_scorer_anytime": {
+       "fair": 0.2534,
+       "n": 10,
+       "best": {
+        "book": "kalshi",
+        "book_name": "Kalshi",
+        "price": 285,
+        "ev": -0.0734,
+        "fair_ex": 0.2532,
+        "books_ex": 0.2532,
+        "n": 9
+       }
+      }
+     },
+     {
+      "player": "Vincent Trocheck",
+      "player_goal_scorer_anytime": {
+       "fair": 0.1939,
+       "n": 10,
+       "best": {
+        "book": "kalshi",
+        "book_name": "Kalshi",
+        "price": 400,
+        "ev": -0.0834,
+        "fair_ex": 0.1936,
+        "books_ex": 0.1936,
+        "n": 9
+       }
+      }
+     },
+     {
+      "player": "Taylor Hall",
+      "player_goal_scorer_anytime": {
+       "fair": 0.1932,
+       "n": 9,
+       "best": {
+        "book": "kalshi",
+        "book_name": "Kalshi",
+        "price": 426,
+        "ev": -0.0344,
+        "fair_ex": 0.194,
+        "books_ex": 0.194,
+        "n": 8
+       }
+      }
+     },
+     {
+      "player": "Jordan Staal",
+      "player_goal_scorer_anytime": {
+       "fair": 0.1891,
+       "n": 9,
+       "best": {
+        "book": "kalshi",
+        "book_name": "Kalshi",
+        "price": 426,
+        "ev": -0.0565,
+        "fair_ex": 0.1895,
+        "books_ex": 0.1895,
+        "n": 8
+       }
+      }
+     },
+     {
+      "player": "Mark Jankowski",
+      "player_goal_scorer_anytime": {
+       "fair": 0.1628,
+       "n": 8,
+       "best": {
+        "book": "kalshi",
+        "book_name": "Kalshi",
+        "price": 488,
+        "ev": -0.1045,
+        "fair_ex": 0.1611,
+        "books_ex": 0.1611,
+        "n": 7
+       }
+      }
+     }
+    ]
+   }
+  ],
+  "scanned_at": "2026-12-17T16:31:22.619526+00:00",
   "recent": []
  },
  "soccer": {
@@ -3963,7 +6715,7 @@
   "by_book": {},
   "open": [],
   "board": [],
-  "scanned_at": "2026-12-17T11:31:21.047641+00:00",
+  "scanned_at": "2026-12-17T16:31:22.619526+00:00",
   "recent": []
  }
 }
