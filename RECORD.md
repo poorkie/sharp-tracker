@@ -1,18 +1,18 @@
 # Sharp Tracker: graded record
 
-Updated 2026-12-18 04:40 UTC. Every alert is logged at the price when it fired and graded automatically, losses included. CLV = price at game start minus alert price; consistently positive CLV is the strongest sign of real edge.
+Updated 2026-12-18 04:50 UTC. Every alert is logged at the price when it fired and graded automatically, losses included. CLV = price at game start minus alert price; consistently positive CLV is the strongest sign of real edge.
 
 ## Overall
 | | Record | Units ($100 = 1u) | ROI | Avg CLV | Beat close | Pending |
 |---|---|---|---|---|---|---|
-| All alerts | 115-100 | +8.50u | +4.0% | -0.1¢ | 34% | 6 |
+| All alerts | 116-101 | +8.52u | +3.9% | -0.1¢ | 35% | 4 |
 
 ## By signal
 | | Record | Units ($100 = 1u) | ROI | Avg CLV | Beat close | Pending |
 |---|---|---|---|---|---|---|
 | CONSENSUS | 5-5 | -1.90u | -19.0% | +0.4¢ | 30% | 0 |
 | ELITE | 0-3 | -3.00u | -100.0% | -1.3¢ | 33% | 0 |
-| ELITE_CONSENSUS | 110-92 | +13.40u | +6.6% | -0.1¢ | 34% | 6 |
+| ELITE_CONSENSUS | 111-93 | +13.42u | +6.6% | -0.1¢ | 35% | 4 |
 
 ## By sport
 | | Record | Units ($100 = 1u) | ROI | Avg CLV | Beat close | Pending |
@@ -22,16 +22,16 @@ Updated 2026-12-18 04:40 UTC. Every alert is logged at the price when it fired a
 | CFB | 1-0 | +1.60u | +159.7% | +4.0¢ | 100% | 0 |
 | DOTA2 | 1-4 | -3.54u | -70.8% | -0.2¢ | 0% | 0 |
 | NBA | 76-60 | +13.78u | +10.1% | -0.1¢ | 45% | 3 |
-| NFL | 17-17 | -3.04u | -8.9% | -0.0¢ | 24% | 2 |
+| NFL | 18-18 | -3.02u | -8.4% | +0.0¢ | 28% | 0 |
 | NHL | 17-17 | -1.19u | -3.5% | -0.6¢ | 9% | 0 |
 
 ## Last 50 alerts
 | Alerted (UTC) | Sport | Pick | Entry | Close | Books fair | Sharps | Result |
 |---|---|---|---|---|---|---|---|
 | 2026-12-18 01:20 | NBA | [Under 233.5: Hawks vs. Nuggets](https://polymarket.com/event/nba-atl-den-2026-12-17) | 0.48 | 0.49 | – | 3 / $17,850 | pending |
-| 2026-12-18 00:30 | NFL | [Chargers: 49ers vs. Chargers](https://polymarket.com/event/nfl-sf-lac-2026-12-18) | 0.18 | 0.20 | 21% | 3 / $6,305 | pending |
+| 2026-12-18 00:30 | NFL | [Chargers: 49ers vs. Chargers](https://polymarket.com/event/nfl-sf-lac-2026-12-18) | 0.18 | 0.20 | 21% | 3 / $6,305 | LOSS (-100) |
 | 2026-12-17 23:50 | NHL | [Kings: Kings vs. Penguins](https://polymarket.com/event/nhl-lak-pit-2026-12-17) | 0.47 | 0.47 | 48% | 3 / $4,087 | WIN (+111) |
-| 2026-12-17 23:00 | NFL | [Over 50.5: 49ers vs. Chargers](https://polymarket.com/event/nfl-sf-lac-2026-12-18) | 0.49 | 0.51 | – | 4 / $7,311 | pending |
+| 2026-12-17 23:00 | NFL | [Over 50.5: 49ers vs. Chargers](https://polymarket.com/event/nfl-sf-lac-2026-12-18) | 0.49 | 0.51 | – | 4 / $7,311 | WIN (+102) |
 | 2026-12-17 18:30 | NBA | [Trail Blazers -2.5: Trail Blazers vs. Pacers](https://polymarket.com/event/nba-por-ind-2026-12-17) | 0.49 | 0.47 | – | 4 / $10,956 | WIN (+102) |
 | 2026-12-17 14:10 | CBB | [Green Bay Phoenix: Green Bay Phoenix vs. North Dakota Fighting Hawks](https://polymarket.com/event/cbb-gb-ndak-2026-12-17) | 0.47 | 0.49 | 48% | 3 / $2,355 | pending |
 | 2026-12-17 13:20 | NBA | [Nuggets -5.5: Hawks vs. Nuggets](https://polymarket.com/event/nba-atl-den-2026-12-17) | 0.47 | 0.46 | – | 4 / $2,090 | pending |
