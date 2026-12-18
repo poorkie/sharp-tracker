@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T20:02:13.403539+00:00",
+ "updated": "2026-12-18T23:22:02.968315+00:00",
  "rules": {
   "wind": 15.0,
   "rain": 0.05,
@@ -141,13 +141,13 @@
    "move": 3.3
   },
   "Outdoor, calm (comparison)": {
-   "n": 10,
-   "pending": 17,
-   "under_hit": 0.6,
-   "hold": 0.1455,
-   "sell": -0.1347,
-   "half": 0.0054,
-   "move": 0.71
+   "n": 11,
+   "pending": 16,
+   "under_hit": 0.545,
+   "hold": 0.0413,
+   "sell": -0.1402,
+   "half": -0.0494,
+   "move": 0.75
   },
   "Indoor (comparison)": {
    "n": 2,
@@ -160,6 +160,35 @@
   }
  },
  "graded": [
+  {
+   "event": "KXNCAAFTOTAL-26DEC18CINALA",
+   "kind": "first",
+   "sport": "cfb",
+   "game": "CIN VS ALA",
+   "venue": "Raymond James Stadium",
+   "indoor": false,
+   "kickoff": "2026-12-18T19:30Z",
+   "logged_at": "2026-12-13T15:01:55.676996+00:00",
+   "days_out": 5.2,
+   "forecast": {
+    "wind": 8.7,
+    "gust": 10.05,
+    "rain": 0.0,
+    "snow": 0.0,
+    "temp": 67.75
+   },
+   "bad": false,
+   "why": "",
+   "ticker": "KXNCAAFTOTAL-26DEC18CINALA-55",
+   "strike": 54.5,
+   "total_in": 54.5,
+   "cost": 0.5375,
+   "exit": 0.4327,
+   "total_out": 55.7,
+   "result": "LOSS",
+   "points": null,
+   "exit_at": "2026-12-18T18:32:16.269020+00:00"
+  },
   {
    "event": "KXNCAAFTOTAL-26DEC18CONNFAU",
    "kind": "first",
