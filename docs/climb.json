@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T23:02:39.957184+00:00",
+ "updated": "2026-12-18T23:41:48.523490+00:00",
  "mode": "single",
  "start": 10.0,
  "goals": [
@@ -18,62 +18,65 @@
    115
   ]
  ],
- "current": {
-  "n": 4,
-  "started": "2026-12-17T14:01:29.785021+00:00",
-  "steps": [
-   {
-    "event_id": "5dc483657b85ab36080abe90f40b9672",
-    "sport_key": "basketball_ncaab",
-    "game": "Green Bay Phoenix @ North Dakota Fighting Hawks",
-    "home": "North Dakota Fighting Hawks",
-    "away": "Green Bay Phoenix",
-    "start": "2026-12-18T01:00:00Z",
-    "market": "totals",
-    "name": "Over",
-    "point": 149.5,
-    "label": "Over 149.5",
-    "book": "novig",
-    "book_name": "Novig",
-    "price": 102,
-    "dec": 2.02,
-    "fair": 0.5,
-    "ev": 0.01,
-    "stake": 10.0,
-    "to_win": 20.2,
-    "placed_at": "2026-12-17T14:01:29.785021+00:00",
-    "result": "WIN",
-    "graded_at": "2026-12-18T04:01:31.192603+00:00"
-   },
-   {
-    "event_id": "8e52a80ab735764d2b74aa0eeeac9978",
-    "sport_key": "americanfootball_ncaaf",
-    "game": "Cincinnati Bearcats @ Alabama Crimson Tide",
-    "home": "Alabama Crimson Tide",
-    "away": "Cincinnati Bearcats",
-    "start": "2026-12-18T19:30:00Z",
-    "market": "totals",
-    "name": "Under",
-    "point": 54.5,
-    "label": "Under 54.5",
-    "book": "novig",
-    "book_name": "Novig",
-    "price": 106,
-    "dec": 2.06,
-    "fair": 0.5067,
-    "ev": 0.0438,
-    "stake": 20.2,
-    "to_win": 41.61,
-    "placed_at": "2026-12-18T13:01:45.915524+00:00",
-    "result": null
-   }
-  ],
-  "status": "climbing",
-  "bank": 20.2,
-  "peak": 20.2,
-  "goals": []
- },
+ "current": null,
  "history": [
+  {
+   "n": 4,
+   "started": "2026-12-17T14:01:29.785021+00:00",
+   "steps": [
+    {
+     "event_id": "5dc483657b85ab36080abe90f40b9672",
+     "sport_key": "basketball_ncaab",
+     "game": "Green Bay Phoenix @ North Dakota Fighting Hawks",
+     "home": "North Dakota Fighting Hawks",
+     "away": "Green Bay Phoenix",
+     "start": "2026-12-18T01:00:00Z",
+     "market": "totals",
+     "name": "Over",
+     "point": 149.5,
+     "label": "Over 149.5",
+     "book": "novig",
+     "book_name": "Novig",
+     "price": 102,
+     "dec": 2.02,
+     "fair": 0.5,
+     "ev": 0.01,
+     "stake": 10.0,
+     "to_win": 20.2,
+     "placed_at": "2026-12-17T14:01:29.785021+00:00",
+     "result": "WIN",
+     "graded_at": "2026-12-18T04:01:31.192603+00:00"
+    },
+    {
+     "event_id": "8e52a80ab735764d2b74aa0eeeac9978",
+     "sport_key": "americanfootball_ncaaf",
+     "game": "Cincinnati Bearcats @ Alabama Crimson Tide",
+     "home": "Alabama Crimson Tide",
+     "away": "Cincinnati Bearcats",
+     "start": "2026-12-18T19:30:00Z",
+     "market": "totals",
+     "name": "Under",
+     "point": 54.5,
+     "label": "Under 54.5",
+     "book": "novig",
+     "book_name": "Novig",
+     "price": 106,
+     "dec": 2.06,
+     "fair": 0.5067,
+     "ev": 0.0438,
+     "stake": 20.2,
+     "to_win": 41.61,
+     "placed_at": "2026-12-18T13:01:45.915524+00:00",
+     "result": "LOSS",
+     "graded_at": "2026-12-18T23:41:48.523490+00:00"
+    }
+   ],
+   "status": "busted",
+   "bank": 0.0,
+   "peak": 20.2,
+   "goals": [],
+   "ended": "2026-12-18T23:41:48.523490+00:00"
+  },
   {
    "n": 3,
    "started": "2026-12-16T13:02:02.907158+00:00",
@@ -272,10 +275,10 @@
   }
  ],
  "stats": {
-  "climbs": 3,
-  "steps_graded": 8,
+  "climbs": 4,
+  "steps_graded": 9,
   "step_wins": 5,
-  "expected_wins": 4.1,
+  "expected_wins": 4.6,
   "spent": 40.0,
   "reached": {
    "$100": 1,
