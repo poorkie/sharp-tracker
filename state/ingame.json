@@ -24307,9 +24307,9 @@
   "idx": 0,
   "market_type": "moneyline",
   "pick": "Ekaterina Alexandrova",
-  "pnl_100": null,
+  "pnl_100": 9.89,
   "replaced_scan_fill": 0.91,
-  "result": null,
+  "result": "WIN",
   "source": "live",
   "sport": "wta",
   "url": "https://polymarket.com/event/wta-alexand-tubello-2026-12-18",
@@ -24430,6 +24430,46 @@
    },
    "pmus": {
     "reason": "404 Client Error: Not Found for url: https://gateway.polymarket.us/v1/events/slug/atp-dias-kicker-2026-12-18",
+    "status": "not_listed"
+   }
+  }
+ },
+ {
+  "alerted_at": "2026-12-18T17:30:23.202941+00:00",
+  "cid": "0x01e3cbfb765d3f61c1cc3b46869a171a6b000000000000000000000000000000",
+  "delay_s": 92,
+  "elite_n": 304,
+  "elite_price": 0.78,
+  "elite_roi": 0.2283,
+  "elite_ts": "2026-12-18T17:28:51+00:00",
+  "elite_usd": 790.95,
+  "elite_wallets": [
+   "0xc0e4f49b80a2162aa8c1c1ad1bd0867574e3dd38"
+  ],
+  "event_title": "Dota 2: CyberHero vs HULIGANI (BO3) - EPL Masters Group A",
+  "fill_price": 0.82,
+  "fill_usd_available": 41.0,
+  "grade": "B",
+  "id": "0x01e3cbfb-0-1797615023",
+  "idx": 0,
+  "market_type": "child_moneyline",
+  "pick": "CyberHero (Map 1)",
+  "pnl_100": null,
+  "result": null,
+  "sport": "dota2",
+  "url": "https://polymarket.com/event/dota2-ch1-huliga-2026-12-18",
+  "venues": {
+   "kalshi": {
+    "ask": 0.78,
+    "ask_size": 75.0,
+    "fee": 0.012,
+    "status": "ok",
+    "team": "CyberHero",
+    "ticker": "KXDOTA2MAP-26DEC181100HULCH-1-CH",
+    "url": "https://kalshi.com/markets/kxdota2map"
+   },
+   "pmus": {
+    "reason": "404 Client Error: Not Found for url: https://gateway.polymarket.us/v1/events/slug/dota2-ch1-huliga-2026-12-18",
     "status": "not_listed"
    }
   }
