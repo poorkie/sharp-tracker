@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T18:32:16.269020+00:00",
+ "updated": "2026-12-18T20:02:13.403539+00:00",
  "rules": {
   "wind": 15.0,
   "rain": 0.05,
@@ -114,13 +114,13 @@
  ],
  "groups": {
   "Bad-weather forecast (flagged)": {
-   "n": 4,
-   "pending": 4,
-   "under_hit": 0.25,
-   "hold": -0.5349,
-   "sell": -0.1122,
-   "half": -0.3235,
-   "move": 0.4
+   "n": 5,
+   "pending": 3,
+   "under_hit": 0.4,
+   "hold": -0.2558,
+   "sell": -0.1399,
+   "half": -0.1978,
+   "move": 0.98
   },
   "Bad weather, NFL only": {
    "n": 4,
@@ -132,8 +132,13 @@
    "move": 0.4
   },
   "Bad weather, college only": {
-   "n": 0,
-   "pending": 2
+   "n": 1,
+   "pending": 1,
+   "under_hit": 1.0,
+   "hold": 0.8605,
+   "sell": -0.2504,
+   "half": 0.305,
+   "move": 3.3
   },
   "Outdoor, calm (comparison)": {
    "n": 10,
@@ -155,6 +160,64 @@
   }
  },
  "graded": [
+  {
+   "event": "KXNCAAFTOTAL-26DEC18CONNFAU",
+   "kind": "first",
+   "sport": "cfb",
+   "game": "CONN @ FAU",
+   "venue": "Flagler Credit Union Stadium",
+   "indoor": false,
+   "kickoff": "2026-12-18T16:00Z",
+   "logged_at": "2026-12-13T15:01:55.676996+00:00",
+   "days_out": 5.0,
+   "forecast": {
+    "wind": 15.05,
+    "gust": 14.43,
+    "rain": 0.0,
+    "snow": 0.0,
+    "temp": 74.25
+   },
+   "bad": true,
+   "why": "wind 15 mph",
+   "ticker": "KXNCAAFTOTAL-26DEC18CONNFAU-66",
+   "strike": 65.5,
+   "total_in": 65.3,
+   "cost": 0.5375,
+   "exit": 0.4029,
+   "total_out": 68.6,
+   "result": "WIN",
+   "points": null,
+   "exit_at": "2026-12-18T15:02:01.171698+00:00"
+  },
+  {
+   "event": "KXNCAAFTOTAL-26DEC18CONNFAU",
+   "kind": "flag",
+   "sport": "cfb",
+   "game": "CONN @ FAU",
+   "venue": "Flagler Credit Union Stadium",
+   "indoor": false,
+   "kickoff": "2026-12-18T16:00Z",
+   "logged_at": "2026-12-13T15:01:55.676996+00:00",
+   "days_out": 5.0,
+   "forecast": {
+    "wind": 15.05,
+    "gust": 14.43,
+    "rain": 0.0,
+    "snow": 0.0,
+    "temp": 74.25
+   },
+   "bad": true,
+   "why": "wind 15 mph",
+   "ticker": "KXNCAAFTOTAL-26DEC18CONNFAU-66",
+   "strike": 65.5,
+   "total_in": 65.3,
+   "cost": 0.5375,
+   "exit": 0.4029,
+   "total_out": 68.6,
+   "result": "WIN",
+   "points": null,
+   "exit_at": "2026-12-18T15:02:01.171698+00:00"
+  },
   {
    "event": "KXNCAAFTOTAL-26DEC16USAFRES",
    "kind": "first",
