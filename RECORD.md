@@ -1,6 +1,6 @@
 # Sharp Tracker: graded record
 
-Updated 2026-12-18 00:10 UTC. Every alert is logged at the price when it fired and graded automatically, losses included. CLV = price at game start minus alert price; consistently positive CLV is the strongest sign of real edge.
+Updated 2026-12-18 00:20 UTC. Every alert is logged at the price when it fired and graded automatically, losses included. CLV = price at game start minus alert price; consistently positive CLV is the strongest sign of real edge.
 
 ## Overall
 | | Record | Units ($100 = 1u) | ROI | Avg CLV | Beat close | Pending |
@@ -29,7 +29,7 @@ Updated 2026-12-18 00:10 UTC. Every alert is logged at the price when it fired a
 | Alerted (UTC) | Sport | Pick | Entry | Close | Books fair | Sharps | Result |
 |---|---|---|---|---|---|---|---|
 | 2026-12-17 23:50 | NHL | [Kings: Kings vs. Penguins](https://polymarket.com/event/nhl-lak-pit-2026-12-17) | 0.47 | 0.47 | 48% | 3 / $4,087 | pending |
-| 2026-12-17 23:00 | NFL | [Over 50.5: 49ers vs. Chargers](https://polymarket.com/event/nfl-sf-lac-2026-12-18) | 0.49 | 0.51 | – | 4 / $7,311 | pending |
+| 2026-12-17 23:00 | NFL | [Over 50.5: 49ers vs. Chargers](https://polymarket.com/event/nfl-sf-lac-2026-12-18) | 0.49 | 0.49 | – | 4 / $7,311 | pending |
 | 2026-12-17 18:30 | NBA | [Trail Blazers -2.5: Trail Blazers vs. Pacers](https://polymarket.com/event/nba-por-ind-2026-12-17) | 0.49 | 0.47 | – | 4 / $10,956 | pending |
 | 2026-12-17 14:10 | CBB | [Green Bay Phoenix: Green Bay Phoenix vs. North Dakota Fighting Hawks](https://polymarket.com/event/cbb-gb-ndak-2026-12-17) | 0.47 | 0.52 | 48% | 3 / $2,355 | pending |
 | 2026-12-17 13:20 | NBA | [Nuggets -5.5: Hawks vs. Nuggets](https://polymarket.com/event/nba-atl-den-2026-12-17) | 0.47 | 0.46 | – | 4 / $2,090 | pending |
