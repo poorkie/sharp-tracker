@@ -1,6 +1,6 @@
 # Sharp Tracker: graded record
 
-Updated 2026-12-19 16:10 UTC. Every alert is logged at the price when it fired and graded automatically, losses included. CLV = price at game start minus alert price; consistently positive CLV is the strongest sign of real edge.
+Updated 2026-12-19 16:20 UTC. Every alert is logged at the price when it fired and graded automatically, losses included. CLV = price at game start minus alert price; consistently positive CLV is the strongest sign of real edge.
 
 ## Overall
 | | Record | Units ($100 = 1u) | ROI | Avg CLV | Beat close | Pending |
@@ -34,7 +34,7 @@ Updated 2026-12-19 16:10 UTC. Every alert is logged at the price when it fired a
 | 2026-12-18 23:50 | NBA | [Thunder: Thunder vs. Hornets](https://polymarket.com/event/nba-okc-cha-2026-12-18) | 0.59 | 0.59 | 60% | 3 / $8,869 | LOSS (-100) |
 | 2026-12-18 23:40 | EPL | [Hull City AFC +1.5: Manchester City FC vs. Hull City AFC - More Markets](https://polymarket.com/event/epl-mac-hul-2026-12-19-more-markets) | 0.41 | 0.38 | – | 6 / $4,466 | pending |
 | 2026-12-18 16:10 | NBA | [Grizzlies: Rockets vs. Grizzlies](https://polymarket.com/event/nba-hou-mem-2026-12-18) | 0.35 | 0.34 | 36% | 3 / $25,226 | LOSS (-100) |
-| 2026-12-18 14:40 | EPL | [Liverpool FC to win: Liverpool FC vs. Tottenham Hotspur FC](https://polymarket.com/event/epl-liv-tot-2026-12-19) | 0.52 | 0.51 | 52% | 4 / $2,273 | pending |
+| 2026-12-18 14:40 | EPL | [Liverpool FC to win: Liverpool FC vs. Tottenham Hotspur FC](https://polymarket.com/event/epl-liv-tot-2026-12-19) | 0.52 | 0.52 | 52% | 4 / $2,273 | pending |
 | 2026-12-18 13:40 | EPL | [Leeds United FC not to win: Leeds United FC vs. Fulham FC](https://polymarket.com/event/epl-lee-ful-2026-12-19) | 0.47 | 0.48 | 47% | 5 / $5,784 | pending |
 | 2026-12-18 01:20 | NBA | [Under 233.5: Hawks vs. Nuggets](https://polymarket.com/event/nba-atl-den-2026-12-17) | 0.48 | 0.49 | – | 3 / $17,850 | LOSS (-100) |
 | 2026-12-18 00:30 | NFL | [Chargers: 49ers vs. Chargers](https://polymarket.com/event/nfl-sf-lac-2026-12-18) | 0.18 | 0.20 | 21% | 3 / $6,305 | LOSS (-100) |
