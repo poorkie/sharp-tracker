@@ -1,6 +1,6 @@
 # Sharp Tracker: graded record
 
-Updated 2026-12-19 05:40 UTC. Every alert is logged at the price when it fired and graded automatically, losses included. CLV = price at game start minus alert price; consistently positive CLV is the strongest sign of real edge.
+Updated 2026-12-19 05:50 UTC. Every alert is logged at the price when it fired and graded automatically, losses included. CLV = price at game start minus alert price; consistently positive CLV is the strongest sign of real edge.
 
 ## Overall
 | | Record | Units ($100 = 1u) | ROI | Avg CLV | Beat close | Pending |
@@ -29,7 +29,7 @@ Updated 2026-12-19 05:40 UTC. Every alert is logged at the price when it fired a
 ## Last 50 alerts
 | Alerted (UTC) | Sport | Pick | Entry | Close | Books fair | Sharps | Result |
 |---|---|---|---|---|---|---|---|
-| 2026-12-19 03:40 | NBA | [Lakers: Lakers vs. Nuggets](https://polymarket.com/event/nba-lal-den-2026-12-19) | 0.39 | 0.39 | – | 4 / $3,170 | pending |
+| 2026-12-19 03:40 | NBA | [Lakers: Lakers vs. Nuggets](https://polymarket.com/event/nba-lal-den-2026-12-19) | 0.39 | 0.38 | – | 4 / $3,170 | pending |
 | 2026-12-18 23:50 | NBA | [Thunder: Thunder vs. Hornets](https://polymarket.com/event/nba-okc-cha-2026-12-18) | 0.59 | 0.59 | 60% | 3 / $8,869 | LOSS (-100) |
 | 2026-12-18 23:40 | EPL | [Hull City AFC +1.5: Manchester City FC vs. Hull City AFC - More Markets](https://polymarket.com/event/epl-mac-hul-2026-12-19-more-markets) | 0.41 | 0.41 | – | 6 / $4,466 | pending |
 | 2026-12-18 16:10 | NBA | [Grizzlies: Rockets vs. Grizzlies](https://polymarket.com/event/nba-hou-mem-2026-12-18) | 0.35 | 0.34 | 36% | 3 / $25,226 | LOSS (-100) |
