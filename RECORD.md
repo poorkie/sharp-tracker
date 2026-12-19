@@ -1,6 +1,6 @@
 # Sharp Tracker: graded record
 
-Updated 2026-12-19 20:10 UTC. Every alert is logged at the price when it fired and graded automatically, losses included. CLV = price at game start minus alert price; consistently positive CLV is the strongest sign of real edge.
+Updated 2026-12-19 20:20 UTC. Every alert is logged at the price when it fired and graded automatically, losses included. CLV = price at game start minus alert price; consistently positive CLV is the strongest sign of real edge.
 
 ## Overall
 | | Record | Units ($100 = 1u) | ROI | Avg CLV | Beat close | Pending |
@@ -29,7 +29,7 @@ Updated 2026-12-19 20:10 UTC. Every alert is logged at the price when it fired a
 ## Last 50 alerts
 | Alerted (UTC) | Sport | Pick | Entry | Close | Books fair | Sharps | Result |
 |---|---|---|---|---|---|---|---|
-| 2026-12-19 20:10 | NHL | [Edmonton Oilers: Utah vs. Edmonton Oilers](https://polymarket.com/event/nhl-utah-edm-2026-12-19) | 0.51 | 0.51 | 52% | 3 / $4,082 | pending |
+| 2026-12-19 20:10 | NHL | [Edmonton Oilers: Utah vs. Edmonton Oilers](https://polymarket.com/event/nhl-utah-edm-2026-12-19) | 0.51 | 0.52 | 52% | 3 / $4,082 | pending |
 | 2026-12-19 18:50 | EPL | [Crystal Palace FC not to win: Sunderland AFC vs. Crystal Palace FC](https://polymarket.com/event/epl-sun-cry-2026-12-20) | 0.69 | 0.69 | 69% | 4 / $28,398 | pending |
 | 2026-12-19 16:30 | EPL | [Over 3.5: Liverpool FC vs. Tottenham Hotspur FC - More Markets](https://polymarket.com/event/epl-liv-tot-2026-12-19-more-markets) | 0.46 | 0.47 | – | 5 / $12,197 | pending |
 | 2026-12-19 13:10 | EPL | [Over 3.5: Manchester City FC vs. Hull City AFC - More Markets](https://polymarket.com/event/epl-mac-hul-2026-12-19-more-markets) | 0.45 | 0.49 | – | 5 / $9,445 | LOSS (-100) |
