@@ -1,18 +1,18 @@
 # Sharp Tracker: graded record
 
-Updated 2026-12-19 23:30 UTC. Every alert is logged at the price when it fired and graded automatically, losses included. CLV = price at game start minus alert price; consistently positive CLV is the strongest sign of real edge.
+Updated 2026-12-19 23:40 UTC. Every alert is logged at the price when it fired and graded automatically, losses included. CLV = price at game start minus alert price; consistently positive CLV is the strongest sign of real edge.
 
 ## Overall
 | | Record | Units ($100 = 1u) | ROI | Avg CLV | Beat close | Pending |
 |---|---|---|---|---|---|---|
-| All alerts | 118-110 | +1.93u | +0.9% | -0.1¢ | 36% | 6 |
+| All alerts | 119-110 | +2.91u | +1.3% | -0.1¢ | 36% | 5 |
 
 ## By signal
 | | Record | Units ($100 = 1u) | ROI | Avg CLV | Beat close | Pending |
 |---|---|---|---|---|---|---|
 | CONSENSUS | 5-5 | -1.90u | -19.0% | +0.4¢ | 30% | 0 |
 | ELITE | 0-3 | -3.00u | -100.0% | -1.3¢ | 33% | 0 |
-| ELITE_CONSENSUS | 113-102 | +6.83u | +3.2% | -0.1¢ | 36% | 6 |
+| ELITE_CONSENSUS | 114-102 | +7.81u | +3.6% | -0.1¢ | 36% | 5 |
 
 ## By sport
 | | Record | Units ($100 = 1u) | ROI | Avg CLV | Beat close | Pending |
@@ -24,7 +24,7 @@ Updated 2026-12-19 23:30 UTC. Every alert is logged at the price when it fired a
 | EPL | 2-3 | -0.59u | -11.8% | +1.4¢ | 80% | 1 |
 | NBA | 76-65 | +8.78u | +6.2% | -0.1¢ | 44% | 4 |
 | NFL | 18-18 | -3.02u | -8.4% | +0.0¢ | 28% | 0 |
-| NHL | 17-17 | -1.19u | -3.5% | -0.6¢ | 9% | 1 |
+| NHL | 18-17 | -0.21u | -0.6% | -0.5¢ | 11% | 0 |
 
 ## Last 50 alerts
 | Alerted (UTC) | Sport | Pick | Entry | Close | Books fair | Sharps | Result |
@@ -32,7 +32,7 @@ Updated 2026-12-19 23:30 UTC. Every alert is logged at the price when it fired a
 | 2026-12-19 23:30 | NBA | [Over 218.5: Magic vs. Hawks](https://polymarket.com/event/nba-orl-atl-2026-12-19) | 0.47 | 0.47 | – | 4 / $69,459 | pending |
 | 2026-12-19 23:10 | NBA | [Hawks -4.5: Magic vs. Hawks](https://polymarket.com/event/nba-orl-atl-2026-12-19) | 0.47 | 0.47 | – | 3 / $14,626 | pending |
 | 2026-12-19 22:10 | NBA | [Hornets: Trail Blazers vs. Hornets](https://polymarket.com/event/nba-por-cha-2026-12-19) | 0.39 | 0.41 | 40% | 5 / $7,491 | pending |
-| 2026-12-19 20:10 | NHL | [Edmonton Oilers: Utah vs. Edmonton Oilers](https://polymarket.com/event/nhl-utah-edm-2026-12-19) | 0.51 | 0.52 | 52% | 3 / $4,082 | pending |
+| 2026-12-19 20:10 | NHL | [Edmonton Oilers: Utah vs. Edmonton Oilers](https://polymarket.com/event/nhl-utah-edm-2026-12-19) | 0.51 | 0.52 | 52% | 3 / $4,082 | WIN (+98) |
 | 2026-12-19 18:50 | EPL | [Crystal Palace FC not to win: Sunderland AFC vs. Crystal Palace FC](https://polymarket.com/event/epl-sun-cry-2026-12-20) | 0.69 | 0.69 | 69% | 4 / $28,398 | pending |
 | 2026-12-19 16:30 | EPL | [Over 3.5: Liverpool FC vs. Tottenham Hotspur FC - More Markets](https://polymarket.com/event/epl-liv-tot-2026-12-19-more-markets) | 0.46 | 0.47 | – | 5 / $12,197 | LOSS (-100) |
 | 2026-12-19 13:10 | EPL | [Over 3.5: Manchester City FC vs. Hull City AFC - More Markets](https://polymarket.com/event/epl-mac-hul-2026-12-19-more-markets) | 0.45 | 0.49 | – | 5 / $9,445 | LOSS (-100) |
