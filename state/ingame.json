@@ -26354,8 +26354,8 @@
   "idx": 0,
   "market_type": "moneyline",
   "pick": "Nicolas Kicker",
-  "pnl_100": null,
-  "result": null,
+  "pnl_100": 36.99,
+  "result": "WIN",
   "source": "live",
   "sport": "atp",
   "url": "https://polymarket.com/event/atp-kicker-fuente-2026-12-19",
@@ -26465,10 +26465,11 @@
   "elite_price": 0.88,
   "elite_roi": 0.1121,
   "elite_ts": "2026-12-19T17:13:31+00:00",
-  "elite_usd": 863.42,
+  "elite_usd": 1092.22,
   "elite_wallets": [
    "0x7c1ee865a785de4c00ee90ed86a38489fb8bbab3",
-   "0x4f29e103339919c4baaea2a60195cf1c8bb27a7e"
+   "0x4f29e103339919c4baaea2a60195cf1c8bb27a7e",
+   "0x824978ad8f2aa87ec22da2df99ffbb7d58e0b23a"
   ],
   "event_title": "La Paz 2: Mateus Cardoso Alves vs Alex Hernandez",
   "fill_price": 0.89,
@@ -26505,12 +26506,13 @@
   "elite_price": 0.48,
   "elite_roi": 0.3393,
   "elite_ts": "2026-12-19T17:34:43+00:00",
-  "elite_usd": 3728.24,
+  "elite_usd": 7335.11,
   "elite_wallets": [
    "0x2559b5bae55fc693e15896e816aae2761d8eb2e3",
    "0x051adea0d16c85df8a8a9c7e400e0655905d1db9",
    "0x0346afae2603313d2bbee96b628536c8cbe352a5",
-   "0x7c1ee865a785de4c00ee90ed86a38489fb8bbab3"
+   "0x7c1ee865a785de4c00ee90ed86a38489fb8bbab3",
+   "0xbb6418f9db6d1c765965dc4c9d48cd5b4d2bdb86"
   ],
   "event_title": "Liverpool FC vs. Tottenham Hotspur FC",
   "fill_price": 0.49,
@@ -26580,6 +26582,89 @@
    "pmus": {
     "reason": "no match-winner market",
     "status": "no_market"
+   }
+  }
+ },
+ {
+  "alerted_at": "2026-12-19T17:54:41.237018+00:00",
+  "cid": "0x028a8bb3b6ba56e9ad861a2c38724d3077000300000000000000000000000100",
+  "delay_s": 146,
+  "elite_n": 49,
+  "elite_price": 0.75,
+  "elite_roi": 0.1521,
+  "elite_ts": "2026-12-19T17:52:15+00:00",
+  "elite_usd": 2250.0,
+  "elite_wallets": [
+   "0x7c1ee865a785de4c00ee90ed86a38489fb8bbab3"
+  ],
+  "event_title": "Liverpool FC vs. Tottenham Hotspur FC",
+  "fill_price": 0.75,
+  "fill_usd_available": 10896.16,
+  "grade": "B",
+  "id": "0x028a8bb3-1-1797702881",
+  "idx": 1,
+  "market_type": "moneyline",
+  "pick": "No draw",
+  "pnl_100": null,
+  "result": null,
+  "source": "live",
+  "sport": "epl",
+  "url": "https://polymarket.com/event/epl-liv-tot-2026-12-19",
+  "venues": {
+   "kalshi": {
+    "ask": 0.75,
+    "ask_size": 47821.83,
+    "fee": 0.0131,
+    "side": "no",
+    "status": "ok",
+    "team": "Tie",
+    "ticker": "KXEPLGAME-26DEC19LFCTOT-TIE",
+    "url": "https://kalshi.com/markets/kxeplgame"
+   },
+   "pmus": {
+    "reason": "no match-winner market",
+    "status": "no_market"
+   }
+  }
+ },
+ {
+  "alerted_at": "2026-12-19T17:59:43.991356+00:00",
+  "cid": "0x0111cf2e45faabcb77c19b29e69dfff60a000000000000000000000000000000",
+  "delay_s": 174,
+  "elite_n": 304,
+  "elite_price": 0.7,
+  "elite_roi": 0.2283,
+  "elite_ts": "2026-12-19T17:56:49+00:00",
+  "elite_usd": 1031.71,
+  "elite_wallets": [
+   "0xc0e4f49b80a2162aa8c1c1ad1bd0867574e3dd38"
+  ],
+  "event_title": "Dota 2: Spirit Academy vs PuckChamp (BO3) - EPL Masters Group B",
+  "fill_price": 0.74,
+  "fill_usd_available": 576.38,
+  "grade": "B",
+  "id": "0x0111cf2e-0-1797703183",
+  "idx": 0,
+  "market_type": "child_moneyline",
+  "pick": "Spirit Academy (Map 2)",
+  "pnl_100": null,
+  "result": null,
+  "source": "live",
+  "sport": "dota2",
+  "url": "https://polymarket.com/event/dota2-spirit1-pckcp-2026-12-19",
+  "venues": {
+   "kalshi": {
+    "ask": 0.75,
+    "ask_size": 92.22,
+    "fee": 0.0131,
+    "status": "ok",
+    "team": "Spirit Academy",
+    "ticker": "KXDOTA2MAP-26DEC191100PCKCPSPIRITAC-2-SPIRITAC",
+    "url": "https://kalshi.com/markets/kxdota2map"
+   },
+   "pmus": {
+    "reason": "404 Client Error: Not Found for url: https://gateway.polymarket.us/v1/events/slug/dota2-spirit1-pckcp-2026-12-19",
+    "status": "not_listed"
    }
   }
  }
