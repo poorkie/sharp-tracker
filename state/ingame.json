@@ -26362,9 +26362,9 @@
   }
  },
  {
-  "alerted_at": "2026-12-19T17:00:29.997437+00:00",
+  "alerted_at": "2026-12-19T17:04:11.583735+00:00",
   "cid": "0x01e6e1f91c57a20c5f2e9e3764c18ccd45000000000000000000000000000000",
-  "delay_s": -5,
+  "delay_s": 217,
   "elite_n": 304,
   "elite_price": 0.6137,
   "elite_roi": 0.2283,
@@ -26374,26 +26374,69 @@
    "0xc0e4f49b80a2162aa8c1c1ad1bd0867574e3dd38"
   ],
   "event_title": "Dota 2: Spirit Academy vs PuckChamp (BO3) - EPL Masters Group B",
-  "fill_price": 0.63,
-  "fill_usd_available": 67.19,
+  "fill_price": 0.72,
+  "fill_usd_available": 626.33,
   "grade": "B",
-  "id": "0x01e6e1f9-0-1797699629",
+  "id": "0x01e6e1f9-0-1797699851",
   "idx": 0,
   "market_type": "child_moneyline",
   "pick": "Spirit Academy (Map 1)",
   "pnl_100": null,
+  "replaced_scan_fill": 0.63,
   "result": null,
+  "source": "live",
   "sport": "dota2",
   "url": "https://polymarket.com/event/dota2-spirit1-pckcp-2026-12-19",
   "venues": {
    "kalshi": {
-    "ask": 0.64,
-    "ask_size": 6.0,
-    "fee": 0.0161,
+    "ask": 0.72,
+    "ask_size": 5.0,
+    "fee": 0.0141,
     "status": "ok",
     "team": "Spirit Academy",
     "ticker": "KXDOTA2MAP-26DEC191100PCKCPSPIRITAC-1-SPIRITAC",
     "url": "https://kalshi.com/markets/kxdota2map"
+   },
+   "pmus": {
+    "reason": "404 Client Error: Not Found for url: https://gateway.polymarket.us/v1/events/slug/dota2-spirit1-pckcp-2026-12-19",
+    "status": "not_listed"
+   }
+  }
+ },
+ {
+  "alerted_at": "2026-12-19T17:09:17.839813+00:00",
+  "cid": "0x0154ffef5b383578fd7d903dac6cf58651000000000000000000000000000000",
+  "delay_s": 231,
+  "elite_n": 304,
+  "elite_price": 0.2944,
+  "elite_roi": 0.2283,
+  "elite_ts": "2026-12-19T17:05:26+00:00",
+  "elite_usd": 225.0,
+  "elite_wallets": [
+   "0xc0e4f49b80a2162aa8c1c1ad1bd0867574e3dd38"
+  ],
+  "event_title": "Dota 2: Spirit Academy vs PuckChamp (BO3) - EPL Masters Group B",
+  "fill_price": 0.16,
+  "fill_usd_available": 13.04,
+  "grade": "B",
+  "id": "0x0154ffef-1-1797700157",
+  "idx": 1,
+  "market_type": "moneyline",
+  "pick": "PuckChamp",
+  "pnl_100": null,
+  "result": null,
+  "source": "live",
+  "sport": "dota2",
+  "url": "https://polymarket.com/event/dota2-spirit1-pckcp-2026-12-19",
+  "venues": {
+   "kalshi": {
+    "ask": 0.16,
+    "ask_size": 95.0,
+    "fee": 0.0094,
+    "status": "ok",
+    "team": "PuckChamp",
+    "ticker": "KXDOTA2GAME-26DEC191100PCKCPSPIRITAC-PCKCP",
+    "url": "https://kalshi.com/markets/kxdota2game"
    },
    "pmus": {
     "reason": "404 Client Error: Not Found for url: https://gateway.polymarket.us/v1/events/slug/dota2-spirit1-pckcp-2026-12-19",
