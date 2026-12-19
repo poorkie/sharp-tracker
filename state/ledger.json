@@ -13039,7 +13039,7 @@
   "alerted_at": "2026-12-18T23:40:20.580416+00:00",
   "book_fair": null,
   "books": [],
-  "close_price": 0.405,
+  "close_price": 0.395,
   "clv": null,
   "condition_id": "0x017e4c993333adc3437e3ab13d3515e20c000000000000000000000000000000",
   "entry_price": 0.405,
@@ -13161,8 +13161,64 @@
  },
  {
   "alerted_at": "2026-12-19T03:40:21.236350+00:00",
-  "book_fair": null,
-  "books": [],
+  "book_fair": 0.3708,
+  "books": [
+   {
+    "book": "LowVig.ag",
+    "price": 171,
+    "prob": 0.369
+   },
+   {
+    "book": "BetOnline.ag",
+    "price": 170,
+    "prob": 0.3704
+   },
+   {
+    "book": "Bovada",
+    "price": 165,
+    "prob": 0.3774
+   },
+   {
+    "book": "BetMGM",
+    "price": 160,
+    "prob": 0.3846
+   },
+   {
+    "book": "Fanatics",
+    "price": 160,
+    "prob": 0.3846
+   },
+   {
+    "book": "DraftKings",
+    "price": 159,
+    "prob": 0.3861
+   },
+   {
+    "book": "Circa Sports",
+    "price": 155,
+    "prob": 0.3922
+   },
+   {
+    "book": "MyBookie.ag",
+    "price": 153,
+    "prob": 0.3953
+   },
+   {
+    "book": "FanDuel",
+    "price": 152,
+    "prob": 0.3968
+   },
+   {
+    "book": "Caesars",
+    "price": 152,
+    "prob": 0.3968
+   },
+   {
+    "book": "BetRivers",
+    "price": 150,
+    "prob": 0.4
+   }
+  ],
   "close_price": 0.355,
   "clv": null,
   "condition_id": "0x01dbc6f8caeb4508eff85f68e2ac86fa47000000000000000000000000000000",
@@ -13174,16 +13230,17 @@
   "id": "0x01dbc6f8-0-1797651621",
   "kind": "ELITE_CONSENSUS",
   "market_type": "moneyline",
-  "max_prob": 0.4149,
+  "max_prob": 0.4289,
   "n_people": 3,
-  "n_wallets": 4,
+  "n_wallets": 5,
   "outcome": "Lakers",
   "outcome_index": 0,
   "pnl_100": null,
   "question": "Lakers vs. Nuggets",
   "result": null,
-  "sharp_usd": 3170.06,
+  "sharp_usd": 6112.52,
   "sport": "nba",
+  "updates": 1,
   "url": "https://polymarket.com/event/nba-lal-den-2026-12-19"
  }
 ]
