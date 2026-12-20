@@ -27495,6 +27495,9 @@
   }
  },
  {
+  "a_at": "2026-12-20T11:35:54.269451+00:00",
+  "a_elites": 3,
+  "a_price": 0.7,
   "alerted_at": "2026-12-20T11:15:42.350897+00:00",
   "cid": "0x01e316e5a56e02fa8d1e12a5c6e22005b3000000000000000000000000000000",
   "delay_s": 213,
@@ -27505,12 +27508,13 @@
   "elite_usd": 543.59,
   "elite_wallets": [
    "0x824978ad8f2aa87ec22da2df99ffbb7d58e0b23a",
-   "0x4f29e103339919c4baaea2a60195cf1c8bb27a7e"
+   "0x4f29e103339919c4baaea2a60195cf1c8bb27a7e",
+   "0x7c1ee865a785de4c00ee90ed86a38489fb8bbab3"
   ],
   "event_title": "Guanzate: Svyatoslav Gulin vs Giorgio Tabacco",
   "fill_price": 0.69,
   "fill_usd_available": 114.68,
-  "grade": "B",
+  "grade": "A",
   "id": "0x01e316e5-1-1797765342",
   "idx": 1,
   "market_type": "moneyline",
@@ -27532,9 +27536,9 @@
   }
  },
  {
-  "alerted_at": "2026-12-20T11:30:39.110829+00:00",
+  "alerted_at": "2026-12-20T11:30:50.238027+00:00",
   "cid": "0x0180f7014b9eb8bdf7fdda5c4c67ab2a7d000000000000000000000000000000",
-  "delay_s": 25,
+  "delay_s": 36,
   "elite_n": 2227,
   "elite_price": 0.58,
   "elite_roi": 0.1231,
@@ -27544,22 +27548,24 @@
    "0xe16d3f2a5807999b358affd9445c3a09e45e5e30"
   ],
   "event_title": "Dota 2: Inner Circle vs Yellow Submarine (BO3) - EPL Masters Group B",
-  "fill_price": 0.55,
-  "fill_usd_available": 53.9,
+  "fill_price": 0.5,
+  "fill_usd_available": 124.63,
   "grade": "B",
-  "id": "0x0180f701-1-1797766239",
+  "id": "0x0180f701-1-1797766250",
   "idx": 1,
   "market_type": "child_moneyline",
   "pick": "Yellow Submarine (Map 2)",
   "pnl_100": null,
+  "replaced_scan_fill": 0.55,
   "result": null,
+  "source": "live",
   "sport": "dota2",
   "url": "https://polymarket.com/event/dota2-ic-yes-2026-12-20",
   "venues": {
    "kalshi": {
-    "ask": 0.54,
-    "ask_size": 4.0,
-    "fee": 0.0174,
+    "ask": 0.6,
+    "ask_size": 100.0,
+    "fee": 0.0168,
     "status": "ok",
     "team": "Yellow Submarine",
     "ticker": "KXDOTA2MAP-26DEC200500YESIC-2-YES",
@@ -27567,6 +27573,87 @@
    },
    "pmus": {
     "reason": "404 Client Error: Not Found for url: https://gateway.polymarket.us/v1/events/slug/dota2-ic-yes-2026-12-20",
+    "status": "not_listed"
+   }
+  }
+ },
+ {
+  "alerted_at": "2026-12-20T11:35:54.269451+00:00",
+  "cid": "0x0173c5d8dafdd703d43c5d0a372dec5977000000000000000000000000000000",
+  "delay_s": 70,
+  "elite_n": 522,
+  "elite_price": 0.33,
+  "elite_roi": 0.5447,
+  "elite_ts": "2026-12-20T11:34:44+00:00",
+  "elite_usd": 579.47,
+  "elite_wallets": [
+   "0x52b7fc8a97df5f18974c06a83909f60c81010aa1"
+  ],
+  "event_title": "Dota 2: Monaspa vs Legends Gaming (BO3) - CIS Battle Group Stage",
+  "fill_price": 0.36,
+  "fill_usd_available": 168.54,
+  "grade": "B",
+  "id": "0x0173c5d8-1-1797766554",
+  "idx": 1,
+  "market_type": "moneyline",
+  "pick": "Legends Gaming",
+  "pnl_100": null,
+  "result": null,
+  "source": "live",
+  "sport": "dota2",
+  "url": "https://polymarket.com/event/dota2-mnsp-legend1-2026-12-20",
+  "venues": {
+   "kalshi": {
+    "ask": 0.34,
+    "ask_size": 16.3,
+    "fee": 0.0157,
+    "status": "ok",
+    "team": "Legends Gaming",
+    "ticker": "KXDOTA2GAME-26DEC200300LEGMNSP-LEG",
+    "url": "https://kalshi.com/markets/kxdota2game"
+   },
+   "pmus": {
+    "reason": "404 Client Error: Not Found for url: https://gateway.polymarket.us/v1/events/slug/dota2-mnsp-legend1-2026-12-20",
+    "status": "not_listed"
+   }
+  }
+ },
+ {
+  "alerted_at": "2026-12-20T11:40:20.466134+00:00",
+  "cid": "0x0104681a88cff86166f3688e914e77c21a000000000000000000000000000000",
+  "delay_s": 186,
+  "elite_n": 370,
+  "elite_price": 0.5,
+  "elite_roi": 0.1192,
+  "elite_ts": "2026-12-20T11:37:14+00:00",
+  "elite_usd": 250.0,
+  "elite_wallets": [
+   "0xc95efab38ca8904f6c8e37409e2c450848afcaf7"
+  ],
+  "event_title": "Dota 2: Rostikfacekid Club vs Stariy Bog Club (BO3) - Winline Star Series Group A",
+  "fill_price": 0.56,
+  "fill_usd_available": 62.72,
+  "grade": "B",
+  "id": "0x0104681a-0-1797766820",
+  "idx": 0,
+  "market_type": "child_moneyline",
+  "pick": "Rostikfacekid Club (Map 2)",
+  "pnl_100": null,
+  "result": null,
+  "sport": "dota2",
+  "url": "https://polymarket.com/event/dota2-rostik-stariy-2026-12-20",
+  "venues": {
+   "kalshi": {
+    "ask": 0.97,
+    "ask_size": 118.0,
+    "fee": 0.002,
+    "status": "ok",
+    "team": "Stariy Bog Club",
+    "ticker": "KXDOTA2MAP-26DEC211100STAGPK-2-STA",
+    "url": "https://kalshi.com/markets/kxdota2map"
+   },
+   "pmus": {
+    "reason": "404 Client Error: Not Found for url: https://gateway.polymarket.us/v1/events/slug/dota2-rostik-stariy-2026-12-20",
     "status": "not_listed"
    }
   }
