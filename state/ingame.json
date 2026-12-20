@@ -28726,8 +28726,8 @@
   "idx": 1,
   "market_type": "child_moneyline",
   "pick": "4Pirates (Map 1)",
-  "pnl_100": null,
-  "result": null,
+  "pnl_100": -100.0,
+  "result": "LOSS",
   "source": "live",
   "sport": "dota2",
   "url": "https://polymarket.com/event/dota2-z10-4p-2026-12-20",
@@ -28736,6 +28736,7 @@
     "ask": 0.33,
     "ask_size": 164.75,
     "fee": 0.0155,
+    "pnl_100": -100.0,
     "status": "ok",
     "team": "4Pirates",
     "ticker": "KXDOTA2MAP-26DEC2012004PZ10-1-4P",
@@ -28745,6 +28746,7 @@
     "ask": 0.32,
     "fee": 0.0207,
     "market": "astatc-dota2-z10-4p-2026-12-20-game1",
+    "pnl_100": -100.0,
     "raw_ask": 0.72,
     "raw_bid": 0.68,
     "side": 1,
@@ -28966,6 +28968,47 @@
     "side": 1,
     "status": "ok",
     "url": "https://polymarket.us/event/dota2-z10-4p-2026-12-20"
+   }
+  }
+ },
+ {
+  "alerted_at": "2026-12-20T19:04:52.852158+00:00",
+  "cid": "0x0178a2f1e1886302820f665dec40ee08be000000000000000000000000000000",
+  "delay_s": 65,
+  "elite_n": 370,
+  "elite_price": 0.52,
+  "elite_roi": 0.1192,
+  "elite_ts": "2026-12-20T19:03:47+00:00",
+  "elite_usd": 289.29,
+  "elite_wallets": [
+   "0xc95efab38ca8904f6c8e37409e2c450848afcaf7"
+  ],
+  "event_title": "Dota 2: Daxak Club vs Koma Club (BO3) - Winline Star Series Group B",
+  "fill_price": 0.59,
+  "fill_usd_available": 59.0,
+  "grade": "B",
+  "id": "0x0178a2f1-0-1797793492",
+  "idx": 0,
+  "market_type": "moneyline",
+  "pick": "Daxak Club",
+  "pnl_100": null,
+  "result": null,
+  "source": "live",
+  "sport": "dota2",
+  "url": "https://polymarket.com/event/dota2-daxakc-kc-2026-12-20",
+  "venues": {
+   "kalshi": {
+    "ask": 0.45,
+    "ask_size": 4.0,
+    "fee": 0.0173,
+    "status": "ok",
+    "team": "Stariy Bog Club",
+    "ticker": "KXDOTA2GAME-26DEC211100STAGPK-STA",
+    "url": "https://kalshi.com/markets/kxdota2game"
+   },
+   "pmus": {
+    "reason": "404 Client Error: Not Found for url: https://gateway.polymarket.us/v1/events/slug/dota2-daxakc-kc-2026-12-20",
+    "status": "not_listed"
    }
   }
  }
