@@ -22,7 +22,7 @@ An order names an outcome, a price and a quantity. A trading key signs it. The o
 | `POST /v3/orders/batch` | `trading` | `place` | `1 /order` | 201 400 422 |
 | `DELETE /v3/orders/{id}` | `trading` | `cancel` | `1 /request` | 200 |
 | `DELETE /v3/orders/batch` | `trading` | `cancel` | `1 /order` | 200 207 404 |
-| `DELETE /v3/orders` | `trading` | `cancel` | `1 /request` | 200 |
+| `DELETE /v3/orders` | `trading` | `cancel` | `1 + 1 /order`, `64 + 1 /order` unfiltered | 200 |
 | `GET /v3/orders` `GET /v3/orders/{id}` | `any` | `read` | `1 /request` | 200 |
 
 `GET /v3/orders` with a `status` other than `OPEN` spends the `history` throttle instead, and a larger page costs more.
@@ -143,10 +143,19 @@ sequenceDiagram
 | Accepted and queued | Resting — that is the `open` event |
 | — | Accepted by the engine — a `reject` event can still follow, with no HTTP status |
 | — | Readable — `GET /v3/orders/{id}` can 404 until the replica catches up |
+| — | Kept — a restart can drop the order before we act on it, with no event |
+
+If we restart after we queue your order and before we act on it, we drop the order. No `open`, `fill`, or `reject` follows. A restart can drop some orders of a batch and not others.
+
+If the private stream sends none of the three for an order, [read your orders](#read) before you place it again.
 
 ## Cancel
 
-A `200` means the exchange queued the cancel. The `cancel` event on the private stream confirms that the order left the book. A batch cancel can cancel some orders and not others:
+A `200` means the exchange queued the cancel. The `cancel` event on the private stream confirms that the order left the book.
+
+A restart can drop a queued cancel too, and the order keeps resting. If no `cancel` event arrives, send the cancel again. A resend is safe.
+
+A batch cancel can cancel some orders and not others:
 
 ```json 207 theme={"dark"}
 {
@@ -157,6 +166,10 @@ A `200` means the exchange queued the cancel. The `cancel` event on the private 
   ]
 }
 ```
+
+### Cancel by scope
+
+`DELETE /v3/orders` takes `event`, `market` and `outcome` together only when they agree: the `market` must belong to the `event`, and the `outcome` to the `market`, or nothing is canceled.
 
 ## No amend
 

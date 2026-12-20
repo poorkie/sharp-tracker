@@ -44,7 +44,7 @@
         "description": "The reply to one accepted request. Any server message that carries a\n`nonce` is the reply to the request that sent that nonce."
       },
       "AckBody": {
-        "description": "An ack's body, keyed by operation: `unsubscribed` lists each dropped\nsubject, `status` the current subscriptions, `markets` and `events` one\ncatalog page, `event` one event, `locks` the locked events and markets, `placed` each accepted order, `canceled` an id batch's result,\nand `canceled_all` the count a scope cancel queued. A subscribe replies with\na [`WsSnapshot`](crate::WsSnapshot) instead.",
+        "description": "An ack's body, keyed by operation: `unsubscribed` lists each dropped\nsubject, `status` the current subscriptions, `markets` and `events` one\ncatalog page, `event` one event, `locks` the locked events and markets, `placed` each accepted order, `canceled` an id batch's result,\nand `canceled_all` the count a scope cancel queued. A subscribe replies with\na [`WsSnapshot`] instead.",
         "oneOf": [
           {
             "properties": {
@@ -12562,7 +12562,7 @@
     },
     "/v3/orders": {
       "delete": {
-        "description": "| | |\n| --- | --- |\n| **Key** | `trading` |\n| **Throttle** | `cancel` |\n| **Cost** | `1 /request` |\n| **Answers** | <span class=\"st st-ok\">200</span> <span class=\"st st-warn\">400</span> <span class=\"st st-warn\">401</span> <span class=\"st st-warn\">403</span> <span class=\"st st-hold\">423</span> <span class=\"st st-hold\">429</span> <span class=\"st st-bad\">503</span> <span class=\"st st-bad\">504</span> |\n| **Idempotent** | `true` |",
+        "description": "| | |\n| --- | --- |\n| **Key** | `trading` |\n| **Throttle** | `cancel` |\n| **Cost** | `64 + 1 /order` unfiltered, `1 + 1 /order` filtered |\n| **Answers** | <span class=\"st st-ok\">200</span> <span class=\"st st-warn\">400</span> <span class=\"st st-warn\">401</span> <span class=\"st st-warn\">403</span> <span class=\"st st-hold\">423</span> <span class=\"st st-hold\">429</span> <span class=\"st st-bad\">503</span> <span class=\"st st-bad\">504</span> |\n| **Idempotent** | `true` |",
         "operationId": "cancelAll",
         "parameters": [
           {
