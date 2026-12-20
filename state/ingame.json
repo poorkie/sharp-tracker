@@ -28419,8 +28419,8 @@
   "idx": 1,
   "market_type": "moneyline",
   "pick": "Stariy bog Team",
-  "pnl_100": null,
-  "result": null,
+  "pnl_100": -100.0,
+  "result": "LOSS",
   "source": "live",
   "sport": "dota2",
   "url": "https://polymarket.com/event/dota2-st1-sbt-2026-12-20",
@@ -28429,6 +28429,7 @@
     "ask": 0.52,
     "ask_size": 23.08,
     "fee": 0.0175,
+    "pnl_100": -100.0,
     "status": "ok",
     "team": "Stray Team",
     "ticker": "KXDOTA2GAME-26DEC200500SBTST-ST",
@@ -28785,6 +28786,47 @@
    },
    "pmus": {
     "reason": "404 Client Error: Not Found for url: https://gateway.polymarket.us/v1/events/slug/dota2-daxakc-kc-2026-12-20",
+    "status": "not_listed"
+   }
+  }
+ },
+ {
+  "alerted_at": "2026-12-20T18:04:20.554741+00:00",
+  "cid": "0x01ee81020989f023fc2a9f2d86d0807c46000000000000000000000000000000",
+  "delay_s": 41,
+  "elite_n": 304,
+  "elite_price": 0.48,
+  "elite_roi": 0.2283,
+  "elite_ts": "2026-12-20T18:03:39+00:00",
+  "elite_usd": 421.96,
+  "elite_wallets": [
+   "0xc0e4f49b80a2162aa8c1c1ad1bd0867574e3dd38"
+  ],
+  "event_title": "Dota 2: HULIGANI vs casinOK (BO3) - EPL Masters Group A",
+  "fill_price": 0.44,
+  "fill_usd_available": 289.13,
+  "grade": "B",
+  "id": "0x01ee8102-1-1797789860",
+  "idx": 1,
+  "market_type": "child_moneyline",
+  "pick": "casinOK (Map 1)",
+  "pnl_100": null,
+  "result": null,
+  "source": "live",
+  "sport": "dota2",
+  "url": "https://polymarket.com/event/dota2-huliga-cok-2026-12-20",
+  "venues": {
+   "kalshi": {
+    "ask": 0.54,
+    "ask_size": 210.0,
+    "fee": 0.0174,
+    "status": "ok",
+    "team": "casinOK",
+    "ticker": "KXDOTA2MAP-26DEC201100COKHUL-1-COK",
+    "url": "https://kalshi.com/markets/kxdota2map"
+   },
+   "pmus": {
+    "reason": "404 Client Error: Not Found for url: https://gateway.polymarket.us/v1/events/slug/dota2-huliga-cok-2026-12-20",
     "status": "not_listed"
    }
   }
