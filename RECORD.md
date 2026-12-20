@@ -1,6 +1,6 @@
 # Sharp Tracker: graded record
 
-Updated 2026-12-20 15:30 UTC. Every alert is logged at the price when it fired and graded automatically, losses included. CLV = price at game start minus alert price; consistently positive CLV is the strongest sign of real edge.
+Updated 2026-12-20 15:40 UTC. Every alert is logged at the price when it fired and graded automatically, losses included. CLV = price at game start minus alert price; consistently positive CLV is the strongest sign of real edge.
 
 ## Overall
 | | Record | Units ($100 = 1u) | ROI | Avg CLV | Beat close | Pending |
@@ -32,7 +32,7 @@ Updated 2026-12-20 15:30 UTC. Every alert is logged at the price when it fired a
 | 2026-12-20 14:40 | NFL | [Over 44.5: Dolphins vs. Packers](https://polymarket.com/event/nfl-mia-gb-2026-12-20) | 0.47 | 0.51 | – | 4 / $48,013 | pending |
 | 2026-12-20 09:30 | EPL | [Arsenal FC -1.5: Arsenal FC vs. Manchester United FC - More Markets](https://polymarket.com/event/epl-ars-mun-2026-12-20-more-markets) | 0.47 | 0.47 | – | 6 / $10,219 | pending |
 | 2026-12-20 06:20 | NBA | [Nets: Wizards vs. Nets](https://polymarket.com/event/nba-was-bkn-2026-12-20) | 0.56 | 0.56 | 57% | 3 / $3,292 | pending |
-| 2026-12-20 01:40 | EPL | [Manchester United FC not to win: Arsenal FC vs. Manchester United FC](https://polymarket.com/event/epl-ars-mun-2026-12-20) | 0.86 | 0.88 | 87% | 10 / $40,511 | pending |
+| 2026-12-20 01:40 | EPL | [Manchester United FC not to win: Arsenal FC vs. Manchester United FC](https://polymarket.com/event/epl-ars-mun-2026-12-20) | 0.86 | 0.86 | 87% | 10 / $40,511 | pending |
 | 2026-12-20 01:10 | NHL | [Over 6.5: San Jose Sharks vs. Vancouver Canucks](https://polymarket.com/event/nhl-sj-van-2026-12-19) | 0.55 | 0.54 | – | 3 / $4,729 | LOSS (-100) |
 | 2026-12-19 23:50 | NFL | [Bears +1.5: Bears vs. Bills](https://polymarket.com/event/nfl-chi-buf-2026-12-20) | 0.40 | 0.40 | – | 3 / $2,207 | LOSS (-100) |
 | 2026-12-19 23:30 | NBA | [Over 218.5: Magic vs. Hawks](https://polymarket.com/event/nba-orl-atl-2026-12-19) | 0.47 | 0.48 | – | 4 / $69,459 | LOSS (-100) |
