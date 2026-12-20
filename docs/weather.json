@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T01:31:45.315417+00:00",
+ "updated": "2026-12-20T04:52:25.833129+00:00",
  "rules": {
   "wind": 15.0,
   "rain": 0.05,
@@ -141,13 +141,13 @@
    "move": 3.3
   },
   "Outdoor, calm (comparison)": {
-   "n": 15,
-   "pending": 15,
-   "under_hit": 0.4,
-   "hold": -0.2363,
-   "sell": -0.1272,
-   "half": -0.1818,
-   "move": 0.57
+   "n": 16,
+   "pending": 14,
+   "under_hit": 0.375,
+   "hold": -0.2841,
+   "sell": -0.128,
+   "half": -0.206,
+   "move": 0.58
   },
   "Indoor (comparison)": {
    "n": 2,
@@ -160,6 +160,35 @@
   }
  },
  "graded": [
+  {
+   "event": "KXNFLTOTAL-26DEC19CHIBUF",
+   "kind": "first",
+   "sport": "nfl",
+   "game": "CHI @ BUF",
+   "venue": "Highmark Stadium",
+   "indoor": false,
+   "kickoff": "2026-12-20T01:20Z",
+   "logged_at": "2026-12-14T15:01:27.556916+00:00",
+   "days_out": 5.4,
+   "forecast": {
+    "wind": 6.4,
+    "gust": 15.33,
+    "rain": 0.0,
+    "snow": 0.0,
+    "temp": 28.3
+   },
+   "bad": false,
+   "why": "",
+   "ticker": "KXNFLTOTAL-26DEC19CHIBUF-56",
+   "strike": 55.5,
+   "total_in": 55.2,
+   "cost": 0.5375,
+   "exit": 0.4625,
+   "total_out": 56.0,
+   "result": "LOSS",
+   "points": null,
+   "exit_at": "2026-12-20T00:21:50.559888+00:00"
+  },
   {
    "event": "KXNFLTOTAL-26DEC19SEAPHI",
    "kind": "first",
