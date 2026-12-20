@@ -1,6 +1,6 @@
 # Sharp Tracker: graded record
 
-Updated 2026-12-20 12:40 UTC. Every alert is logged at the price when it fired and graded automatically, losses included. CLV = price at game start minus alert price; consistently positive CLV is the strongest sign of real edge.
+Updated 2026-12-20 12:50 UTC. Every alert is logged at the price when it fired and graded automatically, losses included. CLV = price at game start minus alert price; consistently positive CLV is the strongest sign of real edge.
 
 ## Overall
 | | Record | Units ($100 = 1u) | ROI | Avg CLV | Beat close | Pending |
@@ -38,7 +38,7 @@ Updated 2026-12-20 12:40 UTC. Every alert is logged at the price when it fired a
 | 2026-12-19 23:10 | NBA | [Hawks -4.5: Magic vs. Hawks](https://polymarket.com/event/nba-orl-atl-2026-12-19) | 0.47 | 0.47 | – | 3 / $50,514 | WIN (+111) |
 | 2026-12-19 22:10 | NBA | [Hornets: Trail Blazers vs. Hornets](https://polymarket.com/event/nba-por-cha-2026-12-19) | 0.39 | 0.41 | 40% | 5 / $7,491 | LOSS (-100) |
 | 2026-12-19 20:10 | NHL | [Edmonton Oilers: Utah vs. Edmonton Oilers](https://polymarket.com/event/nhl-utah-edm-2026-12-19) | 0.51 | 0.52 | 52% | 3 / $4,082 | WIN (+98) |
-| 2026-12-19 18:50 | EPL | [Crystal Palace FC not to win: Sunderland AFC vs. Crystal Palace FC](https://polymarket.com/event/epl-sun-cry-2026-12-20) | 0.69 | 0.69 | 69% | 4 / $28,398 | pending |
+| 2026-12-19 18:50 | EPL | [Crystal Palace FC not to win: Sunderland AFC vs. Crystal Palace FC](https://polymarket.com/event/epl-sun-cry-2026-12-20) | 0.69 | 0.67 | 69% | 4 / $28,398 | pending |
 | 2026-12-19 16:30 | EPL | [Over 3.5: Liverpool FC vs. Tottenham Hotspur FC - More Markets](https://polymarket.com/event/epl-liv-tot-2026-12-19-more-markets) | 0.46 | 0.47 | – | 5 / $12,197 | LOSS (-100) |
 | 2026-12-19 13:10 | EPL | [Over 3.5: Manchester City FC vs. Hull City AFC - More Markets](https://polymarket.com/event/epl-mac-hul-2026-12-19-more-markets) | 0.45 | 0.49 | – | 5 / $9,445 | LOSS (-100) |
 | 2026-12-19 03:40 | NBA | [Lakers: Lakers vs. Nuggets](https://polymarket.com/event/nba-lal-den-2026-12-19) | 0.39 | 0.33 | 37% | 5 / $6,113 | WIN (+160) |
