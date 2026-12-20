@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T21:31:58.447332+00:00",
+ "updated": "2026-12-20T21:51:23.194505+00:00",
  "rules": {
   "wind": 15.0,
   "rain": 0.05,
@@ -106,13 +106,13 @@
    "move": 3.3
   },
   "Outdoor, calm (comparison)": {
-   "n": 20,
-   "pending": 12,
-   "under_hit": 0.35,
-   "hold": -0.3342,
-   "sell": -0.1242,
-   "half": -0.2292,
-   "move": 0.53
+   "n": 21,
+   "pending": 11,
+   "under_hit": 0.381,
+   "hold": -0.2739,
+   "sell": -0.1251,
+   "half": -0.1995,
+   "move": 0.55
   },
   "Indoor (comparison)": {
    "n": 3,
@@ -151,6 +151,35 @@
    "exit": 0.4228,
    "total_out": 43.6,
    "result": "LOSS",
+   "points": null,
+   "exit_at": "2026-12-20T17:02:18.313155+00:00"
+  },
+  {
+   "event": "KXNFLTOTAL-26DEC20BALPIT",
+   "kind": "first",
+   "sport": "nfl",
+   "game": "BAL @ PIT",
+   "venue": "Acrisure Stadium",
+   "indoor": false,
+   "kickoff": "2026-12-20T18:00Z",
+   "logged_at": "2026-12-15T15:01:36.152223+00:00",
+   "days_out": 5.1,
+   "forecast": {
+    "wind": 8.75,
+    "gust": 18.4,
+    "rain": 0.0,
+    "snow": 0.0,
+    "temp": 41.9
+   },
+   "bad": false,
+   "why": "",
+   "ticker": "KXNFLTOTAL-26DEC20BALPIT-39",
+   "strike": 38.5,
+   "total_in": 38.7,
+   "cost": 0.5175,
+   "exit": 0.4426,
+   "total_out": 39.6,
+   "result": "WIN",
    "points": null,
    "exit_at": "2026-12-20T17:02:18.313155+00:00"
   },
