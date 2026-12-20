@@ -1,18 +1,18 @@
 # Sharp Tracker: graded record
 
-Updated 2026-12-20 22:50 UTC. Every alert is logged at the price when it fired and graded automatically, losses included. CLV = price at game start minus alert price; consistently positive CLV is the strongest sign of real edge.
+Updated 2026-12-20 23:00 UTC. Every alert is logged at the price when it fired and graded automatically, losses included. CLV = price at game start minus alert price; consistently positive CLV is the strongest sign of real edge.
 
 ## Overall
 | | Record | Units ($100 = 1u) | ROI | Avg CLV | Beat close | Pending |
 |---|---|---|---|---|---|---|
-| All alerts | 124-117 | +0.33u | +0.1% | -0.1¢ | 36% | 3 |
+| All alerts | 125-117 | +1.10u | +0.5% | -0.1¢ | 36% | 2 |
 
 ## By signal
 | | Record | Units ($100 = 1u) | ROI | Avg CLV | Beat close | Pending |
 |---|---|---|---|---|---|---|
 | CONSENSUS | 5-5 | -1.90u | -19.0% | +0.4¢ | 30% | 0 |
 | ELITE | 0-3 | -3.00u | -100.0% | -1.3¢ | 33% | 0 |
-| ELITE_CONSENSUS | 119-109 | +5.23u | +2.3% | -0.1¢ | 36% | 3 |
+| ELITE_CONSENSUS | 120-109 | +6.00u | +2.6% | -0.1¢ | 36% | 2 |
 
 ## By sport
 | | Record | Units ($100 = 1u) | ROI | Avg CLV | Beat close | Pending |
@@ -22,7 +22,7 @@ Updated 2026-12-20 22:50 UTC. Every alert is logged at the price when it fired a
 | CFB | 1-0 | +1.60u | +159.7% | +4.0¢ | 100% | 0 |
 | DOTA2 | 1-4 | -3.54u | -70.8% | -0.2¢ | 0% | 0 |
 | EPL | 4-5 | -1.97u | -21.9% | +0.8¢ | 56% | 0 |
-| NBA | 78-67 | +9.48u | +6.5% | -0.1¢ | 44% | 1 |
+| NBA | 79-67 | +10.25u | +7.0% | -0.2¢ | 44% | 0 |
 | NFL | 19-20 | -3.91u | -10.0% | +0.1¢ | 28% | 1 |
 | NHL | 18-18 | -1.21u | -3.4% | -0.6¢ | 11% | 0 |
 
@@ -35,7 +35,7 @@ Updated 2026-12-20 22:50 UTC. Every alert is logged at the price when it fired a
 | 2026-12-20 16:10 | EPL | [Under 2.5: Arsenal FC vs. Manchester United FC - More Markets](https://polymarket.com/event/epl-ars-mun-2026-12-20-more-markets) | 0.32 | 0.32 | – | 6 / $5,200 | LOSS (-100) |
 | 2026-12-20 14:40 | NFL | [Over 44.5: Dolphins vs. Packers](https://polymarket.com/event/nfl-mia-gb-2026-12-20) | 0.47 | 0.52 | – | 4 / $48,013 | LOSS (-100) |
 | 2026-12-20 09:30 | EPL | [Arsenal FC -1.5: Arsenal FC vs. Manchester United FC - More Markets](https://polymarket.com/event/epl-ars-mun-2026-12-20-more-markets) | 0.47 | 0.47 | – | 9 / $15,517 | LOSS (-100) |
-| 2026-12-20 06:20 | NBA | [Nets: Wizards vs. Nets](https://polymarket.com/event/nba-was-bkn-2026-12-20) | 0.56 | 0.52 | 57% | 3 / $3,292 | pending |
+| 2026-12-20 06:20 | NBA | [Nets: Wizards vs. Nets](https://polymarket.com/event/nba-was-bkn-2026-12-20) | 0.56 | 0.52 | 57% | 3 / $3,292 | WIN (+77) |
 | 2026-12-20 01:40 | EPL | [Manchester United FC not to win: Arsenal FC vs. Manchester United FC](https://polymarket.com/event/epl-ars-mun-2026-12-20) | 0.86 | 0.88 | 87% | 10 / $62,373 | WIN (+16) |
 | 2026-12-20 01:10 | NHL | [Over 6.5: San Jose Sharks vs. Vancouver Canucks](https://polymarket.com/event/nhl-sj-van-2026-12-19) | 0.55 | 0.54 | – | 3 / $4,729 | LOSS (-100) |
 | 2026-12-19 23:50 | NFL | [Bears +1.5: Bears vs. Bills](https://polymarket.com/event/nfl-chi-buf-2026-12-20) | 0.40 | 0.40 | – | 3 / $2,207 | LOSS (-100) |
