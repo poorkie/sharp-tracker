@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T00:32:07.873089+00:00",
+ "updated": "2026-12-20T01:31:45.315417+00:00",
  "rules": {
   "wind": 15.0,
   "rain": 0.05,
@@ -141,13 +141,13 @@
    "move": 3.3
   },
   "Outdoor, calm (comparison)": {
-   "n": 14,
-   "pending": 16,
-   "under_hit": 0.429,
-   "hold": -0.1818,
-   "sell": -0.1287,
-   "half": -0.1553,
-   "move": 0.58
+   "n": 15,
+   "pending": 15,
+   "under_hit": 0.4,
+   "hold": -0.2363,
+   "sell": -0.1272,
+   "half": -0.1818,
+   "move": 0.57
   },
   "Indoor (comparison)": {
    "n": 2,
@@ -160,6 +160,35 @@
   }
  },
  "graded": [
+  {
+   "event": "KXNFLTOTAL-26DEC19SEAPHI",
+   "kind": "first",
+   "sport": "nfl",
+   "game": "SEA @ PHI",
+   "venue": "Lincoln Financial Field",
+   "indoor": false,
+   "kickoff": "2026-12-19T22:00Z",
+   "logged_at": "2026-12-14T15:01:27.556916+00:00",
+   "days_out": 5.3,
+   "forecast": {
+    "wind": 2.73,
+    "gust": 4.33,
+    "rain": 0.0,
+    "snow": 0.0,
+    "temp": 40.75
+   },
+   "bad": false,
+   "why": "",
+   "ticker": "KXNFLTOTAL-26DEC19SEAPHI-40",
+   "strike": 39.5,
+   "total_in": 39.6,
+   "cost": 0.5175,
+   "exit": 0.4625,
+   "total_out": 40.0,
+   "result": "LOSS",
+   "points": null,
+   "exit_at": "2026-12-19T21:02:18.371264+00:00"
+  },
   {
    "event": "KXNCAAFTOTAL-26DEC19BSUTEX",
    "kind": "first",
