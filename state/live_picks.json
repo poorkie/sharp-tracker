@@ -20680,5 +20680,82 @@
     "status": "no_market"
    }
   }
+ },
+ {
+  "alerted_at": "2026-12-20T14:27:27.452646+00:00",
+  "cid": "0x01652ea84b9198f2633a9a600dcb54a469000000000000000000000000000000",
+  "delay_s": 192,
+  "elite_n": 522,
+  "elite_price": 0.57,
+  "elite_roi": 0.1121,
+  "elite_ts": "2026-12-20T14:24:15+00:00",
+  "elite_usd": 359.1,
+  "elite_wallets": [
+   "0x7c1ee865a785de4c00ee90ed86a38489fb8bbab3"
+  ],
+  "event_title": "Blumenau: Oriol Roca Batalla vs Nicolas Kicker",
+  "fill_price": 0.63,
+  "fill_usd_available": 890.0,
+  "grade": "B",
+  "id": "0x01652ea8-0-1797776847",
+  "idx": 0,
+  "market_type": "moneyline",
+  "pick": "Oriol Roca Batalla",
+  "pnl_100": null,
+  "result": null,
+  "source": "live",
+  "sport": "atp",
+  "url": "https://polymarket.com/event/atp-batalla-kicker-2026-12-20",
+  "venues": {
+   "kalshi": {
+    "reason": "game not found open on Kalshi",
+    "status": "no_match"
+   },
+   "pmus": {
+    "reason": "404 Client Error: Not Found for url: https://gateway.polymarket.us/v1/events/slug/atp-batalla-kicker-2026-12-20",
+    "status": "not_listed"
+   }
+  }
+ },
+ {
+  "alerted_at": "2026-12-20T14:27:27.452646+00:00",
+  "cid": "0x012d77812fb6ed0974b74c0350a7ec0eef000000000000000000000000000000",
+  "delay_s": 7,
+  "elite_n": 370,
+  "elite_price": 0.25,
+  "elite_roi": 0.1192,
+  "elite_ts": "2026-12-20T14:27:20+00:00",
+  "elite_usd": 245.14,
+  "elite_wallets": [
+   "0xc95efab38ca8904f6c8e37409e2c450848afcaf7"
+  ],
+  "event_title": "Dota 2: Stray Team vs Stariy bog Team (BO3) - 1win Streamers League #4 Playoffs",
+  "fill_price": 0.12,
+  "fill_usd_available": 1.8,
+  "grade": "B",
+  "id": "0x012d7781-0-1797776847",
+  "idx": 0,
+  "market_type": "child_moneyline",
+  "pick": "Stray Team (Map 1)",
+  "pnl_100": null,
+  "result": null,
+  "source": "live",
+  "sport": "dota2",
+  "url": "https://polymarket.com/event/dota2-st1-sbt-2026-12-20",
+  "venues": {
+   "kalshi": {
+    "ask": 0.34,
+    "ask_size": 124.91,
+    "fee": 0.0157,
+    "status": "ok",
+    "team": "Stray Team",
+    "ticker": "KXDOTA2MAP-26DEC200500SBTST-1-ST",
+    "url": "https://kalshi.com/markets/kxdota2map"
+   },
+   "pmus": {
+    "reason": "404 Client Error: Not Found for url: https://gateway.polymarket.us/v1/events/slug/dota2-st1-sbt-2026-12-20",
+    "status": "not_listed"
+   }
+  }
  }
 ]
