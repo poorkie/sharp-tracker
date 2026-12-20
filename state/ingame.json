@@ -27924,9 +27924,9 @@
   }
  },
  {
-  "alerted_at": "2026-12-20T14:10:22.378916+00:00",
+  "alerted_at": "2026-12-20T14:12:18.453258+00:00",
   "cid": "0x02e623016a649a2041cf0e242c2f001735000300000000000000000000000100",
-  "delay_s": 22,
+  "delay_s": 138,
   "elite_n": 38,
   "elite_price": 0.84,
   "elite_roi": 0.2167,
@@ -27937,20 +27937,22 @@
   ],
   "event_title": "Brighton & Hove Albion FC vs. Ipswich Town FC",
   "fill_price": 0.84,
-  "fill_usd_available": 5477.63,
+  "fill_usd_available": 5382.85,
   "grade": "B",
-  "id": "0x02e62301-1-1797775822",
+  "id": "0x02e62301-1-1797775938",
   "idx": 1,
   "market_type": "moneyline",
   "pick": "No draw",
   "pnl_100": null,
+  "replaced_scan_fill": 0.84,
   "result": null,
+  "source": "live",
   "sport": "epl",
   "url": "https://polymarket.com/event/epl-bri-ips-2026-12-20",
   "venues": {
    "kalshi": {
     "ask": 0.85,
-    "ask_size": 568.05,
+    "ask_size": 49731.76,
     "fee": 0.0089,
     "side": "no",
     "status": "ok",
@@ -27961,6 +27963,48 @@
    "pmus": {
     "reason": "404 Client Error: Not Found for url: https://gateway.polymarket.us/v1/events/slug/epl-bri-ips-2026-12-20",
     "status": "not_listed"
+   }
+  }
+ },
+ {
+  "alerted_at": "2026-12-20T14:17:22.483242+00:00",
+  "cid": "0x02acb99e3b7da8645b1051df3073694b87000300000000000000000000000100",
+  "delay_s": 272,
+  "elite_n": 82,
+  "elite_price": 0.31,
+  "elite_roi": 0.3393,
+  "elite_ts": "2026-12-20T14:12:50+00:00",
+  "elite_usd": 379.49,
+  "elite_wallets": [
+   "0x2559b5bae55fc693e15896e816aae2761d8eb2e3"
+  ],
+  "event_title": "Nottingham Forest FC vs. Everton FC",
+  "fill_price": 0.31,
+  "fill_usd_available": 4726.61,
+  "grade": "B",
+  "id": "0x02acb99e-0-1797776242",
+  "idx": 0,
+  "market_type": "moneyline",
+  "pick": "Draw",
+  "pnl_100": null,
+  "result": null,
+  "source": "live",
+  "sport": "epl",
+  "url": "https://polymarket.com/event/epl-not-eve-2026-12-20",
+  "venues": {
+   "kalshi": {
+    "ask": 0.31,
+    "ask_size": 33200.89,
+    "fee": 0.015,
+    "side": "yes",
+    "status": "ok",
+    "team": "Tie",
+    "ticker": "KXEPLGAME-26DEC20NFOEVE-TIE",
+    "url": "https://kalshi.com/markets/kxeplgame"
+   },
+   "pmus": {
+    "reason": "no match-winner market",
+    "status": "no_market"
    }
   }
  }
