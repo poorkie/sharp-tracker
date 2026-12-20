@@ -1,18 +1,18 @@
 # Sharp Tracker: graded record
 
-Updated 2026-12-20 23:20 UTC. Every alert is logged at the price when it fired and graded automatically, losses included. CLV = price at game start minus alert price; consistently positive CLV is the strongest sign of real edge.
+Updated 2026-12-20 23:30 UTC. Every alert is logged at the price when it fired and graded automatically, losses included. CLV = price at game start minus alert price; consistently positive CLV is the strongest sign of real edge.
 
 ## Overall
 | | Record | Units ($100 = 1u) | ROI | Avg CLV | Beat close | Pending |
 |---|---|---|---|---|---|---|
-| All alerts | 125-117 | +1.10u | +0.5% | -0.1¢ | 36% | 2 |
+| All alerts | 125-117 | +1.10u | +0.5% | -0.1¢ | 36% | 3 |
 
 ## By signal
 | | Record | Units ($100 = 1u) | ROI | Avg CLV | Beat close | Pending |
 |---|---|---|---|---|---|---|
 | CONSENSUS | 5-5 | -1.90u | -19.0% | +0.4¢ | 30% | 0 |
 | ELITE | 0-3 | -3.00u | -100.0% | -1.3¢ | 33% | 0 |
-| ELITE_CONSENSUS | 120-109 | +6.00u | +2.6% | -0.1¢ | 36% | 2 |
+| ELITE_CONSENSUS | 120-109 | +6.00u | +2.6% | -0.1¢ | 36% | 3 |
 
 ## By sport
 | | Record | Units ($100 = 1u) | ROI | Avg CLV | Beat close | Pending |
@@ -24,11 +24,12 @@ Updated 2026-12-20 23:20 UTC. Every alert is logged at the price when it fired a
 | EPL | 4-5 | -1.97u | -21.9% | +0.8¢ | 56% | 0 |
 | NBA | 79-67 | +10.25u | +7.0% | -0.2¢ | 44% | 0 |
 | NFL | 19-20 | -3.91u | -10.0% | +0.1¢ | 28% | 1 |
-| NHL | 18-18 | -1.21u | -3.4% | -0.6¢ | 11% | 0 |
+| NHL | 18-18 | -1.21u | -3.4% | -0.6¢ | 11% | 1 |
 
 ## Last 50 alerts
 | Alerted (UTC) | Sport | Pick | Entry | Close | Books fair | Sharps | Result |
 |---|---|---|---|---|---|---|---|
+| 2026-12-20 23:30 | NHL | [Edmonton Oilers: Anaheim Ducks vs. Edmonton Oilers](https://polymarket.com/event/nhl-ana-edm-2026-12-20) | 0.56 | 0.56 | 57% | 4 / $11,139 | pending |
 | 2026-12-20 21:17 | NFL | [Raiders: Broncos vs. Raiders](https://polymarket.com/event/nfl-den-lv-2026-12-20) | 0.26 | 0.27 | 28% | 3 / $16,621 | pending |
 | 2026-12-20 18:10 | CBB | [Under 142.5: UC Irvine Anteaters vs. Hawaii Rainbow Warriors](https://polymarket.com/event/cbb-ucirv-hawaii-2026-12-20) | 0.51 | 0.55 | – | 3 / $2,440 | pending |
 | 2026-12-20 17:50 | NFL | [Titans -2.5: Colts vs. Titans](https://polymarket.com/event/nfl-ind-ten-2026-12-20) | 0.47 | 0.47 | – | 4 / $3,536 | WIN (+111) |
@@ -78,4 +79,3 @@ Updated 2026-12-20 23:20 UTC. Every alert is logged at the price when it fired a
 | 2026-12-16 01:30 | NHL | [Utah: Islanders vs. Utah](https://polymarket.com/event/nhl-nyi-utah-2026-12-15) | 0.51 | 0.51 | 51% | 3 / $5,386 | LOSS (-100) |
 | 2026-12-16 00:40 | NBA | [Under 221.5: Spurs vs. Cavaliers](https://polymarket.com/event/nba-sas-cle-2026-12-15) | 0.47 | 0.46 | – | 3 / $48,880 | LOSS (-100) |
 | 2026-12-16 00:30 | NBA | [Spurs -4.5: Spurs vs. Cavaliers](https://polymarket.com/event/nba-sas-cle-2026-12-15) | 0.51 | 0.47 | – | 3 / $2,809 | LOSS (-100) |
-| 2026-12-16 00:20 | NHL | [Kraken: Kraken vs. Predators](https://polymarket.com/event/nhl-sea-nsh-2026-12-15) | 0.33 | 0.33 | 34% | 3 / $4,011 | WIN (+208) |
