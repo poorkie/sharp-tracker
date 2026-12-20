@@ -27847,11 +27847,13 @@
   "elite_price": 0.62,
   "elite_roi": 0.2167,
   "elite_ts": "2026-12-20T14:05:38+00:00",
-  "elite_usd": 1966.59,
+  "elite_usd": 3268.17,
   "elite_wallets": [
    "0x0346afae2603313d2bbee96b628536c8cbe352a5",
    "0x051adea0d16c85df8a8a9c7e400e0655905d1db9",
-   "0x52d93dcf81444f793dda7fedc370f7a35101fb1a"
+   "0x52d93dcf81444f793dda7fedc370f7a35101fb1a",
+   "0x2d6ac4f70307102ac46e9e6ded67f3838ddf8add",
+   "0xbb6418f9db6d1c765965dc4c9d48cd5b4d2bdb86"
   ],
   "event_title": "Sunderland AFC vs. Crystal Palace FC",
   "fill_price": 0.65,
@@ -27934,10 +27936,11 @@
   "elite_price": 0.84,
   "elite_roi": 0.2167,
   "elite_ts": "2026-12-20T14:10:00+00:00",
-  "elite_usd": 4731.35,
+  "elite_usd": 5213.34,
   "elite_wallets": [
    "0x0346afae2603313d2bbee96b628536c8cbe352a5",
-   "0xcf7379b4b891c06d88807f6f70efa75378120215"
+   "0xcf7379b4b891c06d88807f6f70efa75378120215",
+   "0x2d6ac4f70307102ac46e9e6ded67f3838ddf8add"
   ],
   "event_title": "Brighton & Hove Albion FC vs. Ipswich Town FC",
   "fill_price": 0.84,
@@ -28213,6 +28216,48 @@
    "pmus": {
     "reason": "no match-winner market",
     "status": "no_market"
+   }
+  }
+ },
+ {
+  "alerted_at": "2026-12-20T14:52:37.749877+00:00",
+  "cid": "0x01d6dcb037085aeea912adc35f5dfb67ea000000000000000000000000000000",
+  "delay_s": 247,
+  "elite_n": 466,
+  "elite_price": 0.31,
+  "elite_roi": 0.2163,
+  "elite_ts": "2026-12-20T14:48:30+00:00",
+  "elite_usd": 2016.85,
+  "elite_wallets": [
+   "0xf7c2664cb29240811d6a89dd3960ebbc03a79b8d",
+   "0xc0e4f49b80a2162aa8c1c1ad1bd0867574e3dd38",
+   "0x52b7fc8a97df5f18974c06a83909f60c81010aa1"
+  ],
+  "event_title": "Dota 2: casinOK vs Team Lynx (BO3) - EPL Masters Group A",
+  "fill_price": 0.32,
+  "fill_usd_available": 178.82,
+  "grade": "B",
+  "id": "0x01d6dcb0-0-1797778357",
+  "idx": 0,
+  "market_type": "child_moneyline",
+  "pick": "casinOK (Map 2)",
+  "pnl_100": null,
+  "result": null,
+  "source": "live",
+  "sport": "dota2",
+  "url": "https://polymarket.com/event/dota2-cok-lynx-2026-12-16",
+  "venues": {
+   "kalshi": {
+    "reason": "game not found open on Kalshi",
+    "status": "no_match"
+   },
+   "pmus": {
+    "market": "astatc-dota2-cok-lynx-2026-12-16-game2",
+    "raw_ask": null,
+    "raw_bid": null,
+    "side": 0,
+    "status": "no_liquidity",
+    "url": "https://polymarket.us/event/dota2-cok-lynx-2026-12-16"
    }
   }
  }
