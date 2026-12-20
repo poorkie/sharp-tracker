@@ -1,6 +1,6 @@
 # Sharp Tracker: graded record
 
-Updated 2026-12-20 15:10 UTC. Every alert is logged at the price when it fired and graded automatically, losses included. CLV = price at game start minus alert price; consistently positive CLV is the strongest sign of real edge.
+Updated 2026-12-20 15:20 UTC. Every alert is logged at the price when it fired and graded automatically, losses included. CLV = price at game start minus alert price; consistently positive CLV is the strongest sign of real edge.
 
 ## Overall
 | | Record | Units ($100 = 1u) | ROI | Avg CLV | Beat close | Pending |
@@ -29,7 +29,7 @@ Updated 2026-12-20 15:10 UTC. Every alert is logged at the price when it fired a
 ## Last 50 alerts
 | Alerted (UTC) | Sport | Pick | Entry | Close | Books fair | Sharps | Result |
 |---|---|---|---|---|---|---|---|
-| 2026-12-20 14:40 | NFL | [Over 44.5: Dolphins vs. Packers](https://polymarket.com/event/nfl-mia-gb-2026-12-20) | 0.47 | 0.48 | – | 3 / $18,299 | pending |
+| 2026-12-20 14:40 | NFL | [Over 44.5: Dolphins vs. Packers](https://polymarket.com/event/nfl-mia-gb-2026-12-20) | 0.47 | 0.51 | – | 4 / $48,013 | pending |
 | 2026-12-20 09:30 | EPL | [Arsenal FC -1.5: Arsenal FC vs. Manchester United FC - More Markets](https://polymarket.com/event/epl-ars-mun-2026-12-20-more-markets) | 0.47 | 0.47 | – | 6 / $10,219 | pending |
 | 2026-12-20 06:20 | NBA | [Nets: Wizards vs. Nets](https://polymarket.com/event/nba-was-bkn-2026-12-20) | 0.56 | 0.56 | 57% | 3 / $3,292 | pending |
 | 2026-12-20 01:40 | EPL | [Manchester United FC not to win: Arsenal FC vs. Manchester United FC](https://polymarket.com/event/epl-ars-mun-2026-12-20) | 0.86 | 0.88 | 87% | 10 / $40,511 | pending |
