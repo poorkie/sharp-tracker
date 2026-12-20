@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-20T10:02:13.727070+00:00",
+ "updated": "2026-12-20T11:31:43.105884+00:00",
  "meta": {
-  "credits_remaining": 6555,
+  "credits_remaining": 6355,
   "fb_backtest": {
    "games": 206,
    "log_loss_model": 2.3101,
@@ -71,11 +71,11 @@
   },
   "fb_weight": 0.0,
   "scanned_at": {
-   "epl": "2026-12-19T22:11:37.248208+00:00",
+   "epl": "2026-12-20T11:31:43.105884+00:00",
    "nba": "2026-12-19T22:11:37.248208+00:00",
    "nfl": "2026-12-19T22:11:37.248208+00:00",
    "nhl": "2026-12-19T22:11:37.248208+00:00",
-   "ucl": "2026-12-19T22:11:37.248208+00:00"
+   "ucl": "2026-12-20T11:31:43.105884+00:00"
   }
  },
  "rules": {
@@ -4628,8 +4628,509 @@
   "by_market": {},
   "by_book": {},
   "open": [],
-  "board": [],
-  "scanned_at": "2026-12-19T22:11:37.248208+00:00",
+  "board": [
+   {
+    "event_id": "e659a79df5633ddadf312a6330fbc67b",
+    "sport": "epl",
+    "game": "Ipswich Town @ Brighton and Hove Albion",
+    "start": "2026-12-20T14:00:00Z",
+    "players": [
+     {
+      "player": "Charalampos Kostoulas",
+      "player_goal_scorer_anytime": {
+       "fair": 0.3151,
+       "n": 10,
+       "best": null
+      }
+     },
+     {
+      "player": "Georginio Rutter",
+      "player_goal_scorer_anytime": {
+       "fair": 0.2692,
+       "n": 10,
+       "best": null
+      }
+     },
+     {
+      "player": "Stefanos Tzimas",
+      "player_goal_scorer_anytime": {
+       "fair": 0.2472,
+       "n": 6,
+       "best": null
+      }
+     },
+     {
+      "player": "Promise Oluwatobi Emmanuel David",
+      "player_goal_scorer_anytime": {
+       "fair": 0.2271,
+       "n": 6,
+       "best": null
+      }
+     },
+     {
+      "player": "Jack Hinshelwood",
+      "player_goal_scorer_anytime": {
+       "fair": 0.198,
+       "n": 10,
+       "best": null
+      }
+     },
+     {
+      "player": "Diego Alexander Gomez Amarilla",
+      "player_goal_scorer_anytime": {
+       "fair": 0.1668,
+       "n": 10,
+       "best": null
+      }
+     },
+     {
+      "player": "Pascal Gross",
+      "player_goal_scorer_anytime": {
+       "fair": 0.1614,
+       "n": 10,
+       "best": null
+      }
+     },
+     {
+      "player": "Ibrahim Osman",
+      "player_goal_scorer_anytime": {
+       "fair": 0.1602,
+       "n": 7,
+       "best": null
+      }
+     },
+     {
+      "player": "Yankuba Minteh",
+      "player_goal_scorer_anytime": {
+       "fair": 0.143,
+       "n": 7,
+       "best": null
+      }
+     },
+     {
+      "player": "Yasin Ayari",
+      "player_goal_scorer_anytime": {
+       "fair": 0.1424,
+       "n": 10,
+       "best": null
+      }
+     },
+     {
+      "player": "Femi Azeez",
+      "player_goal_scorer_anytime": {
+       "fair": 0.1416,
+       "n": 5,
+       "best": null
+      }
+     },
+     {
+      "player": "Maxim de Cuyper",
+      "player_goal_scorer_anytime": {
+       "fair": 0.1103,
+       "n": 10,
+       "best": null
+      }
+     },
+     {
+      "player": "Younes Ibrahim",
+      "player_goal_scorer_anytime": {
+       "fair": 0.1083,
+       "n": 6,
+       "best": null
+      }
+     },
+     {
+      "player": "Matthew O'Riley",
+      "player_goal_scorer_anytime": {
+       "fair": 0.0993,
+       "n": 7,
+       "best": null
+      }
+     }
+    ],
+    "xg": {
+     "goals": 3.18,
+     "scorers": 2.78,
+     "source": "Pinnacle total"
+    }
+   },
+   {
+    "event_id": "d77966ec6ba0c8de6c15541c939b1485",
+    "sport": "epl",
+    "game": "Crystal Palace @ Sunderland",
+    "start": "2026-12-20T14:00:00Z",
+    "players": [
+     {
+      "player": "Brian Brobbey",
+      "player_goal_scorer_anytime": {
+       "fair": 0.207,
+       "n": 10,
+       "best": null
+      }
+     },
+     {
+      "player": "Jean-Philippe Mateta",
+      "player_goal_scorer_anytime": {
+       "fair": 0.2064,
+       "n": 10,
+       "best": null
+      }
+     },
+     {
+      "player": "Wilson Isidor",
+      "player_goal_scorer_anytime": {
+       "fair": 0.1931,
+       "n": 10,
+       "best": null
+      }
+     },
+     {
+      "player": "Jorgen Strand Larsen",
+      "player_goal_scorer_anytime": {
+       "fair": 0.1539,
+       "n": 9,
+       "best": null
+      }
+     },
+     {
+      "player": "Timur Tutierov",
+      "player_goal_scorer_anytime": {
+       "fair": 0.1299,
+       "n": 7,
+       "best": null
+      }
+     },
+     {
+      "player": "Edward Nketiah",
+      "player_goal_scorer_anytime": {
+       "fair": 0.1255,
+       "n": 7,
+       "best": null
+      }
+     },
+     {
+      "player": "Juan Riquelme Angulo Caicedo",
+      "player_goal_scorer_anytime": {
+       "fair": 0.099,
+       "n": 6,
+       "best": null
+      }
+     },
+     {
+      "player": "Enzo Le Fee",
+      "player_goal_scorer_anytime": {
+       "fair": 0.0952,
+       "n": 6,
+       "best": null
+      }
+     },
+     {
+      "player": "Nilson David Angulo Ramirez",
+      "player_goal_scorer_anytime": {
+       "fair": 0.0806,
+       "n": 10,
+       "best": null
+      }
+     },
+     {
+      "player": "Yeremi Pino",
+      "player_goal_scorer_anytime": {
+       "fair": 0.0776,
+       "n": 8,
+       "best": null
+      }
+     },
+     {
+      "player": "Dario Osorio",
+      "player_goal_scorer_anytime": {
+       "fair": 0.0674,
+       "n": 10,
+       "best": null
+      }
+     },
+     {
+      "player": "Malick Martin Fofana",
+      "player_goal_scorer_anytime": {
+       "fair": 0.0635,
+       "n": 9,
+       "best": null
+      }
+     },
+     {
+      "player": "Evann Guessand",
+      "player_goal_scorer_anytime": {
+       "fair": 0.063,
+       "n": 8,
+       "best": null
+      }
+     },
+     {
+      "player": "Tom Proctor",
+      "player_goal_scorer_anytime": {
+       "fair": 0.0613,
+       "n": 6,
+       "best": null
+      }
+     }
+    ],
+    "xg": {
+     "goals": 2.45,
+     "scorers": 2.14,
+     "source": "Pinnacle total"
+    }
+   },
+   {
+    "event_id": "4f187b95a94aa710c1110225c05a7313",
+    "sport": "epl",
+    "game": "Everton @ Nottingham Forest",
+    "start": "2026-12-20T14:00:00Z",
+    "players": [
+     {
+      "player": "Thierno Barry",
+      "player_goal_scorer_anytime": {
+       "fair": 0.2154,
+       "n": 10,
+       "best": null
+      }
+     },
+     {
+      "player": "Liam Delap",
+      "player_goal_scorer_anytime": {
+       "fair": 0.2016,
+       "n": 10,
+       "best": null
+      }
+     },
+     {
+      "player": "Igor Jesus Maciel da Cruz",
+      "player_goal_scorer_anytime": {
+       "fair": 0.1951,
+       "n": 9,
+       "best": null
+      }
+     },
+     {
+      "player": "Chris Wood",
+      "player_goal_scorer_anytime": {
+       "fair": 0.1683,
+       "n": 7,
+       "best": null
+      }
+     },
+     {
+      "player": "Morgan Gibbs-White",
+      "player_goal_scorer_anytime": {
+       "fair": 0.1656,
+       "n": 10,
+       "best": null
+      }
+     },
+     {
+      "player": "Arnaud Kalimuendo",
+      "player_goal_scorer_anytime": {
+       "fair": 0.1582,
+       "n": 7,
+       "best": null
+      }
+     },
+     {
+      "player": "Dan Ndoye",
+      "player_goal_scorer_anytime": {
+       "fair": 0.1251,
+       "n": 10,
+       "best": null
+      }
+     },
+     {
+      "player": "Kiernan Dewsbury-Hall",
+      "player_goal_scorer_anytime": {
+       "fair": 0.1092,
+       "n": 10,
+       "best": null
+      }
+     },
+     {
+      "player": "Braiden Graham",
+      "player_goal_scorer_anytime": {
+       "fair": 0.1085,
+       "n": 7,
+       "best": null
+      }
+     },
+     {
+      "player": "Brennan Johnson",
+      "player_goal_scorer_anytime": {
+       "fair": 0.1034,
+       "n": 8,
+       "best": null
+      }
+     },
+     {
+      "player": "Callum Hudson-Odoi",
+      "player_goal_scorer_anytime": {
+       "fair": 0.092,
+       "n": 8,
+       "best": null
+      }
+     },
+     {
+      "player": "Tyrique George",
+      "player_goal_scorer_anytime": {
+       "fair": 0.0666,
+       "n": 10,
+       "best": null
+      }
+     },
+     {
+      "player": "Jack Grealish",
+      "player_goal_scorer_anytime": {
+       "fair": 0.0582,
+       "n": 10,
+       "best": null
+      }
+     },
+     {
+      "player": "Tyler Dibling",
+      "player_goal_scorer_anytime": {
+       "fair": 0.0458,
+       "n": 10,
+       "best": null
+      }
+     }
+    ],
+    "xg": {
+     "goals": 2.39,
+     "scorers": 2.08,
+     "source": "Pinnacle total"
+    }
+   },
+   {
+    "event_id": "62a071dd8ec7c330800083b0cec9f74c",
+    "sport": "epl",
+    "game": "Manchester United @ Arsenal",
+    "start": "2026-12-20T16:30:00Z",
+    "players": [
+     {
+      "player": "Kai Havertz",
+      "player_goal_scorer_anytime": {
+       "fair": 0.3142,
+       "n": 10,
+       "best": null
+      }
+     },
+     {
+      "player": "Viktor Gyokeres",
+      "player_goal_scorer_anytime": {
+       "fair": 0.3066,
+       "n": 9,
+       "best": null
+      }
+     },
+     {
+      "player": "Eberechi Eze",
+      "player_goal_scorer_anytime": {
+       "fair": 0.2091,
+       "n": 10,
+       "best": null
+      }
+     },
+     {
+      "player": "Martin Odegaard",
+      "player_goal_scorer_anytime": {
+       "fair": 0.2037,
+       "n": 10,
+       "best": null
+      }
+     },
+     {
+      "player": "Noni Madueke",
+      "player_goal_scorer_anytime": {
+       "fair": 0.1757,
+       "n": 10,
+       "best": null
+      }
+     },
+     {
+      "player": "Christos Tzolis",
+      "player_goal_scorer_anytime": {
+       "fair": 0.1719,
+       "n": 10,
+       "best": null
+      }
+     },
+     {
+      "player": "Max Dowman",
+      "player_goal_scorer_anytime": {
+       "fair": 0.1676,
+       "n": 6,
+       "best": null
+      }
+     },
+     {
+      "player": "Mikel Merino",
+      "player_goal_scorer_anytime": {
+       "fair": 0.1621,
+       "n": 9,
+       "best": null
+      }
+     },
+     {
+      "player": "Bruno Guimar\u00e3es",
+      "player_goal_scorer_anytime": {
+       "fair": 0.1455,
+       "n": 10,
+       "best": null
+      }
+     },
+     {
+      "player": "Bruno Fernandes",
+      "player_goal_scorer_anytime": {
+       "fair": 0.1004,
+       "n": 10,
+       "best": null
+      }
+     },
+     {
+      "player": "Bryan Mbeumo",
+      "player_goal_scorer_anytime": {
+       "fair": 0.0997,
+       "n": 10,
+       "best": null
+      }
+     },
+     {
+      "player": "Joshua Zirkzee",
+      "player_goal_scorer_anytime": {
+       "fair": 0.0937,
+       "n": 10,
+       "best": null
+      }
+     },
+     {
+      "player": "Matheus Cunha",
+      "player_goal_scorer_anytime": {
+       "fair": 0.0931,
+       "n": 10,
+       "best": null
+      }
+     },
+     {
+      "player": "Marcus Rashford",
+      "player_goal_scorer_anytime": {
+       "fair": 0.0769,
+       "n": 10,
+       "best": null
+      }
+     }
+    ],
+    "xg": {
+     "goals": 3.36,
+     "scorers": 2.93,
+     "source": "Pinnacle total"
+    }
+   }
+  ],
+  "scanned_at": "2026-12-20T11:31:43.105884+00:00",
   "recent": []
  }
 }
