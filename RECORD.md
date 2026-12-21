@@ -1,6 +1,6 @@
 # Sharp Tracker: graded record
 
-Updated 2026-12-21 00:10 UTC. Every alert is logged at the price when it fired and graded automatically, losses included. CLV = price at game start minus alert price; consistently positive CLV is the strongest sign of real edge.
+Updated 2026-12-21 00:23 UTC. Every alert is logged at the price when it fired and graded automatically, losses included. CLV = price at game start minus alert price; consistently positive CLV is the strongest sign of real edge.
 
 ## Overall
 | | Record | Units ($100 = 1u) | ROI | Avg CLV | Beat close | Pending |
@@ -31,7 +31,7 @@ Updated 2026-12-21 00:10 UTC. Every alert is logged at the price when it fired a
 |---|---|---|---|---|---|---|---|
 | 2026-12-20 23:30 | NHL | [Edmonton Oilers: Anaheim Ducks vs. Edmonton Oilers](https://polymarket.com/event/nhl-ana-edm-2026-12-20) | 0.56 | 0.55 | 57% | 4 / $30,355 | pending |
 | 2026-12-20 21:17 | NFL | [Raiders: Broncos vs. Raiders](https://polymarket.com/event/nfl-den-lv-2026-12-20) | 0.26 | 0.27 | 28% | 3 / $16,621 | pending |
-| 2026-12-20 18:10 | CBB | [Under 142.5: UC Irvine Anteaters vs. Hawaii Rainbow Warriors](https://polymarket.com/event/cbb-ucirv-hawaii-2026-12-20) | 0.51 | 0.56 | – | 3 / $2,440 | pending |
+| 2026-12-20 18:10 | CBB | [Under 142.5: UC Irvine Anteaters vs. Hawaii Rainbow Warriors](https://polymarket.com/event/cbb-ucirv-hawaii-2026-12-20) | 0.51 | 0.55 | – | 3 / $2,440 | pending |
 | 2026-12-20 17:50 | NFL | [Titans -2.5: Colts vs. Titans](https://polymarket.com/event/nfl-ind-ten-2026-12-20) | 0.47 | 0.47 | – | 4 / $3,536 | WIN (+111) |
 | 2026-12-20 16:10 | EPL | [Under 2.5: Arsenal FC vs. Manchester United FC - More Markets](https://polymarket.com/event/epl-ars-mun-2026-12-20-more-markets) | 0.32 | 0.32 | – | 6 / $5,200 | LOSS (-100) |
 | 2026-12-20 14:40 | NFL | [Over 44.5: Dolphins vs. Packers](https://polymarket.com/event/nfl-mia-gb-2026-12-20) | 0.47 | 0.52 | – | 4 / $48,013 | LOSS (-100) |
