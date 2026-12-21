@@ -1,6 +1,6 @@
 # Sharp Tracker: graded record
 
-Updated 2026-12-21 01:20 UTC. Every alert is logged at the price when it fired and graded automatically, losses included. CLV = price at game start minus alert price; consistently positive CLV is the strongest sign of real edge.
+Updated 2026-12-21 01:30 UTC. Every alert is logged at the price when it fired and graded automatically, losses included. CLV = price at game start minus alert price; consistently positive CLV is the strongest sign of real edge.
 
 ## Overall
 | | Record | Units ($100 = 1u) | ROI | Avg CLV | Beat close | Pending |
@@ -29,7 +29,7 @@ Updated 2026-12-21 01:20 UTC. Every alert is logged at the price when it fired a
 ## Last 50 alerts
 | Alerted (UTC) | Sport | Pick | Entry | Close | Books fair | Sharps | Result |
 |---|---|---|---|---|---|---|---|
-| 2026-12-21 01:20 | NBA | [Pacers: Pacers vs. Clippers](https://polymarket.com/event/nba-ind-lac-2026-12-20) | 0.62 | 0.62 | 63% | 3 / $9,984 | pending |
+| 2026-12-21 01:20 | NBA | [Pacers: Pacers vs. Clippers](https://polymarket.com/event/nba-ind-lac-2026-12-20) | 0.62 | 0.64 | 63% | 3 / $9,984 | pending |
 | 2026-12-20 23:30 | NHL | [Edmonton Oilers: Anaheim Ducks vs. Edmonton Oilers](https://polymarket.com/event/nhl-ana-edm-2026-12-20) | 0.56 | 0.55 | 57% | 4 / $30,355 | pending |
 | 2026-12-20 21:17 | NFL | [Raiders: Broncos vs. Raiders](https://polymarket.com/event/nfl-den-lv-2026-12-20) | 0.26 | 0.27 | 28% | 3 / $16,621 | LOSS (-100) |
 | 2026-12-20 18:10 | CBB | [Under 142.5: UC Irvine Anteaters vs. Hawaii Rainbow Warriors](https://polymarket.com/event/cbb-ucirv-hawaii-2026-12-20) | 0.51 | 0.56 | – | 3 / $2,440 | pending |
