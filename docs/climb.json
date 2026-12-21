@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T00:31:45.650922+00:00",
+ "updated": "2026-12-21T01:02:03.444759+00:00",
  "mode": "single",
  "start": 10.0,
  "goals": [
@@ -18,39 +18,42 @@
    115
   ]
  ],
- "current": {
-  "n": 6,
-  "started": "2026-12-20T13:02:11.586579+00:00",
-  "steps": [
-   {
-    "event_id": "8656fcbe77822d6ef8d0f33ed0424fda",
-    "sport_key": "icehockey_nhl",
-    "game": "Tampa Bay Lightning @ Detroit Red Wings",
-    "home": "Detroit Red Wings",
-    "away": "Tampa Bay Lightning",
-    "start": "2026-12-20T22:10:00Z",
-    "market": "h2h",
-    "name": "Tampa Bay Lightning",
-    "point": null,
-    "label": "Tampa Bay Lightning to win",
-    "book": "novig",
-    "book_name": "Novig",
-    "price": -111,
-    "dec": 1.9009,
-    "fair": 0.5327,
-    "ev": 0.0126,
-    "stake": 10.0,
-    "to_win": 19.01,
-    "placed_at": "2026-12-20T13:02:11.586579+00:00",
-    "result": null
-   }
-  ],
-  "status": "climbing",
-  "bank": 10.0,
-  "peak": 10.0,
-  "goals": []
- },
+ "current": null,
  "history": [
+  {
+   "n": 6,
+   "started": "2026-12-20T13:02:11.586579+00:00",
+   "steps": [
+    {
+     "event_id": "8656fcbe77822d6ef8d0f33ed0424fda",
+     "sport_key": "icehockey_nhl",
+     "game": "Tampa Bay Lightning @ Detroit Red Wings",
+     "home": "Detroit Red Wings",
+     "away": "Tampa Bay Lightning",
+     "start": "2026-12-20T22:10:00Z",
+     "market": "h2h",
+     "name": "Tampa Bay Lightning",
+     "point": null,
+     "label": "Tampa Bay Lightning to win",
+     "book": "novig",
+     "book_name": "Novig",
+     "price": -111,
+     "dec": 1.9009,
+     "fair": 0.5327,
+     "ev": 0.0126,
+     "stake": 10.0,
+     "to_win": 19.01,
+     "placed_at": "2026-12-20T13:02:11.586579+00:00",
+     "result": "LOSS",
+     "graded_at": "2026-12-21T01:02:03.444759+00:00"
+    }
+   ],
+   "status": "busted",
+   "bank": 0.0,
+   "peak": 10.0,
+   "goals": [],
+   "ended": "2026-12-21T01:02:03.444759+00:00"
+  },
   {
    "n": 5,
    "started": "2026-12-18T23:52:27.626006+00:00",
@@ -386,10 +389,10 @@
   }
  ],
  "stats": {
-  "climbs": 5,
-  "steps_graded": 12,
+  "climbs": 6,
+  "steps_graded": 13,
   "step_wins": 7,
-  "expected_wins": 6.2,
+  "expected_wins": 6.7,
   "spent": 60.0,
   "reached": {
    "$100": 1,

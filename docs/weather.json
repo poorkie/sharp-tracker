@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T00:21:03.537280+00:00",
+ "updated": "2026-12-21T01:02:03.694704+00:00",
  "rules": {
   "wind": 15.0,
   "rain": 0.05,
@@ -115,16 +115,39 @@
    "move": 0.55
   },
   "Indoor (comparison)": {
-   "n": 3,
-   "pending": 3,
-   "under_hit": 0.333,
-   "hold": -0.4124,
-   "sell": 0.0087,
-   "half": -0.2019,
-   "move": -2.0
+   "n": 4,
+   "pending": 2,
+   "under_hit": 0.25,
+   "hold": -0.5593,
+   "sell": -0.0058,
+   "half": -0.2826,
+   "move": -1.65
   }
  },
  "graded": [
+  {
+   "event": "KXNFLTOTAL-26DEC20DENLV",
+   "kind": "first",
+   "sport": "nfl",
+   "game": "DEN @ LV",
+   "venue": "Allegiant Stadium",
+   "indoor": true,
+   "kickoff": "2026-12-20T21:25Z",
+   "logged_at": "2026-12-15T15:01:36.152223+00:00",
+   "days_out": 5.3,
+   "forecast": null,
+   "bad": false,
+   "why": "",
+   "ticker": "KXNFLTOTAL-26DEC20DENLV-45",
+   "strike": 44.5,
+   "total_in": 45.0,
+   "cost": 0.5075,
+   "exit": 0.4825,
+   "total_out": 44.4,
+   "result": "LOSS",
+   "points": null,
+   "exit_at": "2026-12-20T20:31:14.162042+00:00"
+  },
   {
    "event": "KXNFLTOTAL-26DEC20ATLWAS",
    "kind": "first",
