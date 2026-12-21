@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T13:01:43.214520+00:00",
+ "updated": "2026-12-21T22:21:44.854179+00:00",
  "mode": "single",
  "start": 10.0,
  "goals": [
@@ -18,6 +18,9 @@
    115
   ]
  ],
+ "name": "Ladder",
+ "legs": 1,
+ "target": null,
  "current": {
   "n": 7,
   "started": "2026-12-21T13:01:43.214520+00:00",
@@ -42,12 +45,13 @@
     "stake": 10.0,
     "to_win": 20.0,
     "placed_at": "2026-12-21T13:01:43.214520+00:00",
-    "result": null
+    "result": "WIN",
+    "graded_at": "2026-12-21T22:21:44.854179+00:00"
    }
   ],
   "status": "climbing",
-  "bank": 10.0,
-  "peak": 10.0,
+  "bank": 20.0,
+  "peak": 20.0,
   "goals": []
  },
  "history": [
@@ -421,9 +425,9 @@
  ],
  "stats": {
   "climbs": 6,
-  "steps_graded": 13,
-  "step_wins": 7,
-  "expected_wins": 6.7,
+  "steps_graded": 14,
+  "step_wins": 8,
+  "expected_wins": 7.3,
   "spent": 70.0,
   "reached": {
    "$100": 1,
