@@ -852,7 +852,8 @@ function renderClimb(C, tab = "climb") {
     ["Reached $100 / $1K / $10K", Object.values(st.reached || {}).join(" / ")], ["Best climb", money(st.best_peak || 10) + ` (${st.longest || 0} wins)`]]
     .map(([k, v]) => `<div class="stat"><div class="k">${k}</div><div class="v">${v}</div></div>`).join("");
   const cur = C.current;
-  const legTxt = x => x.legs ? x.legs.map(l => `${sportTag(l.sport_key)}${esc(l.label)} <span class="mute">${esc(l.game)} ${am(l.price)}${l.result ? " · " + l.result : ""}</span>`).join("<br>") : `${sportTag(x.sport_key)}${esc(x.label)}<br><span class="mute">${esc(x.game)}</span>`;
+  const when = t => t ? new Date(t).toLocaleString([], {weekday: "short", hour: "numeric", minute: "2-digit"}) : "";
+  const legTxt = x => x.legs ? x.legs.map(l => `${sportTag(l.sport_key)}${esc(l.label)} <span class="mute">${esc(l.game)} · ${when(l.start)} · ${am(l.price)}${l.result ? " · " + l.result : ""}</span>`).join("<br>") : `${sportTag(x.sport_key)}${esc(x.label)}<br><span class="mute">${esc(x.game)} · ${when(x.start)}</span>`;
   const stepRow = (x, i) => `<tr><td>${i + 1}</td><td>${legTxt(x)}</td><td>${esc(x.book_name)} ${am(x.price)}</td>
      <td>${(x.fair * 100).toFixed(1)}%</td><td>${money(x.stake)}</td><td class="${x.result === "WIN" ? "pos" : x.result === "LOSS" ? "neg" : "mute"}">${x.result || "riding"}</td></tr>`;
   if (cur) {
