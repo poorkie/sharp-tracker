@@ -138,5 +138,5 @@ def test_parlay_picks_strongest_pair_about_2x():
     found = [c("a", -400, 0.79, -0.01), c("b", -130, 0.56, -0.005), c("d", -200, 0.66, -0.01),
              c("e", -200, 0.665, -0.002), c("f", -300, 0.70, -0.06)]               # f: too far below fair
     tk = climb.make_ticket(sorted(found, key=lambda x: -x["fair"]))
-    assert sorted(l["event_id"] for l in tk["legs"]) == ["a", "b"]                     # 0.79 x 0.56 > 0.66 x 0.665
+    assert sorted(l["event_id"] for l in tk["legs"]) == ["a", "e"]     # 1.88x, 52.5% beats a+b (44%) and d+e (44%)
     assert 1.85 <= tk["dec"] <= 2.35 and tk["ev"] < 0
