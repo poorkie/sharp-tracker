@@ -30379,8 +30379,8 @@
   "idx": 0,
   "market_type": "child_moneyline",
   "pick": "Stariy bog Team (Map 1)",
-  "pnl_100": null,
-  "result": null,
+  "pnl_100": -100.0,
+  "result": "LOSS",
   "source": "live",
   "sport": "dota2",
   "url": "https://polymarket.com/event/dota2-sbt-lizoks-2026-12-21",
@@ -30389,6 +30389,7 @@
     "ask": 0.54,
     "ask_size": 1.0,
     "fee": 0.0174,
+    "pnl_100": -100.0,
     "status": "ok",
     "team": "Stariy bog Team",
     "ticker": "KXDOTA2MAP-26DEC210500LIZSBT-1-SBT",
@@ -30479,6 +30480,42 @@
    },
    "pmus": {
     "reason": "404 Client Error: Not Found for url: https://gateway.polymarket.us/v1/events/slug/dota2-st1-gpktea-2026-12-21",
+    "status": "not_listed"
+   }
+  }
+ },
+ {
+  "alerted_at": "2026-12-21T19:26:03.446751+00:00",
+  "cid": "0x0184270298cad7878c33d946f638342e9d000000000000000000000000000000",
+  "delay_s": 192,
+  "elite_n": 370,
+  "elite_price": 0.2589,
+  "elite_roi": 0.1192,
+  "elite_ts": "2026-12-21T19:22:51+00:00",
+  "elite_usd": 340.45,
+  "elite_wallets": [
+   "0xc95efab38ca8904f6c8e37409e2c450848afcaf7"
+  ],
+  "event_title": "Dota 2: Daxak Club vs Rostik999 Club (BO3) - Winline Star Series Group B",
+  "fill_price": 0.12,
+  "fill_usd_available": 0.6,
+  "grade": "B",
+  "id": "0x01842702-1-1797881163",
+  "idx": 1,
+  "market_type": "moneyline",
+  "pick": "Rostik999 Club",
+  "pnl_100": null,
+  "result": null,
+  "source": "live",
+  "sport": "dota2",
+  "url": "https://polymarket.com/event/dota2-daxakc-rostik1-2026-12-21",
+  "venues": {
+   "kalshi": {
+    "reason": "game not found open on Kalshi",
+    "status": "no_match"
+   },
+   "pmus": {
+    "reason": "404 Client Error: Not Found for url: https://gateway.polymarket.us/v1/events/slug/dota2-daxakc-rostik1-2026-12-21",
     "status": "not_listed"
    }
   }
