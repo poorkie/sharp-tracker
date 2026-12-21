@@ -26,7 +26,8 @@ jobs:
           curl -sSfL "$base/api-reference/spec-files/signing-vectors.json" -o signing-vectors.json || true
           for p in api/concepts/account-model api/api-keys api/signing api/quickstart \
                    api/subaccounts/manage api/execution/orders api/catalog \
-                   api/streaming/private api/environments; do
+                   api/streaming/private api/environments api/rfq/overview api/rfq/eligibility \
+                   api/rfq/executions api/rfq/settlement affiliates/parlay-pricing; do
             f=$(echo "$p" | tr '/' '_')
             curl -sSfL "$base/$p.md" -o "$f.md" || curl -sSfL "$base/$p" -o "$f.html" || true
           done
