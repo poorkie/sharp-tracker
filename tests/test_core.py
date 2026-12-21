@@ -608,3 +608,13 @@ def test_live_config_drops_pregame_grade_b():
     import yaml, pathlib
     cfg = yaml.safe_load((pathlib.Path(__file__).parent.parent / "config.yaml").read_text())
     assert cfg["consensus"]["keep_grades"] == ["A"]
+
+
+def test_team_matches_ignores_generic_last_word():
+    # Dec 21: "Recrent Club" matched a different Kalshi Dota game because both ended in "Club"
+    assert not odds.team_matches("Recrent Club", "Kalmy Club")
+    assert not odds.team_matches("Stariy Bog Club", "Cooks Club")
+    assert not odds.team_matches("Falcons Gaming", "Liquid Gaming")
+    assert odds.team_matches("Recrent Club", "Recrent")
+    assert odds.team_matches("Rangers", "New York Rangers")
+    assert odds.team_matches("Man United", "Manchester United")

@@ -37,6 +37,9 @@ def _norm(s: str) -> str:
     return re.sub(r"[^a-z0-9 ]", "", (s or "").lower()).strip()
 
 
+_GENERIC_LAST = {"club", "team", "gaming", "esports", "academy", "squad"}
+
+
 def team_matches(poly_name: str, book_name: str) -> bool:
     """'Rangers' ~ 'New York Rangers'; 'Man City' won't match, by design
     it fails safe (no comparison) rather than guessing."""
@@ -46,7 +49,8 @@ def team_matches(poly_name: str, book_name: str) -> bool:
     if a == b or a in b or b in a:
         return True
     a_last, b_last = a.split()[-1], b.split()[-1]
-    return len(a_last) > 3 and a_last == b_last
+    # generic suffixes ("Recrent Club" vs "Kalmy Club") say nothing about the team
+    return len(a_last) > 3 and a_last == b_last and a_last not in _GENERIC_LAST
 
 
 def find_game(odds_games: list[dict], team: str, game_start: datetime | None,
