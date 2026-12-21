@@ -189,6 +189,7 @@ alerts:
 
 # +EV player props (ev_run.py, .github/workflows/ev.yml)
 ev:
+  sgp: {enabled: true}        # Novig same-game parlay checker (NFL QB + receiver), website only (Dec 20)
   sports: [nba, nfl]
   hours_ahead: 14            # props for games starting in the next 14 hours
   max_events: 20

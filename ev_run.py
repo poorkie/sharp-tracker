@@ -15,7 +15,7 @@ from pathlib import Path
 
 import yaml
 
-from sharp import espn, ev, firstbasket, ladder, notify, parlay, scorers
+from sharp import espn, ev, firstbasket, ladder, notify, parlay, scorers, sgp
 
 ROOT = Path(__file__).parent
 log = logging.getLogger("ev")
@@ -96,6 +96,33 @@ def first_basket_model(state: dict, now: datetime):
                          "fit_at": now.isoformat()}
     log.info("first basket model: %d games (+%d), tip-winner scores first %.1f%%", len(games), added, 100 * m.q)
     return lambda ev_, players: firstbasket.for_event(m, ev_.get("home_team", ""), ev_.get("away_team", ""), players)
+
+
+def run_sgp(events: list, logs: dict, now: datetime) -> None:
+    """Novig same-game parlay checker (NFL QB + receiver). Website only, never bets."""
+    book = load("sgp.json", [])
+    picks, board, corr = sgp.scan(events, logs, now)
+    new = sgp.record(book, picks, now)
+    log.info("sgp: %d new picks", len(new))
+    save("sgp.json", book)
+    save("sgp_meta.json", {"scanned_at": now.isoformat(), "board": board, "correlations": corr})
+    (ROOT / "docs" / "sgp.json").write_text(json.dumps(sgp.site_data(book, board, corr, now, now.isoformat()), indent=1))
+
+
+def grade_sgp(now: datetime) -> None:
+    try:
+        book = load("sgp.json", [])
+        if not book:
+            return
+        n = sgp.grade(book, espn.actual, now)
+        meta = load("sgp_meta.json", {})
+        if n:
+            save("sgp.json", book)
+            log.info("sgp: graded %d", n)
+        (ROOT / "docs" / "sgp.json").write_text(json.dumps(sgp.site_data(
+            book, meta.get("board") or [], meta.get("correlations") or {}, now, meta.get("scanned_at")), indent=1))
+    except Exception:
+        log.exception("sgp grading failed")
 
 
 def run_scorers(cfg: dict, now: datetime, key: str | None, scan: bool, only: list | None = None) -> None:
@@ -202,6 +229,7 @@ def main():
 
     n = ev.grade(book, espn.actual)
     log.info("graded %d picks", n)
+    grade_sgp(now)
     pstate = load("parlays.json", {})
     log.info("parlays: graded %d legs/tickets", parlay.grade(pstate, espn.actual, now))
     plegs = []
@@ -230,6 +258,11 @@ def main():
             meta.setdefault("scans", []).append({"at": now.isoformat(), "sport": sport, **info})
             meta["scans"] = meta["scans"][-200:]
             found = ev.find(events, now, novig, kalshi, pmus)
+            if sport == "nfl" and not args.closing and (cfg.get("sgp") or {}).get("enabled", True):
+                try:
+                    run_sgp(events, logs, now)
+                except Exception:
+                    log.exception("same-game parlay checker failed (props scan unaffected)")
             if not args.closing and cfg.get("parlays", True):
                 try:
                     plegs += parlay.candidates(events, novig)

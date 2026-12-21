@@ -115,6 +115,7 @@ footer{color:var(--dim);font-size:12px;margin-top:40px;border-top:1px solid var(
     <button data-tab="climb">Ladder Challenge<span class="ct" id="ct-climb"></span></button>
     <button data-tab="climbparlay">Parlay Ladder<span class="ct" id="ct-climbparlay"></span></button>
     <button data-tab="weather">Weather Unders<span class="ct" id="ct-weather"></span></button>
+    <button data-tab="sgp">Same-Game Parlays<span class="ct" id="ct-sgp"></span></button>
     <button data-tab="firsttd">First TD<span class="ct" id="ct-firsttd"></span></button>
     <button data-tab="anytimetd">Anytime TD<span class="ct" id="ct-anytimetd"></span></button>
     <button data-tab="anytimegoal">Anytime Goal (NHL)<span class="ct" id="ct-anytimegoal"></span></button>
@@ -165,6 +166,21 @@ footer{color:var(--dim);font-size:12px;margin-top:40px;border-top:1px solid var(
     <div class="tw"><table id="climbparlay-hist"></table></div>
     <h2>Favourites with an edge at the last look</h2>
     <div class="tw"><table id="climbparlay-next"></table></div>
+  </section>
+
+  <section id="tab-sgp" class="hide">
+    <p class="note"><b>Practice only, nothing is bet automatically.</b> Novig NFL same-game parlays of a <b>QB's passing yards Over + a receiver's receiving yards Over</b>. For each pair: the fair chance of each leg from the sharp books (Pinnacle / FanDuel / Circa), how often the two hit together from this season's box scores, and <b>Novig's live parlay price</b> (its own quote). A pair shows up when our fair chance beats Novig's price by <b>+5%</b> or more. Why it can work: Novig's parlay makers seem to price an <b>opposing</b> receiver as if the legs work against each other, and a QB's <b>#2</b> receiver like his #3; this season's games say otherwise. Prices move, so re-check the payout in Novig before betting. Checked each morning and before kickoff on NFL game days.</p>
+    <div class="stats" id="sgp-stats"></div>
+    <h2>Worth betting now</h2>
+    <div class="cards" id="sgp-open"></div>
+    <h2>How often the legs hit together (this season)</h2>
+    <div class="tw"><table id="sgp-corr"></table></div>
+    <h2>Record by type</h2>
+    <div class="tw"><table id="sgp-cats"></table></div>
+    <h2>Recent results</h2>
+    <div class="tw"><table id="sgp-recent"></table></div>
+    <h2>Every pair checked at the last scan</h2>
+    <div class="tw"><table id="sgp-board"></table></div>
   </section>
 
   <section id="tab-weather" class="hide">
@@ -559,7 +575,7 @@ function renderSharps() {
 document.querySelector("nav").onclick = e => {
   const b = e.target.closest("button"); if (!b) return;
   document.querySelectorAll("nav button").forEach(x => x.classList.toggle("on", x === b));
-  ["live", "ev", "climb", "climbparlay", "weather", "firsttd", "anytimetd", "anytimegoal", "soccergoal", "firstbasket", "ingame", "record", "activity", "sharps"].forEach(t => $("#tab-" + t).classList.toggle("hide", t !== b.dataset.tab));
+  ["live", "ev", "climb", "climbparlay", "weather", "sgp", "firsttd", "anytimetd", "anytimegoal", "soccergoal", "firstbasket", "ingame", "record", "activity", "sharps"].forEach(t => $("#tab-" + t).classList.toggle("hide", t !== b.dataset.tab));
   history.replaceState(null, "", "#" + b.dataset.tab);
 };
 { const bi = document.getElementById("bank"); if (bi) { bi.value = BANK; bi.onchange = () => { try { localStorage.setItem("bankroll", +bi.value || 500); } catch (e) {} location.reload(); }; } }
@@ -761,6 +777,41 @@ function renderParlay(PL, tab) {
 }
 
 
+const SGP_CAT = {own1: "QB + his #1 receiver", own2: "QB + his #2 receiver", own3: "QB + his #3 receiver",
+                 own4: "QB + his #4 receiver", opp: "QB + an opposing receiver"};
+function renderSGP(G) {
+  if (!G) { $("#sgp-open").innerHTML = `<div class="empty"><b>Starting up</b>The first check runs with the next morning props scan on an NFL game day.</div>`; return; }
+  const R = G.record || {}, x = v => (1 / v).toFixed(2) + "x";
+  const legTxt = l => `${esc(l.player)} ${Math.ceil(l.line)}+ ${l.market === "player_pass_yds" ? "pass yds" : "rec yds"}`;
+  $("#ct-sgp").textContent = (G.open || []).length || "";
+  stats($("#sgp-stats"), [["Worth betting", (G.open || []).length], ["Record", R.n ? `${R.w}-${R.l}` : "–"],
+    ["Units", R.n ? (R.units >= 0 ? "+" : "") + R.units.toFixed(2) : "–"], ["ROI", R.n ? pct(R.roi) : "–"],
+    ["Expected wins", R.n ? R.expected_w : "–"], ["Trust level", trust(G.recent, e => e.price)],
+    ["Pending", R.pending || 0], ["Last scan", G.scanned_at ? ago(G.scanned_at) : "–"]]);
+  $("#sgp-open").innerHTML = (G.open || []).map(e => `<div class="card">
+      <div class="top"><span class="sport">NFL</span><span>${new Date(e.start).toLocaleString([], {weekday: "short", hour: "numeric", minute: "2-digit"})}</span></div>
+      <div class="pk" style="margin:6px 0"><b>${legTxt(e.legs[0])}</b><br><b>${legTxt(e.legs[1])}</b></div>
+      <div class="mute" style="font-size:12px">${esc(e.game)} · ${SGP_CAT[e.cat] || e.cat}</div>
+      <div style="margin-top:8px">Novig pays <b>${x(e.price)}</b> · fair <b>${x(e.fair_joint)}</b> · <span class="pos">+${(e.ev * 100).toFixed(0)}%</span> ${betTag(e.fair_joint, 1 / e.price)}</div>
+      <div class="mute" style="font-size:12px">Legs: ${(e.legs[0].fair * 100).toFixed(0)}% and ${(e.legs[1].fair * 100).toFixed(0)}%. Together ${(e.fair_joint * 100).toFixed(0)}% (Novig's price says ${(e.price * 100).toFixed(0)}%).</div>
+    </div>`).join("") || `<div class="empty"><b>Nothing worth betting right now</b>No QB + receiver pair where our fair chance beats Novig's parlay price by 5%+. The full list is below.</div>`;
+  const C = G.correlations || {};
+  $("#sgp-corr").innerHTML = `<tr><th>Pair</th><th>Hit together vs unrelated</th><th>Pairs in sample</th></tr>` +
+    ["own1", "own2", "own3", "own4", "opp"].filter(k => C[k]).map(k => `<tr><td>${SGP_CAT[k]}</td><td>${C[k].ratio.toFixed(2)}×</td><td>${C[k].n}</td></tr>`).join("");
+  const B = G.by_cat || {};
+  $("#sgp-cats").innerHTML = `<tr><th>Type</th><th>Record</th><th>Units</th><th>ROI</th><th>Expected wins</th><th>Pending</th></tr>` +
+    (Object.entries(B).map(([k, r]) => `<tr><td>${SGP_CAT[k] || k}</td><td>${r.w}-${r.l}</td><td class="${sign(r.units)}">${r.units >= 0 ? "+" : ""}${r.units.toFixed(2)}</td>
+      <td class="${sign(r.roi)}">${r.n ? pct(r.roi) : "–"}</td><td>${r.expected_w}</td><td>${r.pending}</td></tr>`).join("") || `<tr><td colspan="6" class="mute">No picks graded yet.</td></tr>`);
+  $("#sgp-recent").innerHTML = `<tr><th>Game</th><th>Parlay</th><th>Paid</th><th>Edge</th><th>Actual</th><th>Result</th></tr>` +
+    ((G.recent || []).map(e => `<tr><td>${esc(e.game)}<br><span class="mute" style="font-size:12px">${new Date(e.start).toLocaleDateString()}</span></td>
+      <td class="pk">${legTxt(e.legs[0])}<br>${legTxt(e.legs[1])}</td><td>${x(e.price)}</td><td>+${(e.ev * 100).toFixed(0)}%</td>
+      <td>${e.legs.map(l => l.actual ?? "–").join(" / ")}</td><td><span class="res ${e.result}">${e.result}</span></td></tr>`).join("") || `<tr><td colspan="6" class="mute">Nothing graded yet.</td></tr>`);
+  $("#sgp-board").innerHTML = `<tr><th>Parlay</th><th>Type</th><th>Novig pays</th><th>Fair</th><th>Novig assumes</th><th>Box scores say</th><th>Edge</th></tr>` +
+    ((G.board || []).map(b => `<tr><td class="pk">${legTxt(b.legs[0])}<br>${legTxt(b.legs[1])}<br><span class="mute" style="font-size:12px">${esc(b.game)}</span></td>
+      <td>${SGP_CAT[b.cat] || b.cat}</td><td>${x(b.price)}</td><td>${x(b.fair_joint)}</td><td>${b.novig_ratio.toFixed(2)}×</td><td>${b.true_ratio.toFixed(2)}×</td>
+      <td class="${sign(b.ev)}">${b.ev >= 0 ? "+" : ""}${(b.ev * 100).toFixed(0)}%</td></tr>`).join("") || `<tr><td colspan="7" class="mute">No scan yet.</td></tr>`);
+}
+
 function renderWeather(W) {
   if (!W) { $("#weather-up").innerHTML = `<div class="empty"><b>Starting up</b>The first forecast check runs after 9am Central.</div>`; return; }
   const pctS = v => v == null ? "–" : (v > 0 ? "+" : "") + (v * 100).toFixed(1) + "%";
@@ -830,6 +881,12 @@ async function load() {
     if (r.ok) W = await r.json();
   } catch (e) {}
   renderWeather(W);
+  let G = null;
+  try {
+    const r = await fetch("sgp.json?t=" + Date.now(), {cache: "no-store"});
+    if (r.ok) G = await r.json();
+  } catch (e) {}
+  renderSGP(G);
   let C = null;
   try {
     const r = await fetch("climb.json?t=" + Date.now(), {cache: "no-store"});
