@@ -87,7 +87,8 @@ def test_first_basket_field():
     assert 0.15 < fair < 0.22
 
 
-def test_record_and_grade():
+def test_record_and_grade(monkeypatch):
+    monkeypatch.setattr(scorers, "B_ONLY", set())     # this fixture's pick is a Grade A anytime TD
     picks, board = scorers.analyze([_nfl_event(fanatics_any=260)])
     book = []
     assert len(scorers.record(book, picks, board, NOW)) == len(picks)
@@ -193,3 +194,16 @@ def test_picks_only_on_my_apps(monkeypatch):
     assert not [p for p in picks if p["book"] == "draftkings"]          # DraftKings still sets the price, no pick
     assert all((p["player_goal_scorer_anytime"]["best"] or {}).get("book") in (None, "novig", "polymarket_us", "kalshi")
                for g in board for p in g["players"])
+
+
+def test_record_skips_grade_a_anytime():
+    from datetime import datetime, timezone
+    from sharp import scorers
+    now = datetime(2026, 12, 20, tzinfo=timezone.utc)
+    book = []
+    found = [{"id": "a", "grade": "A", "market": "player_anytime_td"},
+             {"id": "b", "grade": "B", "market": "player_anytime_td"},
+             {"id": "c", "grade": "A", "market": "player_goal_scorer_anytime"},
+             {"id": "d", "grade": "A", "market": "player_1st_td"}]
+    new = scorers.record(book, found, [], now)
+    assert [e["id"] for e in new] == ["b", "d"]

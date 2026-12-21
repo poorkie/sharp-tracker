@@ -386,6 +386,12 @@ def analyze(events: list[dict], model_fn=None, model_weight: float = MODEL_WEIGH
     return picks, board
 
 
+# Anytime TD and anytime goal track Grade B only: Grade A (the biggest edges) went 4-35 on
+# anytime TD; those are more often a wrong fair price than a real gift. Old A picks are in
+# state/scorers_archive_grade_a.json.
+B_ONLY = {"player_anytime_td", "player_goal_scorer_anytime"}
+
+
 def record(book: list, found: list[dict], board: list[dict], now: datetime) -> list[dict]:
     """Add new picks at the first price seen; refresh fair chance on open ones."""
     fresh = {}
@@ -402,6 +408,8 @@ def record(book: list, found: list[dict], board: list[dict], now: datetime) -> l
     for pk in found:
         if pk["id"] in have:
             continue
+        if pk.get("grade") == "A" and pk.get("market") in B_ONLY:
+            continue            # Grade A anytime TD / goal: not shown, not tracked (Dec 20)
         pk = {**pk, "found_at": now.isoformat(), "result": None}
         book.append(pk)
         have.add(pk["id"])
