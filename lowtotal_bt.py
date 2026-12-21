@@ -1,6 +1,6 @@
 """Backtest: are anytime TD prices worse value on teams Vegas expects to score little?
 
-Kalshi anytime TD (KXNFLTD) markets settled this season, priced ~2h before kickoff
+Kalshi anytime TD (KXNFLTD) markets settled this season, priced ~1h before kickoff (ESPN kickoff time)
 (candlestick close). Each player's team from the market ticker; each team's Vegas implied
 points from ESPN's game line (total/2 -/+ spread/2). For each implied-points bucket:
   - hit rate vs the price's implied chance (mid), with a z-score
@@ -24,7 +24,7 @@ K = "https://api.elections.kalshi.com/trade-api/v2"
 ESPN = "https://site.api.espn.com/apis/site/v2/sports/football/nfl"
 FEE = 0.07
 SINCE = datetime(2026, 8, 20, tzinfo=timezone.utc).timestamp()
-PRE = 2 * 3600
+PRE = 1 * 3600
 s = requests.Session()
 ALIAS = {"WSH": ["WAS", "WSH"], "JAX": ["JAC", "JAX"], "LAR": ["LA", "LAR"], "LV": ["LV", "LVR"], "KC": ["KC"]}
 
@@ -64,20 +64,24 @@ def settled(series):
             and ts(m["occurrence_datetime"]) >= SINCE and m.get("floor_strike") in (None, 0.5, 1)]
 
 
-def prices(markets):
+def prices(markets, kick):
+    """Quote at kickoff - PRE. kick: {event_ticker: kickoff ts from ESPN} (Kalshi's
+    occurrence time is near the END of the game, so it can't be used)."""
     by_ev = defaultdict(list)
     for m in markets:
         by_ev[m["event_ticker"]].append(m)
     out = {}
     for ev, ms in by_ev.items():
-        t = ts(ms[0]["occurrence_datetime"]) - PRE
+        if ev not in kick:
+            continue
+        t = kick[ev] - PRE
         tick = [m["ticker"] for m in ms]
         for i in range(0, len(tick), 50):
             b = get(K + "/markets/candlesticks", {"market_tickers": ",".join(tick[i:i + 50]), "start_ts": int(t - 8 * 3600),
                                                   "end_ts": int(t), "period_interval": 60}) or {}
             for row in b.get("markets") or []:
                 cs = [c for c in row.get("candlesticks") or [] if c.get("end_period_ts", 0) <= t + 60]
-                for c in reversed(cs):
+                for c in reversed(cs[-3:]):        # a quote from the last ~3 hours only
                     bid = float((c.get("yes_bid") or {}).get("close_dollars") or 0)
                     ask = float((c.get("yes_ask") or {}).get("close_dollars") or 0)
                     if 0 < bid < ask < 1:
@@ -109,7 +113,7 @@ def espn_lines(days):
             # pickcenter spread is from the home team's side (negative = home favored)
             home = total / 2 - spread / 2
             away = total - home
-            out[e["id"]] = {"day": e.get("date", "")[:10], "home": teams["home"], "away": teams["away"],
+            out[e["id"]] = {"day": e.get("date", "")[:10], "kick": ts(e["date"]), "home": teams["home"], "away": teams["away"],
                             "pts": {teams["home"]: home, teams["away"]: away}, "total": total}
     return out
 
@@ -158,11 +162,19 @@ def line(name, rows):
 def main():
     ms = settled("KXNFLTD")
     print("settled anytime TD markets", len(ms))
-    pr = prices(ms)
     days = {datetime.fromisoformat(m["occurrence_datetime"].replace("Z", "+00:00")).date() for m in ms}
     days |= {d - timedelta(days=1) for d in days}           # late games are the next UTC day
     games = list(espn_lines(days).values())
     print("games with lines", len(games))
+    kick = {}
+    for ev in {m["event_ticker"] for m in ms}:
+        parts = ev.split("-")
+        g = match_game(re.sub(r"^\d{2}[A-Z]{3}\d{2}", "", parts[1]), games) if len(parts) > 1 else None
+        occ = next(ts(m["occurrence_datetime"]) for m in ms if m["event_ticker"] == ev)
+        cands = [x for x in games if g and x["away"] == g["away"] and x["home"] == g["home"] and abs(x["kick"] - occ) < 12 * 3600]
+        if cands:
+            kick[ev] = cands[0]["kick"]
+    pr = prices(ms, kick)
     rows, miss = [], 0
     for m in ms:
         q = pr.get(m["ticker"])
@@ -170,7 +182,8 @@ def main():
         if not q or len(parts) < 3:
             continue
         gcode = re.sub(r"^\d{2}[A-Z]{3}\d{2}", "", parts[1])
-        g = match_game(gcode, games)
+        occ = ts(m["occurrence_datetime"])
+        g = next((x for x in games if x is match_game(gcode, [x]) and abs(x["kick"] - occ) < 12 * 3600), None)
         team = team_of(parts[2], g) if g else None
         if not team:
             miss += 1; continue
@@ -183,7 +196,7 @@ def main():
     hdr = ("| Team's Vegas projected points | Players | Scored | Price said | z | ROI buying Yes | "
            "Yes on +200 or longer (n) | ROI buying No |\n|---|---|---|---|---|---|---|---|")
     out = ["# Anytime TD by team projected points (Kalshi, this season)", "",
-           f"{len(rows)} settled Kalshi anytime TD markets, priced ~2h before kickoff; team points from ESPN's line. "
+           f"{len(rows)} settled Kalshi anytime TD markets, priced ~1h before kickoff (ESPN kickoff time); team points from ESPN's line. "
            f"Unmatched to a team: {miss}.", "", hdr]
     out += [line(nm, [r for r in rows if lo <= r["pts"] < hi]) for nm, lo, hi in buckets]
     out += [line("**All**", rows), "",
