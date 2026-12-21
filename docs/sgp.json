@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-21T16:31:46.850534+00:00",
- "scanned_at": "2026-12-21T16:31:46.850534+00:00",
+ "updated": "2026-12-21T22:12:07.412164+00:00",
+ "scanned_at": "2026-12-21T22:12:07.412164+00:00",
  "record": {
   "n": 0,
   "w": 0,
@@ -8,7 +8,7 @@
   "units": 0,
   "roi": 0.0,
   "expected_w": 0,
-  "pending": 6
+  "pending": 8
  },
  "by_cat": {
   "opp": {
@@ -36,7 +36,7 @@
    "units": 0,
    "roi": 0.0,
    "expected_w": 0,
-   "pending": 2
+   "pending": 4
   },
   "own3": {
    "n": 0,
@@ -59,7 +59,100 @@
  },
  "open": [
   {
+   "cat": "own2",
+   "ev": 0.218,
+   "event_id": "b2759105c27a25289ea1938f290c50fd",
+   "fair_joint": 0.3289,
+   "found_at": "2026-12-21T16:31:46.850534+00:00",
+   "game": "New England Patriots @ Kansas City Chiefs",
    "id": "b2759105c2-tommy devito-159.5-romeo doubs-27.5",
+   "legs": [
+    {
+     "fair": 0.498,
+     "line": 159.5,
+     "market": "player_pass_yds",
+     "player": "Tommy DeVito"
+    },
+    {
+     "fair": 0.4987,
+     "line": 27.5,
+     "market": "player_reception_yds",
+     "player": "Romeo Doubs",
+     "team": "New England Patriots"
+    }
+   ],
+   "novig_ratio": 1.087,
+   "phi": 0.322,
+   "price": 0.27,
+   "result": null,
+   "sport": "nfl",
+   "start": "2026-12-22T01:15:00Z",
+   "true_ratio": 1.324
+  },
+  {
+   "cat": "own1",
+   "ev": 0.2056,
+   "event_id": "b2759105c27a25289ea1938f290c50fd",
+   "fair_joint": 0.3195,
+   "found_at": "2026-12-21T16:31:46.850534+00:00",
+   "game": "New England Patriots @ Kansas City Chiefs",
+   "id": "b2759105c2-tommy devito-159.5-demario douglas-23.5",
+   "legs": [
+    {
+     "fair": 0.498,
+     "line": 159.5,
+     "market": "player_pass_yds",
+     "player": "Tommy DeVito"
+    },
+    {
+     "fair": 0.4947,
+     "line": 23.5,
+     "market": "player_reception_yds",
+     "player": "DeMario Douglas",
+     "team": "New England Patriots"
+    }
+   ],
+   "novig_ratio": 1.076,
+   "phi": 0.2924,
+   "price": 0.265,
+   "result": null,
+   "sport": "nfl",
+   "start": "2026-12-22T01:15:00Z",
+   "true_ratio": 1.297
+  },
+  {
+   "cat": "own4",
+   "ev": 0.1051,
+   "event_id": "b2759105c27a25289ea1938f290c50fd",
+   "fair_joint": 0.3061,
+   "found_at": "2026-12-21T16:31:46.850534+00:00",
+   "game": "New England Patriots @ Kansas City Chiefs",
+   "id": "b2759105c2-tommy devito-159.5-hunter henry-26.5",
+   "legs": [
+    {
+     "fair": 0.498,
+     "line": 159.5,
+     "market": "player_pass_yds",
+     "player": "Tommy DeVito"
+    },
+    {
+     "fair": 0.5003,
+     "line": 26.5,
+     "market": "player_reception_yds",
+     "player": "Hunter Henry",
+     "team": "New England Patriots"
+    }
+   ],
+   "novig_ratio": 1.112,
+   "phi": 0.2278,
+   "price": 0.277,
+   "result": null,
+   "sport": "nfl",
+   "start": "2026-12-22T01:15:00Z",
+   "true_ratio": 1.229
+  },
+  {
+   "id": "b2759105c2-tommy devito-157.5-romeo doubs-26.5",
    "event_id": "b2759105c27a25289ea1938f290c50fd",
    "game": "New England Patriots @ Kansas City Chiefs",
    "start": "2026-12-22T01:15:00Z",
@@ -69,152 +162,90 @@
     {
      "player": "Tommy DeVito",
      "market": "player_pass_yds",
-     "line": 159.5,
-     "fair": 0.498
+     "line": 157.5,
+     "fair": 0.4953
     },
     {
      "player": "Romeo Doubs",
      "market": "player_reception_yds",
-     "line": 27.5,
-     "fair": 0.4987,
-     "team": "New England Patriots"
-    }
-   ],
-   "price": 0.27,
-   "fair_joint": 0.3289,
-   "phi": 0.322,
-   "novig_ratio": 1.087,
-   "true_ratio": 1.324,
-   "ev": 0.218,
-   "found_at": "2026-12-21T16:31:46.850534+00:00",
-   "result": null
-  },
-  {
-   "id": "b2759105c2-tommy devito-159.5-demario douglas-23.5",
-   "event_id": "b2759105c27a25289ea1938f290c50fd",
-   "game": "New England Patriots @ Kansas City Chiefs",
-   "start": "2026-12-22T01:15:00Z",
-   "sport": "nfl",
-   "cat": "own1",
-   "legs": [
-    {
-     "player": "Tommy DeVito",
-     "market": "player_pass_yds",
-     "line": 159.5,
-     "fair": 0.498
-    },
-    {
-     "player": "DeMario Douglas",
-     "market": "player_reception_yds",
-     "line": 23.5,
-     "fair": 0.4947,
-     "team": "New England Patriots"
-    }
-   ],
-   "price": 0.265,
-   "fair_joint": 0.3195,
-   "phi": 0.2924,
-   "novig_ratio": 1.076,
-   "true_ratio": 1.297,
-   "ev": 0.2056,
-   "found_at": "2026-12-21T16:31:46.850534+00:00",
-   "result": null
-  },
-  {
-   "id": "b2759105c2-tommy devito-159.5-hunter henry-26.5",
-   "event_id": "b2759105c27a25289ea1938f290c50fd",
-   "game": "New England Patriots @ Kansas City Chiefs",
-   "start": "2026-12-22T01:15:00Z",
-   "sport": "nfl",
-   "cat": "own4",
-   "legs": [
-    {
-     "player": "Tommy DeVito",
-     "market": "player_pass_yds",
-     "line": 159.5,
-     "fair": 0.498
-    },
-    {
-     "player": "Hunter Henry",
-     "market": "player_reception_yds",
      "line": 26.5,
-     "fair": 0.5003,
+     "fair": 0.4974,
      "team": "New England Patriots"
     }
    ],
-   "price": 0.277,
-   "fair_joint": 0.3061,
-   "phi": 0.2278,
-   "novig_ratio": 1.112,
-   "true_ratio": 1.229,
-   "ev": 0.1051,
-   "found_at": "2026-12-21T16:31:46.850534+00:00",
+   "price": 0.303,
+   "fair_joint": 0.3268,
+   "phi": 0.322,
+   "novig_ratio": 1.23,
+   "true_ratio": 1.327,
+   "ev": 0.0787,
+   "found_at": "2026-12-21T22:12:07.412164+00:00",
    "result": null
   },
   {
-   "id": "b2759105c2-tommy devito-159.5-mack hollins-27.5",
-   "event_id": "b2759105c27a25289ea1938f290c50fd",
-   "game": "New England Patriots @ Kansas City Chiefs",
-   "start": "2026-12-22T01:15:00Z",
-   "sport": "nfl",
    "cat": "own3",
-   "legs": [
-    {
-     "player": "Tommy DeVito",
-     "market": "player_pass_yds",
-     "line": 159.5,
-     "fair": 0.498
-    },
-    {
-     "player": "Mack Hollins",
-     "market": "player_reception_yds",
-     "line": 27.5,
-     "fair": 0.5004,
-     "team": "New England Patriots"
-    }
-   ],
-   "price": 0.278,
-   "fair_joint": 0.2965,
-   "phi": 0.189,
-   "novig_ratio": 1.116,
-   "true_ratio": 1.19,
    "ev": 0.0664,
-   "found_at": "2026-12-21T16:31:46.850534+00:00",
-   "result": null
-  },
-  {
-   "id": "b2759105c2-patrick mahomes-226.5-demario douglas-23.5",
    "event_id": "b2759105c27a25289ea1938f290c50fd",
+   "fair_joint": 0.2965,
+   "found_at": "2026-12-21T16:31:46.850534+00:00",
    "game": "New England Patriots @ Kansas City Chiefs",
-   "start": "2026-12-22T01:15:00Z",
-   "sport": "nfl",
-   "cat": "opp",
+   "id": "b2759105c2-tommy devito-159.5-mack hollins-27.5",
    "legs": [
     {
-     "player": "Patrick Mahomes",
+     "fair": 0.498,
+     "line": 159.5,
      "market": "player_pass_yds",
-     "line": 226.5,
-     "fair": 0.5
+     "player": "Tommy DeVito"
     },
     {
-     "player": "DeMario Douglas",
+     "fair": 0.5004,
+     "line": 27.5,
      "market": "player_reception_yds",
-     "line": 23.5,
-     "fair": 0.4947,
+     "player": "Mack Hollins",
      "team": "New England Patriots"
     }
    ],
-   "price": 0.232,
-   "fair_joint": 0.2474,
-   "phi": 0.0001,
-   "novig_ratio": 0.938,
-   "true_ratio": 1.0,
-   "ev": 0.0663,
-   "found_at": "2026-12-21T16:31:46.850534+00:00",
-   "result": null
+   "novig_ratio": 1.116,
+   "phi": 0.189,
+   "price": 0.278,
+   "result": null,
+   "sport": "nfl",
+   "start": "2026-12-22T01:15:00Z",
+   "true_ratio": 1.19
   },
   {
-   "id": "b2759105c2-patrick mahomes-226.5-rashee rice-34.5",
+   "cat": "opp",
+   "ev": 0.0663,
+   "event_id": "b2759105c27a25289ea1938f290c50fd",
+   "fair_joint": 0.2474,
+   "found_at": "2026-12-21T16:31:46.850534+00:00",
+   "game": "New England Patriots @ Kansas City Chiefs",
+   "id": "b2759105c2-patrick mahomes-226.5-demario douglas-23.5",
+   "legs": [
+    {
+     "fair": 0.5,
+     "line": 226.5,
+     "market": "player_pass_yds",
+     "player": "Patrick Mahomes"
+    },
+    {
+     "fair": 0.4947,
+     "line": 23.5,
+     "market": "player_reception_yds",
+     "player": "DeMario Douglas",
+     "team": "New England Patriots"
+    }
+   ],
+   "novig_ratio": 0.938,
+   "phi": 0.0001,
+   "price": 0.232,
+   "result": null,
+   "sport": "nfl",
+   "start": "2026-12-22T01:15:00Z",
+   "true_ratio": 1.0
+  },
+  {
+   "id": "b2759105c2-patrick mahomes-228.5-rashee rice-34.5",
    "event_id": "b2759105c27a25289ea1938f290c50fd",
    "game": "New England Patriots @ Kansas City Chiefs",
    "start": "2026-12-22T01:15:00Z",
@@ -224,31 +255,62 @@
     {
      "player": "Patrick Mahomes",
      "market": "player_pass_yds",
-     "line": 226.5,
-     "fair": 0.5
+     "line": 228.5,
+     "fair": 0.4983
     },
     {
      "player": "Rashee Rice",
      "market": "player_reception_yds",
      "line": 34.5,
-     "fair": 0.5011,
+     "fair": 0.504,
      "team": "Kansas City Chiefs"
     }
    ],
    "price": 0.314,
-   "fair_joint": 0.3311,
+   "fair_joint": 0.3317,
    "phi": 0.322,
-   "novig_ratio": 1.253,
+   "novig_ratio": 1.25,
    "true_ratio": 1.321,
-   "ev": 0.0543,
-   "found_at": "2026-12-21T16:31:46.850534+00:00",
+   "ev": 0.0562,
+   "found_at": "2026-12-21T22:12:07.412164+00:00",
    "result": null
+  },
+  {
+   "cat": "own2",
+   "ev": 0.0543,
+   "event_id": "b2759105c27a25289ea1938f290c50fd",
+   "fair_joint": 0.3311,
+   "found_at": "2026-12-21T16:31:46.850534+00:00",
+   "game": "New England Patriots @ Kansas City Chiefs",
+   "id": "b2759105c2-patrick mahomes-226.5-rashee rice-34.5",
+   "legs": [
+    {
+     "fair": 0.5,
+     "line": 226.5,
+     "market": "player_pass_yds",
+     "player": "Patrick Mahomes"
+    },
+    {
+     "fair": 0.5011,
+     "line": 34.5,
+     "market": "player_reception_yds",
+     "player": "Rashee Rice",
+     "team": "Kansas City Chiefs"
+    }
+   ],
+   "novig_ratio": 1.253,
+   "phi": 0.322,
+   "price": 0.314,
+   "result": null,
+   "sport": "nfl",
+   "start": "2026-12-22T01:15:00Z",
+   "true_ratio": 1.321
   }
  ],
  "recent": [],
  "board": [
   {
-   "id": "b2759105c2-tommy devito-159.5-romeo doubs-27.5",
+   "id": "b2759105c2-tommy devito-157.5-romeo doubs-26.5",
    "event_id": "b2759105c27a25289ea1938f290c50fd",
    "game": "New England Patriots @ Kansas City Chiefs",
    "start": "2026-12-22T01:15:00Z",
@@ -258,26 +320,55 @@
     {
      "player": "Tommy DeVito",
      "market": "player_pass_yds",
-     "line": 159.5,
-     "fair": 0.498
+     "line": 157.5,
+     "fair": 0.4953
     },
     {
      "player": "Romeo Doubs",
      "market": "player_reception_yds",
-     "line": 27.5,
-     "fair": 0.4987,
+     "line": 26.5,
+     "fair": 0.4974,
      "team": "New England Patriots"
     }
    ],
-   "price": 0.27,
-   "fair_joint": 0.3289,
+   "price": 0.303,
+   "fair_joint": 0.3268,
    "phi": 0.322,
-   "novig_ratio": 1.087,
-   "true_ratio": 1.324,
-   "ev": 0.218
+   "novig_ratio": 1.23,
+   "true_ratio": 1.327,
+   "ev": 0.0787
   },
   {
-   "id": "b2759105c2-tommy devito-159.5-demario douglas-23.5",
+   "id": "b2759105c2-patrick mahomes-228.5-rashee rice-34.5",
+   "event_id": "b2759105c27a25289ea1938f290c50fd",
+   "game": "New England Patriots @ Kansas City Chiefs",
+   "start": "2026-12-22T01:15:00Z",
+   "sport": "nfl",
+   "cat": "own2",
+   "legs": [
+    {
+     "player": "Patrick Mahomes",
+     "market": "player_pass_yds",
+     "line": 228.5,
+     "fair": 0.4983
+    },
+    {
+     "player": "Rashee Rice",
+     "market": "player_reception_yds",
+     "line": 34.5,
+     "fair": 0.504,
+     "team": "Kansas City Chiefs"
+    }
+   ],
+   "price": 0.314,
+   "fair_joint": 0.3317,
+   "phi": 0.322,
+   "novig_ratio": 1.25,
+   "true_ratio": 1.321,
+   "ev": 0.0562
+  },
+  {
+   "id": "b2759105c2-tommy devito-157.5-demario douglas-22.5",
    "event_id": "b2759105c27a25289ea1938f290c50fd",
    "game": "New England Patriots @ Kansas City Chiefs",
    "start": "2026-12-22T01:15:00Z",
@@ -287,26 +378,171 @@
     {
      "player": "Tommy DeVito",
      "market": "player_pass_yds",
-     "line": 159.5,
-     "fair": 0.498
+     "line": 157.5,
+     "fair": 0.4953
     },
     {
      "player": "DeMario Douglas",
      "market": "player_reception_yds",
-     "line": 23.5,
-     "fair": 0.4947,
+     "line": 22.5,
+     "fair": 0.5027,
      "team": "New England Patriots"
     }
    ],
-   "price": 0.265,
-   "fair_joint": 0.3195,
+   "price": 0.308,
+   "fair_joint": 0.3221,
    "phi": 0.2924,
-   "novig_ratio": 1.076,
-   "true_ratio": 1.297,
-   "ev": 0.2056
+   "novig_ratio": 1.237,
+   "true_ratio": 1.294,
+   "ev": 0.0457
   },
   {
-   "id": "b2759105c2-tommy devito-159.5-hunter henry-26.5",
+   "id": "b2759105c2-patrick mahomes-228.5-demario douglas-22.5",
+   "event_id": "b2759105c27a25289ea1938f290c50fd",
+   "game": "New England Patriots @ Kansas City Chiefs",
+   "start": "2026-12-22T01:15:00Z",
+   "sport": "nfl",
+   "cat": "opp",
+   "legs": [
+    {
+     "player": "Patrick Mahomes",
+     "market": "player_pass_yds",
+     "line": 228.5,
+     "fair": 0.4983
+    },
+    {
+     "player": "DeMario Douglas",
+     "market": "player_reception_yds",
+     "line": 22.5,
+     "fair": 0.5027,
+     "team": "New England Patriots"
+    }
+   ],
+   "price": 0.242,
+   "fair_joint": 0.2506,
+   "phi": 0.0001,
+   "novig_ratio": 0.966,
+   "true_ratio": 1.0,
+   "ev": 0.0353
+  },
+  {
+   "id": "b2759105c2-patrick mahomes-228.5-emmett johnson-14.5",
+   "event_id": "b2759105c27a25289ea1938f290c50fd",
+   "game": "New England Patriots @ Kansas City Chiefs",
+   "start": "2026-12-22T01:15:00Z",
+   "sport": "nfl",
+   "cat": "own4",
+   "legs": [
+    {
+     "player": "Patrick Mahomes",
+     "market": "player_pass_yds",
+     "line": 228.5,
+     "fair": 0.4983
+    },
+    {
+     "player": "Emmett Johnson",
+     "market": "player_reception_yds",
+     "line": 14.5,
+     "fair": 0.5066,
+     "team": "Kansas City Chiefs"
+    }
+   ],
+   "price": 0.3,
+   "fair_joint": 0.3094,
+   "phi": 0.2278,
+   "novig_ratio": 1.188,
+   "true_ratio": 1.226,
+   "ev": 0.0313
+  },
+  {
+   "id": "b2759105c2-patrick mahomes-228.5-travis kelce-41.5",
+   "event_id": "b2759105c27a25289ea1938f290c50fd",
+   "game": "New England Patriots @ Kansas City Chiefs",
+   "start": "2026-12-22T01:15:00Z",
+   "sport": "nfl",
+   "cat": "own1",
+   "legs": [
+    {
+     "player": "Patrick Mahomes",
+     "market": "player_pass_yds",
+     "line": 228.5,
+     "fair": 0.4983
+    },
+    {
+     "player": "Travis Kelce",
+     "market": "player_reception_yds",
+     "line": 41.5,
+     "fair": 0.5022,
+     "team": "Kansas City Chiefs"
+    }
+   ],
+   "price": 0.32,
+   "fair_joint": 0.3233,
+   "phi": 0.2924,
+   "novig_ratio": 1.279,
+   "true_ratio": 1.292,
+   "ev": 0.0104
+  },
+  {
+   "id": "b2759105c2-patrick mahomes-228.5-mack hollins-27.5",
+   "event_id": "b2759105c27a25289ea1938f290c50fd",
+   "game": "New England Patriots @ Kansas City Chiefs",
+   "start": "2026-12-22T01:15:00Z",
+   "sport": "nfl",
+   "cat": "opp",
+   "legs": [
+    {
+     "player": "Patrick Mahomes",
+     "market": "player_pass_yds",
+     "line": 228.5,
+     "fair": 0.4983
+    },
+    {
+     "player": "Mack Hollins",
+     "market": "player_reception_yds",
+     "line": 27.5,
+     "fair": 0.4973,
+     "team": "New England Patriots"
+    }
+   ],
+   "price": 0.251,
+   "fair_joint": 0.2479,
+   "phi": 0.0001,
+   "novig_ratio": 1.013,
+   "true_ratio": 1.0,
+   "ev": -0.0125
+  },
+  {
+   "id": "b2759105c2-patrick mahomes-228.5-romeo doubs-26.5",
+   "event_id": "b2759105c27a25289ea1938f290c50fd",
+   "game": "New England Patriots @ Kansas City Chiefs",
+   "start": "2026-12-22T01:15:00Z",
+   "sport": "nfl",
+   "cat": "opp",
+   "legs": [
+    {
+     "player": "Patrick Mahomes",
+     "market": "player_pass_yds",
+     "line": 228.5,
+     "fair": 0.4983
+    },
+    {
+     "player": "Romeo Doubs",
+     "market": "player_reception_yds",
+     "line": 26.5,
+     "fair": 0.4974,
+     "team": "New England Patriots"
+    }
+   ],
+   "price": 0.254,
+   "fair_joint": 0.2479,
+   "phi": 0.0001,
+   "novig_ratio": 1.025,
+   "true_ratio": 1.0,
+   "ev": -0.0241
+  },
+  {
+   "id": "b2759105c2-tommy devito-157.5-hunter henry-26.5",
    "event_id": "b2759105c27a25289ea1938f290c50fd",
    "game": "New England Patriots @ Kansas City Chiefs",
    "start": "2026-12-22T01:15:00Z",
@@ -316,26 +552,26 @@
     {
      "player": "Tommy DeVito",
      "market": "player_pass_yds",
-     "line": 159.5,
-     "fair": 0.498
+     "line": 157.5,
+     "fair": 0.4953
     },
     {
      "player": "Hunter Henry",
      "market": "player_reception_yds",
      "line": 26.5,
-     "fair": 0.5003,
+     "fair": 0.5055,
      "team": "New England Patriots"
     }
    ],
-   "price": 0.277,
-   "fair_joint": 0.3061,
+   "price": 0.319,
+   "fair_joint": 0.3073,
    "phi": 0.2278,
-   "novig_ratio": 1.112,
-   "true_ratio": 1.229,
-   "ev": 0.1051
+   "novig_ratio": 1.274,
+   "true_ratio": 1.227,
+   "ev": -0.0366
   },
   {
-   "id": "b2759105c2-tommy devito-159.5-mack hollins-27.5",
+   "id": "b2759105c2-tommy devito-157.5-mack hollins-27.5",
    "event_id": "b2759105c27a25289ea1938f290c50fd",
    "game": "New England Patriots @ Kansas City Chiefs",
    "start": "2026-12-22T01:15:00Z",
@@ -345,84 +581,26 @@
     {
      "player": "Tommy DeVito",
      "market": "player_pass_yds",
-     "line": 159.5,
-     "fair": 0.498
+     "line": 157.5,
+     "fair": 0.4953
     },
     {
      "player": "Mack Hollins",
      "market": "player_reception_yds",
      "line": 27.5,
-     "fair": 0.5004,
+     "fair": 0.4973,
      "team": "New England Patriots"
     }
    ],
-   "price": 0.278,
-   "fair_joint": 0.2965,
+   "price": 0.307,
+   "fair_joint": 0.2936,
    "phi": 0.189,
-   "novig_ratio": 1.116,
-   "true_ratio": 1.19,
-   "ev": 0.0664
+   "novig_ratio": 1.246,
+   "true_ratio": 1.192,
+   "ev": -0.0437
   },
   {
-   "id": "b2759105c2-patrick mahomes-226.5-demario douglas-23.5",
-   "event_id": "b2759105c27a25289ea1938f290c50fd",
-   "game": "New England Patriots @ Kansas City Chiefs",
-   "start": "2026-12-22T01:15:00Z",
-   "sport": "nfl",
-   "cat": "opp",
-   "legs": [
-    {
-     "player": "Patrick Mahomes",
-     "market": "player_pass_yds",
-     "line": 226.5,
-     "fair": 0.5
-    },
-    {
-     "player": "DeMario Douglas",
-     "market": "player_reception_yds",
-     "line": 23.5,
-     "fair": 0.4947,
-     "team": "New England Patriots"
-    }
-   ],
-   "price": 0.232,
-   "fair_joint": 0.2474,
-   "phi": 0.0001,
-   "novig_ratio": 0.938,
-   "true_ratio": 1.0,
-   "ev": 0.0663
-  },
-  {
-   "id": "b2759105c2-patrick mahomes-226.5-rashee rice-34.5",
-   "event_id": "b2759105c27a25289ea1938f290c50fd",
-   "game": "New England Patriots @ Kansas City Chiefs",
-   "start": "2026-12-22T01:15:00Z",
-   "sport": "nfl",
-   "cat": "own2",
-   "legs": [
-    {
-     "player": "Patrick Mahomes",
-     "market": "player_pass_yds",
-     "line": 226.5,
-     "fair": 0.5
-    },
-    {
-     "player": "Rashee Rice",
-     "market": "player_reception_yds",
-     "line": 34.5,
-     "fair": 0.5011,
-     "team": "Kansas City Chiefs"
-    }
-   ],
-   "price": 0.314,
-   "fair_joint": 0.3311,
-   "phi": 0.322,
-   "novig_ratio": 1.253,
-   "true_ratio": 1.321,
-   "ev": 0.0543
-  },
-  {
-   "id": "b2759105c2-tommy devito-159.5-rashee rice-34.5",
+   "id": "b2759105c2-tommy devito-157.5-rashee rice-34.5",
    "event_id": "b2759105c27a25289ea1938f290c50fd",
    "game": "New England Patriots @ Kansas City Chiefs",
    "start": "2026-12-22T01:15:00Z",
@@ -432,26 +610,26 @@
     {
      "player": "Tommy DeVito",
      "market": "player_pass_yds",
-     "line": 159.5,
-     "fair": 0.498
+     "line": 157.5,
+     "fair": 0.4953
     },
     {
      "player": "Rashee Rice",
      "market": "player_reception_yds",
      "line": 34.5,
-     "fair": 0.5011,
+     "fair": 0.504,
      "team": "Kansas City Chiefs"
     }
    ],
-   "price": 0.24,
+   "price": 0.262,
    "fair_joint": 0.2496,
    "phi": 0.0001,
-   "novig_ratio": 0.962,
+   "novig_ratio": 1.05,
    "true_ratio": 1.0,
-   "ev": 0.04
+   "ev": -0.0472
   },
   {
-   "id": "b2759105c2-tommy devito-159.5-josh downs-41.5",
+   "id": "b2759105c2-tommy devito-157.5-josh downs-41.5",
    "event_id": "b2759105c27a25289ea1938f290c50fd",
    "game": "New England Patriots @ Kansas City Chiefs",
    "start": "2026-12-22T01:15:00Z",
@@ -461,55 +639,26 @@
     {
      "player": "Tommy DeVito",
      "market": "player_pass_yds",
-     "line": 159.5,
-     "fair": 0.498
+     "line": 157.5,
+     "fair": 0.4953
     },
     {
      "player": "Josh Downs",
      "market": "player_reception_yds",
      "line": 41.5,
-     "fair": 0.4998,
+     "fair": 0.5037,
      "team": "Kansas City Chiefs"
     }
    ],
-   "price": 0.241,
-   "fair_joint": 0.249,
+   "price": 0.262,
+   "fair_joint": 0.2495,
    "phi": 0.0001,
-   "novig_ratio": 0.968,
+   "novig_ratio": 1.05,
    "true_ratio": 1.0,
-   "ev": 0.033
+   "ev": -0.0477
   },
   {
-   "id": "b2759105c2-patrick mahomes-226.5-emmett johnson-13.5",
-   "event_id": "b2759105c27a25289ea1938f290c50fd",
-   "game": "New England Patriots @ Kansas City Chiefs",
-   "start": "2026-12-22T01:15:00Z",
-   "sport": "nfl",
-   "cat": "own4",
-   "legs": [
-    {
-     "player": "Patrick Mahomes",
-     "market": "player_pass_yds",
-     "line": 226.5,
-     "fair": 0.5
-    },
-    {
-     "player": "Emmett Johnson",
-     "market": "player_reception_yds",
-     "line": 13.5,
-     "fair": 0.4918,
-     "team": "Kansas City Chiefs"
-    }
-   ],
-   "price": 0.294,
-   "fair_joint": 0.3029,
-   "phi": 0.2278,
-   "novig_ratio": 1.196,
-   "true_ratio": 1.232,
-   "ev": 0.0301
-  },
-  {
-   "id": "b2759105c2-tommy devito-159.5-travis kelce-41.5",
+   "id": "b2759105c2-tommy devito-157.5-travis kelce-41.5",
    "event_id": "b2759105c27a25289ea1938f290c50fd",
    "game": "New England Patriots @ Kansas City Chiefs",
    "start": "2026-12-22T01:15:00Z",
@@ -519,113 +668,26 @@
     {
      "player": "Tommy DeVito",
      "market": "player_pass_yds",
-     "line": 159.5,
-     "fair": 0.498
+     "line": 157.5,
+     "fair": 0.4953
     },
     {
      "player": "Travis Kelce",
      "market": "player_reception_yds",
      "line": 41.5,
-     "fair": 0.5017,
+     "fair": 0.5022,
      "team": "Kansas City Chiefs"
     }
    ],
-   "price": 0.243,
-   "fair_joint": 0.2499,
+   "price": 0.265,
+   "fair_joint": 0.2487,
    "phi": 0.0001,
-   "novig_ratio": 0.972,
+   "novig_ratio": 1.066,
    "true_ratio": 1.0,
-   "ev": 0.0284
+   "ev": -0.0614
   },
   {
-   "id": "b2759105c2-patrick mahomes-226.5-travis kelce-41.5",
-   "event_id": "b2759105c27a25289ea1938f290c50fd",
-   "game": "New England Patriots @ Kansas City Chiefs",
-   "start": "2026-12-22T01:15:00Z",
-   "sport": "nfl",
-   "cat": "own1",
-   "legs": [
-    {
-     "player": "Patrick Mahomes",
-     "market": "player_pass_yds",
-     "line": 226.5,
-     "fair": 0.5
-    },
-    {
-     "player": "Travis Kelce",
-     "market": "player_reception_yds",
-     "line": 41.5,
-     "fair": 0.5017,
-     "team": "Kansas City Chiefs"
-    }
-   ],
-   "price": 0.32,
-   "fair_joint": 0.324,
-   "phi": 0.2924,
-   "novig_ratio": 1.276,
-   "true_ratio": 1.291,
-   "ev": 0.0124
-  },
-  {
-   "id": "b2759105c2-patrick mahomes-226.5-romeo doubs-27.5",
-   "event_id": "b2759105c27a25289ea1938f290c50fd",
-   "game": "New England Patriots @ Kansas City Chiefs",
-   "start": "2026-12-22T01:15:00Z",
-   "sport": "nfl",
-   "cat": "opp",
-   "legs": [
-    {
-     "player": "Patrick Mahomes",
-     "market": "player_pass_yds",
-     "line": 226.5,
-     "fair": 0.5
-    },
-    {
-     "player": "Romeo Doubs",
-     "market": "player_reception_yds",
-     "line": 27.5,
-     "fair": 0.4987,
-     "team": "New England Patriots"
-    }
-   ],
-   "price": 0.252,
-   "fair_joint": 0.2494,
-   "phi": 0.0001,
-   "novig_ratio": 1.011,
-   "true_ratio": 1.0,
-   "ev": -0.0104
-  },
-  {
-   "id": "b2759105c2-patrick mahomes-226.5-mack hollins-27.5",
-   "event_id": "b2759105c27a25289ea1938f290c50fd",
-   "game": "New England Patriots @ Kansas City Chiefs",
-   "start": "2026-12-22T01:15:00Z",
-   "sport": "nfl",
-   "cat": "opp",
-   "legs": [
-    {
-     "player": "Patrick Mahomes",
-     "market": "player_pass_yds",
-     "line": 226.5,
-     "fair": 0.5
-    },
-    {
-     "player": "Mack Hollins",
-     "market": "player_reception_yds",
-     "line": 27.5,
-     "fair": 0.5004,
-     "team": "New England Patriots"
-    }
-   ],
-   "price": 0.256,
-   "fair_joint": 0.2502,
-   "phi": 0.0001,
-   "novig_ratio": 1.023,
-   "true_ratio": 1.0,
-   "ev": -0.0226
-  },
-  {
-   "id": "b2759105c2-patrick mahomes-226.5-josh downs-41.5",
+   "id": "b2759105c2-patrick mahomes-228.5-josh downs-41.5",
    "event_id": "b2759105c27a25289ea1938f290c50fd",
    "game": "New England Patriots @ Kansas City Chiefs",
    "start": "2026-12-22T01:15:00Z",
@@ -635,23 +697,23 @@
     {
      "player": "Patrick Mahomes",
      "market": "player_pass_yds",
-     "line": 226.5,
-     "fair": 0.5
+     "line": 228.5,
+     "fair": 0.4983
     },
     {
      "player": "Josh Downs",
      "market": "player_reception_yds",
      "line": 41.5,
-     "fair": 0.4998,
+     "fair": 0.5037,
      "team": "Kansas City Chiefs"
     }
    ],
-   "price": 0.318,
-   "fair_joint": 0.2972,
+   "price": 0.319,
+   "fair_joint": 0.2983,
    "phi": 0.189,
-   "novig_ratio": 1.272,
-   "true_ratio": 1.189,
-   "ev": -0.0655
+   "novig_ratio": 1.271,
+   "true_ratio": 1.188,
+   "ev": -0.065
   }
  ],
  "correlations": {
