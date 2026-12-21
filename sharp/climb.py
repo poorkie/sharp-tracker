@@ -14,6 +14,7 @@ Grading uses the Odds API scores endpoint (2 credits) for the step's sport.
 from __future__ import annotations
 
 import logging
+import math
 from datetime import datetime, timedelta, timezone
 
 from .ev import ODDS, Budget, _get
@@ -25,7 +26,7 @@ START = 10.0
 GOALS = (100.0, 1000.0, 10000.0)
 LO, HI = -115, 115                      # price band (American), after fees
 SINGLE_BANDS = ((LO, -100), (100, HI))
-FAV_BANDS = ((-600, -120),)             # parlay ladder legs: any favourite (Dec 21 rule, see make_ticket)
+FAV_BANDS = ((-2500, -120),)            # parlay ladder legs: any favourite (Dec 21 rule, see make_ticket)
 PARLAY_DEC = (1.85, 2.35)               # the 2-leg ticket pays about 2x
 PARLAY_MIN_EV = -0.03                   # legs may be a little worse than Pinnacle fair, not more
 ALL_BANDS = SINGLE_BANDS + FAV_BANDS
@@ -162,32 +163,55 @@ def look(api_key: str, now: datetime, sports: list[str] | None = None, bands=ALL
     return sorted(found, key=lambda c: (-c["fair"], -c["ev"])), left
 
 
-def make_ticket(found: list[dict]) -> dict | None:
-    """Parlay ladder (Dec 21 rule): the strongest pair of favourites from different games on one
-    app whose parlay pays about 2x (PARLAY_DEC). "Strongest" = highest chance both win by
-    Pinnacle's no-vig price. At a fixed payout that is also the best value, so EV isn't required,
-    but legs more than 3% worse than Pinnacle are skipped."""
-    favs = [c for c in found if in_band(c["price"], FAV_BANDS) and c["ev"] >= PARLAY_MIN_EV][:60]
+def _best_combo(favs: list[dict], n: int, lo: float, hi: float) -> list[dict] | None:
+    """The n legs (different games, one app) with the highest chance that all win, whose
+    payout multiplied lands in [lo, hi]. Beam search: per leg count, keep the strongest
+    partial ticket in each 1% payout bucket."""
     best = None
-    for a, b in ((x, y) for i, x in enumerate(favs) for y in favs[i + 1:]):
-        if a["event_id"] == b["event_id"] or a["book"] != b["book"]:
-            continue                            # different games, same app (a parlay lives on one app)
-        if not PARLAY_DEC[0] <= a["dec"] * b["dec"] <= PARLAY_DEC[1]:
-            continue
-        score = a["fair"] * b["fair"]
-        if best is None or score > best[0]:
-            best = (score, a, b)
-    if not best:
+    for book in sorted({c["book"] for c in favs}):
+        cs = [c for c in favs if c["book"] == book][:80]
+        beam = [(0.0, 0.0, (), frozenset())]
+        for _ in range(n):
+            nxt = {}
+            for lf, ld, idx, evs in beam:
+                for j in range(idx[-1] + 1 if idx else 0, len(cs)):
+                    c = cs[j]
+                    if c["event_id"] in evs:
+                        continue
+                    nld = ld + math.log(c["dec"])
+                    if nld > math.log(hi) + 1e-9:
+                        continue
+                    cand = (lf + math.log(c["fair"]), nld, idx + (j,), evs | {c["event_id"]})
+                    key = round(nld / 0.01)
+                    if key not in nxt or cand[0] > nxt[key][0]:
+                        nxt[key] = cand
+            beam = list(nxt.values())
+        for lf, ld, idx, _ in beam:
+            if len(idx) == n and math.log(lo) - 1e-9 <= ld and (best is None or lf > best[0]):
+                best = (lf, [cs[j] for j in idx])
+    return best[1] if best else None
+
+
+def make_ticket(found: list[dict], legs: int = 2, target: tuple = None) -> dict | None:
+    """Parlay ladders (Dec 21 rule): the strongest `legs` favourites from different games on one
+    app whose parlay payout lands in `target` (default about 2x). "Strongest" = highest chance all
+    win by Pinnacle's no-vig price. At a fixed payout that is also the best value, so no edge is
+    required, but legs more than 3% worse than Pinnacle are skipped."""
+    lo, hi = target or PARLAY_DEC
+    favs = [c for c in found if in_band(c["price"], FAV_BANDS) and c["ev"] >= PARLAY_MIN_EV]
+    favs = sorted(favs, key=lambda c: -c["fair"])[:200]
+    pick = _best_combo(favs, legs, lo, hi)
+    if not pick:
         return None
-    legs = sorted(best[1:], key=lambda c: c["start"])
-    dec = round(legs[0]["dec"] * legs[1]["dec"], 4)
-    fair = round(legs[0]["fair"] * legs[1]["fair"], 4)
-    books = {l["book_name"] for l in legs}
-    return {"legs": [dict(l, result=None) for l in legs], "label": " + ".join(l["label"] for l in legs),
-            "game": " / ".join(l["game"] for l in legs), "start": legs[1]["start"], "first_start": legs[0]["start"],
+    pick = sorted(pick, key=lambda c: c["start"])
+    dec = round(math.prod(l["dec"] for l in pick), 4)
+    fair = round(math.prod(l["fair"] for l in pick), 4)
+    books = {l["book_name"] for l in pick}
+    return {"legs": [dict(l, result=None) for l in pick], "label": " + ".join(l["label"] for l in pick),
+            "game": " / ".join(l["game"] for l in pick), "start": pick[-1]["start"], "first_start": pick[0]["start"],
             "dec": dec, "price": to_american(dec), "fair": fair, "ev": round(fair * dec - 1, 4),
             "book_name": books.pop() if len(books) == 1 else " / ".join(sorted(books)),
-            "rollable": _ts(legs[1]["start"]) >= _ts(legs[0]["start"]) + ROLL_GAP}
+            "rollable": _ts(pick[-1]["start"]) >= _ts(pick[0]["start"]) + ROLL_GAP}
 
 
 def settle(step: dict, score: dict) -> str | None:
@@ -221,7 +245,15 @@ def scores(api_key: str, sport_key: str) -> list[dict]:
 # ---------------- the climb ----------------
 
 MODES = {"single": {"name": "Ladder", "bet": "near-even bet"},
-         "parlay": {"name": "Parlay ladder", "bet": "pair of -200 favourites"}}
+         "parlay": {"name": "Parlay ladder", "bet": "2 strongest favourites, ~2x", "legs": 2, "target": PARLAY_DEC}}
+# More parlay ladders (Dec 21): 3-6 legs, each either paying about 2x (heavier favourites) or
+# "growing" like n legs of about -200 each (1.5x per leg, so 3.4x / 5.1x / 7.6x / 11.4x).
+for _n in (3, 4, 5, 6):
+    MODES[f"p{_n}_2x"] = {"name": f"{_n}-leg ladder (2x)", "bet": f"{_n} strongest favourites, ~2x",
+                          "legs": _n, "target": PARLAY_DEC}
+    _t = 1.5 ** _n
+    MODES[f"p{_n}_grow"] = {"name": f"{_n}-leg ladder ({_t:.1f}x)", "bet": f"{_n} strongest favourites, ~{_t:.1f}x",
+                            "legs": _n, "target": (round(0.88 * _t, 2), round(1.18 * _t, 2))}
 GRADE_AFTER = timedelta(hours=2, minutes=15)
 
 
@@ -307,10 +339,10 @@ def run(state: dict, now: datetime, api_key: str | None, notify=None, look_hours
     state["last_look"] = now.isoformat()
     found, left = (looker or (lambda n: look(api_key, n)))(now)
     state["credits_left"] = left
-    if mode == "parlay":
+    if mode != "single":
         favs = [c for c in found if in_band(c["price"], FAV_BANDS) and c["ev"] >= PARLAY_MIN_EV]
-        state["last_found"] = favs[:15]
-        c = make_ticket(found)
+        state["last_found"] = sorted(favs, key=lambda c: -c["fair"])[:15]
+        c = make_ticket(found, MODES[mode]["legs"], MODES[mode]["target"])
     else:
         single = [c for c in found if in_band(c["price"], SINGLE_BANDS) and c["ev"] >= MIN_EV]
         state["last_found"] = single[:15]
@@ -326,8 +358,8 @@ def run(state: dict, now: datetime, api_key: str | None, notify=None, look_hours
              c["label"], c["price"], c["fair"] * 100)
     if notify:
         roll = ""
-        if mode == "parlay":
-            roll = (f" Parlay both legs on {c['book_name']}; its parlay price may differ a little from the "
+        if mode != "single":
+            roll = (f" Parlay all legs on {c['book_name']}; its parlay price may differ a little from the "
                     f"two prices multiplied, so check it pays about {c['dec']:.2f}x.")
         notify(f"{nm} step {len(a['steps'])}: ${stake:,.2f}",
                f"{c['label']} ({c['game']}) on {c['book_name']} at {c['price']:+d}. "
@@ -340,7 +372,8 @@ def site_data(state: dict, now: datetime, mode: str = "single") -> dict:
     done = [a for a in att if a["status"] != "climbing"]
     steps = [s for a in att for s in a["steps"] if s["result"] in ("WIN", "LOSS")]
     return {"updated": now.isoformat(), "mode": mode, "start": START, "goals": GOALS, "min_ev": MIN_EV,
-            "band": SINGLE_BANDS if mode == "single" else FAV_BANDS,
+            "band": SINGLE_BANDS if mode == "single" else FAV_BANDS, "name": MODES[mode]["name"],
+            "legs": MODES[mode].get("legs", 1), "target": MODES[mode].get("target"),
             "current": att[-1] if att and att[-1]["status"] == "climbing" else None,
             "history": list(reversed(done))[:50],
             "stats": {"climbs": len(done), "steps_graded": len(steps),

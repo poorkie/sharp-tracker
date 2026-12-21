@@ -32,11 +32,13 @@ def main():
         return memo["r"]
 
     modes = [("single", "climb", "climb")] + ([("parlay", "climb_parlay", "climbparlay")] if cfg.get("parlay", True) else [])
+    # 3-6 leg parlay ladders (Dec 21): no phone alerts (too many), same shared price look
+    modes += [(m, f"climb_{m}", "climbparlay") for m in cfg.get("parlay_ladders") or []]
     for mode, fname, tab in modes:
         p = ROOT / "state" / f"{fname}.json"
         state = json.loads(p.read_text()) if p.exists() else {}
         send = ((lambda t, b, tab=tab: notify.send(["ntfy"], t, b, f"https://sharpersharp.com/#{tab}"))
-                if os.environ.get("NTFY_TOPIC") and cfg.get("alerts", True) else None)
+                if os.environ.get("NTFY_TOPIC") and cfg.get("alerts", True) and mode in ("single", "parlay") else None)
         try:
             changed = climb.run(state, now, key, send, hours, mode=mode, looker=looker)
         except Exception:

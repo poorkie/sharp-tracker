@@ -158,13 +158,14 @@ footer{color:var(--dim);font-size:12px;margin-top:40px;border-top:1px solid var(
   </section>
 
   <section id="tab-climbparlay" class="hide">
+    <div class="filters" id="climbparlay-pick"></div>
     <div class="stats" id="climbparlay-stats"></div>
-    <p class="note"><b>Practice only, no money.</b> Same idea as the Ladder Challenge, but each step is a <b>2-leg parlay that pays about 2x</b> (1.85-2.35x): the <b>two strongest favourites</b> from <b>different games</b> on the <b>same app</b> (Novig or Polymarket US, fees included). "Strongest" = the highest chance both win by Pinnacle&#39;s no-vig price, so a -400 + -130 pair can beat two -200s. At a fixed ~2x payout the most likely pair is also the best value, so no edge is required, but a leg more than 3% worse than Pinnacle&#39;s price is skipped. Expect tickets to win a bit under half the time and roughly break even over many tickets: this is a challenge, not an edge. A win rolls everything into the next ticket; a loss ends the climb and a new one starts at $10. About 7 wins in a row reach $1K. Looks 8-10am and 2-8pm Eastern; phone alert for every ticket and result. The app&#39;s own parlay price can differ a little from the two prices multiplied. (Until Dec 21 each leg had to beat Pinnacle by 1%+, which almost never happened: 1 ticket in 9 days.)</p>
+    <p class="note"><b>Practice only, no money.</b> Same idea as the Ladder Challenge, but each step is a <b>parlay</b>. Pick a ladder above: <b>2-6 legs</b>, each either paying about <b>2x</b> (more legs = heavier favourites) or <b>growing</b> like stacking -200s (3 legs ~3.4x, 4 ~5.1x, 5 ~7.6x, 6 ~11.4x). The 2-leg ladder pays about 2x (1.85-2.35x) with the <b>strongest favourites</b> from <b>different games</b> on the <b>same app</b> (Novig or Polymarket US, fees included). "Strongest" = the highest chance both win by Pinnacle&#39;s no-vig price, so a -400 + -130 pair can beat two -200s. At a fixed ~2x payout the most likely pair is also the best value, so no edge is required, but a leg more than 3% worse than Pinnacle&#39;s price is skipped. Expect tickets to win a bit under half the time and roughly break even over many tickets: this is a challenge, not an edge. A win rolls everything into the next ticket; a loss ends the climb and a new one starts at $10. About 7 wins in a row reach $1K. Looks 8-10am and 2-8pm Eastern. Phone alerts for the 2-leg ladder only. Every ladder uses the same price check, so the extra ladders cost no odds credits. ● = a ticket is riding. The app&#39;s own parlay price can differ a little from the two prices multiplied. (Until Dec 21 each leg had to beat Pinnacle by 1%+, which almost never happened: 1 ticket in 9 days.)</p>
     <h2>Current climb</h2>
     <div class="cards" id="climbparlay-now"></div>
     <h2>Past climbs</h2>
     <div class="tw"><table id="climbparlay-hist"></table></div>
-    <h2>Favourites with an edge at the last look</h2>
+    <h2>Strongest favourites at the last look</h2>
     <div class="tw"><table id="climbparlay-next"></table></div>
   </section>
 
@@ -836,7 +837,9 @@ function renderWeather(W) {
 
 
 function renderClimb(C, tab = "climb") {
-  if (!C) { $(`#${tab}-now`).innerHTML = `<div class="empty"><b>Starting up</b>The first look for a bet runs with the next scan.</div>`; return; }
+  if (!C) { $(`#${tab}-now`).innerHTML = `<div class="empty"><b>Starting up</b>The first look for a bet runs with the next scan.</div>`;
+    for (const k of ["stats", "hist", "next"]) { const el = $(`#${tab}-${k}`); if (el) el.innerHTML = ""; } return; }
+  const sg = v => (v >= 0 ? "+" : "−") + Math.abs(v * 100).toFixed(1) + "%";
   const money = v => "$" + Number(v).toLocaleString(undefined, {minimumFractionDigits: 2, maximumFractionDigits: 2});
   const am = v => (v > 0 ? "+" : "") + v;
   const st = C.stats || {};
@@ -853,7 +856,7 @@ function renderClimb(C, tab = "climb") {
     $(`#${tab}-now`).innerHTML = `<div class="card alerted" style="grid-column:1/-1">
       <div class="top"><span class="sport">Climb #${cur.n}</span><span>Bank ${money(cur.bank)}</span></div>
       <div class="pick"><div class="team">${ride ? `Step ${cur.steps.length}: ${esc(ride.label)}` : cur.steps.length ? "Waiting for the next bet" : "Waiting for the first bet"}</div>
-      ${ride ? `<div class="px">${money(ride.stake)} on ${esc(ride.book_name)} at ${am(ride.price)} · pays ${money(ride.to_win)} · Pinnacle fair ${(ride.fair * 100).toFixed(1)}% (+${(ride.ev * 100).toFixed(1)}%)</div>
+      ${ride ? `<div class="px">${money(ride.stake)} on ${esc(ride.book_name)} at ${am(ride.price)} · pays ${money(ride.to_win)} · Pinnacle fair ${(ride.fair * 100).toFixed(1)}% (${sg(ride.ev)})</div>
       <div class="why">${ride.legs ? legTxt(ride) : esc(ride.game) + " · " + new Date(ride.start).toLocaleString([], {weekday: "short", hour: "numeric", minute: "2-digit"})}</div>` :
       `<div class="why">Looks hourly while nothing is riding, for a game starting in the next 14 hours.</div>`}</div>
       ${cur.steps.length ? `<div class="tw" style="margin-top:12px"><table><tr><th>Step</th><th>Bet</th><th>Price</th><th>Fair</th><th>Stake</th><th>Result</th></tr>${cur.steps.map(stepRow).join("")}</table></div>` : ""}</div>`;
@@ -865,7 +868,7 @@ function renderClimb(C, tab = "climb") {
      `<tr><td colspan="5" class="mute">No finished climbs yet.</td></tr>`);
   $(`#${tab}-next`).innerHTML = `<tr><th>Bet</th><th>App</th><th>Price</th><th>Pinnacle fair</th><th>Edge</th><th>Starts</th></tr>` +
     ((C.next_look || []).map(x => `<tr><td>${esc(x.label)}<br><span class="mute">${esc(x.game)}</span></td><td>${esc(x.book_name)}</td><td>${am(x.price)}</td>
-      <td>${(x.fair * 100).toFixed(1)}%</td><td>+${(x.ev * 100).toFixed(1)}%</td><td>${new Date(x.start).toLocaleString([], {weekday: "short", hour: "numeric", minute: "2-digit"})}</td></tr>`).join("") ||
+      <td>${(x.fair * 100).toFixed(1)}%</td><td>${sg(x.ev)}</td><td>${new Date(x.start).toLocaleString([], {weekday: "short", hour: "numeric", minute: "2-digit"})}</td></tr>`).join("") ||
      `<tr><td colspan="6" class="mute">Nothing qualified at the last look.</td></tr>`);
 }
 
@@ -894,12 +897,24 @@ async function load() {
   } catch (e) {}
 
   renderClimb(C, "climb");
-  let CP = null;
-  try {
-    const r = await fetch("climb_parlay.json?t=" + Date.now(), {cache: "no-store"});
-    if (r.ok) CP = await r.json();
-  } catch (e) {}
-  renderClimb(CP, "climbparlay");
+  // parlay ladders: 2 legs (~2x) plus 3-6 legs, each ~2x or growing (~1.5x per leg)
+  const PL = [["parlay", "climb_parlay", "2 legs · 2x"]];
+  for (const n of [3, 4, 5, 6]) PL.push([`p${n}_2x`, `climb_p${n}_2x`, `${n} legs · 2x`], [`p${n}_grow`, `climb_p${n}_grow`, `${n} legs · ${Math.pow(1.5, n).toFixed(1)}x`]);
+  const CPS = {};
+  await Promise.all(PL.map(async ([m, f]) => {
+    try { const r = await fetch(f + ".json?t=" + Date.now(), {cache: "no-store"}); if (r.ok) CPS[m] = await r.json(); } catch (e) {}
+  }));
+  let plCur = "parlay";
+  const plShow = () => {
+    const el = $("#climbparlay-pick");
+    el.innerHTML = PL.map(([m, , lab]) => {
+      const c = CPS[m] && CPS[m].current, ride = c && c.steps.length && !c.steps[c.steps.length - 1].result;
+      return `<button class="${m === plCur ? "on" : ""}" data-s="${m}">${lab}${ride ? " ●" : ""}</button>`; }).join("");
+    el.onclick = e => { if (e.target.dataset.s) { plCur = e.target.dataset.s; plShow(); } };
+    renderClimb(CPS[plCur] || null, "climbparlay");
+    $("#ct-climbparlay").textContent = PL.filter(([m]) => { const c = CPS[m] && CPS[m].current; return c && c.steps.length && !c.steps[c.steps.length - 1].result; }).length || "";
+  };
+  plShow();
 
   try {
     const r = await fetch("scorers.json?t=" + Date.now(), {cache: "no-store"});

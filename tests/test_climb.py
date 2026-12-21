@@ -140,3 +140,27 @@ def test_parlay_picks_strongest_pair_about_2x():
     tk = climb.make_ticket(sorted(found, key=lambda x: -x["fair"]))
     assert sorted(l["event_id"] for l in tk["legs"]) == ["a", "e"]     # 1.88x, 52.5% beats a+b (44%) and d+e (44%)
     assert 1.85 <= tk["dec"] <= 2.35 and tk["ev"] < 0
+
+
+def test_multi_leg_matches_brute_force():
+    import itertools, math, random
+    rnd = random.Random(7)
+    found = []
+    for i in range(22):
+        am = -rnd.randint(125, 1500)
+        dec = 1 + 100 / -am
+        fair = min(0.97, (1 / dec) * (1 + rnd.uniform(-0.03, 0.01)))
+        found.append({"event_id": f"e{i % 18}", "book": "novig", "book_name": "Novig", "price": am, "dec": dec,
+                      "fair": fair, "ev": fair * dec - 1, "label": f"L{i}", "game": f"g{i}", "start": NOW.isoformat()})
+    for n, mode in ((3, "p3_2x"), (3, "p3_grow"), (4, "p4_2x")):
+        lo, hi = climb.MODES[mode]["target"]
+        ok = [c for c in found if c["ev"] >= climb.PARLAY_MIN_EV]
+        best = max((combo for combo in itertools.combinations(ok, n)
+                    if len({c["event_id"] for c in combo}) == n and lo <= math.prod(c["dec"] for c in combo) <= hi),
+                   key=lambda combo: math.prod(c["fair"] for c in combo), default=None)
+        tk = climb.make_ticket(found, n, (lo, hi))
+        if best is None:
+            assert tk is None
+        else:
+            assert tk and abs(tk["fair"] - round(math.prod(c["fair"] for c in best), 4)) < 0.01, mode
+            assert lo <= tk["dec"] <= hi and len(tk["legs"]) == n
