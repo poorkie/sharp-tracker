@@ -29597,9 +29597,9 @@
   "idx": 1,
   "market_type": "moneyline",
   "pick": "Pelicans",
-  "pnl_100": null,
+  "pnl_100": -100.0,
   "replaced_scan_fill": 0.21,
-  "result": null,
+  "result": "LOSS",
   "source": "live",
   "sport": "nba",
   "url": "https://polymarket.com/event/nba-sas-nop-2026-12-20",
@@ -29608,6 +29608,7 @@
     "ask": 0.21,
     "ask_size": 12012.9,
     "fee": 0.0116,
+    "pnl_100": -100.0,
     "status": "ok",
     "team": "New Orleans",
     "ticker": "KXNBAGAME-26DEC20SASNOP-NOP",
@@ -29657,6 +29658,52 @@
    "pmus": {
     "reason": "404 Client Error: Not Found for url: https://gateway.polymarket.us/v1/events/slug/nba-gsw-mil-2026-12-20",
     "status": "not_listed"
+   }
+  }
+ },
+ {
+  "alerted_at": "2026-12-21T02:50:21.788723+00:00",
+  "cid": "0x01295cae67d3c34c219401dbb9fc4a4d36000000000000000000000000000000",
+  "delay_s": -71,
+  "elite_n": 106,
+  "elite_price": 0.36,
+  "elite_roi": 0.1245,
+  "elite_ts": "2026-12-21T02:51:32+00:00",
+  "elite_usd": 458.0,
+  "elite_wallets": [
+   "0x765e6a480ae3f05c3f2e6c50f4575f17f9cd36dd"
+  ],
+  "event_title": "Pistons vs. Celtics",
+  "fill_price": 0.39,
+  "fill_usd_available": 266.15,
+  "grade": "B",
+  "id": "0x01295cae-0-1797821421",
+  "idx": 0,
+  "market_type": "moneyline",
+  "pick": "Pistons",
+  "pnl_100": null,
+  "result": null,
+  "sport": "nba",
+  "url": "https://polymarket.com/event/nba-det-bos-2026-12-20",
+  "venues": {
+   "kalshi": {
+    "ask": 0.36,
+    "ask_size": 11390.23,
+    "fee": 0.0161,
+    "status": "ok",
+    "team": "Detroit",
+    "ticker": "KXNBAGAME-26DEC20DETBOS-DET",
+    "url": "https://kalshi.com/markets/kxnbagame"
+   },
+   "pmus": {
+    "ask": 0.4,
+    "fee": 0.0228,
+    "market": "aec-nba-det-bos-2026-12-20",
+    "raw_ask": 0.4,
+    "raw_bid": 0.39,
+    "side": 0,
+    "status": "ok",
+    "url": "https://polymarket.us/event/nba-det-bos-2026-12-20"
    }
   }
  }
