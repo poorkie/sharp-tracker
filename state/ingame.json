@@ -29436,9 +29436,10 @@
   "elite_price": 0.39,
   "elite_roi": 0.1656,
   "elite_ts": "2026-12-20T23:21:36+00:00",
-  "elite_usd": 1904.76,
+  "elite_usd": 3142.76,
   "elite_wallets": [
-   "0x6daae04265d65cb2aae7fe6db4210568de7d954a"
+   "0x6daae04265d65cb2aae7fe6db4210568de7d954a",
+   "0x765e6a480ae3f05c3f2e6c50f4575f17f9cd36dd"
   ],
   "event_title": "Jazz vs. Cavaliers",
   "fill_price": 0.45,
@@ -29513,6 +29514,98 @@
    },
    "pmus": {
     "reason": "404 Client Error: Not Found for url: https://gateway.polymarket.us/v1/events/slug/dota2-spirit1-modus-2026-12-20",
+    "status": "not_listed"
+   }
+  }
+ },
+ {
+  "a_at": "2026-12-21T00:08:27.872981+00:00",
+  "a_elites": 3,
+  "a_price": 0.44,
+  "alerted_at": "2026-12-21T00:08:27.872981+00:00",
+  "cid": "0x01e43000c3bb719f3f5b8c471fdffcb52e000000000000000000000000000000",
+  "delay_s": 126,
+  "elite_n": 423,
+  "elite_price": 0.43,
+  "elite_roi": 0.1393,
+  "elite_ts": "2026-12-21T00:06:21+00:00",
+  "elite_usd": 10255.07,
+  "elite_wallets": [
+   "0xf9dcbb0a9b740625738cdd7cf83db99c7deaaba7",
+   "0xaacac528e8af87ca25809824b384e169b558f5d5",
+   "0x43372356634781eea88d61bbdd7824cdce958882"
+  ],
+  "event_title": "Anaheim Ducks vs. Edmonton Oilers",
+  "fill_price": 0.44,
+  "fill_usd_available": 1514.26,
+  "grade": "A",
+  "id": "0x01e43000-0-1797811707",
+  "idx": 0,
+  "market_type": "moneyline",
+  "pick": "Anaheim Ducks",
+  "pnl_100": null,
+  "result": null,
+  "source": "live",
+  "sport": "nhl",
+  "url": "https://polymarket.com/event/nhl-ana-edm-2026-12-20",
+  "venues": {
+   "kalshi": {
+    "ask": 0.44,
+    "ask_size": 5071.23,
+    "fee": 0.0172,
+    "status": "ok",
+    "team": "Anaheim",
+    "ticker": "KXNHLGAME-26DEC20ANAEDM-ANA",
+    "url": "https://kalshi.com/markets/kxnhlgame"
+   },
+   "pmus": {
+    "ask": 0.44,
+    "fee": 0.0234,
+    "market": "aec-nhl-ana-edm-2026-12-20",
+    "raw_ask": 0.44,
+    "raw_bid": 0.43,
+    "side": 0,
+    "status": "ok",
+    "url": "https://polymarket.us/event/nhl-ana-edm-2026-12-20"
+   }
+  }
+ },
+ {
+  "alerted_at": "2026-12-21T00:10:22.501131+00:00",
+  "cid": "0x0109fa3ccc95e9da186a4c461f6ab7b294000000000000000000000000000000",
+  "delay_s": 106,
+  "elite_n": 1015,
+  "elite_price": 0.21,
+  "elite_roi": 0.0858,
+  "elite_ts": "2026-12-21T00:08:36+00:00",
+  "elite_usd": 265.82,
+  "elite_wallets": [
+   "0xf9dcbb0a9b740625738cdd7cf83db99c7deaaba7"
+  ],
+  "event_title": "Spurs vs. Pelicans",
+  "fill_price": 0.21,
+  "fill_usd_available": 4949.71,
+  "grade": "B",
+  "id": "0x0109fa3c-1-1797811822",
+  "idx": 1,
+  "market_type": "moneyline",
+  "pick": "Pelicans",
+  "pnl_100": null,
+  "result": null,
+  "sport": "nba",
+  "url": "https://polymarket.com/event/nba-sas-nop-2026-12-20",
+  "venues": {
+   "kalshi": {
+    "ask": 0.2,
+    "ask_size": 8121.11,
+    "fee": 0.0112,
+    "status": "ok",
+    "team": "New Orleans",
+    "ticker": "KXNBAGAME-26DEC20SASNOP-NOP",
+    "url": "https://kalshi.com/markets/kxnbagame"
+   },
+   "pmus": {
+    "reason": "404 Client Error: Not Found for url: https://gateway.polymarket.us/v1/events/slug/nba-sas-nop-2026-12-20",
     "status": "not_listed"
    }
   }
