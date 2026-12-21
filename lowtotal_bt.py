@@ -199,7 +199,11 @@ def main():
            f"{len(rows)} settled Kalshi anytime TD markets, priced ~1h before kickoff (ESPN kickoff time); team points from ESPN's line. "
            f"Unmatched to a team: {miss}.", "", hdr]
     out += [line(nm, [r for r in rows if lo <= r["pts"] < hi]) for nm, lo, hi in buckets]
-    out += [line("**All**", rows), "",
+    out += [line("**All**", rows), "", "## By price (Kalshi ask)", "", hdr.replace("Team's Vegas projected points", "Kalshi price")]
+    pb = [("favorites (-100 or shorter)", 0.5, 1), ("+100 to +149", 0.40, 0.5), ("+150 to +199", 1/3, 0.40),
+          ("+200 to +299", 0.25, 1/3), ("+300 to +449", 0.182, 0.25), ("+450 to +699", 0.125, 0.182), ("+700+", 0, 0.125)]
+    out += [line(nm, [r for r in rows if lo <= r["ask"] < hi]) for nm, lo, hi in pb]
+    out += ["",
             "z = how far actual scorers were from what prices implied (beyond ±2 is unlikely to be luck). "
             "ROIs include Kalshi's fee. The price's implied chance is the bid/ask midpoint."]
     (ROOT / "LOWTOTAL_BT.md").write_text("\n".join(out) + "\n")
