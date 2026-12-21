@@ -251,6 +251,66 @@ def maybe_bet(pick: dict, market: dict | None, cfg: dict, log_: list, client: "K
     return entry
 
 
+def shadow_bet(pick: dict, market: dict | None, cfg: dict, log_: list, now: datetime | None = None,
+               quote_fn=None) -> dict | None:
+    """Practice-only test of "bet every in-game pick" (Dec 20, one week). Never sends an order.
+    Same buying rule as the real bettor (Kalshi's ask, at most 3c above the logged price, not
+    10c+ below it, only what's for sale) but no Elite, price-band, sport or daily limits."""
+    sh = cfg.get("shadow") or {}
+    if not sh.get("enabled") or not market:
+        return None
+    if any(b["pick_id"] == pick["id"] or side_key(b["pick_id"]) == side_key(pick["id"]) for b in log_):
+        return None
+    now = now or datetime.now(timezone.utc)
+    a = cfg.get("autobet") or {}
+    stake = sh.get("stake_usd", 10)
+    entry = {"pick_id": pick["id"], "at": now.isoformat(), "day": today_ct(now), "mode": "shadow",
+             "sport": pick["sport"], "pick": pick["pick"], "event": pick.get("event_title"), "grade": pick.get("grade"),
+             "ref_price": ref_price(pick), "elites": len(pick.get("elite_wallets") or []), "filled": 0,
+             "cost": 0.0, "fees": 0.0, "result": None, "pnl": None}
+    try:
+        q = (quote_fn or venues.kalshi_quote)(market, pick["idx"])
+    except Exception as e:
+        q = {"status": "error", "reason": str(e)[:120]}
+    entry["kalshi"] = {k: q.get(k) for k in ("status", "ticker", "side", "ask", "ask_size", "fee", "reason")}
+    if q.get("status") != "ok":
+        entry["skipped"] = f"Kalshi: {q.get('status')} {q.get('reason') or ''}".strip()
+    else:
+        ask = float(q["ask"])
+        limit = round(min(0.99, entry["ref_price"] + a.get("max_over_ref", 0.03)), 2)
+        entry["limit"] = limit
+        if ask > limit:
+            entry["skipped"] = f"Kalshi price {ask:.2f} above limit {limit:.2f}"
+        elif ask < entry["ref_price"] - a.get("max_under_ref", 0.10):
+            entry["skipped"] = f"Kalshi {ask:.2f} far below logged {entry['ref_price']:.2f}: possible mismatch"
+        else:
+            count = max(1, math.floor(stake / ask))
+            avail = int(q.get("ask_size") or 0)
+            filled = min(count, avail) if avail else count
+            entry.update({"filled": filled, "wanted": count, "avg_price": ask, "cost": round(filled * ask, 2),
+                          "fees": round(filled * 0.07 * ask * (1 - ask), 2), "practice": True})
+    log_.append(entry)
+    return entry
+
+
+def shadow_summary(log_: list) -> dict:
+    """Record of the bet-everything test, overall and by sport."""
+    def one(rows):
+        done = [b for b in rows if b.get("pnl") is not None]
+        staked = sum(b["cost"] + b["fees"] for b in done)
+        pnl = sum(b["pnl"] for b in done)
+        return {"picks": len(rows), "bets": sum(1 for b in rows if b.get("filled")),
+                "w": sum(b["result"] == "WIN" for b in done), "l": sum(b["result"] == "LOSS" for b in done),
+                "staked": round(staked, 2), "pnl": round(pnl, 2), "roi": round(pnl / staked, 4) if staked else 0.0,
+                "pending": sum(1 for b in rows if b.get("filled") and b.get("pnl") is None),
+                "full_fills": sum(1 for b in rows if b.get("filled") and b["filled"] >= b.get("wanted", b["filled"])),
+                "skipped": sum(1 for b in rows if not b.get("filled"))}
+    rows = [b for b in log_ if b.get("mode") == "shadow"]
+    return {"all": one(rows), "by_sport": {sp: one([b for b in rows if b["sport"] == sp])
+                                           for sp in sorted({b["sport"] for b in rows})},
+            "since": min((b["at"] for b in rows), default=None)}
+
+
 def grade(log_: list, book: list) -> int:
     """Settle bets from the in-game pick results."""
     res = {e["id"]: e.get("result") for e in book}

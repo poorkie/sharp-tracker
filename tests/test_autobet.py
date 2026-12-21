@@ -121,7 +121,7 @@ def test_worker_counts_late_elites_on_existing_pick(monkeypatch):
     monkeypatch.setattr(ingame, "record", fake_record)
     bets = []
     monkeypatch.setattr(autobet, "maybe_bet", lambda e, m, c, l, k, n: bets.append(e["id"]) or None)
-    monkeypatch.setattr(worker, "save_bets", lambda x: None)
+    monkeypatch.setattr(worker, "save_bets", lambda x, *a: None)
     st = worker.State(cfg)
     st.book, st.live = [existing], {"c1": {"sport": "dota2"}, "c2": {"sport": "dota2"}}
     worker.loop_once(st, [])
@@ -248,3 +248,18 @@ def test_kalshi_soccer_quote(monkeypatch):
     r = venues.kalshi_quote({**base, "event_title": "Leeds United FC vs. Everton FC",
                              "question": "Will Leeds United FC win on 2026-12-14?"}, 0)
     assert r["status"] == "no_match"
+
+
+def test_shadow_bets_everything_but_never_orders():
+    cfg = {**CFG, "shadow": {"enabled": True, "stake_usd": 10}}
+    log = []
+    b = autobet.shadow_bet(pick(sport="nba", elite_wallets=["a"], fill_price=0.80), MKT, cfg, log, NOW,
+                           lambda m, i: {"status": "ok", "ticker": "T", "ask": 0.81, "ask_size": 5})
+    assert b["mode"] == "shadow" and b["filled"] == 5 and b["wanted"] == 12 and b["cost"] == 4.05
+    assert autobet.shadow_bet(pick(), MKT, cfg, log, NOW, q()) is None               # one per pick
+    s = autobet.shadow_bet(pick(id="p9"), MKT, cfg, log, NOW, q(0.60))
+    assert s["skipped"].startswith("Kalshi price 0.60 above")
+    autobet.grade(log, [{"id": "p1", "result": "WIN"}])
+    sm = autobet.shadow_summary(log)
+    assert sm["all"]["w"] == 1 and sm["all"]["bets"] == 1 and sm["all"]["full_fills"] == 0 and "nba" in sm["by_sport"]
+    assert autobet.shadow_bet(pick(id="p8"), MKT, {**CFG}, log, NOW, q()) is None    # off unless enabled

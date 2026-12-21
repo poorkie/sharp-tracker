@@ -209,6 +209,10 @@ ev:
 # OFF SWITCH: set enabled: false and commit. Railway restarts within ~2 min.
 # mode: practice = never sends orders, logs what it would have bought.
 #       live     = real orders (needs KALSHI_KEY_ID + KALSHI_PRIVATE_KEY on Railway).
+shadow:                        # PRACTICE ONLY (Dec 20, one week): log every in-game pick as if bet on Kalshi
+  enabled: true                # at Kalshi's real price, $10 each, no limits. Never sends orders.
+  stake_usd: 10
+
 autobet:
   enabled: true
   mode: live                   # real orders once KALSHI_KEY_ID + KALSHI_PRIVATE_KEY are on Railway

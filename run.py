@@ -380,6 +380,7 @@ def main():
         log.info("graded %d finished alerts", n)
 
     bets = load("autobets.json", [])
+    shadow = load("autobets_shadow.json", [])
     if not args.no_save:
         save("wallets.json", wallets)
         save("queue.json", queue)
@@ -394,6 +395,8 @@ def main():
         save("ingame.json", ig_book)
         if autobet.grade(bets, ig_book):
             save("autobets.json", bets)
+        if autobet.grade(shadow, ig_book):
+            save("autobets_shadow.json", shadow)
         (ROOT / "RECORD.md").write_text(ledger.render_record(book, now))
         live = site.live_board(
             flows, by_cid, grades, set(sent),
@@ -409,6 +412,7 @@ def main():
                                  min_usd=cfg["min_trade_usd"]),
                    {**ingame.site_data(ig_book), "watcher": load("worker_status.json", {}), "autobet": {
                        "summary": autobet.summary(bets), "recent": bets[-60:][::-1],
+                       "shadow": autobet.shadow_summary(shadow),
                        "config": {k: (cfg.get("autobet") or {}).get(k) for k in
                                   ("enabled", "mode", "sports", "min_elites", "price_band", "stake_usd",
                                    "daily_loss_limit", "max_bets_per_day")}}})

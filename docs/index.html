@@ -244,6 +244,9 @@ footer{color:var(--dim);font-size:12px;margin-top:40px;border-top:1px solid var(
     <p class="note" id="ab-rules"></p>
     <div class="tw"><table id="ab-sum"></table></div>
     <div class="tw"><table id="ab-recent" style="margin-top:10px"></table></div>
+    <h3 style="margin-top:22px">Practice: bet every in-game pick</h3>
+    <p class="note">One-week test (from Dec 20): every new pick from the real-time watcher, as if $10 were bet on Kalshi at its real price right then, fees included, but only if Kalshi was no more than 3¢ above the logged price, and only as many contracts as were for sale. No real money. "Full fills" = the whole $10 was available.</p>
+    <div class="tw"><table id="ab-shadow"></table></div>
     <h2>Where you can bet it (US)</h2>
     <p class="note">The Elites trade on polymarket.com, which isn't open to US users. For every pick we also record what the same side cost on <b>Kalshi</b> and <b>Polymarket US</b> at that moment, and grade it at that price ($100 flat; Kalshi's taker fee included). <b>Price vs. polymarket.com</b>: negative = cheaper there.</p>
     <div class="tw"><table id="ig-venues"></table></div>
@@ -496,6 +499,13 @@ function renderIngame() {
       <td>${b.filled ? `${b.filled} @ ${cents(b.avg_price)} ($${(b.cost + b.fees).toFixed(2)})` : `<span class="mute" style="font-size:12px">${esc(b.skipped || "not filled")}</span>`}</td>
       <td class="${b.pnl > 0 ? "pos" : b.pnl < 0 ? "neg" : "mute"}">${b.pnl != null ? (b.pnl >= 0 ? "+" : "−") + "$" + Math.abs(b.pnl).toFixed(2) : b.filled ? "pending" : "–"}</td></tr>`).join("")
     || `<tr><td colspan="7" class="mute">No auto-bets yet. They start once the real-time watcher is running on Railway.</td></tr>`;
+  const SH = AB.shadow || {}, shRow = (name, x) => `<tr><td>${name}</td><td>${x.picks}</td><td>${x.bets}</td><td>${x.full_fills}</td><td>${x.w}-${x.l}</td>
+      <td>$${x.staked.toFixed(2)}</td><td class="${sign(x.pnl)}">${x.pnl >= 0 ? "+" : "−"}$${Math.abs(x.pnl).toFixed(2)}</td>
+      <td class="${sign(x.roi)}">${x.staked ? pct(x.roi) : "–"}</td><td>${x.pending}</td></tr>`;
+  $("#ab-shadow").innerHTML = SH.all && SH.all.picks
+    ? `<tr><th></th><th>Picks</th><th>Bought</th><th>Full fills</th><th>Record</th><th>Staked</th><th>Profit</th><th>ROI</th><th>Pending</th></tr>` +
+      shRow("<b>All</b>", SH.all) + Object.entries(SH.by_sport || {}).map(([sp, x]) => shRow(esc(sp.toUpperCase()), x)).join("")
+    : `<tr><td class="mute">Starts with the next in-game pick.</td></tr>`;
   $("#ig-picks").innerHTML = `<tr><th>When</th><th>Bet</th><th>Elite paid</th><th>Your price</th><th>Kalshi</th><th>Poly US</th><th>Delay</th><th>Elite wallet</th><th>Result</th></tr>` +
     ((ig.picks || []).map(e => `<tr>
       <td title="${new Date(e.alerted_at).toLocaleString()}">${ago(e.alerted_at)}</td>

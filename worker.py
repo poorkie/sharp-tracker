@@ -50,6 +50,7 @@ DRY = os.environ.get("DRY_RUN") == "1"
 RUN_MIN = float(os.environ.get("RUN_MINUTES", "0"))
 LIVE_FILE = "state/live_picks.json"
 BET_FILE = "state/autobets.json"
+SHADOW_FILE = "state/autobets_shadow.json"     # practice test: every in-game pick (Dec 20)
 KEEP = 1000
 
 
@@ -98,19 +99,19 @@ def gh_write(path: str, data, sha: str | None, msg: str) -> str | None:
     return r.json()["content"]["sha"]
 
 
-def save_bets(entries: list[dict]) -> None:
+def save_bets(entries: list[dict], path: str = BET_FILE) -> None:
     """Append auto-bet log entries to state/autobets.json (keeps grading done by the scan)."""
     if DRY or not entries:
         return
     for attempt in range(4):
         try:
-            cur, sha = gh_read(BET_FILE, [])
+            cur, sha = gh_read(path, [])
             have = {e["pick_id"] for e in cur}
             add = [e for e in entries if e["pick_id"] not in have]
             if not add:
                 return
             cur.extend(add)
-            gh_write(BET_FILE, cur[-3000:], sha, f"auto-bet {entries[-1].get('pick', '')}")
+            gh_write(path, cur[-3000:], sha, f"auto-bet {entries[-1].get('pick', '')}")
             return
         except requests.HTTPError as e:
             log.warning("save bets failed (%s), retry %d", e, attempt + 1)
@@ -188,6 +189,7 @@ class State:
         self.loaded_at = 0.0
         self.loops = self.trades_seen = self.elite_seen = 0
         self.bets: list = []
+        self.shadow: list = []
         self.kalshi = None
         self.status_at = 0.0
         self.alerted: set = set()
@@ -214,6 +216,9 @@ class State:
         bets, _ = gh_read(BET_FILE, [])
         have = {b["pick_id"] for b in bets}
         self.bets = bets + [b for b in self.bets if b["pick_id"] not in have]
+        sh, _ = gh_read(SHADOW_FILE, [])
+        have = {b["pick_id"] for b in sh}
+        self.shadow = sh + [b for b in self.shadow if b["pick_id"] not in have]
         if self.kalshi is None:
             try:
                 self.kalshi = autobet.Kalshi.from_env()
@@ -307,6 +312,17 @@ def loop_once(st: State, channels: list[str]) -> list[dict]:
                             f"{b['filled']} contracts @ {b.get('avg_price')} on Kalshi (limit {b.get('limit')}), "
                             f"{b['elites']} Elites. {e.get('event_title', '')}", e["url"])
     save_bets(placed)
+    # practice test of betting every in-game pick (never sends orders)
+    shadow = []
+    for e in new:
+        try:
+            b = autobet.shadow_bet(e, st.live.get(e["cid"]), cfg, st.shadow, now)
+        except Exception as ex:
+            log.warning("shadow bet failed: %s", ex)
+            b = None
+        if b:
+            shadow.append(b)
+    save_bets(shadow, SHADOW_FILE)
     for e in new:
         e["source"] = "live"
         log.info("PICK %s %s @ %.2f (Elite %.2f, %ds after)", e["sport"], e["pick"],
