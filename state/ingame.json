@@ -30713,13 +30713,14 @@
   "elite_price": 0.26,
   "elite_roi": 0.1172,
   "elite_ts": "2026-12-21T20:09:54+00:00",
-  "elite_usd": 1153.79,
+  "elite_usd": 1425.73,
   "elite_wallets": [
    "0xbb6418f9db6d1c765965dc4c9d48cd5b4d2bdb86",
    "0x0346afae2603313d2bbee96b628536c8cbe352a5",
    "0x2d6ac4f70307102ac46e9e6ded67f3838ddf8add",
    "0xcf7379b4b891c06d88807f6f70efa75378120215",
-   "0x051adea0d16c85df8a8a9c7e400e0655905d1db9"
+   "0x051adea0d16c85df8a8a9c7e400e0655905d1db9",
+   "0x32bb3f0f842da76d3c3bba7d6d76376334733c1a"
   ],
   "event_title": "Chelsea FC vs. Aston Villa FC",
   "fill_price": 0.26,
@@ -30748,6 +30749,47 @@
    },
    "pmus": {
     "reason": "404 Client Error: Not Found for url: https://gateway.polymarket.us/v1/events/slug/epl-che-ast-2026-12-21",
+    "status": "not_listed"
+   }
+  }
+ },
+ {
+  "alerted_at": "2026-12-21T20:37:09.889402+00:00",
+  "cid": "0x012d90002bece76d90b0193eecbd90bbb1000000000000000000000000000000",
+  "delay_s": 37,
+  "elite_n": 522,
+  "elite_price": 0.36,
+  "elite_roi": 0.5447,
+  "elite_ts": "2026-12-21T20:36:32+00:00",
+  "elite_usd": 500.04,
+  "elite_wallets": [
+   "0x52b7fc8a97df5f18974c06a83909f60c81010aa1"
+  ],
+  "event_title": "Dota 2: Spirit Academy vs Inner Circle (BO3) - EPL Masters Group B",
+  "fill_price": 0.37,
+  "fill_usd_available": 550.93,
+  "grade": "B",
+  "id": "0x012d9000-0-1797885429",
+  "idx": 0,
+  "market_type": "child_moneyline",
+  "pick": "Spirit Academy (Map 2)",
+  "pnl_100": null,
+  "result": null,
+  "source": "live",
+  "sport": "dota2",
+  "url": "https://polymarket.com/event/dota2-spirit1-ic-2026-12-21",
+  "venues": {
+   "kalshi": {
+    "ask": 0.39,
+    "ask_size": 80.17,
+    "fee": 0.0167,
+    "status": "ok",
+    "team": "Spirit Academy",
+    "ticker": "KXDOTA2MAP-26DEC211400ICSPIRITAC-2-SPIRITAC",
+    "url": "https://kalshi.com/markets/kxdota2map"
+   },
+   "pmus": {
+    "reason": "404 Client Error: Not Found for url: https://gateway.polymarket.us/v1/events/slug/dota2-spirit1-ic-2026-12-21",
     "status": "not_listed"
    }
   }
