@@ -128,3 +128,15 @@ def test_parlay_same_app_only():
     a = climb.candidates([_fav_game("a", "Jets", "Sharks", -230, 205, -195, t)], NOW, climb.ALL_BANDS)
     b = [dict(x, book="polymarket_us", book_name="Polymarket US", event_id="b") for x in a]
     assert climb.make_ticket(a + b) is None                            # Novig leg + Polymarket leg: no ticket
+
+
+def test_parlay_picks_strongest_pair_about_2x():
+    def c(eid, price, fair, ev, book="novig"):
+        dec = 1 + (100 / -price if price < 0 else price / 100)
+        return {"event_id": eid, "book": book, "book_name": "Novig", "price": price, "dec": dec, "fair": fair,
+                "ev": ev, "label": eid, "game": eid, "start": NOW.isoformat()}
+    found = [c("a", -400, 0.79, -0.01), c("b", -130, 0.56, -0.005), c("d", -200, 0.66, -0.01),
+             c("e", -200, 0.665, -0.002), c("f", -300, 0.70, -0.06)]               # f: too far below fair
+    tk = climb.make_ticket(sorted(found, key=lambda x: -x["fair"]))
+    assert sorted(l["event_id"] for l in tk["legs"]) == ["a", "b"]                     # 0.79 x 0.56 > 0.66 x 0.665
+    assert 1.85 <= tk["dec"] <= 2.35 and tk["ev"] < 0

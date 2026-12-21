@@ -25,7 +25,9 @@ START = 10.0
 GOALS = (100.0, 1000.0, 10000.0)
 LO, HI = -115, 115                      # price band (American), after fees
 SINGLE_BANDS = ((LO, -100), (100, HI))
-FAV_BANDS = ((-240, -165),)             # parlay ladder legs: favourites around -200
+FAV_BANDS = ((-600, -120),)             # parlay ladder legs: any favourite (Dec 21 rule, see make_ticket)
+PARLAY_DEC = (1.85, 2.35)               # the 2-leg ticket pays about 2x
+PARLAY_MIN_EV = -0.03                   # legs may be a little worse than Pinnacle fair, not more
 ALL_BANDS = SINGLE_BANDS + FAV_BANDS
 ROLL_GAP = timedelta(hours=3)           # leg 2 starts 3h+ after leg 1 (shown on the ticket)
 MIN_EV = 0.01                           # at least +1% vs Pinnacle's no-vig price
@@ -94,7 +96,8 @@ def in_band(am: int, bands) -> bool:
     return any(lo <= am <= hi for lo, hi in bands)
 
 
-def candidates(games: list[dict], now: datetime, bands=SINGLE_BANDS) -> list[dict]:
+def candidates(games: list[dict], now: datetime, bands=SINGLE_BANDS, min_ev: float | None = None) -> list[dict]:
+    min_ev = MIN_EV if min_ev is None else min_ev
     out = []
     for g in games:
         st = _ts(g["commence_time"])
@@ -116,7 +119,7 @@ def candidates(games: list[dict], now: datetime, bands=SINGLE_BANDS) -> list[dic
                     if not in_band(am, bands):
                         continue
                     ev = fp * dec - 1
-                    if ev < MIN_EV:
+                    if ev < min_ev:
                         continue
                     if m["key"] == "h2h":
                         label = "Draw" if o["name"] == "Draw" else o["name"] + " to win"
@@ -155,17 +158,22 @@ def look(api_key: str, now: datetime, sports: list[str] | None = None, bands=ALL
             log.info("climb: %s odds: %s", name, e)
             continue
         left = int(hdr.get("x-requests-remaining", 0) or 0) or left
-        found += candidates(games or [], now, bands)
+        found += candidates(games or [], now, bands, min(MIN_EV, PARLAY_MIN_EV))
     return sorted(found, key=lambda c: (-c["fair"], -c["ev"])), left
 
 
 def make_ticket(found: list[dict]) -> dict | None:
-    """Parlay ladder: the two most likely +EV favourites (about -200) from different games."""
-    favs = [c for c in found if in_band(c["price"], FAV_BANDS)][:20]
+    """Parlay ladder (Dec 21 rule): the strongest pair of favourites from different games on one
+    app whose parlay pays about 2x (PARLAY_DEC). "Strongest" = highest chance both win by
+    Pinnacle's no-vig price. At a fixed payout that is also the best value, so EV isn't required,
+    but legs more than 3% worse than Pinnacle are skipped."""
+    favs = [c for c in found if in_band(c["price"], FAV_BANDS) and c["ev"] >= PARLAY_MIN_EV][:60]
     best = None
     for a, b in ((x, y) for i, x in enumerate(favs) for y in favs[i + 1:]):
         if a["event_id"] == b["event_id"] or a["book"] != b["book"]:
             continue                            # different games, same app (a parlay lives on one app)
+        if not PARLAY_DEC[0] <= a["dec"] * b["dec"] <= PARLAY_DEC[1]:
+            continue
         score = a["fair"] * b["fair"]
         if best is None or score > best[0]:
             best = (score, a, b)
@@ -300,11 +308,11 @@ def run(state: dict, now: datetime, api_key: str | None, notify=None, look_hours
     found, left = (looker or (lambda n: look(api_key, n)))(now)
     state["credits_left"] = left
     if mode == "parlay":
-        favs = [c for c in found if in_band(c["price"], FAV_BANDS)]
+        favs = [c for c in found if in_band(c["price"], FAV_BANDS) and c["ev"] >= PARLAY_MIN_EV]
         state["last_found"] = favs[:15]
         c = make_ticket(found)
     else:
-        single = [c for c in found if in_band(c["price"], SINGLE_BANDS)]
+        single = [c for c in found if in_band(c["price"], SINGLE_BANDS) and c["ev"] >= MIN_EV]
         state["last_found"] = single[:15]
         c = single[0] if single else None
     if not c:
@@ -323,7 +331,7 @@ def run(state: dict, now: datetime, api_key: str | None, notify=None, look_hours
                     f"two prices multiplied, so check it pays about {c['dec']:.2f}x.")
         notify(f"{nm} step {len(a['steps'])}: ${stake:,.2f}",
                f"{c['label']} ({c['game']}) on {c['book_name']} at {c['price']:+d}. "
-               f"Pinnacle fair {c['fair']:.1%} (+{c['ev']:.1%}). Pays ${stake * c['dec']:,.2f}.{roll}")
+               f"Pinnacle fair {c['fair']:.1%} ({c['ev']:+.1%}). Pays ${stake * c['dec']:,.2f}.{roll}")
     return True
 
 
