@@ -29662,9 +29662,9 @@
   }
  },
  {
-  "alerted_at": "2026-12-21T02:50:21.788723+00:00",
+  "alerted_at": "2026-12-21T02:55:26.928375+00:00",
   "cid": "0x01295cae67d3c34c219401dbb9fc4a4d36000000000000000000000000000000",
-  "delay_s": -71,
+  "delay_s": 234,
   "elite_n": 106,
   "elite_price": 0.36,
   "elite_roi": 0.1245,
@@ -29674,36 +29674,84 @@
    "0x765e6a480ae3f05c3f2e6c50f4575f17f9cd36dd"
   ],
   "event_title": "Pistons vs. Celtics",
-  "fill_price": 0.39,
-  "fill_usd_available": 266.15,
+  "fill_price": 0.32,
+  "fill_usd_available": 1256.44,
   "grade": "B",
-  "id": "0x01295cae-0-1797821421",
+  "id": "0x01295cae-0-1797821726",
   "idx": 0,
   "market_type": "moneyline",
   "pick": "Pistons",
   "pnl_100": null,
+  "replaced_scan_fill": 0.39,
   "result": null,
+  "source": "live",
   "sport": "nba",
   "url": "https://polymarket.com/event/nba-det-bos-2026-12-20",
   "venues": {
    "kalshi": {
-    "ask": 0.36,
-    "ask_size": 11390.23,
-    "fee": 0.0161,
+    "ask": 0.3,
+    "ask_size": 13376.3,
+    "fee": 0.0147,
     "status": "ok",
     "team": "Detroit",
     "ticker": "KXNBAGAME-26DEC20DETBOS-DET",
     "url": "https://kalshi.com/markets/kxnbagame"
    },
    "pmus": {
-    "ask": 0.4,
-    "fee": 0.0228,
+    "ask": 0.29,
+    "fee": 0.0196,
     "market": "aec-nba-det-bos-2026-12-20",
-    "raw_ask": 0.4,
-    "raw_bid": 0.39,
+    "raw_ask": 0.29,
+    "raw_bid": 0.28,
     "side": 0,
     "status": "ok",
     "url": "https://polymarket.us/event/nba-det-bos-2026-12-20"
+   }
+  }
+ },
+ {
+  "alerted_at": "2026-12-21T03:00:24.295042+00:00",
+  "cid": "0x01eb1d42bfcf228443279e99d126c4541f000000000000000000000000000000",
+  "delay_s": 18,
+  "elite_n": 151,
+  "elite_price": 0.35,
+  "elite_roi": 0.1656,
+  "elite_ts": "2026-12-21T03:00:06+00:00",
+  "elite_usd": 1142.85,
+  "elite_wallets": [
+   "0x6daae04265d65cb2aae7fe6db4210568de7d954a"
+  ],
+  "event_title": "Pacers vs. Clippers",
+  "fill_price": 0.35,
+  "fill_usd_available": 80408.32,
+  "grade": "B",
+  "id": "0x01eb1d42-1-1797822024",
+  "idx": 1,
+  "market_type": "moneyline",
+  "pick": "Clippers",
+  "pnl_100": null,
+  "result": null,
+  "sport": "nba",
+  "url": "https://polymarket.com/event/nba-ind-lac-2026-12-20",
+  "venues": {
+   "kalshi": {
+    "ask": 0.36,
+    "ask_size": 335867.61,
+    "fee": 0.0161,
+    "status": "ok",
+    "team": "Los Angeles C",
+    "ticker": "KXNBAGAME-26DEC20INDLAC-LAC",
+    "url": "https://kalshi.com/markets/kxnbagame"
+   },
+   "pmus": {
+    "ask": 0.36,
+    "fee": 0.0219,
+    "market": "aec-nba-ind-lac-2026-12-20",
+    "raw_ask": 0.65,
+    "raw_bid": 0.64,
+    "side": 1,
+    "status": "ok",
+    "url": "https://polymarket.us/event/nba-ind-lac-2026-12-20"
    }
   }
  }
