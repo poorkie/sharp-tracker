@@ -90,3 +90,24 @@ def test_pick_label_soccer_yes_no_is_readable():
     assert pick_label(d, 1) == "No draw"
     # team moneylines are unchanged
     assert pick_label({"outcomes": ["Knicks", "Nets"], "question": "Knicks vs. Nets"}, 0) == "Knicks"
+
+
+def test_add_kalshi_goals():
+    from sharp import scorers
+    ev = {"home_team": "Arsenal", "away_team": "Manchester United", "bookmakers": [
+        {"key": "pinnacle", "markets": [{"key": "player_goal_scorer_anytime", "outcomes": [
+            {"name": "Yes", "description": "Joshua Zirkzee", "price": 300},
+            {"name": "Yes", "description": "Mikel Merino Zazon", "price": 250}]}]}]}
+    kev = [{"title": "Arsenal vs Manchester United", "markets": [
+        {"ticker": "KXEPLGOAL-26DEC20ARSMUN-MUNJZIRKZ11-1", "title": "Joshua Zirkzee: 1+ goals", "yes_ask_dollars": "0.2500"},
+        {"ticker": "KXEPLGOAL-26DEC20ARSMUN-MUNJZIRKZ11-2", "title": "Joshua Zirkzee: 2+ goals", "yes_ask_dollars": "0.0500"},
+        {"ticker": "KXEPLGOAL-26DEC20ARSMUN-ARSMMERIN23-1", "title": "Mikel Merino: 1+ goals", "yes_ask_dollars": "0.3000"},
+        {"ticker": "KXEPLGOAL-26DEC20ARSMUN-ARSX-1", "title": "Nobody Here: 1+ goals", "yes_ask_dollars": "0"}]},
+           {"title": "Chelsea vs Aston Villa", "markets": [
+        {"ticker": "X-1", "title": "Cole Palmer: 1+ goals", "yes_ask_dollars": "0.4"}]}]
+    assert scorers.add_kalshi_goals([ev], "epl", kev) == 2
+    k = next(b for b in ev["bookmakers"] if b["key"] == "kalshi")
+    got = {o["description"]: o["price"] for o in k["markets"][0]["outcomes"]}
+    assert got == {"Joshua Zirkzee": 300, "Mikel Merino Zazon": 233}
+    q = scorers.quotes(ev)["player_goal_scorer_anytime"]
+    assert q["Joshua Zirkzee"]["kalshi"] == {"Yes": 300}

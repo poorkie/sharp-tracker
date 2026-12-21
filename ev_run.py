@@ -9,7 +9,7 @@ import argparse
 import json
 import logging
 import os
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 from zoneinfo import ZoneInfo
 from pathlib import Path
 
@@ -128,6 +128,12 @@ def run_scorers(cfg: dict, now: datetime, key: str | None, scan: bool, only: lis
             state["fb_weight"] = w if sport == "nba" else state.get("fb_weight")
             picks, board = scorers.analyze(events, model_fn, w)
             new = scorers.record(book, picks, board, now)
+            # A later scan after kickoff finds nothing and used to wipe the morning board
+            # (soccer tab went blank by noon). Keep today's earlier games the new scan didn't return.
+            seen = {g.get("event_id") for g in board}
+            cutoff = (now - timedelta(hours=4)).isoformat()
+            board = board + [g for g in boards.get(sport) or []
+                             if g.get("event_id") not in seen and (g.get("start") or "").replace("Z", "+00:00") >= cutoff]
             boards[sport] = board
             state.setdefault("scanned_at", {})[sport] = now.isoformat()
             state["credits_remaining"] = info["remaining"]

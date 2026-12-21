@@ -103,7 +103,76 @@ def fetch(sport: str, api_key: str, now: datetime, hours: float, reserve: int,
         remaining = int(hdr.get("x-requests-remaining") or remaining - cost)
         body["sport"] = sport
         out.append(body)
+    if sport in KALSHI_GOAL and out:
+        try:
+            add_kalshi_goals(out, sport, _kalshi_goal_events(KALSHI_GOAL[sport]))
+        except Exception as ex:                 # Kalshi down: the odds-feed board still works
+            log.warning("kalshi %s goal markets: %s", sport, ex)
     return out, {"remaining": remaining, "events": len(out)}
+
+
+# Kalshi's own soccer goal-scorer markets ("Joshua Zirkzee: 1+ goals"). The odds feed doesn't
+# carry them (Dec 20: every EPL player showed no price on Novig / Polymarket US / Kalshi), so
+# they're read straight from Kalshi's public API (free, no odds credits) and added as a book.
+KALSHI_GOAL = {"epl": "KXEPLGOAL", "ucl": "KXUCLGOAL"}
+KALSHI_API = "https://api.elections.kalshi.com/trade-api/v2"
+
+
+def _kalshi_goal_events(series: str) -> list[dict]:
+    out, cursor = [], None
+    for _ in range(5):
+        params = {"series_ticker": series, "status": "open", "with_nested_markets": "true", "limit": 100}
+        if cursor:
+            params["cursor"] = cursor
+        r = requests.get(f"{KALSHI_API}/events", params=params, timeout=20)
+        r.raise_for_status()
+        j = r.json()
+        out += j.get("events") or []
+        cursor = j.get("cursor")
+        if not cursor:
+            break
+    return out
+
+
+def _kalshi_teams_match(kev: dict, home: str, away: str) -> bool:
+    text = " ".join(str(kev.get(k) or "") for k in ("title", "sub_title"))
+    parts = [x.strip() for x in re.split(r"\s+(?:vs\.?|v|at|@)\s+|:|,", text, flags=re.I) if x.strip()]
+    return any(soccer.same_team(home, x) for x in parts) and any(soccer.same_team(away, x) for x in parts)
+
+
+def add_kalshi_goals(events: list[dict], sport: str, kevents: list[dict]) -> int:
+    """Add Kalshi's 1+ goal markets to each matching odds-feed event as book "kalshi".
+    Player names are mapped onto the names the other books use. Returns players added."""
+    mk = "player_goal_scorer_anytime"
+    n = 0
+    for ev in events:
+        kev = next((k for k in kevents if _kalshi_teams_match(k, ev.get("home_team", ""), ev.get("away_team", ""))), None)
+        if not kev:
+            continue
+        names = {o.get("description") for bk in ev.get("bookmakers", []) if bk.get("key") != "kalshi"
+                 for m in bk.get("markets", []) if m.get("key") == mk for o in m.get("outcomes", [])} - {None}
+        outs = []
+        for m in kev.get("markets") or []:
+            title = m.get("title") or ""
+            if not re.search(r":\s*1\+", title) and not (m.get("ticker") or "").endswith("-1"):
+                continue
+            who = title.split(":")[0].strip()
+            try:
+                ask = float(m.get("yes_ask_dollars") or 0)
+                size = float(m.get("yes_ask_size_fp") or 1)
+            except (TypeError, ValueError):
+                continue
+            if not who or not (0.01 <= ask <= 0.95) or size <= 0:
+                continue
+            name = next((x for x in names if soccer.same_player(who, x)), who)
+            price = round(100 * (1 - ask) / ask) if ask < 0.5 else round(-100 * ask / (1 - ask))
+            outs.append({"name": "Yes", "description": name, "price": price})
+        if outs:
+            ev.setdefault("bookmakers", []).append({"key": "kalshi", "title": "Kalshi",
+                                                    "markets": [{"key": mk, "outcomes": outs}]})
+            n += len(outs)
+    log.info("kalshi %s goal markets: %d players added across %d Kalshi events", sport, n, len(kevents))
+    return n
 
 
 def quotes(event: dict) -> dict:
