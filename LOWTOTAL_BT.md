@@ -1,14 +1,14 @@
 # Anytime TD by team projected points (Kalshi, this season)
 
-3222 settled Kalshi anytime TD markets, priced ~2h before kickoff; team points from ESPN's line. Unmatched to a team: 0.
+2947 settled Kalshi anytime TD markets, priced ~1h before kickoff (ESPN kickoff time); team points from ESPN's line. Unmatched to a team: 0.
 
 | Team's Vegas projected points | Players | Scored | Price said | z | ROI buying Yes | Yes on +200 or longer (n) | ROI buying No |
 |---|---|---|---|---|---|---|---|
-| under 18.5 | 500 | 14.0% | 11.5% | +1.84 | +6.7% | +0.6% (483) | -4.6% |
-| 18.5-21.4 | 740 | 17.4% | 13.6% | +3.17 | +14.0% | +14.6% (700) | -6.1% |
-| 21.5-24.4 | 869 | 17.5% | 14.4% | +2.75 | +8.1% | +5.9% (805) | -5.5% |
-| 24.5-27.4 | 658 | 23.1% | 17.1% | +4.45 | +21.8% | +19.4% (563) | -9.3% |
-| 27.5+ | 455 | 23.7% | 18.6% | +3.08 | +15.2% | +16.1% (371) | -8.5% |
-| **All** | 3222 | 19.0% | 14.9% | +6.90 | +13.6% | +11.2% (2922) | -6.7% |
+| under 18.5 | 457 | 13.8% | 14.7% | -0.57 | -14.2% | -19.0% (429) | -0.5% |
+| 18.5-21.4 | 672 | 17.1% | 17.3% | -0.13 | -8.8% | -3.1% (602) | -1.5% |
+| 21.5-24.4 | 792 | 16.9% | 18.6% | -1.26 | -15.7% | -21.4% (678) | +0.2% |
+| 24.5-27.4 | 605 | 22.6% | 20.9% | +1.16 | +1.0% | -7.3% (479) | -4.1% |
+| 27.5+ | 421 | 23.8% | 23.2% | +0.28 | -4.2% | -6.2% (319) | -2.6% |
+| **All** | 2947 | 18.6% | 18.8% | -0.27 | -8.3% | -11.9% (2507) | -1.5% |
 
 z = how far actual scorers were from what prices implied (beyond ±2 is unlikely to be luck). ROIs include Kalshi's fee. The price's implied chance is the bid/ask midpoint.
