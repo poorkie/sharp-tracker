@@ -38,7 +38,7 @@ def main():
         p = ROOT / "state" / f"{fname}.json"
         state = json.loads(p.read_text()) if p.exists() else {}
         send = ((lambda t, b, tab=tab: notify.send(["ntfy"], t, b, f"https://sharpersharp.com/#{tab}"))
-                if os.environ.get("NTFY_TOPIC") and cfg.get("alerts", True) and mode in ("single", "parlay") else None)
+                if os.environ.get("NTFY_TOPIC") and cfg.get("alerts", True) and mode == "single" else None)
         try:
             changed = climb.run(state, now, key, send, hours, mode=mode, looker=looker)
         except Exception:
