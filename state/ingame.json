@@ -31072,9 +31072,10 @@
   "elite_price": 0.41,
   "elite_roi": 0.3922,
   "elite_ts": "2026-12-22T01:18:56+00:00",
-  "elite_usd": 305.45,
+  "elite_usd": 7058.65,
   "elite_wallets": [
-   "0xd089af0b330d6e755e99150bda51f842d174087f"
+   "0xd089af0b330d6e755e99150bda51f842d174087f",
+   "0x6daae04265d65cb2aae7fe6db4210568de7d954a"
   ],
   "event_title": "Trail Blazers vs. Nets",
   "fill_price": 0.41,
@@ -31156,6 +31157,47 @@
     "side": 0,
     "status": "ok",
     "url": "https://polymarket.us/event/nhl-stl-fla-2026-12-21"
+   }
+  }
+ },
+ {
+  "alerted_at": "2026-12-22T02:26:23.179181+00:00",
+  "cid": "0x010cb7ebc20171bb8f79874c21f3803d28000000000000000000000000000000",
+  "delay_s": 228,
+  "elite_n": 106,
+  "elite_price": 0.79,
+  "elite_roi": 0.1245,
+  "elite_ts": "2026-12-22T02:22:35+00:00",
+  "elite_usd": 224.0,
+  "elite_wallets": [
+   "0x765e6a480ae3f05c3f2e6c50f4575f17f9cd36dd"
+  ],
+  "event_title": "Bucks vs. Spurs",
+  "fill_price": 0.79,
+  "fill_usd_available": 48433.53,
+  "grade": "B",
+  "id": "0x010cb7eb-1-1797906383",
+  "idx": 1,
+  "market_type": "moneyline",
+  "pick": "Spurs",
+  "pnl_100": null,
+  "result": null,
+  "source": "live",
+  "sport": "nba",
+  "url": "https://polymarket.com/event/nba-mil-sas-2026-12-21",
+  "venues": {
+   "kalshi": {
+    "ask": 0.79,
+    "ask_size": 256126.53,
+    "fee": 0.0116,
+    "status": "ok",
+    "team": "San Antonio",
+    "ticker": "KXNBAGAME-26DEC21MILSAS-SAS",
+    "url": "https://kalshi.com/markets/kxnbagame"
+   },
+   "pmus": {
+    "reason": "404 Client Error: Not Found for url: https://gateway.polymarket.us/v1/events/slug/nba-mil-sas-2026-12-21",
+    "status": "not_listed"
    }
   }
  }
