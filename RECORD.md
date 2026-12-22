@@ -1,18 +1,18 @@
 # Sharp Tracker: graded record
 
-Updated 2026-12-22 03:30 UTC. Every alert is logged at the price when it fired and graded automatically, losses included. CLV = price at game start minus alert price; consistently positive CLV is the strongest sign of real edge.
+Updated 2026-12-22 03:40 UTC. Every alert is logged at the price when it fired and graded automatically, losses included. CLV = price at game start minus alert price; consistently positive CLV is the strongest sign of real edge.
 
 ## Overall
 | | Record | Units ($100 = 1u) | ROI | Avg CLV | Beat close | Pending |
 |---|---|---|---|---|---|---|
-| All alerts | 130-119 | +2.78u | +1.1% | -0.1¢ | 36% | 3 |
+| All alerts | 131-119 | +3.19u | +1.3% | -0.1¢ | 36% | 2 |
 
 ## By signal
 | | Record | Units ($100 = 1u) | ROI | Avg CLV | Beat close | Pending |
 |---|---|---|---|---|---|---|
 | CONSENSUS | 5-5 | -1.90u | -19.0% | +0.4¢ | 30% | 0 |
 | ELITE | 0-3 | -3.00u | -100.0% | -1.3¢ | 33% | 0 |
-| ELITE_CONSENSUS | 125-111 | +7.68u | +3.2% | -0.1¢ | 36% | 3 |
+| ELITE_CONSENSUS | 126-111 | +8.10u | +3.4% | -0.1¢ | 36% | 2 |
 
 ## By sport
 | | Record | Units ($100 = 1u) | ROI | Avg CLV | Beat close | Pending |
@@ -22,7 +22,7 @@ Updated 2026-12-22 03:30 UTC. Every alert is logged at the price when it fired a
 | CFB | 1-0 | +1.60u | +159.7% | +4.0¢ | 100% | 0 |
 | DOTA2 | 1-4 | -3.54u | -70.8% | -0.2¢ | 0% | 0 |
 | EPL | 5-6 | -2.63u | -23.9% | +0.5¢ | 46% | 0 |
-| NBA | 81-67 | +11.83u | +8.0% | -0.2¢ | 44% | 2 |
+| NBA | 82-67 | +12.25u | +8.2% | -0.2¢ | 44% | 1 |
 | NFL | 19-21 | -4.91u | -12.3% | +0.2¢ | 30% | 1 |
 | NHL | 19-18 | -0.44u | -1.2% | -0.6¢ | 11% | 0 |
 
@@ -32,7 +32,7 @@ Updated 2026-12-22 03:30 UTC. Every alert is logged at the price when it fired a
 | 2026-12-21 23:30 | NBA | [Nets +9.5: Trail Blazers vs. Nets](https://polymarket.com/event/nba-por-bkn-2026-12-21) | 0.51 | 0.51 | – | 3 / $2,904 | WIN (+98) |
 | 2026-12-21 19:50 | EPL | [Aston Villa FC +1.5: Chelsea FC vs. Aston Villa FC - More Markets](https://polymarket.com/event/epl-che-ast-2026-12-21-more-markets) | 0.74 | 0.74 | – | 3 / $3,594 | WIN (+34) |
 | 2026-12-21 19:40 | EPL | [Over 2.5: Chelsea FC vs. Aston Villa FC - More Markets](https://polymarket.com/event/epl-che-ast-2026-12-21-more-markets) | 0.61 | 0.60 | – | 4 / $27,843 | LOSS (-100) |
-| 2026-12-21 19:00 | NBA | [Heat: Bulls vs. Heat](https://polymarket.com/event/nba-chi-mia-2026-12-21) | 0.70 | 0.70 | 71% | 4 / $3,420 | pending |
+| 2026-12-21 19:00 | NBA | [Heat: Bulls vs. Heat](https://polymarket.com/event/nba-chi-mia-2026-12-21) | 0.70 | 0.70 | 71% | 4 / $3,420 | WIN (+42) |
 | 2026-12-21 17:02 | NFL | [Patriots +9.5: Patriots vs. Chiefs](https://polymarket.com/event/nfl-ne-kc-2026-12-22) | 0.46 | 0.42 | – | 3 / $103,087 | pending |
 | 2026-12-21 16:40 | NBA | [Spurs: Bucks vs. Spurs](https://polymarket.com/event/nba-mil-sas-2026-12-21) | 0.86 | 0.82 | 87% | 3 / $5,082 | pending |
 | 2026-12-21 01:20 | NBA | [Pacers: Pacers vs. Clippers](https://polymarket.com/event/nba-ind-lac-2026-12-20) | 0.62 | 0.64 | 63% | 3 / $9,984 | WIN (+60) |
