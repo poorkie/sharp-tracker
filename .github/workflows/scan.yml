@@ -54,10 +54,6 @@ jobs:
           NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
           ODDS_API_KEY: ${{ secrets.ODDS_API_KEY }}
         run: python climb_run.py
-      - name: Weather unders practice tracker (no money, no credits)
-        continue-on-error: true
-        timeout-minutes: 3
-        run: python weather_run.py
       - name: Save state
         if: always()
         run: |

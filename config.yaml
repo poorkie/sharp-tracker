@@ -203,7 +203,7 @@ ev:
   # no alerts, no auto-betting. Same daily slots as the props scan.
   scorers:
     enabled: true
-    sports: [nfl, nba, nhl, epl, ucl]
+    sports: [nfl, nba, epl, ucl]          # nhl anytime goal removed Dec 22
     my_books: [novig, polymarket_us, kalshi]   # picks only on these apps (other books still set the fair price)
 
 # Automatic betting on Kalshi (runs in the real-time watcher on Railway).
