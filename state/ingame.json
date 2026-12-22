@@ -30853,9 +30853,10 @@
   "elite_price": 0.57,
   "elite_roi": 0.1656,
   "elite_ts": "2026-12-22T00:07:08+00:00",
-  "elite_usd": 274.28,
+  "elite_usd": 760.28,
   "elite_wallets": [
-   "0x6daae04265d65cb2aae7fe6db4210568de7d954a"
+   "0x6daae04265d65cb2aae7fe6db4210568de7d954a",
+   "0x765e6a480ae3f05c3f2e6c50f4575f17f9cd36dd"
   ],
   "event_title": "Knicks vs. Cavaliers",
   "fill_price": 0.57,
@@ -30883,6 +30884,53 @@
    "pmus": {
     "reason": "404 Client Error: Not Found for url: https://gateway.polymarket.us/v1/events/slug/nba-nyk-cle-2026-12-21",
     "status": "not_listed"
+   }
+  }
+ },
+ {
+  "alerted_at": "2026-12-22T00:19:45.006864+00:00",
+  "cid": "0x019a885fe5b44e090ce9fe74280795c086000000000000000000000000000000",
+  "delay_s": 87,
+  "elite_n": 106,
+  "elite_price": 0.9,
+  "elite_roi": 0.1245,
+  "elite_ts": "2026-12-22T00:18:18+00:00",
+  "elite_usd": 272.0,
+  "elite_wallets": [
+   "0x765e6a480ae3f05c3f2e6c50f4575f17f9cd36dd"
+  ],
+  "event_title": "Kings vs. Magic",
+  "fill_price": 0.92,
+  "fill_usd_available": 10751.98,
+  "grade": "B",
+  "id": "0x019a885f-1-1797898785",
+  "idx": 1,
+  "market_type": "moneyline",
+  "pick": "Magic",
+  "pnl_100": null,
+  "result": null,
+  "source": "live",
+  "sport": "nba",
+  "url": "https://polymarket.com/event/nba-sac-orl-2026-12-21",
+  "venues": {
+   "kalshi": {
+    "ask": 0.92,
+    "ask_size": 36784.62,
+    "fee": 0.0052,
+    "status": "ok",
+    "team": "Orlando",
+    "ticker": "KXNBAGAME-26DEC21SACORL-ORL",
+    "url": "https://kalshi.com/markets/kxnbagame"
+   },
+   "pmus": {
+    "ask": 0.92,
+    "fee": 0.007,
+    "market": "aec-nba-sac-orl-2026-12-21",
+    "raw_ask": 0.09,
+    "raw_bid": 0.08,
+    "side": 1,
+    "status": "ok",
+    "url": "https://polymarket.us/event/nba-sac-orl-2026-12-21"
    }
   }
  }
