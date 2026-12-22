@@ -31090,9 +31090,9 @@
   "idx": 1,
   "market_type": "moneyline",
   "pick": "Nets",
-  "pnl_100": null,
+  "pnl_100": 143.9,
   "replaced_scan_fill": 0.41,
-  "result": null,
+  "result": "WIN",
   "source": "live",
   "sport": "nba",
   "url": "https://polymarket.com/event/nba-por-bkn-2026-12-21",
@@ -31101,6 +31101,7 @@
     "ask": 0.41,
     "ask_size": 70895.21,
     "fee": 0.0169,
+    "pnl_100": 134.25,
     "status": "ok",
     "team": "Brooklyn",
     "ticker": "KXNBAGAME-26DEC21PORBKN-BKN",
@@ -31110,6 +31111,7 @@
     "ask": 0.41,
     "fee": 0.023,
     "market": "aec-nba-por-bkn-2026-12-21",
+    "pnl_100": 130.95,
     "raw_ask": 0.6,
     "raw_bid": 0.59,
     "side": 1,
@@ -31246,6 +31248,99 @@
    "pmus": {
     "reason": "404 Client Error: Not Found for url: https://gateway.polymarket.us/v1/events/slug/nhl-car-las-2026-12-21",
     "status": "not_listed"
+   }
+  }
+ },
+ {
+  "alerted_at": "2026-12-22T03:27:21.041290+00:00",
+  "cid": "0x011070904093ef7cf7b74ef965da630e09000000000000000000000000000000",
+  "delay_s": 4,
+  "elite_n": 151,
+  "elite_price": 0.89,
+  "elite_roi": 0.1656,
+  "elite_ts": "2026-12-22T03:27:17+00:00",
+  "elite_usd": 2666.66,
+  "elite_wallets": [
+   "0x6daae04265d65cb2aae7fe6db4210568de7d954a"
+  ],
+  "event_title": "Pacers vs. Lakers",
+  "fill_price": 0.89,
+  "fill_usd_available": 5851.64,
+  "grade": "B",
+  "id": "0x01107090-1-1797910041",
+  "idx": 1,
+  "market_type": "moneyline",
+  "pick": "Lakers",
+  "pnl_100": null,
+  "result": null,
+  "source": "live",
+  "sport": "nba",
+  "url": "https://polymarket.com/event/nba-ind-lal-2026-12-21",
+  "venues": {
+   "kalshi": {
+    "ask": 0.89,
+    "ask_size": 192591.37,
+    "fee": 0.0069,
+    "status": "ok",
+    "team": "Los Angeles L",
+    "ticker": "KXNBAGAME-26DEC21INDLAL-LAL",
+    "url": "https://kalshi.com/markets/kxnbagame"
+   },
+   "pmus": {
+    "ask": 0.89,
+    "fee": 0.0093,
+    "market": "aec-nba-ind-lal-2026-12-21",
+    "raw_ask": 0.12,
+    "raw_bid": 0.11,
+    "side": 1,
+    "status": "ok",
+    "url": "https://polymarket.us/event/nba-ind-lal-2026-12-21"
+   }
+  }
+ },
+ {
+  "alerted_at": "2026-12-22T03:30:27.119194+00:00",
+  "cid": "0x01f31235e49a3f9e5d29e799d278db5a6a000000000000000000000000000000",
+  "delay_s": -48,
+  "elite_n": 151,
+  "elite_price": 0.8,
+  "elite_roi": 0.1656,
+  "elite_ts": "2026-12-22T03:31:15+00:00",
+  "elite_usd": 564.76,
+  "elite_wallets": [
+   "0x6daae04265d65cb2aae7fe6db4210568de7d954a"
+  ],
+  "event_title": "Nuggets vs. Clippers",
+  "fill_price": 0.8,
+  "fill_usd_available": 23309.81,
+  "grade": "B",
+  "id": "0x01f31235-0-1797910227",
+  "idx": 0,
+  "market_type": "moneyline",
+  "pick": "Nuggets",
+  "pnl_100": null,
+  "result": null,
+  "sport": "nba",
+  "url": "https://polymarket.com/event/nba-den-lac-2026-12-21",
+  "venues": {
+   "kalshi": {
+    "ask": 0.8,
+    "ask_size": 147518.23,
+    "fee": 0.0112,
+    "status": "ok",
+    "team": "Denver",
+    "ticker": "KXNBAGAME-26DEC21DENLAC-DEN",
+    "url": "https://kalshi.com/markets/kxnbagame"
+   },
+   "pmus": {
+    "ask": 0.8,
+    "fee": 0.0152,
+    "market": "aec-nba-den-lac-2026-12-21",
+    "raw_ask": 0.8,
+    "raw_bid": 0.79,
+    "side": 0,
+    "status": "ok",
+    "url": "https://polymarket.us/event/nba-den-lac-2026-12-21"
    }
   }
  }
