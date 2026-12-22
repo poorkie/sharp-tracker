@@ -1,6 +1,6 @@
 # Sharp Tracker: graded record
 
-Updated 2026-12-22 23:00 UTC. Every alert is logged at the price when it fired and graded automatically, losses included. CLV = price at game start minus alert price; consistently positive CLV is the strongest sign of real edge.
+Updated 2026-12-22 23:10 UTC. Every alert is logged at the price when it fired and graded automatically, losses included. CLV = price at game start minus alert price; consistently positive CLV is the strongest sign of real edge.
 
 ## Overall
 | | Record | Units ($100 = 1u) | ROI | Avg CLV | Beat close | Pending |
@@ -29,7 +29,7 @@ Updated 2026-12-22 23:00 UTC. Every alert is logged at the price when it fired a
 ## Last 50 alerts
 | Alerted (UTC) | Sport | Pick | Entry | Close | Books fair | Sharps | Result |
 |---|---|---|---|---|---|---|---|
-| 2026-12-22 22:00 | NBA | [Raptors: Raptors vs. Wizards](https://polymarket.com/event/nba-tor-was-2026-12-22) | 0.48 | 0.52 | 49% | 3 / $4,693 | pending |
+| 2026-12-22 22:00 | NBA | [Raptors: Raptors vs. Wizards](https://polymarket.com/event/nba-tor-was-2026-12-22) | 0.48 | 0.53 | 49% | 3 / $4,693 | pending |
 | 2026-12-21 23:30 | NBA | [Nets +9.5: Trail Blazers vs. Nets](https://polymarket.com/event/nba-por-bkn-2026-12-21) | 0.51 | 0.51 | – | 3 / $2,904 | WIN (+98) |
 | 2026-12-21 19:50 | EPL | [Aston Villa FC +1.5: Chelsea FC vs. Aston Villa FC - More Markets](https://polymarket.com/event/epl-che-ast-2026-12-21-more-markets) | 0.74 | 0.74 | – | 3 / $3,594 | WIN (+34) |
 | 2026-12-21 19:40 | EPL | [Over 2.5: Chelsea FC vs. Aston Villa FC - More Markets](https://polymarket.com/event/epl-che-ast-2026-12-21-more-markets) | 0.61 | 0.60 | – | 4 / $27,843 | LOSS (-100) |
