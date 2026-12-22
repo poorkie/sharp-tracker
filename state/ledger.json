@@ -14739,6 +14739,14 @@
   "grade_why": [],
   "id": "0x017c5f8e-0-1797976843",
   "kind": "ELITE_CONSENSUS",
+  "lock": {
+   "at": "2026-12-22T23:50:22.247722+00:00",
+   "late": false,
+   "price": 0.525,
+   "reason": "Polymarket 4\u00a2 above books' fair price",
+   "rule": 2,
+   "verdict": "PASS"
+  },
   "market_type": "moneyline",
   "max_prob": 0.5252,
   "n_people": 3,
@@ -14751,5 +14759,101 @@
   "sharp_usd": 4692.83,
   "sport": "nba",
   "url": "https://polymarket.com/event/nba-tor-was-2026-12-22"
+ },
+ {
+  "alerted_at": "2026-12-22T23:50:22.247722+00:00",
+  "book_fair": 0.3982,
+  "books": [
+   {
+    "book": "Caesars",
+    "price": 150,
+    "prob": 0.4
+   },
+   {
+    "book": "LowVig.ag",
+    "price": 149,
+    "prob": 0.4016
+   },
+   {
+    "book": "BetOnline.ag",
+    "price": 149,
+    "prob": 0.4016
+   },
+   {
+    "book": "Bovada",
+    "price": 145,
+    "prob": 0.4082
+   },
+   {
+    "book": "DraftKings",
+    "price": 142,
+    "prob": 0.4132
+   },
+   {
+    "book": "BetUS",
+    "price": 142,
+    "prob": 0.4132
+   },
+   {
+    "book": "FanDuel",
+    "price": 140,
+    "prob": 0.4167
+   },
+   {
+    "book": "Fanatics",
+    "price": 140,
+    "prob": 0.4167
+   },
+   {
+    "book": "BetMGM",
+    "price": 140,
+    "prob": 0.4167
+   },
+   {
+    "book": "Circa Sports",
+    "price": 136,
+    "prob": 0.4237
+   },
+   {
+    "book": "BetRivers",
+    "price": 130,
+    "prob": 0.4348
+   },
+   {
+    "book": "MyBookie.ag",
+    "price": 128,
+    "prob": 0.4386
+   }
+  ],
+  "close_price": 0.395,
+  "clv": null,
+  "condition_id": "0x0162263fd17d4507f1803b07c45bf840ba000000000000000000000000000000",
+  "entry_price": 0.395,
+  "event_title": "Toronto Maple Leafs vs. Detroit Red Wings",
+  "game_start": "2026-12-23T00:00:00+00:00",
+  "grade": "A",
+  "grade_why": [],
+  "id": "0x0162263f-0-1797983422",
+  "kind": "ELITE_CONSENSUS",
+  "lock": {
+   "at": "2026-12-22T23:50:22.247722+00:00",
+   "late": false,
+   "price": 0.395,
+   "reason": "Elite still in",
+   "rule": 2,
+   "verdict": "PLAY"
+  },
+  "market_type": "moneyline",
+  "max_prob": 0.4221,
+  "n_people": 3,
+  "n_wallets": 5,
+  "outcome": "Toronto Maple Leafs",
+  "outcome_index": 0,
+  "pnl_100": null,
+  "question": "Toronto Maple Leafs vs. Detroit Red Wings",
+  "result": null,
+  "sharp_usd": 8691.85,
+  "sport": "nhl",
+  "url": "https://polymarket.com/event/nhl-tor-det-2026-12-22"
  }
 ]
