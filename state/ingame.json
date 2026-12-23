@@ -32221,6 +32221,9 @@
   }
  },
  {
+  "a_at": "2026-12-23T00:08:39.925370+00:00",
+  "a_elites": 3,
+  "a_price": 0.52,
   "alerted_at": "2026-12-23T00:00:27.832128+00:00",
   "cid": "0x017c5f8e8f324d3918605e48da5bec6ee6000000000000000000000000000000",
   "delay_s": 25,
@@ -32231,12 +32234,13 @@
   "elite_usd": 3410.38,
   "elite_wallets": [
    "0xf9dcbb0a9b740625738cdd7cf83db99c7deaaba7",
-   "0x6daae04265d65cb2aae7fe6db4210568de7d954a"
+   "0x6daae04265d65cb2aae7fe6db4210568de7d954a",
+   "0xaacac528e8af87ca25809824b384e169b558f5d5"
   ],
   "event_title": "Raptors vs. Wizards",
   "fill_price": 0.53,
   "fill_usd_available": 233248.27,
-  "grade": "B",
+  "grade": "A",
   "id": "0x017c5f8e-0-1797984027",
   "idx": 0,
   "market_type": "moneyline",
@@ -32264,6 +32268,100 @@
     "side": 0,
     "status": "ok",
     "url": "https://polymarket.us/event/nba-tor-was-2026-12-22"
+   }
+  }
+ },
+ {
+  "alerted_at": "2026-12-23T00:08:39.925370+00:00",
+  "cid": "0x0162263fd17d4507f1803b07c45bf840ba000000000000000000000000000000",
+  "delay_s": 257,
+  "elite_n": 423,
+  "elite_price": 0.39,
+  "elite_roi": 0.1393,
+  "elite_ts": "2026-12-23T00:04:22+00:00",
+  "elite_usd": 217.62,
+  "elite_wallets": [
+   "0xf9dcbb0a9b740625738cdd7cf83db99c7deaaba7"
+  ],
+  "event_title": "Toronto Maple Leafs vs. Detroit Red Wings",
+  "fill_price": 0.4,
+  "fill_usd_available": 1361.91,
+  "grade": "B",
+  "id": "0x0162263f-0-1797984519",
+  "idx": 0,
+  "market_type": "moneyline",
+  "pick": "Toronto Maple Leafs",
+  "pnl_100": null,
+  "result": null,
+  "source": "live",
+  "sport": "nhl",
+  "url": "https://polymarket.com/event/nhl-tor-det-2026-12-22",
+  "venues": {
+   "kalshi": {
+    "ask": 0.39,
+    "ask_size": 31448.39,
+    "fee": 0.0167,
+    "status": "ok",
+    "team": "Toronto",
+    "ticker": "KXNHLGAME-26DEC22TORDET-TOR",
+    "url": "https://kalshi.com/markets/kxnhlgame"
+   },
+   "pmus": {
+    "ask": 0.39,
+    "fee": 0.0226,
+    "market": "aec-nhl-tor-det-2026-12-22",
+    "raw_ask": 0.39,
+    "raw_bid": 0.38,
+    "side": 0,
+    "status": "ok",
+    "url": "https://polymarket.us/event/nhl-tor-det-2026-12-22"
+   }
+  }
+ },
+ {
+  "alerted_at": "2026-12-23T00:08:39.925370+00:00",
+  "cid": "0x0165a88e989c2d8e7126697055e6ccea71000000000000000000000000000000",
+  "delay_s": 241,
+  "elite_n": 423,
+  "elite_price": 0.41,
+  "elite_roi": 0.1393,
+  "elite_ts": "2026-12-23T00:04:38+00:00",
+  "elite_usd": 694.92,
+  "elite_wallets": [
+   "0xf9dcbb0a9b740625738cdd7cf83db99c7deaaba7"
+  ],
+  "event_title": "New Jersey Devils vs. New York Rangers",
+  "fill_price": 0.42,
+  "fill_usd_available": 712.63,
+  "grade": "B",
+  "id": "0x0165a88e-1-1797984519",
+  "idx": 1,
+  "market_type": "moneyline",
+  "pick": "New York Rangers",
+  "pnl_100": null,
+  "result": null,
+  "source": "live",
+  "sport": "nhl",
+  "url": "https://polymarket.com/event/nhl-nj-nyr-2026-12-22",
+  "venues": {
+   "kalshi": {
+    "ask": 0.41,
+    "ask_size": 2665.92,
+    "fee": 0.0169,
+    "status": "ok",
+    "team": "New York R",
+    "ticker": "KXNHLGAME-26DEC22NJNYR-NYR",
+    "url": "https://kalshi.com/markets/kxnhlgame"
+   },
+   "pmus": {
+    "ask": 0.42,
+    "fee": 0.0231,
+    "market": "aec-nhl-nj-nyr-2026-12-22",
+    "raw_ask": 0.59,
+    "raw_bid": 0.58,
+    "side": 1,
+    "status": "ok",
+    "url": "https://polymarket.us/event/nhl-nj-nyr-2026-12-22"
    }
   }
  }
