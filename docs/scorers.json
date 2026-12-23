@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-23T11:32:01.345579+00:00",
+ "updated": "2026-12-23T16:31:57.531801+00:00",
  "meta": {
-  "credits_remaining": 4398,
+  "credits_remaining": 4092,
   "fb_backtest": {
    "games": 206,
    "log_loss_model": 2.3101,
@@ -63,19 +63,19 @@
    "at": "2026-12-05T23:42:47.241868+00:00"
   },
   "fb_model": {
-   "added": 0,
+   "games": 438,
+   "added": 3,
+   "q": 0.6008,
    "bench": 0.0042,
-   "fit_at": "2026-12-22T22:11:38.802109+00:00",
-   "games": 435,
-   "q": 0.6004
+   "fit_at": "2026-12-23T16:31:57.531801+00:00"
   },
   "fb_weight": 0.0,
   "scanned_at": {
-   "epl": "2026-12-23T11:32:01.345579+00:00",
-   "nba": "2026-12-22T22:11:38.802109+00:00",
-   "nfl": "2026-12-22T22:11:38.802109+00:00",
+   "epl": "2026-12-23T16:31:57.531801+00:00",
+   "nba": "2026-12-23T16:31:57.531801+00:00",
+   "nfl": "2026-12-23T16:31:57.531801+00:00",
    "nhl": "2026-12-22T16:32:23.435433+00:00",
-   "ucl": "2026-12-23T11:32:01.345579+00:00"
+   "ucl": "2026-12-23T16:31:57.531801+00:00"
   }
  },
  "rules": {
@@ -160,7 +160,7 @@
   },
   "open": [],
   "board": [],
-  "scanned_at": "2026-12-22T22:11:38.802109+00:00",
+  "scanned_at": "2026-12-23T16:31:57.531801+00:00",
   "recent": [
    {
     "book": "novig",
@@ -4197,8 +4197,1959 @@
   "by_market": {},
   "by_book": {},
   "open": [],
-  "board": [],
-  "scanned_at": "2026-12-22T22:11:38.802109+00:00",
+  "board": [
+   {
+    "event_id": "27f9cdb61e3a6efa81053e42f017fbf4",
+    "sport": "nba",
+    "game": "Detroit Pistons @ Atlanta Hawks",
+    "start": "2026-12-24T00:10:00Z",
+    "players": [
+     {
+      "player": "Nickeil Alexander-Walker",
+      "player_first_basket": {
+       "fair": 0.1395,
+       "n": 8,
+       "best": null,
+       "model": 0.1376,
+       "books": 0.1395
+      }
+     },
+     {
+      "player": "Onyeka Okongwu",
+      "player_first_basket": {
+       "fair": 0.1086,
+       "n": 8,
+       "best": null,
+       "model": 0.1125,
+       "books": 0.1086
+      }
+     },
+     {
+      "player": "John Collins",
+      "player_first_basket": {
+       "fair": 0.103,
+       "n": 8,
+       "best": null,
+       "model": 0.1135,
+       "books": 0.103
+      }
+     },
+     {
+      "player": "Daniss Jenkins",
+      "player_first_basket": {
+       "fair": 0.1002,
+       "n": 8,
+       "best": null,
+       "model": 0.0877,
+       "books": 0.1002
+      }
+     },
+     {
+      "player": "Dyson Daniels",
+      "player_first_basket": {
+       "fair": 0.0988,
+       "n": 8,
+       "best": null,
+       "model": 0.0956,
+       "books": 0.0988
+      }
+     },
+     {
+      "player": "Isaiah Joe",
+      "player_first_basket": {
+       "fair": 0.0957,
+       "n": 7,
+       "best": null,
+       "model": 0.0978,
+       "books": 0.0957
+      }
+     },
+     {
+      "player": "Ausar Thompson",
+      "player_first_basket": {
+       "fair": 0.0937,
+       "n": 8,
+       "best": null,
+       "model": 0.0901,
+       "books": 0.0937
+      }
+     },
+     {
+      "player": "Kingston Flemings",
+      "player_first_basket": {
+       "fair": 0.088,
+       "n": 8,
+       "best": null,
+       "model": 0.0678,
+       "books": 0.088
+      }
+     },
+     {
+      "player": "Luguentz Dort",
+      "player_first_basket": {
+       "fair": 0.087,
+       "n": 8,
+       "best": null,
+       "model": 0.0881,
+       "books": 0.087
+      }
+     },
+     {
+      "player": "Duncan Robinson",
+      "player_first_basket": {
+       "fair": 0.0829,
+       "n": 8,
+       "best": null,
+       "model": 0.1054,
+       "books": 0.0829
+      }
+     }
+    ],
+    "model": {
+     "tip_home": 0.5558,
+     "home_first": 0.5036,
+     "starters": {
+      "Atlanta Hawks": [
+       "Nickeil Alexander-Walker",
+       "Onyeka Okongwu",
+       "Dyson Daniels",
+       "Kingston Flemings",
+       "Luguentz Dort"
+      ],
+      "Detroit Pistons": [
+       "Duncan Robinson",
+       "John Collins",
+       "Ausar Thompson",
+       "Daniss Jenkins",
+       "Isaiah Joe"
+      ]
+     },
+     "jumpers": {
+      "Atlanta Hawks": "Onyeka Okongwu",
+      "Detroit Pistons": "John Collins"
+     }
+    }
+   },
+   {
+    "event_id": "338167cb668384462a7a143b13009b8f",
+    "sport": "nba",
+    "game": "Charlotte Hornets @ Orlando Magic",
+    "start": "2026-12-24T00:10:00Z",
+    "players": [
+     {
+      "player": "Desmond Bane",
+      "player_first_basket": {
+       "fair": 0.1395,
+       "n": 8,
+       "best": null,
+       "model": 0.1508,
+       "books": 0.1395
+      }
+     },
+     {
+      "player": "Brandon Miller",
+      "player_first_basket": {
+       "fair": 0.112,
+       "n": 8,
+       "best": null,
+       "model": 0.0998,
+       "books": 0.112
+      }
+     },
+     {
+      "player": "Wendell Carter Jr",
+      "player_first_basket": {
+       "fair": 0.106,
+       "n": 8,
+       "best": null,
+       "model": 0.0826,
+       "books": 0.106
+      }
+     },
+     {
+      "player": "Naz Reid",
+      "player_first_basket": {
+       "fair": 0.1009,
+       "n": 8,
+       "best": null,
+       "model": 0.0915,
+       "books": 0.1009
+      }
+     },
+     {
+      "player": "Nikola Vucevic",
+      "player_first_basket": {
+       "fair": 0.0993,
+       "n": 8,
+       "best": null
+      }
+     },
+     {
+      "player": "Tristan da Silva",
+      "player_first_basket": {
+       "fair": 0.0981,
+       "n": 8,
+       "best": null,
+       "model": 0.1008,
+       "books": 0.0981
+      }
+     },
+     {
+      "player": "Jalen Suggs",
+      "player_first_basket": {
+       "fair": 0.0941,
+       "n": 8,
+       "best": null,
+       "model": 0.0992,
+       "books": 0.0941
+      }
+     },
+     {
+      "player": "Coby White",
+      "player_first_basket": {
+       "fair": 0.0919,
+       "n": 8,
+       "best": null,
+       "model": 0.112,
+       "books": 0.0919
+      }
+     },
+     {
+      "player": "Grayson Allen",
+      "player_first_basket": {
+       "fair": 0.0871,
+       "n": 8,
+       "best": null,
+       "model": 0.1149,
+       "books": 0.0871
+      }
+     },
+     {
+      "player": "Ryan Kalkbrenner",
+      "player_first_basket": {
+       "fair": 0.071,
+       "n": 8,
+       "best": null
+      }
+     }
+    ],
+    "model": {
+     "tip_home": 0.6083,
+     "home_first": 0.5255,
+     "starters": {
+      "Orlando Magic": [
+       "Desmond Bane",
+       "Jalen Suggs",
+       "Wendell Carter Jr.",
+       "Tristan da Silva",
+       "Goga Bitadze"
+      ],
+      "Charlotte Hornets": [
+       "Grayson Allen",
+       "Naz Reid",
+       "Brandon Miller",
+       "Coby White",
+       "Moussa Diabate"
+      ]
+     },
+     "jumpers": {
+      "Orlando Magic": "Wendell Carter Jr.",
+      "Charlotte Hornets": "Moussa Diabate"
+     }
+    }
+   },
+   {
+    "event_id": "eb98535bebbe883e46240dc1f45a5edb",
+    "sport": "nba",
+    "game": "Cleveland Cavaliers @ Washington Wizards",
+    "start": "2026-12-24T00:10:00Z",
+    "players": [
+     {
+      "player": "Anthony Davis",
+      "player_first_basket": {
+       "fair": 0.137,
+       "n": 8,
+       "best": null,
+       "model": 0.1155,
+       "books": 0.137
+      }
+     },
+     {
+      "player": "Evan Mobley",
+      "player_first_basket": {
+       "fair": 0.136,
+       "n": 8,
+       "best": null,
+       "model": 0.1166,
+       "books": 0.136
+      }
+     },
+     {
+      "player": "Jarrett Allen",
+      "player_first_basket": {
+       "fair": 0.1279,
+       "n": 8,
+       "best": null,
+       "model": 0.1186,
+       "books": 0.1279
+      }
+     },
+     {
+      "player": "Donovan Mitchell",
+      "player_first_basket": {
+       "fair": 0.1166,
+       "n": 8,
+       "best": null,
+       "model": 0.1636,
+       "books": 0.1166
+      }
+     },
+     {
+      "player": "AJ Dybantsa",
+      "player_first_basket": {
+       "fair": 0.1037,
+       "n": 8,
+       "best": null,
+       "model": 0.1251,
+       "books": 0.1037
+      }
+     },
+     {
+      "player": "James Harden",
+      "player_first_basket": {
+       "fair": 0.0814,
+       "n": 8,
+       "best": null,
+       "model": 0.083,
+       "books": 0.0814
+      }
+     },
+     {
+      "player": "Sam Merrill",
+      "player_first_basket": {
+       "fair": 0.0784,
+       "n": 8,
+       "best": null,
+       "model": 0.1248,
+       "books": 0.0784
+      }
+     },
+     {
+      "player": "Trae Young",
+      "player_first_basket": {
+       "fair": 0.0762,
+       "n": 8,
+       "best": null,
+       "model": 0.0339,
+       "books": 0.0762
+      }
+     },
+     {
+      "player": "Kyshawn George",
+      "player_first_basket": {
+       "fair": 0.074,
+       "n": 8,
+       "best": null,
+       "model": 0.0441,
+       "books": 0.074
+      }
+     },
+     {
+      "player": "Alex Sarr",
+      "player_first_basket": {
+       "fair": 0.0686,
+       "n": 8,
+       "best": null,
+       "model": 0.0707,
+       "books": 0.0686
+      }
+     }
+    ],
+    "model": {
+     "tip_home": 0.4634,
+     "home_first": 0.3909,
+     "starters": {
+      "Washington Wizards": [
+       "Trae Young",
+       "AJ Dybantsa",
+       "Alex Sarr",
+       "Kyshawn George",
+       "Anthony Davis"
+      ],
+      "Cleveland Cavaliers": [
+       "Donovan Mitchell",
+       "Jarrett Allen",
+       "James Harden",
+       "Evan Mobley",
+       "Sam Merrill"
+      ]
+     },
+     "jumpers": {
+      "Washington Wizards": "Anthony Davis",
+      "Cleveland Cavaliers": "Jarrett Allen"
+     }
+    }
+   },
+   {
+    "event_id": "69f628aec5d6e8c8d01f3ed078188c6e",
+    "sport": "nba",
+    "game": "Portland Trail Blazers @ Boston Celtics",
+    "start": "2026-12-24T00:40:00Z",
+    "players": [
+     {
+      "player": "Jayson Tatum",
+      "player_first_basket": {
+       "fair": 0.1482,
+       "n": 8,
+       "best": null,
+       "model": 0.1396,
+       "books": 0.1482
+      }
+     },
+     {
+      "player": "Deni Avdija",
+      "player_first_basket": {
+       "fair": 0.1386,
+       "n": 8,
+       "best": null,
+       "model": 0.1392,
+       "books": 0.1386
+      }
+     },
+     {
+      "player": "Donovan Clingan",
+      "player_first_basket": {
+       "fair": 0.1206,
+       "n": 8,
+       "best": null,
+       "model": 0.0966,
+       "books": 0.1206
+      }
+     },
+     {
+      "player": "Paul George",
+      "player_first_basket": {
+       "fair": 0.1184,
+       "n": 8,
+       "best": null,
+       "model": 0.1784,
+       "books": 0.1184
+      }
+     },
+     {
+      "player": "Scoot Henderson",
+      "player_first_basket": {
+       "fair": 0.108,
+       "n": 4,
+       "best": null
+      }
+     },
+     {
+      "player": "Jrue Holiday",
+      "player_first_basket": {
+       "fair": 0.1072,
+       "n": 4,
+       "best": null
+      }
+     },
+     {
+      "player": "Toumani Camara",
+      "player_first_basket": {
+       "fair": 0.1027,
+       "n": 8,
+       "best": null,
+       "model": 0.0578,
+       "books": 0.1027
+      }
+     },
+     {
+      "player": "Neemias Queta",
+      "player_first_basket": {
+       "fair": 0.0987,
+       "n": 8,
+       "best": null,
+       "model": 0.06,
+       "books": 0.0987
+      }
+     },
+     {
+      "player": "Jayson Kent",
+      "player_first_basket": {
+       "fair": 0.0846,
+       "n": 3,
+       "best": null,
+       "model": 0.056,
+       "books": 0.0846
+      }
+     },
+     {
+      "player": "Derrick White",
+      "player_first_basket": {
+       "fair": 0.0824,
+       "n": 8,
+       "best": null,
+       "model": 0.0667,
+       "books": 0.0824
+      }
+     },
+     {
+      "player": "Jordan Walsh",
+      "player_first_basket": {
+       "fair": 0.065,
+       "n": 7,
+       "best": null,
+       "model": 0.0408,
+       "books": 0.065
+      }
+     }
+    ],
+    "model": {
+     "tip_home": 0.2945,
+     "home_first": 0.4875,
+     "starters": {
+      "Boston Celtics": [
+       "Jordan Walsh",
+       "Derrick White",
+       "Jayson Tatum",
+       "Neemias Queta",
+       "Paul George"
+      ],
+      "Portland Trail Blazers": [
+       "Toumani Camara",
+       "Deni Avdija",
+       "Donovan Clingan",
+       "Ja Morant",
+       "Jayson Kent"
+      ]
+     },
+     "jumpers": {
+      "Boston Celtics": "Neemias Queta",
+      "Portland Trail Blazers": "Donovan Clingan"
+     }
+    }
+   },
+   {
+    "event_id": "b1e9a52f3e419403923222a22a6927ad",
+    "sport": "nba",
+    "game": "San Antonio Spurs @ Brooklyn Nets",
+    "start": "2026-12-24T00:40:00Z",
+    "players": [
+     {
+      "player": "Victor Wembanyama",
+      "player_first_basket": {
+       "fair": 0.2091,
+       "n": 8,
+       "best": null,
+       "model": 0.2499,
+       "books": 0.2091
+      }
+     },
+     {
+      "player": "Dylan Harper",
+      "player_first_basket": {
+       "fair": 0.1191,
+       "n": 8,
+       "best": null,
+       "model": 0.0878,
+       "books": 0.1191
+      }
+     },
+     {
+      "player": "Stephon Castle",
+      "player_first_basket": {
+       "fair": 0.1102,
+       "n": 8,
+       "best": null,
+       "model": 0.1044,
+       "books": 0.1102
+      }
+     },
+     {
+      "player": "Devin Vassell",
+      "player_first_basket": {
+       "fair": 0.1065,
+       "n": 8,
+       "best": null,
+       "model": 0.1256,
+       "books": 0.1065
+      }
+     },
+     {
+      "player": "Julian Champagnie",
+      "player_first_basket": {
+       "fair": 0.0895,
+       "n": 8,
+       "best": null,
+       "model": 0.0879,
+       "books": 0.0895
+      }
+     },
+     {
+      "player": "Julius Randle",
+      "player_first_basket": {
+       "fair": 0.0878,
+       "n": 8,
+       "best": null,
+       "model": 0.0747,
+       "books": 0.0878
+      }
+     },
+     {
+      "player": "Mikel Brown Jr.",
+      "player_first_basket": {
+       "fair": 0.0797,
+       "n": 8,
+       "best": null,
+       "model": 0.1079,
+       "books": 0.0797
+      }
+     },
+     {
+      "player": "Trey Murphy III",
+      "player_first_basket": {
+       "fair": 0.0789,
+       "n": 8,
+       "best": null,
+       "model": 0.0767,
+       "books": 0.0789
+      }
+     },
+     {
+      "player": "Day'Ron Sharpe",
+      "player_first_basket": {
+       "fair": 0.0691,
+       "n": 8,
+       "best": null,
+       "model": 0.0613,
+       "books": 0.0691
+      }
+     },
+     {
+      "player": "Danny Wolf",
+      "player_first_basket": {
+       "fair": 0.0502,
+       "n": 8,
+       "best": null,
+       "model": 0.0196,
+       "books": 0.0502
+      }
+     }
+    ],
+    "model": {
+     "tip_home": 0.2126,
+     "home_first": 0.3416,
+     "starters": {
+      "Brooklyn Nets": [
+       "Julius Randle",
+       "Danny Wolf",
+       "Day'Ron Sharpe",
+       "Mikel Brown Jr.",
+       "Trey Murphy III"
+      ],
+      "San Antonio Spurs": [
+       "Devin Vassell",
+       "Victor Wembanyama",
+       "Stephon Castle",
+       "Dylan Harper",
+       "Julian Champagnie"
+      ]
+     },
+     "jumpers": {
+      "Brooklyn Nets": "Day'Ron Sharpe",
+      "San Antonio Spurs": "Victor Wembanyama"
+     }
+    }
+   },
+   {
+    "event_id": "affeb76a197c29ca2f630ff87615cc1b",
+    "sport": "nba",
+    "game": "Chicago Bulls @ Miami Heat",
+    "start": "2026-12-24T00:40:00Z",
+    "players": [
+     {
+      "player": "Giannis Antetokounmpo",
+      "player_first_basket": {
+       "fair": 0.1511,
+       "n": 8,
+       "best": null,
+       "model": 0.1582,
+       "books": 0.1511
+      }
+     },
+     {
+      "player": "Bam Adebayo",
+      "player_first_basket": {
+       "fair": 0.1422,
+       "n": 8,
+       "best": null,
+       "model": 0.2319,
+       "books": 0.1422
+      }
+     },
+     {
+      "player": "Norman Powell",
+      "player_first_basket": {
+       "fair": 0.1103,
+       "n": 8,
+       "best": null,
+       "model": 0.0483,
+       "books": 0.1103
+      }
+     },
+     {
+      "player": "Matas Buzelis",
+      "player_first_basket": {
+       "fair": 0.0986,
+       "n": 8,
+       "best": null,
+       "model": 0.0627,
+       "books": 0.0986
+      }
+     },
+     {
+      "player": "Klay Thompson",
+      "player_first_basket": {
+       "fair": 0.0919,
+       "n": 8,
+       "best": null,
+       "model": 0.1233,
+       "books": 0.0919
+      }
+     },
+     {
+      "player": "Davion Mitchell",
+      "player_first_basket": {
+       "fair": 0.0853,
+       "n": 8,
+       "best": null,
+       "model": 0.0705,
+       "books": 0.0853
+      }
+     },
+     {
+      "player": "Josh Giddey",
+      "player_first_basket": {
+       "fair": 0.0849,
+       "n": 8,
+       "best": null,
+       "model": 0.0685,
+       "books": 0.0849
+      }
+     },
+     {
+      "player": "Pelle Larsson",
+      "player_first_basket": {
+       "fair": 0.0843,
+       "n": 8,
+       "best": null,
+       "model": 0.0933,
+       "books": 0.0843
+      }
+     },
+     {
+      "player": "Nic Claxton",
+      "player_first_basket": {
+       "fair": 0.083,
+       "n": 8,
+       "best": null
+      }
+     },
+     {
+      "player": "Isaac Okoro",
+      "player_first_basket": {
+       "fair": 0.0684,
+       "n": 8,
+       "best": null,
+       "model": 0.0566,
+       "books": 0.0684
+      }
+     }
+    ],
+    "model": {
+     "tip_home": 0.807,
+     "home_first": 0.68,
+     "starters": {
+      "Miami Heat": [
+       "Bam Adebayo",
+       "Klay Thompson",
+       "Giannis Antetokounmpo",
+       "Davion Mitchell",
+       "Pelle Larsson"
+      ],
+      "Chicago Bulls": [
+       "Isaac Okoro",
+       "Matas Buzelis",
+       "Josh Giddey",
+       "Norman Powell",
+       "Jalen Smith"
+      ]
+     },
+     "jumpers": {
+      "Miami Heat": "Bam Adebayo",
+      "Chicago Bulls": "Jalen Smith"
+     }
+    }
+   },
+   {
+    "event_id": "f280078e36ae003a2ac61fc8b38f3855",
+    "sport": "nba",
+    "game": "Houston Rockets @ Philadelphia 76ers",
+    "start": "2026-12-24T00:40:00Z",
+    "players": [
+     {
+      "player": "Alperen Sengun",
+      "player_first_basket": {
+       "fair": 0.142,
+       "n": 8,
+       "best": null,
+       "model": 0.111,
+       "books": 0.142
+      }
+     },
+     {
+      "player": "Tyrese Maxey",
+      "player_first_basket": {
+       "fair": 0.1299,
+       "n": 8,
+       "best": null,
+       "model": 0.1091,
+       "books": 0.1299
+      }
+     },
+     {
+      "player": "Kevin Durant",
+      "player_first_basket": {
+       "fair": 0.1299,
+       "n": 8,
+       "best": null,
+       "model": 0.1069,
+       "books": 0.1299
+      }
+     },
+     {
+      "player": "Jaylen Brown",
+      "player_first_basket": {
+       "fair": 0.1072,
+       "n": 8,
+       "best": null
+      }
+     },
+     {
+      "player": "Amen Thompson",
+      "player_first_basket": {
+       "fair": 0.1016,
+       "n": 8,
+       "best": null,
+       "model": 0.1106,
+       "books": 0.1016
+      }
+     },
+     {
+      "player": "VJ Edgecombe",
+      "player_first_basket": {
+       "fair": 0.0882,
+       "n": 8,
+       "best": null,
+       "model": 0.1077,
+       "books": 0.0882
+      }
+     },
+     {
+      "player": "Tari Eason",
+      "player_first_basket": {
+       "fair": 0.082,
+       "n": 8,
+       "best": null
+      }
+     },
+     {
+      "player": "Adem Bona",
+      "player_first_basket": {
+       "fair": 0.0771,
+       "n": 8,
+       "best": null
+      }
+     },
+     {
+      "player": "Fred VanVleet",
+      "player_first_basket": {
+       "fair": 0.0711,
+       "n": 8,
+       "best": null,
+       "model": 0.0461,
+       "books": 0.0711
+      }
+     },
+     {
+      "player": "Dean Wade",
+      "player_first_basket": {
+       "fair": 0.071,
+       "n": 8,
+       "best": null
+      }
+     }
+    ],
+    "model": {
+     "tip_home": 0.4678,
+     "home_first": 0.5565,
+     "starters": {
+      "Philadelphia 76ers": [
+       "Tyrese Maxey",
+       "VJ Edgecombe",
+       "LeBron James",
+       "Joel Embiid",
+       "Dominick Barlow"
+      ],
+      "Houston Rockets": [
+       "Kevin Durant",
+       "Amen Thompson",
+       "Alperen Sengun",
+       "Fred VanVleet",
+       "Jabari Smith Jr."
+      ]
+     },
+     "jumpers": {
+      "Philadelphia 76ers": "Joel Embiid",
+      "Houston Rockets": "Alperen Sengun"
+     }
+    }
+   },
+   {
+    "event_id": "f1da6293477b9faa2c3a31ffa5fbf3f4",
+    "sport": "nba",
+    "game": "Utah Jazz @ New York Knicks",
+    "start": "2026-12-24T00:40:00Z",
+    "players": [
+     {
+      "player": "Jalen Brunson",
+      "player_first_basket": {
+       "fair": 0.1392,
+       "n": 8,
+       "best": null,
+       "model": 0.1436,
+       "books": 0.1392
+      }
+     },
+     {
+      "player": "Jaren Jackson Jr",
+      "player_first_basket": {
+       "fair": 0.1244,
+       "n": 8,
+       "best": null
+      }
+     },
+     {
+      "player": "Karl-Anthony Towns",
+      "player_first_basket": {
+       "fair": 0.1177,
+       "n": 8,
+       "best": null,
+       "model": 0.1231,
+       "books": 0.1177
+      }
+     },
+     {
+      "player": "Lauri Markkanen",
+      "player_first_basket": {
+       "fair": 0.1079,
+       "n": 8,
+       "best": null,
+       "model": 0.165,
+       "books": 0.1079
+      }
+     },
+     {
+      "player": "Keyonte George",
+      "player_first_basket": {
+       "fair": 0.1011,
+       "n": 8,
+       "best": null,
+       "model": 0.1161,
+       "books": 0.1011
+      }
+     },
+     {
+      "player": "Ace Bailey",
+      "player_first_basket": {
+       "fair": 0.0924,
+       "n": 8,
+       "best": null,
+       "model": 0.1122,
+       "books": 0.0924
+      }
+     },
+     {
+      "player": "Mikal Bridges",
+      "player_first_basket": {
+       "fair": 0.0874,
+       "n": 8,
+       "best": null,
+       "model": 0.058,
+       "books": 0.0874
+      }
+     },
+     {
+      "player": "OG Anunoby",
+      "player_first_basket": {
+       "fair": 0.0863,
+       "n": 8,
+       "best": null,
+       "model": 0.112,
+       "books": 0.0863
+      }
+     },
+     {
+      "player": "Jusuf Nurkic",
+      "player_first_basket": {
+       "fair": 0.0819,
+       "n": 8,
+       "best": null,
+       "model": 0.033,
+       "books": 0.0819
+      }
+     },
+     {
+      "player": "Josh Hart",
+      "player_first_basket": {
+       "fair": 0.0617,
+       "n": 8,
+       "best": null,
+       "model": 0.0346,
+       "books": 0.0617
+      }
+     }
+    ],
+    "model": {
+     "tip_home": 0.4777,
+     "home_first": 0.4733,
+     "starters": {
+      "New York Knicks": [
+       "Mikal Bridges",
+       "Karl-Anthony Towns",
+       "Jalen Brunson",
+       "OG Anunoby",
+       "Josh Hart"
+      ],
+      "Utah Jazz": [
+       "Keyonte George",
+       "Ace Bailey",
+       "Jusuf Nurkic",
+       "Lauri Markkanen",
+       "Darryn Peterson"
+      ]
+     },
+     "jumpers": {
+      "New York Knicks": "Karl-Anthony Towns",
+      "Utah Jazz": "Jusuf Nurkic"
+     }
+    }
+   },
+   {
+    "event_id": "f566c9b3cf70295263ff224411c34bfb",
+    "sport": "nba",
+    "game": "Toronto Raptors @ Memphis Grizzlies",
+    "start": "2026-12-24T01:10:00Z",
+    "players": [
+     {
+      "player": "Cedric Coward",
+      "player_first_basket": {
+       "fair": 0.1305,
+       "n": 7,
+       "best": null,
+       "model": 0.1079,
+       "books": 0.1305
+      }
+     },
+     {
+      "player": "Cameron Boozer",
+      "player_first_basket": {
+       "fair": 0.1296,
+       "n": 7,
+       "best": null
+      }
+     },
+     {
+      "player": "Zach Edey",
+      "player_first_basket": {
+       "fair": 0.1253,
+       "n": 7,
+       "best": null,
+       "model": 0.0991,
+       "books": 0.1253
+      }
+     },
+     {
+      "player": "Cam Spencer",
+      "player_first_basket": {
+       "fair": 0.1158,
+       "n": 7,
+       "best": null,
+       "model": 0.091,
+       "books": 0.1158
+      }
+     },
+     {
+      "player": "R.J. Barrett",
+      "player_first_basket": {
+       "fair": 0.0995,
+       "n": 7,
+       "best": null,
+       "model": 0.1158,
+       "books": 0.0995
+      }
+     },
+     {
+      "player": "Immanuel Quickley",
+      "player_first_basket": {
+       "fair": 0.0949,
+       "n": 7,
+       "best": null,
+       "model": 0.0934,
+       "books": 0.0949
+      }
+     },
+     {
+      "player": "Collin Murray-Boyles",
+      "player_first_basket": {
+       "fair": 0.088,
+       "n": 6,
+       "best": null
+      }
+     },
+     {
+      "player": "Kris Murray",
+      "player_first_basket": {
+       "fair": 0.0809,
+       "n": 7,
+       "best": null,
+       "model": 0.0526,
+       "books": 0.0809
+      }
+     },
+     {
+      "player": "Jamal Shead",
+      "player_first_basket": {
+       "fair": 0.075,
+       "n": 7,
+       "best": null,
+       "model": 0.1305,
+       "books": 0.075
+      }
+     },
+     {
+      "player": "Allen Graves",
+      "player_first_basket": {
+       "fair": 0.0739,
+       "n": 6,
+       "best": null,
+       "model": 0.0907,
+       "books": 0.0739
+      }
+     }
+    ],
+    "model": {
+     "tip_home": 0.3982,
+     "home_first": 0.4318,
+     "starters": {
+      "Memphis Grizzlies": [
+       "Kris Murray",
+       "Cedric Coward",
+       "Zach Edey",
+       "Cam Spencer",
+       "Jaylen Wells"
+      ],
+      "Toronto Raptors": [
+       "Immanuel Quickley",
+       "Allen Graves",
+       "RJ Barrett",
+       "Jakob Poeltl",
+       "Jamal Shead"
+      ]
+     },
+     "jumpers": {
+      "Memphis Grizzlies": "Zach Edey",
+      "Toronto Raptors": "Jakob Poeltl"
+     }
+    }
+   },
+   {
+    "event_id": "a215e7359254ae74596ad8c6867202ab",
+    "sport": "nba",
+    "game": "Minnesota Timberwolves @ Milwaukee Bucks",
+    "start": "2026-12-24T01:10:00Z",
+    "players": [
+     {
+      "player": "LaMelo Ball",
+      "player_first_basket": {
+       "fair": 0.1345,
+       "n": 8,
+       "best": null,
+       "model": 0.1516,
+       "books": 0.1345
+      }
+     },
+     {
+      "player": "Tyler Herro",
+      "player_first_basket": {
+       "fair": 0.1167,
+       "n": 8,
+       "best": null,
+       "model": 0.1122,
+       "books": 0.1167
+      }
+     },
+     {
+      "player": "Ayo Dosunmu",
+      "player_first_basket": {
+       "fair": 0.1135,
+       "n": 8,
+       "best": null,
+       "model": 0.1028,
+       "books": 0.1135
+      }
+     },
+     {
+      "player": "Kel'el Ware",
+      "player_first_basket": {
+       "fair": 0.113,
+       "n": 8,
+       "best": null,
+       "model": 0.0917,
+       "books": 0.113
+      }
+     },
+     {
+      "player": "Jonathan Kuminga",
+      "player_first_basket": {
+       "fair": 0.1092,
+       "n": 8,
+       "best": null,
+       "model": 0.0985,
+       "books": 0.1092
+      }
+     },
+     {
+      "player": "Jaden McDaniels",
+      "player_first_basket": {
+       "fair": 0.1078,
+       "n": 8,
+       "best": null,
+       "model": 0.102,
+       "books": 0.1078
+      }
+     },
+     {
+      "player": "Ryan Rollins",
+      "player_first_basket": {
+       "fair": 0.0988,
+       "n": 8,
+       "best": null,
+       "model": 0.0745,
+       "books": 0.0988
+      }
+     },
+     {
+      "player": "Rudy Gobert",
+      "player_first_basket": {
+       "fair": 0.0962,
+       "n": 8,
+       "best": null,
+       "model": 0.0662,
+       "books": 0.0962
+      }
+     },
+     {
+      "player": "Kyle Kuzma",
+      "player_first_basket": {
+       "fair": 0.0811,
+       "n": 8,
+       "best": null,
+       "model": 0.0889,
+       "books": 0.0811
+      }
+     },
+     {
+      "player": "A.J. Green",
+      "player_first_basket": {
+       "fair": 0.0713,
+       "n": 3,
+       "best": null
+      }
+     }
+    ],
+    "model": {
+     "tip_home": 0.5123,
+     "home_first": 0.4767,
+     "starters": {
+      "Milwaukee Bucks": [
+       "Ryan Rollins",
+       "Kel'el Ware",
+       "Tyler Herro",
+       "Kyle Kuzma",
+       "Brayden Burries"
+      ],
+      "Minnesota Timberwolves": [
+       "Ayo Dosunmu",
+       "Jonathan Kuminga",
+       "Rudy Gobert",
+       "Jaden McDaniels",
+       "LaMelo Ball"
+      ]
+     },
+     "jumpers": {
+      "Milwaukee Bucks": "Kel'el Ware",
+      "Minnesota Timberwolves": "Rudy Gobert"
+     }
+    }
+   },
+   {
+    "event_id": "2e586aeb4e336bdecc29a43d15e1d1e4",
+    "sport": "nba",
+    "game": "Oklahoma City Thunder @ New Orleans Pelicans",
+    "start": "2026-12-24T01:10:00Z",
+    "players": [
+     {
+      "player": "Shai Gilgeous-Alexander",
+      "player_first_basket": {
+       "fair": 0.1501,
+       "n": 7,
+       "best": null,
+       "model": 0.1619,
+       "books": 0.1501
+      }
+     },
+     {
+      "player": "Michael Porter Jr.",
+      "player_first_basket": {
+       "fair": 0.1135,
+       "n": 7,
+       "best": null,
+       "model": 0.1087,
+       "books": 0.1135
+      }
+     },
+     {
+      "player": "Jared McCain",
+      "player_first_basket": {
+       "fair": 0.1062,
+       "n": 7,
+       "best": null,
+       "model": 0.0909,
+       "books": 0.1062
+      }
+     },
+     {
+      "player": "Zion Williamson",
+      "player_first_basket": {
+       "fair": 0.1043,
+       "n": 7,
+       "best": null,
+       "model": 0.0801,
+       "books": 0.1043
+      }
+     },
+     {
+      "player": "Isaiah Hartenstein",
+      "player_first_basket": {
+       "fair": 0.1025,
+       "n": 7,
+       "best": null,
+       "model": 0.0819,
+       "books": 0.1025
+      }
+     },
+     {
+      "player": "Jeremiah Fears",
+      "player_first_basket": {
+       "fair": 0.101,
+       "n": 7,
+       "best": null,
+       "model": 0.1017,
+       "books": 0.101
+      }
+     },
+     {
+      "player": "Kenrich Williams",
+      "player_first_basket": {
+       "fair": 0.087,
+       "n": 7,
+       "best": null
+      }
+     },
+     {
+      "player": "Jalen Green",
+      "player_first_basket": {
+       "fair": 0.0856,
+       "n": 7,
+       "best": null,
+       "model": 0.121,
+       "books": 0.0856
+      }
+     },
+     {
+      "player": "Bennett Stirtz",
+      "player_first_basket": {
+       "fair": 0.0788,
+       "n": 7,
+       "best": null,
+       "model": 0.0713,
+       "books": 0.0788
+      }
+     },
+     {
+      "player": "Yves Missi",
+      "player_first_basket": {
+       "fair": 0.0711,
+       "n": 7,
+       "best": null,
+       "model": 0.0723,
+       "books": 0.0711
+      }
+     }
+    ],
+    "model": {
+     "tip_home": 0.4865,
+     "home_first": 0.4858,
+     "starters": {
+      "New Orleans Pelicans": [
+       "Zion Williamson",
+       "Jeremiah Fears",
+       "Yves Missi",
+       "Michael Porter Jr.",
+       "Jalen Green"
+      ],
+      "Oklahoma City Thunder": [
+       "Shai Gilgeous-Alexander",
+       "Isaiah Hartenstein",
+       "Jared McCain",
+       "Bennett Stirtz",
+       "Ajay Mitchell"
+      ]
+     },
+     "jumpers": {
+      "New Orleans Pelicans": "Yves Missi",
+      "Oklahoma City Thunder": "Isaiah Hartenstein"
+     }
+    }
+   },
+   {
+    "event_id": "e98182283bdfd957bebeb75f998a8bd0",
+    "sport": "nba",
+    "game": "Indiana Pacers @ Phoenix Suns",
+    "start": "2026-12-24T02:10:00Z",
+    "players": [
+     {
+      "player": "Devin Booker",
+      "player_first_basket": {
+       "fair": 0.1664,
+       "n": 8,
+       "best": null,
+       "model": 0.1403,
+       "books": 0.1664
+      }
+     },
+     {
+      "player": "Miles Bridges",
+      "player_first_basket": {
+       "fair": 0.1208,
+       "n": 8,
+       "best": null,
+       "model": 0.1122,
+       "books": 0.1208
+      }
+     },
+     {
+      "player": "Ivica Zubac",
+      "player_first_basket": {
+       "fair": 0.1205,
+       "n": 8,
+       "best": null,
+       "model": 0.1344,
+       "books": 0.1205
+      }
+     },
+     {
+      "player": "Pascal Siakam",
+      "player_first_basket": {
+       "fair": 0.1193,
+       "n": 8,
+       "best": null,
+       "model": 0.1406,
+       "books": 0.1193
+      }
+     },
+     {
+      "player": "Dejounte Murray",
+      "player_first_basket": {
+       "fair": 0.104,
+       "n": 8,
+       "best": null,
+       "model": 0.0672,
+       "books": 0.104
+      }
+     },
+     {
+      "player": "Andrew Nembhard",
+      "player_first_basket": {
+       "fair": 0.1011,
+       "n": 8,
+       "best": null,
+       "model": 0.1389,
+       "books": 0.1011
+      }
+     },
+     {
+      "player": "Khaman Maluach",
+      "player_first_basket": {
+       "fair": 0.0845,
+       "n": 8,
+       "best": null,
+       "model": 0.0453,
+       "books": 0.0845
+      }
+     },
+     {
+      "player": "Ryan Dunn",
+      "player_first_basket": {
+       "fair": 0.0826,
+       "n": 8,
+       "best": null
+      }
+     },
+     {
+      "player": "Aaron Nesmith",
+      "player_first_basket": {
+       "fair": 0.0823,
+       "n": 8,
+       "best": null,
+       "model": 0.0828,
+       "books": 0.0823
+      }
+     },
+     {
+      "player": "Jalen Slawson",
+      "player_first_basket": {
+       "fair": 0.0688,
+       "n": 3,
+       "best": null
+      }
+     }
+    ],
+    "model": {
+     "tip_home": 0.4745,
+     "home_first": 0.4468,
+     "starters": {
+      "Phoenix Suns": [
+       "Devin Booker",
+       "Miles Bridges",
+       "Khaman Maluach",
+       "Dejounte Murray",
+       "Dillon Brooks"
+      ],
+      "Indiana Pacers": [
+       "Pascal Siakam",
+       "Ivica Zubac",
+       "Andrew Nembhard",
+       "Aaron Nesmith",
+       "Braden Smith"
+      ]
+     },
+     "jumpers": {
+      "Phoenix Suns": "Khaman Maluach",
+      "Indiana Pacers": "Ivica Zubac"
+     }
+    }
+   },
+   {
+    "event_id": "7ad4333a30fe80a84de777d5dd36bf15",
+    "sport": "nba",
+    "game": "Dallas Mavericks @ Sacramento Kings",
+    "start": "2026-12-24T03:10:00Z",
+    "players": [
+     {
+      "player": "Cooper Flagg",
+      "player_first_basket": {
+       "fair": 0.1562,
+       "n": 8,
+       "best": null,
+       "model": 0.1417,
+       "books": 0.1562
+      }
+     },
+     {
+      "player": "Daniel Gafford",
+      "player_first_basket": {
+       "fair": 0.122,
+       "n": 8,
+       "best": null,
+       "model": 0.1105,
+       "books": 0.122
+      }
+     },
+     {
+      "player": "Domantas Sabonis",
+      "player_first_basket": {
+       "fair": 0.1104,
+       "n": 8,
+       "best": null,
+       "model": 0.1103,
+       "books": 0.1104
+      }
+     },
+     {
+      "player": "Darius Acuff Jr.",
+      "player_first_basket": {
+       "fair": 0.1067,
+       "n": 8,
+       "best": null,
+       "model": 0.1777,
+       "books": 0.1067
+      }
+     },
+     {
+      "player": "De'Andre Hunter",
+      "player_first_basket": {
+       "fair": 0.1015,
+       "n": 8,
+       "best": null,
+       "model": 0.0885,
+       "books": 0.1015
+      }
+     },
+     {
+      "player": "Morez Johnson Jr.",
+      "player_first_basket": {
+       "fair": 0.0848,
+       "n": 7,
+       "best": null
+      }
+     },
+     {
+      "player": "Zaccharie Risacher",
+      "player_first_basket": {
+       "fair": 0.0834,
+       "n": 8,
+       "best": null,
+       "model": 0.0764,
+       "books": 0.0834
+      }
+     },
+     {
+      "player": "Precious Achiuwa",
+      "player_first_basket": {
+       "fair": 0.0818,
+       "n": 8,
+       "best": null,
+       "model": 0.0821,
+       "books": 0.0818
+      }
+     },
+     {
+      "player": "Caleb Martin",
+      "player_first_basket": {
+       "fair": 0.0775,
+       "n": 8,
+       "best": null,
+       "model": 0.0758,
+       "books": 0.0775
+      }
+     },
+     {
+      "player": "Zach LaVine",
+      "player_first_basket": {
+       "fair": 0.0751,
+       "n": 8,
+       "best": null,
+       "model": 0.0615,
+       "books": 0.0751
+      }
+     }
+    ],
+    "model": {
+     "tip_home": 0.4444,
+     "home_first": 0.5223,
+     "starters": {
+      "Sacramento Kings": [
+       "Domantas Sabonis",
+       "De'Andre Hunter",
+       "Darius Acuff Jr.",
+       "Precious Achiuwa",
+       "Zach LaVine"
+      ],
+      "Dallas Mavericks": [
+       "Daniel Gafford",
+       "Cooper Flagg",
+       "Caleb Martin",
+       "Zaccharie Risacher",
+       "P.J. Washington"
+      ]
+     },
+     "jumpers": {
+      "Sacramento Kings": "Domantas Sabonis",
+      "Dallas Mavericks": "Daniel Gafford"
+     }
+    }
+   },
+   {
+    "event_id": "1331ce0cfba4f97459eee111124cdf66",
+    "sport": "nba",
+    "game": "Denver Nuggets @ Los Angeles Lakers",
+    "start": "2026-12-24T03:10:00Z",
+    "players": [
+     {
+      "player": "Luka Doncic",
+      "player_first_basket": {
+       "fair": 0.1806,
+       "n": 8,
+       "best": null,
+       "model": 0.2263,
+       "books": 0.1806
+      }
+     },
+     {
+      "player": "Austin Reaves",
+      "player_first_basket": {
+       "fair": 0.1364,
+       "n": 8,
+       "best": null,
+       "model": 0.1207,
+       "books": 0.1364
+      }
+     },
+     {
+      "player": "Nikola Jokic",
+      "player_first_basket": {
+       "fair": 0.1319,
+       "n": 8,
+       "best": null,
+       "model": 0.1435,
+       "books": 0.1319
+      }
+     },
+     {
+      "player": "Jamal Murray",
+      "player_first_basket": {
+       "fair": 0.119,
+       "n": 8,
+       "best": null,
+       "model": 0.0948,
+       "books": 0.119
+      }
+     },
+     {
+      "player": "Walker Kessler",
+      "player_first_basket": {
+       "fair": 0.0957,
+       "n": 8,
+       "best": null,
+       "model": 0.04,
+       "books": 0.0957
+      }
+     },
+     {
+      "player": "Rui Hachimura",
+      "player_first_basket": {
+       "fair": 0.0771,
+       "n": 8,
+       "best": null
+      }
+     },
+     {
+      "player": "Jake LaRavia",
+      "player_first_basket": {
+       "fair": 0.0721,
+       "n": 8,
+       "best": null,
+       "model": 0.0725,
+       "books": 0.0721
+      }
+     },
+     {
+      "player": "Matisse Thybulle",
+      "player_first_basket": {
+       "fair": 0.0719,
+       "n": 8,
+       "best": null,
+       "model": 0.0678,
+       "books": 0.0719
+      }
+     },
+     {
+      "player": "Cameron Johnson",
+      "player_first_basket": {
+       "fair": 0.0621,
+       "n": 8,
+       "best": null,
+       "model": 0.0946,
+       "books": 0.0621
+      }
+     },
+     {
+      "player": "Christian Braun",
+      "player_first_basket": {
+       "fair": 0.0574,
+       "n": 7,
+       "best": null,
+       "model": 0.0757,
+       "books": 0.0574
+      }
+     }
+    ],
+    "model": {
+     "tip_home": 0.6061,
+     "home_first": 0.5295,
+     "starters": {
+      "Los Angeles Lakers": [
+       "Austin Reaves",
+       "Walker Kessler",
+       "Jake LaRavia",
+       "Matisse Thybulle",
+       "Luka Doncic"
+      ],
+      "Denver Nuggets": [
+       "Nikola Jokic",
+       "Cameron Johnson",
+       "Jamal Murray",
+       "Christian Braun",
+       "Aaron Gordon"
+      ]
+     },
+     "jumpers": {
+      "Los Angeles Lakers": "Walker Kessler",
+      "Denver Nuggets": "Nikola Jokic"
+     }
+    }
+   },
+   {
+    "event_id": "869555c0d043b4f1e82dd6bba2a02ee4",
+    "sport": "nba",
+    "game": "Golden State Warriors @ Los Angeles Clippers",
+    "start": "2026-12-24T03:40:00Z",
+    "players": [
+     {
+      "player": "Brandon Ingram",
+      "player_first_basket": {
+       "fair": 0.1377,
+       "n": 7,
+       "best": null,
+       "model": 0.0881,
+       "books": 0.1377
+      }
+     },
+     {
+      "player": "Darius Garland",
+      "player_first_basket": {
+       "fair": 0.1232,
+       "n": 7,
+       "best": null,
+       "model": 0.1818,
+       "books": 0.1232
+      }
+     },
+     {
+      "player": "Brook Lopez",
+      "player_first_basket": {
+       "fair": 0.1184,
+       "n": 7,
+       "best": null,
+       "model": 0.0567,
+       "books": 0.1184
+      }
+     },
+     {
+      "player": "Aaron Gordon",
+      "player_first_basket": {
+       "fair": 0.1082,
+       "n": 7,
+       "best": null
+      }
+     },
+     {
+      "player": "Stephen Curry",
+      "player_first_basket": {
+       "fair": 0.1046,
+       "n": 7,
+       "best": null,
+       "model": 0.1293,
+       "books": 0.1046
+      }
+     },
+     {
+      "player": "Brandin Podziemski",
+      "player_first_basket": {
+       "fair": 0.0931,
+       "n": 7,
+       "best": null,
+       "model": 0.1295,
+       "books": 0.0931
+      }
+     },
+     {
+      "player": "Yaxel Lendeborg",
+      "player_first_basket": {
+       "fair": 0.0857,
+       "n": 7,
+       "best": null,
+       "model": 0.083,
+       "books": 0.0857
+      }
+     },
+     {
+      "player": "Kobe Sanders",
+      "player_first_basket": {
+       "fair": 0.0852,
+       "n": 6,
+       "best": null,
+       "model": 0.1074,
+       "books": 0.0852
+      }
+     },
+     {
+      "player": "Gui Santos",
+      "player_first_basket": {
+       "fair": 0.0811,
+       "n": 7,
+       "best": null,
+       "model": 0.0412,
+       "books": 0.0811
+      }
+     },
+     {
+      "player": "Draymond Green",
+      "player_first_basket": {
+       "fair": 0.0622,
+       "n": 7,
+       "best": null
+      }
+     }
+    ],
+    "model": {
+     "tip_home": 0.4895,
+     "home_first": 0.5195,
+     "starters": {
+      "LA Clippers": [
+       "Brook Lopez",
+       "Brandon Ingram",
+       "Darius Garland",
+       "Kobe Sanders",
+       "Derrick Jones Jr."
+      ],
+      "Golden State Warriors": [
+       "Brandin Podziemski",
+       "Yaxel Lendeborg",
+       "Gui Santos",
+       "Stephen Curry",
+       "Charles Bassey"
+      ]
+     },
+     "jumpers": {
+      "LA Clippers": "Brook Lopez",
+      "Golden State Warriors": "Charles Bassey"
+     }
+    }
+   }
+  ],
+  "scanned_at": "2026-12-23T16:31:57.531801+00:00",
   "recent": []
  },
  "nhl": {
@@ -4486,7 +6437,7 @@
   "by_book": {},
   "open": [],
   "board": [],
-  "scanned_at": "2026-12-23T11:32:01.345579+00:00",
+  "scanned_at": "2026-12-23T16:31:57.531801+00:00",
   "recent": []
  }
 }
