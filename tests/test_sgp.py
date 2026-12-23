@@ -67,3 +67,14 @@ def test_scan_record_grade():
     assert all(e["result"] in ("WIN", "LOSS") for e in book)
     d = sgp.site_data(book, board, corr, NOW, NOW.isoformat())
     assert d["record"]["n"] == len(book)
+
+
+def test_one_pick_per_pair():
+    base = {"event_id": "E", "game": "g", "start": "2026-12-22T01:15:00Z", "cat": "own2", "price": 0.3,
+            "fair_joint": 0.34, "legs": [{"player": "Patrick Mahomes", "line": 229.5}, {"player": "Rashee Rice", "line": 34.5}]}
+    a = {**base, "id": "a", "ev": 0.08}
+    b = {**base, "id": "b", "ev": 0.12, "legs": [{"player": "Patrick Mahomes", "line": 224.5}, {"player": "Rashee Rice", "line": 36.5}]}
+    book = []
+    new = sgp.record(book, [a, b], NOW)
+    assert [e["id"] for e in new] == ["b"]                     # the better line wins
+    assert sgp.record(book, [{**a, "id": "c"}], NOW) == []     # later scans don't add the pair again

@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-23T16:31:57.531801+00:00",
+ "updated": "2026-12-23T20:49:51.299155+00:00",
  "scanned_at": "2026-12-23T16:31:57.531801+00:00",
  "record": {
-  "n": 8,
-  "w": 4,
-  "l": 4,
-  "units": 6.28,
-  "roi": 0.7851,
-  "expected_w": 2.49,
+  "n": 6,
+  "w": 3,
+  "l": 3,
+  "units": 4.98,
+  "roi": 0.8301,
+  "expected_w": 1.83,
   "pending": 0
  },
  "by_cat": {
@@ -30,12 +30,12 @@
    "pending": 0
   },
   "own2": {
-   "n": 4,
-   "w": 1,
-   "l": 3,
-   "units": -0.7,
-   "roi": -0.1749,
-   "expected_w": 1.32,
+   "n": 2,
+   "w": 0,
+   "l": 2,
+   "units": -2.0,
+   "roi": -1.0,
+   "expected_w": 0.66,
    "pending": 0
   },
   "own3": {
@@ -59,72 +59,6 @@
  },
  "open": [],
  "recent": [
-  {
-   "cat": "own2",
-   "ev": 0.0787,
-   "event_id": "b2759105c27a25289ea1938f290c50fd",
-   "fair_joint": 0.3268,
-   "found_at": "2026-12-21T22:12:07.412164+00:00",
-   "game": "New England Patriots @ Kansas City Chiefs",
-   "id": "b2759105c2-tommy devito-157.5-romeo doubs-26.5",
-   "legs": [
-    {
-     "actual": 255.0,
-     "fair": 0.4953,
-     "line": 157.5,
-     "market": "player_pass_yds",
-     "player": "Tommy DeVito"
-    },
-    {
-     "actual": 27.0,
-     "fair": 0.4974,
-     "line": 26.5,
-     "market": "player_reception_yds",
-     "player": "Romeo Doubs",
-     "team": "New England Patriots"
-    }
-   ],
-   "novig_ratio": 1.23,
-   "phi": 0.322,
-   "price": 0.303,
-   "result": "WIN",
-   "sport": "nfl",
-   "start": "2026-12-22T01:15:00Z",
-   "true_ratio": 1.327
-  },
-  {
-   "cat": "own2",
-   "ev": 0.0562,
-   "event_id": "b2759105c27a25289ea1938f290c50fd",
-   "fair_joint": 0.3317,
-   "found_at": "2026-12-21T22:12:07.412164+00:00",
-   "game": "New England Patriots @ Kansas City Chiefs",
-   "id": "b2759105c2-patrick mahomes-228.5-rashee rice-34.5",
-   "legs": [
-    {
-     "actual": 109.0,
-     "fair": 0.4983,
-     "line": 228.5,
-     "market": "player_pass_yds",
-     "player": "Patrick Mahomes"
-    },
-    {
-     "actual": 7.0,
-     "fair": 0.504,
-     "line": 34.5,
-     "market": "player_reception_yds",
-     "player": "Rashee Rice",
-     "team": "Kansas City Chiefs"
-    }
-   ],
-   "novig_ratio": 1.25,
-   "phi": 0.322,
-   "price": 0.314,
-   "result": "LOSS",
-   "sport": "nfl",
-   "start": "2026-12-22T01:15:00Z",
-   "true_ratio": 1.321
-  },
   {
    "cat": "own3",
    "ev": 0.0664,
@@ -326,30 +260,30 @@
  ],
  "board": [],
  "correlations": {
-  "own3": {
-   "phi": 0.1915,
-   "ratio": 1.19,
-   "n": 328
+  "opp": {
+   "n": 993,
+   "phi": -0.008,
+   "ratio": 0.992
   },
   "own1": {
+   "n": 355,
    "phi": 0.2792,
-   "ratio": 1.268,
-   "n": 355
-  },
-  "own4": {
-   "phi": 0.2261,
-   "ratio": 1.232,
-   "n": 340
+   "ratio": 1.268
   },
   "own2": {
+   "n": 321,
    "phi": 0.3284,
-   "ratio": 1.326,
-   "n": 321
+   "ratio": 1.326
   },
-  "opp": {
-   "phi": -0.008,
-   "ratio": 0.992,
-   "n": 993
+  "own3": {
+   "n": 328,
+   "phi": 0.1915,
+   "ratio": 1.19
+  },
+  "own4": {
+   "n": 340,
+   "phi": 0.2261,
+   "ratio": 1.232
   }
  },
  "min_ev": 0.05

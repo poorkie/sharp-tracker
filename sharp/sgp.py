@@ -290,15 +290,21 @@ def scan(events: list[dict], logs: dict, now: datetime, nidx: dict | None = None
 
 # ---------------- record / grade / site ----------------
 
+def pair_key(e: dict) -> tuple:
+    """One pick per QB + receiver per game (Dec 23): the same two players at a slightly
+    different line is the same bet and would count one game's result twice."""
+    return (e["event_id"], nm(e["legs"][0]["player"]), nm(e["legs"][1]["player"]))
+
+
 def record(book: list, picks: list[dict], now: datetime) -> list[dict]:
-    have = {e["id"] for e in book}
+    have = {e["id"] for e in book} | {pair_key(e) for e in book}
     new = []
-    for p in picks:
-        if p["id"] in have:
+    for p in sorted(picks, key=lambda x: -x["ev"]):          # best line of each pair first
+        if p["id"] in have or pair_key(p) in have:
             continue
         e = {**p, "found_at": now.isoformat(), "result": None}
         book.append(e)
-        have.add(e["id"])
+        have |= {e["id"], pair_key(e)}
         new.append(e)
     return new
 
