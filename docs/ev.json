@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-23T16:31:57.531801+00:00",
+ "updated": "2026-12-23T22:11:25.266915+00:00",
  "meta": {
   "credit_day": {
    "date": "2026-12-23",
    "start": 4478
   },
-  "credits_remaining": 4137,
+  "credits_remaining": 3805,
   "dispersion": {
    "player_points": 3.08,
    "player_rebounds": 1.31,
@@ -850,14 +850,26 @@
    },
    {
     "at": "2026-12-23T16:31:57.531801+00:00",
-    "sport": "nba",
+    "events": 15,
     "remaining": 4137,
-    "events": 15
+    "sport": "nba"
    },
    {
     "at": "2026-12-23T16:31:57.531801+00:00",
-    "sport": "nfl",
+    "events": 0,
     "remaining": 4137,
+    "sport": "nfl"
+   },
+   {
+    "at": "2026-12-23T22:11:25.266915+00:00",
+    "sport": "nba",
+    "remaining": 3805,
+    "events": 15
+   },
+   {
+    "at": "2026-12-23T22:11:25.266915+00:00",
+    "sport": "nfl",
+    "remaining": 3805,
     "events": 0
    }
   ],
@@ -865,7 +877,7 @@
    "closing": "2026-12-10",
    "grade": "2026-12-23",
    "morning": "2026-12-23",
-   "pretip": "2026-12-22",
+   "pretip": "2026-12-23",
    "soccer": "2026-12-23"
   }
  },
@@ -877,7 +889,7 @@
   "expected_hit": 0.4763,
   "units": -2.92,
   "roi": -0.1122,
-  "pending": 0,
+  "pending": 1,
   "moved_our_way_pp": -2.24,
   "moved_n": 5
  },
@@ -903,7 +915,7 @@
    "expected_hit": 0.4779,
    "units": -2.05,
    "roi": -0.089,
-   "pending": 0,
+   "pending": 1,
    "moved_our_way_pp": -2.25,
    "moved_n": 4
   }
@@ -929,7 +941,7 @@
    "expected_hit": 0.4659,
    "units": 0.08,
    "roi": 0.0036,
-   "pending": 0,
+   "pending": 1,
    "moved_our_way_pp": -2.24,
    "moved_n": 5
   }
@@ -955,7 +967,7 @@
    "expected_hit": 0.4156,
    "units": 1.87,
    "roi": 0.2338,
-   "pending": 0,
+   "pending": 1,
    "moved_our_way_pp": null,
    "moved_n": 0
   },
@@ -1005,7 +1017,7 @@
    "expected_hit": 0.4746,
    "units": -6.44,
    "roi": -0.3576,
-   "pending": 0,
+   "pending": 1,
    "moved_our_way_pp": -2.24,
    "moved_n": 5
   },
@@ -1079,7 +1091,7 @@
    "expected_hit": 0.4687,
    "units": -0.66,
    "roi": -0.1313,
-   "pending": 0,
+   "pending": 1,
    "moved_our_way_pp": 0.05,
    "moved_n": 2
   },
@@ -1129,7 +1141,7 @@
    "expected_hit": 0.4622,
    "units": 1.24,
    "roi": 0.0829,
-   "pending": 0,
+   "pending": 1,
    "moved_our_way_pp": -2.79,
    "moved_n": 3
   },
@@ -1146,7 +1158,73 @@
    "moved_n": 2
   }
  },
- "open": [],
+ "open": [
+  {
+   "sport": "nba",
+   "event_id": "2e586aeb4e336bdecc29a43d15e1d1e4",
+   "game": "Oklahoma City Thunder @ New Orleans Pelicans",
+   "start": "2026-12-24T01:10:00Z",
+   "player": "Michael Porter Jr.",
+   "market": "player_rebounds",
+   "stat": "Rebounds",
+   "line": 7.5,
+   "side": "Over",
+   "app": "kalshi",
+   "app_name": "Kalshi",
+   "price": 146,
+   "fair_p": 0.4272,
+   "fair_odds": "+134",
+   "books": [
+    {
+     "book": "pinnacle",
+     "over": 117,
+     "under": -156,
+     "p": 0.4306
+    },
+    {
+     "book": "circasports",
+     "over": 120,
+     "under": -150,
+     "p": 0.431
+    },
+    {
+     "book": "betrivers",
+     "over": 120,
+     "under": -162,
+     "p": 0.4237
+    },
+    {
+     "book": "bovada",
+     "over": 140,
+     "under": -185,
+     "p": 0.3909
+    }
+   ],
+   "size_usd": 357.63,
+   "kind": "exchange",
+   "edge": 0.0509,
+   "grade": "B",
+   "id": "2e586aeb4e-Michael Porter Jr.-player_rebounds-7.5-Over-kalshi",
+   "found_at": "2026-12-23T22:11:25.266915+00:00",
+   "result": null,
+   "actual": null,
+   "form": {
+    "n": 10,
+    "avg": 7.4,
+    "avg5": 6.8,
+    "hits": 4,
+    "last": [
+     2.0,
+     5.0,
+     6.0,
+     11.0,
+     10.0
+    ]
+   },
+   "why": "Sharp books make Over 7.5 about 43% (Pinnacle +117, Circasports +120, Betrivers +120). Kalshi pays +146 (2.46x, after Kalshi's fee), worth about +5% per bet at that chance. Form: averaging 6.8 over his last 5 and 7.4 over 10; over 7.5 in 4 of 10.",
+   "also": []
+  }
+ ],
  "recent": [
   {
    "actual": 2.0,
