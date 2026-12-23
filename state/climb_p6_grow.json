@@ -224,7 +224,7 @@
        "dec": 1.5882,
        "fair": 0.6346,
        "ev": 0.0078,
-       "result": null
+       "result": "LOSS"
       },
       {
        "event_id": "9466429ee2930e9a47c2b80f1f65f44f",
@@ -243,7 +243,7 @@
        "dec": 1.5495,
        "fair": 0.6392,
        "ev": -0.0095,
-       "result": null
+       "result": "WIN"
       },
       {
        "event_id": "e9ce4a9543be82d7b4c60684864c9133",
@@ -262,7 +262,7 @@
        "dec": 1.4808,
        "fair": 0.6766,
        "ev": 0.0019,
-       "result": null
+       "result": "WIN"
       }
      ],
      "label": "UCF Knights to win + Davidson Wildcats to win + St Louis Blues +1.5 + Minnesota Wild to win + Winnipeg Jets +1.5 + Dallas Stars to win",
@@ -278,13 +278,15 @@
      "stake": 10.0,
      "to_win": 100.43,
      "placed_at": "2026-12-22T13:02:15.654644+00:00",
-     "result": null
+     "result": "LOSS",
+     "graded_at": "2026-12-23T04:11:34.269286+00:00"
     }
    ],
-   "status": "climbing",
-   "bank": 10.0,
+   "status": "busted",
+   "bank": 0.0,
    "peak": 10.0,
-   "goals": []
+   "goals": [],
+   "ended": "2026-12-23T04:11:34.269286+00:00"
   }
  ],
  "last_look": "2026-12-22T13:02:15.654644+00:00",
@@ -561,5 +563,5 @@
    "ev": -0.0102
   }
  ],
- "last_grade_try": "2026-12-23T03:31:27.643647+00:00"
+ "last_grade_try": "2026-12-23T04:11:34.269286+00:00"
 }
