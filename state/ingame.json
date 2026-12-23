@@ -32231,11 +32231,12 @@
   "elite_price": 0.52,
   "elite_roi": 0.0858,
   "elite_ts": "2026-12-23T00:00:02+00:00",
-  "elite_usd": 3410.38,
+  "elite_usd": 3754.0,
   "elite_wallets": [
    "0xf9dcbb0a9b740625738cdd7cf83db99c7deaaba7",
    "0x6daae04265d65cb2aae7fe6db4210568de7d954a",
-   "0xaacac528e8af87ca25809824b384e169b558f5d5"
+   "0xaacac528e8af87ca25809824b384e169b558f5d5",
+   "0xd089af0b330d6e755e99150bda51f842d174087f"
   ],
   "event_title": "Raptors vs. Wizards",
   "fill_price": 0.53,
@@ -32362,6 +32363,47 @@
     "side": 1,
     "status": "ok",
     "url": "https://polymarket.us/event/nhl-nj-nyr-2026-12-22"
+   }
+  }
+ },
+ {
+  "alerted_at": "2026-12-23T01:00:28.175875+00:00",
+  "cid": "0x016c3092e54330fc6865c3e4a1dea5b2ed000000000000000000000000000000",
+  "delay_s": -4,
+  "elite_n": 31,
+  "elite_price": 0.31,
+  "elite_roi": 0.3591,
+  "elite_ts": "2026-12-23T01:00:32+00:00",
+  "elite_usd": 7080.56,
+  "elite_wallets": [
+   "0xaacac528e8af87ca25809824b384e169b558f5d5",
+   "0x43372356634781eea88d61bbdd7824cdce958882"
+  ],
+  "event_title": "Calgary Flames vs. Dallas Stars",
+  "fill_price": 0.32,
+  "fill_usd_available": 9939.63,
+  "grade": "B",
+  "id": "0x016c3092-0-1797987628",
+  "idx": 0,
+  "market_type": "moneyline",
+  "pick": "Calgary Flames",
+  "pnl_100": null,
+  "result": null,
+  "sport": "nhl",
+  "url": "https://polymarket.com/event/nhl-cal-dal-2026-12-22",
+  "venues": {
+   "kalshi": {
+    "ask": 0.32,
+    "ask_size": 11992.6,
+    "fee": 0.0152,
+    "status": "ok",
+    "team": "Calgary",
+    "ticker": "KXNHLGAME-26DEC22CGYDAL-CGY",
+    "url": "https://kalshi.com/markets/kxnhlgame"
+   },
+   "pmus": {
+    "reason": "404 Client Error: Not Found for url: https://gateway.polymarket.us/v1/events/slug/nhl-cal-dal-2026-12-22",
+    "status": "not_listed"
    }
   }
  }
