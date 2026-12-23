@@ -32367,9 +32367,9 @@
   }
  },
  {
-  "alerted_at": "2026-12-23T01:00:28.175875+00:00",
+  "alerted_at": "2026-12-23T01:01:27.538986+00:00",
   "cid": "0x016c3092e54330fc6865c3e4a1dea5b2ed000000000000000000000000000000",
-  "delay_s": -4,
+  "delay_s": 55,
   "elite_n": 31,
   "elite_price": 0.31,
   "elite_roi": 0.3591,
@@ -32381,14 +32381,16 @@
   ],
   "event_title": "Calgary Flames vs. Dallas Stars",
   "fill_price": 0.32,
-  "fill_usd_available": 9939.63,
+  "fill_usd_available": 9955.63,
   "grade": "B",
-  "id": "0x016c3092-0-1797987628",
+  "id": "0x016c3092-0-1797987687",
   "idx": 0,
   "market_type": "moneyline",
   "pick": "Calgary Flames",
   "pnl_100": null,
+  "replaced_scan_fill": 0.32,
   "result": null,
+  "source": "live",
   "sport": "nhl",
   "url": "https://polymarket.com/event/nhl-cal-dal-2026-12-22",
   "venues": {
@@ -32403,6 +32405,47 @@
    },
    "pmus": {
     "reason": "404 Client Error: Not Found for url: https://gateway.polymarket.us/v1/events/slug/nhl-cal-dal-2026-12-22",
+    "status": "not_listed"
+   }
+  }
+ },
+ {
+  "alerted_at": "2026-12-23T01:06:31.657757+00:00",
+  "cid": "0x017d261a8cb24a2c935c6174278bf0f5cd000000000000000000000000000000",
+  "delay_s": 215,
+  "elite_n": 423,
+  "elite_price": 0.59,
+  "elite_roi": 0.1393,
+  "elite_ts": "2026-12-23T01:02:56+00:00",
+  "elite_usd": 1770.0,
+  "elite_wallets": [
+   "0xf9dcbb0a9b740625738cdd7cf83db99c7deaaba7"
+  ],
+  "event_title": "Winnipeg Jets vs. Nashville Predators",
+  "fill_price": 0.6,
+  "fill_usd_available": 6010.34,
+  "grade": "B",
+  "id": "0x017d261a-1-1797987991",
+  "idx": 1,
+  "market_type": "moneyline",
+  "pick": "Nashville Predators",
+  "pnl_100": null,
+  "result": null,
+  "source": "live",
+  "sport": "nhl",
+  "url": "https://polymarket.com/event/nhl-wpg-nsh-2026-12-22",
+  "venues": {
+   "kalshi": {
+    "ask": 0.6,
+    "ask_size": 18304.39,
+    "fee": 0.0168,
+    "status": "ok",
+    "team": "Nashville",
+    "ticker": "KXNHLGAME-26DEC22WPGNSH-NSH",
+    "url": "https://kalshi.com/markets/kxnhlgame"
+   },
+   "pmus": {
+    "reason": "404 Client Error: Not Found for url: https://gateway.polymarket.us/v1/events/slug/nhl-wpg-nsh-2026-12-22",
     "status": "not_listed"
    }
   }
