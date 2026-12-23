@@ -46,8 +46,7 @@ def test_no_pick_when_books_agree():
     assert picks == []
     assert board and board[0]["players"][0]["player"] == "Player A"
     a = board[0]["players"][0]
-    # first TD fair: scaled to the book's total, so well under the raw 18% implied by +450
-    assert 0.10 < a["player_1st_td"]["fair"] < 0.18
+    assert "player_1st_td" not in a            # first TD dropped from the scan Dec 23
     # anytime fair under the raw implied 54.5% (cut removed)
     assert 0.45 < a["player_anytime_td"]["fair"] < 0.545
 

@@ -36,7 +36,7 @@ from .odds import american_to_prob, prob_to_american
 log = logging.getLogger(__name__)
 
 SPORTS = {
-    "nfl": {"key": "americanfootball_nfl", "markets": ["player_anytime_td", "player_1st_td"]},
+    "nfl": {"key": "americanfootball_nfl", "markets": ["player_anytime_td"]},   # 1st TD dropped Dec 23
     "nba": {"key": "basketball_nba", "markets": ["player_first_basket"]},
     "nhl": {"key": "icehockey_nhl", "markets": ["player_goal_scorer_anytime"]},
     # soccer also pulls the match goal total (sets how many scorers each board should add up to)
