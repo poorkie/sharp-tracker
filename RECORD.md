@@ -1,6 +1,6 @@
 # Sharp Tracker: graded record
 
-Updated 2026-12-23 22:40 UTC. Every alert is logged at the price when it fired and graded automatically, losses included. CLV = price at game start minus alert price; consistently positive CLV is the strongest sign of real edge.
+Updated 2026-12-23 22:50 UTC. Every alert is logged at the price when it fired and graded automatically, losses included. CLV = price at game start minus alert price; consistently positive CLV is the strongest sign of real edge.
 
 ## Overall
 | | Record | Units ($100 = 1u) | ROI | Avg CLV | Beat close | Pending |
@@ -29,7 +29,7 @@ Updated 2026-12-23 22:40 UTC. Every alert is logged at the price when it fired a
 ## Last 50 alerts
 | Alerted (UTC) | Sport | Pick | Entry | Close | Books fair | Sharps | Result |
 |---|---|---|---|---|---|---|---|
-| 2026-12-23 22:40 | NBA | [Under 225.5: Jazz vs. Knicks](https://polymarket.com/event/nba-uta-nyk-2026-12-23) | 0.53 | 0.53 | – | 3 / $2,488 | pending |
+| 2026-12-23 22:40 | NBA | [Under 225.5: Jazz vs. Knicks](https://polymarket.com/event/nba-uta-nyk-2026-12-23) | 0.53 | 0.47 | – | 3 / $2,488 | pending |
 | 2026-12-23 18:10 | NBA | [Over 225.5: Thunder vs. Pelicans](https://polymarket.com/event/nba-okc-nop-2026-12-23) | 0.49 | 0.52 | – | 5 / $4,560 | pending |
 | 2026-12-22 23:50 | NHL | [Toronto Maple Leafs: Toronto Maple Leafs vs. Detroit Red Wings](https://polymarket.com/event/nhl-tor-det-2026-12-22) | 0.40 | 0.40 | 40% | 5 / $8,692 | LOSS (-100) |
 | 2026-12-22 22:00 | NBA | [Raptors: Raptors vs. Wizards](https://polymarket.com/event/nba-tor-was-2026-12-22) | 0.48 | 0.53 | 49% | 3 / $4,693 | LOSS (-100) |
