@@ -33166,9 +33166,9 @@
   }
  },
  {
-  "alerted_at": "2026-12-24T00:00:49.645649+00:00",
+  "alerted_at": "2026-12-24T00:03:29.136709+00:00",
   "cid": "0x01111a2e8189e9317a9d7a1ab1a4db8e03000000000000000000000000000000",
-  "delay_s": -26,
+  "delay_s": 134,
   "elite_n": 1015,
   "elite_price": 0.77,
   "elite_roi": 0.0858,
@@ -33179,20 +33179,22 @@
   ],
   "event_title": "Cavaliers vs. Wizards",
   "fill_price": 0.78,
-  "fill_usd_available": 63338.03,
+  "fill_usd_available": 67870.44,
   "grade": "B",
-  "id": "0x01111a2e-0-1798070449",
+  "id": "0x01111a2e-0-1798070609",
   "idx": 0,
   "market_type": "moneyline",
   "pick": "Cavaliers",
   "pnl_100": null,
+  "replaced_scan_fill": 0.78,
   "result": null,
+  "source": "live",
   "sport": "nba",
   "url": "https://polymarket.com/event/nba-cle-was-2026-12-23",
   "venues": {
    "kalshi": {
     "ask": 0.78,
-    "ask_size": 322227.95,
+    "ask_size": 312842.91,
     "fee": 0.012,
     "status": "ok",
     "team": "Cleveland",
@@ -33208,6 +33210,100 @@
     "side": 0,
     "status": "ok",
     "url": "https://polymarket.us/event/nba-cle-was-2026-12-23"
+   }
+  }
+ },
+ {
+  "alerted_at": "2026-12-24T00:03:29.136709+00:00",
+  "cid": "0x01055dfc94f13a40e62032dacb347f275b000000000000000000000000000000",
+  "delay_s": 52,
+  "elite_n": 1015,
+  "elite_price": 0.56,
+  "elite_roi": 0.0858,
+  "elite_ts": "2026-12-24T00:02:37+00:00",
+  "elite_usd": 3627.27,
+  "elite_wallets": [
+   "0xf9dcbb0a9b740625738cdd7cf83db99c7deaaba7"
+  ],
+  "event_title": "Pistons vs. Hawks",
+  "fill_price": 0.57,
+  "fill_usd_available": 287251.48,
+  "grade": "B",
+  "id": "0x01055dfc-1-1798070609",
+  "idx": 1,
+  "market_type": "moneyline",
+  "pick": "Hawks",
+  "pnl_100": null,
+  "result": null,
+  "source": "live",
+  "sport": "nba",
+  "url": "https://polymarket.com/event/nba-det-atl-2026-12-23",
+  "venues": {
+   "kalshi": {
+    "ask": 0.58,
+    "ask_size": 288446.17,
+    "fee": 0.0171,
+    "status": "ok",
+    "team": "Atlanta",
+    "ticker": "KXNBAGAME-26DEC23DETATL-ATL",
+    "url": "https://kalshi.com/markets/kxnbagame"
+   },
+   "pmus": {
+    "ask": 0.58,
+    "fee": 0.0231,
+    "market": "aec-nba-det-atl-2026-12-23",
+    "raw_ask": 0.43,
+    "raw_bid": 0.42,
+    "side": 1,
+    "status": "ok",
+    "url": "https://polymarket.us/event/nba-det-atl-2026-12-23"
+   }
+  }
+ },
+ {
+  "alerted_at": "2026-12-24T00:08:33.220226+00:00",
+  "cid": "0x018c4524d8967efab92a1741aec0c10fdd000000000000000000000000000000",
+  "delay_s": 41,
+  "elite_n": 1015,
+  "elite_price": 0.6,
+  "elite_roi": 0.0858,
+  "elite_ts": "2026-12-24T00:07:52+00:00",
+  "elite_usd": 600.0,
+  "elite_wallets": [
+   "0xf9dcbb0a9b740625738cdd7cf83db99c7deaaba7"
+  ],
+  "event_title": "Hornets vs. Magic",
+  "fill_price": 0.61,
+  "fill_usd_available": 20826.5,
+  "grade": "B",
+  "id": "0x018c4524-1-1798070913",
+  "idx": 1,
+  "market_type": "moneyline",
+  "pick": "Magic",
+  "pnl_100": null,
+  "result": null,
+  "source": "live",
+  "sport": "nba",
+  "url": "https://polymarket.com/event/nba-cha-orl-2026-12-23",
+  "venues": {
+   "kalshi": {
+    "ask": 0.61,
+    "ask_size": 207065.88,
+    "fee": 0.0167,
+    "status": "ok",
+    "team": "Orlando",
+    "ticker": "KXNBAGAME-26DEC23CHAORL-ORL",
+    "url": "https://kalshi.com/markets/kxnbagame"
+   },
+   "pmus": {
+    "ask": 0.61,
+    "fee": 0.0226,
+    "market": "aec-nba-cha-orl-2026-12-23",
+    "raw_ask": 0.4,
+    "raw_bid": 0.39,
+    "side": 1,
+    "status": "ok",
+    "url": "https://polymarket.us/event/nba-cha-orl-2026-12-23"
    }
   }
  }
