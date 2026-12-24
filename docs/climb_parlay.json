@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T03:01:27.983066+00:00",
+ "updated": "2026-12-24T03:41:13.642834+00:00",
  "mode": "parlay",
  "start": 10.0,
  "goals": [
@@ -20,73 +20,76 @@
   1.85,
   2.35
  ],
- "current": {
-  "n": 2,
-  "started": "2026-12-23T13:01:59.496241+00:00",
-  "steps": [
-   {
-    "legs": [
-     {
-      "event_id": "29f48346f66ef6cd9d2bb37e496a54ce",
-      "sport_key": "basketball_ncaab",
-      "game": "Marquette Golden Eagles @ Butler Bulldogs",
-      "home": "Butler Bulldogs",
-      "away": "Marquette Golden Eagles",
-      "start": "2026-12-23T23:00:00Z",
-      "market": "h2h",
-      "name": "Marquette Golden Eagles",
-      "point": null,
-      "label": "Marquette Golden Eagles to win",
-      "book": "novig",
-      "book_name": "Novig",
-      "price": -317,
-      "dec": 1.3155,
-      "fair": 0.7568,
-      "ev": -0.0044,
-      "result": "WIN"
-     },
-     {
-      "event_id": "f1da6293477b9faa2c3a31ffa5fbf3f4",
-      "sport_key": "basketball_nba",
-      "game": "Utah Jazz @ New York Knicks",
-      "home": "New York Knicks",
-      "away": "Utah Jazz",
-      "start": "2026-12-24T00:40:00Z",
-      "market": "h2h",
-      "name": "New York Knicks",
-      "point": null,
-      "label": "New York Knicks to win",
-      "book": "novig",
-      "book_name": "Novig",
-      "price": -239,
-      "dec": 1.4184,
-      "fair": 0.7133,
-      "ev": 0.0117,
-      "result": null
-     }
-    ],
-    "label": "Marquette Golden Eagles to win + New York Knicks to win",
-    "game": "Marquette Golden Eagles @ Butler Bulldogs / Utah Jazz @ New York Knicks",
-    "start": "2026-12-24T00:40:00Z",
-    "first_start": "2026-12-23T23:00:00Z",
-    "dec": 1.8659,
-    "price": -115,
-    "fair": 0.5398,
-    "ev": 0.0072,
-    "book_name": "Novig",
-    "rollable": false,
-    "stake": 10.0,
-    "to_win": 18.66,
-    "placed_at": "2026-12-23T13:01:59.496241+00:00",
-    "result": null
-   }
-  ],
-  "status": "climbing",
-  "bank": 10.0,
-  "peak": 10.0,
-  "goals": []
- },
+ "current": null,
  "history": [
+  {
+   "n": 2,
+   "started": "2026-12-23T13:01:59.496241+00:00",
+   "steps": [
+    {
+     "legs": [
+      {
+       "event_id": "29f48346f66ef6cd9d2bb37e496a54ce",
+       "sport_key": "basketball_ncaab",
+       "game": "Marquette Golden Eagles @ Butler Bulldogs",
+       "home": "Butler Bulldogs",
+       "away": "Marquette Golden Eagles",
+       "start": "2026-12-23T23:00:00Z",
+       "market": "h2h",
+       "name": "Marquette Golden Eagles",
+       "point": null,
+       "label": "Marquette Golden Eagles to win",
+       "book": "novig",
+       "book_name": "Novig",
+       "price": -317,
+       "dec": 1.3155,
+       "fair": 0.7568,
+       "ev": -0.0044,
+       "result": "WIN"
+      },
+      {
+       "event_id": "f1da6293477b9faa2c3a31ffa5fbf3f4",
+       "sport_key": "basketball_nba",
+       "game": "Utah Jazz @ New York Knicks",
+       "home": "New York Knicks",
+       "away": "Utah Jazz",
+       "start": "2026-12-24T00:40:00Z",
+       "market": "h2h",
+       "name": "New York Knicks",
+       "point": null,
+       "label": "New York Knicks to win",
+       "book": "novig",
+       "book_name": "Novig",
+       "price": -239,
+       "dec": 1.4184,
+       "fair": 0.7133,
+       "ev": 0.0117,
+       "result": "LOSS"
+      }
+     ],
+     "label": "Marquette Golden Eagles to win + New York Knicks to win",
+     "game": "Marquette Golden Eagles @ Butler Bulldogs / Utah Jazz @ New York Knicks",
+     "start": "2026-12-24T00:40:00Z",
+     "first_start": "2026-12-23T23:00:00Z",
+     "dec": 1.8659,
+     "price": -115,
+     "fair": 0.5398,
+     "ev": 0.0072,
+     "book_name": "Novig",
+     "rollable": false,
+     "stake": 10.0,
+     "to_win": 18.66,
+     "placed_at": "2026-12-23T13:01:59.496241+00:00",
+     "result": "LOSS",
+     "graded_at": "2026-12-24T03:41:13.642834+00:00"
+    }
+   ],
+   "status": "busted",
+   "bank": 0.0,
+   "peak": 10.0,
+   "goals": [],
+   "ended": "2026-12-24T03:41:13.642834+00:00"
+  },
   {
    "n": 1,
    "started": "2026-12-12T20:11:57.513038+00:00",
@@ -271,10 +274,10 @@
   }
  ],
  "stats": {
-  "climbs": 1,
-  "steps_graded": 3,
+  "climbs": 2,
+  "steps_graded": 4,
   "step_wins": 2,
-  "expected_wins": 1.5,
+  "expected_wins": 2.0,
   "spent": 20.0,
   "reached": {
    "$100": 0,

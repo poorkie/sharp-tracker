@@ -186,7 +186,7 @@
        "dec": 1.4184,
        "fair": 0.7133,
        "ev": 0.0117,
-       "result": null
+       "result": "LOSS"
       },
       {
        "event_id": "4d1d26810af86a4006a39dbc32458ed2",
@@ -205,7 +205,7 @@
        "dec": 1.2985,
        "fair": 0.7629,
        "ev": -0.0094,
-       "result": null
+       "result": "WIN"
       },
       {
        "event_id": "33c9688a56ae6199caaa2686d405f3c6",
@@ -240,13 +240,15 @@
      "stake": 10.0,
      "to_win": 30.22,
      "placed_at": "2026-12-23T13:01:59.496241+00:00",
-     "result": null
+     "result": "LOSS",
+     "graded_at": "2026-12-24T03:41:13.642834+00:00"
     }
    ],
-   "status": "climbing",
-   "bank": 10.0,
+   "status": "busted",
+   "bank": 0.0,
    "peak": 10.0,
-   "goals": []
+   "goals": [],
+   "ended": "2026-12-24T03:41:13.642834+00:00"
   }
  ],
  "last_look": "2026-12-23T13:01:59.496241+00:00",
@@ -523,5 +525,5 @@
    "ev": -0.016
   }
  ],
- "last_grade_try": "2026-12-24T03:01:27.983066+00:00"
+ "last_grade_try": "2026-12-24T03:41:13.642834+00:00"
 }

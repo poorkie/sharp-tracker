@@ -33338,8 +33338,8 @@
   "idx": 1,
   "market_type": "moneyline",
   "pick": "76ers",
-  "pnl_100": null,
-  "result": null,
+  "pnl_100": -100.0,
+  "result": "LOSS",
   "source": "live",
   "sport": "nba",
   "url": "https://polymarket.com/event/nba-hou-phi-2026-12-23",
@@ -33348,6 +33348,7 @@
     "ask": 0.32,
     "ask_size": 260595.91,
     "fee": 0.0152,
+    "pnl_100": -100.0,
     "status": "ok",
     "team": "Philadelphia",
     "ticker": "KXNBAGAME-26DEC23HOUPHI-PHI",
@@ -33357,6 +33358,7 @@
     "ask": 0.32,
     "fee": 0.0207,
     "market": "aec-nba-hou-phi-2026-12-23",
+    "pnl_100": -100.0,
     "raw_ask": 0.69,
     "raw_bid": 0.68,
     "side": 1,
@@ -33385,8 +33387,8 @@
   "idx": 1,
   "market_type": "moneyline",
   "pick": "Celtics",
-  "pnl_100": null,
-  "result": null,
+  "pnl_100": 25.0,
+  "result": "WIN",
   "source": "live",
   "sport": "nba",
   "url": "https://polymarket.com/event/nba-por-bos-2026-12-23",
@@ -33395,6 +33397,7 @@
     "ask": 0.81,
     "ask_size": 426902.39,
     "fee": 0.0108,
+    "pnl_100": 21.83,
     "status": "ok",
     "team": "Boston",
     "ticker": "KXNBAGAME-26DEC23PORBOS-BOS",
@@ -33404,6 +33407,7 @@
     "ask": 0.8,
     "fee": 0.0152,
     "market": "aec-nba-por-bos-2026-12-23",
+    "pnl_100": 22.67,
     "raw_ask": 0.21,
     "raw_bid": 0.2,
     "side": 1,
@@ -33725,6 +33729,47 @@
     "side": 0,
     "status": "ok",
     "url": "https://polymarket.us/event/nba-den-lal-2026-12-23"
+   }
+  }
+ },
+ {
+  "alerted_at": "2026-12-24T03:37:08.864341+00:00",
+  "cid": "0x01569c2529c2b7692efd04d1db1962662c000000000000000000000000000000",
+  "delay_s": 149,
+  "elite_n": 1015,
+  "elite_price": 0.33,
+  "elite_roi": 0.0858,
+  "elite_ts": "2026-12-24T03:34:39+00:00",
+  "elite_usd": 1466.38,
+  "elite_wallets": [
+   "0xf9dcbb0a9b740625738cdd7cf83db99c7deaaba7"
+  ],
+  "event_title": "Warriors vs. Clippers",
+  "fill_price": 0.34,
+  "fill_usd_available": 22519.76,
+  "grade": "B",
+  "id": "0x01569c25-1-1798083428",
+  "idx": 1,
+  "market_type": "moneyline",
+  "pick": "Clippers",
+  "pnl_100": null,
+  "result": null,
+  "source": "live",
+  "sport": "nba",
+  "url": "https://polymarket.com/event/nba-gsw-lac-2026-12-23",
+  "venues": {
+   "kalshi": {
+    "ask": 0.34,
+    "ask_size": 34239.82,
+    "fee": 0.0157,
+    "status": "ok",
+    "team": "Los Angeles C",
+    "ticker": "KXNBAGAME-26DEC23GSWLAC-LAC",
+    "url": "https://kalshi.com/markets/kxnbagame"
+   },
+   "pmus": {
+    "reason": "404 Client Error: Not Found for url: https://gateway.polymarket.us/v1/events/slug/nba-gsw-lac-2026-12-23",
+    "status": "not_listed"
    }
   }
  }
