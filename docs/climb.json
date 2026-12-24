@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T03:21:02.667905+00:00",
+ "updated": "2026-12-24T03:51:04.783904+00:00",
  "mode": "single",
  "start": 10.0,
  "goals": [
@@ -21,39 +21,42 @@
  "name": "Ladder",
  "legs": 1,
  "target": null,
- "current": {
-  "n": 9,
-  "started": "2026-12-23T22:41:33.398433+00:00",
-  "steps": [
-   {
-    "event_id": "4d1d26810af86a4006a39dbc32458ed2",
-    "sport_key": "basketball_ncaab",
-    "game": "St. John's Red Storm @ Seton Hall Pirates",
-    "home": "Seton Hall Pirates",
-    "away": "St. John's Red Storm",
-    "start": "2026-12-24T01:00:00Z",
-    "market": "totals",
-    "name": "Under",
-    "point": 141.5,
-    "label": "Under 141.5",
-    "book": "novig",
-    "book_name": "Novig",
-    "price": -102,
-    "dec": 1.9804,
-    "fair": 0.5162,
-    "ev": 0.0222,
-    "stake": 10.0,
-    "to_win": 19.8,
-    "placed_at": "2026-12-23T22:41:33.398433+00:00",
-    "result": null
-   }
-  ],
-  "status": "climbing",
-  "bank": 10.0,
-  "peak": 10.0,
-  "goals": []
- },
+ "current": null,
  "history": [
+  {
+   "n": 9,
+   "started": "2026-12-23T22:41:33.398433+00:00",
+   "steps": [
+    {
+     "event_id": "4d1d26810af86a4006a39dbc32458ed2",
+     "sport_key": "basketball_ncaab",
+     "game": "St. John's Red Storm @ Seton Hall Pirates",
+     "home": "Seton Hall Pirates",
+     "away": "St. John's Red Storm",
+     "start": "2026-12-24T01:00:00Z",
+     "market": "totals",
+     "name": "Under",
+     "point": 141.5,
+     "label": "Under 141.5",
+     "book": "novig",
+     "book_name": "Novig",
+     "price": -102,
+     "dec": 1.9804,
+     "fair": 0.5162,
+     "ev": 0.0222,
+     "stake": 10.0,
+     "to_win": 19.8,
+     "placed_at": "2026-12-23T22:41:33.398433+00:00",
+     "result": "LOSS",
+     "graded_at": "2026-12-24T03:51:04.783904+00:00"
+    }
+   ],
+   "status": "busted",
+   "bank": 0.0,
+   "peak": 10.0,
+   "goals": [],
+   "ended": "2026-12-24T03:51:04.783904+00:00"
+  },
   {
    "n": 8,
    "started": "2026-12-22T13:02:15.654644+00:00",
@@ -537,10 +540,10 @@
   }
  ],
  "stats": {
-  "climbs": 8,
-  "steps_graded": 17,
+  "climbs": 9,
+  "steps_graded": 18,
   "step_wins": 9,
-  "expected_wins": 8.8,
+  "expected_wins": 9.3,
   "spent": 90.0,
   "reached": {
    "$100": 1,
