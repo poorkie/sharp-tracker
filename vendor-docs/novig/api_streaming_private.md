@@ -140,7 +140,17 @@ You can read each event on its own, without matching it to an earlier one.
 >   "qty": 40,
 >   "originalQty": 110,
 >   "remaining": 70,
->   "taker": true
+>   "taker": true,
+>   "transactions": [
+>     {
+>       "kind": "FILL",
+>       "amount": "-26.40000"
+>     },
+>     {
+>       "kind": "FEE",
+>       "amount": "-0.53856"
+>     }
+>   ]
 > }
 > ```
 >
@@ -160,7 +170,19 @@ You can read each event on its own, without matching it to an earlier one.
 >
 > `remaining: 0` means the order is `FILLED`.
 >
-> This event carries no fee.
+> `transactions` lists each movement between your balance and this fill, in dollars. A negative `amount` leaves your balance.
+>
+> | `kind` | What moved |
+> | - | - |
+> | `FILL` | The cost of the contracts |
+> | `FEE` | The [fee](https://docs.novig.com/api/concepts/fees.md) you paid as the taker |
+> | `MAKER_CREDIT` | The [maker credit](https://docs.novig.com/maker-credit-program.md) you earned as the maker |
+>
+> A kind that moved nothing is left out, and a wash has an empty list. We may add kinds, so ignore any you don't recognize.
+>
+> `GET /v3/account/subaccounts/{keyId}/transactions` lists the same transactions with their IDs.
+>
+> When a fill closes part of a position, the payout isn't listed here. It appears as a `SETTLEMENT` in your account transactions.
 >
 > A self-match, where your order trades with your own order, also sends a `fill` here. The `trades` channel omits it.
 

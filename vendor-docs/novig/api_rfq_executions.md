@@ -33,6 +33,9 @@ Each execution names its `makerSide` and `qty`. On a cash-out, `cost` is the pri
 When you hold both the YES and the NO of the same contracts, we pay you \$0.01 per pair right away, and those pairs leave your collateral with what they cost you.
 For example, \$61.11 backing 11,111 contracts plus \$36.00 for a 6,000-contract cash-out of it leaves 5,111 contracts open, which shows \$28.11027: 5,111 of 11,111 of the \$61.11.
 
+YES and NO pair only within one subaccount. If you back a parlay in one subaccount and buy its cash-out in another, both stay open until the parlay settles.
+To free your collateral early, bid from the subaccount that backed the parlay.
+
 ## Read a result
 
 Each execution's `result` describes the parlay.

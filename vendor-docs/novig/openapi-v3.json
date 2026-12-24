@@ -522,6 +522,13 @@
                         "taker": {
                           "description": "True when this order took liquidity. `GET /v3/portfolio/fills` lists the same flag as `taker`.",
                           "type": "boolean"
+                        },
+                        "transactions": {
+                          "description": "Each movement between the caller's balance and this fill. Empty on a wash.\n`GET /v3/account/subaccounts/{keyId}/transactions` lists them with their IDs.",
+                          "items": {
+                            "$ref": "#/components/schemas/FillTransaction"
+                          },
+                          "type": "array"
                         }
                       },
                       "required": [
@@ -529,12 +536,13 @@
                         "price",
                         "qty",
                         "remaining",
-                        "taker"
+                        "taker",
+                        "transactions"
                       ],
                       "type": "object"
                     },
                     {
-                      "description": "A fill against one of the caller's orders. Fees are excluded.",
+                      "description": "A fill against one of the caller's orders.",
                       "properties": {
                         "kind": {
                           "enum": [
@@ -549,7 +557,7 @@
                       "type": "object"
                     }
                   ],
-                  "description": "A fill against one of the caller's orders. Fees are excluded."
+                  "description": "A fill against one of the caller's orders."
                 },
                 {
                   "allOf": [
@@ -1581,6 +1589,24 @@
           "cost",
           "taker",
           "ts"
+        ],
+        "type": "object"
+      },
+      "FillTransaction": {
+        "description": "One movement of the caller's balance on one fill.",
+        "properties": {
+          "amount": {
+            "description": "Dollars. Signed: a negative amount debits the wallet.",
+            "type": "string"
+          },
+          "kind": {
+            "$ref": "#/components/schemas/TransactionKind",
+            "description": "`FILL` is the cost of the contracts, `FEE` the fee, and `MAKER_CREDIT` the maker credit.\nNew kinds can appear."
+          }
+        },
+        "required": [
+          "kind",
+          "amount"
         ],
         "type": "object"
       },
@@ -2822,6 +2848,13 @@
                   "taker": {
                     "description": "True when this order took liquidity. `GET /v3/portfolio/fills` lists the same flag as `taker`.",
                     "type": "boolean"
+                  },
+                  "transactions": {
+                    "description": "Each movement between the caller's balance and this fill. Empty on a wash.\n`GET /v3/account/subaccounts/{keyId}/transactions` lists them with their IDs.",
+                    "items": {
+                      "$ref": "#/components/schemas/FillTransaction"
+                    },
+                    "type": "array"
                   }
                 },
                 "required": [
@@ -2829,12 +2862,13 @@
                   "price",
                   "qty",
                   "remaining",
-                  "taker"
+                  "taker",
+                  "transactions"
                 ],
                 "type": "object"
               },
               {
-                "description": "A fill against one of the caller's orders. Fees are excluded.",
+                "description": "A fill against one of the caller's orders.",
                 "properties": {
                   "kind": {
                     "enum": [
@@ -2849,7 +2883,7 @@
                 "type": "object"
               }
             ],
-            "description": "A fill against one of the caller's orders. Fees are excluded."
+            "description": "A fill against one of the caller's orders."
           },
           {
             "allOf": [

@@ -25,6 +25,12 @@ We pick the best quote and ask its maker to confirm before the trade executes.
 >
 > We send RFQs only for parlays of two or more legs. [Eligibility](https://docs.novig.com/api/rfq/eligibility.md) lists which legs can combine.
 
+Users can also sell a parlay back before it settles. We run that sale as an RFQ too, and you can opt in to bid on it. [Cash-outs](https://docs.novig.com/api/rfq/socket.md#cash-outs) shows how.
+
+> [!NOTE]
+>
+> Cash-out RFQs start flowing today, December 24, 2026, in the early afternoon ET.
+
 ## How a round works
 
 **1. A user asks for a parlay**
@@ -61,7 +67,7 @@ If you reject or miss the last look, it doesn't, and it counts against your [con
 We pass over a quote in these cases:
 
 * Its `maxWager` is below the user's minimum stake, or below \$10, whichever is higher.
-* Your subaccount's balance can't cover your collateral for the full `maxWager`.
+* Your subaccount's balance can't cover your collateral for the full `maxWager`, or the price of the full `maxQty` on a cash-out.
 * You rejected or missed a last look on the same legs in the past 2 minutes, and no game in the parlay has started.
 * The RFQ is your own.
 

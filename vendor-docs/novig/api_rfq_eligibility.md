@@ -21,6 +21,8 @@ There's no list of allowed leagues or market types.
 A parlay gets an RFQ unless it breaks one of the rules below.
 We refuse a parlay that breaks a rule, and no RFQ goes out.
 
+These rules cover buying a parlay. A [cash-out](https://docs.novig.com/api/rfq/socket.md#cash-outs) can also include legs that already settled.
+
 ## Rules for every parlay
 
 * A parlay has 2 to 20 legs. Trade a single leg on the order book.
