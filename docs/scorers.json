@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-24T16:31:06.008343+00:00",
+ "updated": "2026-12-24T22:14:35.062053+00:00",
  "meta": {
-  "credits_remaining": 3638,
+  "credits_remaining": 3584,
   "fb_backtest": {
    "games": 206,
    "log_loss_model": 2.3101,
@@ -71,11 +71,11 @@
   },
   "fb_weight": 0.0,
   "scanned_at": {
-   "epl": "2026-12-24T16:31:06.008343+00:00",
+   "epl": "2026-12-24T22:14:35.062053+00:00",
    "nba": "2026-12-23T16:31:57.531801+00:00",
-   "nfl": "2026-12-24T16:31:06.008343+00:00",
+   "nfl": "2026-12-24T22:14:35.062053+00:00",
    "nhl": "2026-12-22T16:32:23.435433+00:00",
-   "ucl": "2026-12-24T16:31:06.008343+00:00"
+   "ucl": "2026-12-24T22:14:35.062053+00:00"
   }
  },
  "rules": {
@@ -116,7 +116,7 @@
    "units": 32.13,
    "roi": 0.3418,
    "expected_w": 14.26,
-   "pending": 3
+   "pending": 6
   },
   "by_market": {
    "Anytime TD": {
@@ -126,7 +126,7 @@
     "units": 35.13,
     "roi": 0.386,
     "expected_w": 14.11,
-    "pending": 3
+    "pending": 6
    },
    "First TD": {
     "n": 3,
@@ -146,7 +146,7 @@
     "units": 1.2,
     "roi": 0.0194,
     "expected_w": 10.39,
-    "pending": 3
+    "pending": 4
    },
    "polymarket_us": {
     "n": 32,
@@ -155,119 +155,236 @@
     "units": 30.93,
     "roi": 0.9666,
     "expected_w": 3.87,
-    "pending": 0
+    "pending": 2
    }
   },
   "open": [
    {
-    "id": "3f226ec540-Jawhar Jordan-player_anytime_td",
-    "event_id": "3f226ec5402c6ec4d84a59be80c2fa67",
-    "sport": "nfl",
-    "game": "Houston Texans @ Philadelphia Eagles",
-    "start": "2026-12-25T01:15:00Z",
-    "player": "Jawhar Jordan",
-    "market": "player_anytime_td",
-    "stat": "Anytime TD",
     "book": "novig",
     "book_name": "Novig",
-    "price": 400,
-    "fair_p": 0.2184,
-    "fair_odds": "+358",
-    "edge": 0.092,
-    "sources": 11,
-    "model_p": null,
     "books_p": 0.2184,
+    "edge": 0.092,
+    "event_id": "3f226ec5402c6ec4d84a59be80c2fa67",
+    "fair_odds": "+358",
+    "fair_p": 0.2184,
+    "found_at": "2026-12-24T16:31:06.008343+00:00",
+    "game": "Houston Texans @ Philadelphia Eagles",
     "grade": "B",
+    "id": "3f226ec540-Jawhar Jordan-player_anytime_td",
+    "market": "player_anytime_td",
+    "model_p": null,
+    "player": "Jawhar Jordan",
+    "price": 400,
     "quotes": {
+     "BetMGM": 333,
+     "BetOnline": 350,
+     "BetRivers": 300,
+     "Bovada": 420,
+     "Caesars": 380,
      "DraftKings": 425,
      "FanDuel": 390,
-     "BetMGM": 333,
-     "Caesars": 380,
-     "BetOnline": 350,
-     "Novig": 400,
-     "BetRivers": 300,
      "Fanatics": 400,
-     "prophetx": 385,
-     "Polymarket": 400,
+     "Novig": 400,
      "Pinnacle": 288,
-     "Bovada": 420
+     "Polymarket": 400,
+     "prophetx": 385
     },
-    "found_at": "2026-12-24T16:31:06.008343+00:00",
-    "result": null
+    "result": null,
+    "sources": 11,
+    "sport": "nfl",
+    "start": "2026-12-25T01:15:00Z",
+    "stat": "Anytime TD",
+    "fair_now": 0.2107,
+    "fair_now_at": "2026-12-24T22:14:35.062053+00:00"
    },
    {
-    "id": "3f226ec540-Marvin Harrison Jr.-player_anytime_td",
+    "id": "3f226ec540-Dallas Goedert-player_anytime_td",
     "event_id": "3f226ec5402c6ec4d84a59be80c2fa67",
     "sport": "nfl",
     "game": "Houston Texans @ Philadelphia Eagles",
     "start": "2026-12-25T01:15:00Z",
-    "player": "Marvin Harrison Jr.",
+    "player": "Dallas Goedert",
     "market": "player_anytime_td",
     "stat": "Anytime TD",
     "book": "novig",
     "book_name": "Novig",
-    "price": 400,
-    "fair_p": 0.2116,
-    "fair_odds": "+373",
-    "edge": 0.058,
+    "price": 614,
+    "fair_p": 0.1529,
+    "fair_odds": "+554",
+    "edge": 0.092,
     "sources": 12,
     "model_p": null,
-    "books_p": 0.2116,
+    "books_p": 0.1529,
     "grade": "B",
     "quotes": {
+     "DraftKings": 600,
+     "FanDuel": 600,
+     "BetMGM": 475,
+     "Caesars": 575,
+     "BetOnline": 550,
+     "Novig": 614,
+     "BetRivers": 550,
+     "Fanatics": 650,
+     "prophetx": 560,
+     "polymarket_us": 614,
+     "Polymarket": 567,
+     "Pinnacle": 459,
+     "Bovada": 600
+    },
+    "found_at": "2026-12-24T22:14:35.062053+00:00",
+    "result": null
+   },
+   {
+    "id": "3f226ec540-Makai Lemon-player_anytime_td",
+    "event_id": "3f226ec5402c6ec4d84a59be80c2fa67",
+    "sport": "nfl",
+    "game": "Houston Texans @ Philadelphia Eagles",
+    "start": "2026-12-25T01:15:00Z",
+    "player": "Makai Lemon",
+    "market": "player_anytime_td",
+    "stat": "Anytime TD",
+    "book": "polymarket_us",
+    "book_name": "polymarket_us",
+    "price": 669,
+    "fair_p": 0.1393,
+    "fair_odds": "+618",
+    "edge": 0.0716,
+    "sources": 13,
+    "model_p": null,
+    "books_p": 0.1393,
+    "grade": "B",
+    "quotes": {
+     "DraftKings": 600,
+     "FanDuel": 650,
+     "BetMGM": 650,
+     "Caesars": 575,
+     "BetOnline": 550,
+     "Novig": 641,
+     "BetRivers": 600,
+     "Fanatics": 600,
+     "prophetx": 650,
+     "polymarket_us": 669,
+     "Polymarket": 614,
+     "Pinnacle": 505,
+     "circasports": 625,
+     "Bovada": 600
+    },
+    "found_at": "2026-12-24T22:14:35.062053+00:00",
+    "result": null
+   },
+   {
+    "book": "novig",
+    "book_name": "Novig",
+    "books_p": 0.2116,
+    "edge": 0.058,
+    "event_id": "3f226ec5402c6ec4d84a59be80c2fa67",
+    "fair_odds": "+373",
+    "fair_p": 0.2116,
+    "found_at": "2026-12-24T16:31:06.008343+00:00",
+    "game": "Houston Texans @ Philadelphia Eagles",
+    "grade": "B",
+    "id": "3f226ec540-Marvin Harrison Jr.-player_anytime_td",
+    "market": "player_anytime_td",
+    "model_p": null,
+    "player": "Marvin Harrison Jr.",
+    "price": 400,
+    "quotes": {
+     "BetMGM": 380,
+     "BetOnline": 350,
+     "BetRivers": 400,
+     "Bovada": 400,
+     "Caesars": 375,
      "DraftKings": 400,
      "FanDuel": 400,
-     "BetMGM": 380,
-     "Caesars": 375,
-     "BetOnline": 350,
-     "Novig": 400,
-     "BetRivers": 400,
      "Fanatics": 420,
-     "prophetx": 380,
-     "polymarket_us": 376,
-     "Polymarket": 400,
+     "Novig": 400,
      "Pinnacle": 303,
-     "Bovada": 400
+     "Polymarket": 400,
+     "polymarket_us": 376,
+     "prophetx": 380
     },
-    "found_at": "2026-12-24T16:31:06.008343+00:00",
-    "result": null
+    "result": null,
+    "sources": 12,
+    "sport": "nfl",
+    "start": "2026-12-25T01:15:00Z",
+    "stat": "Anytime TD",
+    "fair_now": 0.2016,
+    "fair_now_at": "2026-12-24T22:14:35.062053+00:00"
    },
    {
-    "id": "3f226ec540-Xavier Hutchinson-player_anytime_td",
+    "id": "3f226ec540-Eli Stowers-player_anytime_td",
     "event_id": "3f226ec5402c6ec4d84a59be80c2fa67",
     "sport": "nfl",
     "game": "Houston Texans @ Philadelphia Eagles",
     "start": "2026-12-25T01:15:00Z",
-    "player": "Xavier Hutchinson",
+    "player": "Eli Stowers",
     "market": "player_anytime_td",
     "stat": "Anytime TD",
-    "book": "novig",
-    "book_name": "Novig",
-    "price": 400,
-    "fair_p": 0.2105,
-    "fair_odds": "+375",
-    "edge": 0.0527,
-    "sources": 12,
+    "book": "polymarket_us",
+    "book_name": "polymarket_us",
+    "price": 1011,
+    "fair_p": 0.095,
+    "fair_odds": "+953",
+    "edge": 0.056,
+    "sources": 11,
     "model_p": null,
-    "books_p": 0.2105,
+    "books_p": 0.095,
     "grade": "B",
     "quotes": {
+     "DraftKings": 900,
+     "FanDuel": 950,
+     "BetMGM": 1000,
+     "Caesars": 850,
+     "BetOnline": 900,
+     "Novig": 953,
+     "BetRivers": 750,
+     "Fanatics": 900,
+     "prophetx": 920,
+     "polymarket_us": 1011,
+     "Polymarket": 900,
+     "Bovada": 900
+    },
+    "found_at": "2026-12-24T22:14:35.062053+00:00",
+    "result": null
+   },
+   {
+    "book": "novig",
+    "book_name": "Novig",
+    "books_p": 0.2105,
+    "edge": 0.0527,
+    "event_id": "3f226ec5402c6ec4d84a59be80c2fa67",
+    "fair_odds": "+375",
+    "fair_p": 0.2105,
+    "found_at": "2026-12-24T16:31:06.008343+00:00",
+    "game": "Houston Texans @ Philadelphia Eagles",
+    "grade": "B",
+    "id": "3f226ec540-Xavier Hutchinson-player_anytime_td",
+    "market": "player_anytime_td",
+    "model_p": null,
+    "player": "Xavier Hutchinson",
+    "price": 400,
+    "quotes": {
+     "BetMGM": 400,
+     "BetOnline": 350,
+     "BetRivers": 360,
+     "Bovada": 370,
+     "Caesars": 360,
      "DraftKings": 370,
      "FanDuel": 360,
-     "BetMGM": 400,
-     "Caesars": 360,
-     "BetOnline": 350,
-     "Novig": 400,
-     "BetRivers": 360,
      "Fanatics": 360,
-     "prophetx": 380,
-     "polymarket_us": 400,
-     "Polymarket": 376,
+     "Novig": 400,
      "Pinnacle": 332,
-     "Bovada": 370
+     "Polymarket": 376,
+     "polymarket_us": 400,
+     "prophetx": 380
     },
-    "found_at": "2026-12-24T16:31:06.008343+00:00",
-    "result": null
+    "result": null,
+    "sources": 12,
+    "sport": "nfl",
+    "start": "2026-12-25T01:15:00Z",
+    "stat": "Anytime TD",
+    "fair_now": 0.214,
+    "fair_now_at": "2026-12-24T22:14:35.062053+00:00"
    }
   ],
   "board": [
@@ -280,15 +397,15 @@
      {
       "player": "Woody Marks",
       "player_anytime_td": {
-       "fair": 0.3545,
+       "fair": 0.4044,
        "n": 14,
        "best": {
-        "book": "polymarket_us",
-        "book_name": "polymarket_us",
-        "price": 186,
-        "ev": 0.0149,
-        "fair_ex": 0.3549,
-        "books_ex": 0.3549,
+        "book": "novig",
+        "book_name": "Novig",
+        "price": 150,
+        "ev": 0.0142,
+        "fair_ex": 0.4057,
+        "books_ex": 0.4057,
         "n": 13
        }
       }
@@ -296,31 +413,31 @@
      {
       "player": "Tank Bigsby",
       "player_anytime_td": {
-       "fair": 0.3404,
-       "n": 13,
+       "fair": 0.3382,
+       "n": 14,
        "best": {
         "book": "novig",
         "book_name": "Novig",
-        "price": 194,
-        "ev": 0.0023,
-        "fair_ex": 0.3409,
-        "books_ex": 0.3409,
-        "n": 12
+        "price": 203,
+        "ev": 0.0307,
+        "fair_ex": 0.3402,
+        "books_ex": 0.3402,
+        "n": 13
        }
       }
      },
      {
       "player": "Nico Collins",
       "player_anytime_td": {
-       "fair": 0.3389,
+       "fair": 0.3343,
        "n": 14,
        "best": {
-        "book": "polymarket_us",
-        "book_name": "polymarket_us",
-        "price": 194,
-        "ev": -0.0032,
-        "fair_ex": 0.339,
-        "books_ex": 0.339,
+        "book": "novig",
+        "book_name": "Novig",
+        "price": 203,
+        "ev": 0.0166,
+        "fair_ex": 0.3355,
+        "books_ex": 0.3355,
         "n": 13
        }
       }
@@ -328,15 +445,31 @@
      {
       "player": "DeVonta Smith",
       "player_anytime_td": {
-       "fair": 0.2757,
+       "fair": 0.2779,
        "n": 14,
        "best": {
         "book": "novig",
         "book_name": "Novig",
-        "price": 277,
-        "ev": 0.0483,
-        "fair_ex": 0.2781,
-        "books_ex": 0.2781,
+        "price": 270,
+        "ev": 0.0347,
+        "fair_ex": 0.2797,
+        "books_ex": 0.2797,
+        "n": 13
+       }
+      }
+     },
+     {
+      "player": "Xavier Hutchinson",
+      "player_anytime_td": {
+       "fair": 0.214,
+       "n": 14,
+       "best": {
+        "book": "novig",
+        "book_name": "Novig",
+        "price": 365,
+        "ev": -0.0028,
+        "fair_ex": 0.2144,
+        "books_ex": 0.2144,
         "n": 13
        }
       }
@@ -344,63 +477,31 @@
      {
       "player": "Jawhar Jordan",
       "player_anytime_td": {
-       "fair": 0.2142,
-       "n": 12,
+       "fair": 0.2107,
+       "n": 4,
        "best": {
         "book": "novig",
         "book_name": "Novig",
-        "price": 400,
-        "ev": 0.092,
-        "fair_ex": 0.2184,
-        "books_ex": 0.2184,
-        "n": 11
+        "price": 365,
+        "ev": -0.0412,
+        "fair_ex": 0.2062,
+        "books_ex": 0.2062,
+        "n": 3
        }
       }
      },
      {
       "player": "Marvin Harrison Jr.",
       "player_anytime_td": {
-       "fair": 0.2088,
+       "fair": 0.2016,
        "n": 13,
        "best": {
-        "book": "novig",
-        "book_name": "Novig",
+        "book": "polymarket_us",
+        "book_name": "polymarket_us",
         "price": 400,
-        "ev": 0.058,
-        "fair_ex": 0.2116,
-        "books_ex": 0.2116,
-        "n": 12
-       }
-      }
-     },
-     {
-      "player": "Xavier Hutchinson",
-      "player_anytime_td": {
-       "fair": 0.2082,
-       "n": 13,
-       "best": {
-        "book": "novig",
-        "book_name": "Novig",
-        "price": 400,
-        "ev": 0.0527,
-        "fair_ex": 0.2105,
-        "books_ex": 0.2105,
-        "n": 12
-       }
-      }
-     },
-     {
-      "player": "Tank Dell",
-      "player_anytime_td": {
-       "fair": 0.1955,
-       "n": 13,
-       "best": {
-        "book": "novig",
-        "book_name": "Novig",
-        "price": 471,
-        "ev": 0.1477,
-        "fair_ex": 0.201,
-        "books_ex": 0.201,
+        "ev": 0.009,
+        "fair_ex": 0.2018,
+        "books_ex": 0.2018,
         "n": 12
        }
       }
@@ -408,47 +509,63 @@
      {
       "player": "Dalton Schultz",
       "player_anytime_td": {
-       "fair": 0.1913,
+       "fair": 0.1905,
        "n": 13,
        "best": {
         "book": "novig",
         "book_name": "Novig",
         "price": 441,
-        "ev": 0.0468,
-        "fair_ex": 0.1935,
-        "books_ex": 0.1935,
+        "ev": 0.0395,
+        "fair_ex": 0.1921,
+        "books_ex": 0.1921,
         "n": 12
+       }
+      }
+     },
+     {
+      "player": "Tank Dell",
+      "player_anytime_td": {
+       "fair": 0.1828,
+       "n": 14,
+       "best": {
+        "book": "novig",
+        "book_name": "Novig",
+        "price": 456,
+        "ev": 0.0214,
+        "fair_ex": 0.1837,
+        "books_ex": 0.1837,
+        "n": 13
        }
       }
      },
      {
       "player": "Dallas Goedert",
       "player_anytime_td": {
-       "fair": 0.1512,
-       "n": 11,
+       "fair": 0.1502,
+       "n": 13,
        "best": {
         "book": "novig",
         "book_name": "Novig",
         "price": 614,
-        "ev": 0.1048,
-        "fair_ex": 0.1547,
-        "books_ex": 0.1547,
-        "n": 10
+        "ev": 0.092,
+        "fair_ex": 0.1529,
+        "books_ex": 0.1529,
+        "n": 12
        }
       }
      },
      {
       "player": "Makai Lemon",
       "player_anytime_td": {
-       "fair": 0.1411,
+       "fair": 0.1389,
        "n": 14,
        "best": {
-        "book": "novig",
-        "book_name": "Novig",
+        "book": "polymarket_us",
+        "book_name": "polymarket_us",
         "price": 669,
-        "ev": 0.1028,
-        "fair_ex": 0.1434,
-        "books_ex": 0.1434,
+        "ev": 0.0716,
+        "fair_ex": 0.1393,
+        "books_ex": 0.1393,
         "n": 13
        }
       }
@@ -456,15 +573,15 @@
      {
       "player": "C.J. Stroud",
       "player_anytime_td": {
-       "fair": 0.1147,
+       "fair": 0.1164,
        "n": 13,
        "best": {
         "book": "novig",
         "book_name": "Novig",
         "price": 770,
-        "ev": -0.0014,
-        "fair_ex": 0.1148,
-        "books_ex": 0.1148,
+        "ev": 0.0202,
+        "fair_ex": 0.1173,
+        "books_ex": 0.1173,
         "n": 12
        }
       }
@@ -472,31 +589,31 @@
      {
       "player": "AJ Dillon",
       "player_anytime_td": {
-       "fair": 0.0941,
-       "n": 9,
+       "fair": 0.1078,
+       "n": 12,
        "best": {
-        "book": "novig",
-        "book_name": "Novig",
-        "price": 953,
-        "ev": -0.0116,
-        "fair_ex": 0.0939,
-        "books_ex": 0.0939,
-        "n": 8
+        "book": "polymarket_us",
+        "book_name": "polymarket_us",
+        "price": 809,
+        "ev": -0.0212,
+        "fair_ex": 0.1077,
+        "books_ex": 0.1077,
+        "n": 11
        }
       }
      },
      {
-      "player": "Eli Stowers",
+      "player": "Emari Demercado",
       "player_anytime_td": {
-       "fair": 0.0855,
+       "fair": 0.1055,
        "n": 12,
        "best": {
-        "book": "novig",
-        "book_name": "Novig",
-        "price": 1150,
-        "ev": 0.1034,
-        "fair_ex": 0.0883,
-        "books_ex": 0.0883,
+        "book": "polymarket_us",
+        "book_name": "polymarket_us",
+        "price": 1011,
+        "ev": 0.1878,
+        "fair_ex": 0.1069,
+        "books_ex": 0.1069,
         "n": 11
        }
       }
@@ -504,7 +621,7 @@
     ]
    }
   ],
-  "scanned_at": "2026-12-24T16:31:06.008343+00:00",
+  "scanned_at": "2026-12-24T22:14:35.062053+00:00",
   "recent": [
    {
     "book": "novig",
@@ -4830,7 +4947,7 @@
   "by_book": {},
   "open": [],
   "board": [],
-  "scanned_at": "2026-12-24T16:31:06.008343+00:00",
+  "scanned_at": "2026-12-24T22:14:35.062053+00:00",
   "recent": []
  }
 }
