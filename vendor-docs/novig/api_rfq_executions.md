@@ -24,10 +24,20 @@ Both cover only the subaccount that signs the call.
 
 To watch every RFQ execution live, subscribe to `executions` on the [socket](https://docs.novig.com/api/rfq/socket.md#on-executions).
 
+## Cash-outs you bought
+
+`GET /rfq/v3/executions` lists the parlays you backed, your `makerSide` `no` fills. Pass `makerSide=yes` to list the [cash-outs](https://docs.novig.com/api/rfq/socket.md#cash-outs) you bought instead.
+Each execution names its `makerSide` and `qty`. On a cash-out, `cost` is the price you paid and `userCost` what the user gave up.
+
+`GET /rfq/v3/collateral` counts both sides: the collateral on parlays you backed, plus the price of cash-outs that haven't settled.
+When you hold both the YES and the NO of the same contracts, we pay you \$0.01 per pair right away, and those pairs leave your collateral with what they cost you.
+For example, \$61.11 backing 11,111 contracts plus \$36.00 for a 6,000-contract cash-out of it leaves 5,111 contracts open, which shows \$28.11027: 5,111 of 11,111 of the \$61.11.
+
 ## Read a result
 
-Each execution's `result` describes the user's side.
-A `loss` means the user lost and you won the pot.
+Each execution's `result` describes the parlay.
+On a parlay you backed, a `loss` means the user lost and you won the pot.
+On a cash-out you bought, you hold the parlay, so a `win` pays you.
 [Settlement](https://docs.novig.com/api/rfq/settlement.md) explains each result.
 
 ## Page through your history

@@ -41,7 +41,7 @@ Send a `price` and a `maxWager`, the largest stake you'll take. You can also dec
 
 **4. We pick the winner**
 
-The lowest price wins, because it pays the user the most. A tie goes to the larger `maxWager`.
+The lowest price wins, or the highest on a [cash-out](https://docs.novig.com/api/rfq/socket.md#cash-outs). A tie goes to the larger `maxWager` or `maxQty`.
 
 **5. The winner confirms**
 

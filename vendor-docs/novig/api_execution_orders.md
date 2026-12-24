@@ -22,7 +22,7 @@ An order names an outcome, a price and a quantity. A trading key signs it. The o
 | `POST /v3/orders/batch` | `trading` | `place` | `1 /order` | 201 400 422 |
 | `DELETE /v3/orders/{id}` | `trading` | `cancel` | `1 /request` | 200 |
 | `DELETE /v3/orders/batch` | `trading` | `cancel` | `1 /order` | 200 207 404 |
-| `DELETE /v3/orders` | `trading` | `cancel` | `1 + 1 /order`, `64 + 1 /order` unfiltered | 200 |
+| `DELETE /v3/orders` | `trading` | `purge` | `1 /request` | 200 |
 | `GET /v3/orders` `GET /v3/orders/{id}` | `any` | `read` | `1 /request` | 200 |
 
 `GET /v3/orders` with a `status` other than `OPEN` spends the `history` throttle instead, and a larger page costs more.

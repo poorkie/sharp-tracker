@@ -332,7 +332,7 @@
                       "type": "string"
                     },
                     "qty": {
-                      "description": "Resting quantity, in the currency's smallest unit.",
+                      "description": "Resting contracts.",
                       "format": "int32",
                       "minimum": 0,
                       "type": "integer"
@@ -508,7 +508,7 @@
                           "type": "string"
                         },
                         "qty": {
-                          "description": "Quantity filled, in the currency's smallest unit.",
+                          "description": "Contracts filled.",
                           "format": "int32",
                           "minimum": 0,
                           "type": "integer"
@@ -603,7 +603,7 @@
                   "allOf": [
                     {
                       "$ref": "#/components/schemas/EventOrderTerms",
-                      "description": "The engine rejected an order after the gateway accepted it."
+                      "description": "The exchange rejected the order after it accepted the place request."
                     },
                     {
                       "properties": {
@@ -620,7 +620,7 @@
                       "type": "object"
                     }
                   ],
-                  "description": "The engine rejected an order after the gateway accepted it."
+                  "description": "The exchange rejected the order after it accepted the place request."
                 }
               ]
             },
@@ -661,6 +661,7 @@
                   "type": "string"
                 },
                 "outcomeId": {
+                  "description": "The outcome you hold.",
                   "format": "uuid",
                   "type": "string"
                 },
@@ -703,6 +704,7 @@
               "description": "One execution on the public tape.",
               "properties": {
                 "outcomeId": {
+                  "description": "The outcome the trade bought.",
                   "format": "uuid",
                   "type": "string"
                 },
@@ -765,7 +767,7 @@
             "type": "string"
           },
           "qty": {
-            "description": "Total resting quantity at the price, in the currency's smallest unit.",
+            "description": "Total resting contracts at the price.",
             "format": "int32",
             "minimum": 0,
             "type": "integer"
@@ -950,7 +952,7 @@
         "type": "object"
       },
       "CancelReason": {
-        "description": "Why the engine took one of the caller's orders off the book, when the cause\nis known.",
+        "description": "Why the exchange removed one of the caller's orders from the book, when the\ncause is known.",
         "enum": [
           "GO_LIVE",
           "NEUTRALIZED",
@@ -2079,6 +2081,10 @@
             "$ref": "#/components/schemas/BucketLimit",
             "description": "The bucket for placing orders. A batch costs one token per order."
           },
+          "purge": {
+            "$ref": "#/components/schemas/BucketLimit",
+            "description": "The bucket for cancel-alls, filtered or not. Each costs one token,\nhowever many orders it cancels."
+          },
           "read": {
             "$ref": "#/components/schemas/BucketLimit",
             "description": "The bucket for public reads: catalog, books, stats, and archive pages."
@@ -2099,6 +2105,7 @@
           "account",
           "place",
           "cancel",
+          "purge",
           "stream",
           "history",
           "maxWatchedMarkets",
@@ -2475,6 +2482,7 @@
       "NotCanceled": {
         "properties": {
           "orderId": {
+            "description": "The order the cancel did not cancel.",
             "format": "uuid",
             "type": "string"
           },
@@ -2502,7 +2510,7 @@
         "description": "A market in the open set: enough to pick an outcome and place an order.",
         "properties": {
           "description": {
-            "description": "Human-readable. Use it for discovery, never as a contract.",
+            "description": "Human-readable. It can change, so do not branch on it.",
             "type": "string"
           },
           "eventId": {
@@ -2525,7 +2533,7 @@
             "type": "string"
           },
           "openInterest": {
-            "description": "Contracts outstanding. Each contract counts once, though a\nholder sits on each side of it. Each account nets its own positions.",
+            "description": "Contracts outstanding. Each contract counts once, though it has a holder on\neach side. Each account nets its own positions.",
             "format": "int32",
             "minimum": 0,
             "type": "integer"
@@ -2601,6 +2609,7 @@
             "type": "string"
           },
           "orderId": {
+            "description": "The order's ID.",
             "format": "uuid",
             "type": "string"
           },
@@ -2611,6 +2620,7 @@
             "type": "integer"
           },
           "outcomeId": {
+            "description": "The outcome the order buys.",
             "format": "uuid",
             "type": "string"
           },
@@ -2625,7 +2635,8 @@
             "type": "integer"
           },
           "tif": {
-            "$ref": "#/components/schemas/TimeInForce"
+            "$ref": "#/components/schemas/TimeInForce",
+            "description": "The order's time in force: when an unfilled part leaves the book."
           }
         },
         "required": [
@@ -2669,7 +2680,7 @@
       "Order": {
         "properties": {
           "clientId": {
-            "description": "Echoed when sent.",
+            "description": "Your `clientId` from the place request, when you set one.",
             "format": "uuid",
             "type": "string"
           },
@@ -2740,6 +2751,7 @@
             "type": "string"
           },
           "orderId": {
+            "description": "The ID of the order we accepted.",
             "format": "uuid",
             "type": "string"
           }
@@ -2796,7 +2808,7 @@
                     "type": "string"
                   },
                   "qty": {
-                    "description": "Quantity filled, in the currency's smallest unit.",
+                    "description": "Contracts filled.",
                     "format": "int32",
                     "minimum": 0,
                     "type": "integer"
@@ -2891,7 +2903,7 @@
             "allOf": [
               {
                 "$ref": "#/components/schemas/EventOrderTerms",
-                "description": "The engine rejected an order after the gateway accepted it."
+                "description": "The exchange rejected the order after it accepted the place request."
               },
               {
                 "properties": {
@@ -2908,7 +2920,7 @@
                 "type": "object"
               }
             ],
-            "description": "The engine rejected an order after the gateway accepted it."
+            "description": "The exchange rejected the order after it accepted the place request."
           }
         ]
       },
@@ -2958,10 +2970,11 @@
             "type": "string"
           },
           "name": {
-            "description": "Display name. Not a contract; read `side`.",
+            "description": "Display name. It can change, so use `side` to identify the outcome.",
             "type": "string"
           },
           "outcomeId": {
+            "description": "The outcome's ID. An order names this ID to buy the outcome.",
             "format": "uuid",
             "type": "string"
           },
@@ -3042,6 +3055,7 @@
           {
             "properties": {
               "items": {
+                "description": "The items on this page, in the listing's order.",
                 "items": {
                   "allOf": [
                     {
@@ -3082,6 +3096,7 @@
           {
             "properties": {
               "items": {
+                "description": "The items on this page, in the listing's order.",
                 "items": {
                   "description": "The consensus market of one family. A family is the markets of one event and\none market type that are about the same player, the same competitor, or\nneither. Its markets differ only by strike. The consensus market is the\nfamily's main line. A family has at most one.",
                   "properties": {
@@ -3137,6 +3152,7 @@
           {
             "properties": {
               "items": {
+                "description": "The items on this page, in the listing's order.",
                 "items": {
                   "description": "An event in the open set: the contest its markets settle on.",
                   "properties": {
@@ -3203,6 +3219,7 @@
           {
             "properties": {
               "items": {
+                "description": "The items on this page, in the listing's order.",
                 "items": {
                   "description": "An event of any age and status.",
                   "properties": {
@@ -3265,6 +3282,7 @@
           {
             "properties": {
               "items": {
+                "description": "The items on this page, in the listing's order.",
                 "items": {
                   "description": "One lock in force on an event or market that has left the catalog.",
                   "properties": {
@@ -3306,6 +3324,7 @@
           {
             "properties": {
               "items": {
+                "description": "The items on this page, in the listing's order.",
                 "items": {
                   "description": "A market of any age and status.",
                   "properties": {
@@ -3390,6 +3409,7 @@
           {
             "properties": {
               "items": {
+                "description": "The items on this page, in the listing's order.",
                 "items": {
                   "description": "One trade, from the taker's side. The taker bought `outcomeId` at `price`,\nso the market's other outcome traded at `1 − price`.",
                   "properties": {
@@ -3462,6 +3482,7 @@
           {
             "properties": {
               "items": {
+                "description": "The items on this page, in the listing's order.",
                 "items": {
                   "description": "An open position and the last trade on its outcome, the price it marks at.",
                   "properties": {
@@ -3517,11 +3538,12 @@
           {
             "properties": {
               "items": {
+                "description": "The items on this page, in the listing's order.",
                 "items": {
                   "description": "A market in the open set: enough to pick an outcome and place an order.",
                   "properties": {
                     "description": {
-                      "description": "Human-readable. Use it for discovery, never as a contract.",
+                      "description": "Human-readable. It can change, so do not branch on it.",
                       "type": "string"
                     },
                     "eventId": {
@@ -3544,7 +3566,7 @@
                       "type": "string"
                     },
                     "openInterest": {
-                      "description": "Contracts outstanding. Each contract counts once, though a\nholder sits on each side of it. Each account nets its own positions.",
+                      "description": "Contracts outstanding. Each contract counts once, though it has a holder on\neach side. Each account nets its own positions.",
                       "format": "int32",
                       "minimum": 0,
                       "type": "integer"
@@ -3615,6 +3637,7 @@
           {
             "properties": {
               "items": {
+                "description": "The items on this page, in the listing's order.",
                 "items": {
                   "description": "The competitors and players of one event, each with the IDs of the markets\nabout it. Map a market to a team or a player by these IDs.",
                   "properties": {
@@ -3674,10 +3697,12 @@
           {
             "properties": {
               "items": {
+                "description": "The items on this page, in the listing's order.",
                 "items": {
                   "description": "One execution on the public tape.",
                   "properties": {
                     "outcomeId": {
+                      "description": "The outcome the trade bought.",
                       "format": "uuid",
                       "type": "string"
                     },
@@ -3736,6 +3761,7 @@
           {
             "properties": {
               "items": {
+                "description": "The items on this page, in the listing's order.",
                 "items": {
                   "properties": {
                     "amount": {
@@ -3968,7 +3994,7 @@
           {
             "properties": {
               "clientId": {
-                "description": "Echoed when sent.",
+                "description": "Your `clientId` from the place request, when you set one.",
                 "format": "uuid",
                 "type": "string"
               },
@@ -4034,7 +4060,7 @@
             "additionalProperties": {
               "properties": {
                 "clientId": {
-                  "description": "Echoed when sent.",
+                  "description": "Your `clientId` from the place request, when you set one.",
                   "format": "uuid",
                   "type": "string"
                 },
@@ -4171,6 +4197,7 @@
               {
                 "properties": {
                   "items": {
+                    "description": "The items on this page, in the listing's order.",
                     "items": {
                       "properties": {
                         "clientId": {
@@ -4249,6 +4276,7 @@
                 {
                   "properties": {
                     "items": {
+                      "description": "The items on this page, in the listing's order.",
                       "items": {
                         "properties": {
                           "clientId": {
@@ -4337,6 +4365,7 @@
               {
                 "properties": {
                   "items": {
+                    "description": "The items on this page, in the listing's order.",
                     "items": {
                       "description": "A position of the caller, with the status of its market and the grade of its outcome.",
                       "properties": {
@@ -4421,6 +4450,7 @@
                 {
                   "properties": {
                     "items": {
+                      "description": "The items on this page, in the listing's order.",
                       "items": {
                         "description": "A position of the caller, with the status of its market and the grade of its outcome.",
                         "properties": {
@@ -4515,10 +4545,11 @@
               {
                 "properties": {
                   "items": {
+                    "description": "The items on this page, in the listing's order.",
                     "items": {
                       "properties": {
                         "clientId": {
-                          "description": "Echoed when sent.",
+                          "description": "Your `clientId` from the place request, when you set one.",
                           "format": "uuid",
                           "type": "string"
                         },
@@ -4600,10 +4631,11 @@
                 {
                   "properties": {
                     "items": {
+                      "description": "The items on this page, in the listing's order.",
                       "items": {
                         "properties": {
                           "clientId": {
-                            "description": "Echoed when sent.",
+                            "description": "Your `clientId` from the place request, when you set one.",
                             "format": "uuid",
                             "type": "string"
                           },
@@ -4827,6 +4859,7 @@
                   "type": "string"
                 },
                 "outcomeId": {
+                  "description": "The outcome you hold.",
                   "format": "uuid",
                   "type": "string"
                 },
@@ -4866,6 +4899,7 @@
                     "type": "string"
                   },
                   "outcomeId": {
+                    "description": "The outcome you hold.",
                     "format": "uuid",
                     "type": "string"
                   },
@@ -4898,7 +4932,7 @@
         "additionalProperties": false,
         "properties": {
           "clientId": {
-            "description": "Your label for the order. Echoed on the answer, on `open`, and on every `fill`. The exchange never checks it for uniqueness, so a replay places a second order.",
+            "description": "Your label for the order. The answer, the `open` event and every `fill` repeat it. The exchange does not check it for uniqueness, so a replayed request places a second order.",
             "format": "uuid",
             "type": [
               "string",
@@ -4923,7 +4957,8 @@
             "type": "integer"
           },
           "tif": {
-            "$ref": "#/components/schemas/TimeInForce"
+            "$ref": "#/components/schemas/TimeInForce",
+            "description": "The order's time in force: when an unfilled part leaves the book."
           },
           "ttl": {
             "description": "Milliseconds. Required for `GTT`, optional for `PO`, forbidden otherwise.",
@@ -5028,6 +5063,7 @@
             "type": "string"
           },
           "outcomeId": {
+            "description": "The outcome you hold.",
             "format": "uuid",
             "type": "string"
           },
@@ -5113,6 +5149,7 @@
         "description": "One order resting on the book.",
         "properties": {
           "orderId": {
+            "description": "The resting order's ID.",
             "format": "uuid",
             "type": "string"
           },
@@ -5217,6 +5254,7 @@
             "additionalProperties": {
               "$ref": "#/components/schemas/MarketChannel"
             },
+            "description": "Each event this connection subscribes to, and its channels.",
             "propertyNames": {
               "format": "uuid",
               "type": "string"
@@ -5227,6 +5265,7 @@
             "additionalProperties": {
               "$ref": "#/components/schemas/MarketChannel"
             },
+            "description": "Each market this connection subscribes to, and its channels.",
             "propertyNames": {
               "format": "uuid",
               "type": "string"
@@ -5234,6 +5273,7 @@
             "type": "object"
           },
           "private": {
+            "description": "The private channels this connection subscribes to.",
             "items": {
               "$ref": "#/components/schemas/PrivateChannel"
             },
@@ -5410,6 +5450,7 @@
         "description": "One execution on the public tape.",
         "properties": {
           "outcomeId": {
+            "description": "The outcome the trade bought.",
             "format": "uuid",
             "type": "string"
           },
@@ -5450,7 +5491,7 @@
         "type": "object"
       },
       "TradesSnapshot": {
-        "description": "The trades channel's part of a snapshot: the seq, and the last batches the\nrequest's `replay` names, oldest first. Older trades are not included.",
+        "description": "The trades channel's part of a snapshot: the seq, and the last batches the\nrequest's `replay` selects, oldest first. Older trades are not included.",
         "properties": {
           "seq": {
             "description": "The seq of the last trades batch. The next trades delta follows it.\n`0` means no batch exists yet.",
@@ -5670,6 +5711,7 @@
             "type": "array"
           },
           "orderIds": {
+            "description": "The IDs of the orders to cancel.",
             "items": {
               "format": "uuid",
               "type": "string"
@@ -5729,7 +5771,7 @@
         "type": "object"
       },
       "WsHeartbeat": {
-        "description": "A keepalive with the caller's last seq on each subscribed PRIVATE channel,\nsent once per interval.",
+        "description": "The heartbeat: the caller's last seq on each subscribed PRIVATE channel. Sent once\nper interval.",
         "properties": {
           "heartbeat": {
             "$ref": "#/components/schemas/HeartbeatSeqs",
@@ -5763,7 +5805,7 @@
             "type": "object"
           }
         ],
-        "description": "A refused websocket request. `nonce` names the request it answers. A frame\nthat fails to parse or hits the throttle gets a refusal with no nonce."
+        "description": "A refused websocket request. `nonce` identifies the request it answers. A frame\nthat fails to parse or is throttled gets a refusal with no nonce."
       },
       "WsSnapshot": {
         "description": "A snapshot message: current state and seq per market, keyed by market ID.\nThe server sends one in reply to a subscribe. The first delta on each\nchannel follows the stated seq with no gap.",
@@ -5836,7 +5878,7 @@
         "type": "object"
       },
       "WsUnsubscribed": {
-        "description": "The subjects dropped from your subscriptions because they left the exchange,\neach with the channel it carried. Sent unprompted, so it has no nonce.",
+        "description": "The subjects removed from your subscriptions because they left the exchange, each\nwith its channel. Sent without a request, so it has no nonce.",
         "properties": {
           "unsubscribed": {
             "$ref": "#/components/schemas/SubscriptionMap",
@@ -12441,6 +12483,10 @@
                     "capacity": 256,
                     "refillPerSec": 8
                   },
+                  "purge": {
+                    "capacity": 256,
+                    "refillPerSec": 16
+                  },
                   "read": {
                     "capacity": 64,
                     "refillPerSec": 16
@@ -12562,7 +12608,7 @@
     },
     "/v3/orders": {
       "delete": {
-        "description": "| | |\n| --- | --- |\n| **Key** | `trading` |\n| **Throttle** | `cancel` |\n| **Cost** | `64 + 1 /order` unfiltered, `1 + 1 /order` filtered |\n| **Answers** | <span class=\"st st-ok\">200</span> <span class=\"st st-warn\">400</span> <span class=\"st st-warn\">401</span> <span class=\"st st-warn\">403</span> <span class=\"st st-hold\">423</span> <span class=\"st st-hold\">429</span> <span class=\"st st-bad\">503</span> <span class=\"st st-bad\">504</span> |\n| **Idempotent** | `true` |",
+        "description": "| | |\n| --- | --- |\n| **Key** | `trading` |\n| **Throttle** | `purge` |\n| **Cost** | `1 /request` |\n| **Answers** | <span class=\"st st-ok\">200</span> <span class=\"st st-warn\">400</span> <span class=\"st st-warn\">401</span> <span class=\"st st-warn\">403</span> <span class=\"st st-hold\">423</span> <span class=\"st st-hold\">429</span> <span class=\"st st-bad\">503</span> <span class=\"st st-bad\">504</span> |\n| **Idempotent** | `true` |",
         "operationId": "cancelAll",
         "parameters": [
           {

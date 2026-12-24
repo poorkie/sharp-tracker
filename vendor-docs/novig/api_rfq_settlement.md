@@ -17,6 +17,8 @@ agent:
 An executed parlay settles as one position.
 There's no partial settlement, and we never reprice an RFQ parlay when a leg settles.
 
+If you bought a [cash-out](https://docs.novig.com/api/rfq/socket.md#cash-outs), you hold the user's side. Your contracts pay what this page says the user gets, and a loss pays you nothing.
+
 ## When a parlay settles
 
 **1. Any leg loses**
