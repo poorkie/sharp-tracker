@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T21:24:07.768298+00:00",
+ "updated": "2026-12-24T22:24:16.666713+00:00",
  "mode": "single",
  "start": 10.0,
  "goals": [
@@ -23,8 +23,31 @@
  "target": null,
  "current": {
   "n": 10,
-  "started": null,
-  "steps": [],
+  "started": "2026-12-24T22:24:16.666713+00:00",
+  "steps": [
+   {
+    "event_id": "6fd97de30fbff4a569670f4fd117c34f",
+    "sport_key": "americanfootball_ncaaf",
+    "game": "San Diego State Aztecs @ UNLV Rebels",
+    "home": "UNLV Rebels",
+    "away": "San Diego State Aztecs",
+    "start": "2026-12-25T00:00:00Z",
+    "market": "spreads",
+    "name": "San Diego State Aztecs",
+    "point": 6.5,
+    "label": "San Diego State Aztecs +6.5",
+    "book": "novig",
+    "book_name": "Novig",
+    "price": 102,
+    "dec": 2.02,
+    "fair": 0.508,
+    "ev": 0.0261,
+    "stake": 10.0,
+    "to_win": 20.2,
+    "placed_at": "2026-12-24T22:24:16.666713+00:00",
+    "result": null
+   }
+  ],
   "status": "climbing",
   "bank": 10.0,
   "peak": 10.0,
@@ -552,7 +575,7 @@
   "steps_graded": 18,
   "step_wins": 9,
   "expected_wins": 9.3,
-  "spent": 90.0,
+  "spent": 100.0,
   "reached": {
    "$100": 1,
    "$1,000": 0,
@@ -561,5 +584,24 @@
   "best_peak": 149.54,
   "longest": 4
  },
- "next_look": []
+ "next_look": [
+  {
+   "event_id": "6fd97de30fbff4a569670f4fd117c34f",
+   "sport_key": "americanfootball_ncaaf",
+   "game": "San Diego State Aztecs @ UNLV Rebels",
+   "home": "UNLV Rebels",
+   "away": "San Diego State Aztecs",
+   "start": "2026-12-25T00:00:00Z",
+   "market": "spreads",
+   "name": "San Diego State Aztecs",
+   "point": 6.5,
+   "label": "San Diego State Aztecs +6.5",
+   "book": "novig",
+   "book_name": "Novig",
+   "price": 102,
+   "dec": 2.02,
+   "fair": 0.508,
+   "ev": 0.0261
+  }
+ ]
 }
