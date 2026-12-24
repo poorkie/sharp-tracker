@@ -34278,8 +34278,8 @@
   "idx": 1,
   "market_type": "moneyline",
   "pick": "Spirit Academy",
-  "pnl_100": null,
-  "result": null,
+  "pnl_100": 163.16,
+  "result": "WIN",
   "source": "live",
   "sport": "dota2",
   "url": "https://polymarket.com/event/dota2-lynx-spirit1-2026-12-24",
@@ -34288,6 +34288,7 @@
     "ask": 0.37,
     "ask_size": 35.12,
     "fee": 0.0163,
+    "pnl_100": 158.87,
     "status": "ok",
     "team": "Spirit Academy",
     "ticker": "KXDOTA2GAME-26DEC240700SPIRITACLYNX-SPIRITAC",
@@ -34377,6 +34378,46 @@
    },
    "pmus": {
     "reason": "404 Client Error: Not Found for url: https://gateway.polymarket.us/v1/events/slug/dota2-kc-cooman-2026-12-22",
+    "status": "not_listed"
+   }
+  }
+ },
+ {
+  "alerted_at": "2026-12-24T16:40:35.830229+00:00",
+  "cid": "0x01a3bcd47c329af31882b291d453cfba58000000000000000000000000000000",
+  "delay_s": -53,
+  "elite_n": 466,
+  "elite_price": 0.57,
+  "elite_roi": 0.2163,
+  "elite_ts": "2026-12-24T16:41:28+00:00",
+  "elite_usd": 1278.51,
+  "elite_wallets": [
+   "0xf7c2664cb29240811d6a89dd3960ebbc03a79b8d"
+  ],
+  "event_title": "Dota 2: Froglings vs Kalmychata (BO3) - EPL Masters Playoffs",
+  "fill_price": 0.59,
+  "fill_usd_available": 397.9,
+  "grade": "B",
+  "id": "0x01a3bcd4-1-1798130435",
+  "idx": 1,
+  "market_type": "moneyline",
+  "pick": "Kalmychata",
+  "pnl_100": null,
+  "result": null,
+  "sport": "dota2",
+  "url": "https://polymarket.com/event/dota2-frogli-kalmy-2026-12-24",
+  "venues": {
+   "kalshi": {
+    "ask": 0.61,
+    "ask_size": 15.24,
+    "fee": 0.0167,
+    "status": "ok",
+    "team": "Kalmychata",
+    "ticker": "KXDOTA2GAME-26DEC241100KALMYFRO-KALMY",
+    "url": "https://kalshi.com/markets/kxdota2game"
+   },
+   "pmus": {
+    "reason": "404 Client Error: Not Found for url: https://gateway.polymarket.us/v1/events/slug/dota2-frogli-kalmy-2026-12-24",
     "status": "not_listed"
    }
   }
