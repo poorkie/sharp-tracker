@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T03:21:12.336367+00:00",
+ "updated": "2026-12-25T04:01:19.057674+00:00",
  "mode": "single",
  "start": 10.0,
  "goals": [
@@ -21,39 +21,42 @@
  "name": "Ladder",
  "legs": 1,
  "target": null,
- "current": {
-  "n": 10,
-  "started": "2026-12-24T22:24:16.666713+00:00",
-  "steps": [
-   {
-    "event_id": "6fd97de30fbff4a569670f4fd117c34f",
-    "sport_key": "americanfootball_ncaaf",
-    "game": "San Diego State Aztecs @ UNLV Rebels",
-    "home": "UNLV Rebels",
-    "away": "San Diego State Aztecs",
-    "start": "2026-12-25T00:00:00Z",
-    "market": "spreads",
-    "name": "San Diego State Aztecs",
-    "point": 6.5,
-    "label": "San Diego State Aztecs +6.5",
-    "book": "novig",
-    "book_name": "Novig",
-    "price": 102,
-    "dec": 2.02,
-    "fair": 0.508,
-    "ev": 0.0261,
-    "stake": 10.0,
-    "to_win": 20.2,
-    "placed_at": "2026-12-24T22:24:16.666713+00:00",
-    "result": null
-   }
-  ],
-  "status": "climbing",
-  "bank": 10.0,
-  "peak": 10.0,
-  "goals": []
- },
+ "current": null,
  "history": [
+  {
+   "n": 10,
+   "started": "2026-12-24T22:24:16.666713+00:00",
+   "steps": [
+    {
+     "event_id": "6fd97de30fbff4a569670f4fd117c34f",
+     "sport_key": "americanfootball_ncaaf",
+     "game": "San Diego State Aztecs @ UNLV Rebels",
+     "home": "UNLV Rebels",
+     "away": "San Diego State Aztecs",
+     "start": "2026-12-25T00:00:00Z",
+     "market": "spreads",
+     "name": "San Diego State Aztecs",
+     "point": 6.5,
+     "label": "San Diego State Aztecs +6.5",
+     "book": "novig",
+     "book_name": "Novig",
+     "price": 102,
+     "dec": 2.02,
+     "fair": 0.508,
+     "ev": 0.0261,
+     "stake": 10.0,
+     "to_win": 20.2,
+     "placed_at": "2026-12-24T22:24:16.666713+00:00",
+     "result": "LOSS",
+     "graded_at": "2026-12-25T04:01:19.057674+00:00"
+    }
+   ],
+   "status": "busted",
+   "bank": 0.0,
+   "peak": 10.0,
+   "goals": [],
+   "ended": "2026-12-25T04:01:19.057674+00:00"
+  },
   {
    "n": 9,
    "started": "2026-12-23T22:41:33.398433+00:00",
@@ -571,10 +574,10 @@
   }
  ],
  "stats": {
-  "climbs": 9,
-  "steps_graded": 18,
+  "climbs": 10,
+  "steps_graded": 19,
   "step_wins": 9,
-  "expected_wins": 9.3,
+  "expected_wins": 9.8,
   "spent": 100.0,
   "reached": {
    "$100": 1,
