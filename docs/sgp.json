@@ -1,24 +1,24 @@
 {
- "updated": "2026-12-24T22:14:35.062053+00:00",
+ "updated": "2026-12-25T10:01:49.853268+00:00",
  "scanned_at": "2026-12-24T22:14:35.062053+00:00",
  "record": {
-  "n": 6,
+  "n": 9,
   "w": 3,
-  "l": 3,
-  "units": 4.98,
-  "roi": 0.8301,
-  "expected_w": 1.83,
-  "pending": 4
+  "l": 6,
+  "units": 1.98,
+  "roi": 0.2201,
+  "expected_w": 2.63,
+  "pending": 0
  },
  "by_cat": {
   "opp": {
-   "n": 1,
+   "n": 3,
    "w": 0,
-   "l": 1,
-   "units": -1.0,
+   "l": 3,
+   "units": -3.0,
    "roi": -1.0,
-   "expected_w": 0.25,
-   "pending": 2
+   "expected_w": 0.74,
+   "pending": 0
   },
   "own1": {
    "n": 1,
@@ -36,7 +36,7 @@
    "units": -2.0,
    "roi": -1.0,
    "expected_w": 0.66,
-   "pending": 1
+   "pending": 0
   },
   "own3": {
    "n": 1,
@@ -48,142 +48,149 @@
    "pending": 0
   },
   "own4": {
-   "n": 1,
+   "n": 2,
    "w": 1,
-   "l": 0,
-   "units": 2.61,
-   "roi": 2.6101,
-   "expected_w": 0.31,
-   "pending": 1
+   "l": 1,
+   "units": 1.61,
+   "roi": 0.8051,
+   "expected_w": 0.61,
+   "pending": 0
   }
  },
- "open": [
-  {
-   "id": "3f226ec540-cj stroud-214.5-tank dell-29.5",
-   "event_id": "3f226ec5402c6ec4d84a59be80c2fa67",
-   "game": "Houston Texans @ Philadelphia Eagles",
-   "start": "2026-12-25T01:15:00Z",
-   "sport": "nfl",
-   "cat": "own2",
-   "legs": [
-    {
-     "player": "C.J. Stroud",
-     "market": "player_pass_yds",
-     "line": 214.5,
-     "fair": 0.4993
-    },
-    {
-     "player": "Tank Dell",
-     "market": "player_reception_yds",
-     "line": 29.5,
-     "fair": 0.4985,
-     "team": "Houston Texans"
-    }
-   ],
-   "price": 0.295,
-   "fair_joint": 0.331,
-   "phi": 0.3284,
-   "novig_ratio": 1.185,
-   "true_ratio": 1.33,
-   "ev": 0.122,
-   "found_at": "2026-12-24T22:14:35.062053+00:00",
-   "result": null
-  },
-  {
-   "id": "3f226ec540-cj stroud-214.5-xavier hutchinson-30.5",
-   "event_id": "3f226ec5402c6ec4d84a59be80c2fa67",
-   "game": "Houston Texans @ Philadelphia Eagles",
-   "start": "2026-12-25T01:15:00Z",
-   "sport": "nfl",
-   "cat": "own4",
-   "legs": [
-    {
-     "player": "C.J. Stroud",
-     "market": "player_pass_yds",
-     "line": 214.5,
-     "fair": 0.4993
-    },
-    {
-     "player": "Xavier Hutchinson",
-     "market": "player_reception_yds",
-     "line": 30.5,
-     "fair": 0.5042,
-     "team": "Houston Texans"
-    }
-   ],
-   "price": 0.285,
-   "fair_joint": 0.3083,
-   "phi": 0.2261,
-   "novig_ratio": 1.132,
-   "true_ratio": 1.225,
-   "ev": 0.0817,
-   "found_at": "2026-12-24T22:14:35.062053+00:00",
-   "result": null
-  },
-  {
-   "id": "3f226ec540-cj stroud-214.5-devonta smith-55.5",
-   "event_id": "3f226ec5402c6ec4d84a59be80c2fa67",
-   "game": "Houston Texans @ Philadelphia Eagles",
-   "start": "2026-12-25T01:15:00Z",
-   "sport": "nfl",
-   "cat": "opp",
-   "legs": [
-    {
-     "player": "C.J. Stroud",
-     "market": "player_pass_yds",
-     "line": 214.5,
-     "fair": 0.4993
-    },
-    {
-     "player": "DeVonta Smith",
-     "market": "player_reception_yds",
-     "line": 55.5,
-     "fair": 0.4936,
-     "team": "Philadelphia Eagles"
-    }
-   ],
-   "price": 0.228,
-   "fair_joint": 0.2445,
-   "phi": -0.008,
-   "novig_ratio": 0.925,
-   "true_ratio": 0.992,
-   "ev": 0.0722,
-   "found_at": "2026-12-24T22:14:35.062053+00:00",
-   "result": null
-  },
-  {
-   "id": "3f226ec540-cj stroud-214.5-dallas goedert-26.5",
-   "event_id": "3f226ec5402c6ec4d84a59be80c2fa67",
-   "game": "Houston Texans @ Philadelphia Eagles",
-   "start": "2026-12-25T01:15:00Z",
-   "sport": "nfl",
-   "cat": "opp",
-   "legs": [
-    {
-     "player": "C.J. Stroud",
-     "market": "player_pass_yds",
-     "line": 214.5,
-     "fair": 0.4993
-    },
-    {
-     "player": "Dallas Goedert",
-     "market": "player_reception_yds",
-     "line": 26.5,
-     "fair": 0.5023,
-     "team": "Philadelphia Eagles"
-    }
-   ],
-   "price": 0.234,
-   "fair_joint": 0.2488,
-   "phi": -0.008,
-   "novig_ratio": 0.933,
-   "true_ratio": 0.992,
-   "ev": 0.0631,
-   "found_at": "2026-12-24T22:14:35.062053+00:00",
-   "result": null
-  }
- ],
+ "open": [],
  "recent": [
+  {
+   "cat": "opp",
+   "ev": 0.0631,
+   "event_id": "3f226ec5402c6ec4d84a59be80c2fa67",
+   "fair_joint": 0.2488,
+   "found_at": "2026-12-24T22:14:35.062053+00:00",
+   "game": "Houston Texans @ Philadelphia Eagles",
+   "id": "3f226ec540-cj stroud-214.5-dallas goedert-26.5",
+   "legs": [
+    {
+     "fair": 0.4993,
+     "line": 214.5,
+     "market": "player_pass_yds",
+     "player": "C.J. Stroud",
+     "actual": 114.0
+    },
+    {
+     "fair": 0.5023,
+     "line": 26.5,
+     "market": "player_reception_yds",
+     "player": "Dallas Goedert",
+     "team": "Philadelphia Eagles",
+     "actual": 39.0
+    }
+   ],
+   "novig_ratio": 0.933,
+   "phi": -0.008,
+   "price": 0.234,
+   "result": "LOSS",
+   "sport": "nfl",
+   "start": "2026-12-25T01:15:00Z",
+   "true_ratio": 0.992
+  },
+  {
+   "cat": "opp",
+   "ev": 0.0722,
+   "event_id": "3f226ec5402c6ec4d84a59be80c2fa67",
+   "fair_joint": 0.2445,
+   "found_at": "2026-12-24T22:14:35.062053+00:00",
+   "game": "Houston Texans @ Philadelphia Eagles",
+   "id": "3f226ec540-cj stroud-214.5-devonta smith-55.5",
+   "legs": [
+    {
+     "fair": 0.4993,
+     "line": 214.5,
+     "market": "player_pass_yds",
+     "player": "C.J. Stroud",
+     "actual": 114.0
+    },
+    {
+     "fair": 0.4936,
+     "line": 55.5,
+     "market": "player_reception_yds",
+     "player": "DeVonta Smith",
+     "team": "Philadelphia Eagles",
+     "actual": 44.0
+    }
+   ],
+   "novig_ratio": 0.925,
+   "phi": -0.008,
+   "price": 0.228,
+   "result": "LOSS",
+   "sport": "nfl",
+   "start": "2026-12-25T01:15:00Z",
+   "true_ratio": 0.992
+  },
+  {
+   "cat": "own4",
+   "ev": 0.0817,
+   "event_id": "3f226ec5402c6ec4d84a59be80c2fa67",
+   "fair_joint": 0.3083,
+   "found_at": "2026-12-24T22:14:35.062053+00:00",
+   "game": "Houston Texans @ Philadelphia Eagles",
+   "id": "3f226ec540-cj stroud-214.5-xavier hutchinson-30.5",
+   "legs": [
+    {
+     "fair": 0.4993,
+     "line": 214.5,
+     "market": "player_pass_yds",
+     "player": "C.J. Stroud",
+     "actual": 114.0
+    },
+    {
+     "fair": 0.5042,
+     "line": 30.5,
+     "market": "player_reception_yds",
+     "player": "Xavier Hutchinson",
+     "team": "Houston Texans",
+     "actual": 5.0
+    }
+   ],
+   "novig_ratio": 1.132,
+   "phi": 0.2261,
+   "price": 0.285,
+   "result": "LOSS",
+   "sport": "nfl",
+   "start": "2026-12-25T01:15:00Z",
+   "true_ratio": 1.225
+  },
+  {
+   "cat": "own2",
+   "ev": 0.122,
+   "event_id": "3f226ec5402c6ec4d84a59be80c2fa67",
+   "fair_joint": 0.331,
+   "found_at": "2026-12-24T22:14:35.062053+00:00",
+   "game": "Houston Texans @ Philadelphia Eagles",
+   "id": "3f226ec540-cj stroud-214.5-tank dell-29.5",
+   "legs": [
+    {
+     "fair": 0.4993,
+     "line": 214.5,
+     "market": "player_pass_yds",
+     "player": "C.J. Stroud",
+     "actual": 114.0
+    },
+    {
+     "fair": 0.4985,
+     "line": 29.5,
+     "market": "player_reception_yds",
+     "player": "Tank Dell",
+     "team": "Houston Texans",
+     "actual": "DNP"
+    }
+   ],
+   "novig_ratio": 1.185,
+   "phi": 0.3284,
+   "price": 0.295,
+   "result": "VOID",
+   "sport": "nfl",
+   "start": "2026-12-25T01:15:00Z",
+   "true_ratio": 1.33
+  },
   {
    "cat": "own3",
    "ev": 0.0664,
@@ -385,321 +392,321 @@
  ],
  "board": [
   {
-   "id": "3f226ec540-cj stroud-214.5-tank dell-29.5",
-   "event_id": "3f226ec5402c6ec4d84a59be80c2fa67",
-   "game": "Houston Texans @ Philadelphia Eagles",
-   "start": "2026-12-25T01:15:00Z",
-   "sport": "nfl",
    "cat": "own2",
-   "legs": [
-    {
-     "player": "C.J. Stroud",
-     "market": "player_pass_yds",
-     "line": 214.5,
-     "fair": 0.4993
-    },
-    {
-     "player": "Tank Dell",
-     "market": "player_reception_yds",
-     "line": 29.5,
-     "fair": 0.4985,
-     "team": "Houston Texans"
-    }
-   ],
-   "price": 0.295,
+   "ev": 0.122,
+   "event_id": "3f226ec5402c6ec4d84a59be80c2fa67",
    "fair_joint": 0.331,
-   "phi": 0.3284,
-   "novig_ratio": 1.185,
-   "true_ratio": 1.33,
-   "ev": 0.122
-  },
-  {
-   "id": "3f226ec540-cj stroud-214.5-xavier hutchinson-30.5",
-   "event_id": "3f226ec5402c6ec4d84a59be80c2fa67",
    "game": "Houston Texans @ Philadelphia Eagles",
-   "start": "2026-12-25T01:15:00Z",
-   "sport": "nfl",
-   "cat": "own4",
+   "id": "3f226ec540-cj stroud-214.5-tank dell-29.5",
    "legs": [
     {
-     "player": "C.J. Stroud",
-     "market": "player_pass_yds",
+     "fair": 0.4993,
      "line": 214.5,
-     "fair": 0.4993
-    },
-    {
-     "player": "Xavier Hutchinson",
-     "market": "player_reception_yds",
-     "line": 30.5,
-     "fair": 0.5042,
-     "team": "Houston Texans"
-    }
-   ],
-   "price": 0.285,
-   "fair_joint": 0.3083,
-   "phi": 0.2261,
-   "novig_ratio": 1.132,
-   "true_ratio": 1.225,
-   "ev": 0.0817
-  },
-  {
-   "id": "3f226ec540-cj stroud-214.5-devonta smith-55.5",
-   "event_id": "3f226ec5402c6ec4d84a59be80c2fa67",
-   "game": "Houston Texans @ Philadelphia Eagles",
-   "start": "2026-12-25T01:15:00Z",
-   "sport": "nfl",
-   "cat": "opp",
-   "legs": [
-    {
-     "player": "C.J. Stroud",
      "market": "player_pass_yds",
-     "line": 214.5,
-     "fair": 0.4993
+     "player": "C.J. Stroud"
     },
     {
-     "player": "DeVonta Smith",
-     "market": "player_reception_yds",
-     "line": 55.5,
-     "fair": 0.4936,
-     "team": "Philadelphia Eagles"
-    }
-   ],
-   "price": 0.228,
-   "fair_joint": 0.2445,
-   "phi": -0.008,
-   "novig_ratio": 0.925,
-   "true_ratio": 0.992,
-   "ev": 0.0722
-  },
-  {
-   "id": "3f226ec540-cj stroud-214.5-dallas goedert-26.5",
-   "event_id": "3f226ec5402c6ec4d84a59be80c2fa67",
-   "game": "Houston Texans @ Philadelphia Eagles",
-   "start": "2026-12-25T01:15:00Z",
-   "sport": "nfl",
-   "cat": "opp",
-   "legs": [
-    {
-     "player": "C.J. Stroud",
-     "market": "player_pass_yds",
-     "line": 214.5,
-     "fair": 0.4993
-    },
-    {
-     "player": "Dallas Goedert",
-     "market": "player_reception_yds",
-     "line": 26.5,
-     "fair": 0.5023,
-     "team": "Philadelphia Eagles"
-    }
-   ],
-   "price": 0.234,
-   "fair_joint": 0.2488,
-   "phi": -0.008,
-   "novig_ratio": 0.933,
-   "true_ratio": 0.992,
-   "ev": 0.0631
-  },
-  {
-   "id": "3f226ec540-tanner mckee-170.5-tank dell-29.5",
-   "event_id": "3f226ec5402c6ec4d84a59be80c2fa67",
-   "game": "Houston Texans @ Philadelphia Eagles",
-   "start": "2026-12-25T01:15:00Z",
-   "sport": "nfl",
-   "cat": "opp",
-   "legs": [
-    {
-     "player": "Tanner McKee",
-     "market": "player_pass_yds",
-     "line": 170.5,
-     "fair": 0.4989
-    },
-    {
-     "player": "Tank Dell",
-     "market": "player_reception_yds",
-     "line": 29.5,
      "fair": 0.4985,
+     "line": 29.5,
+     "market": "player_reception_yds",
+     "player": "Tank Dell",
      "team": "Houston Texans"
     }
    ],
-   "price": 0.248,
-   "fair_joint": 0.2467,
-   "phi": -0.008,
-   "novig_ratio": 0.997,
-   "true_ratio": 0.992,
-   "ev": -0.0053
+   "novig_ratio": 1.185,
+   "phi": 0.3284,
+   "price": 0.295,
+   "sport": "nfl",
+   "start": "2026-12-25T01:15:00Z",
+   "true_ratio": 1.33
   },
   {
-   "id": "3f226ec540-tanner mckee-170.5-makai lemon-27.5",
-   "event_id": "3f226ec5402c6ec4d84a59be80c2fa67",
-   "game": "Houston Texans @ Philadelphia Eagles",
-   "start": "2026-12-25T01:15:00Z",
-   "sport": "nfl",
    "cat": "own4",
-   "legs": [
-    {
-     "player": "Tanner McKee",
-     "market": "player_pass_yds",
-     "line": 170.5,
-     "fair": 0.4989
-    },
-    {
-     "player": "Makai Lemon",
-     "market": "player_reception_yds",
-     "line": 27.5,
-     "fair": 0.506,
-     "team": "Philadelphia Eagles"
-    }
-   ],
-   "price": 0.313,
-   "fair_joint": 0.309,
-   "phi": 0.2261,
-   "novig_ratio": 1.24,
-   "true_ratio": 1.224,
-   "ev": -0.0129
-  },
-  {
-   "id": "3f226ec540-cj stroud-214.5-nico collins-49.5",
+   "ev": 0.0817,
    "event_id": "3f226ec5402c6ec4d84a59be80c2fa67",
+   "fair_joint": 0.3083,
    "game": "Houston Texans @ Philadelphia Eagles",
-   "start": "2026-12-25T01:15:00Z",
-   "sport": "nfl",
-   "cat": "own1",
+   "id": "3f226ec540-cj stroud-214.5-xavier hutchinson-30.5",
    "legs": [
     {
-     "player": "C.J. Stroud",
-     "market": "player_pass_yds",
+     "fair": 0.4993,
      "line": 214.5,
-     "fair": 0.4993
+     "market": "player_pass_yds",
+     "player": "C.J. Stroud"
     },
     {
-     "player": "Nico Collins",
+     "fair": 0.5042,
+     "line": 30.5,
      "market": "player_reception_yds",
-     "line": 49.5,
-     "fair": 0.4996,
+     "player": "Xavier Hutchinson",
      "team": "Houston Texans"
     }
    ],
-   "price": 0.324,
-   "fair_joint": 0.3192,
-   "phi": 0.2792,
-   "novig_ratio": 1.299,
-   "true_ratio": 1.28,
-   "ev": -0.0148
+   "novig_ratio": 1.132,
+   "phi": 0.2261,
+   "price": 0.285,
+   "sport": "nfl",
+   "start": "2026-12-25T01:15:00Z",
+   "true_ratio": 1.225
   },
   {
-   "id": "3f226ec540-tanner mckee-170.5-dallas goedert-26.5",
-   "event_id": "3f226ec5402c6ec4d84a59be80c2fa67",
-   "game": "Houston Texans @ Philadelphia Eagles",
-   "start": "2026-12-25T01:15:00Z",
-   "sport": "nfl",
-   "cat": "own3",
-   "legs": [
-    {
-     "player": "Tanner McKee",
-     "market": "player_pass_yds",
-     "line": 170.5,
-     "fair": 0.4989
-    },
-    {
-     "player": "Dallas Goedert",
-     "market": "player_reception_yds",
-     "line": 26.5,
-     "fair": 0.5023,
-     "team": "Philadelphia Eagles"
-    }
-   ],
-   "price": 0.31,
-   "fair_joint": 0.2985,
-   "phi": 0.1915,
-   "novig_ratio": 1.237,
-   "true_ratio": 1.191,
-   "ev": -0.0372
-  },
-  {
-   "id": "3f226ec540-tanner mckee-170.5-nico collins-49.5",
-   "event_id": "3f226ec5402c6ec4d84a59be80c2fa67",
-   "game": "Houston Texans @ Philadelphia Eagles",
-   "start": "2026-12-25T01:15:00Z",
-   "sport": "nfl",
    "cat": "opp",
-   "legs": [
-    {
-     "player": "Tanner McKee",
-     "market": "player_pass_yds",
-     "line": 170.5,
-     "fair": 0.4989
-    },
-    {
-     "player": "Nico Collins",
-     "market": "player_reception_yds",
-     "line": 49.5,
-     "fair": 0.4996,
-     "team": "Houston Texans"
-    }
-   ],
-   "price": 0.258,
-   "fair_joint": 0.2472,
-   "phi": -0.008,
-   "novig_ratio": 1.035,
-   "true_ratio": 0.992,
-   "ev": -0.0417
-  },
-  {
-   "id": "3f226ec540-tanner mckee-170.5-devonta smith-55.5",
+   "ev": 0.0722,
    "event_id": "3f226ec5402c6ec4d84a59be80c2fa67",
+   "fair_joint": 0.2445,
    "game": "Houston Texans @ Philadelphia Eagles",
-   "start": "2026-12-25T01:15:00Z",
-   "sport": "nfl",
-   "cat": "own1",
+   "id": "3f226ec540-cj stroud-214.5-devonta smith-55.5",
    "legs": [
     {
-     "player": "Tanner McKee",
+     "fair": 0.4993,
+     "line": 214.5,
      "market": "player_pass_yds",
-     "line": 170.5,
-     "fair": 0.4989
+     "player": "C.J. Stroud"
     },
     {
-     "player": "DeVonta Smith",
-     "market": "player_reception_yds",
-     "line": 55.5,
      "fair": 0.4936,
+     "line": 55.5,
+     "market": "player_reception_yds",
+     "player": "DeVonta Smith",
      "team": "Philadelphia Eagles"
     }
    ],
-   "price": 0.333,
-   "fair_joint": 0.3161,
+   "novig_ratio": 0.925,
+   "phi": -0.008,
+   "price": 0.228,
+   "sport": "nfl",
+   "start": "2026-12-25T01:15:00Z",
+   "true_ratio": 0.992
+  },
+  {
+   "cat": "opp",
+   "ev": 0.0631,
+   "event_id": "3f226ec5402c6ec4d84a59be80c2fa67",
+   "fair_joint": 0.2488,
+   "game": "Houston Texans @ Philadelphia Eagles",
+   "id": "3f226ec540-cj stroud-214.5-dallas goedert-26.5",
+   "legs": [
+    {
+     "fair": 0.4993,
+     "line": 214.5,
+     "market": "player_pass_yds",
+     "player": "C.J. Stroud"
+    },
+    {
+     "fair": 0.5023,
+     "line": 26.5,
+     "market": "player_reception_yds",
+     "player": "Dallas Goedert",
+     "team": "Philadelphia Eagles"
+    }
+   ],
+   "novig_ratio": 0.933,
+   "phi": -0.008,
+   "price": 0.234,
+   "sport": "nfl",
+   "start": "2026-12-25T01:15:00Z",
+   "true_ratio": 0.992
+  },
+  {
+   "cat": "opp",
+   "ev": -0.0053,
+   "event_id": "3f226ec5402c6ec4d84a59be80c2fa67",
+   "fair_joint": 0.2467,
+   "game": "Houston Texans @ Philadelphia Eagles",
+   "id": "3f226ec540-tanner mckee-170.5-tank dell-29.5",
+   "legs": [
+    {
+     "fair": 0.4989,
+     "line": 170.5,
+     "market": "player_pass_yds",
+     "player": "Tanner McKee"
+    },
+    {
+     "fair": 0.4985,
+     "line": 29.5,
+     "market": "player_reception_yds",
+     "player": "Tank Dell",
+     "team": "Houston Texans"
+    }
+   ],
+   "novig_ratio": 0.997,
+   "phi": -0.008,
+   "price": 0.248,
+   "sport": "nfl",
+   "start": "2026-12-25T01:15:00Z",
+   "true_ratio": 0.992
+  },
+  {
+   "cat": "own4",
+   "ev": -0.0129,
+   "event_id": "3f226ec5402c6ec4d84a59be80c2fa67",
+   "fair_joint": 0.309,
+   "game": "Houston Texans @ Philadelphia Eagles",
+   "id": "3f226ec540-tanner mckee-170.5-makai lemon-27.5",
+   "legs": [
+    {
+     "fair": 0.4989,
+     "line": 170.5,
+     "market": "player_pass_yds",
+     "player": "Tanner McKee"
+    },
+    {
+     "fair": 0.506,
+     "line": 27.5,
+     "market": "player_reception_yds",
+     "player": "Makai Lemon",
+     "team": "Philadelphia Eagles"
+    }
+   ],
+   "novig_ratio": 1.24,
+   "phi": 0.2261,
+   "price": 0.313,
+   "sport": "nfl",
+   "start": "2026-12-25T01:15:00Z",
+   "true_ratio": 1.224
+  },
+  {
+   "cat": "own1",
+   "ev": -0.0148,
+   "event_id": "3f226ec5402c6ec4d84a59be80c2fa67",
+   "fair_joint": 0.3192,
+   "game": "Houston Texans @ Philadelphia Eagles",
+   "id": "3f226ec540-cj stroud-214.5-nico collins-49.5",
+   "legs": [
+    {
+     "fair": 0.4993,
+     "line": 214.5,
+     "market": "player_pass_yds",
+     "player": "C.J. Stroud"
+    },
+    {
+     "fair": 0.4996,
+     "line": 49.5,
+     "market": "player_reception_yds",
+     "player": "Nico Collins",
+     "team": "Houston Texans"
+    }
+   ],
+   "novig_ratio": 1.299,
    "phi": 0.2792,
+   "price": 0.324,
+   "sport": "nfl",
+   "start": "2026-12-25T01:15:00Z",
+   "true_ratio": 1.28
+  },
+  {
+   "cat": "own3",
+   "ev": -0.0372,
+   "event_id": "3f226ec5402c6ec4d84a59be80c2fa67",
+   "fair_joint": 0.2985,
+   "game": "Houston Texans @ Philadelphia Eagles",
+   "id": "3f226ec540-tanner mckee-170.5-dallas goedert-26.5",
+   "legs": [
+    {
+     "fair": 0.4989,
+     "line": 170.5,
+     "market": "player_pass_yds",
+     "player": "Tanner McKee"
+    },
+    {
+     "fair": 0.5023,
+     "line": 26.5,
+     "market": "player_reception_yds",
+     "player": "Dallas Goedert",
+     "team": "Philadelphia Eagles"
+    }
+   ],
+   "novig_ratio": 1.237,
+   "phi": 0.1915,
+   "price": 0.31,
+   "sport": "nfl",
+   "start": "2026-12-25T01:15:00Z",
+   "true_ratio": 1.191
+  },
+  {
+   "cat": "opp",
+   "ev": -0.0417,
+   "event_id": "3f226ec5402c6ec4d84a59be80c2fa67",
+   "fair_joint": 0.2472,
+   "game": "Houston Texans @ Philadelphia Eagles",
+   "id": "3f226ec540-tanner mckee-170.5-nico collins-49.5",
+   "legs": [
+    {
+     "fair": 0.4989,
+     "line": 170.5,
+     "market": "player_pass_yds",
+     "player": "Tanner McKee"
+    },
+    {
+     "fair": 0.4996,
+     "line": 49.5,
+     "market": "player_reception_yds",
+     "player": "Nico Collins",
+     "team": "Houston Texans"
+    }
+   ],
+   "novig_ratio": 1.035,
+   "phi": -0.008,
+   "price": 0.258,
+   "sport": "nfl",
+   "start": "2026-12-25T01:15:00Z",
+   "true_ratio": 0.992
+  },
+  {
+   "cat": "own1",
+   "ev": -0.0509,
+   "event_id": "3f226ec5402c6ec4d84a59be80c2fa67",
+   "fair_joint": 0.3161,
+   "game": "Houston Texans @ Philadelphia Eagles",
+   "id": "3f226ec540-tanner mckee-170.5-devonta smith-55.5",
+   "legs": [
+    {
+     "fair": 0.4989,
+     "line": 170.5,
+     "market": "player_pass_yds",
+     "player": "Tanner McKee"
+    },
+    {
+     "fair": 0.4936,
+     "line": 55.5,
+     "market": "player_reception_yds",
+     "player": "DeVonta Smith",
+     "team": "Philadelphia Eagles"
+    }
+   ],
    "novig_ratio": 1.352,
-   "true_ratio": 1.283,
-   "ev": -0.0509
+   "phi": 0.2792,
+   "price": 0.333,
+   "sport": "nfl",
+   "start": "2026-12-25T01:15:00Z",
+   "true_ratio": 1.283
   }
  ],
  "correlations": {
-  "own3": {
-   "phi": 0.1915,
-   "ratio": 1.19,
-   "n": 328
+  "opp": {
+   "n": 993,
+   "phi": -0.008,
+   "ratio": 0.992
   },
   "own1": {
+   "n": 355,
    "phi": 0.2792,
-   "ratio": 1.268,
-   "n": 355
-  },
-  "own4": {
-   "phi": 0.2261,
-   "ratio": 1.232,
-   "n": 340
+   "ratio": 1.268
   },
   "own2": {
+   "n": 321,
    "phi": 0.3284,
-   "ratio": 1.326,
-   "n": 321
+   "ratio": 1.326
   },
-  "opp": {
-   "phi": -0.008,
-   "ratio": 0.992,
-   "n": 993
+  "own3": {
+   "n": 328,
+   "phi": 0.1915,
+   "ratio": 1.19
+  },
+  "own4": {
+   "n": 340,
+   "phi": 0.2261,
+   "ratio": 1.232
   }
  },
  "min_ev": 0.05
