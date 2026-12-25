@@ -35200,12 +35200,13 @@
   "elite_price": 0.42,
   "elite_roi": 0.1543,
   "elite_ts": "2026-12-25T17:11:08+00:00",
-  "elite_usd": 4556.37,
+  "elite_usd": 4791.37,
   "elite_wallets": [
    "0x228b8d11eba89bf1c554f8879a9293b7106daf4c",
    "0x6daae04265d65cb2aae7fe6db4210568de7d954a",
    "0x2005d16a84ceefa912d4e380cd32e7ff827875ea",
-   "0x0d6a1ada6d7ff785ab4b7263d9ce8e2baa85aa98"
+   "0x0d6a1ada6d7ff785ab4b7263d9ce8e2baa85aa98",
+   "0x7c1ee865a785de4c00ee90ed86a38489fb8bbab3"
   ],
   "event_title": "Spurs vs. Knicks",
   "fill_price": 0.43,
@@ -35233,6 +35234,52 @@
    "pmus": {
     "reason": "404 Client Error: Not Found for url: https://gateway.polymarket.us/v1/events/slug/nba-sas-nyk-2026-12-25",
     "status": "not_listed"
+   }
+  }
+ },
+ {
+  "alerted_at": "2026-12-25T17:30:26.152789+00:00",
+  "cid": "0x01563176758bb7f0e04f879f55bf22f485000000000000000000000000000000",
+  "delay_s": 141,
+  "elite_n": 1084,
+  "elite_price": 0.2,
+  "elite_roi": 0.2194,
+  "elite_ts": "2026-12-25T17:28:05+00:00",
+  "elite_usd": 262.49,
+  "elite_wallets": [
+   "0x80bac5c17aec3f5b3d0f01166b639cd453a02e78"
+  ],
+  "event_title": "Dota 2: Kalmychata vs Natus Vincere (BO3) - EPL Masters Playoffs",
+  "fill_price": 0.09,
+  "fill_usd_available": 28.8,
+  "grade": "B",
+  "id": "0x01563176-0-1798219826",
+  "idx": 0,
+  "market_type": "child_moneyline",
+  "pick": "Kalmychata (Map 2)",
+  "pnl_100": null,
+  "result": null,
+  "sport": "dota2",
+  "url": "https://polymarket.com/event/dota2-kalmy-navi-2026-12-25",
+  "venues": {
+   "kalshi": {
+    "ask": 0.1,
+    "ask_size": 484.0,
+    "fee": 0.0063,
+    "status": "ok",
+    "team": "Kalmychata",
+    "ticker": "KXDOTA2MAP-26DEC251400NAVIKALMY-2-KALMY",
+    "url": "https://kalshi.com/markets/kxdota2map"
+   },
+   "pmus": {
+    "ask": 0.11,
+    "fee": 0.0093,
+    "market": "astatc-dota2-kalmy-navi-2026-12-25-game2",
+    "raw_ask": 0.11,
+    "raw_bid": 0.1,
+    "side": 0,
+    "status": "ok",
+    "url": "https://polymarket.us/event/dota2-kalmy-navi-2026-12-25"
    }
   }
  }
