@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-25T16:31:28.201486+00:00",
+ "updated": "2026-12-25T22:11:54.256551+00:00",
  "meta": {
-  "credits_remaining": 3383,
+  "credits_remaining": 3265,
   "fb_backtest": {
    "games": 206,
    "log_loss_model": 2.3101,
@@ -71,11 +71,11 @@
   },
   "fb_weight": 0.0,
   "scanned_at": {
-   "epl": "2026-12-25T16:31:28.201486+00:00",
+   "epl": "2026-12-25T22:11:54.256551+00:00",
    "nba": "2026-12-23T16:31:57.531801+00:00",
-   "nfl": "2026-12-25T16:31:28.201486+00:00",
+   "nfl": "2026-12-25T22:11:54.256551+00:00",
    "nhl": "2026-12-22T16:32:23.435433+00:00",
-   "ucl": "2026-12-25T16:31:28.201486+00:00"
+   "ucl": "2026-12-25T22:11:54.256551+00:00"
   }
  },
  "rules": {
@@ -110,23 +110,23 @@
  },
  "nfl": {
   "record": {
-   "n": 99,
-   "w": 17,
-   "l": 82,
-   "units": 32.13,
-   "roi": 0.3245,
-   "expected_w": 15.07,
-   "pending": 9
+   "n": 101,
+   "w": 18,
+   "l": 83,
+   "units": 36.01,
+   "roi": 0.3565,
+   "expected_w": 15.32,
+   "pending": 8
   },
   "by_market": {
    "Anytime TD": {
-    "n": 96,
-    "w": 17,
-    "l": 79,
-    "units": 35.13,
-    "roi": 0.3659,
-    "expected_w": 14.92,
-    "pending": 9
+    "n": 98,
+    "w": 18,
+    "l": 80,
+    "units": 39.01,
+    "roi": 0.3981,
+    "expected_w": 15.18,
+    "pending": 8
    },
    "First TD": {
     "n": 3,
@@ -140,820 +140,220 @@
   },
   "by_book": {
    "Novig": {
-    "n": 65,
+    "n": 66,
     "w": 10,
-    "l": 55,
-    "units": 3.2,
-    "roi": 0.0492,
-    "expected_w": 10.96,
+    "l": 56,
+    "units": 2.2,
+    "roi": 0.0333,
+    "expected_w": 11.03,
     "pending": 8
    },
    "polymarket_us": {
-    "n": 34,
-    "w": 7,
+    "n": 35,
+    "w": 8,
     "l": 27,
-    "units": 28.93,
-    "roi": 0.8509,
-    "expected_w": 4.1,
-    "pending": 1
+    "units": 33.81,
+    "roi": 0.966,
+    "expected_w": 4.29,
+    "pending": 0
    }
   },
   "open": [
    {
-    "id": "126f27c71e-Skyler Bell-player_anytime_td",
-    "event_id": "126f27c71e8130ef87de0d137e833d9b",
-    "sport": "nfl",
-    "game": "Buffalo Bills @ Denver Broncos",
-    "start": "2026-12-25T21:30:00Z",
-    "player": "Skyler Bell",
-    "market": "player_anytime_td",
-    "stat": "Anytime TD",
     "book": "novig",
     "book_name": "Novig",
-    "price": 1233,
-    "fair_p": 0.0818,
-    "fair_odds": "+1122",
-    "edge": 0.0903,
-    "sources": 8,
-    "model_p": null,
-    "books_p": 0.0818,
-    "grade": "B",
-    "quotes": {
-     "DraftKings": 1100,
-     "FanDuel": 1000,
-     "Caesars": 1000,
-     "BetOnline": 1000,
-     "Novig": 1233,
-     "BetRivers": 950,
-     "prophetx": 1100,
-     "Fanatics": 1000,
-     "Bovada": 1100
-    },
-    "found_at": "2026-12-25T16:31:28.201486+00:00",
-    "result": null
-   },
-   {
-    "id": "f1af9705db-Xavier Smith-player_anytime_td",
-    "event_id": "f1af9705dbd2bbe4f1555f080ad06ba2",
-    "sport": "nfl",
-    "game": "Los Angeles Rams @ Seattle Seahawks",
-    "start": "2026-12-26T01:15:00Z",
-    "player": "Xavier Smith",
-    "market": "player_anytime_td",
-    "stat": "Anytime TD",
-    "book": "novig",
-    "book_name": "Novig",
-    "price": 1329,
-    "fair_p": 0.0761,
-    "fair_odds": "+1214",
-    "edge": 0.0871,
-    "sources": 11,
-    "model_p": null,
     "books_p": 0.0761,
+    "edge": 0.0871,
+    "event_id": "f1af9705dbd2bbe4f1555f080ad06ba2",
+    "fair_odds": "+1214",
+    "fair_p": 0.0761,
+    "found_at": "2026-12-25T16:31:28.201486+00:00",
+    "game": "Los Angeles Rams @ Seattle Seahawks",
     "grade": "B",
+    "id": "f1af9705db-Xavier Smith-player_anytime_td",
+    "market": "player_anytime_td",
+    "model_p": null,
+    "player": "Xavier Smith",
+    "price": 1329,
     "quotes": {
+     "BetMGM": 1250,
+     "BetOnline": 1100,
+     "BetRivers": 1000,
+     "Bovada": 1200,
+     "Caesars": 1200,
      "DraftKings": 1200,
      "FanDuel": 1200,
-     "BetMGM": 1250,
-     "Caesars": 1200,
-     "BetOnline": 1100,
-     "Novig": 1329,
-     "BetRivers": 1000,
-     "prophetx": 1100,
      "Fanatics": 1200,
+     "Novig": 1329,
+     "Polymarket": 1150,
      "polymarket_us": 1150,
-     "Polymarket": 1150,
-     "Bovada": 1200
+     "prophetx": 1100
     },
-    "found_at": "2026-12-25T16:31:28.201486+00:00",
-    "result": null
-   },
-   {
-    "id": "126f27c71e-Dawson Knox-player_anytime_td",
-    "event_id": "126f27c71e8130ef87de0d137e833d9b",
-    "sport": "nfl",
-    "game": "Buffalo Bills @ Denver Broncos",
-    "start": "2026-12-25T21:30:00Z",
-    "player": "Dawson Knox",
-    "market": "player_anytime_td",
-    "stat": "Anytime TD",
-    "book": "novig",
-    "book_name": "Novig",
-    "price": 590,
-    "fair_p": 0.1571,
-    "fair_odds": "+537",
-    "edge": 0.084,
-    "sources": 12,
-    "model_p": null,
-    "books_p": 0.1571,
-    "grade": "B",
-    "quotes": {
-     "DraftKings": 475,
-     "FanDuel": 500,
-     "BetMGM": 575,
-     "Caesars": 475,
-     "BetOnline": 450,
-     "Novig": 590,
-     "BetRivers": 460,
-     "prophetx": 495,
-     "Fanatics": 525,
-     "polymarket_us": 525,
-     "Polymarket": 567,
-     "Pinnacle": 490,
-     "Bovada": 460
-    },
-    "found_at": "2026-12-25T16:31:28.201486+00:00",
-    "result": null
-   },
-   {
-    "id": "2828c07018-Savion Williams-player_anytime_td",
-    "event_id": "2828c07018dfafbe96aba205809cc7ac",
-    "sport": "nfl",
-    "game": "Green Bay Packers @ Chicago Bears",
-    "start": "2026-12-25T18:00:00Z",
-    "player": "Savion Williams",
-    "market": "player_anytime_td",
-    "stat": "Anytime TD",
-    "book": "polymarket_us",
-    "book_name": "polymarket_us",
-    "price": 488,
-    "fair_p": 0.1835,
-    "fair_odds": "+445",
-    "edge": 0.079,
-    "sources": 12,
-    "model_p": null,
-    "books_p": 0.1835,
-    "grade": "B",
-    "quotes": {
-     "DraftKings": 390,
-     "FanDuel": 470,
-     "BetMGM": 350,
-     "Caesars": 400,
-     "BetOnline": 350,
-     "Novig": 456,
-     "BetRivers": 310,
-     "prophetx": 455,
-     "Fanatics": 450,
-     "polymarket_us": 488,
-     "Polymarket": 456,
-     "Pinnacle": 400,
-     "Bovada": 390
-    },
-    "found_at": "2026-12-25T16:31:28.201486+00:00",
-    "result": null
-   },
-   {
-    "id": "2828c07018-Mark Redman-player_anytime_td",
-    "event_id": "2828c07018dfafbe96aba205809cc7ac",
-    "sport": "nfl",
-    "game": "Green Bay Packers @ Chicago Bears",
-    "start": "2026-12-25T18:00:00Z",
-    "player": "Mark Redman",
-    "market": "player_anytime_td",
-    "stat": "Anytime TD",
-    "book": "novig",
-    "book_name": "Novig",
-    "price": 1438,
-    "fair_p": 0.0701,
-    "fair_odds": "+1327",
-    "edge": 0.0774,
+    "result": null,
     "sources": 11,
-    "model_p": null,
-    "books_p": 0.0701,
-    "grade": "B",
-    "quotes": {
-     "DraftKings": 1400,
-     "FanDuel": 1300,
-     "BetMGM": 1350,
-     "Caesars": 1200,
-     "BetOnline": 1100,
-     "Novig": 1438,
-     "BetRivers": 1050,
-     "prophetx": 1250,
-     "Fanatics": 1300,
-     "polymarket_us": 1329,
-     "Polymarket": 1150,
-     "Bovada": 1400
-    },
-    "found_at": "2026-12-25T16:31:28.201486+00:00",
-    "result": null
+    "sport": "nfl",
+    "start": "2026-12-26T01:15:00Z",
+    "stat": "Anytime TD",
+    "fair_now": 0.0776,
+    "fair_now_at": "2026-12-25T22:11:54.256551+00:00"
    },
    {
-    "id": "f1af9705db-Emanuel Wilson-player_anytime_td",
-    "event_id": "f1af9705dbd2bbe4f1555f080ad06ba2",
-    "sport": "nfl",
-    "game": "Los Angeles Rams @ Seattle Seahawks",
-    "start": "2026-12-26T01:15:00Z",
-    "player": "Emanuel Wilson",
-    "market": "player_anytime_td",
-    "stat": "Anytime TD",
     "book": "novig",
     "book_name": "Novig",
-    "price": 170,
-    "fair_p": 0.3956,
-    "fair_odds": "+153",
-    "edge": 0.0681,
-    "sources": 12,
-    "model_p": null,
     "books_p": 0.3956,
+    "edge": 0.0681,
+    "event_id": "f1af9705dbd2bbe4f1555f080ad06ba2",
+    "fair_odds": "+153",
+    "fair_p": 0.3956,
+    "found_at": "2026-12-25T16:31:28.201486+00:00",
+    "game": "Los Angeles Rams @ Seattle Seahawks",
     "grade": "B",
+    "id": "f1af9705db-Emanuel Wilson-player_anytime_td",
+    "market": "player_anytime_td",
+    "model_p": null,
+    "player": "Emanuel Wilson",
+    "price": 170,
     "quotes": {
+     "BetMGM": 140,
+     "BetOnline": 130,
+     "BetRivers": 145,
+     "Bovada": 140,
+     "Caesars": 139,
      "DraftKings": 140,
      "FanDuel": 145,
-     "BetMGM": 140,
-     "Caesars": 139,
-     "BetOnline": 130,
-     "Novig": 170,
-     "BetRivers": 145,
-     "prophetx": 164,
      "Fanatics": 140,
-     "polymarket_us": 170,
-     "Polymarket": 170,
+     "Novig": 170,
      "Pinnacle": 130,
-     "Bovada": 140
+     "Polymarket": 170,
+     "polymarket_us": 170,
+     "prophetx": 164
     },
-    "found_at": "2026-12-25T16:31:28.201486+00:00",
-    "result": null
+    "result": null,
+    "sources": 12,
+    "sport": "nfl",
+    "start": "2026-12-26T01:15:00Z",
+    "stat": "Anytime TD",
+    "fair_now": 0.374,
+    "fair_now_at": "2026-12-25T22:11:54.256551+00:00"
    },
    {
-    "id": "f1af9705db-Colby Parkinson-player_anytime_td",
-    "event_id": "f1af9705dbd2bbe4f1555f080ad06ba2",
-    "sport": "nfl",
-    "game": "Los Angeles Rams @ Seattle Seahawks",
-    "start": "2026-12-26T01:15:00Z",
-    "player": "Colby Parkinson",
-    "market": "player_anytime_td",
-    "stat": "Anytime TD",
     "book": "novig",
     "book_name": "Novig",
-    "price": 400,
-    "fair_p": 0.2125,
-    "fair_odds": "+371",
-    "edge": 0.0627,
-    "sources": 13,
-    "model_p": null,
     "books_p": 0.2125,
+    "edge": 0.0627,
+    "event_id": "f1af9705dbd2bbe4f1555f080ad06ba2",
+    "fair_odds": "+371",
+    "fair_p": 0.2125,
+    "found_at": "2026-12-25T16:31:28.201486+00:00",
+    "game": "Los Angeles Rams @ Seattle Seahawks",
     "grade": "B",
+    "id": "f1af9705db-Colby Parkinson-player_anytime_td",
+    "market": "player_anytime_td",
+    "model_p": null,
+    "player": "Colby Parkinson",
+    "price": 400,
     "quotes": {
+     "BetMGM": 380,
+     "BetOnline": 350,
+     "BetRivers": 390,
+     "Bovada": 400,
+     "Caesars": 360,
      "DraftKings": 400,
      "FanDuel": 350,
-     "BetMGM": 380,
-     "Caesars": 360,
-     "BetOnline": 350,
-     "Novig": 400,
-     "BetRivers": 390,
-     "prophetx": 355,
      "Fanatics": 380,
-     "polymarket_us": 355,
-     "Polymarket": 355,
+     "Novig": 400,
      "Pinnacle": 315,
+     "Polymarket": 355,
      "circasports": 370,
-     "Bovada": 400
+     "polymarket_us": 355,
+     "prophetx": 355
     },
-    "found_at": "2026-12-25T16:31:28.201486+00:00",
-    "result": null
+    "result": null,
+    "sources": 13,
+    "sport": "nfl",
+    "start": "2026-12-26T01:15:00Z",
+    "stat": "Anytime TD",
+    "fair_now": 0.2056,
+    "fair_now_at": "2026-12-25T22:11:54.256551+00:00"
    },
    {
+    "book": "novig",
+    "book_name": "Novig",
+    "books_p": 0.212,
+    "edge": 0.0598,
+    "event_id": "f1af9705dbd2bbe4f1555f080ad06ba2",
+    "fair_odds": "+372",
+    "fair_p": 0.212,
+    "found_at": "2026-12-25T16:31:28.201486+00:00",
+    "game": "Los Angeles Rams @ Seattle Seahawks",
+    "grade": "B",
     "id": "f1af9705db-Konata Mumpfield-player_anytime_td",
+    "market": "player_anytime_td",
+    "model_p": null,
+    "player": "Konata Mumpfield",
+    "price": 400,
+    "quotes": {
+     "BetMGM": 380,
+     "BetOnline": 350,
+     "BetRivers": 250,
+     "Bovada": 400,
+     "Caesars": 370,
+     "DraftKings": 400,
+     "FanDuel": 380,
+     "Fanatics": 370,
+     "Novig": 400,
+     "Pinnacle": 314,
+     "Polymarket": 376,
+     "circasports": 370,
+     "polymarket_us": 376,
+     "prophetx": 370
+    },
+    "result": null,
+    "sources": 13,
+    "sport": "nfl",
+    "start": "2026-12-26T01:15:00Z",
+    "stat": "Anytime TD",
+    "fair_now": 0.2024,
+    "fair_now_at": "2026-12-25T22:11:54.256551+00:00"
+   },
+   {
+    "id": "f1af9705db-Max Klare-player_anytime_td",
     "event_id": "f1af9705dbd2bbe4f1555f080ad06ba2",
     "sport": "nfl",
     "game": "Los Angeles Rams @ Seattle Seahawks",
     "start": "2026-12-26T01:15:00Z",
-    "player": "Konata Mumpfield",
+    "player": "Max Klare",
     "market": "player_anytime_td",
     "stat": "Anytime TD",
     "book": "novig",
     "book_name": "Novig",
-    "price": 400,
-    "fair_p": 0.212,
-    "fair_odds": "+372",
-    "edge": 0.0598,
-    "sources": 13,
+    "price": 1011,
+    "fair_p": 0.0946,
+    "fair_odds": "+957",
+    "edge": 0.0507,
+    "sources": 11,
     "model_p": null,
-    "books_p": 0.212,
+    "books_p": 0.0946,
     "grade": "B",
     "quotes": {
-     "DraftKings": 400,
-     "FanDuel": 380,
-     "BetMGM": 380,
-     "Caesars": 370,
-     "BetOnline": 350,
-     "Novig": 400,
-     "BetRivers": 250,
-     "prophetx": 370,
-     "Fanatics": 370,
-     "polymarket_us": 376,
-     "Polymarket": 376,
-     "Pinnacle": 314,
-     "circasports": 370,
-     "Bovada": 400
+     "DraftKings": 1000,
+     "FanDuel": 1000,
+     "BetMGM": 900,
+     "Caesars": 900,
+     "BetOnline": 800,
+     "Novig": 1011,
+     "BetRivers": 700,
+     "prophetx": 970,
+     "Fanatics": 950,
+     "polymarket_us": 900,
+     "Polymarket": 900,
+     "Bovada": 900
     },
-    "found_at": "2026-12-25T16:31:28.201486+00:00",
-    "result": null
-   },
-   {
-    "id": "126f27c71e-Courtland Sutton-player_anytime_td",
-    "event_id": "126f27c71e8130ef87de0d137e833d9b",
-    "sport": "nfl",
-    "game": "Buffalo Bills @ Denver Broncos",
-    "start": "2026-12-25T21:30:00Z",
-    "player": "Courtland Sutton",
-    "market": "player_anytime_td",
-    "stat": "Anytime TD",
-    "book": "novig",
-    "book_name": "Novig",
-    "price": 376,
-    "fair_p": 0.2221,
-    "fair_odds": "+350",
-    "edge": 0.0571,
-    "sources": 12,
-    "model_p": null,
-    "books_p": 0.2221,
-    "grade": "B",
-    "quotes": {
-     "DraftKings": 320,
-     "FanDuel": 320,
-     "BetMGM": 350,
-     "Caesars": 305,
-     "BetOnline": 300,
-     "Novig": 376,
-     "BetRivers": 285,
-     "prophetx": 350,
-     "Fanatics": 310,
-     "polymarket_us": 376,
-     "Polymarket": 355,
-     "Pinnacle": 314,
-     "Bovada": 320
-    },
-    "found_at": "2026-12-25T16:31:28.201486+00:00",
+    "found_at": "2026-12-25T22:11:54.256551+00:00",
     "result": null
    }
   ],
   "board": [
-   {
-    "event_id": "2828c07018dfafbe96aba205809cc7ac",
-    "sport": "nfl",
-    "game": "Green Bay Packers @ Chicago Bears",
-    "start": "2026-12-25T18:00:00Z",
-    "players": [
-     {
-      "player": "Josh Jacobs",
-      "player_anytime_td": {
-       "fair": 0.5428,
-       "n": 14,
-       "best": {
-        "book": "novig",
-        "book_name": "Novig",
-        "price": -117,
-        "ev": 0.0088,
-        "fair_ex": 0.5439,
-        "books_ex": 0.5439,
-        "n": 13
-       }
-      }
-     },
-     {
-      "player": "D'Andre Swift",
-      "player_anytime_td": {
-       "fair": 0.4797,
-       "n": 14,
-       "best": {
-        "book": "novig",
-        "book_name": "Novig",
-        "price": 104,
-        "ev": -0.0247,
-        "fair_ex": 0.4781,
-        "books_ex": 0.4781,
-        "n": 13
-       }
-      }
-     },
-     {
-      "player": "Christian Watson",
-      "player_anytime_td": {
-       "fair": 0.4335,
-       "n": 13,
-       "best": {
-        "book": "polymarket_us",
-        "book_name": "polymarket_us",
-        "price": 127,
-        "ev": -0.0162,
-        "fair_ex": 0.4334,
-        "books_ex": 0.4334,
-        "n": 12
-       }
-      }
-     },
-     {
-      "player": "Kyle Monangai",
-      "player_anytime_td": {
-       "fair": 0.4238,
-       "n": 14,
-       "best": {
-        "book": "polymarket_us",
-        "book_name": "polymarket_us",
-        "price": 133,
-        "ev": -0.0126,
-        "fair_ex": 0.4238,
-        "books_ex": 0.4238,
-        "n": 13
-       }
-      }
-     },
-     {
-      "player": "Matthew Golden",
-      "player_anytime_td": {
-       "fair": 0.4072,
-       "n": 13,
-       "best": {
-        "book": "polymarket_us",
-        "book_name": "polymarket_us",
-        "price": 138,
-        "ev": -0.0321,
-        "fair_ex": 0.4067,
-        "books_ex": 0.4067,
-        "n": 12
-       }
-      }
-     },
-     {
-      "player": "Rome Odunze",
-      "player_anytime_td": {
-       "fair": 0.3505,
-       "n": 13,
-       "best": {
-        "book": "polymarket_us",
-        "book_name": "polymarket_us",
-        "price": 178,
-        "ev": -0.0264,
-        "fair_ex": 0.3502,
-        "books_ex": 0.3502,
-        "n": 12
-       }
-      }
-     },
-     {
-      "player": "Luther Burden III",
-      "player_anytime_td": {
-       "fair": 0.3429,
-       "n": 13,
-       "best": {
-        "book": "polymarket_us",
-        "book_name": "polymarket_us",
-        "price": 194,
-        "ev": 0.0092,
-        "fair_ex": 0.3433,
-        "books_ex": 0.3433,
-        "n": 12
-       }
-      }
-     },
-     {
-      "player": "Colston Loveland",
-      "player_anytime_td": {
-       "fair": 0.2955,
-       "n": 13,
-       "best": {
-        "book": "polymarket_us",
-        "book_name": "polymarket_us",
-        "price": 233,
-        "ev": -0.0164,
-        "fair_ex": 0.2954,
-        "books_ex": 0.2954,
-        "n": 12
-       }
-      }
-     },
-     {
-      "player": "Caleb Williams",
-      "player_anytime_td": {
-       "fair": 0.1914,
-       "n": 13,
-       "best": {
-        "book": "novig",
-        "book_name": "Novig",
-        "price": 426,
-        "ev": 0.011,
-        "fair_ex": 0.1922,
-        "books_ex": 0.1922,
-        "n": 12
-       }
-      }
-     },
-     {
-      "player": "Savion Williams",
-      "player_anytime_td": {
-       "fair": 0.1827,
-       "n": 13,
-       "best": {
-        "book": "polymarket_us",
-        "book_name": "polymarket_us",
-        "price": 488,
-        "ev": 0.079,
-        "fair_ex": 0.1835,
-        "books_ex": 0.1835,
-        "n": 12
-       }
-      }
-     },
-     {
-      "player": "Kalif Raymond",
-      "player_anytime_td": {
-       "fair": 0.1638,
-       "n": 13,
-       "best": {
-        "book": "polymarket_us",
-        "book_name": "polymarket_us",
-        "price": 525,
-        "ev": 0.0255,
-        "fair_ex": 0.1641,
-        "books_ex": 0.1641,
-        "n": 12
-       }
-      }
-     },
-     {
-      "player": "Jonnu Smith",
-      "player_anytime_td": {
-       "fair": 0.1447,
-       "n": 13,
-       "best": {
-        "book": "novig",
-        "book_name": "Novig",
-        "price": 614,
-        "ev": 0.043,
-        "fair_ex": 0.1461,
-        "books_ex": 0.1461,
-        "n": 12
-       }
-      }
-     },
-     {
-      "player": "Sam Roush",
-      "player_anytime_td": {
-       "fair": 0.1272,
-       "n": 13,
-       "best": {
-        "book": "novig",
-        "book_name": "Novig",
-        "price": 770,
-        "ev": 0.1351,
-        "fair_ex": 0.1305,
-        "books_ex": 0.1305,
-        "n": 12
-       }
-      }
-     },
-     {
-      "player": "Jordan Love",
-      "player_anytime_td": {
-       "fair": 0.1131,
-       "n": 13,
-       "best": {
-        "book": "polymarket_us",
-        "book_name": "polymarket_us",
-        "price": 733,
-        "ev": -0.0603,
-        "fair_ex": 0.1128,
-        "books_ex": 0.1128,
-        "n": 12
-       }
-      }
-     }
-    ]
-   },
-   {
-    "event_id": "126f27c71e8130ef87de0d137e833d9b",
-    "sport": "nfl",
-    "game": "Buffalo Bills @ Denver Broncos",
-    "start": "2026-12-25T21:30:00Z",
-    "players": [
-     {
-      "player": "James Cook",
-      "player_anytime_td": {
-       "fair": 0.597,
-       "n": 14,
-       "best": {
-        "book": "polymarket_us",
-        "book_name": "polymarket_us",
-        "price": -156,
-        "ev": -0.0208,
-        "fair_ex": 0.5967,
-        "books_ex": 0.5967,
-        "n": 13
-       }
-      }
-     },
-     {
-      "player": "Josh Allen",
-      "player_anytime_td": {
-       "fair": 0.5443,
-       "n": 13,
-       "best": {
-        "book": "polymarket_us",
-        "book_name": "polymarket_us",
-        "price": -122,
-        "ev": -0.0096,
-        "fair_ex": 0.5443,
-        "books_ex": 0.5443,
-        "n": 12
-       }
-      }
-     },
-     {
-      "player": "Jonah Coleman",
-      "player_anytime_td": {
-       "fair": 0.5147,
-       "n": 14,
-       "best": {
-        "book": "polymarket_us",
-        "book_name": "polymarket_us",
-        "price": -108,
-        "ev": -0.0088,
-        "fair_ex": 0.5147,
-        "books_ex": 0.5147,
-        "n": 13
-       }
-      }
-     },
-     {
-      "player": "DJ Moore",
-      "player_anytime_td": {
-       "fair": 0.3553,
-       "n": 13,
-       "best": {
-        "book": "novig",
-        "book_name": "Novig",
-        "price": 178,
-        "ev": -0.0141,
-        "fair_ex": 0.3546,
-        "books_ex": 0.3546,
-        "n": 12
-       }
-      }
-     },
-     {
-      "player": "Pat Bryant",
-      "player_anytime_td": {
-       "fair": 0.3403,
-       "n": 13,
-       "best": {
-        "book": "polymarket_us",
-        "book_name": "polymarket_us",
-        "price": 186,
-        "ev": -0.0278,
-        "fair_ex": 0.3399,
-        "books_ex": 0.3399,
-        "n": 12
-       }
-      }
-     },
-     {
-      "player": "RJ Harvey",
-      "player_anytime_td": {
-       "fair": 0.2901,
-       "n": 13,
-       "best": {
-        "book": "polymarket_us",
-        "book_name": "polymarket_us",
-        "price": 245,
-        "ev": 0.0015,
-        "fair_ex": 0.2903,
-        "books_ex": 0.2903,
-        "n": 12
-       }
-      }
-     },
-     {
-      "player": "Khalil Shakir",
-      "player_anytime_td": {
-       "fair": 0.2839,
-       "n": 13,
-       "best": {
-        "book": "novig",
-        "book_name": "Novig",
-        "price": 264,
-        "ev": 0.0432,
-        "fair_ex": 0.2866,
-        "books_ex": 0.2866,
-        "n": 12
-       }
-      }
-     },
-     {
-      "player": "Dalton Kincaid",
-      "player_anytime_td": {
-       "fair": 0.2714,
-       "n": 13,
-       "best": {
-        "book": "novig",
-        "book_name": "Novig",
-        "price": 270,
-        "ev": 0.0064,
-        "fair_ex": 0.272,
-        "books_ex": 0.272,
-        "n": 12
-       }
-      }
-     },
-     {
-      "player": "Jaylen Waddle",
-      "player_anytime_td": {
-       "fair": 0.2611,
-       "n": 13,
-       "best": {
-        "book": "novig",
-        "book_name": "Novig",
-        "price": 285,
-        "ev": 0.0092,
-        "fair_ex": 0.2621,
-        "books_ex": 0.2621,
-        "n": 12
-       }
-      }
-     },
-     {
-      "player": "Courtland Sutton",
-      "player_anytime_td": {
-       "fair": 0.2194,
-       "n": 13,
-       "best": {
-        "book": "novig",
-        "book_name": "Novig",
-        "price": 376,
-        "ev": 0.0571,
-        "fair_ex": 0.2221,
-        "books_ex": 0.2221,
-        "n": 12
-       }
-      }
-     },
-     {
-      "player": "Keon Coleman",
-      "player_anytime_td": {
-       "fair": 0.2049,
-       "n": 13,
-       "best": {
-        "book": "novig",
-        "book_name": "Novig",
-        "price": 400,
-        "ev": 0.0322,
-        "fair_ex": 0.2064,
-        "books_ex": 0.2064,
-        "n": 12
-       }
-      }
-     },
-     {
-      "player": "Bo Nix",
-      "player_anytime_td": {
-       "fair": 0.1881,
-       "n": 13,
-       "best": {
-        "book": "polymarket_us",
-        "book_name": "polymarket_us",
-        "price": 426,
-        "ev": -0.0105,
-        "fair_ex": 0.1881,
-        "books_ex": 0.1881,
-        "n": 12
-       }
-      }
-     },
-     {
-      "player": "Evan Engram",
-      "player_anytime_td": {
-       "fair": 0.1719,
-       "n": 13,
-       "best": {
-        "book": "novig",
-        "book_name": "Novig",
-        "price": 488,
-        "ev": 0.0189,
-        "fair_ex": 0.1733,
-        "books_ex": 0.1733,
-        "n": 12
-       }
-      }
-     },
-     {
-      "player": "Dawson Knox",
-      "player_anytime_td": {
-       "fair": 0.1545,
-       "n": 13,
-       "best": {
-        "book": "novig",
-        "book_name": "Novig",
-        "price": 590,
-        "ev": 0.084,
-        "fair_ex": 0.1571,
-        "books_ex": 0.1571,
-        "n": 12
-       }
-      }
-     }
-    ]
-   },
    {
     "event_id": "f1af9705dbd2bbe4f1555f080ad06ba2",
     "sport": "nfl",
@@ -963,15 +363,15 @@
      {
       "player": "Jaxon Smith-Njigba",
       "player_anytime_td": {
-       "fair": 0.4943,
+       "fair": 0.4842,
        "n": 14,
        "best": {
         "book": "polymarket_us",
         "book_name": "polymarket_us",
         "price": 104,
-        "ev": 0.0092,
-        "fair_ex": 0.4947,
-        "books_ex": 0.4947,
+        "ev": -0.0124,
+        "fair_ex": 0.4841,
+        "books_ex": 0.4841,
         "n": 13
        }
       }
@@ -979,15 +379,15 @@
      {
       "player": "Blake Corum",
       "player_anytime_td": {
-       "fair": 0.4302,
+       "fair": 0.4151,
        "n": 14,
        "best": {
-        "book": "polymarket_us",
-        "book_name": "polymarket_us",
+        "book": "novig",
+        "book_name": "Novig",
         "price": 138,
-        "ev": 0.0252,
-        "fair_ex": 0.4308,
-        "books_ex": 0.4308,
+        "ev": -0.0115,
+        "fair_ex": 0.4153,
+        "books_ex": 0.4153,
         "n": 13
        }
       }
@@ -995,31 +395,31 @@
      {
       "player": "Emanuel Wilson",
       "player_anytime_td": {
-       "fair": 0.39,
-       "n": 13,
+       "fair": 0.374,
+       "n": 14,
        "best": {
         "book": "novig",
         "book_name": "Novig",
-        "price": 170,
-        "ev": 0.0681,
-        "fair_ex": 0.3956,
-        "books_ex": 0.3956,
-        "n": 12
+        "price": 174,
+        "ev": 0.0306,
+        "fair_ex": 0.3761,
+        "books_ex": 0.3761,
+        "n": 13
        }
       }
      },
      {
       "player": "AJ Barner",
       "player_anytime_td": {
-       "fair": 0.3278,
+       "fair": 0.3123,
        "n": 14,
        "best": {
-        "book": "polymarket_us",
-        "book_name": "polymarket_us",
-        "price": 212,
-        "ev": 0.024,
-        "fair_ex": 0.3282,
-        "books_ex": 0.3282,
+        "book": "novig",
+        "book_name": "Novig",
+        "price": 223,
+        "ev": 0.0121,
+        "fair_ex": 0.3134,
+        "books_ex": 0.3134,
         "n": 13
        }
       }
@@ -1027,15 +427,15 @@
      {
       "player": "Kyren Williams",
       "player_anytime_td": {
-       "fair": 0.2501,
+       "fair": 0.2478,
        "n": 14,
        "best": {
         "book": "novig",
         "book_name": "Novig",
-        "price": 300,
-        "ev": 0.0043,
-        "fair_ex": 0.2511,
-        "books_ex": 0.2511,
+        "price": 308,
+        "ev": 0.0142,
+        "fair_ex": 0.2486,
+        "books_ex": 0.2486,
         "n": 13
        }
       }
@@ -1043,15 +443,15 @@
      {
       "player": "Cooper Kupp",
       "player_anytime_td": {
-       "fair": 0.2122,
+       "fair": 0.2118,
        "n": 14,
        "best": {
         "book": "novig",
         "book_name": "Novig",
         "price": 376,
-        "ev": 0.0141,
-        "fair_ex": 0.213,
-        "books_ex": 0.213,
+        "ev": 0.011,
+        "fair_ex": 0.2124,
+        "books_ex": 0.2124,
         "n": 13
        }
       }
@@ -1059,15 +459,15 @@
      {
       "player": "Colby Parkinson",
       "player_anytime_td": {
-       "fair": 0.2103,
+       "fair": 0.2056,
        "n": 14,
        "best": {
         "book": "novig",
         "book_name": "Novig",
-        "price": 400,
-        "ev": 0.0627,
-        "fair_ex": 0.2125,
-        "books_ex": 0.2125,
+        "price": 426,
+        "ev": 0.0994,
+        "fair_ex": 0.209,
+        "books_ex": 0.209,
         "n": 13
        }
       }
@@ -1075,15 +475,15 @@
      {
       "player": "Konata Mumpfield",
       "player_anytime_td": {
-       "fair": 0.2098,
+       "fair": 0.2024,
        "n": 14,
        "best": {
         "book": "novig",
         "book_name": "Novig",
-        "price": 400,
-        "ev": 0.0598,
-        "fair_ex": 0.212,
-        "books_ex": 0.212,
+        "price": 426,
+        "ev": 0.0803,
+        "fair_ex": 0.2054,
+        "books_ex": 0.2054,
         "n": 13
        }
       }
@@ -1097,9 +497,9 @@
         "book": "novig",
         "book_name": "Novig",
         "price": 471,
-        "ev": 0.0312,
-        "fair_ex": 0.1806,
-        "books_ex": 0.1806,
+        "ev": 0.0302,
+        "fair_ex": 0.1804,
+        "books_ex": 0.1804,
         "n": 13
        }
       }
@@ -1107,15 +507,15 @@
      {
       "player": "Rashid Shaheed",
       "player_anytime_td": {
-       "fair": 0.1518,
+       "fair": 0.1463,
        "n": 13,
        "best": {
-        "book": "novig",
-        "book_name": "Novig",
-        "price": 545,
-        "ev": -0.0254,
-        "fair_ex": 0.1511,
-        "books_ex": 0.1511,
+        "book": "polymarket_us",
+        "book_name": "polymarket_us",
+        "price": 614,
+        "ev": 0.0473,
+        "fair_ex": 0.1467,
+        "books_ex": 0.1467,
         "n": 12
        }
       }
@@ -1123,15 +523,15 @@
      {
       "player": "Max Klare",
       "player_anytime_td": {
-       "fair": 0.0983,
+       "fair": 0.093,
        "n": 12,
        "best": {
-        "book": "polymarket_us",
-        "book_name": "polymarket_us",
-        "price": 900,
-        "ev": -0.0166,
-        "fair_ex": 0.0983,
-        "books_ex": 0.0983,
+        "book": "novig",
+        "book_name": "Novig",
+        "price": 1011,
+        "ev": 0.0507,
+        "fair_ex": 0.0946,
+        "books_ex": 0.0946,
         "n": 11
        }
       }
@@ -1139,15 +539,15 @@
      {
       "player": "Tutu Atwell",
       "player_anytime_td": {
-       "fair": 0.0824,
+       "fair": 0.0837,
        "n": 13,
        "best": {
         "book": "novig",
         "book_name": "Novig",
-        "price": 1150,
-        "ev": 0.0422,
-        "fair_ex": 0.0834,
-        "books_ex": 0.0834,
+        "price": 1329,
+        "ev": 0.2499,
+        "fair_ex": 0.0875,
+        "books_ex": 0.0875,
         "n": 12
        }
       }
@@ -1155,15 +555,15 @@
      {
       "player": "CJ Daniels",
       "player_anytime_td": {
-       "fair": 0.0812,
+       "fair": 0.0828,
        "n": 13,
        "best": {
-        "book": "novig",
-        "book_name": "Novig",
-        "price": 1150,
-        "ev": 0.0211,
-        "fair_ex": 0.0817,
-        "books_ex": 0.0817,
+        "book": "polymarket_us",
+        "book_name": "polymarket_us",
+        "price": 1329,
+        "ev": 0.1933,
+        "fair_ex": 0.0835,
+        "books_ex": 0.0835,
         "n": 12
        }
       }
@@ -1171,15 +571,15 @@
      {
       "player": "Xavier Smith",
       "player_anytime_td": {
-       "fair": 0.0742,
+       "fair": 0.0776,
        "n": 12,
        "best": {
-        "book": "novig",
-        "book_name": "Novig",
-        "price": 1329,
-        "ev": 0.0871,
-        "fair_ex": 0.0761,
-        "books_ex": 0.0761,
+        "book": "polymarket_us",
+        "book_name": "polymarket_us",
+        "price": 1150,
+        "ev": -0.0312,
+        "fair_ex": 0.0775,
+        "books_ex": 0.0775,
         "n": 11
        }
       }
@@ -1187,8 +587,81 @@
     ]
    }
   ],
-  "scanned_at": "2026-12-25T16:31:28.201486+00:00",
+  "scanned_at": "2026-12-25T22:11:54.256551+00:00",
   "recent": [
+   {
+    "book": "polymarket_us",
+    "book_name": "polymarket_us",
+    "books_p": 0.1835,
+    "edge": 0.079,
+    "event_id": "2828c07018dfafbe96aba205809cc7ac",
+    "fair_odds": "+445",
+    "fair_p": 0.1835,
+    "found_at": "2026-12-25T16:31:28.201486+00:00",
+    "game": "Green Bay Packers @ Chicago Bears",
+    "grade": "B",
+    "id": "2828c07018-Savion Williams-player_anytime_td",
+    "market": "player_anytime_td",
+    "model_p": null,
+    "player": "Savion Williams",
+    "price": 488,
+    "quotes": {
+     "BetMGM": 350,
+     "BetOnline": 350,
+     "BetRivers": 310,
+     "Bovada": 390,
+     "Caesars": 400,
+     "DraftKings": 390,
+     "FanDuel": 470,
+     "Fanatics": 450,
+     "Novig": 456,
+     "Pinnacle": 400,
+     "Polymarket": 456,
+     "polymarket_us": 488,
+     "prophetx": 455
+    },
+    "result": "WIN",
+    "sources": 12,
+    "sport": "nfl",
+    "start": "2026-12-25T18:00:00Z",
+    "stat": "Anytime TD"
+   },
+   {
+    "book": "novig",
+    "book_name": "Novig",
+    "books_p": 0.0701,
+    "edge": 0.0774,
+    "event_id": "2828c07018dfafbe96aba205809cc7ac",
+    "fair_odds": "+1327",
+    "fair_p": 0.0701,
+    "found_at": "2026-12-25T16:31:28.201486+00:00",
+    "game": "Green Bay Packers @ Chicago Bears",
+    "grade": "B",
+    "id": "2828c07018-Mark Redman-player_anytime_td",
+    "market": "player_anytime_td",
+    "model_p": null,
+    "player": "Mark Redman",
+    "price": 1438,
+    "quotes": {
+     "BetMGM": 1350,
+     "BetOnline": 1100,
+     "BetRivers": 1050,
+     "Bovada": 1400,
+     "Caesars": 1200,
+     "DraftKings": 1400,
+     "FanDuel": 1300,
+     "Fanatics": 1300,
+     "Novig": 1438,
+     "Polymarket": 1150,
+     "polymarket_us": 1329,
+     "prophetx": 1250
+    },
+    "result": "LOSS",
+    "sources": 11,
+    "sport": "nfl",
+    "start": "2026-12-25T18:00:00Z",
+    "stat": "Anytime TD"
+   },
    {
     "book": "novig",
     "book_name": "Novig",
@@ -5740,7 +5213,7 @@
   "by_book": {},
   "open": [],
   "board": [],
-  "scanned_at": "2026-12-25T16:31:28.201486+00:00",
+  "scanned_at": "2026-12-25T22:11:54.256551+00:00",
   "recent": []
  }
 }
