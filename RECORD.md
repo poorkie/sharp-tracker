@@ -1,6 +1,6 @@
 # Sharp Tracker: graded record
 
-Updated 2026-12-25 15:50 UTC. Every alert is logged at the price when it fired and graded automatically, losses included. CLV = price at game start minus alert price; consistently positive CLV is the strongest sign of real edge.
+Updated 2026-12-25 16:00 UTC. Every alert is logged at the price when it fired and graded automatically, losses included. CLV = price at game start minus alert price; consistently positive CLV is the strongest sign of real edge.
 
 ## Overall
 | | Record | Units ($100 = 1u) | ROI | Avg CLV | Beat close | Pending |
@@ -30,7 +30,7 @@ Updated 2026-12-25 15:50 UTC. Every alert is logged at the price when it fired a
 | Alerted (UTC) | Sport | Pick | Entry | Close | Books fair | Sharps | Result |
 |---|---|---|---|---|---|---|---|
 | 2026-12-25 14:50 | NFL | [Packers +2.5: Packers vs. Bears](https://polymarket.com/event/nfl-gb-chi-2026-12-25) | 0.41 | 0.42 | – | 7 / $14,075 | pending |
-| 2026-12-25 11:50 | NBA | [Over 237.5: Nuggets vs. Warriors](https://polymarket.com/event/nba-den-gsw-2026-12-25) | 0.42 | 0.42 | – | 3 / $2,989 | pending |
+| 2026-12-25 11:50 | NBA | [Over 237.5: Nuggets vs. Warriors](https://polymarket.com/event/nba-den-gsw-2026-12-25) | 0.42 | 0.48 | – | 3 / $2,989 | pending |
 | 2026-12-25 10:00 | NBA | [Over 213.5: Spurs vs. Knicks](https://polymarket.com/event/nba-sas-nyk-2026-12-25) | 0.51 | 0.47 | – | 3 / $6,504 | pending |
 | 2026-12-25 09:30 | NBA | [Warriors +4.5: Nuggets vs. Warriors](https://polymarket.com/event/nba-den-gsw-2026-12-25) | 0.48 | 0.48 | – | 4 / $2,611 | pending |
 | 2026-12-25 01:30 | NBA | [Heat +6.5: Heat vs. Celtics](https://polymarket.com/event/nba-mia-bos-2026-12-25) | 0.51 | 0.51 | – | 5 / $11,152 | pending |
