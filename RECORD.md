@@ -1,6 +1,6 @@
 # Sharp Tracker: graded record
 
-Updated 2026-12-25 00:10 UTC. Every alert is logged at the price when it fired and graded automatically, losses included. CLV = price at game start minus alert price; consistently positive CLV is the strongest sign of real edge.
+Updated 2026-12-25 00:20 UTC. Every alert is logged at the price when it fired and graded automatically, losses included. CLV = price at game start minus alert price; consistently positive CLV is the strongest sign of real edge.
 
 ## Overall
 | | Record | Units ($100 = 1u) | ROI | Avg CLV | Beat close | Pending |
@@ -32,7 +32,7 @@ Updated 2026-12-25 00:10 UTC. Every alert is logged at the price when it fired a
 | 2026-12-24 21:10 | NFL | [Broncos: Bills vs. Broncos](https://polymarket.com/event/nfl-buf-den-2026-12-25) | 0.38 | 0.38 | 39% | 3 / $5,017 | pending |
 | 2026-12-24 20:00 | NBA | [Knicks +4.5: Spurs vs. Knicks](https://polymarket.com/event/nba-sas-nyk-2026-12-25) | 0.48 | 0.46 | – | 3 / $3,400 | pending |
 | 2026-12-24 18:40 | NFL | [Eagles +6.5: Texans vs. Eagles](https://polymarket.com/event/nfl-hou-phi-2026-12-25) | 0.51 | 0.51 | – | 6 / $12,874 | pending |
-| 2026-12-24 18:40 | NFL | [Over 36.5: Texans vs. Eagles](https://polymarket.com/event/nfl-hou-phi-2026-12-25) | 0.47 | 0.47 | – | 3 / $2,266 | pending |
+| 2026-12-24 18:40 | NFL | [Over 36.5: Texans vs. Eagles](https://polymarket.com/event/nfl-hou-phi-2026-12-25) | 0.47 | 0.45 | – | 3 / $2,266 | pending |
 | 2026-12-23 22:40 | NBA | [Under 225.5: Jazz vs. Knicks](https://polymarket.com/event/nba-uta-nyk-2026-12-23) | 0.53 | 0.47 | – | 3 / $2,488 | LOSS (-100) |
 | 2026-12-23 18:10 | NBA | [Over 225.5: Thunder vs. Pelicans](https://polymarket.com/event/nba-okc-nop-2026-12-23) | 0.49 | 0.52 | – | 5 / $4,560 | LOSS (-100) |
 | 2026-12-22 23:50 | NHL | [Toronto Maple Leafs: Toronto Maple Leafs vs. Detroit Red Wings](https://polymarket.com/event/nhl-tor-det-2026-12-22) | 0.40 | 0.40 | 40% | 5 / $8,692 | LOSS (-100) |
