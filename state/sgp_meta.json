@@ -1,322 +1,1076 @@
 {
  "board": [
   {
+   "cat": "opp",
+   "ev": -0.0677,
+   "event_id": "2828c07018dfafbe96aba205809cc7ac",
+   "fair_joint": 0.248,
+   "game": "Green Bay Packers @ Chicago Bears",
+   "id": "2828c07018-caleb williams-231.5-matthew golden-72.5",
+   "legs": [
+    {
+     "fair": 0.4989,
+     "line": 231.5,
+     "market": "player_pass_yds",
+     "player": "Caleb Williams"
+    },
+    {
+     "fair": 0.5,
+     "line": 72.5,
+     "market": "player_reception_yds",
+     "player": "Matthew Golden",
+     "team": "Green Bay Packers"
+    }
+   ],
+   "novig_ratio": 1.066,
+   "phi": -0.0057,
+   "price": 0.266,
+   "sport": "nfl",
+   "start": "2026-12-25T18:00:00Z",
+   "true_ratio": 0.994
+  },
+  {
    "cat": "own1",
-   "ev": -0.0148,
-   "event_id": "3f226ec5402c6ec4d84a59be80c2fa67",
-   "fair_joint": 0.3192,
-   "game": "Houston Texans @ Philadelphia Eagles",
-   "id": "3f226ec540-cj stroud-214.5-nico collins-49.5",
-   "legs": [
-    {
-     "fair": 0.4993,
-     "line": 214.5,
-     "market": "player_pass_yds",
-     "player": "C.J. Stroud"
-    },
-    {
-     "fair": 0.4996,
-     "line": 49.5,
-     "market": "player_reception_yds",
-     "player": "Nico Collins",
-     "team": "Houston Texans"
-    }
-   ],
-   "novig_ratio": 1.299,
-   "phi": 0.2792,
-   "price": 0.324,
-   "sport": "nfl",
-   "start": "2026-12-25T01:15:00Z",
-   "true_ratio": 1.28
-  },
-  {
-   "cat": "own4",
-   "ev": 0.0817,
-   "event_id": "3f226ec5402c6ec4d84a59be80c2fa67",
-   "fair_joint": 0.3083,
-   "game": "Houston Texans @ Philadelphia Eagles",
-   "id": "3f226ec540-cj stroud-214.5-xavier hutchinson-30.5",
-   "legs": [
-    {
-     "fair": 0.4993,
-     "line": 214.5,
-     "market": "player_pass_yds",
-     "player": "C.J. Stroud"
-    },
-    {
-     "fair": 0.5042,
-     "line": 30.5,
-     "market": "player_reception_yds",
-     "player": "Xavier Hutchinson",
-     "team": "Houston Texans"
-    }
-   ],
-   "novig_ratio": 1.132,
-   "phi": 0.2261,
-   "price": 0.285,
-   "sport": "nfl",
-   "start": "2026-12-25T01:15:00Z",
-   "true_ratio": 1.225
-  },
-  {
-   "cat": "own2",
-   "ev": 0.122,
-   "event_id": "3f226ec5402c6ec4d84a59be80c2fa67",
-   "fair_joint": 0.331,
-   "game": "Houston Texans @ Philadelphia Eagles",
-   "id": "3f226ec540-cj stroud-214.5-tank dell-29.5",
-   "legs": [
-    {
-     "fair": 0.4993,
-     "line": 214.5,
-     "market": "player_pass_yds",
-     "player": "C.J. Stroud"
-    },
-    {
-     "fair": 0.4985,
-     "line": 29.5,
-     "market": "player_reception_yds",
-     "player": "Tank Dell",
-     "team": "Houston Texans"
-    }
-   ],
-   "novig_ratio": 1.185,
-   "phi": 0.3284,
-   "price": 0.295,
-   "sport": "nfl",
-   "start": "2026-12-25T01:15:00Z",
-   "true_ratio": 1.33
-  },
-  {
-   "cat": "opp",
-   "ev": 0.0631,
-   "event_id": "3f226ec5402c6ec4d84a59be80c2fa67",
-   "fair_joint": 0.2488,
-   "game": "Houston Texans @ Philadelphia Eagles",
-   "id": "3f226ec540-cj stroud-214.5-dallas goedert-26.5",
-   "legs": [
-    {
-     "fair": 0.4993,
-     "line": 214.5,
-     "market": "player_pass_yds",
-     "player": "C.J. Stroud"
-    },
-    {
-     "fair": 0.5023,
-     "line": 26.5,
-     "market": "player_reception_yds",
-     "player": "Dallas Goedert",
-     "team": "Philadelphia Eagles"
-    }
-   ],
-   "novig_ratio": 0.933,
-   "phi": -0.008,
-   "price": 0.234,
-   "sport": "nfl",
-   "start": "2026-12-25T01:15:00Z",
-   "true_ratio": 0.992
-  },
-  {
-   "cat": "opp",
-   "ev": 0.0722,
-   "event_id": "3f226ec5402c6ec4d84a59be80c2fa67",
-   "fair_joint": 0.2445,
-   "game": "Houston Texans @ Philadelphia Eagles",
-   "id": "3f226ec540-cj stroud-214.5-devonta smith-55.5",
-   "legs": [
-    {
-     "fair": 0.4993,
-     "line": 214.5,
-     "market": "player_pass_yds",
-     "player": "C.J. Stroud"
-    },
-    {
-     "fair": 0.4936,
-     "line": 55.5,
-     "market": "player_reception_yds",
-     "player": "DeVonta Smith",
-     "team": "Philadelphia Eagles"
-    }
-   ],
-   "novig_ratio": 0.925,
-   "phi": -0.008,
-   "price": 0.228,
-   "sport": "nfl",
-   "start": "2026-12-25T01:15:00Z",
-   "true_ratio": 0.992
-  },
-  {
-   "cat": "opp",
-   "ev": -0.0417,
-   "event_id": "3f226ec5402c6ec4d84a59be80c2fa67",
-   "fair_joint": 0.2472,
-   "game": "Houston Texans @ Philadelphia Eagles",
-   "id": "3f226ec540-tanner mckee-170.5-nico collins-49.5",
+   "ev": -0.019,
+   "event_id": "2828c07018dfafbe96aba205809cc7ac",
+   "fair_joint": 0.3208,
+   "game": "Green Bay Packers @ Chicago Bears",
+   "id": "2828c07018-caleb williams-231.5-rome odunze-56.5",
    "legs": [
     {
      "fair": 0.4989,
-     "line": 170.5,
+     "line": 231.5,
      "market": "player_pass_yds",
-     "player": "Tanner McKee"
+     "player": "Caleb Williams"
     },
     {
-     "fair": 0.4996,
-     "line": 49.5,
+     "fair": 0.5,
+     "line": 56.5,
      "market": "player_reception_yds",
-     "player": "Nico Collins",
-     "team": "Houston Texans"
+     "player": "Rome Odunze",
+     "team": "Chicago Bears"
     }
    ],
-   "novig_ratio": 1.035,
-   "phi": -0.008,
-   "price": 0.258,
+   "novig_ratio": 1.311,
+   "phi": 0.2854,
+   "price": 0.327,
    "sport": "nfl",
-   "start": "2026-12-25T01:15:00Z",
-   "true_ratio": 0.992
-  },
-  {
-   "cat": "opp",
-   "ev": -0.0053,
-   "event_id": "3f226ec5402c6ec4d84a59be80c2fa67",
-   "fair_joint": 0.2467,
-   "game": "Houston Texans @ Philadelphia Eagles",
-   "id": "3f226ec540-tanner mckee-170.5-tank dell-29.5",
-   "legs": [
-    {
-     "fair": 0.4989,
-     "line": 170.5,
-     "market": "player_pass_yds",
-     "player": "Tanner McKee"
-    },
-    {
-     "fair": 0.4985,
-     "line": 29.5,
-     "market": "player_reception_yds",
-     "player": "Tank Dell",
-     "team": "Houston Texans"
-    }
-   ],
-   "novig_ratio": 0.997,
-   "phi": -0.008,
-   "price": 0.248,
-   "sport": "nfl",
-   "start": "2026-12-25T01:15:00Z",
-   "true_ratio": 0.992
+   "start": "2026-12-25T18:00:00Z",
+   "true_ratio": 1.286
   },
   {
    "cat": "own3",
-   "ev": -0.0372,
-   "event_id": "3f226ec5402c6ec4d84a59be80c2fa67",
-   "fair_joint": 0.2985,
-   "game": "Houston Texans @ Philadelphia Eagles",
-   "id": "3f226ec540-tanner mckee-170.5-dallas goedert-26.5",
+   "ev": -0.0087,
+   "event_id": "2828c07018dfafbe96aba205809cc7ac",
+   "fair_joint": 0.3004,
+   "game": "Green Bay Packers @ Chicago Bears",
+   "id": "2828c07018-caleb williams-231.5-colston loveland-27.5",
    "legs": [
     {
      "fair": 0.4989,
-     "line": 170.5,
+     "line": 231.5,
      "market": "player_pass_yds",
-     "player": "Tanner McKee"
+     "player": "Caleb Williams"
     },
     {
-     "fair": 0.5023,
-     "line": 26.5,
+     "fair": 0.5074,
+     "line": 27.5,
      "market": "player_reception_yds",
-     "player": "Dallas Goedert",
-     "team": "Philadelphia Eagles"
+     "player": "Colston Loveland",
+     "team": "Chicago Bears"
     }
    ],
-   "novig_ratio": 1.237,
-   "phi": 0.1915,
-   "price": 0.31,
+   "novig_ratio": 1.197,
+   "phi": 0.1891,
+   "price": 0.303,
    "sport": "nfl",
-   "start": "2026-12-25T01:15:00Z",
-   "true_ratio": 1.191
-  },
-  {
-   "cat": "own1",
-   "ev": -0.0509,
-   "event_id": "3f226ec5402c6ec4d84a59be80c2fa67",
-   "fair_joint": 0.3161,
-   "game": "Houston Texans @ Philadelphia Eagles",
-   "id": "3f226ec540-tanner mckee-170.5-devonta smith-55.5",
-   "legs": [
-    {
-     "fair": 0.4989,
-     "line": 170.5,
-     "market": "player_pass_yds",
-     "player": "Tanner McKee"
-    },
-    {
-     "fair": 0.4936,
-     "line": 55.5,
-     "market": "player_reception_yds",
-     "player": "DeVonta Smith",
-     "team": "Philadelphia Eagles"
-    }
-   ],
-   "novig_ratio": 1.352,
-   "phi": 0.2792,
-   "price": 0.333,
-   "sport": "nfl",
-   "start": "2026-12-25T01:15:00Z",
-   "true_ratio": 1.283
+   "start": "2026-12-25T18:00:00Z",
+   "true_ratio": 1.187
   },
   {
    "cat": "own4",
-   "ev": -0.0129,
-   "event_id": "3f226ec5402c6ec4d84a59be80c2fa67",
-   "fair_joint": 0.309,
-   "game": "Houston Texans @ Philadelphia Eagles",
-   "id": "3f226ec540-tanner mckee-170.5-makai lemon-27.5",
+   "ev": 0.0914,
+   "event_id": "2828c07018dfafbe96aba205809cc7ac",
+   "fair_joint": 0.3121,
+   "game": "Green Bay Packers @ Chicago Bears",
+   "id": "2828c07018-caleb williams-231.5-zavion thomas-6.5",
    "legs": [
     {
      "fair": 0.4989,
-     "line": 170.5,
+     "line": 231.5,
      "market": "player_pass_yds",
-     "player": "Tanner McKee"
+     "player": "Caleb Williams"
     },
     {
-     "fair": 0.506,
-     "line": 27.5,
+     "fair": 0.5002,
+     "line": 6.5,
      "market": "player_reception_yds",
-     "player": "Makai Lemon",
-     "team": "Philadelphia Eagles"
+     "player": "Zavion Thomas",
+     "team": "Chicago Bears"
     }
    ],
-   "novig_ratio": 1.24,
-   "phi": 0.2261,
+   "novig_ratio": 1.146,
+   "phi": 0.2505,
+   "price": 0.286,
+   "sport": "nfl",
+   "start": "2026-12-25T18:00:00Z",
+   "true_ratio": 1.251
+  },
+  {
+   "cat": "own2",
+   "ev": 0.02,
+   "event_id": "2828c07018dfafbe96aba205809cc7ac",
+   "fair_joint": 0.3325,
+   "game": "Green Bay Packers @ Chicago Bears",
+   "id": "2828c07018-caleb williams-231.5-luther burden-53.5",
+   "legs": [
+    {
+     "fair": 0.4989,
+     "line": 231.5,
+     "market": "player_pass_yds",
+     "player": "Caleb Williams"
+    },
+    {
+     "fair": 0.504,
+     "line": 53.5,
+     "market": "player_reception_yds",
+     "player": "Luther Burden III",
+     "team": "Chicago Bears"
+    }
+   ],
+   "novig_ratio": 1.297,
+   "phi": 0.3245,
+   "price": 0.326,
+   "sport": "nfl",
+   "start": "2026-12-25T18:00:00Z",
+   "true_ratio": 1.323
+  },
+  {
+   "cat": "opp",
+   "ev": -0.048,
+   "event_id": "2828c07018dfafbe96aba205809cc7ac",
+   "fair_joint": 0.2485,
+   "game": "Green Bay Packers @ Chicago Bears",
+   "id": "2828c07018-caleb williams-231.5-christian watson-75.5",
+   "legs": [
+    {
+     "fair": 0.4989,
+     "line": 231.5,
+     "market": "player_pass_yds",
+     "player": "Caleb Williams"
+    },
+    {
+     "fair": 0.5009,
+     "line": 75.5,
+     "market": "player_reception_yds",
+     "player": "Christian Watson",
+     "team": "Green Bay Packers"
+    }
+   ],
+   "novig_ratio": 1.044,
+   "phi": -0.0057,
+   "price": 0.261,
+   "sport": "nfl",
+   "start": "2026-12-25T18:00:00Z",
+   "true_ratio": 0.994
+  },
+  {
+   "cat": "own2",
+   "ev": 0.029,
+   "event_id": "2828c07018dfafbe96aba205809cc7ac",
+   "fair_joint": 0.3314,
+   "game": "Green Bay Packers @ Chicago Bears",
+   "id": "2828c07018-jordan love-266.5-matthew golden-72.5",
+   "legs": [
+    {
+     "fair": 0.5005,
+     "line": 266.5,
+     "market": "player_pass_yds",
+     "player": "Jordan Love"
+    },
+    {
+     "fair": 0.5,
+     "line": 72.5,
+     "market": "player_reception_yds",
+     "player": "Matthew Golden",
+     "team": "Green Bay Packers"
+    }
+   ],
+   "novig_ratio": 1.287,
+   "phi": 0.3245,
+   "price": 0.322,
+   "sport": "nfl",
+   "start": "2026-12-25T18:00:00Z",
+   "true_ratio": 1.324
+  },
+  {
+   "cat": "opp",
+   "ev": -0.0467,
+   "event_id": "2828c07018dfafbe96aba205809cc7ac",
+   "fair_joint": 0.2488,
+   "game": "Green Bay Packers @ Chicago Bears",
+   "id": "2828c07018-jordan love-266.5-rome odunze-56.5",
+   "legs": [
+    {
+     "fair": 0.5005,
+     "line": 266.5,
+     "market": "player_pass_yds",
+     "player": "Jordan Love"
+    },
+    {
+     "fair": 0.5,
+     "line": 56.5,
+     "market": "player_reception_yds",
+     "player": "Rome Odunze",
+     "team": "Chicago Bears"
+    }
+   ],
+   "novig_ratio": 1.043,
+   "phi": -0.0057,
+   "price": 0.261,
+   "sport": "nfl",
+   "start": "2026-12-25T18:00:00Z",
+   "true_ratio": 0.994
+  },
+  {
+   "cat": "own4",
+   "ev": 0.1349,
+   "event_id": "2828c07018dfafbe96aba205809cc7ac",
+   "fair_joint": 0.3132,
+   "game": "Green Bay Packers @ Chicago Bears",
+   "id": "2828c07018-jordan love-266.5-savion williams-35.5",
+   "legs": [
+    {
+     "fair": 0.5005,
+     "line": 266.5,
+     "market": "player_pass_yds",
+     "player": "Jordan Love"
+    },
+    {
+     "fair": 0.5007,
+     "line": 35.5,
+     "market": "player_reception_yds",
+     "player": "Savion Williams",
+     "team": "Green Bay Packers"
+    }
+   ],
+   "novig_ratio": 1.101,
+   "phi": 0.2505,
+   "price": 0.276,
+   "sport": "nfl",
+   "start": "2026-12-25T18:00:00Z",
+   "true_ratio": 1.25
+  },
+  {
+   "cat": "opp",
+   "ev": -0.0098,
+   "event_id": "2828c07018dfafbe96aba205809cc7ac",
+   "fair_joint": 0.2525,
+   "game": "Green Bay Packers @ Chicago Bears",
+   "id": "2828c07018-jordan love-266.5-colston loveland-27.5",
+   "legs": [
+    {
+     "fair": 0.5005,
+     "line": 266.5,
+     "market": "player_pass_yds",
+     "player": "Jordan Love"
+    },
+    {
+     "fair": 0.5074,
+     "line": 27.5,
+     "market": "player_reception_yds",
+     "player": "Colston Loveland",
+     "team": "Chicago Bears"
+    }
+   ],
+   "novig_ratio": 1.004,
+   "phi": -0.0057,
+   "price": 0.255,
+   "sport": "nfl",
+   "start": "2026-12-25T18:00:00Z",
+   "true_ratio": 0.994
+  },
+  {
+   "cat": "opp",
+   "ev": 0.0153,
+   "event_id": "2828c07018dfafbe96aba205809cc7ac",
+   "fair_joint": 0.2508,
+   "game": "Green Bay Packers @ Chicago Bears",
+   "id": "2828c07018-jordan love-266.5-luther burden-53.5",
+   "legs": [
+    {
+     "fair": 0.5005,
+     "line": 266.5,
+     "market": "player_pass_yds",
+     "player": "Jordan Love"
+    },
+    {
+     "fair": 0.504,
+     "line": 53.5,
+     "market": "player_reception_yds",
+     "player": "Luther Burden III",
+     "team": "Chicago Bears"
+    }
+   ],
+   "novig_ratio": 0.979,
+   "phi": -0.0057,
+   "price": 0.247,
+   "sport": "nfl",
+   "start": "2026-12-25T18:00:00Z",
+   "true_ratio": 0.994
+  },
+  {
+   "cat": "own1",
+   "ev": 0.0223,
+   "event_id": "2828c07018dfafbe96aba205809cc7ac",
+   "fair_joint": 0.322,
+   "game": "Green Bay Packers @ Chicago Bears",
+   "id": "2828c07018-jordan love-266.5-christian watson-75.5",
+   "legs": [
+    {
+     "fair": 0.5005,
+     "line": 266.5,
+     "market": "player_pass_yds",
+     "player": "Jordan Love"
+    },
+    {
+     "fair": 0.5009,
+     "line": 75.5,
+     "market": "player_reception_yds",
+     "player": "Christian Watson",
+     "team": "Green Bay Packers"
+    }
+   ],
+   "novig_ratio": 1.257,
+   "phi": 0.2854,
+   "price": 0.315,
+   "sport": "nfl",
+   "start": "2026-12-25T18:00:00Z",
+   "true_ratio": 1.285
+  },
+  {
+   "cat": "opp",
+   "ev": -0.0176,
+   "event_id": "126f27c71e8130ef87de0d137e833d9b",
+   "fair_joint": 0.2495,
+   "game": "Buffalo Bills @ Denver Broncos",
+   "id": "126f27c71e-josh allen-237.5-pat bryant-60.5",
+   "legs": [
+    {
+     "fair": 0.5009,
+     "line": 237.5,
+     "market": "player_pass_yds",
+     "player": "Josh Allen"
+    },
+    {
+     "fair": 0.501,
+     "line": 60.5,
+     "market": "player_reception_yds",
+     "player": "Pat Bryant",
+     "team": "Denver Broncos"
+    }
+   ],
+   "novig_ratio": 1.012,
+   "phi": -0.0057,
+   "price": 0.254,
+   "sport": "nfl",
+   "start": "2026-12-25T21:30:00Z",
+   "true_ratio": 0.994
+  },
+  {
+   "cat": "own3",
+   "ev": -0.0271,
+   "event_id": "126f27c71e8130ef87de0d137e833d9b",
+   "fair_joint": 0.2977,
+   "game": "Buffalo Bills @ Denver Broncos",
+   "id": "126f27c71e-josh allen-237.5-dalton kincaid-41.5",
+   "legs": [
+    {
+     "fair": 0.5009,
+     "line": 237.5,
+     "market": "player_pass_yds",
+     "player": "Josh Allen"
+    },
+    {
+     "fair": 0.5,
+     "line": 41.5,
+     "market": "player_reception_yds",
+     "player": "Dalton Kincaid",
+     "team": "Buffalo Bills"
+    }
+   ],
+   "novig_ratio": 1.222,
+   "phi": 0.1891,
+   "price": 0.306,
+   "sport": "nfl",
+   "start": "2026-12-25T21:30:00Z",
+   "true_ratio": 1.189
+  },
+  {
+   "cat": "opp",
+   "ev": -0.0388,
+   "event_id": "126f27c71e8130ef87de0d137e833d9b",
+   "fair_joint": 0.2489,
+   "game": "Buffalo Bills @ Denver Broncos",
+   "id": "126f27c71e-josh allen-237.5-jaylen waddle-39.5",
+   "legs": [
+    {
+     "fair": 0.5009,
+     "line": 237.5,
+     "market": "player_pass_yds",
+     "player": "Josh Allen"
+    },
+    {
+     "fair": 0.4999,
+     "line": 39.5,
+     "market": "player_reception_yds",
+     "player": "Jaylen Waddle",
+     "team": "Denver Broncos"
+    }
+   ],
+   "novig_ratio": 1.034,
+   "phi": -0.0057,
+   "price": 0.259,
+   "sport": "nfl",
+   "start": "2026-12-25T21:30:00Z",
+   "true_ratio": 0.994
+  },
+  {
+   "cat": "own4",
+   "ev": 0.1056,
+   "event_id": "126f27c71e8130ef87de0d137e833d9b",
+   "fair_joint": 0.3239,
+   "game": "Buffalo Bills @ Denver Broncos",
+   "id": "126f27c71e-josh allen-237.5-keon coleman-18.5",
+   "legs": [
+    {
+     "fair": 0.5009,
+     "line": 237.5,
+     "market": "player_pass_yds",
+     "player": "Josh Allen"
+    },
+    {
+     "fair": 0.5218,
+     "line": 18.5,
+     "market": "player_reception_yds",
+     "player": "Keon Coleman",
+     "team": "Buffalo Bills"
+    }
+   ],
+   "novig_ratio": 1.121,
+   "phi": 0.2505,
+   "price": 0.293,
+   "sport": "nfl",
+   "start": "2026-12-25T21:30:00Z",
+   "true_ratio": 1.239
+  },
+  {
+   "cat": "opp",
+   "ev": 0.0045,
+   "event_id": "126f27c71e8130ef87de0d137e833d9b",
+   "fair_joint": 0.2491,
+   "game": "Buffalo Bills @ Denver Broncos",
+   "id": "126f27c71e-josh allen-237.5-rj harvey-33.5",
+   "legs": [
+    {
+     "fair": 0.5009,
+     "line": 237.5,
+     "market": "player_pass_yds",
+     "player": "Josh Allen"
+    },
+    {
+     "fair": 0.5002,
+     "line": 33.5,
+     "market": "player_reception_yds",
+     "player": "RJ Harvey",
+     "team": "Denver Broncos"
+    }
+   ],
+   "novig_ratio": 0.99,
+   "phi": -0.0057,
+   "price": 0.248,
+   "sport": "nfl",
+   "start": "2026-12-25T21:30:00Z",
+   "true_ratio": 0.994
+  },
+  {
+   "cat": "own2",
+   "ev": 0.0601,
+   "event_id": "126f27c71e8130ef87de0d137e833d9b",
+   "fair_joint": 0.3318,
+   "game": "Buffalo Bills @ Denver Broncos",
+   "id": "126f27c71e-josh allen-237.5-dj moore-55.5",
+   "legs": [
+    {
+     "fair": 0.5009,
+     "line": 237.5,
+     "market": "player_pass_yds",
+     "player": "Josh Allen"
+    },
+    {
+     "fair": 0.5005,
+     "line": 55.5,
+     "market": "player_reception_yds",
+     "player": "DJ Moore",
+     "team": "Buffalo Bills"
+    }
+   ],
+   "novig_ratio": 1.249,
+   "phi": 0.3245,
    "price": 0.313,
    "sport": "nfl",
-   "start": "2026-12-25T01:15:00Z",
-   "true_ratio": 1.224
+   "start": "2026-12-25T21:30:00Z",
+   "true_ratio": 1.324
+  },
+  {
+   "cat": "own1",
+   "ev": -0.0114,
+   "event_id": "126f27c71e8130ef87de0d137e833d9b",
+   "fair_joint": 0.3015,
+   "game": "Buffalo Bills @ Denver Broncos",
+   "id": "126f27c71e-josh allen-237.5-khalil shakir-55.5",
+   "legs": [
+    {
+     "fair": 0.5009,
+     "line": 237.5,
+     "market": "player_pass_yds",
+     "player": "Josh Allen"
+    },
+    {
+     "fair": 0.46,
+     "line": 55.5,
+     "market": "player_reception_yds",
+     "player": "Khalil Shakir",
+     "team": "Buffalo Bills"
+    }
+   ],
+   "novig_ratio": 1.324,
+   "phi": 0.2854,
+   "price": 0.305,
+   "sport": "nfl",
+   "start": "2026-12-25T21:30:00Z",
+   "true_ratio": 1.309
+  },
+  {
+   "cat": "own1",
+   "ev": 0.0058,
+   "event_id": "126f27c71e8130ef87de0d137e833d9b",
+   "fair_joint": 0.3219,
+   "game": "Buffalo Bills @ Denver Broncos",
+   "id": "126f27c71e-bo nix-233.5-pat bryant-60.5",
+   "legs": [
+    {
+     "fair": 0.5,
+     "line": 233.5,
+     "market": "player_pass_yds",
+     "player": "Bo Nix"
+    },
+    {
+     "fair": 0.501,
+     "line": 60.5,
+     "market": "player_reception_yds",
+     "player": "Pat Bryant",
+     "team": "Denver Broncos"
+    }
+   ],
+   "novig_ratio": 1.277,
+   "phi": 0.2854,
+   "price": 0.32,
+   "sport": "nfl",
+   "start": "2026-12-25T21:30:00Z",
+   "true_ratio": 1.285
+  },
+  {
+   "cat": "opp",
+   "ev": -0.0366,
+   "event_id": "126f27c71e8130ef87de0d137e833d9b",
+   "fair_joint": 0.2486,
+   "game": "Buffalo Bills @ Denver Broncos",
+   "id": "126f27c71e-bo nix-233.5-dalton kincaid-41.5",
+   "legs": [
+    {
+     "fair": 0.5,
+     "line": 233.5,
+     "market": "player_pass_yds",
+     "player": "Bo Nix"
+    },
+    {
+     "fair": 0.5,
+     "line": 41.5,
+     "market": "player_reception_yds",
+     "player": "Dalton Kincaid",
+     "team": "Buffalo Bills"
+    }
+   ],
+   "novig_ratio": 1.032,
+   "phi": -0.0057,
+   "price": 0.258,
+   "sport": "nfl",
+   "start": "2026-12-25T21:30:00Z",
+   "true_ratio": 0.994
+  },
+  {
+   "cat": "own3",
+   "ev": -0.0683,
+   "event_id": "126f27c71e8130ef87de0d137e833d9b",
+   "fair_joint": 0.2972,
+   "game": "Buffalo Bills @ Denver Broncos",
+   "id": "126f27c71e-bo nix-233.5-jaylen waddle-39.5",
+   "legs": [
+    {
+     "fair": 0.5,
+     "line": 233.5,
+     "market": "player_pass_yds",
+     "player": "Bo Nix"
+    },
+    {
+     "fair": 0.4999,
+     "line": 39.5,
+     "market": "player_reception_yds",
+     "player": "Jaylen Waddle",
+     "team": "Denver Broncos"
+    }
+   ],
+   "novig_ratio": 1.276,
+   "phi": 0.1891,
+   "price": 0.319,
+   "sport": "nfl",
+   "start": "2026-12-25T21:30:00Z",
+   "true_ratio": 1.189
+  },
+  {
+   "cat": "own2",
+   "ev": 0.0824,
+   "event_id": "126f27c71e8130ef87de0d137e833d9b",
+   "fair_joint": 0.3312,
+   "game": "Buffalo Bills @ Denver Broncos",
+   "id": "126f27c71e-bo nix-233.5-rj harvey-33.5",
+   "legs": [
+    {
+     "fair": 0.5,
+     "line": 233.5,
+     "market": "player_pass_yds",
+     "player": "Bo Nix"
+    },
+    {
+     "fair": 0.5002,
+     "line": 33.5,
+     "market": "player_reception_yds",
+     "player": "RJ Harvey",
+     "team": "Denver Broncos"
+    }
+   ],
+   "novig_ratio": 1.224,
+   "phi": 0.3245,
+   "price": 0.306,
+   "sport": "nfl",
+   "start": "2026-12-25T21:30:00Z",
+   "true_ratio": 1.324
+  },
+  {
+   "cat": "own4",
+   "ev": 0.067,
+   "event_id": "126f27c71e8130ef87de0d137e833d9b",
+   "fair_joint": 0.3126,
+   "game": "Buffalo Bills @ Denver Broncos",
+   "id": "126f27c71e-bo nix-233.5-jonah coleman-10.5",
+   "legs": [
+    {
+     "fair": 0.5,
+     "line": 233.5,
+     "market": "player_pass_yds",
+     "player": "Bo Nix"
+    },
+    {
+     "fair": 0.5,
+     "line": 10.5,
+     "market": "player_reception_yds",
+     "player": "Jonah Coleman",
+     "team": "Denver Broncos"
+    }
+   ],
+   "novig_ratio": 1.172,
+   "phi": 0.2505,
+   "price": 0.293,
+   "sport": "nfl",
+   "start": "2026-12-25T21:30:00Z",
+   "true_ratio": 1.25
+  },
+  {
+   "cat": "opp",
+   "ev": -0.0318,
+   "event_id": "126f27c71e8130ef87de0d137e833d9b",
+   "fair_joint": 0.2488,
+   "game": "Buffalo Bills @ Denver Broncos",
+   "id": "126f27c71e-bo nix-233.5-dj moore-55.5",
+   "legs": [
+    {
+     "fair": 0.5,
+     "line": 233.5,
+     "market": "player_pass_yds",
+     "player": "Bo Nix"
+    },
+    {
+     "fair": 0.5005,
+     "line": 55.5,
+     "market": "player_reception_yds",
+     "player": "DJ Moore",
+     "team": "Buffalo Bills"
+    }
+   ],
+   "novig_ratio": 1.027,
+   "phi": -0.0057,
+   "price": 0.257,
+   "sport": "nfl",
+   "start": "2026-12-25T21:30:00Z",
+   "true_ratio": 0.994
+  },
+  {
+   "cat": "opp",
+   "ev": -0.0894,
+   "event_id": "126f27c71e8130ef87de0d137e833d9b",
+   "fair_joint": 0.2286,
+   "game": "Buffalo Bills @ Denver Broncos",
+   "id": "126f27c71e-bo nix-233.5-khalil shakir-55.5",
+   "legs": [
+    {
+     "fair": 0.5,
+     "line": 233.5,
+     "market": "player_pass_yds",
+     "player": "Bo Nix"
+    },
+    {
+     "fair": 0.46,
+     "line": 55.5,
+     "market": "player_reception_yds",
+     "player": "Khalil Shakir",
+     "team": "Buffalo Bills"
+    }
+   ],
+   "novig_ratio": 1.091,
+   "phi": -0.0057,
+   "price": 0.251,
+   "sport": "nfl",
+   "start": "2026-12-25T21:30:00Z",
+   "true_ratio": 0.994
+  },
+  {
+   "cat": "own4",
+   "ev": 0.0212,
+   "event_id": "f1af9705dbd2bbe4f1555f080ad06ba2",
+   "fair_joint": 0.3135,
+   "game": "Los Angeles Rams @ Seattle Seahawks",
+   "id": "f1af9705db-matthew stafford-197.5-tyler higbee-26.5",
+   "legs": [
+    {
+     "fair": 0.5001,
+     "line": 197.5,
+     "market": "player_pass_yds",
+     "player": "Matthew Stafford"
+    },
+    {
+     "fair": 0.5017,
+     "line": 26.5,
+     "market": "player_reception_yds",
+     "player": "Tyler Higbee",
+     "team": "Los Angeles Rams"
+    }
+   ],
+   "novig_ratio": 1.224,
+   "phi": 0.2505,
+   "price": 0.307,
+   "sport": "nfl",
+   "start": "2026-12-26T01:15:00Z",
+   "true_ratio": 1.25
+  },
+  {
+   "cat": "opp",
+   "ev": -0.0204,
+   "event_id": "f1af9705dbd2bbe4f1555f080ad06ba2",
+   "fair_joint": 0.2488,
+   "game": "Los Angeles Rams @ Seattle Seahawks",
+   "id": "f1af9705db-matthew stafford-197.5-aj barner-19.5",
+   "legs": [
+    {
+     "fair": 0.5001,
+     "line": 197.5,
+     "market": "player_pass_yds",
+     "player": "Matthew Stafford"
+    },
+    {
+     "fair": 0.5004,
+     "line": 19.5,
+     "market": "player_reception_yds",
+     "player": "AJ Barner",
+     "team": "Seattle Seahawks"
+    }
+   ],
+   "novig_ratio": 1.015,
+   "phi": -0.0057,
+   "price": 0.254,
+   "sport": "nfl",
+   "start": "2026-12-26T01:15:00Z",
+   "true_ratio": 0.994
+  },
+  {
+   "cat": "opp",
+   "ev": -0.0433,
+   "event_id": "f1af9705dbd2bbe4f1555f080ad06ba2",
+   "fair_joint": 0.2497,
+   "game": "Los Angeles Rams @ Seattle Seahawks",
+   "id": "f1af9705db-matthew stafford-197.5-cooper kupp-20.5",
+   "legs": [
+    {
+     "fair": 0.5001,
+     "line": 197.5,
+     "market": "player_pass_yds",
+     "player": "Matthew Stafford"
+    },
+    {
+     "fair": 0.5022,
+     "line": 20.5,
+     "market": "player_reception_yds",
+     "player": "Cooper Kupp",
+     "team": "Seattle Seahawks"
+    }
+   ],
+   "novig_ratio": 1.039,
+   "phi": -0.0057,
+   "price": 0.261,
+   "sport": "nfl",
+   "start": "2026-12-26T01:15:00Z",
+   "true_ratio": 0.994
+  },
+  {
+   "cat": "opp",
+   "ev": -0.0654,
+   "event_id": "f1af9705dbd2bbe4f1555f080ad06ba2",
+   "fair_joint": 0.2486,
+   "game": "Los Angeles Rams @ Seattle Seahawks",
+   "id": "f1af9705db-matthew stafford-197.5-jaxon smith njigba-97.5",
+   "legs": [
+    {
+     "fair": 0.5001,
+     "line": 197.5,
+     "market": "player_pass_yds",
+     "player": "Matthew Stafford"
+    },
+    {
+     "fair": 0.5,
+     "line": 97.5,
+     "market": "player_reception_yds",
+     "player": "Jaxon Smith-Njigba",
+     "team": "Seattle Seahawks"
+    }
+   ],
+   "novig_ratio": 1.064,
+   "phi": -0.0057,
+   "price": 0.266,
+   "sport": "nfl",
+   "start": "2026-12-26T01:15:00Z",
+   "true_ratio": 0.994
+  },
+  {
+   "cat": "own3",
+   "ev": -0.0908,
+   "event_id": "f1af9705dbd2bbe4f1555f080ad06ba2",
+   "fair_joint": 0.2973,
+   "game": "Los Angeles Rams @ Seattle Seahawks",
+   "id": "f1af9705db-matthew stafford-197.5-konata mumpfield-42.5",
+   "legs": [
+    {
+     "fair": 0.5001,
+     "line": 197.5,
+     "market": "player_pass_yds",
+     "player": "Matthew Stafford"
+    },
+    {
+     "fair": 0.5,
+     "line": 42.5,
+     "market": "player_reception_yds",
+     "player": "Konata Mumpfield",
+     "team": "Los Angeles Rams"
+    }
+   ],
+   "novig_ratio": 1.308,
+   "phi": 0.1891,
+   "price": 0.327,
+   "sport": "nfl",
+   "start": "2026-12-26T01:15:00Z",
+   "true_ratio": 1.189
+  },
+  {
+   "cat": "own3",
+   "ev": 0.0226,
+   "event_id": "f1af9705dbd2bbe4f1555f080ad06ba2",
+   "fair_joint": 0.2935,
+   "game": "Los Angeles Rams @ Seattle Seahawks",
+   "id": "f1af9705db-sam darnold-223.5-aj barner-19.5",
+   "legs": [
+    {
+     "fair": 0.4921,
+     "line": 223.5,
+     "market": "player_pass_yds",
+     "player": "Sam Darnold"
+    },
+    {
+     "fair": 0.5004,
+     "line": 19.5,
+     "market": "player_reception_yds",
+     "player": "AJ Barner",
+     "team": "Seattle Seahawks"
+    }
+   ],
+   "novig_ratio": 1.166,
+   "phi": 0.1891,
+   "price": 0.287,
+   "sport": "nfl",
+   "start": "2026-12-26T01:15:00Z",
+   "true_ratio": 1.192
+  },
+  {
+   "cat": "own4",
+   "ev": 0.121,
+   "event_id": "f1af9705dbd2bbe4f1555f080ad06ba2",
+   "fair_joint": 0.2959,
+   "game": "Los Angeles Rams @ Seattle Seahawks",
+   "id": "f1af9705db-sam darnold-223.5-tory horton-4.5",
+   "legs": [
+    {
+     "fair": 0.4921,
+     "line": 223.5,
+     "market": "player_pass_yds",
+     "player": "Sam Darnold"
+    },
+    {
+     "fair": 0.4743,
+     "line": 4.5,
+     "market": "player_reception_yds",
+     "player": "Tory Horton",
+     "team": "Seattle Seahawks"
+    }
+   ],
+   "novig_ratio": 1.131,
+   "phi": 0.2505,
+   "price": 0.264,
+   "sport": "nfl",
+   "start": "2026-12-26T01:15:00Z",
+   "true_ratio": 1.268
+  },
+  {
+   "cat": "own2",
+   "ev": 0.094,
+   "event_id": "f1af9705dbd2bbe4f1555f080ad06ba2",
+   "fair_joint": 0.3282,
+   "game": "Los Angeles Rams @ Seattle Seahawks",
+   "id": "f1af9705db-sam darnold-223.5-cooper kupp-20.5",
+   "legs": [
+    {
+     "fair": 0.4921,
+     "line": 223.5,
+     "market": "player_pass_yds",
+     "player": "Sam Darnold"
+    },
+    {
+     "fair": 0.5022,
+     "line": 20.5,
+     "market": "player_reception_yds",
+     "player": "Cooper Kupp",
+     "team": "Seattle Seahawks"
+    }
+   ],
+   "novig_ratio": 1.214,
+   "phi": 0.3245,
+   "price": 0.3,
+   "sport": "nfl",
+   "start": "2026-12-26T01:15:00Z",
+   "true_ratio": 1.328
+  },
+  {
+   "cat": "own1",
+   "ev": -0.061,
+   "event_id": "f1af9705dbd2bbe4f1555f080ad06ba2",
+   "fair_joint": 0.3174,
+   "game": "Los Angeles Rams @ Seattle Seahawks",
+   "id": "f1af9705db-sam darnold-223.5-jaxon smith njigba-97.5",
+   "legs": [
+    {
+     "fair": 0.4921,
+     "line": 223.5,
+     "market": "player_pass_yds",
+     "player": "Sam Darnold"
+    },
+    {
+     "fair": 0.5,
+     "line": 97.5,
+     "market": "player_reception_yds",
+     "player": "Jaxon Smith-Njigba",
+     "team": "Seattle Seahawks"
+    }
+   ],
+   "novig_ratio": 1.374,
+   "phi": 0.2854,
+   "price": 0.338,
+   "sport": "nfl",
+   "start": "2026-12-26T01:15:00Z",
+   "true_ratio": 1.29
+  },
+  {
+   "cat": "opp",
+   "ev": -0.0408,
+   "event_id": "f1af9705dbd2bbe4f1555f080ad06ba2",
+   "fair_joint": 0.2446,
+   "game": "Los Angeles Rams @ Seattle Seahawks",
+   "id": "f1af9705db-sam darnold-223.5-konata mumpfield-42.5",
+   "legs": [
+    {
+     "fair": 0.4921,
+     "line": 223.5,
+     "market": "player_pass_yds",
+     "player": "Sam Darnold"
+    },
+    {
+     "fair": 0.5,
+     "line": 42.5,
+     "market": "player_reception_yds",
+     "player": "Konata Mumpfield",
+     "team": "Los Angeles Rams"
+    }
+   ],
+   "novig_ratio": 1.036,
+   "phi": -0.0057,
+   "price": 0.255,
+   "sport": "nfl",
+   "start": "2026-12-26T01:15:00Z",
+   "true_ratio": 0.994
   }
  ],
  "correlations": {
   "opp": {
-   "n": 993,
-   "phi": -0.008,
-   "ratio": 0.992
+   "n": 1005,
+   "phi": -0.0057,
+   "ratio": 0.994
   },
   "own1": {
-   "n": 355,
-   "phi": 0.2792,
-   "ratio": 1.268
+   "n": 358,
+   "phi": 0.2854,
+   "ratio": 1.276
   },
   "own2": {
-   "n": 321,
-   "phi": 0.3284,
-   "ratio": 1.326
+   "n": 322,
+   "phi": 0.3245,
+   "ratio": 1.323
   },
   "own3": {
-   "n": 328,
-   "phi": 0.1915,
-   "ratio": 1.19
+   "n": 332,
+   "phi": 0.1891,
+   "ratio": 1.186
   },
   "own4": {
    "n": 340,
-   "phi": 0.2261,
-   "ratio": 1.232
+   "phi": 0.2505,
+   "ratio": 1.254
   }
  },
- "scanned_at": "2026-12-24T22:14:35.062053+00:00"
+ "scanned_at": "2026-12-25T16:31:28.201486+00:00"
 }
