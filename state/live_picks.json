@@ -28580,6 +28580,9 @@
   }
  },
  {
+  "a_at": "2026-12-26T15:12:37.089600+00:00",
+  "a_elites": 3,
+  "a_price": 0.38,
   "alerted_at": "2026-12-26T15:07:31.808544+00:00",
   "cid": "0x02b56ad34ce167e68b9b2e87d01b420e3c000300000000000000000000000000",
   "delay_s": 129,
@@ -28587,14 +28590,16 @@
   "elite_price": 0.5567,
   "elite_roi": 0.3841,
   "elite_ts": "2026-12-26T15:05:22+00:00",
-  "elite_usd": 624.76,
+  "elite_usd": 5138.8,
   "elite_wallets": [
-   "0x2559b5bae55fc693e15896e816aae2761d8eb2e3"
+   "0x2559b5bae55fc693e15896e816aae2761d8eb2e3",
+   "0x0346afae2603313d2bbee96b628536c8cbe352a5",
+   "0x051adea0d16c85df8a8a9c7e400e0655905d1db9"
   ],
   "event_title": "Tottenham Hotspur FC vs. AFC Bournemouth",
   "fill_price": 0.56,
   "fill_usd_available": 3456.04,
-  "grade": "B",
+  "grade": "A",
   "id": "0x02b56ad3-1-1798297651",
   "idx": 1,
   "market_type": "moneyline",
@@ -28655,6 +28660,222 @@
     "status": "ok",
     "team": "Sunderland",
     "ticker": "KXEPLGAME-26DEC26EVESUN-SUN",
+    "url": "https://kalshi.com/markets/kxeplgame"
+   },
+   "pmus": {
+    "reason": "no match-winner market",
+    "status": "no_market"
+   }
+  }
+ },
+ {
+  "alerted_at": "2026-12-26T15:12:37.089600+00:00",
+  "cid": "0x0291341c33c5fce403fc8d700982bf3eb1000300000000000000000000000000",
+  "delay_s": 270,
+  "elite_n": 65,
+  "elite_price": 0.21,
+  "elite_roi": 0.4169,
+  "elite_ts": "2026-12-26T15:08:07+00:00",
+  "elite_usd": 214.23,
+  "elite_wallets": [
+   "0x32bb3f0f842da76d3c3bba7d6d76376334733c1a"
+  ],
+  "event_title": "Ipswich Town FC vs. Brentford FC",
+  "fill_price": 0.22,
+  "fill_usd_available": 271.44,
+  "grade": "B",
+  "id": "0x0291341c-0-1798297957",
+  "idx": 0,
+  "market_type": "moneyline",
+  "pick": "Ipswich Town FC to win",
+  "pnl_100": null,
+  "result": null,
+  "source": "live",
+  "sport": "epl",
+  "url": "https://polymarket.com/event/epl-ips-bre-2026-12-26",
+  "venues": {
+   "kalshi": {
+    "ask": 0.21,
+    "ask_size": 35729.16,
+    "fee": 0.0116,
+    "side": "yes",
+    "status": "ok",
+    "team": "Ipswich Town",
+    "ticker": "KXEPLGAME-26DEC26IPSBRE-IPS",
+    "url": "https://kalshi.com/markets/kxeplgame"
+   },
+   "pmus": {
+    "reason": "no match-winner market",
+    "status": "no_market"
+   }
+  }
+ },
+ {
+  "alerted_at": "2026-12-26T15:12:37.089600+00:00",
+  "cid": "0x02660046a7e8ef02797c91737d0c54dca1000300000000000000000000000000",
+  "delay_s": 224,
+  "elite_n": 39,
+  "elite_price": 0.47,
+  "elite_roi": 0.3841,
+  "elite_ts": "2026-12-26T15:08:53+00:00",
+  "elite_usd": 1677.61,
+  "elite_wallets": [
+   "0x2559b5bae55fc693e15896e816aae2761d8eb2e3",
+   "0x0346afae2603313d2bbee96b628536c8cbe352a5"
+  ],
+  "event_title": "Everton FC vs. Sunderland AFC",
+  "fill_price": 0.49,
+  "fill_usd_available": 9562.92,
+  "grade": "B",
+  "id": "0x02660046-1-1798297957",
+  "idx": 1,
+  "market_type": "moneyline",
+  "pick": "Everton FC not to win",
+  "pnl_100": null,
+  "result": null,
+  "source": "live",
+  "sport": "epl",
+  "url": "https://polymarket.com/event/epl-eve-sun-2026-12-26",
+  "venues": {
+   "kalshi": {
+    "ask": 0.49,
+    "ask_size": 30649.21,
+    "fee": 0.0175,
+    "side": "no",
+    "status": "ok",
+    "team": "Everton",
+    "ticker": "KXEPLGAME-26DEC26EVESUN-EVE",
+    "url": "https://kalshi.com/markets/kxeplgame"
+   },
+   "pmus": {
+    "reason": "no match-winner market",
+    "status": "no_market"
+   }
+  }
+ },
+ {
+  "alerted_at": "2026-12-26T15:12:37.089600+00:00",
+  "cid": "0x02660046a7e8ef02797c91737d0c54dca1000300000000000000000000000100",
+  "delay_s": 86,
+  "elite_n": 39,
+  "elite_price": 0.28,
+  "elite_roi": 0.3841,
+  "elite_ts": "2026-12-26T15:11:11+00:00",
+  "elite_usd": 458.03,
+  "elite_wallets": [
+   "0x2559b5bae55fc693e15896e816aae2761d8eb2e3"
+  ],
+  "event_title": "Everton FC vs. Sunderland AFC",
+  "fill_price": 0.29,
+  "fill_usd_available": 8198.19,
+  "grade": "B",
+  "id": "0x02660046-0-1798297957",
+  "idx": 0,
+  "market_type": "moneyline",
+  "pick": "Draw",
+  "pnl_100": null,
+  "result": null,
+  "source": "live",
+  "sport": "epl",
+  "url": "https://polymarket.com/event/epl-eve-sun-2026-12-26",
+  "venues": {
+   "kalshi": {
+    "ask": 0.29,
+    "ask_size": 40465.33,
+    "fee": 0.0144,
+    "side": "yes",
+    "status": "ok",
+    "team": "Tie",
+    "ticker": "KXEPLGAME-26DEC26EVESUN-TIE",
+    "url": "https://kalshi.com/markets/kxeplgame"
+   },
+   "pmus": {
+    "reason": "no match-winner market",
+    "status": "no_market"
+   }
+  }
+ },
+ {
+  "alerted_at": "2026-12-26T15:12:37.089600+00:00",
+  "cid": "0x02b56ad34ce167e68b9b2e87d01b420e3c000300000000000000000000000100",
+  "delay_s": 17,
+  "elite_n": 40,
+  "elite_price": 0.27,
+  "elite_roi": 0.3445,
+  "elite_ts": "2026-12-26T15:12:20+00:00",
+  "elite_usd": 334.69,
+  "elite_wallets": [
+   "0xbb6418f9db6d1c765965dc4c9d48cd5b4d2bdb86"
+  ],
+  "event_title": "Tottenham Hotspur FC vs. AFC Bournemouth",
+  "fill_price": 0.22,
+  "fill_usd_available": 15.05,
+  "grade": "B",
+  "id": "0x02b56ad3-0-1798297957",
+  "idx": 0,
+  "market_type": "moneyline",
+  "pick": "Draw",
+  "pnl_100": null,
+  "result": null,
+  "source": "live",
+  "sport": "epl",
+  "url": "https://polymarket.com/event/epl-tot-bou-2026-12-26",
+  "venues": {
+   "kalshi": {
+    "ask": 0.22,
+    "ask_size": 877.96,
+    "fee": 0.012,
+    "side": "yes",
+    "status": "ok",
+    "team": "Tie",
+    "ticker": "KXEPLGAME-26DEC26TOTBOU-TIE",
+    "url": "https://kalshi.com/markets/kxeplgame"
+   },
+   "pmus": {
+    "reason": "404 Client Error: Not Found for url: https://gateway.polymarket.us/v1/events/slug/epl-tot-bou-2026-12-26",
+    "status": "not_listed"
+   }
+  }
+ },
+ {
+  "a_at": "2026-12-26T15:12:37.089600+00:00",
+  "a_elites": 3,
+  "a_price": 0.45,
+  "alerted_at": "2026-12-26T15:00:27.513704+00:00",
+  "cid": "0x0291341c33c5fce403fc8d700982bf3eb1000300000000000000000000000200",
+  "delay_s": -103,
+  "elite_n": 40,
+  "elite_price": 0.43,
+  "elite_roi": 0.3445,
+  "elite_ts": "2026-12-26T15:02:10+00:00",
+  "elite_usd": 1727.49,
+  "elite_wallets": [
+   "0xbb6418f9db6d1c765965dc4c9d48cd5b4d2bdb86",
+   "0x7c1ee865a785de4c00ee90ed86a38489fb8bbab3",
+   "0x051adea0d16c85df8a8a9c7e400e0655905d1db9"
+  ],
+  "event_title": "Ipswich Town FC vs. Brentford FC",
+  "fill_price": 0.44,
+  "fill_usd_available": 10429.05,
+  "grade": "A",
+  "id": "0x0291341c-1-1798297227",
+  "idx": 1,
+  "market_type": "moneyline",
+  "pick": "Brentford FC not to win",
+  "pnl_100": null,
+  "result": null,
+  "source": "live",
+  "sport": "epl",
+  "url": "https://polymarket.com/event/epl-ips-bre-2026-12-26",
+  "venues": {
+   "kalshi": {
+    "ask": 0.43,
+    "ask_size": 5000.11,
+    "fee": 0.0172,
+    "side": "no",
+    "status": "ok",
+    "team": "Brentford",
+    "ticker": "KXEPLGAME-26DEC26IPSBRE-BRE",
     "url": "https://kalshi.com/markets/kxeplgame"
    },
    "pmus": {
