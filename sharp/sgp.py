@@ -53,7 +53,8 @@ def _team_index(logs: dict) -> tuple[dict, dict]:
     team = {p: rows[-1]["team"] for p, rows in nfl.items() if rows}
     by_team = defaultdict(list)
     for p, rows in nfl.items():
-        if len(rows) >= MIN_GAMES and st.mean(r.get("player_pass_yds") or 0 for r in rows) < 20:   # not QBs
+        if (len(rows) >= MIN_GAMES and st.mean(r.get("player_pass_yds") or 0 for r in rows) < 20     # not QBs
+                and st.mean(r.get("player_rush_yds") or 0 for r in rows) <= 25):                     # not RBs
             by_team[rows[-1]["team"]].append((st.mean(r.get("player_reception_yds") or 0 for r in rows), p))
     rank = {}
     for t, lst in by_team.items():
@@ -212,6 +213,11 @@ def quote(outcome_ids: list[str]) -> float | None:
 
 # ---------------- scan ----------------
 
+def is_rb(logs: dict, p: str) -> bool:
+    rows = (logs.get("nfl") or {}).get(p) or []
+    return len(rows) >= 3 and st.mean(r.get("player_rush_yds") or 0 for r in rows) > 25
+
+
 def pairs_for(odds_ev: dict, logs: dict, corr: dict) -> list[dict]:
     """Every QB + receiver 2-leg combo we can price, before the Novig quote."""
     team, _ = _team_index(logs)
@@ -223,9 +229,11 @@ def pairs_for(odds_ev: dict, logs: dict, corr: dict) -> list[dict]:
     # Receiver #1-#4 by TODAY's receiving-yards line (Dec 26): the books' current view of each
     # role, so injuries, returns and depth-chart changes count. (The correlation numbers are
     # still measured with season-average ranks: there are no old lines to rank by.)
+    # Running backs are left out (Dec 26): QB over + RB receiving over hit together 1.15x as
+    # often as unrelated legs this season vs 1.23x for WR/TE, and Novig prices teammates alike.
     by_team = defaultdict(list)
     for (p, mk), (player, line, pf) in lines.items():
-        if mk == "player_reception_yds" and team.get(p):
+        if mk == "player_reception_yds" and team.get(p) and not is_rb(logs, p):
             by_team[team[p]].append((line, p))
     rank = {(t, p): i + 1 for t, lst in by_team.items() for i, (_, p) in enumerate(sorted(lst, reverse=True)[:4])}
     out = []

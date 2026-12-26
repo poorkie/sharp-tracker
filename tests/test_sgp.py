@@ -94,3 +94,21 @@ def test_receivers_ranked_by_todays_line():
     corr = {f"own{k}": {"phi": 0.1, "ratio": 1.2, "n": 9} for k in range(1, 5)}
     cats = {p["wr"]: p["cat"] for p in sgp.pairs_for(ev_, _logs(), corr)}
     assert cats == {"Rashee Rice": "own1", "Travis Kelce": "own2"}
+
+
+def test_running_backs_not_ranked():
+    logs = _logs()
+    logs["nfl"]["isiah pacheco"] = [{"game": f"g{i}", "team": "Kansas City Chiefs", "opp": "X", "player_pass_yds": 0,
+                                     "player_reception_yds": 40, "player_rush_yds": 70} for i in range(8)]
+    ev_ = {"id": "e", "away_team": "New England Patriots", "home_team": "Kansas City Chiefs",
+           "commence_time": "2026-12-22T01:15:00Z", "bookmakers": []}
+    for bks in (_books("Patrick Mahomes", "player_pass_yds", 229.5), _books("Isiah Pacheco", "player_reception_yds", 60.5),
+                _books("Travis Kelce", "player_reception_yds", 41.5)):
+        for i, b in enumerate(bks):
+            if i < len(ev_["bookmakers"]):
+                ev_["bookmakers"][i]["markets"] += b["markets"]
+            else:
+                ev_["bookmakers"].append(b)
+    corr = {f"own{k}": {"phi": 0.1, "ratio": 1.2, "n": 9} for k in range(1, 5)}
+    cats = {p["wr"]: p["cat"] for p in sgp.pairs_for(ev_, logs, corr)}
+    assert cats == {"Travis Kelce": "own1"}
