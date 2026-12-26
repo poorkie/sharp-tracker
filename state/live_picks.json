@@ -29535,6 +29535,9 @@
   }
  },
  {
+  "a_at": "2026-12-26T20:12:27.019323+00:00",
+  "a_elites": 3,
+  "a_price": 0.24,
   "alerted_at": "2026-12-26T20:07:22.929732+00:00",
   "cid": "0x02f995061480828c01525cf1afc6acfb21000300000000000000000000000000",
   "delay_s": 243,
@@ -29542,15 +29545,16 @@
   "elite_price": 0.23,
   "elite_roi": 0.3445,
   "elite_ts": "2026-12-26T20:03:19+00:00",
-  "elite_usd": 1938.73,
+  "elite_usd": 2211.94,
   "elite_wallets": [
    "0xbb6418f9db6d1c765965dc4c9d48cd5b4d2bdb86",
-   "0x0346afae2603313d2bbee96b628536c8cbe352a5"
+   "0x0346afae2603313d2bbee96b628536c8cbe352a5",
+   "0x52d93dcf81444f793dda7fedc370f7a35101fb1a"
   ],
   "event_title": "Newcastle United FC vs. Manchester City FC",
   "fill_price": 0.23,
   "fill_usd_available": 4485.81,
-  "grade": "B",
+  "grade": "A",
   "id": "0x02f99506-0-1798315642",
   "idx": 0,
   "market_type": "moneyline",
@@ -29618,6 +29622,48 @@
     "status": "ok",
     "team": "Manchester City",
     "ticker": "KXEPLGAME-26DEC26NEWMCI-MCI",
+    "url": "https://kalshi.com/markets/kxeplgame"
+   },
+   "pmus": {
+    "reason": "404 Client Error: Not Found for url: https://gateway.polymarket.us/v1/events/slug/epl-new-mac-2026-12-26",
+    "status": "not_listed"
+   }
+  }
+ },
+ {
+  "alerted_at": "2026-12-26T20:12:27.019323+00:00",
+  "cid": "0x02f995061480828c01525cf1afc6acfb21000300000000000000000000000100",
+  "delay_s": 86,
+  "elite_n": 73,
+  "elite_price": 0.74,
+  "elite_roi": 0.328,
+  "elite_ts": "2026-12-26T20:11:01+00:00",
+  "elite_usd": 613.21,
+  "elite_wallets": [
+   "0x0346afae2603313d2bbee96b628536c8cbe352a5"
+  ],
+  "event_title": "Newcastle United FC vs. Manchester City FC",
+  "fill_price": 0.75,
+  "fill_usd_available": 12607.26,
+  "grade": "B",
+  "id": "0x02f99506-1-1798315947",
+  "idx": 1,
+  "market_type": "moneyline",
+  "pick": "No draw",
+  "pnl_100": null,
+  "result": null,
+  "source": "live",
+  "sport": "epl",
+  "url": "https://polymarket.com/event/epl-new-mac-2026-12-26",
+  "venues": {
+   "kalshi": {
+    "ask": 0.75,
+    "ask_size": 51116.24,
+    "fee": 0.0131,
+    "side": "no",
+    "status": "ok",
+    "team": "Tie",
+    "ticker": "KXEPLGAME-26DEC26NEWMCI-TIE",
     "url": "https://kalshi.com/markets/kxeplgame"
    },
    "pmus": {
