@@ -214,12 +214,20 @@ def quote(outcome_ids: list[str]) -> float | None:
 
 def pairs_for(odds_ev: dict, logs: dict, corr: dict) -> list[dict]:
     """Every QB + receiver 2-leg combo we can price, before the Novig quote."""
-    team, rank = _team_index(logs)
+    team, _ = _team_index(logs)
     lines = main_lines(odds_ev)
     qbs = defaultdict(list)
     for (p, mk), (player, line, pf) in lines.items():
         if mk == "player_pass_yds" and team.get(p):
             qbs[team[p]].append((line, p, player, pf))
+    # Receiver #1-#4 by TODAY's receiving-yards line (Dec 26): the books' current view of each
+    # role, so injuries, returns and depth-chart changes count. (The correlation numbers are
+    # still measured with season-average ranks: there are no old lines to rank by.)
+    by_team = defaultdict(list)
+    for (p, mk), (player, line, pf) in lines.items():
+        if mk == "player_reception_yds" and team.get(p):
+            by_team[team[p]].append((line, p))
+    rank = {(t, p): i + 1 for t, lst in by_team.items() for i, (_, p) in enumerate(sorted(lst, reverse=True)[:4])}
     out = []
     for t, lst in qbs.items():
         line_q, pq, qname, pfq = max(lst)                      # the starter has the highest line

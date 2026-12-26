@@ -78,3 +78,19 @@ def test_one_pick_per_pair():
     new = sgp.record(book, [a, b], NOW)
     assert [e["id"] for e in new] == ["b"]                     # the better line wins
     assert sgp.record(book, [{**a, "id": "c"}], NOW) == []     # later scans don't add the pair again
+
+
+def test_receivers_ranked_by_todays_line():
+    ev_ = {"id": "e", "away_team": "New England Patriots", "home_team": "Kansas City Chiefs",
+           "commence_time": "2026-12-22T01:15:00Z", "bookmakers": []}
+    for bks in (_books("Patrick Mahomes", "player_pass_yds", 229.5),
+                _books("Travis Kelce", "player_reception_yds", 38.5),     # season #1, but a lower line today
+                _books("Rashee Rice", "player_reception_yds", 55.5)):
+        for i, b in enumerate(bks):
+            if i < len(ev_["bookmakers"]):
+                ev_["bookmakers"][i]["markets"] += b["markets"]
+            else:
+                ev_["bookmakers"].append(b)
+    corr = {f"own{k}": {"phi": 0.1, "ratio": 1.2, "n": 9} for k in range(1, 5)}
+    cats = {p["wr"]: p["cat"] for p in sgp.pairs_for(ev_, _logs(), corr)}
+    assert cats == {"Rashee Rice": "own1", "Travis Kelce": "own2"}
