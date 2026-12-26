@@ -16006,6 +16006,14 @@
   "grade_why": [],
   "id": "0x01ea542e-1-1798280420",
   "kind": "ELITE_CONSENSUS",
+  "lock": {
+   "at": "2026-12-26T14:50:20.823750+00:00",
+   "late": false,
+   "price": 0.545,
+   "reason": "Elite still in; market moved their way",
+   "rule": 2,
+   "verdict": "PLAY"
+  },
   "market_type": "totals",
   "max_prob": 0.5847,
   "n_people": 3,
@@ -16034,6 +16042,14 @@
   "grade_why": [],
   "id": "0x02660046-1-1798285223",
   "kind": "ELITE_CONSENSUS",
+  "lock": {
+   "at": "2026-12-26T14:50:20.823750+00:00",
+   "late": false,
+   "price": 0.805,
+   "reason": "Polymarket 3\u00a2 above books' fair price",
+   "rule": 2,
+   "verdict": "PASS"
+  },
   "market_type": "moneyline",
   "max_prob": 0.8192,
   "n_people": 5,
@@ -16089,6 +16105,14 @@
   "grade_why": [],
   "id": "0x02bd5097-0-1798293025",
   "kind": "ELITE_CONSENSUS",
+  "lock": {
+   "at": "2026-12-26T14:50:20.823750+00:00",
+   "late": false,
+   "price": 0.565,
+   "reason": "Elite still in; market moved their way",
+   "rule": 2,
+   "verdict": "PLAY"
+  },
   "market_type": "moneyline",
   "max_prob": 0.5695,
   "n_people": 4,
@@ -16116,6 +16140,14 @@
   "grade_why": [],
   "id": "0x01b8116d-1-1798295423",
   "kind": "ELITE_CONSENSUS",
+  "lock": {
+   "at": "2026-12-26T14:50:20.823750+00:00",
+   "late": false,
+   "price": 0.645,
+   "reason": "Elite still in",
+   "rule": 2,
+   "verdict": "PLAY"
+  },
   "market_type": "totals",
   "max_prob": 0.6798,
   "n_people": 4,
@@ -16129,5 +16161,93 @@
   "sport": "epl",
   "updates": 1,
   "url": "https://polymarket.com/event/epl-tot-bou-2026-12-26-more-markets"
+ },
+ {
+  "alerted_at": "2026-12-26T14:50:20.823750+00:00",
+  "book_fair": 0.5981,
+  "books": [
+   {
+    "book": "BetRivers",
+    "price": -159,
+    "prob": 0.6139
+   },
+   {
+    "book": "FanDuel",
+    "price": -164,
+    "prob": 0.6212
+   },
+   {
+    "book": "Caesars",
+    "price": -164,
+    "prob": 0.6212
+   },
+   {
+    "book": "Fanatics",
+    "price": -165,
+    "prob": 0.6226
+   },
+   {
+    "book": "BetMGM",
+    "price": -165,
+    "prob": 0.6226
+   },
+   {
+    "book": "Circa Sports",
+    "price": -165,
+    "prob": 0.6226
+   },
+   {
+    "book": "LowVig.ag",
+    "price": -165,
+    "prob": 0.6226
+   },
+   {
+    "book": "BetOnline.ag",
+    "price": -165,
+    "prob": 0.6226
+   },
+   {
+    "book": "Bovada",
+    "price": -165,
+    "prob": 0.6226
+   },
+   {
+    "book": "BetUS",
+    "price": -165,
+    "prob": 0.6226
+   },
+   {
+    "book": "DraftKings",
+    "price": -166,
+    "prob": 0.6241
+   },
+   {
+    "book": "MyBookie.ag",
+    "price": -168,
+    "prob": 0.6269
+   }
+  ],
+  "close_price": 0.595,
+  "clv": null,
+  "condition_id": "0x013959eed4467c16bba0c2fc643b49ea22000000000000000000000000000000",
+  "entry_price": 0.595,
+  "event_title": "Pistons vs. Bulls",
+  "game_start": "2026-12-27T01:00:00+00:00",
+  "grade": "A",
+  "grade_why": [],
+  "id": "0x013959ee-0-1798296620",
+  "kind": "ELITE_CONSENSUS",
+  "market_type": "moneyline",
+  "max_prob": 0.6326,
+  "n_people": 3,
+  "n_wallets": 4,
+  "outcome": "Pistons",
+  "outcome_index": 0,
+  "pnl_100": null,
+  "question": "Pistons vs. Bulls",
+  "result": null,
+  "sharp_usd": 6171.92,
+  "sport": "nba",
+  "url": "https://polymarket.com/event/nba-det-chi-2026-12-26"
  }
 ]
