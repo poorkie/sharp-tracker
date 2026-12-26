@@ -36288,9 +36288,9 @@
   "idx": 0,
   "market_type": "moneyline",
   "pick": "Team Resilience",
-  "pnl_100": null,
+  "pnl_100": -100.0,
   "replaced_scan_fill": 0.35,
-  "result": null,
+  "result": "LOSS",
   "source": "live",
   "sport": "dota2",
   "url": "https://polymarket.com/event/dota2-tr7-tt2-2026-12-26",
@@ -36299,6 +36299,7 @@
     "ask": 0.88,
     "ask_size": 1.0,
     "fee": 0.0074,
+    "pnl_100": -100.0,
     "status": "ok",
     "team": "Team Resilience",
     "ticker": "KXDOTA2GAME-26DEC270000TTRES-RES",
@@ -36762,9 +36763,10 @@
   "elite_price": 0.57,
   "elite_roi": 0.3445,
   "elite_ts": "2026-12-26T15:00:49+00:00",
-  "elite_usd": 250.4,
+  "elite_usd": 3136.4,
   "elite_wallets": [
-   "0xbb6418f9db6d1c765965dc4c9d48cd5b4d2bdb86"
+   "0xbb6418f9db6d1c765965dc4c9d48cd5b4d2bdb86",
+   "0x0346afae2603313d2bbee96b628536c8cbe352a5"
   ],
   "event_title": "Fulham FC vs. Brighton & Hove Albion FC",
   "fill_price": 0.58,
@@ -36808,13 +36810,14 @@
   "elite_price": 0.43,
   "elite_roi": 0.3445,
   "elite_ts": "2026-12-26T15:02:10+00:00",
-  "elite_usd": 2203.92,
+  "elite_usd": 3665.22,
   "elite_wallets": [
    "0xbb6418f9db6d1c765965dc4c9d48cd5b4d2bdb86",
    "0x7c1ee865a785de4c00ee90ed86a38489fb8bbab3",
    "0x051adea0d16c85df8a8a9c7e400e0655905d1db9",
    "0x0346afae2603313d2bbee96b628536c8cbe352a5",
-   "0x32bb3f0f842da76d3c3bba7d6d76376334733c1a"
+   "0x32bb3f0f842da76d3c3bba7d6d76376334733c1a",
+   "0x2559b5bae55fc693e15896e816aae2761d8eb2e3"
   ],
   "event_title": "Ipswich Town FC vs. Brentford FC",
   "fill_price": 0.44,
@@ -37198,6 +37201,48 @@
    },
    "pmus": {
     "reason": "404 Client Error: Not Found for url: https://gateway.polymarket.us/v1/events/slug/epl-ful-bri-2026-12-26",
+    "status": "not_listed"
+   }
+  }
+ },
+ {
+  "alerted_at": "2026-12-26T15:31:10.719776+00:00",
+  "cid": "0x02b56ad34ce167e68b9b2e87d01b420e3c000300000000000000000000000200",
+  "delay_s": 225,
+  "elite_n": 65,
+  "elite_price": 0.88,
+  "elite_roi": 0.4169,
+  "elite_ts": "2026-12-26T15:27:25+00:00",
+  "elite_usd": 317.61,
+  "elite_wallets": [
+   "0x32bb3f0f842da76d3c3bba7d6d76376334733c1a"
+  ],
+  "event_title": "Tottenham Hotspur FC vs. AFC Bournemouth",
+  "fill_price": 0.88,
+  "fill_usd_available": 92.31,
+  "grade": "B",
+  "id": "0x02b56ad3-1-1798299070",
+  "idx": 1,
+  "market_type": "moneyline",
+  "pick": "AFC Bournemouth not to win",
+  "pnl_100": null,
+  "result": null,
+  "source": "live",
+  "sport": "epl",
+  "url": "https://polymarket.com/event/epl-tot-bou-2026-12-26",
+  "venues": {
+   "kalshi": {
+    "ask": 0.89,
+    "ask_size": 45366.96,
+    "fee": 0.0069,
+    "side": "no",
+    "status": "ok",
+    "team": "Bournemouth",
+    "ticker": "KXEPLGAME-26DEC26TOTBOU-BOU",
+    "url": "https://kalshi.com/markets/kxeplgame"
+   },
+   "pmus": {
+    "reason": "404 Client Error: Not Found for url: https://gateway.polymarket.us/v1/events/slug/epl-tot-bou-2026-12-26",
     "status": "not_listed"
    }
   }

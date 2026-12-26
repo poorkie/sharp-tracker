@@ -1,6 +1,6 @@
 # Sharp Tracker: graded record
 
-Updated 2026-12-26 15:30 UTC. Every alert is logged at the price when it fired and graded automatically, losses included. CLV = price at game start minus alert price; consistently positive CLV is the strongest sign of real edge.
+Updated 2026-12-26 15:40 UTC. Every alert is logged at the price when it fired and graded automatically, losses included. CLV = price at game start minus alert price; consistently positive CLV is the strongest sign of real edge.
 
 ## Overall
 | | Record | Units ($100 = 1u) | ROI | Avg CLV | Beat close | Pending |
@@ -29,7 +29,7 @@ Updated 2026-12-26 15:30 UTC. Every alert is logged at the price when it fired a
 ## Last 50 alerts
 | Alerted (UTC) | Sport | Pick | Entry | Close | Books fair | Sharps | Result |
 |---|---|---|---|---|---|---|---|
-| 2026-12-26 14:50 | NBA | [Pistons: Pistons vs. Bulls](https://polymarket.com/event/nba-det-chi-2026-12-26) | 0.59 | 0.62 | 60% | 4 / $6,172 | pending |
+| 2026-12-26 14:50 | NBA | [Pistons: Pistons vs. Bulls](https://polymarket.com/event/nba-det-chi-2026-12-26) | 0.59 | 0.64 | 60% | 4 / $6,172 | pending |
 | 2026-12-26 14:30 | EPL | [Under 3.5: Tottenham Hotspur FC vs. AFC Bournemouth - More Markets](https://polymarket.com/event/epl-tot-bou-2026-12-26-more-markets) | 0.66 | 0.65 | – | 7 / $9,778 | pending |
 | 2026-12-26 13:50 | EPL | [Brighton & Hove Albion FC to win: Fulham FC vs. Brighton & Hove Albion FC](https://polymarket.com/event/epl-ful-bri-2026-12-26) | 0.54 | 0.56 | – | 5 / $22,741 | pending |
 | 2026-12-26 13:10 | EPL | [Over 2.5: Newcastle United FC vs. Manchester City FC - More Markets](https://polymarket.com/event/epl-new-mac-2026-12-26-more-markets) | 0.62 | 0.64 | – | 5 / $2,904 | pending |
