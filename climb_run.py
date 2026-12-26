@@ -31,7 +31,8 @@ def main():
             memo["r"] = climb.look(key, n)
         return memo["r"]
 
-    modes = [("single", "climb", "climb")] + ([("parlay", "climb_parlay", "climbparlay")] if cfg.get("parlay", True) else [])
+    modes = ([("single", "climb", "climb")] if cfg.get("single", True) else []) + \
+        ([("parlay", "climb_parlay", "climbparlay")] if cfg.get("parlay", True) else [])
     # 3-6 leg parlay ladders (Dec 21): no phone alerts (too many), same shared price look
     modes += [(m, f"climb_{m}", "climbparlay") for m in cfg.get("parlay_ladders") or []]
     for mode, fname, tab in modes:
