@@ -36157,9 +36157,9 @@
   "idx": 1,
   "market_type": "moneyline",
   "pick": "Monaspa",
-  "pnl_100": null,
+  "pnl_100": -100.0,
   "replaced_scan_fill": 0.49,
-  "result": null,
+  "result": "LOSS",
   "source": "live",
   "sport": "dota2",
   "url": "https://polymarket.com/event/dota2-legend1-mnsp-2026-12-26",
@@ -36168,6 +36168,7 @@
     "ask": 0.49,
     "ask_size": 50.0,
     "fee": 0.0175,
+    "pnl_100": -100.0,
     "status": "ok",
     "team": "Monaspa",
     "ticker": "KXDOTA2GAME-26DEC260300MNSPLEG-MNSP",
@@ -36404,9 +36405,12 @@
   "elite_price": 0.55,
   "elite_roi": 0.328,
   "elite_ts": "2026-12-26T12:34:23+00:00",
-  "elite_usd": 393.93,
+  "elite_usd": 10073.63,
   "elite_wallets": [
-   "0x0346afae2603313d2bbee96b628536c8cbe352a5"
+   "0x0346afae2603313d2bbee96b628536c8cbe352a5",
+   "0xbb6418f9db6d1c765965dc4c9d48cd5b4d2bdb86",
+   "0x2559b5bae55fc693e15896e816aae2761d8eb2e3",
+   "0x051adea0d16c85df8a8a9c7e400e0655905d1db9"
   ],
   "event_title": "Aston Villa FC vs. Leeds United FC",
   "fill_price": 0.59,
@@ -36430,6 +36434,89 @@
     "status": "ok",
     "team": "Aston Villa",
     "ticker": "KXEPLGAME-26DEC26AVLLEE-AVL",
+    "url": "https://kalshi.com/markets/kxeplgame"
+   },
+   "pmus": {
+    "reason": "no match-winner market",
+    "status": "no_market"
+   }
+  }
+ },
+ {
+  "alerted_at": "2026-12-26T12:42:07.358270+00:00",
+  "cid": "0x021683ae1a79dec472e3e7fb3ceaf7c35b000300000000000000000000000100",
+  "delay_s": 161,
+  "elite_n": 73,
+  "elite_price": 0.7,
+  "elite_roi": 0.328,
+  "elite_ts": "2026-12-26T12:39:26+00:00",
+  "elite_usd": 233.33,
+  "elite_wallets": [
+   "0x0346afae2603313d2bbee96b628536c8cbe352a5"
+  ],
+  "event_title": "Aston Villa FC vs. Leeds United FC",
+  "fill_price": 0.71,
+  "fill_usd_available": 735.12,
+  "grade": "B",
+  "id": "0x021683ae-1-1798288927",
+  "idx": 1,
+  "market_type": "moneyline",
+  "pick": "No draw",
+  "pnl_100": null,
+  "result": null,
+  "source": "live",
+  "sport": "epl",
+  "url": "https://polymarket.com/event/epl-ast-lee-2026-12-26",
+  "venues": {
+   "kalshi": {
+    "ask": 0.71,
+    "ask_size": 28934.94,
+    "fee": 0.0144,
+    "side": "no",
+    "status": "ok",
+    "team": "Tie",
+    "ticker": "KXEPLGAME-26DEC26AVLLEE-TIE",
+    "url": "https://kalshi.com/markets/kxeplgame"
+   },
+   "pmus": {
+    "reason": "no match-winner market",
+    "status": "no_market"
+   }
+  }
+ },
+ {
+  "alerted_at": "2026-12-26T12:50:23.209106+00:00",
+  "cid": "0x021683ae1a79dec472e3e7fb3ceaf7c35b000300000000000000000000000200",
+  "delay_s": -3,
+  "elite_n": 73,
+  "elite_price": 0.1189,
+  "elite_roi": 0.328,
+  "elite_ts": "2026-12-26T12:50:26+00:00",
+  "elite_usd": 977.41,
+  "elite_wallets": [
+   "0x0346afae2603313d2bbee96b628536c8cbe352a5"
+  ],
+  "event_title": "Aston Villa FC vs. Leeds United FC",
+  "fill_price": 0.12,
+  "fill_usd_available": 2675.91,
+  "grade": "B",
+  "id": "0x021683ae-0-1798289423",
+  "idx": 0,
+  "market_type": "moneyline",
+  "pick": "Leeds United FC to win",
+  "pnl_100": null,
+  "result": null,
+  "sport": "epl",
+  "url": "https://polymarket.com/event/epl-ast-lee-2026-12-26",
+  "venues": {
+   "kalshi": {
+    "ask": 0.12,
+    "ask_size": 38699.63,
+    "fee": 0.0074,
+    "side": "yes",
+    "status": "ok",
+    "team": "Leeds United",
+    "ticker": "KXEPLGAME-26DEC26AVLLEE-LEE",
     "url": "https://kalshi.com/markets/kxeplgame"
    },
    "pmus": {
