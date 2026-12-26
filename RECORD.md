@@ -31,7 +31,7 @@ Updated 2026-12-26 13:10 UTC. Every alert is logged at the price when it fired a
 |---|---|---|---|---|---|---|---|
 | 2026-12-26 13:10 | EPL | [Over 2.5: Newcastle United FC vs. Manchester City FC - More Markets](https://polymarket.com/event/epl-new-mac-2026-12-26-more-markets) | 0.62 | 0.62 | – | 5 / $2,904 | pending |
 | 2026-12-26 11:40 | EPL | [Sunderland AFC not to win: Everton FC vs. Sunderland AFC](https://polymarket.com/event/epl-eve-sun-2026-12-26) | 0.78 | 0.79 | 78% | 6 / $3,788 | pending |
-| 2026-12-26 10:20 | EPL | [Under 2.5: Everton FC vs. Sunderland AFC - More Markets](https://polymarket.com/event/epl-eve-sun-2026-12-26-more-markets) | 0.54 | 0.55 | – | 5 / $9,380 | pending |
+| 2026-12-26 10:20 | EPL | [Under 2.5: Everton FC vs. Sunderland AFC - More Markets](https://polymarket.com/event/epl-eve-sun-2026-12-26-more-markets) | 0.54 | 0.55 | – | 6 / $14,414 | pending |
 | 2026-12-26 08:20 | EPL | [Draw: Newcastle United FC vs. Manchester City FC](https://polymarket.com/event/epl-new-mac-2026-12-26) | 0.24 | 0.24 | – | 3 / $2,237 | pending |
 | 2026-12-26 07:10 | EPL | [Aston Villa FC to win: Aston Villa FC vs. Leeds United FC](https://polymarket.com/event/epl-ast-lee-2026-12-26) | 0.45 | 0.45 | 45% | 3 / $3,565 | pending |
 | 2026-12-26 06:20 | EPL | [Over 2.5: Aston Villa FC vs. Leeds United FC - More Markets](https://polymarket.com/event/epl-ast-lee-2026-12-26-more-markets) | 0.53 | 0.55 | – | 6 / $24,041 | pending |
