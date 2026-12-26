@@ -37705,6 +37705,9 @@
   }
  },
  {
+  "a_at": "2026-12-26T18:15:10.779002+00:00",
+  "a_elites": 3,
+  "a_price": 0.29,
   "alerted_at": "2026-12-26T18:05:05.779097+00:00",
   "cid": "0x018c5912c1b32f2a5a84ca5ccf31d1816a000000000000000000000000000000",
   "delay_s": 10,
@@ -37712,15 +37715,20 @@
   "elite_price": 0.27,
   "elite_roi": 0.0858,
   "elite_ts": "2026-12-26T18:04:55+00:00",
-  "elite_usd": 6904.17,
+  "elite_usd": 8945.25,
   "elite_wallets": [
    "0xf9dcbb0a9b740625738cdd7cf83db99c7deaaba7",
-   "0x0d6a1ada6d7ff785ab4b7263d9ce8e2baa85aa98"
+   "0x0d6a1ada6d7ff785ab4b7263d9ce8e2baa85aa98",
+   "0x2005d16a84ceefa912d4e380cd32e7ff827875ea",
+   "0x7c1ee865a785de4c00ee90ed86a38489fb8bbab3",
+   "0xb53b9dce5924480d6ceecbb27a385b2408e07df5",
+   "0x228b8d11eba89bf1c554f8879a9293b7106daf4c",
+   "0xbca08c1bc204a34f2fddbe47b438b9bd42ac9705"
   ],
   "event_title": "Trail Blazers vs. Wizards",
   "fill_price": 0.28,
   "fill_usd_available": 114483.91,
-  "grade": "B",
+  "grade": "A",
   "id": "0x018c5912-1-1798308305",
   "idx": 1,
   "market_type": "moneyline",
@@ -37749,6 +37757,53 @@
     "side": 1,
     "status": "ok",
     "url": "https://polymarket.us/event/nba-por-was-2026-12-26"
+   }
+  }
+ },
+ {
+  "alerted_at": "2026-12-26T18:15:10.779002+00:00",
+  "cid": "0x01c3a6ca4087599f84e014cc789f1dc02a000000000000000000000000000000",
+  "delay_s": 143,
+  "elite_n": 422,
+  "elite_price": 0.92,
+  "elite_roi": 0.1568,
+  "elite_ts": "2026-12-26T18:12:47+00:00",
+  "elite_usd": 242.9,
+  "elite_wallets": [
+   "0xeebb46fe81e5195f4b34f207a44d4d2b7a890b96"
+  ],
+  "event_title": "Dota 2: MODUS vs ggsel (BO3) - CIS Battle Playoffs",
+  "fill_price": 0.94,
+  "fill_usd_available": 45.2,
+  "grade": "B",
+  "id": "0x01c3a6ca-0-1798308910",
+  "idx": 0,
+  "market_type": "child_moneyline",
+  "pick": "MODUS (Map 1)",
+  "pnl_100": null,
+  "result": null,
+  "source": "live",
+  "sport": "dota2",
+  "url": "https://polymarket.com/event/dota2-modus-ggs-2026-12-26",
+  "venues": {
+   "kalshi": {
+    "ask": 0.95,
+    "ask_size": 21.0,
+    "fee": 0.0033,
+    "status": "ok",
+    "team": "MODUS",
+    "ticker": "KXDOTA2MAP-26DEC261200GGSMODUS-1-MODUS",
+    "url": "https://kalshi.com/markets/kxdota2map"
+   },
+   "pmus": {
+    "ask": 0.91,
+    "fee": 0.0078,
+    "market": "astatc-dota2-modus-ggs-2026-12-26-game1",
+    "raw_ask": 0.91,
+    "raw_bid": 0.9,
+    "side": 0,
+    "status": "ok",
+    "url": "https://polymarket.us/event/dota2-modus-ggs-2026-12-26"
    }
   }
  }
