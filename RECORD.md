@@ -1,18 +1,18 @@
 # Sharp Tracker: graded record
 
-Updated 2026-12-26 16:50 UTC. Every alert is logged at the price when it fired and graded automatically, losses included. CLV = price at game start minus alert price; consistently positive CLV is the strongest sign of real edge.
+Updated 2026-12-26 17:00 UTC. Every alert is logged at the price when it fired and graded automatically, losses included. CLV = price at game start minus alert price; consistently positive CLV is the strongest sign of real edge.
 
 ## Overall
 | | Record | Units ($100 = 1u) | ROI | Avg CLV | Beat close | Pending |
 |---|---|---|---|---|---|---|
-| All alerts | 144-134 | +0.13u | +0.1% | -0.1¢ | 36% | 10 |
+| All alerts | 144-134 | +0.13u | +0.1% | -0.1¢ | 36% | 11 |
 
 ## By signal
 | | Record | Units ($100 = 1u) | ROI | Avg CLV | Beat close | Pending |
 |---|---|---|---|---|---|---|
 | CONSENSUS | 5-5 | -1.90u | -19.0% | +0.4¢ | 30% | 0 |
 | ELITE | 0-3 | -3.00u | -100.0% | -1.3¢ | 33% | 0 |
-| ELITE_CONSENSUS | 139-126 | +5.03u | +1.9% | -0.1¢ | 36% | 10 |
+| ELITE_CONSENSUS | 139-126 | +5.03u | +1.9% | -0.1¢ | 36% | 11 |
 
 ## By sport
 | | Record | Units ($100 = 1u) | ROI | Avg CLV | Beat close | Pending |
@@ -22,15 +22,16 @@ Updated 2026-12-26 16:50 UTC. Every alert is logged at the price when it fired a
 | CFB | 1-0 | +1.60u | +159.7% | +4.0¢ | 100% | 0 |
 | DOTA2 | 1-4 | -3.54u | -70.8% | -0.2¢ | 0% | 0 |
 | EPL | 6-7 | -2.38u | -18.3% | +0.6¢ | 46% | 8 |
-| NBA | 89-75 | +10.22u | +6.2% | -0.2¢ | 43% | 2 |
+| NBA | 89-75 | +10.22u | +6.2% | -0.2¢ | 43% | 3 |
 | NFL | 24-26 | -5.19u | -10.4% | +0.1¢ | 30% | 0 |
 | NHL | 19-19 | -1.44u | -3.8% | -0.6¢ | 10% | 0 |
 
 ## Last 50 alerts
 | Alerted (UTC) | Sport | Pick | Entry | Close | Books fair | Sharps | Result |
 |---|---|---|---|---|---|---|---|
-| 2026-12-26 16:50 | EPL | [Hull City AFC +1.5: Hull City AFC vs. Liverpool FC - More Markets](https://polymarket.com/event/epl-hul-liv-2026-12-26-more-markets) | 0.65 | 0.65 | – | 5 / $12,313 | pending |
-| 2026-12-26 16:50 | NBA | [Under 214.5: Hornets vs. Hawks](https://polymarket.com/event/nba-cha-atl-2026-12-26) | 0.52 | 0.52 | – | 3 / $5,123 | pending |
+| 2026-12-26 17:00 | NBA | [Wizards +3.5: Trail Blazers vs. Wizards](https://polymarket.com/event/nba-por-was-2026-12-26) | 0.41 | 0.41 | – | 3 / $3,477 | pending |
+| 2026-12-26 16:50 | EPL | [Hull City AFC +1.5: Hull City AFC vs. Liverpool FC - More Markets](https://polymarket.com/event/epl-hul-liv-2026-12-26-more-markets) | 0.65 | 0.66 | – | 5 / $12,313 | pending |
+| 2026-12-26 16:50 | NBA | [Under 214.5: Hornets vs. Hawks](https://polymarket.com/event/nba-cha-atl-2026-12-26) | 0.52 | 0.53 | – | 3 / $5,123 | pending |
 | 2026-12-26 16:20 | EPL | [Over 1.5: Hull City AFC vs. Liverpool FC - More Markets](https://polymarket.com/event/epl-hul-liv-2026-12-26-more-markets) | 0.84 | 0.83 | – | 3 / $5,001 | pending |
 | 2026-12-26 14:50 | NBA | [Pistons: Pistons vs. Bulls](https://polymarket.com/event/nba-det-chi-2026-12-26) | 0.59 | 0.64 | 60% | 4 / $6,172 | pending |
 | 2026-12-26 14:30 | EPL | [Under 3.5: Tottenham Hotspur FC vs. AFC Bournemouth - More Markets](https://polymarket.com/event/epl-tot-bou-2026-12-26-more-markets) | 0.66 | 0.65 | – | 7 / $9,778 | pending |
@@ -78,4 +79,3 @@ Updated 2026-12-26 16:50 UTC. Every alert is logged at the price when it fired a
 | 2026-12-20 17:50 | NFL | [Titans -2.5: Colts vs. Titans](https://polymarket.com/event/nfl-ind-ten-2026-12-20) | 0.47 | 0.47 | – | 4 / $3,536 | WIN (+111) |
 | 2026-12-20 16:10 | EPL | [Under 2.5: Arsenal FC vs. Manchester United FC - More Markets](https://polymarket.com/event/epl-ars-mun-2026-12-20-more-markets) | 0.32 | 0.32 | – | 6 / $5,200 | LOSS (-100) |
 | 2026-12-20 14:40 | NFL | [Over 44.5: Dolphins vs. Packers](https://polymarket.com/event/nfl-mia-gb-2026-12-20) | 0.47 | 0.52 | – | 4 / $48,013 | LOSS (-100) |
-| 2026-12-20 09:30 | EPL | [Arsenal FC -1.5: Arsenal FC vs. Manchester United FC - More Markets](https://polymarket.com/event/epl-ars-mun-2026-12-20-more-markets) | 0.47 | 0.47 | – | 9 / $15,517 | LOSS (-100) |
