@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T22:11:54.256551+00:00",
+ "updated": "2026-12-26T10:01:59.021242+00:00",
  "meta": {
   "credits_remaining": 3265,
   "fb_backtest": {
@@ -110,23 +110,23 @@
  },
  "nfl": {
   "record": {
-   "n": 101,
+   "n": 107,
    "w": 18,
-   "l": 83,
-   "units": 36.01,
-   "roi": 0.3565,
-   "expected_w": 15.32,
-   "pending": 8
+   "l": 89,
+   "units": 30.01,
+   "roi": 0.2805,
+   "expected_w": 16.53,
+   "pending": 0
   },
   "by_market": {
    "Anytime TD": {
-    "n": 98,
+    "n": 104,
     "w": 18,
-    "l": 80,
-    "units": 39.01,
-    "roi": 0.3981,
-    "expected_w": 15.18,
-    "pending": 8
+    "l": 86,
+    "units": 33.01,
+    "roi": 0.3174,
+    "expected_w": 16.39,
+    "pending": 0
    },
    "First TD": {
     "n": 3,
@@ -140,13 +140,13 @@
   },
   "by_book": {
    "Novig": {
-    "n": 66,
+    "n": 72,
     "w": 10,
-    "l": 56,
-    "units": 2.2,
-    "roi": 0.0333,
-    "expected_w": 11.03,
-    "pending": 8
+    "l": 62,
+    "units": -3.8,
+    "roi": -0.0528,
+    "expected_w": 12.24,
+    "pending": 0
    },
    "polymarket_us": {
     "n": 35,
@@ -158,51 +158,18 @@
     "pending": 0
    }
   },
-  "open": [
-   {
-    "book": "novig",
-    "book_name": "Novig",
-    "books_p": 0.0761,
-    "edge": 0.0871,
-    "event_id": "f1af9705dbd2bbe4f1555f080ad06ba2",
-    "fair_odds": "+1214",
-    "fair_p": 0.0761,
-    "found_at": "2026-12-25T16:31:28.201486+00:00",
-    "game": "Los Angeles Rams @ Seattle Seahawks",
-    "grade": "B",
-    "id": "f1af9705db-Xavier Smith-player_anytime_td",
-    "market": "player_anytime_td",
-    "model_p": null,
-    "player": "Xavier Smith",
-    "price": 1329,
-    "quotes": {
-     "BetMGM": 1250,
-     "BetOnline": 1100,
-     "BetRivers": 1000,
-     "Bovada": 1200,
-     "Caesars": 1200,
-     "DraftKings": 1200,
-     "FanDuel": 1200,
-     "Fanatics": 1200,
-     "Novig": 1329,
-     "Polymarket": 1150,
-     "polymarket_us": 1150,
-     "prophetx": 1100
-    },
-    "result": null,
-    "sources": 11,
-    "sport": "nfl",
-    "start": "2026-12-26T01:15:00Z",
-    "stat": "Anytime TD",
-    "fair_now": 0.0776,
-    "fair_now_at": "2026-12-25T22:11:54.256551+00:00"
-   },
+  "open": [],
+  "board": [],
+  "scanned_at": "2026-12-25T22:11:54.256551+00:00",
+  "recent": [
    {
     "book": "novig",
     "book_name": "Novig",
     "books_p": 0.3956,
     "edge": 0.0681,
     "event_id": "f1af9705dbd2bbe4f1555f080ad06ba2",
+    "fair_now": 0.374,
+    "fair_now_at": "2026-12-25T22:11:54.256551+00:00",
     "fair_odds": "+153",
     "fair_p": 0.3956,
     "found_at": "2026-12-25T16:31:28.201486+00:00",
@@ -228,53 +195,11 @@
      "polymarket_us": 170,
      "prophetx": 164
     },
-    "result": null,
+    "result": "LOSS",
     "sources": 12,
     "sport": "nfl",
     "start": "2026-12-26T01:15:00Z",
-    "stat": "Anytime TD",
-    "fair_now": 0.374,
-    "fair_now_at": "2026-12-25T22:11:54.256551+00:00"
-   },
-   {
-    "book": "novig",
-    "book_name": "Novig",
-    "books_p": 0.2125,
-    "edge": 0.0627,
-    "event_id": "f1af9705dbd2bbe4f1555f080ad06ba2",
-    "fair_odds": "+371",
-    "fair_p": 0.2125,
-    "found_at": "2026-12-25T16:31:28.201486+00:00",
-    "game": "Los Angeles Rams @ Seattle Seahawks",
-    "grade": "B",
-    "id": "f1af9705db-Colby Parkinson-player_anytime_td",
-    "market": "player_anytime_td",
-    "model_p": null,
-    "player": "Colby Parkinson",
-    "price": 400,
-    "quotes": {
-     "BetMGM": 380,
-     "BetOnline": 350,
-     "BetRivers": 390,
-     "Bovada": 400,
-     "Caesars": 360,
-     "DraftKings": 400,
-     "FanDuel": 350,
-     "Fanatics": 380,
-     "Novig": 400,
-     "Pinnacle": 315,
-     "Polymarket": 355,
-     "circasports": 370,
-     "polymarket_us": 355,
-     "prophetx": 355
-    },
-    "result": null,
-    "sources": 13,
-    "sport": "nfl",
-    "start": "2026-12-26T01:15:00Z",
-    "stat": "Anytime TD",
-    "fair_now": 0.2056,
-    "fair_now_at": "2026-12-25T22:11:54.256551+00:00"
+    "stat": "Anytime TD"
    },
    {
     "book": "novig",
@@ -282,6 +207,8 @@
     "books_p": 0.212,
     "edge": 0.0598,
     "event_id": "f1af9705dbd2bbe4f1555f080ad06ba2",
+    "fair_now": 0.2024,
+    "fair_now_at": "2026-12-25T22:11:54.256551+00:00",
     "fair_odds": "+372",
     "fair_p": 0.212,
     "found_at": "2026-12-25T16:31:28.201486+00:00",
@@ -308,287 +235,233 @@
      "polymarket_us": 376,
      "prophetx": 370
     },
-    "result": null,
+    "result": "LOSS",
     "sources": 13,
     "sport": "nfl",
     "start": "2026-12-26T01:15:00Z",
-    "stat": "Anytime TD",
-    "fair_now": 0.2024,
-    "fair_now_at": "2026-12-25T22:11:54.256551+00:00"
+    "stat": "Anytime TD"
    },
    {
-    "id": "f1af9705db-Max Klare-player_anytime_td",
-    "event_id": "f1af9705dbd2bbe4f1555f080ad06ba2",
-    "sport": "nfl",
-    "game": "Los Angeles Rams @ Seattle Seahawks",
-    "start": "2026-12-26T01:15:00Z",
-    "player": "Max Klare",
-    "market": "player_anytime_td",
-    "stat": "Anytime TD",
     "book": "novig",
     "book_name": "Novig",
-    "price": 1011,
-    "fair_p": 0.0946,
-    "fair_odds": "+957",
-    "edge": 0.0507,
-    "sources": 11,
-    "model_p": null,
-    "books_p": 0.0946,
+    "books_p": 0.2125,
+    "edge": 0.0627,
+    "event_id": "f1af9705dbd2bbe4f1555f080ad06ba2",
+    "fair_now": 0.2056,
+    "fair_now_at": "2026-12-25T22:11:54.256551+00:00",
+    "fair_odds": "+371",
+    "fair_p": 0.2125,
+    "found_at": "2026-12-25T16:31:28.201486+00:00",
+    "game": "Los Angeles Rams @ Seattle Seahawks",
     "grade": "B",
+    "id": "f1af9705db-Colby Parkinson-player_anytime_td",
+    "market": "player_anytime_td",
+    "model_p": null,
+    "player": "Colby Parkinson",
+    "price": 400,
     "quotes": {
+     "BetMGM": 380,
+     "BetOnline": 350,
+     "BetRivers": 390,
+     "Bovada": 400,
+     "Caesars": 360,
+     "DraftKings": 400,
+     "FanDuel": 350,
+     "Fanatics": 380,
+     "Novig": 400,
+     "Pinnacle": 315,
+     "Polymarket": 355,
+     "circasports": 370,
+     "polymarket_us": 355,
+     "prophetx": 355
+    },
+    "result": "LOSS",
+    "sources": 13,
+    "sport": "nfl",
+    "start": "2026-12-26T01:15:00Z",
+    "stat": "Anytime TD"
+   },
+   {
+    "book": "novig",
+    "book_name": "Novig",
+    "books_p": 0.0761,
+    "edge": 0.0871,
+    "event_id": "f1af9705dbd2bbe4f1555f080ad06ba2",
+    "fair_now": 0.0776,
+    "fair_now_at": "2026-12-25T22:11:54.256551+00:00",
+    "fair_odds": "+1214",
+    "fair_p": 0.0761,
+    "found_at": "2026-12-25T16:31:28.201486+00:00",
+    "game": "Los Angeles Rams @ Seattle Seahawks",
+    "grade": "B",
+    "id": "f1af9705db-Xavier Smith-player_anytime_td",
+    "market": "player_anytime_td",
+    "model_p": null,
+    "player": "Xavier Smith",
+    "price": 1329,
+    "quotes": {
+     "BetMGM": 1250,
+     "BetOnline": 1100,
+     "BetRivers": 1000,
+     "Bovada": 1200,
+     "Caesars": 1200,
+     "DraftKings": 1200,
+     "FanDuel": 1200,
+     "Fanatics": 1200,
+     "Novig": 1329,
+     "Polymarket": 1150,
+     "polymarket_us": 1150,
+     "prophetx": 1100
+    },
+    "result": "LOSS",
+    "sources": 11,
+    "sport": "nfl",
+    "start": "2026-12-26T01:15:00Z",
+    "stat": "Anytime TD"
+   },
+   {
+    "book": "novig",
+    "book_name": "Novig",
+    "books_p": 0.0946,
+    "edge": 0.0507,
+    "event_id": "f1af9705dbd2bbe4f1555f080ad06ba2",
+    "fair_odds": "+957",
+    "fair_p": 0.0946,
+    "found_at": "2026-12-25T22:11:54.256551+00:00",
+    "game": "Los Angeles Rams @ Seattle Seahawks",
+    "grade": "B",
+    "id": "f1af9705db-Max Klare-player_anytime_td",
+    "market": "player_anytime_td",
+    "model_p": null,
+    "player": "Max Klare",
+    "price": 1011,
+    "quotes": {
+     "BetMGM": 900,
+     "BetOnline": 800,
+     "BetRivers": 700,
+     "Bovada": 900,
+     "Caesars": 900,
      "DraftKings": 1000,
      "FanDuel": 1000,
-     "BetMGM": 900,
-     "Caesars": 900,
-     "BetOnline": 800,
-     "Novig": 1011,
-     "BetRivers": 700,
-     "prophetx": 970,
      "Fanatics": 950,
-     "polymarket_us": 900,
+     "Novig": 1011,
      "Polymarket": 900,
-     "Bovada": 900
+     "polymarket_us": 900,
+     "prophetx": 970
     },
-    "found_at": "2026-12-25T22:11:54.256551+00:00",
-    "result": null
-   }
-  ],
-  "board": [
-   {
-    "event_id": "f1af9705dbd2bbe4f1555f080ad06ba2",
+    "result": "LOSS",
+    "sources": 11,
     "sport": "nfl",
-    "game": "Los Angeles Rams @ Seattle Seahawks",
     "start": "2026-12-26T01:15:00Z",
-    "players": [
-     {
-      "player": "Jaxon Smith-Njigba",
-      "player_anytime_td": {
-       "fair": 0.4842,
-       "n": 14,
-       "best": {
-        "book": "polymarket_us",
-        "book_name": "polymarket_us",
-        "price": 104,
-        "ev": -0.0124,
-        "fair_ex": 0.4841,
-        "books_ex": 0.4841,
-        "n": 13
-       }
-      }
-     },
-     {
-      "player": "Blake Corum",
-      "player_anytime_td": {
-       "fair": 0.4151,
-       "n": 14,
-       "best": {
-        "book": "novig",
-        "book_name": "Novig",
-        "price": 138,
-        "ev": -0.0115,
-        "fair_ex": 0.4153,
-        "books_ex": 0.4153,
-        "n": 13
-       }
-      }
-     },
-     {
-      "player": "Emanuel Wilson",
-      "player_anytime_td": {
-       "fair": 0.374,
-       "n": 14,
-       "best": {
-        "book": "novig",
-        "book_name": "Novig",
-        "price": 174,
-        "ev": 0.0306,
-        "fair_ex": 0.3761,
-        "books_ex": 0.3761,
-        "n": 13
-       }
-      }
-     },
-     {
-      "player": "AJ Barner",
-      "player_anytime_td": {
-       "fair": 0.3123,
-       "n": 14,
-       "best": {
-        "book": "novig",
-        "book_name": "Novig",
-        "price": 223,
-        "ev": 0.0121,
-        "fair_ex": 0.3134,
-        "books_ex": 0.3134,
-        "n": 13
-       }
-      }
-     },
-     {
-      "player": "Kyren Williams",
-      "player_anytime_td": {
-       "fair": 0.2478,
-       "n": 14,
-       "best": {
-        "book": "novig",
-        "book_name": "Novig",
-        "price": 308,
-        "ev": 0.0142,
-        "fair_ex": 0.2486,
-        "books_ex": 0.2486,
-        "n": 13
-       }
-      }
-     },
-     {
-      "player": "Cooper Kupp",
-      "player_anytime_td": {
-       "fair": 0.2118,
-       "n": 14,
-       "best": {
-        "book": "novig",
-        "book_name": "Novig",
-        "price": 376,
-        "ev": 0.011,
-        "fair_ex": 0.2124,
-        "books_ex": 0.2124,
-        "n": 13
-       }
-      }
-     },
-     {
-      "player": "Colby Parkinson",
-      "player_anytime_td": {
-       "fair": 0.2056,
-       "n": 14,
-       "best": {
-        "book": "novig",
-        "book_name": "Novig",
-        "price": 426,
-        "ev": 0.0994,
-        "fair_ex": 0.209,
-        "books_ex": 0.209,
-        "n": 13
-       }
-      }
-     },
-     {
-      "player": "Konata Mumpfield",
-      "player_anytime_td": {
-       "fair": 0.2024,
-       "n": 14,
-       "best": {
-        "book": "novig",
-        "book_name": "Novig",
-        "price": 426,
-        "ev": 0.0803,
-        "fair_ex": 0.2054,
-        "books_ex": 0.2054,
-        "n": 13
-       }
-      }
-     },
-     {
-      "player": "Tyler Higbee",
-      "player_anytime_td": {
-       "fair": 0.1793,
-       "n": 14,
-       "best": {
-        "book": "novig",
-        "book_name": "Novig",
-        "price": 471,
-        "ev": 0.0302,
-        "fair_ex": 0.1804,
-        "books_ex": 0.1804,
-        "n": 13
-       }
-      }
-     },
-     {
-      "player": "Rashid Shaheed",
-      "player_anytime_td": {
-       "fair": 0.1463,
-       "n": 13,
-       "best": {
-        "book": "polymarket_us",
-        "book_name": "polymarket_us",
-        "price": 614,
-        "ev": 0.0473,
-        "fair_ex": 0.1467,
-        "books_ex": 0.1467,
-        "n": 12
-       }
-      }
-     },
-     {
-      "player": "Max Klare",
-      "player_anytime_td": {
-       "fair": 0.093,
-       "n": 12,
-       "best": {
-        "book": "novig",
-        "book_name": "Novig",
-        "price": 1011,
-        "ev": 0.0507,
-        "fair_ex": 0.0946,
-        "books_ex": 0.0946,
-        "n": 11
-       }
-      }
-     },
-     {
-      "player": "Tutu Atwell",
-      "player_anytime_td": {
-       "fair": 0.0837,
-       "n": 13,
-       "best": {
-        "book": "novig",
-        "book_name": "Novig",
-        "price": 1329,
-        "ev": 0.2499,
-        "fair_ex": 0.0875,
-        "books_ex": 0.0875,
-        "n": 12
-       }
-      }
-     },
-     {
-      "player": "CJ Daniels",
-      "player_anytime_td": {
-       "fair": 0.0828,
-       "n": 13,
-       "best": {
-        "book": "polymarket_us",
-        "book_name": "polymarket_us",
-        "price": 1329,
-        "ev": 0.1933,
-        "fair_ex": 0.0835,
-        "books_ex": 0.0835,
-        "n": 12
-       }
-      }
-     },
-     {
-      "player": "Xavier Smith",
-      "player_anytime_td": {
-       "fair": 0.0776,
-       "n": 12,
-       "best": {
-        "book": "polymarket_us",
-        "book_name": "polymarket_us",
-        "price": 1150,
-        "ev": -0.0312,
-        "fair_ex": 0.0775,
-        "books_ex": 0.0775,
-        "n": 11
-       }
-      }
-     }
-    ]
-   }
-  ],
-  "scanned_at": "2026-12-25T22:11:54.256551+00:00",
-  "recent": [
+    "stat": "Anytime TD"
+   },
+   {
+    "book": "novig",
+    "book_name": "Novig",
+    "books_p": 0.2221,
+    "edge": 0.0571,
+    "event_id": "126f27c71e8130ef87de0d137e833d9b",
+    "fair_odds": "+350",
+    "fair_p": 0.2221,
+    "found_at": "2026-12-25T16:31:28.201486+00:00",
+    "game": "Buffalo Bills @ Denver Broncos",
+    "grade": "B",
+    "id": "126f27c71e-Courtland Sutton-player_anytime_td",
+    "market": "player_anytime_td",
+    "model_p": null,
+    "player": "Courtland Sutton",
+    "price": 376,
+    "quotes": {
+     "BetMGM": 350,
+     "BetOnline": 300,
+     "BetRivers": 285,
+     "Bovada": 320,
+     "Caesars": 305,
+     "DraftKings": 320,
+     "FanDuel": 320,
+     "Fanatics": 310,
+     "Novig": 376,
+     "Pinnacle": 314,
+     "Polymarket": 355,
+     "polymarket_us": 376,
+     "prophetx": 350
+    },
+    "result": "LOSS",
+    "sources": 12,
+    "sport": "nfl",
+    "start": "2026-12-25T21:30:00Z",
+    "stat": "Anytime TD"
+   },
+   {
+    "book": "novig",
+    "book_name": "Novig",
+    "books_p": 0.1571,
+    "edge": 0.084,
+    "event_id": "126f27c71e8130ef87de0d137e833d9b",
+    "fair_odds": "+537",
+    "fair_p": 0.1571,
+    "found_at": "2026-12-25T16:31:28.201486+00:00",
+    "game": "Buffalo Bills @ Denver Broncos",
+    "grade": "B",
+    "id": "126f27c71e-Dawson Knox-player_anytime_td",
+    "market": "player_anytime_td",
+    "model_p": null,
+    "player": "Dawson Knox",
+    "price": 590,
+    "quotes": {
+     "BetMGM": 575,
+     "BetOnline": 450,
+     "BetRivers": 460,
+     "Bovada": 460,
+     "Caesars": 475,
+     "DraftKings": 475,
+     "FanDuel": 500,
+     "Fanatics": 525,
+     "Novig": 590,
+     "Pinnacle": 490,
+     "Polymarket": 567,
+     "polymarket_us": 525,
+     "prophetx": 495
+    },
+    "result": "VOID",
+    "sources": 12,
+    "sport": "nfl",
+    "start": "2026-12-25T21:30:00Z",
+    "stat": "Anytime TD"
+   },
+   {
+    "book": "novig",
+    "book_name": "Novig",
+    "books_p": 0.0818,
+    "edge": 0.0903,
+    "event_id": "126f27c71e8130ef87de0d137e833d9b",
+    "fair_odds": "+1122",
+    "fair_p": 0.0818,
+    "found_at": "2026-12-25T16:31:28.201486+00:00",
+    "game": "Buffalo Bills @ Denver Broncos",
+    "grade": "B",
+    "id": "126f27c71e-Skyler Bell-player_anytime_td",
+    "market": "player_anytime_td",
+    "model_p": null,
+    "player": "Skyler Bell",
+    "price": 1233,
+    "quotes": {
+     "BetOnline": 1000,
+     "BetRivers": 950,
+     "Bovada": 1100,
+     "Caesars": 1000,
+     "DraftKings": 1100,
+     "FanDuel": 1000,
+     "Fanatics": 1000,
+     "Novig": 1233,
+     "prophetx": 1100
+    },
+    "result": "VOID",
+    "sources": 8,
+    "sport": "nfl",
+    "start": "2026-12-25T21:30:00Z",
+    "stat": "Anytime TD"
+   },
    {
     "book": "polymarket_us",
     "book_name": "polymarket_us",
