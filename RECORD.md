@@ -1,18 +1,18 @@
 # Sharp Tracker: graded record
 
-Updated 2026-12-26 22:40 UTC. Every alert is logged at the price when it fired and graded automatically, losses included. CLV = price at game start minus alert price; consistently positive CLV is the strongest sign of real edge.
+Updated 2026-12-26 22:50 UTC. Every alert is logged at the price when it fired and graded automatically, losses included. CLV = price at game start minus alert price; consistently positive CLV is the strongest sign of real edge.
 
 ## Overall
 | | Record | Units ($100 = 1u) | ROI | Avg CLV | Beat close | Pending |
 |---|---|---|---|---|---|---|
-| All alerts | 150-135 | +3.60u | +1.3% | -0.1¢ | 36% | 11 |
+| All alerts | 150-135 | +3.60u | +1.3% | -0.1¢ | 36% | 12 |
 
 ## By signal
 | | Record | Units ($100 = 1u) | ROI | Avg CLV | Beat close | Pending |
 |---|---|---|---|---|---|---|
 | CONSENSUS | 5-5 | -1.90u | -19.0% | +0.4¢ | 30% | 0 |
 | ELITE | 0-3 | -3.00u | -100.0% | -1.3¢ | 33% | 0 |
-| ELITE_CONSENSUS | 145-127 | +8.50u | +3.1% | -0.1¢ | 36% | 11 |
+| ELITE_CONSENSUS | 145-127 | +8.50u | +3.1% | -0.1¢ | 36% | 12 |
 
 ## By sport
 | | Record | Units ($100 = 1u) | ROI | Avg CLV | Beat close | Pending |
@@ -24,11 +24,12 @@ Updated 2026-12-26 22:40 UTC. Every alert is logged at the price when it fired a
 | EPL | 11-8 | -0.38u | -2.0% | +0.7¢ | 47% | 2 |
 | NBA | 90-75 | +11.69u | +7.1% | -0.2¢ | 43% | 5 |
 | NFL | 24-26 | -5.19u | -10.4% | +0.1¢ | 30% | 2 |
-| NHL | 19-19 | -1.44u | -3.8% | -0.6¢ | 10% | 2 |
+| NHL | 19-19 | -1.44u | -3.8% | -0.6¢ | 10% | 3 |
 
 ## Last 50 alerts
 | Alerted (UTC) | Sport | Pick | Entry | Close | Books fair | Sharps | Result |
 |---|---|---|---|---|---|---|---|
+| 2026-12-26 22:50 | NHL | [Under 5.5: Toronto Maple Leafs vs. Montreal Canadiens](https://polymarket.com/event/nhl-tor-mon-2026-12-26) | 0.41 | 0.41 | – | 5 / $5,444 | pending |
 | 2026-12-26 22:10 | NBA | [Pistons -4.5: Pistons vs. Bulls](https://polymarket.com/event/nba-det-chi-2026-12-26) | 0.51 | 0.51 | – | 5 / $10,893 | pending |
 | 2026-12-26 18:27 | NBA | [Under 226.5: Pistons vs. Bulls](https://polymarket.com/event/nba-det-chi-2026-12-26) | 0.53 | 0.53 | – | 6 / $4,210 | pending |
 | 2026-12-26 18:20 | NFL | [Under 52.5: Bengals vs. Colts](https://polymarket.com/event/nfl-cin-ind-2026-12-27) | 0.47 | 0.47 | – | 4 / $4,801 | pending |
@@ -78,4 +79,3 @@ Updated 2026-12-26 22:40 UTC. Every alert is logged at the price when it fired a
 | 2026-12-21 19:40 | EPL | [Over 2.5: Chelsea FC vs. Aston Villa FC - More Markets](https://polymarket.com/event/epl-che-ast-2026-12-21-more-markets) | 0.61 | 0.60 | – | 4 / $27,843 | LOSS (-100) |
 | 2026-12-21 19:00 | NBA | [Heat: Bulls vs. Heat](https://polymarket.com/event/nba-chi-mia-2026-12-21) | 0.70 | 0.70 | 71% | 4 / $3,420 | WIN (+42) |
 | 2026-12-21 17:02 | NFL | [Patriots +9.5: Patriots vs. Chiefs](https://polymarket.com/event/nfl-ne-kc-2026-12-22) | 0.46 | 0.42 | – | 3 / $103,087 | WIN (+120) |
-| 2026-12-21 16:40 | NBA | [Spurs: Bucks vs. Spurs](https://polymarket.com/event/nba-mil-sas-2026-12-21) | 0.86 | 0.82 | 87% | 3 / $5,082 | WIN (+16) |
