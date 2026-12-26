@@ -15410,7 +15410,7 @@
   "book_fair": null,
   "books": [],
   "close_price": 0.485,
-  "clv": null,
+  "clv": 0.0,
   "condition_id": "0x01f2194123822b25e37cd28f83e5b7dbd7000000000000000000000000000000",
   "entry_price": 0.485,
   "event_title": "76ers vs. Lakers",
@@ -15422,6 +15422,7 @@
   "lock": {
    "at": "2026-12-25T21:50:21.496474+00:00",
    "late": false,
+   "pnl_100": 106.19,
    "price": 0.485,
    "reason": "Elite still in",
    "rule": 2,
@@ -15433,9 +15434,9 @@
   "n_wallets": 3,
   "outcome": "Over 219.5",
   "outcome_index": 0,
-  "pnl_100": null,
+  "pnl_100": 106.19,
   "question": "76ers vs. Lakers: O/U 219.5",
-  "result": null,
+  "result": "WIN",
   "sharp_usd": 13202.34,
   "sport": "nba",
   "url": "https://polymarket.com/event/nba-phi-lal-2026-12-25"
@@ -15549,7 +15550,7 @@
   "alerted_at": "2026-12-25T23:50:21.916849+00:00",
   "book_fair": null,
   "books": [],
-  "close_price": 0.745,
+  "close_price": 0.735,
   "clv": null,
   "condition_id": "0x013e601fab681586c8fa1a31b1786ad7b8000000000000000000000000000000",
   "entry_price": 0.735,
@@ -15559,6 +15560,14 @@
   "grade_why": [],
   "id": "0x013e601f-1-1798242621",
   "kind": "ELITE_CONSENSUS",
+  "lock": {
+   "at": "2026-12-26T01:00:30.216483+00:00",
+   "late": false,
+   "price": 0.735,
+   "reason": "Elite still in",
+   "rule": 2,
+   "verdict": "PLAY"
+  },
   "market_type": "spreads",
   "max_prob": 0.7687,
   "n_people": 3,
@@ -15586,6 +15595,14 @@
   "grade_why": [],
   "id": "0x018a673e-1-1798243823",
   "kind": "ELITE_CONSENSUS",
+  "lock": {
+   "at": "2026-12-26T01:00:30.216483+00:00",
+   "late": false,
+   "price": 0.565,
+   "reason": "Elite still in",
+   "rule": 2,
+   "verdict": "PLAY"
+  },
   "market_type": "totals",
   "max_prob": 0.5976,
   "n_people": 3,
@@ -15598,6 +15615,102 @@
   "sharp_usd": 3242.2,
   "sport": "nfl",
   "updates": 1,
+  "url": "https://polymarket.com/event/nfl-la-sea-2026-12-26"
+ },
+ {
+  "alerted_at": "2026-12-26T01:00:30.216483+00:00",
+  "book_fair": 0.349,
+  "books": [
+   {
+    "book": "BetOnline.ag",
+    "price": 178,
+    "prob": 0.3597
+   },
+   {
+    "book": "LowVig.ag",
+    "price": 178,
+    "prob": 0.3597
+   },
+   {
+    "book": "BetUS",
+    "price": 177,
+    "prob": 0.361
+   },
+   {
+    "book": "FanDuel",
+    "price": 176,
+    "prob": 0.3623
+   },
+   {
+    "book": "MyBookie.ag",
+    "price": 176,
+    "prob": 0.3623
+   },
+   {
+    "book": "Bovada",
+    "price": 176,
+    "prob": 0.3623
+   },
+   {
+    "book": "BetMGM",
+    "price": 175,
+    "prob": 0.3636
+   },
+   {
+    "book": "Circa Sports",
+    "price": 175,
+    "prob": 0.3636
+   },
+   {
+    "book": "DraftKings",
+    "price": 171,
+    "prob": 0.369
+   },
+   {
+    "book": "Fanatics",
+    "price": 170,
+    "prob": 0.3704
+   },
+   {
+    "book": "Caesars",
+    "price": 167,
+    "prob": 0.3745
+   },
+   {
+    "book": "BetRivers",
+    "price": 160,
+    "prob": 0.3846
+   }
+  ],
+  "close_price": 0.345,
+  "clv": null,
+  "condition_id": "0x016e5d2bd61be64ad1f6a3e74b97233273000000000000000000000000000000",
+  "entry_price": 0.345,
+  "event_title": "Rams vs. Seahawks",
+  "game_start": "2026-12-26T01:15:00+00:00",
+  "grade": "A",
+  "grade_why": [],
+  "id": "0x016e5d2b-0-1798246830",
+  "kind": "ELITE_CONSENSUS",
+  "lock": {
+   "at": "2026-12-26T01:00:30.216483+00:00",
+   "late": false,
+   "price": 0.345,
+   "reason": "Elite still in",
+   "rule": 2,
+   "verdict": "PLAY"
+  },
+  "market_type": "moneyline",
+  "max_prob": 0.37,
+  "n_people": 3,
+  "n_wallets": 3,
+  "outcome": "Rams",
+  "outcome_index": 0,
+  "pnl_100": null,
+  "question": "Rams vs. Seahawks",
+  "result": null,
+  "sharp_usd": 28002.14,
+  "sport": "nfl",
   "url": "https://polymarket.com/event/nfl-la-sea-2026-12-26"
  }
 ]
