@@ -1,18 +1,18 @@
 # Sharp Tracker: graded record
 
-Updated 2026-12-26 22:50 UTC. Every alert is logged at the price when it fired and graded automatically, losses included. CLV = price at game start minus alert price; consistently positive CLV is the strongest sign of real edge.
+Updated 2026-12-26 23:00 UTC. Every alert is logged at the price when it fired and graded automatically, losses included. CLV = price at game start minus alert price; consistently positive CLV is the strongest sign of real edge.
 
 ## Overall
 | | Record | Units ($100 = 1u) | ROI | Avg CLV | Beat close | Pending |
 |---|---|---|---|---|---|---|
-| All alerts | 150-135 | +3.60u | +1.3% | -0.1¢ | 36% | 12 |
+| All alerts | 151-136 | +3.20u | +1.1% | -0.1¢ | 36% | 10 |
 
 ## By signal
 | | Record | Units ($100 = 1u) | ROI | Avg CLV | Beat close | Pending |
 |---|---|---|---|---|---|---|
 | CONSENSUS | 5-5 | -1.90u | -19.0% | +0.4¢ | 30% | 0 |
 | ELITE | 0-3 | -3.00u | -100.0% | -1.3¢ | 33% | 0 |
-| ELITE_CONSENSUS | 145-127 | +8.50u | +3.1% | -0.1¢ | 36% | 12 |
+| ELITE_CONSENSUS | 146-128 | +8.10u | +3.0% | -0.1¢ | 36% | 10 |
 
 ## By sport
 | | Record | Units ($100 = 1u) | ROI | Avg CLV | Beat close | Pending |
@@ -21,7 +21,7 @@ Updated 2026-12-26 22:50 UTC. Every alert is logged at the price when it fired a
 | CBB | 3-3 | -0.09u | -1.5% | +1.0¢ | 33% | 0 |
 | CFB | 1-0 | +1.60u | +159.7% | +4.0¢ | 100% | 0 |
 | DOTA2 | 1-4 | -3.54u | -70.8% | -0.2¢ | 0% | 0 |
-| EPL | 11-8 | -0.38u | -2.0% | +0.7¢ | 47% | 2 |
+| EPL | 12-9 | -0.78u | -3.7% | +0.6¢ | 48% | 0 |
 | NBA | 90-75 | +11.69u | +7.1% | -0.2¢ | 43% | 5 |
 | NFL | 24-26 | -5.19u | -10.4% | +0.1¢ | 30% | 2 |
 | NHL | 19-19 | -1.44u | -3.8% | -0.6¢ | 10% | 3 |
@@ -44,10 +44,10 @@ Updated 2026-12-26 22:50 UTC. Every alert is logged at the price when it fired a
 | 2026-12-26 14:50 | NBA | [Pistons: Pistons vs. Bulls](https://polymarket.com/event/nba-det-chi-2026-12-26) | 0.59 | 0.62 | 60% | 7 / $20,847 | pending |
 | 2026-12-26 14:30 | EPL | [Under 3.5: Tottenham Hotspur FC vs. AFC Bournemouth - More Markets](https://polymarket.com/event/epl-tot-bou-2026-12-26-more-markets) | 0.66 | 0.65 | – | 7 / $9,778 | WIN (+53) |
 | 2026-12-26 13:50 | EPL | [Brighton & Hove Albion FC to win: Fulham FC vs. Brighton & Hove Albion FC](https://polymarket.com/event/epl-ful-bri-2026-12-26) | 0.54 | 0.56 | – | 5 / $22,741 | WIN (+87) |
-| 2026-12-26 13:10 | EPL | [Over 2.5: Newcastle United FC vs. Manchester City FC - More Markets](https://polymarket.com/event/epl-new-mac-2026-12-26-more-markets) | 0.62 | 0.61 | – | 7 / $22,421 | pending |
+| 2026-12-26 13:10 | EPL | [Over 2.5: Newcastle United FC vs. Manchester City FC - More Markets](https://polymarket.com/event/epl-new-mac-2026-12-26-more-markets) | 0.62 | 0.61 | – | 7 / $22,421 | WIN (+60) |
 | 2026-12-26 11:40 | EPL | [Sunderland AFC not to win: Everton FC vs. Sunderland AFC](https://polymarket.com/event/epl-eve-sun-2026-12-26) | 0.78 | 0.81 | 78% | 6 / $7,126 | LOSS (-100) |
 | 2026-12-26 10:20 | EPL | [Under 2.5: Everton FC vs. Sunderland AFC - More Markets](https://polymarket.com/event/epl-eve-sun-2026-12-26-more-markets) | 0.54 | 0.55 | – | 6 / $14,414 | WIN (+87) |
-| 2026-12-26 08:20 | EPL | [Draw: Newcastle United FC vs. Manchester City FC](https://polymarket.com/event/epl-new-mac-2026-12-26) | 0.24 | 0.26 | – | 4 / $4,301 | pending |
+| 2026-12-26 08:20 | EPL | [Draw: Newcastle United FC vs. Manchester City FC](https://polymarket.com/event/epl-new-mac-2026-12-26) | 0.24 | 0.26 | – | 4 / $4,301 | LOSS (-100) |
 | 2026-12-26 07:10 | EPL | [Aston Villa FC to win: Aston Villa FC vs. Leeds United FC](https://polymarket.com/event/epl-ast-lee-2026-12-26) | 0.45 | 0.45 | 45% | 3 / $3,565 | WIN (+125) |
 | 2026-12-26 06:20 | EPL | [Over 2.5: Aston Villa FC vs. Leeds United FC - More Markets](https://polymarket.com/event/epl-ast-lee-2026-12-26-more-markets) | 0.53 | 0.55 | – | 6 / $24,041 | LOSS (-100) |
 | 2026-12-26 02:10 | NBA | [Nuggets: Nuggets vs. Warriors](https://polymarket.com/event/nba-den-gsw-2026-12-25) | 0.58 | 0.58 | 59% | 5 / $23,200 | WIN (+71) |
