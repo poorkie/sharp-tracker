@@ -1,6 +1,6 @@
 # Sharp Tracker: graded record
 
-Updated 2026-12-26 01:50 UTC. Every alert is logged at the price when it fired and graded automatically, losses included. CLV = price at game start minus alert price; consistently positive CLV is the strongest sign of real edge.
+Updated 2026-12-26 02:00 UTC. Every alert is logged at the price when it fired and graded automatically, losses included. CLV = price at game start minus alert price; consistently positive CLV is the strongest sign of real edge.
 
 ## Overall
 | | Record | Units ($100 = 1u) | ROI | Avg CLV | Beat close | Pending |
@@ -40,9 +40,9 @@ Updated 2026-12-26 01:50 UTC. Every alert is logged at the price when it fired a
 | 2026-12-25 18:50 | NBA | [Over 225.5: Heat vs. Celtics](https://polymarket.com/event/nba-mia-bos-2026-12-25) | 0.53 | 0.52 | – | 4 / $20,446 | LOSS (-100) |
 | 2026-12-25 18:40 | NBA | [76ers -1.5: 76ers vs. Lakers](https://polymarket.com/event/nba-phi-lal-2026-12-25) | 0.46 | 0.43 | – | 3 / $2,960 | WIN (+120) |
 | 2026-12-25 14:50 | NFL | [Packers +2.5: Packers vs. Bears](https://polymarket.com/event/nfl-gb-chi-2026-12-25) | 0.41 | 0.42 | – | 7 / $14,075 | WIN (+141) |
-| 2026-12-25 11:50 | NBA | [Over 237.5: Nuggets vs. Warriors](https://polymarket.com/event/nba-den-gsw-2026-12-25) | 0.42 | 0.46 | – | 3 / $2,989 | pending |
+| 2026-12-25 11:50 | NBA | [Over 237.5: Nuggets vs. Warriors](https://polymarket.com/event/nba-den-gsw-2026-12-25) | 0.42 | 0.49 | – | 3 / $2,989 | pending |
 | 2026-12-25 10:00 | NBA | [Over 213.5: Spurs vs. Knicks](https://polymarket.com/event/nba-sas-nyk-2026-12-25) | 0.51 | 0.46 | – | 3 / $6,504 | LOSS (-100) |
-| 2026-12-25 09:30 | NBA | [Warriors +4.5: Nuggets vs. Warriors](https://polymarket.com/event/nba-den-gsw-2026-12-25) | 0.48 | 0.49 | – | 4 / $2,611 | pending |
+| 2026-12-25 09:30 | NBA | [Warriors +4.5: Nuggets vs. Warriors](https://polymarket.com/event/nba-den-gsw-2026-12-25) | 0.48 | 0.54 | – | 4 / $2,611 | pending |
 | 2026-12-25 01:30 | NBA | [Heat +6.5: Heat vs. Celtics](https://polymarket.com/event/nba-mia-bos-2026-12-25) | 0.51 | 0.51 | – | 5 / $11,152 | LOSS (-100) |
 | 2026-12-24 21:10 | NFL | [Broncos: Bills vs. Broncos](https://polymarket.com/event/nfl-buf-den-2026-12-25) | 0.38 | 0.40 | 39% | 5 / $293,508 | LOSS (-100) |
 | 2026-12-24 20:00 | NBA | [Knicks +4.5: Spurs vs. Knicks](https://polymarket.com/event/nba-sas-nyk-2026-12-25) | 0.48 | 0.49 | – | 9 / $5,175 | WIN (+106) |
