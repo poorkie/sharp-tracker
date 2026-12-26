@@ -36115,8 +36115,8 @@
   "idx": 1,
   "market_type": "child_moneyline",
   "pick": "Froglings (Map 1)",
-  "pnl_100": null,
-  "result": null,
+  "pnl_100": 35.14,
+  "result": "WIN",
   "source": "live",
   "sport": "dota2",
   "url": "https://polymarket.com/event/dota2-rise1-frogli-2026-12-26",
@@ -36125,6 +36125,7 @@
     "ask": 0.72,
     "ask_size": 2.0,
     "fee": 0.0141,
+    "pnl_100": 36.22,
     "status": "ok",
     "team": "Froglings",
     "ticker": "KXDOTA2MAP-26DEC261100FRORISE-1-FRO",
@@ -36301,6 +36302,53 @@
    "pmus": {
     "reason": "404 Client Error: Not Found for url: https://gateway.polymarket.us/v1/events/slug/dota2-tr7-tt2-2026-12-26",
     "status": "not_listed"
+   }
+  }
+ },
+ {
+  "alerted_at": "2026-12-26T12:16:58.848054+00:00",
+  "cid": "0x01b690e021f3c71268332f7c0fc8a9babc000000000000000000000000000000",
+  "delay_s": 84,
+  "elite_n": 689,
+  "elite_price": 0.8,
+  "elite_roi": 0.1061,
+  "elite_ts": "2026-12-26T12:15:34+00:00",
+  "elite_usd": 628.0,
+  "elite_wallets": [
+   "0x5b100dbef7ec223acf02717598789ef90b679659"
+  ],
+  "event_title": "Dota 2: Yellow Submarine vs 4Pirates (BO3) - CIS Battle Playoffs",
+  "fill_price": 0.87,
+  "fill_usd_available": 273.37,
+  "grade": "B",
+  "id": "0x01b690e0-0-1798287418",
+  "idx": 0,
+  "market_type": "child_moneyline",
+  "pick": "Yellow Submarine (Map 1)",
+  "pnl_100": null,
+  "result": null,
+  "source": "live",
+  "sport": "dota2",
+  "url": "https://polymarket.com/event/dota2-yes-4p-2026-12-26",
+  "venues": {
+   "kalshi": {
+    "ask": 0.86,
+    "ask_size": 25.0,
+    "fee": 0.0084,
+    "status": "ok",
+    "team": "Yellow Submarine",
+    "ticker": "KXDOTA2MAP-26DEC2606004PYES-1-YES",
+    "url": "https://kalshi.com/markets/kxdota2map"
+   },
+   "pmus": {
+    "ask": 0.81,
+    "fee": 0.0146,
+    "market": "astatc-dota2-yes-4p-2026-12-26-game1",
+    "raw_ask": 0.81,
+    "raw_bid": 0.8,
+    "side": 0,
+    "status": "ok",
+    "url": "https://polymarket.us/event/dota2-yes-4p-2026-12-26"
    }
   }
  }

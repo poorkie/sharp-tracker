@@ -1,6 +1,6 @@
 # Sharp Tracker: graded record
 
-Updated 2026-12-26 12:10 UTC. Every alert is logged at the price when it fired and graded automatically, losses included. CLV = price at game start minus alert price; consistently positive CLV is the strongest sign of real edge.
+Updated 2026-12-26 12:20 UTC. Every alert is logged at the price when it fired and graded automatically, losses included. CLV = price at game start minus alert price; consistently positive CLV is the strongest sign of real edge.
 
 ## Overall
 | | Record | Units ($100 = 1u) | ROI | Avg CLV | Beat close | Pending |
@@ -29,7 +29,7 @@ Updated 2026-12-26 12:10 UTC. Every alert is logged at the price when it fired a
 ## Last 50 alerts
 | Alerted (UTC) | Sport | Pick | Entry | Close | Books fair | Sharps | Result |
 |---|---|---|---|---|---|---|---|
-| 2026-12-26 11:40 | EPL | [Sunderland AFC not to win: Everton FC vs. Sunderland AFC](https://polymarket.com/event/epl-eve-sun-2026-12-26) | 0.78 | 0.78 | 78% | 6 / $3,788 | pending |
+| 2026-12-26 11:40 | EPL | [Sunderland AFC not to win: Everton FC vs. Sunderland AFC](https://polymarket.com/event/epl-eve-sun-2026-12-26) | 0.78 | 0.79 | 78% | 6 / $3,788 | pending |
 | 2026-12-26 10:20 | EPL | [Under 2.5: Everton FC vs. Sunderland AFC - More Markets](https://polymarket.com/event/epl-eve-sun-2026-12-26-more-markets) | 0.54 | 0.55 | – | 5 / $9,380 | pending |
 | 2026-12-26 08:20 | EPL | [Draw: Newcastle United FC vs. Manchester City FC](https://polymarket.com/event/epl-new-mac-2026-12-26) | 0.24 | 0.24 | – | 3 / $2,237 | pending |
 | 2026-12-26 07:10 | EPL | [Aston Villa FC to win: Aston Villa FC vs. Leeds United FC](https://polymarket.com/event/epl-ast-lee-2026-12-26) | 0.45 | 0.45 | 45% | 3 / $3,565 | pending |
