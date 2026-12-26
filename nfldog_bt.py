@@ -104,7 +104,8 @@ def stat(rows):
 
 def main():
     G = fetch()
-    G = [g for g in G if g["hml"] is not None and g["aml"] is not None and g["hs"] != g["as"]]
+    G = [g for g in G if g["hml"] is not None and g["aml"] is not None and g["hs"] != g["as"]
+         and abs(g["hml"]) >= 100 and abs(g["aml"]) >= 100]
     G.sort(key=lambda g: g["date"])
     rows = defaultdict(list)
     streak = defaultdict(int)          # (season, team) -> straight losses before this game
