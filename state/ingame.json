@@ -36379,9 +36379,9 @@
   "idx": 0,
   "market_type": "child_moneyline",
   "pick": "Team Resilience (Map 2)",
-  "pnl_100": null,
+  "pnl_100": 194.12,
   "replaced_scan_fill": 0.34,
-  "result": null,
+  "result": "WIN",
   "source": "live",
   "sport": "dota2",
   "url": "https://polymarket.com/event/dota2-tr7-tt2-2026-12-26",
@@ -36390,6 +36390,7 @@
     "ask": 0.37,
     "ask_size": 75.0,
     "fee": 0.0163,
+    "pnl_100": 158.87,
     "status": "ok",
     "team": "Team Resilience",
     "ticker": "KXDOTA2MAP-26DEC270000TTRES-2-RES",
@@ -36617,6 +36618,47 @@
     "team": "Natus Vincere",
     "ticker": "KXDOTA2GAME-26DEC260500NAVILEG-NAVI",
     "url": "https://kalshi.com/markets/kxdota2game"
+   },
+   "pmus": {
+    "reason": "404 Client Error: Not Found for url: https://gateway.polymarket.us/v1/events/slug/dota2-legion1-navi-2026-12-26",
+    "status": "not_listed"
+   }
+  }
+ },
+ {
+  "alerted_at": "2026-12-26T14:27:02.331261+00:00",
+  "cid": "0x01a8ceaa3bd87deef9408afe85abf48371000000000000000000000000000000",
+  "delay_s": 15,
+  "elite_n": 60,
+  "elite_price": 0.9021,
+  "elite_roi": 0.2583,
+  "elite_ts": "2026-12-26T14:26:47+00:00",
+  "elite_usd": 587.28,
+  "elite_wallets": [
+   "0xd9e0aaca471f489be338fd0f91a26e8669a805f2"
+  ],
+  "event_title": "Dota 2: LEGION vs Natus Vincere (BO3) - EPL Masters Playoffs",
+  "fill_price": 0.92,
+  "fill_usd_available": 46.0,
+  "grade": "B",
+  "id": "0x01a8ceaa-1-1798295222",
+  "idx": 1,
+  "market_type": "child_moneyline",
+  "pick": "Natus Vincere (Map 1)",
+  "pnl_100": null,
+  "result": null,
+  "source": "live",
+  "sport": "dota2",
+  "url": "https://polymarket.com/event/dota2-legion1-navi-2026-12-26",
+  "venues": {
+   "kalshi": {
+    "ask": 0.95,
+    "ask_size": 5.0,
+    "fee": 0.0033,
+    "status": "ok",
+    "team": "Natus Vincere",
+    "ticker": "KXDOTA2MAP-26DEC260500NAVILEG-1-NAVI",
+    "url": "https://kalshi.com/markets/kxdota2map"
    },
    "pmus": {
     "reason": "404 Client Error: Not Found for url: https://gateway.polymarket.us/v1/events/slug/dota2-legion1-navi-2026-12-26",
