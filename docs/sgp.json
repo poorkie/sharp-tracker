@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-26T16:31:53.930627+00:00",
- "scanned_at": "2026-12-26T16:31:53.930627+00:00",
+ "updated": "2026-12-26T22:11:24.615580+00:00",
+ "scanned_at": "2026-12-26T22:11:24.615580+00:00",
  "record": {
   "n": 15,
   "w": 7,
@@ -8,7 +8,7 @@
   "units": 9.48,
   "roi": 0.632,
   "expected_w": 4.57,
-  "pending": 6
+  "pending": 10
  },
  "by_cat": {
   "opp": {
@@ -36,7 +36,7 @@
    "units": 1.46,
    "roi": 0.2926,
    "expected_w": 1.65,
-   "pending": 2
+   "pending": 4
   },
   "own3": {
    "n": 1,
@@ -54,74 +54,105 @@
    "units": 5.65,
    "roi": 1.1293,
    "expected_w": 1.56,
-   "pending": 3
+   "pending": 5
   }
  },
  "open": [
   {
-   "id": "ca8982dccb-joe burrow-297.5-jack endries-10.5",
-   "event_id": "ca8982dccb6c3ae01525800317287f02",
-   "game": "Cincinnati Bengals @ Indianapolis Colts",
-   "start": "2026-12-26T21:30:00Z",
+   "cat": "own4",
+   "ev": 0.0979,
+   "event_id": "cf5cefa5556bcd0156bd394171ef6c8e",
+   "fair_joint": 0.3052,
+   "found_at": "2026-12-26T16:31:53.930627+00:00",
+   "game": "Washington Commanders @ Minnesota Vikings",
+   "id": "cf5cefa555-jayden daniels-187.5-van jefferson-8.5",
+   "legs": [
+    {
+     "fair": 0.4998,
+     "line": 187.5,
+     "market": "player_pass_yds",
+     "player": "Jayden Daniels"
+    },
+    {
+     "fair": 0.5007,
+     "line": 8.5,
+     "market": "player_reception_yds",
+     "player": "Van Jefferson",
+     "team": "Washington Commanders"
+    }
+   ],
+   "novig_ratio": 1.111,
+   "phi": 0.22,
+   "price": 0.278,
+   "result": null,
+   "sport": "nfl",
+   "start": "2026-12-27T01:00:00Z",
+   "true_ratio": 1.22
+  },
+  {
+   "id": "cf5cefa555-kirk cousins-244.5-myles price-13.5",
+   "event_id": "cf5cefa5556bcd0156bd394171ef6c8e",
+   "game": "Washington Commanders @ Minnesota Vikings",
+   "start": "2026-12-27T01:00:00Z",
    "sport": "nfl",
    "cat": "own4",
    "legs": [
     {
-     "player": "Joe Burrow",
+     "player": "Kirk Cousins",
      "market": "player_pass_yds",
-     "line": 297.5,
-     "fair": 0.5008
+     "line": 244.5,
+     "fair": 0.501
     },
     {
-     "player": "Jack Endries",
+     "player": "Myles Price",
      "market": "player_reception_yds",
-     "line": 10.5,
-     "fair": 0.4996,
-     "team": "Cincinnati Bengals"
+     "line": 13.5,
+     "fair": 0.5026,
+     "team": "Minnesota Vikings"
     }
    ],
-   "price": 0.266,
-   "fair_joint": 0.3052,
+   "price": 0.282,
+   "fair_joint": 0.3068,
    "phi": 0.22,
-   "novig_ratio": 1.063,
-   "true_ratio": 1.22,
-   "ev": 0.1473,
-   "found_at": "2026-12-26T16:31:53.930627+00:00",
+   "novig_ratio": 1.12,
+   "true_ratio": 1.218,
+   "ev": 0.0878,
+   "found_at": "2026-12-26T22:11:24.615580+00:00",
    "result": null
   },
   {
-   "id": "ca8982dccb-joe burrow-297.5-tee higgins-74.5",
-   "event_id": "ca8982dccb6c3ae01525800317287f02",
-   "game": "Cincinnati Bengals @ Indianapolis Colts",
-   "start": "2026-12-26T21:30:00Z",
+   "id": "cf5cefa555-jayden daniels-187.5-chig okonkwo-31.5",
+   "event_id": "cf5cefa5556bcd0156bd394171ef6c8e",
+   "game": "Washington Commanders @ Minnesota Vikings",
+   "start": "2026-12-27T01:00:00Z",
    "sport": "nfl",
    "cat": "own2",
    "legs": [
     {
-     "player": "Joe Burrow",
+     "player": "Jayden Daniels",
      "market": "player_pass_yds",
-     "line": 297.5,
+     "line": 187.5,
      "fair": 0.5008
     },
     {
-     "player": "Tee Higgins",
+     "player": "Chig Okonkwo",
      "market": "player_reception_yds",
-     "line": 74.5,
-     "fair": 0.5021,
-     "team": "Cincinnati Bengals"
+     "line": 31.5,
+     "fair": 0.506,
+     "team": "Washington Commanders"
     }
    ],
-   "price": 0.302,
-   "fair_joint": 0.3384,
+   "price": 0.315,
+   "fair_joint": 0.3403,
    "phi": 0.3477,
-   "novig_ratio": 1.201,
-   "true_ratio": 1.346,
-   "ev": 0.1205,
-   "found_at": "2026-12-26T16:31:53.930627+00:00",
+   "novig_ratio": 1.243,
+   "true_ratio": 1.343,
+   "ev": 0.0804,
+   "found_at": "2026-12-26T22:11:24.615580+00:00",
    "result": null
   },
   {
-   "id": "cf5cefa555-jayden daniels-187.5-van jefferson-8.5",
+   "id": "cf5cefa555-jayden daniels-187.5-jaden bradley-8.5",
    "event_id": "cf5cefa5556bcd0156bd394171ef6c8e",
    "game": "Washington Commanders @ Minnesota Vikings",
    "start": "2026-12-27T01:00:00Z",
@@ -132,89 +163,27 @@
      "player": "Jayden Daniels",
      "market": "player_pass_yds",
      "line": 187.5,
-     "fair": 0.4998
+     "fair": 0.5008
     },
     {
-     "player": "Van Jefferson",
+     "player": "Jaden Bradley",
      "market": "player_reception_yds",
      "line": 8.5,
-     "fair": 0.5007,
+     "fair": 0.4996,
      "team": "Washington Commanders"
     }
    ],
-   "price": 0.278,
+   "price": 0.286,
    "fair_joint": 0.3052,
    "phi": 0.22,
-   "novig_ratio": 1.111,
+   "novig_ratio": 1.143,
    "true_ratio": 1.22,
-   "ev": 0.0979,
-   "found_at": "2026-12-26T16:31:53.930627+00:00",
+   "ev": 0.0672,
+   "found_at": "2026-12-26T22:11:24.615580+00:00",
    "result": null
   },
   {
-   "id": "ca8982dccb-anthony richardson-198.5-ashton dulin-15.5",
-   "event_id": "ca8982dccb6c3ae01525800317287f02",
-   "game": "Cincinnati Bengals @ Indianapolis Colts",
-   "start": "2026-12-26T21:30:00Z",
-   "sport": "nfl",
-   "cat": "own4",
-   "legs": [
-    {
-     "player": "Anthony Richardson",
-     "market": "player_pass_yds",
-     "line": 198.5,
-     "fair": 0.5
-    },
-    {
-     "player": "Ashton Dulin",
-     "market": "player_reception_yds",
-     "line": 15.5,
-     "fair": 0.4987,
-     "team": "Indianapolis Colts"
-    }
-   ],
-   "price": 0.283,
-   "fair_joint": 0.3044,
-   "phi": 0.22,
-   "novig_ratio": 1.135,
-   "true_ratio": 1.221,
-   "ev": 0.0755,
-   "found_at": "2026-12-26T16:31:53.930627+00:00",
-   "result": null
-  },
-  {
-   "id": "ca8982dccb-joe burrow-297.5-mike gesicki-22.5",
-   "event_id": "ca8982dccb6c3ae01525800317287f02",
-   "game": "Cincinnati Bengals @ Indianapolis Colts",
-   "start": "2026-12-26T21:30:00Z",
-   "sport": "nfl",
-   "cat": "own3",
-   "legs": [
-    {
-     "player": "Joe Burrow",
-     "market": "player_pass_yds",
-     "line": 297.5,
-     "fair": 0.5008
-    },
-    {
-     "player": "Mike Gesicki",
-     "market": "player_reception_yds",
-     "line": 22.5,
-     "fair": 0.4956,
-     "team": "Cincinnati Bengals"
-    }
-   ],
-   "price": 0.276,
-   "fair_joint": 0.2965,
-   "phi": 0.1932,
-   "novig_ratio": 1.112,
-   "true_ratio": 1.195,
-   "ev": 0.0743,
-   "found_at": "2026-12-26T16:31:53.930627+00:00",
-   "result": null
-  },
-  {
-   "id": "cf5cefa555-jayden daniels-187.5-stefon diggs-41.5",
+   "id": "cf5cefa555-kirk cousins-244.5-jordan addison-49.5",
    "event_id": "cf5cefa5556bcd0156bd394171ef6c8e",
    "game": "Washington Commanders @ Minnesota Vikings",
    "start": "2026-12-27T01:00:00Z",
@@ -222,27 +191,58 @@
    "cat": "own2",
    "legs": [
     {
-     "player": "Jayden Daniels",
+     "player": "Kirk Cousins",
      "market": "player_pass_yds",
-     "line": 187.5,
-     "fair": 0.4998
+     "line": 244.5,
+     "fair": 0.501
     },
     {
-     "player": "Stefon Diggs",
+     "player": "Jordan Addison",
      "market": "player_reception_yds",
-     "line": 41.5,
+     "line": 49.5,
+     "fair": 0.4914,
+     "team": "Minnesota Vikings"
+    }
+   ],
+   "price": 0.313,
+   "fair_joint": 0.3331,
+   "phi": 0.3477,
+   "novig_ratio": 1.271,
+   "true_ratio": 1.353,
+   "ev": 0.0642,
+   "found_at": "2026-12-26T22:11:24.615580+00:00",
+   "result": null
+  },
+  {
+   "cat": "own2",
+   "ev": 0.0572,
+   "event_id": "cf5cefa5556bcd0156bd394171ef6c8e",
+   "fair_joint": 0.3372,
+   "found_at": "2026-12-26T16:31:53.930627+00:00",
+   "game": "Washington Commanders @ Minnesota Vikings",
+   "id": "cf5cefa555-jayden daniels-187.5-stefon diggs-41.5",
+   "legs": [
+    {
+     "fair": 0.4998,
+     "line": 187.5,
+     "market": "player_pass_yds",
+     "player": "Jayden Daniels"
+    },
+    {
      "fair": 0.5009,
+     "line": 41.5,
+     "market": "player_reception_yds",
+     "player": "Stefon Diggs",
      "team": "Washington Commanders"
     }
    ],
-   "price": 0.319,
-   "fair_joint": 0.3372,
-   "phi": 0.3477,
    "novig_ratio": 1.274,
-   "true_ratio": 1.347,
-   "ev": 0.0572,
-   "found_at": "2026-12-26T16:31:53.930627+00:00",
-   "result": null
+   "phi": 0.3477,
+   "price": 0.319,
+   "result": null,
+   "sport": "nfl",
+   "start": "2026-12-27T01:00:00Z",
+   "true_ratio": 1.347
   }
  ],
  "recent": [
@@ -843,62 +843,120 @@
  ],
  "board": [
   {
-   "id": "ca8982dccb-joe burrow-297.5-jack endries-10.5",
-   "event_id": "ca8982dccb6c3ae01525800317287f02",
-   "game": "Cincinnati Bengals @ Indianapolis Colts",
-   "start": "2026-12-26T21:30:00Z",
+   "id": "cf5cefa555-kirk cousins-244.5-myles price-13.5",
+   "event_id": "cf5cefa5556bcd0156bd394171ef6c8e",
+   "game": "Washington Commanders @ Minnesota Vikings",
+   "start": "2026-12-27T01:00:00Z",
    "sport": "nfl",
    "cat": "own4",
    "legs": [
     {
-     "player": "Joe Burrow",
+     "player": "Kirk Cousins",
      "market": "player_pass_yds",
-     "line": 297.5,
-     "fair": 0.5008
+     "line": 244.5,
+     "fair": 0.501
     },
     {
-     "player": "Jack Endries",
+     "player": "Myles Price",
      "market": "player_reception_yds",
-     "line": 10.5,
-     "fair": 0.4996,
-     "team": "Cincinnati Bengals"
+     "line": 13.5,
+     "fair": 0.5026,
+     "team": "Minnesota Vikings"
     }
    ],
-   "price": 0.266,
-   "fair_joint": 0.3052,
+   "price": 0.282,
+   "fair_joint": 0.3068,
    "phi": 0.22,
-   "novig_ratio": 1.063,
-   "true_ratio": 1.22,
-   "ev": 0.1473
+   "novig_ratio": 1.12,
+   "true_ratio": 1.218,
+   "ev": 0.0878
   },
   {
-   "id": "ca8982dccb-joe burrow-297.5-tee higgins-74.5",
-   "event_id": "ca8982dccb6c3ae01525800317287f02",
-   "game": "Cincinnati Bengals @ Indianapolis Colts",
-   "start": "2026-12-26T21:30:00Z",
+   "id": "cf5cefa555-jayden daniels-187.5-chig okonkwo-31.5",
+   "event_id": "cf5cefa5556bcd0156bd394171ef6c8e",
+   "game": "Washington Commanders @ Minnesota Vikings",
+   "start": "2026-12-27T01:00:00Z",
    "sport": "nfl",
    "cat": "own2",
    "legs": [
     {
-     "player": "Joe Burrow",
+     "player": "Jayden Daniels",
      "market": "player_pass_yds",
-     "line": 297.5,
+     "line": 187.5,
      "fair": 0.5008
     },
     {
-     "player": "Tee Higgins",
+     "player": "Chig Okonkwo",
      "market": "player_reception_yds",
-     "line": 74.5,
-     "fair": 0.5021,
-     "team": "Cincinnati Bengals"
+     "line": 31.5,
+     "fair": 0.506,
+     "team": "Washington Commanders"
     }
    ],
-   "price": 0.302,
-   "fair_joint": 0.3384,
+   "price": 0.315,
+   "fair_joint": 0.3403,
    "phi": 0.3477,
-   "novig_ratio": 1.201,
-   "true_ratio": 1.346,
-   "ev": 0.1205
+   "novig_ratio": 1.243,
+   "true_ratio": 1.343,
+   "ev": 0.0804
+  },
+  {
+   "id": "cf5cefa555-jayden daniels-187.5-jaden bradley-8.5",
+   "event_id": "cf5cefa5556bcd0156bd394171ef6c8e",
+   "game": "Washington Commanders @ Minnesota Vikings",
+   "start": "2026-12-27T01:00:00Z",
+   "sport": "nfl",
+   "cat": "own4",
+   "legs": [
+    {
+     "player": "Jayden Daniels",
+     "market": "player_pass_yds",
+     "line": 187.5,
+     "fair": 0.5008
+    },
+    {
+     "player": "Jaden Bradley",
+     "market": "player_reception_yds",
+     "line": 8.5,
+     "fair": 0.4996,
+     "team": "Washington Commanders"
+    }
+   ],
+   "price": 0.286,
+   "fair_joint": 0.3052,
+   "phi": 0.22,
+   "novig_ratio": 1.143,
+   "true_ratio": 1.22,
+   "ev": 0.0672
+  },
+  {
+   "id": "cf5cefa555-kirk cousins-244.5-jordan addison-49.5",
+   "event_id": "cf5cefa5556bcd0156bd394171ef6c8e",
+   "game": "Washington Commanders @ Minnesota Vikings",
+   "start": "2026-12-27T01:00:00Z",
+   "sport": "nfl",
+   "cat": "own2",
+   "legs": [
+    {
+     "player": "Kirk Cousins",
+     "market": "player_pass_yds",
+     "line": 244.5,
+     "fair": 0.501
+    },
+    {
+     "player": "Jordan Addison",
+     "market": "player_reception_yds",
+     "line": 49.5,
+     "fair": 0.4914,
+     "team": "Minnesota Vikings"
+    }
+   ],
+   "price": 0.313,
+   "fair_joint": 0.3331,
+   "phi": 0.3477,
+   "novig_ratio": 1.271,
+   "true_ratio": 1.353,
+   "ev": 0.0642
   },
   {
    "id": "cf5cefa555-jayden daniels-187.5-van jefferson-8.5",
@@ -906,115 +964,86 @@
    "game": "Washington Commanders @ Minnesota Vikings",
    "start": "2026-12-27T01:00:00Z",
    "sport": "nfl",
-   "cat": "own4",
+   "cat": "own3",
    "legs": [
     {
      "player": "Jayden Daniels",
      "market": "player_pass_yds",
      "line": 187.5,
-     "fair": 0.4998
+     "fair": 0.5008
     },
     {
      "player": "Van Jefferson",
      "market": "player_reception_yds",
      "line": 8.5,
-     "fair": 0.5007,
+     "fair": 0.4999,
      "team": "Washington Commanders"
     }
    ],
-   "price": 0.278,
-   "fair_joint": 0.3052,
-   "phi": 0.22,
-   "novig_ratio": 1.111,
-   "true_ratio": 1.22,
-   "ev": 0.0979
-  },
-  {
-   "id": "ca8982dccb-anthony richardson-198.5-ashton dulin-15.5",
-   "event_id": "ca8982dccb6c3ae01525800317287f02",
-   "game": "Cincinnati Bengals @ Indianapolis Colts",
-   "start": "2026-12-26T21:30:00Z",
-   "sport": "nfl",
-   "cat": "own4",
-   "legs": [
-    {
-     "player": "Anthony Richardson",
-     "market": "player_pass_yds",
-     "line": 198.5,
-     "fair": 0.5
-    },
-    {
-     "player": "Ashton Dulin",
-     "market": "player_reception_yds",
-     "line": 15.5,
-     "fair": 0.4987,
-     "team": "Indianapolis Colts"
-    }
-   ],
    "price": 0.283,
-   "fair_joint": 0.3044,
-   "phi": 0.22,
-   "novig_ratio": 1.135,
-   "true_ratio": 1.221,
-   "ev": 0.0755
-  },
-  {
-   "id": "ca8982dccb-joe burrow-297.5-mike gesicki-22.5",
-   "event_id": "ca8982dccb6c3ae01525800317287f02",
-   "game": "Cincinnati Bengals @ Indianapolis Colts",
-   "start": "2026-12-26T21:30:00Z",
-   "sport": "nfl",
-   "cat": "own3",
-   "legs": [
-    {
-     "player": "Joe Burrow",
-     "market": "player_pass_yds",
-     "line": 297.5,
-     "fair": 0.5008
-    },
-    {
-     "player": "Mike Gesicki",
-     "market": "player_reception_yds",
-     "line": 22.5,
-     "fair": 0.4956,
-     "team": "Cincinnati Bengals"
-    }
-   ],
-   "price": 0.276,
-   "fair_joint": 0.2965,
+   "fair_joint": 0.2987,
    "phi": 0.1932,
-   "novig_ratio": 1.112,
-   "true_ratio": 1.195,
-   "ev": 0.0743
+   "novig_ratio": 1.13,
+   "true_ratio": 1.193,
+   "ev": 0.0553
   },
   {
-   "id": "cf5cefa555-jayden daniels-187.5-stefon diggs-41.5",
+   "id": "cf5cefa555-kirk cousins-244.5-chig okonkwo-31.5",
    "event_id": "cf5cefa5556bcd0156bd394171ef6c8e",
    "game": "Washington Commanders @ Minnesota Vikings",
    "start": "2026-12-27T01:00:00Z",
    "sport": "nfl",
-   "cat": "own2",
+   "cat": "opp",
    "legs": [
     {
-     "player": "Jayden Daniels",
+     "player": "Kirk Cousins",
      "market": "player_pass_yds",
-     "line": 187.5,
-     "fair": 0.4998
+     "line": 244.5,
+     "fair": 0.501
     },
     {
-     "player": "Stefon Diggs",
+     "player": "Chig Okonkwo",
      "market": "player_reception_yds",
-     "line": 41.5,
-     "fair": 0.5009,
+     "line": 31.5,
+     "fair": 0.506,
      "team": "Washington Commanders"
     }
    ],
-   "price": 0.319,
-   "fair_joint": 0.3372,
-   "phi": 0.3477,
-   "novig_ratio": 1.274,
-   "true_ratio": 1.347,
-   "ev": 0.0572
+   "price": 0.249,
+   "fair_joint": 0.2561,
+   "phi": 0.0103,
+   "novig_ratio": 0.982,
+   "true_ratio": 1.01,
+   "ev": 0.0284
+  },
+  {
+   "id": "cf5cefa555-kirk cousins-244.5-antonio williams-42.5",
+   "event_id": "cf5cefa5556bcd0156bd394171ef6c8e",
+   "game": "Washington Commanders @ Minnesota Vikings",
+   "start": "2026-12-27T01:00:00Z",
+   "sport": "nfl",
+   "cat": "opp",
+   "legs": [
+    {
+     "player": "Kirk Cousins",
+     "market": "player_pass_yds",
+     "line": 244.5,
+     "fair": 0.501
+    },
+    {
+     "player": "Antonio Williams",
+     "market": "player_reception_yds",
+     "line": 42.5,
+     "fair": 0.5016,
+     "team": "Washington Commanders"
+    }
+   ],
+   "price": 0.248,
+   "fair_joint": 0.2539,
+   "phi": 0.0103,
+   "novig_ratio": 0.987,
+   "true_ratio": 1.01,
+   "ev": 0.0237
   },
   {
    "id": "cf5cefa555-jayden daniels-187.5-tj hockenson-48.5",
@@ -1028,51 +1057,80 @@
      "player": "Jayden Daniels",
      "market": "player_pass_yds",
      "line": 187.5,
-     "fair": 0.4998
+     "fair": 0.5008
     },
     {
      "player": "T.J. Hockenson",
      "market": "player_reception_yds",
      "line": 48.5,
-     "fair": 0.5,
+     "fair": 0.5059,
      "team": "Minnesota Vikings"
     }
    ],
-   "price": 0.243,
-   "fair_joint": 0.2525,
+   "price": 0.251,
+   "fair_joint": 0.2559,
    "phi": 0.0103,
-   "novig_ratio": 0.972,
+   "novig_ratio": 0.991,
    "true_ratio": 1.01,
-   "ev": 0.0389
+   "ev": 0.0196
   },
   {
-   "id": "ca8982dccb-anthony richardson-198.5-anthony gould-33.5",
-   "event_id": "ca8982dccb6c3ae01525800317287f02",
-   "game": "Cincinnati Bengals @ Indianapolis Colts",
-   "start": "2026-12-26T21:30:00Z",
+   "id": "cf5cefa555-jayden daniels-187.5-justin jefferson-81.5",
+   "event_id": "cf5cefa5556bcd0156bd394171ef6c8e",
+   "game": "Washington Commanders @ Minnesota Vikings",
+   "start": "2026-12-27T01:00:00Z",
    "sport": "nfl",
-   "cat": "own2",
+   "cat": "opp",
    "legs": [
     {
-     "player": "Anthony Richardson",
+     "player": "Jayden Daniels",
      "market": "player_pass_yds",
-     "line": 198.5,
-     "fair": 0.5
+     "line": 187.5,
+     "fair": 0.5008
     },
     {
-     "player": "Anthony Gould",
+     "player": "Justin Jefferson",
      "market": "player_reception_yds",
-     "line": 33.5,
-     "fair": 0.5,
-     "team": "Indianapolis Colts"
+     "line": 81.5,
+     "fair": 0.5036,
+     "team": "Minnesota Vikings"
     }
    ],
-   "price": 0.327,
-   "fair_joint": 0.3369,
-   "phi": 0.3477,
-   "novig_ratio": 1.308,
-   "true_ratio": 1.348,
-   "ev": 0.0304
+   "price": 0.25,
+   "fair_joint": 0.2548,
+   "phi": 0.0103,
+   "novig_ratio": 0.991,
+   "true_ratio": 1.01,
+   "ev": 0.0191
+  },
+  {
+   "id": "cf5cefa555-kirk cousins-244.5-van jefferson-8.5",
+   "event_id": "cf5cefa5556bcd0156bd394171ef6c8e",
+   "game": "Washington Commanders @ Minnesota Vikings",
+   "start": "2026-12-27T01:00:00Z",
+   "sport": "nfl",
+   "cat": "opp",
+   "legs": [
+    {
+     "player": "Kirk Cousins",
+     "market": "player_pass_yds",
+     "line": 244.5,
+     "fair": 0.501
+    },
+    {
+     "player": "Van Jefferson",
+     "market": "player_reception_yds",
+     "line": 8.5,
+     "fair": 0.4999,
+     "team": "Washington Commanders"
+    }
+   ],
+   "price": 0.249,
+   "fair_joint": 0.253,
+   "phi": 0.0103,
+   "novig_ratio": 0.994,
+   "true_ratio": 1.01,
+   "ev": 0.0162
   },
   {
    "id": "cf5cefa555-jayden daniels-187.5-antonio williams-42.5",
@@ -1086,138 +1144,51 @@
      "player": "Jayden Daniels",
      "market": "player_pass_yds",
      "line": 187.5,
-     "fair": 0.4998
+     "fair": 0.5008
     },
     {
      "player": "Antonio Williams",
      "market": "player_reception_yds",
      "line": 42.5,
-     "fair": 0.5011,
+     "fair": 0.5016,
      "team": "Washington Commanders"
     }
    ],
-   "price": 0.314,
-   "fair_joint": 0.323,
+   "price": 0.321,
+   "fair_joint": 0.3238,
    "phi": 0.2904,
-   "novig_ratio": 1.254,
-   "true_ratio": 1.29,
-   "ev": 0.0287
+   "novig_ratio": 1.278,
+   "true_ratio": 1.289,
+   "ev": 0.0087
   },
   {
-   "id": "ca8982dccb-anthony richardson-198.5-mike gesicki-22.5",
-   "event_id": "ca8982dccb6c3ae01525800317287f02",
-   "game": "Cincinnati Bengals @ Indianapolis Colts",
-   "start": "2026-12-26T21:30:00Z",
+   "id": "cf5cefa555-kirk cousins-244.5-justin jefferson-81.5",
+   "event_id": "cf5cefa5556bcd0156bd394171ef6c8e",
+   "game": "Washington Commanders @ Minnesota Vikings",
+   "start": "2026-12-27T01:00:00Z",
    "sport": "nfl",
-   "cat": "opp",
+   "cat": "own1",
    "legs": [
     {
-     "player": "Anthony Richardson",
+     "player": "Kirk Cousins",
      "market": "player_pass_yds",
-     "line": 198.5,
-     "fair": 0.5
+     "line": 244.5,
+     "fair": 0.501
     },
     {
-     "player": "Mike Gesicki",
+     "player": "Justin Jefferson",
      "market": "player_reception_yds",
-     "line": 22.5,
-     "fair": 0.4956,
-     "team": "Cincinnati Bengals"
+     "line": 81.5,
+     "fair": 0.5036,
+     "team": "Minnesota Vikings"
     }
    ],
-   "price": 0.245,
-   "fair_joint": 0.2504,
-   "phi": 0.0103,
-   "novig_ratio": 0.989,
-   "true_ratio": 1.01,
-   "ev": 0.022
-  },
-  {
-   "id": "ca8982dccb-joe burrow-297.5-tyler warren-44.5",
-   "event_id": "ca8982dccb6c3ae01525800317287f02",
-   "game": "Cincinnati Bengals @ Indianapolis Colts",
-   "start": "2026-12-26T21:30:00Z",
-   "sport": "nfl",
-   "cat": "opp",
-   "legs": [
-    {
-     "player": "Joe Burrow",
-     "market": "player_pass_yds",
-     "line": 297.5,
-     "fair": 0.5008
-    },
-    {
-     "player": "Tyler Warren",
-     "market": "player_reception_yds",
-     "line": 44.5,
-     "fair": 0.5273,
-     "team": "Indianapolis Colts"
-    }
-   ],
-   "price": 0.261,
-   "fair_joint": 0.2666,
-   "phi": 0.0103,
-   "novig_ratio": 0.988,
-   "true_ratio": 1.01,
-   "ev": 0.0216
-  },
-  {
-   "id": "ca8982dccb-joe burrow-297.5-laquon treadwell-29.5",
-   "event_id": "ca8982dccb6c3ae01525800317287f02",
-   "game": "Cincinnati Bengals @ Indianapolis Colts",
-   "start": "2026-12-26T21:30:00Z",
-   "sport": "nfl",
-   "cat": "opp",
-   "legs": [
-    {
-     "player": "Joe Burrow",
-     "market": "player_pass_yds",
-     "line": 297.5,
-     "fair": 0.5008
-    },
-    {
-     "player": "Laquon Treadwell",
-     "market": "player_reception_yds",
-     "line": 29.5,
-     "fair": 0.4981,
-     "team": "Indianapolis Colts"
-    }
-   ],
-   "price": 0.247,
-   "fair_joint": 0.252,
-   "phi": 0.0103,
-   "novig_ratio": 0.99,
-   "true_ratio": 1.01,
-   "ev": 0.0203
-  },
-  {
-   "id": "ca8982dccb-anthony richardson-198.5-tee higgins-74.5",
-   "event_id": "ca8982dccb6c3ae01525800317287f02",
-   "game": "Cincinnati Bengals @ Indianapolis Colts",
-   "start": "2026-12-26T21:30:00Z",
-   "sport": "nfl",
-   "cat": "opp",
-   "legs": [
-    {
-     "player": "Anthony Richardson",
-     "market": "player_pass_yds",
-     "line": 198.5,
-     "fair": 0.5
-    },
-    {
-     "player": "Tee Higgins",
-     "market": "player_reception_yds",
-     "line": 74.5,
-     "fair": 0.5021,
-     "team": "Cincinnati Bengals"
-    }
-   ],
-   "price": 0.249,
-   "fair_joint": 0.2536,
-   "phi": 0.0103,
-   "novig_ratio": 0.992,
-   "true_ratio": 1.01,
-   "ev": 0.0187
+   "price": 0.331,
+   "fair_joint": 0.3249,
+   "phi": 0.2904,
+   "novig_ratio": 1.312,
+   "true_ratio": 1.288,
+   "ev": -0.0185
   },
   {
    "id": "cf5cefa555-jayden daniels-187.5-jordan addison-49.5",
@@ -1231,199 +1202,25 @@
      "player": "Jayden Daniels",
      "market": "player_pass_yds",
      "line": 187.5,
-     "fair": 0.4998
+     "fair": 0.5008
     },
     {
      "player": "Jordan Addison",
      "market": "player_reception_yds",
      "line": 49.5,
-     "fair": 0.4984,
+     "fair": 0.4914,
      "team": "Minnesota Vikings"
     }
    ],
-   "price": 0.248,
-   "fair_joint": 0.2517,
-   "phi": 0.0103,
-   "novig_ratio": 0.996,
-   "true_ratio": 1.01,
-   "ev": 0.0148
-  },
-  {
-   "id": "ca8982dccb-joe burrow-297.5-jamarr chase-95.5",
-   "event_id": "ca8982dccb6c3ae01525800317287f02",
-   "game": "Cincinnati Bengals @ Indianapolis Colts",
-   "start": "2026-12-26T21:30:00Z",
-   "sport": "nfl",
-   "cat": "own1",
-   "legs": [
-    {
-     "player": "Joe Burrow",
-     "market": "player_pass_yds",
-     "line": 297.5,
-     "fair": 0.5008
-    },
-    {
-     "player": "Ja'Marr Chase",
-     "market": "player_reception_yds",
-     "line": 95.5,
-     "fair": 0.5055,
-     "team": "Cincinnati Bengals"
-    }
-   ],
-   "price": 0.325,
-   "fair_joint": 0.3257,
-   "phi": 0.2904,
-   "novig_ratio": 1.284,
-   "true_ratio": 1.287,
-   "ev": 0.0023
-  },
-  {
-   "id": "ca8982dccb-anthony richardson-198.5-jamarr chase-95.5",
-   "event_id": "ca8982dccb6c3ae01525800317287f02",
-   "game": "Cincinnati Bengals @ Indianapolis Colts",
-   "start": "2026-12-26T21:30:00Z",
-   "sport": "nfl",
-   "cat": "opp",
-   "legs": [
-    {
-     "player": "Anthony Richardson",
-     "market": "player_pass_yds",
-     "line": 198.5,
-     "fair": 0.5
-    },
-    {
-     "player": "Ja'Marr Chase",
-     "market": "player_reception_yds",
-     "line": 95.5,
-     "fair": 0.5055,
-     "team": "Cincinnati Bengals"
-    }
-   ],
-   "price": 0.255,
-   "fair_joint": 0.2553,
-   "phi": 0.0103,
-   "novig_ratio": 1.009,
-   "true_ratio": 1.01,
-   "ev": 0.0012
-  },
-  {
-   "id": "ca8982dccb-anthony richardson-198.5-tyler warren-44.5",
-   "event_id": "ca8982dccb6c3ae01525800317287f02",
-   "game": "Cincinnati Bengals @ Indianapolis Colts",
-   "start": "2026-12-26T21:30:00Z",
-   "sport": "nfl",
-   "cat": "own1",
-   "legs": [
-    {
-     "player": "Anthony Richardson",
-     "market": "player_pass_yds",
-     "line": 198.5,
-     "fair": 0.5
-    },
-    {
-     "player": "Tyler Warren",
-     "market": "player_reception_yds",
-     "line": 44.5,
-     "fair": 0.5273,
-     "team": "Indianapolis Colts"
-    }
-   ],
-   "price": 0.337,
-   "fair_joint": 0.3361,
-   "phi": 0.2904,
-   "novig_ratio": 1.278,
-   "true_ratio": 1.275,
-   "ev": -0.0026
-  },
-  {
-   "id": "ca8982dccb-anthony richardson-198.5-laquon treadwell-29.5",
-   "event_id": "ca8982dccb6c3ae01525800317287f02",
-   "game": "Cincinnati Bengals @ Indianapolis Colts",
-   "start": "2026-12-26T21:30:00Z",
-   "sport": "nfl",
-   "cat": "own3",
-   "legs": [
-    {
-     "player": "Anthony Richardson",
-     "market": "player_pass_yds",
-     "line": 198.5,
-     "fair": 0.5
-    },
-    {
-     "player": "Laquon Treadwell",
-     "market": "player_reception_yds",
-     "line": 29.5,
-     "fair": 0.4981,
-     "team": "Indianapolis Colts"
-    }
-   ],
-   "price": 0.3,
-   "fair_joint": 0.2973,
-   "phi": 0.1932,
-   "novig_ratio": 1.205,
-   "true_ratio": 1.194,
-   "ev": -0.0089
-  },
-  {
-   "id": "cf5cefa555-jayden daniels-187.5-justin jefferson-79.5",
-   "event_id": "cf5cefa5556bcd0156bd394171ef6c8e",
-   "game": "Washington Commanders @ Minnesota Vikings",
-   "start": "2026-12-27T01:00:00Z",
-   "sport": "nfl",
-   "cat": "opp",
-   "legs": [
-    {
-     "player": "Jayden Daniels",
-     "market": "player_pass_yds",
-     "line": 187.5,
-     "fair": 0.4998
-    },
-    {
-     "player": "Justin Jefferson",
-     "market": "player_reception_yds",
-     "line": 79.5,
-     "fair": 0.5,
-     "team": "Minnesota Vikings"
-    }
-   ],
-   "price": 0.258,
-   "fair_joint": 0.2525,
+   "price": 0.254,
+   "fair_joint": 0.2487,
    "phi": 0.0103,
    "novig_ratio": 1.032,
    "true_ratio": 1.01,
-   "ev": -0.0215
+   "ev": -0.0209
   },
   {
-   "id": "ca8982dccb-joe burrow-297.5-anthony gould-33.5",
-   "event_id": "ca8982dccb6c3ae01525800317287f02",
-   "game": "Cincinnati Bengals @ Indianapolis Colts",
-   "start": "2026-12-26T21:30:00Z",
-   "sport": "nfl",
-   "cat": "opp",
-   "legs": [
-    {
-     "player": "Joe Burrow",
-     "market": "player_pass_yds",
-     "line": 297.5,
-     "fair": 0.5008
-    },
-    {
-     "player": "Anthony Gould",
-     "market": "player_reception_yds",
-     "line": 33.5,
-     "fair": 0.5,
-     "team": "Indianapolis Colts"
-    }
-   ],
-   "price": 0.26,
-   "fair_joint": 0.253,
-   "phi": 0.0103,
-   "novig_ratio": 1.038,
-   "true_ratio": 1.01,
-   "ev": -0.027
-  },
-  {
-   "id": "cf5cefa555-jayden daniels-187.5-chig okonkwo-29.5",
+   "id": "cf5cefa555-kirk cousins-244.5-tj hockenson-48.5",
    "event_id": "cf5cefa5556bcd0156bd394171ef6c8e",
    "game": "Washington Commanders @ Minnesota Vikings",
    "start": "2026-12-27T01:00:00Z",
@@ -1431,25 +1228,25 @@
    "cat": "own3",
    "legs": [
     {
-     "player": "Jayden Daniels",
+     "player": "Kirk Cousins",
      "market": "player_pass_yds",
-     "line": 187.5,
-     "fair": 0.4998
+     "line": 244.5,
+     "fair": 0.501
     },
     {
-     "player": "Chig Okonkwo",
+     "player": "T.J. Hockenson",
      "market": "player_reception_yds",
-     "line": 29.5,
-     "fair": 0.4976,
-     "team": "Washington Commanders"
+     "line": 48.5,
+     "fair": 0.5059,
+     "team": "Minnesota Vikings"
     }
    ],
-   "price": 0.316,
-   "fair_joint": 0.297,
+   "price": 0.312,
+   "fair_joint": 0.3017,
    "phi": 0.1932,
-   "novig_ratio": 1.271,
-   "true_ratio": 1.194,
-   "ev": -0.0602
+   "novig_ratio": 1.231,
+   "true_ratio": 1.191,
+   "ev": -0.0329
   }
  ],
  "correlations": {

@@ -1,17 +1,17 @@
 {
- "updated": "2026-12-26T16:31:53.930627+00:00",
+ "updated": "2026-12-26T22:11:24.615580+00:00",
  "meta": {
   "credit_day": {
    "date": "2026-12-26",
    "start": 3268
   },
-  "credits_remaining": 2842,
+  "credits_remaining": 2640,
   "dispersion": {
    "player_points": 3.1,
-   "player_rebounds": 1.3,
+   "player_rebounds": 1.31,
    "player_assists": 1.16,
    "player_threes": 1.1,
-   "player_points_rebounds_assists": 3.27,
+   "player_points_rebounds_assists": 3.28,
    "player_receptions": 1.04,
    "player_reception_yds": 16.75,
    "player_rush_yds": 13.93,
@@ -922,22 +922,34 @@
    },
    {
     "at": "2026-12-26T16:31:53.930627+00:00",
-    "sport": "nba",
+    "events": 8,
     "remaining": 2866,
-    "events": 8
+    "sport": "nba"
    },
    {
     "at": "2026-12-26T16:31:53.930627+00:00",
-    "sport": "nfl",
+    "events": 2,
     "remaining": 2842,
-    "events": 2
+    "sport": "nfl"
+   },
+   {
+    "at": "2026-12-26T22:11:24.615580+00:00",
+    "sport": "nba",
+    "remaining": 2652,
+    "events": 6
+   },
+   {
+    "at": "2026-12-26T22:11:24.615580+00:00",
+    "sport": "nfl",
+    "remaining": 2640,
+    "events": 1
    }
   ],
   "slots_done": {
    "closing": "2026-12-10",
    "grade": "2026-12-26",
    "morning": "2026-12-26",
-   "pretip": "2026-12-25",
+   "pretip": "2026-12-26",
    "soccer": "2026-12-26"
   }
  },
@@ -950,8 +962,8 @@
   "units": 1.81,
   "roi": 0.0488,
   "pending": 6,
-  "moved_our_way_pp": -2.24,
-  "moved_n": 5
+  "moved_our_way_pp": -1.57,
+  "moved_n": 11
  },
  "ladders": [],
  "by_grade": {
@@ -964,8 +976,8 @@
    "units": -1.87,
    "roi": -0.4675,
    "pending": 2,
-   "moved_our_way_pp": -2.17,
-   "moved_n": 1
+   "moved_our_way_pp": -1.23,
+   "moved_n": 3
   },
   "B": {
    "n": 33,
@@ -976,8 +988,8 @@
    "units": 3.68,
    "roi": 0.1114,
    "pending": 4,
-   "moved_our_way_pp": -2.25,
-   "moved_n": 4
+   "moved_our_way_pp": -1.7,
+   "moved_n": 8
   }
  },
  "by_kind": {
@@ -1002,8 +1014,8 @@
    "units": 4.81,
    "roi": 0.1414,
    "pending": 6,
-   "moved_our_way_pp": -2.24,
-   "moved_n": 5
+   "moved_our_way_pp": -1.57,
+   "moved_n": 11
   }
  },
  "by_app": {
@@ -1040,8 +1052,8 @@
    "units": -1.45,
    "roi": -0.0632,
    "pending": 6,
-   "moved_our_way_pp": -0.68,
-   "moved_n": 4
+   "moved_our_way_pp": -0.88,
+   "moved_n": 10
   },
   "Polymarket US": {
    "n": 2,
@@ -1078,8 +1090,8 @@
    "units": -3.9,
    "roi": -0.1446,
    "pending": 6,
-   "moved_our_way_pp": -2.24,
-   "moved_n": 5
+   "moved_our_way_pp": -1.57,
+   "moved_n": 11
   },
   "nfl": {
    "n": 10,
@@ -1104,8 +1116,8 @@
    "units": 0.67,
    "roi": 0.0957,
    "pending": 1,
-   "moved_our_way_pp": -8.47,
-   "moved_n": 1
+   "moved_our_way_pp": -4.36,
+   "moved_n": 2
   },
   "Assists": {
    "n": 2,
@@ -1140,8 +1152,8 @@
    "units": -1.32,
    "roi": -0.165,
    "pending": 1,
-   "moved_our_way_pp": null,
-   "moved_n": 0
+   "moved_our_way_pp": -0.55,
+   "moved_n": 1
   },
   "Pts+Reb+Ast": {
    "n": 2,
@@ -1164,8 +1176,8 @@
    "units": 0.75,
    "roi": 0.0933,
    "pending": 4,
-   "moved_our_way_pp": 0.05,
-   "moved_n": 2
+   "moved_our_way_pp": -0.86,
+   "moved_n": 6
   },
   "Rec Yds": {
    "n": 4,
@@ -1214,8 +1226,8 @@
    "units": 4.86,
    "roi": 0.1943,
    "pending": 5,
-   "moved_our_way_pp": -2.79,
-   "moved_n": 3
+   "moved_our_way_pp": -1.75,
+   "moved_n": 8
   },
   "Under": {
    "n": 12,
@@ -1226,68 +1238,52 @@
    "units": -3.05,
    "roi": -0.2542,
    "pending": 1,
-   "moved_our_way_pp": -1.41,
-   "moved_n": 2
+   "moved_our_way_pp": -1.09,
+   "moved_n": 3
   }
  },
  "open": [
   {
-   "sport": "nba",
-   "event_id": "ab2c8ee57af001c27ae4db05e15e3b00",
-   "game": "Memphis Grizzlies @ Los Angeles Clippers",
-   "start": "2026-12-27T03:40:00Z",
-   "player": "Brook Lopez",
-   "market": "player_rebounds",
-   "stat": "Rebounds",
-   "line": 4.5,
-   "side": "Over",
+   "actual": null,
    "app": "novig",
    "app_name": "Novig",
-   "price": 160,
-   "fair_p": 0.4164,
-   "fair_odds": "+140",
    "books": [
     {
      "book": "pinnacle",
      "over": 128,
-     "under": -171,
-     "p": 0.4101
+     "p": 0.4101,
+     "under": -171
     },
     {
      "book": "betmgm",
      "over": 120,
-     "under": -160,
-     "p": 0.4248
+     "p": 0.4248,
+     "under": -160
     },
     {
      "book": "betrivers",
      "over": 110,
-     "under": -150,
-     "p": 0.4425
+     "p": 0.4425,
+     "under": -150
     },
     {
      "book": "bovada",
      "over": 125,
-     "under": -165,
-     "p": 0.4165
+     "p": 0.4165,
+     "under": -165
     },
     {
      "book": "betonlineag",
      "over": 126,
-     "under": -164,
-     "p": 0.416
+     "p": 0.416,
+     "under": -164
     }
    ],
-   "size_usd": 308.86,
-   "kind": "exchange",
    "edge": 0.0827,
-   "grade": "A",
-   "id": "ab2c8ee57a-Brook Lopez-player_rebounds-4.5-Over-novig",
-   "found_at": "2026-12-26T16:31:53.930627+00:00",
-   "result": null,
-   "actual": null,
+   "event_id": "ab2c8ee57af001c27ae4db05e15e3b00",
+   "fair_odds": "+140",
+   "fair_p": 0.4164,
    "form": {
-    "n": 10,
     "avg": 4.6,
     "avg5": 4.0,
     "hits": 4,
@@ -1297,92 +1293,94 @@
      8.0,
      0.0,
      7.0
-    ]
+    ],
+    "n": 10
    },
+   "found_at": "2026-12-26T16:31:53.930627+00:00",
+   "game": "Memphis Grizzlies @ Los Angeles Clippers",
+   "grade": "A",
+   "id": "ab2c8ee57a-Brook Lopez-player_rebounds-4.5-Over-novig",
+   "kind": "exchange",
+   "line": 4.5,
+   "market": "player_rebounds",
+   "player": "Brook Lopez",
+   "price": 160,
+   "result": null,
+   "side": "Over",
+   "size_usd": 308.86,
+   "sport": "nba",
+   "start": "2026-12-27T03:40:00Z",
+   "stat": "Rebounds",
    "why": "Sharp books make Over 4.5 about 42% (Pinnacle +128, Betmgm +120, Betrivers +110). Novig pays +160 (2.60x), worth about +8% per bet at that chance. Form: averaging 4 over his last 5 and 4.6 over 10; over 4.5 in 4 of 10.",
+   "fair_now": 0.3976,
+   "fair_now_at": "2026-12-26T22:11:24.615580+00:00",
    "also": []
   },
   {
-   "sport": "nba",
-   "event_id": "ab2c8ee57af001c27ae4db05e15e3b00",
-   "game": "Memphis Grizzlies @ Los Angeles Clippers",
-   "start": "2026-12-27T03:40:00Z",
-   "player": "Aaron Gordon",
-   "market": "player_rebounds",
-   "stat": "Rebounds",
-   "line": 5.5,
-   "side": "Over",
+   "actual": null,
    "app": "novig",
    "app_name": "Novig",
-   "price": 133,
-   "fair_p": 0.4598,
-   "fair_odds": "+117",
    "books": [
     {
      "book": "pinnacle",
      "over": 102,
-     "under": -136,
-     "p": 0.4621
+     "p": 0.4621,
+     "under": -136
     },
     {
      "book": "fanduel",
      "over": 104,
-     "under": -138,
-     "p": 0.4581
+     "p": 0.4581,
+     "under": -138
     },
     {
      "book": "draftkings",
      "over": 103,
-     "under": -136,
-     "p": 0.4609
+     "p": 0.4609,
+     "under": -136
     },
     {
      "book": "betmgm",
      "over": 105,
-     "under": -140,
-     "p": 0.4554
+     "p": 0.4554,
+     "under": -140
     },
     {
      "book": "betrivers",
      "over": -104,
-     "under": -130,
-     "p": 0.4742
+     "p": 0.4742,
+     "under": -130
     },
     {
      "book": "bovada",
      "over": 105,
-     "under": -135,
-     "p": 0.4592
+     "p": 0.4592,
+     "under": -135
     },
     {
      "book": "betonlineag",
      "over": 106,
-     "under": -137,
-     "p": 0.4565
+     "p": 0.4565,
+     "under": -137
     },
     {
      "book": "williamhill_us",
      "over": 100,
-     "under": -134,
-     "p": 0.4661
+     "p": 0.4661,
+     "under": -134
     },
     {
      "book": "fanatics",
      "over": 110,
-     "under": -150,
-     "p": 0.4425
+     "p": 0.4425,
+     "under": -150
     }
    ],
-   "size_usd": 60.11,
-   "kind": "exchange",
    "edge": 0.0713,
-   "grade": "A",
-   "id": "ab2c8ee57a-Aaron Gordon-player_rebounds-5.5-Over-novig",
-   "found_at": "2026-12-26T16:31:53.930627+00:00",
-   "result": null,
-   "actual": null,
+   "event_id": "ab2c8ee57af001c27ae4db05e15e3b00",
+   "fair_odds": "+117",
+   "fair_p": 0.4598,
    "form": {
-    "n": 10,
     "avg": 4.9,
     "avg5": 5.2,
     "hits": 4,
@@ -1392,92 +1390,94 @@
      8.0,
      7.0,
      4.0
-    ]
+    ],
+    "n": 10
    },
+   "found_at": "2026-12-26T16:31:53.930627+00:00",
+   "game": "Memphis Grizzlies @ Los Angeles Clippers",
+   "grade": "A",
+   "id": "ab2c8ee57a-Aaron Gordon-player_rebounds-5.5-Over-novig",
+   "kind": "exchange",
+   "line": 5.5,
+   "market": "player_rebounds",
+   "player": "Aaron Gordon",
+   "price": 133,
+   "result": null,
+   "side": "Over",
+   "size_usd": 60.11,
+   "sport": "nba",
+   "start": "2026-12-27T03:40:00Z",
+   "stat": "Rebounds",
    "why": "Sharp books make Over 5.5 about 46% (Pinnacle +102, Fanduel +104, Draftkings +103). Novig pays +133 (2.33x), worth about +7% per bet at that chance. Form: averaging 5.2 over his last 5 and 4.9 over 10; over 5.5 in 4 of 10.",
+   "fair_now": 0.4634,
+   "fair_now_at": "2026-12-26T22:11:24.615580+00:00",
    "also": []
   },
   {
-   "sport": "nba",
-   "event_id": "ab2c8ee57af001c27ae4db05e15e3b00",
-   "game": "Memphis Grizzlies @ Los Angeles Clippers",
-   "start": "2026-12-27T03:40:00Z",
-   "player": "Keaton Wagler",
-   "market": "player_threes",
-   "stat": "3-Pointers",
-   "line": 1.5,
-   "side": "Over",
+   "actual": null,
    "app": "novig",
    "app_name": "Novig",
-   "price": -100,
-   "fair_p": 0.5219,
-   "fair_odds": "-109",
    "books": [
     {
      "book": "pinnacle",
      "over": -125,
-     "under": -106,
-     "p": 0.5192
+     "p": 0.5192,
+     "under": -106
     },
     {
      "book": "fanduel",
      "over": -128,
-     "under": -104,
-     "p": 0.5241
+     "p": 0.5241,
+     "under": -104
     },
     {
      "book": "draftkings",
      "over": -132,
-     "under": 100,
-     "p": 0.5323
+     "p": 0.5323,
+     "under": 100
     },
     {
      "book": "betmgm",
      "over": -125,
-     "under": -105,
-     "p": 0.5203
+     "p": 0.5203,
+     "under": -105
     },
     {
      "book": "betrivers",
      "over": -122,
-     "under": -110,
-     "p": 0.512
+     "p": 0.512,
+     "under": -110
     },
     {
      "book": "bovada",
      "over": -130,
-     "under": 100,
-     "p": 0.5306
+     "p": 0.5306,
+     "under": 100
     },
     {
      "book": "betonlineag",
      "over": -125,
-     "under": -103,
-     "p": 0.5227
+     "p": 0.5227,
+     "under": -103
     },
     {
      "book": "williamhill_us",
      "over": -130,
-     "under": -103,
-     "p": 0.527
+     "p": 0.527,
+     "under": -103
     },
     {
      "book": "fanatics",
      "over": -120,
-     "under": -110,
-     "p": 0.5101
+     "p": 0.5101,
+     "under": -110
     }
    ],
-   "size_usd": 282.35,
-   "kind": "exchange",
    "edge": 0.0438,
-   "grade": "B",
-   "id": "ab2c8ee57a-Keaton Wagler-player_threes-1.5-Over-novig",
-   "found_at": "2026-12-26T16:31:53.930627+00:00",
-   "result": null,
-   "actual": null,
+   "event_id": "ab2c8ee57af001c27ae4db05e15e3b00",
+   "fair_odds": "-109",
+   "fair_p": 0.5219,
    "form": {
-    "n": 10,
     "avg": 1.2,
     "avg5": 1.2,
     "hits": 2,
@@ -1487,74 +1487,76 @@
      3.0,
      1.0,
      0.0
-    ]
+    ],
+    "n": 10
    },
+   "found_at": "2026-12-26T16:31:53.930627+00:00",
+   "game": "Memphis Grizzlies @ Los Angeles Clippers",
+   "grade": "B",
+   "id": "ab2c8ee57a-Keaton Wagler-player_threes-1.5-Over-novig",
+   "kind": "exchange",
+   "line": 1.5,
+   "market": "player_threes",
+   "player": "Keaton Wagler",
+   "price": -100,
+   "result": null,
+   "side": "Over",
+   "size_usd": 282.35,
+   "sport": "nba",
+   "start": "2026-12-27T03:40:00Z",
+   "stat": "3-Pointers",
    "why": "Sharp books make Over 1.5 about 52% (Pinnacle -125, Fanduel -128, Draftkings -132). Novig pays -100 (2.00x), worth about +4% per bet at that chance. Form: averaging 1.2 over his last 5 and 1.2 over 10; over 1.5 in 2 of 10.",
+   "fair_now": 0.5195,
+   "fair_now_at": "2026-12-26T22:11:24.615580+00:00",
    "also": []
   },
   {
-   "sport": "nba",
-   "event_id": "ab2c8ee57af001c27ae4db05e15e3b00",
-   "game": "Memphis Grizzlies @ Los Angeles Clippers",
-   "start": "2026-12-27T03:40:00Z",
-   "player": "Brandon Ingram",
-   "market": "player_rebounds",
-   "stat": "Rebounds",
-   "line": 5.5,
-   "side": "Over",
+   "actual": null,
    "app": "novig",
    "app_name": "Novig",
-   "price": 150,
-   "fair_p": 0.4172,
-   "fair_odds": "+140",
    "books": [
     {
      "book": "pinnacle",
      "over": 127,
-     "under": -170,
-     "p": 0.4116
+     "p": 0.4116,
+     "under": -170
     },
     {
      "book": "fanduel",
      "over": 124,
-     "under": -166,
-     "p": 0.417
+     "p": 0.417,
+     "under": -166
     },
     {
      "book": "draftkings",
      "over": 119,
-     "under": -157,
-     "p": 0.4277
+     "p": 0.4277,
+     "under": -157
     },
     {
      "book": "betrivers",
      "over": 117,
-     "under": -159,
-     "p": 0.4288
+     "p": 0.4288,
+     "under": -159
     },
     {
      "book": "bovada",
      "over": 120,
-     "under": -160,
-     "p": 0.4248
+     "p": 0.4248,
+     "under": -160
     },
     {
      "book": "betonlineag",
      "over": 126,
-     "under": -164,
-     "p": 0.416
+     "p": 0.416,
+     "under": -164
     }
    ],
-   "size_usd": 92.98,
-   "kind": "exchange",
    "edge": 0.0429,
-   "grade": "B",
-   "id": "ab2c8ee57a-Brandon Ingram-player_rebounds-5.5-Over-novig",
-   "found_at": "2026-12-26T16:31:53.930627+00:00",
-   "result": null,
-   "actual": null,
+   "event_id": "ab2c8ee57af001c27ae4db05e15e3b00",
+   "fair_odds": "+140",
+   "fair_p": 0.4172,
    "form": {
-    "n": 10,
     "avg": 4.4,
     "avg5": 3.4,
     "hits": 3,
@@ -1564,86 +1566,88 @@
      3.0,
      3.0,
      3.0
-    ]
+    ],
+    "n": 10
    },
+   "found_at": "2026-12-26T16:31:53.930627+00:00",
+   "game": "Memphis Grizzlies @ Los Angeles Clippers",
+   "grade": "B",
+   "id": "ab2c8ee57a-Brandon Ingram-player_rebounds-5.5-Over-novig",
+   "kind": "exchange",
+   "line": 5.5,
+   "market": "player_rebounds",
+   "player": "Brandon Ingram",
+   "price": 150,
+   "result": null,
+   "side": "Over",
+   "size_usd": 92.98,
+   "sport": "nba",
+   "start": "2026-12-27T03:40:00Z",
+   "stat": "Rebounds",
    "why": "Sharp books make Over 5.5 about 42% (Pinnacle +127, Fanduel +124, Draftkings +119). Novig pays +150 (2.50x), worth about +4% per bet at that chance. Form: averaging 3.4 over his last 5 and 4.4 over 10; over 5.5 in 3 of 10.",
+   "fair_now": 0.3842,
+   "fair_now_at": "2026-12-26T22:11:24.615580+00:00",
    "also": []
   },
   {
-   "sport": "nba",
-   "event_id": "ab2c8ee57af001c27ae4db05e15e3b00",
-   "game": "Memphis Grizzlies @ Los Angeles Clippers",
-   "start": "2026-12-27T03:40:00Z",
-   "player": "Cameron Boozer",
-   "market": "player_rebounds",
-   "stat": "Rebounds",
-   "line": 6.5,
-   "side": "Under",
+   "actual": null,
    "app": "novig",
    "app_name": "Novig",
-   "price": -113,
-   "fair_p": 0.547,
-   "fair_odds": "-121",
    "books": [
     {
      "book": "pinnacle",
      "over": 104,
-     "under": -138,
-     "p": 0.5419
+     "p": 0.5419,
+     "under": -138
     },
     {
      "book": "fanduel",
      "over": 110,
-     "under": -146,
-     "p": 0.5548
+     "p": 0.5548,
+     "under": -146
     },
     {
      "book": "draftkings",
      "over": 101,
-     "under": -132,
-     "p": 0.5335
+     "p": 0.5335,
+     "under": -132
     },
     {
      "book": "betmgm",
      "over": 110,
-     "under": -150,
-     "p": 0.5575
+     "p": 0.5575,
+     "under": -150
     },
     {
      "book": "bovada",
      "over": 100,
-     "under": -130,
-     "p": 0.5306
+     "p": 0.5306,
+     "under": -130
     },
     {
      "book": "betonlineag",
      "over": 107,
-     "under": -139,
-     "p": 0.5463
+     "p": 0.5463,
+     "under": -139
     },
     {
      "book": "williamhill_us",
      "over": 104,
-     "under": -137,
-     "p": 0.5411
+     "p": 0.5411,
+     "under": -137
     },
     {
      "book": "fanatics",
      "over": 115,
-     "under": -155,
-     "p": 0.5665
+     "p": 0.5665,
+     "under": -155
     }
    ],
-   "size_usd": 48.0,
-   "kind": "exchange",
    "edge": 0.0311,
-   "grade": "B",
-   "id": "ab2c8ee57a-Cameron Boozer-player_rebounds-6.5-Under-novig",
-   "found_at": "2026-12-26T16:31:53.930627+00:00",
-   "result": null,
-   "actual": null,
+   "event_id": "ab2c8ee57af001c27ae4db05e15e3b00",
+   "fair_odds": "-121",
+   "fair_p": 0.547,
    "form": {
-    "n": 10,
     "avg": 8.0,
     "avg5": 6.4,
     "hits": 3,
@@ -1653,80 +1657,82 @@
      6.0,
      6.0,
      5.0
-    ]
+    ],
+    "n": 10
    },
+   "found_at": "2026-12-26T16:31:53.930627+00:00",
+   "game": "Memphis Grizzlies @ Los Angeles Clippers",
+   "grade": "B",
+   "id": "ab2c8ee57a-Cameron Boozer-player_rebounds-6.5-Under-novig",
+   "kind": "exchange",
+   "line": 6.5,
+   "market": "player_rebounds",
+   "player": "Cameron Boozer",
+   "price": -113,
+   "result": null,
+   "side": "Under",
+   "size_usd": 48.0,
+   "sport": "nba",
+   "start": "2026-12-27T03:40:00Z",
+   "stat": "Rebounds",
    "why": "Sharp books make Under 6.5 about 55% (Pinnacle -138, Fanduel -146, Draftkings -132). Novig pays -113 (1.88x), worth about +3% per bet at that chance. Form: averaging 6.4 over his last 5 and 8 over 10; under 6.5 in 3 of 10.",
+   "fair_now": 0.5424,
+   "fair_now_at": "2026-12-26T22:11:24.615580+00:00",
    "also": []
   },
   {
-   "sport": "nba",
-   "event_id": "c93e7c4124dedbbbdae8c014f49b46ce",
-   "game": "Phoenix Suns @ Dallas Mavericks",
-   "start": "2026-12-27T01:10:00Z",
-   "player": "Santi Aldama",
-   "market": "player_points",
-   "stat": "Points",
-   "line": 9.5,
-   "side": "Over",
+   "actual": null,
    "app": "novig",
    "app_name": "Novig",
-   "price": 106,
-   "fair_p": 0.5002,
-   "fair_odds": "-100",
    "books": [
     {
      "book": "pinnacle",
      "over": -114,
-     "under": -114,
-     "p": 0.5
+     "p": 0.5,
+     "under": -114
     },
     {
      "book": "fanduel",
      "over": -114,
-     "under": -114,
-     "p": 0.5
+     "p": 0.5,
+     "under": -114
     },
     {
      "book": "draftkings",
      "over": -107,
-     "under": -119,
-     "p": 0.4875
+     "p": 0.4875,
+     "under": -119
     },
     {
      "book": "bovada",
      "over": -120,
-     "under": -110,
-     "p": 0.5101
+     "p": 0.5101,
+     "under": -110
     },
     {
      "book": "betonlineag",
      "over": -115,
-     "under": -112,
-     "p": 0.5031
+     "p": 0.5031,
+     "under": -112
     },
     {
      "book": "williamhill_us",
      "over": -120,
-     "under": -112,
-     "p": 0.508
+     "p": 0.508,
+     "under": -112
     },
     {
      "book": "fanatics",
      "over": -115,
-     "under": -115,
-     "p": 0.5
+     "p": 0.5,
+     "under": -115
     }
    ],
-   "size_usd": 48.93,
-   "kind": "exchange",
    "edge": 0.0303,
-   "grade": "B",
-   "id": "c93e7c4124-Santi Aldama-player_points-9.5-Over-novig",
-   "found_at": "2026-12-26T16:31:53.930627+00:00",
-   "result": null,
-   "actual": null,
+   "event_id": "c93e7c4124dedbbbdae8c014f49b46ce",
+   "fair_odds": "-100",
+   "fair_p": 0.5002,
    "form": {
-    "n": 10,
     "avg": 8.3,
     "avg5": 9.6,
     "hits": 4,
@@ -1736,9 +1742,27 @@
      7.0,
      6.0,
      2.0
-    ]
+    ],
+    "n": 10
    },
+   "found_at": "2026-12-26T16:31:53.930627+00:00",
+   "game": "Phoenix Suns @ Dallas Mavericks",
+   "grade": "B",
+   "id": "c93e7c4124-Santi Aldama-player_points-9.5-Over-novig",
+   "kind": "exchange",
+   "line": 9.5,
+   "market": "player_points",
+   "player": "Santi Aldama",
+   "price": 106,
+   "result": null,
+   "side": "Over",
+   "size_usd": 48.93,
+   "sport": "nba",
+   "start": "2026-12-27T01:10:00Z",
+   "stat": "Points",
    "why": "Sharp books make Over 9.5 about 50% (Pinnacle -114, Fanduel -114, Draftkings -107). Novig pays +106 (2.06x), worth about +3% per bet at that chance. Form: averaging 9.6 over his last 5 and 8.3 over 10; over 9.5 in 4 of 10.",
+   "fair_now": 0.4947,
+   "fair_now_at": "2026-12-26T22:11:24.615580+00:00",
    "also": []
   }
  ],
