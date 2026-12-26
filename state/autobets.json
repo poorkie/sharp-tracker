@@ -1497,5 +1497,32 @@
   "result": "LOSS",
   "sport": "dota2",
   "status": "filled"
+ },
+ {
+  "at": "2026-12-26T12:52:18.836847+00:00",
+  "cost": 0.0,
+  "day": "2026-12-26",
+  "elites": 4,
+  "event": "Aston Villa FC vs. Leeds United FC",
+  "fees": 0.0,
+  "filled": 0,
+  "kalshi": {
+   "ask": 0.33,
+   "ask_size": 29508.11,
+   "fee": 0.0155,
+   "reason": null,
+   "side": "no",
+   "status": "ok",
+   "ticker": "KXEPLGAME-26DEC26AVLLEE-AVL"
+  },
+  "limit": 0.62,
+  "mode": "live",
+  "pick": "Aston Villa FC not to win",
+  "pick_id": "0x021683ae-1-1798288627",
+  "pnl": null,
+  "ref_price": 0.59,
+  "result": null,
+  "skipped": "Kalshi 0.33 is 26c below the logged price 0.59: possible mismatch",
+  "sport": "epl"
  }
 ]
