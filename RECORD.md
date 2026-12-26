@@ -1,18 +1,18 @@
 # Sharp Tracker: graded record
 
-Updated 2026-12-26 10:10 UTC. Every alert is logged at the price when it fired and graded automatically, losses included. CLV = price at game start minus alert price; consistently positive CLV is the strongest sign of real edge.
+Updated 2026-12-26 10:20 UTC. Every alert is logged at the price when it fired and graded automatically, losses included. CLV = price at game start minus alert price; consistently positive CLV is the strongest sign of real edge.
 
 ## Overall
 | | Record | Units ($100 = 1u) | ROI | Avg CLV | Beat close | Pending |
 |---|---|---|---|---|---|---|
-| All alerts | 143-133 | -0.12u | -0.0% | -0.1¢ | 36% | 3 |
+| All alerts | 143-133 | -0.12u | -0.0% | -0.1¢ | 36% | 4 |
 
 ## By signal
 | | Record | Units ($100 = 1u) | ROI | Avg CLV | Beat close | Pending |
 |---|---|---|---|---|---|---|
 | CONSENSUS | 5-5 | -1.90u | -19.0% | +0.4¢ | 30% | 0 |
 | ELITE | 0-3 | -3.00u | -100.0% | -1.3¢ | 33% | 0 |
-| ELITE_CONSENSUS | 138-125 | +4.78u | +1.8% | -0.1¢ | 36% | 3 |
+| ELITE_CONSENSUS | 138-125 | +4.78u | +1.8% | -0.1¢ | 36% | 4 |
 
 ## By sport
 | | Record | Units ($100 = 1u) | ROI | Avg CLV | Beat close | Pending |
@@ -21,7 +21,7 @@ Updated 2026-12-26 10:10 UTC. Every alert is logged at the price when it fired a
 | CBB | 3-3 | -0.09u | -1.5% | +1.0¢ | 33% | 0 |
 | CFB | 1-0 | +1.60u | +159.7% | +4.0¢ | 100% | 0 |
 | DOTA2 | 1-4 | -3.54u | -70.8% | -0.2¢ | 0% | 0 |
-| EPL | 5-6 | -2.63u | -23.9% | +0.5¢ | 46% | 3 |
+| EPL | 5-6 | -2.63u | -23.9% | +0.5¢ | 46% | 4 |
 | NBA | 89-75 | +10.22u | +6.2% | -0.2¢ | 43% | 0 |
 | NFL | 24-26 | -5.19u | -10.4% | +0.1¢ | 30% | 0 |
 | NHL | 19-19 | -1.44u | -3.8% | -0.6¢ | 10% | 0 |
@@ -29,9 +29,10 @@ Updated 2026-12-26 10:10 UTC. Every alert is logged at the price when it fired a
 ## Last 50 alerts
 | Alerted (UTC) | Sport | Pick | Entry | Close | Books fair | Sharps | Result |
 |---|---|---|---|---|---|---|---|
+| 2026-12-26 10:20 | EPL | [Under 2.5: Everton FC vs. Sunderland AFC - More Markets](https://polymarket.com/event/epl-eve-sun-2026-12-26-more-markets) | 0.54 | 0.54 | – | 5 / $9,380 | pending |
 | 2026-12-26 08:20 | EPL | [Draw: Newcastle United FC vs. Manchester City FC](https://polymarket.com/event/epl-new-mac-2026-12-26) | 0.24 | 0.24 | – | 3 / $2,237 | pending |
 | 2026-12-26 07:10 | EPL | [Aston Villa FC to win: Aston Villa FC vs. Leeds United FC](https://polymarket.com/event/epl-ast-lee-2026-12-26) | 0.45 | 0.46 | 45% | 3 / $3,565 | pending |
-| 2026-12-26 06:20 | EPL | [Over 2.5: Aston Villa FC vs. Leeds United FC - More Markets](https://polymarket.com/event/epl-ast-lee-2026-12-26-more-markets) | 0.53 | 0.54 | – | 3 / $2,429 | pending |
+| 2026-12-26 06:20 | EPL | [Over 2.5: Aston Villa FC vs. Leeds United FC - More Markets](https://polymarket.com/event/epl-ast-lee-2026-12-26-more-markets) | 0.53 | 0.54 | – | 5 / $3,884 | pending |
 | 2026-12-26 02:10 | NBA | [Nuggets: Nuggets vs. Warriors](https://polymarket.com/event/nba-den-gsw-2026-12-25) | 0.58 | 0.58 | 59% | 5 / $23,200 | WIN (+71) |
 | 2026-12-26 01:00 | NFL | [Rams: Rams vs. Seahawks](https://polymarket.com/event/nfl-la-sea-2026-12-26) | 0.34 | 0.34 | 35% | 3 / $28,002 | LOSS (-100) |
 | 2026-12-26 00:10 | NFL | [Under 40.5: Rams vs. Seahawks](https://polymarket.com/event/nfl-la-sea-2026-12-26) | 0.56 | 0.56 | – | 3 / $3,242 | WIN (+77) |
@@ -78,4 +79,3 @@ Updated 2026-12-26 10:10 UTC. Every alert is logged at the price when it fired a
 | 2026-12-19 23:10 | NBA | [Hawks -4.5: Magic vs. Hawks](https://polymarket.com/event/nba-orl-atl-2026-12-19) | 0.47 | 0.47 | – | 3 / $50,514 | WIN (+111) |
 | 2026-12-19 22:10 | NBA | [Hornets: Trail Blazers vs. Hornets](https://polymarket.com/event/nba-por-cha-2026-12-19) | 0.39 | 0.41 | 40% | 5 / $7,491 | LOSS (-100) |
 | 2026-12-19 20:10 | NHL | [Edmonton Oilers: Utah vs. Edmonton Oilers](https://polymarket.com/event/nhl-utah-edm-2026-12-19) | 0.51 | 0.52 | 52% | 3 / $4,082 | WIN (+98) |
-| 2026-12-19 18:50 | EPL | [Crystal Palace FC not to win: Sunderland AFC vs. Crystal Palace FC](https://polymarket.com/event/epl-sun-cry-2026-12-20) | 0.69 | 0.68 | 69% | 4 / $28,398 | WIN (+46) |
