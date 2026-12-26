@@ -37300,9 +37300,9 @@
   "idx": 0,
   "market_type": "child_moneyline",
   "pick": "Zero Tenacity (Map 2)",
-  "pnl_100": null,
+  "pnl_100": -100.0,
   "replaced_scan_fill": 0.74,
-  "result": null,
+  "result": "LOSS",
   "source": "live",
   "sport": "dota2",
   "url": "https://polymarket.com/event/dota2-z10-spirit1-2026-12-26",
@@ -37311,6 +37311,7 @@
     "ask": 0.71,
     "ask_size": 459.0,
     "fee": 0.0144,
+    "pnl_100": -100.0,
     "status": "ok",
     "team": "Zero Tenacity",
     "ticker": "KXDOTA2MAP-26DEC260900SPIRITACZ10-2-Z10",
@@ -37394,9 +37395,9 @@
   "idx": 1,
   "market_type": "moneyline",
   "pick": "No draw",
-  "pnl_100": null,
+  "pnl_100": -100.0,
   "replaced_scan_fill": 0.46,
-  "result": null,
+  "result": "LOSS",
   "source": "live",
   "sport": "epl",
   "url": "https://polymarket.com/event/epl-ips-bre-2026-12-26",
@@ -37405,6 +37406,7 @@
     "ask": 0.44,
     "ask_size": 30985.31,
     "fee": 0.0172,
+    "pnl_100": -100.0,
     "side": "no",
     "status": "ok",
     "team": "Tie",
@@ -37555,6 +37557,9 @@
   }
  },
  {
+  "a_at": "2026-12-26T17:49:54.144980+00:00",
+  "a_elites": 3,
+  "a_price": 0.42,
   "alerted_at": "2026-12-26T17:30:22.443225+00:00",
   "cid": "0x0274fa41b3f1775e57c35ca75f459c638d000300000000000000000000000200",
   "delay_s": -63,
@@ -37565,12 +37570,13 @@
   "elite_usd": 850.32,
   "elite_wallets": [
    "0x051adea0d16c85df8a8a9c7e400e0655905d1db9",
-   "0xbb6418f9db6d1c765965dc4c9d48cd5b4d2bdb86"
+   "0xbb6418f9db6d1c765965dc4c9d48cd5b4d2bdb86",
+   "0x0346afae2603313d2bbee96b628536c8cbe352a5"
   ],
   "event_title": "Hull City AFC vs. Liverpool FC",
   "fill_price": 0.39,
   "fill_usd_available": 4586.26,
-  "grade": "B",
+  "grade": "A",
   "id": "0x0274fa41-1-1798306222",
   "idx": 1,
   "market_type": "moneyline",
@@ -37630,6 +37636,48 @@
     "status": "ok",
     "team": "Hull City",
     "ticker": "KXEPLGAME-26DEC26HULLFC-HUL",
+    "url": "https://kalshi.com/markets/kxeplgame"
+   },
+   "pmus": {
+    "reason": "no match-winner market",
+    "status": "no_market"
+   }
+  }
+ },
+ {
+  "alerted_at": "2026-12-26T17:49:54.144980+00:00",
+  "cid": "0x0274fa41b3f1775e57c35ca75f459c638d000300000000000000000000000100",
+  "delay_s": 130,
+  "elite_n": 73,
+  "elite_price": 0.76,
+  "elite_roi": 0.328,
+  "elite_ts": "2026-12-26T17:47:44+00:00",
+  "elite_usd": 633.33,
+  "elite_wallets": [
+   "0x0346afae2603313d2bbee96b628536c8cbe352a5"
+  ],
+  "event_title": "Hull City AFC vs. Liverpool FC",
+  "fill_price": 0.77,
+  "fill_usd_available": 9471.89,
+  "grade": "B",
+  "id": "0x0274fa41-1-1798307394",
+  "idx": 1,
+  "market_type": "moneyline",
+  "pick": "No draw",
+  "pnl_100": null,
+  "result": null,
+  "source": "live",
+  "sport": "epl",
+  "url": "https://polymarket.com/event/epl-hul-liv-2026-12-26",
+  "venues": {
+   "kalshi": {
+    "ask": 0.77,
+    "ask_size": 26537.47,
+    "fee": 0.0124,
+    "side": "no",
+    "status": "ok",
+    "team": "Tie",
+    "ticker": "KXEPLGAME-26DEC26HULLFC-TIE",
     "url": "https://kalshi.com/markets/kxeplgame"
    },
    "pmus": {
