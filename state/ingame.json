@@ -36188,10 +36188,11 @@
   "elite_price": 0.2,
   "elite_roi": 0.2928,
   "elite_ts": "2026-12-26T11:01:44+00:00",
-  "elite_usd": 551.6,
+  "elite_usd": 1024.11,
   "elite_wallets": [
    "0xc0e4f49b80a2162aa8c1c1ad1bd0867574e3dd38",
-   "0x5b100dbef7ec223acf02717598789ef90b679659"
+   "0x5b100dbef7ec223acf02717598789ef90b679659",
+   "0xce42b95fbb42774924263e8cb9cf6a97d9309090"
   ],
   "event_title": "Dota 2: RISE vs Froglings (BO3) - EPL Masters Playoffs",
   "fill_price": 0.26,
@@ -36527,6 +36528,53 @@
    "pmus": {
     "reason": "no match-winner market",
     "status": "no_market"
+   }
+  }
+ },
+ {
+  "alerted_at": "2026-12-26T13:17:41.319245+00:00",
+  "cid": "0x013d233ac9da7e6d7df853e47daf8b30cf000000000000000000000000000000",
+  "delay_s": 160,
+  "elite_n": 564,
+  "elite_price": 0.24,
+  "elite_roi": 0.5393,
+  "elite_ts": "2026-12-26T13:15:01+00:00",
+  "elite_usd": 227.65,
+  "elite_wallets": [
+   "0x52b7fc8a97df5f18974c06a83909f60c81010aa1"
+  ],
+  "event_title": "Dota 2: Yellow Submarine vs 4Pirates (BO3) - CIS Battle Playoffs",
+  "fill_price": 0.31,
+  "fill_usd_available": 171.33,
+  "grade": "B",
+  "id": "0x013d233a-1-1798291061",
+  "idx": 1,
+  "market_type": "child_moneyline",
+  "pick": "4Pirates (Map 2)",
+  "pnl_100": null,
+  "result": null,
+  "source": "live",
+  "sport": "dota2",
+  "url": "https://polymarket.com/event/dota2-yes-4p-2026-12-26",
+  "venues": {
+   "kalshi": {
+    "ask": 0.32,
+    "ask_size": 52.0,
+    "fee": 0.0152,
+    "status": "ok",
+    "team": "4Pirates",
+    "ticker": "KXDOTA2MAP-26DEC2606004PYES-2-4P",
+    "url": "https://kalshi.com/markets/kxdota2map"
+   },
+   "pmus": {
+    "ask": 0.29,
+    "fee": 0.0196,
+    "market": "astatc-dota2-yes-4p-2026-12-26-game2",
+    "raw_ask": 0.72,
+    "raw_bid": 0.71,
+    "side": 1,
+    "status": "ok",
+    "url": "https://polymarket.us/event/dota2-yes-4p-2026-12-26"
    }
   }
  }
