@@ -36928,8 +36928,8 @@
   "idx": 1,
   "market_type": "moneyline",
   "pick": "Tottenham Hotspur FC not to win",
-  "pnl_100": null,
-  "result": null,
+  "pnl_100": -100.0,
+  "result": "LOSS",
   "source": "live",
   "sport": "epl",
   "url": "https://polymarket.com/event/epl-tot-bou-2026-12-26",
@@ -36938,6 +36938,7 @@
     "ask": 0.56,
     "ask_size": 7090.87,
     "fee": 0.0172,
+    "pnl_100": -100.0,
     "side": "no",
     "status": "ok",
     "team": "Tottenham",
@@ -37348,8 +37349,8 @@
   "idx": 0,
   "market_type": "child_moneyline",
   "pick": "Kalmychata (Map 1)",
-  "pnl_100": null,
-  "result": null,
+  "pnl_100": 112.77,
+  "result": "WIN",
   "source": "live",
   "sport": "dota2",
   "url": "https://polymarket.com/event/dota2-kalmy-yes-2026-12-26",
@@ -37358,6 +37359,7 @@
     "ask": 0.48,
     "ask_size": 304.0,
     "fee": 0.0175,
+    "pnl_100": 101.01,
     "status": "ok",
     "team": "Kalmychata",
     "ticker": "KXDOTA2MAP-26DEC260800KALMYYES-1-KALMY",
@@ -37367,6 +37369,7 @@
     "ask": 0.48,
     "fee": 0.0237,
     "market": "astatc-dota2-kalmy-yes-2026-12-26-game1",
+    "pnl_100": 98.53,
     "raw_ask": 0.48,
     "raw_bid": 0.47,
     "side": 0,
@@ -37427,9 +37430,10 @@
   "elite_price": 0.4309,
   "elite_roi": 0.1192,
   "elite_ts": "2026-12-26T16:29:13+00:00",
-  "elite_usd": 1000.0,
+  "elite_usd": 1702.65,
   "elite_wallets": [
-   "0xe16d3f2a5807999b358affd9445c3a09e45e5e30"
+   "0xe16d3f2a5807999b358affd9445c3a09e45e5e30",
+   "0xc0e4f49b80a2162aa8c1c1ad1bd0867574e3dd38"
   ],
   "event_title": "Dota 2: Kalmychata vs Yellow Submarine (BO3) - EPL Masters Playoffs",
   "fill_price": 0.54,
@@ -37567,11 +37571,13 @@
   "elite_price": 0.39,
   "elite_roi": 0.2552,
   "elite_ts": "2026-12-26T17:31:25+00:00",
-  "elite_usd": 850.32,
+  "elite_usd": 2212.02,
   "elite_wallets": [
    "0x051adea0d16c85df8a8a9c7e400e0655905d1db9",
    "0xbb6418f9db6d1c765965dc4c9d48cd5b4d2bdb86",
-   "0x0346afae2603313d2bbee96b628536c8cbe352a5"
+   "0x0346afae2603313d2bbee96b628536c8cbe352a5",
+   "0x52d93dcf81444f793dda7fedc370f7a35101fb1a",
+   "0x7c1ee865a785de4c00ee90ed86a38489fb8bbab3"
   ],
   "event_title": "Hull City AFC vs. Liverpool FC",
   "fill_price": 0.39,
@@ -37695,6 +37701,54 @@
    "pmus": {
     "reason": "no match-winner market",
     "status": "no_market"
+   }
+  }
+ },
+ {
+  "alerted_at": "2026-12-26T18:05:05.779097+00:00",
+  "cid": "0x018c5912c1b32f2a5a84ca5ccf31d1816a000000000000000000000000000000",
+  "delay_s": 10,
+  "elite_n": 1015,
+  "elite_price": 0.27,
+  "elite_roi": 0.0858,
+  "elite_ts": "2026-12-26T18:04:55+00:00",
+  "elite_usd": 6904.17,
+  "elite_wallets": [
+   "0xf9dcbb0a9b740625738cdd7cf83db99c7deaaba7",
+   "0x0d6a1ada6d7ff785ab4b7263d9ce8e2baa85aa98"
+  ],
+  "event_title": "Trail Blazers vs. Wizards",
+  "fill_price": 0.28,
+  "fill_usd_available": 114483.91,
+  "grade": "B",
+  "id": "0x018c5912-1-1798308305",
+  "idx": 1,
+  "market_type": "moneyline",
+  "pick": "Wizards",
+  "pnl_100": null,
+  "result": null,
+  "source": "live",
+  "sport": "nba",
+  "url": "https://polymarket.com/event/nba-por-was-2026-12-26",
+  "venues": {
+   "kalshi": {
+    "ask": 0.28,
+    "ask_size": 379882.49,
+    "fee": 0.0141,
+    "status": "ok",
+    "team": "Washington",
+    "ticker": "KXNBAGAME-26DEC26PORWAS-WAS",
+    "url": "https://kalshi.com/markets/kxnbagame"
+   },
+   "pmus": {
+    "ask": 0.279,
+    "fee": 0.0191,
+    "market": "aec-nba-por-was-2026-12-26-v2",
+    "raw_ask": 0.722,
+    "raw_bid": 0.721,
+    "side": 1,
+    "status": "ok",
+    "url": "https://polymarket.us/event/nba-por-was-2026-12-26"
    }
   }
  }
