@@ -1,6 +1,6 @@
 # Sharp Tracker: graded record
 
-Updated 2026-12-26 21:10 UTC. Every alert is logged at the price when it fired and graded automatically, losses included. CLV = price at game start minus alert price; consistently positive CLV is the strongest sign of real edge.
+Updated 2026-12-26 21:20 UTC. Every alert is logged at the price when it fired and graded automatically, losses included. CLV = price at game start minus alert price; consistently positive CLV is the strongest sign of real edge.
 
 ## Overall
 | | Record | Units ($100 = 1u) | ROI | Avg CLV | Beat close | Pending |
@@ -33,7 +33,7 @@ Updated 2026-12-26 21:10 UTC. Every alert is logged at the price when it fired a
 | 2026-12-26 18:20 | NFL | [Under 52.5: Bengals vs. Colts](https://polymarket.com/event/nfl-cin-ind-2026-12-27) | 0.47 | 0.47 | – | 4 / $4,801 | pending |
 | 2026-12-26 18:00 | NFL | [Colts +7.5: Bengals vs. Colts](https://polymarket.com/event/nfl-cin-ind-2026-12-27) | 0.46 | 0.45 | – | 3 / $3,439 | pending |
 | 2026-12-26 17:40 | NHL | [Vegas Golden Knights: Vegas Golden Knights vs. San Jose Sharks](https://polymarket.com/event/nhl-las-sj-2026-12-26) | 0.59 | 0.59 | 60% | 3 / $2,863 | pending |
-| 2026-12-26 17:30 | NBA | [Over 233.5: Pacers vs. Jazz](https://polymarket.com/event/nba-ind-uta-2026-12-26) | 0.49 | 0.46 | – | 5 / $4,214 | pending |
+| 2026-12-26 17:30 | NBA | [Over 233.5: Pacers vs. Jazz](https://polymarket.com/event/nba-ind-uta-2026-12-26) | 0.49 | 0.47 | – | 5 / $4,214 | pending |
 | 2026-12-26 17:10 | NHL | [Montreal Canadiens: Toronto Maple Leafs vs. Montreal Canadiens](https://polymarket.com/event/nhl-tor-mon-2026-12-26) | 0.57 | 0.57 | 59% | 7 / $12,726 | pending |
 | 2026-12-26 17:00 | NBA | [Wizards +3.5: Trail Blazers vs. Wizards](https://polymarket.com/event/nba-por-was-2026-12-26) | 0.41 | 0.35 | – | 3 / $3,477 | WIN (+147) |
 | 2026-12-26 16:50 | EPL | [Hull City AFC +1.5: Hull City AFC vs. Liverpool FC - More Markets](https://polymarket.com/event/epl-hul-liv-2026-12-26-more-markets) | 0.65 | 0.65 | – | 5 / $12,313 | WIN (+55) |
