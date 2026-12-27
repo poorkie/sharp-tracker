@@ -6247,8 +6247,35 @@
   }
  },
  "0x02c08ba80e64ce05b81fb9780b655ff9f136ee89": {
-  "graded_at": "2026-12-20T06:50:21.297690+00:00",
-  "grades": {}
+  "graded_at": "2026-12-27T07:00:26.577397+00:00",
+  "grades": {
+   "nba": {
+    "avg_price": 0.525,
+    "hit_edge": -0.025,
+    "hit_rate": 0.5,
+    "n": 2,
+    "pnl": 2306.56,
+    "roi": 0.9222,
+    "shrunk_roi": 0.0153,
+    "sport": "nba",
+    "staked": 2501.13,
+    "t_stat": -0.04,
+    "tier": "NONE"
+   },
+   "nfl": {
+    "avg_price": 0.429,
+    "hit_edge": 0.238,
+    "hit_rate": 0.667,
+    "n": 3,
+    "pnl": 3798.87,
+    "roi": 0.7601,
+    "shrunk_roi": 0.0251,
+    "sport": "nfl",
+    "staked": 4997.78,
+    "t_stat": 0.79,
+    "tier": "NONE"
+   }
+  }
  },
  "0x02c6460b69d7e2b3698e1f4c105c2ceca60fb512": {
   "graded_at": "2026-12-25T01:30:46.984881+00:00",
@@ -320275,7 +320302,7 @@
   }
  },
  "0xa7e8df8bb30e17514cebe26091ddefdf85ce5c8c": {
-  "graded_at": "2026-12-20T06:50:21.297690+00:00",
+  "graded_at": "2026-12-27T07:00:26.577397+00:00",
   "grades": {
    "atp": {
     "avg_price": 0.571,
@@ -366086,7 +366113,7 @@
   "grades": {}
  },
  "0xc0dc7f6683782c8f8470e4825660c4f5d44ff68f": {
-  "graded_at": "2026-12-20T06:50:21.297690+00:00",
+  "graded_at": "2026-12-27T07:00:26.577397+00:00",
   "grades": {
    "atp": {
     "avg_price": 0.937,
@@ -366102,29 +366129,29 @@
     "tier": "NONE"
    },
    "cbb": {
-    "avg_price": 0.955,
-    "hit_edge": -0.157,
-    "hit_rate": 0.798,
-    "n": 173,
-    "pnl": 324.78,
-    "roi": 0.0034,
-    "shrunk_roi": -0.0029,
+    "avg_price": 0.948,
+    "hit_edge": -0.17,
+    "hit_rate": 0.778,
+    "n": 153,
+    "pnl": 117.77,
+    "roi": 0.0014,
+    "shrunk_roi": -0.0051,
     "sport": "cbb",
-    "staked": 95437.19,
-    "t_stat": -2.31,
+    "staked": 81732.92,
+    "t_stat": -2.61,
     "tier": "NONE"
    },
    "cfb": {
-    "avg_price": 0.851,
-    "hit_edge": -0.119,
-    "hit_rate": 0.732,
-    "n": 213,
-    "pnl": -1954.68,
-    "roi": -0.0301,
-    "shrunk_roi": -0.0301,
+    "avg_price": 0.855,
+    "hit_edge": -0.112,
+    "hit_rate": 0.743,
+    "n": 222,
+    "pnl": -1812.66,
+    "roi": -0.0255,
+    "shrunk_roi": -0.0262,
     "sport": "cfb",
-    "staked": 64962.32,
-    "t_stat": -3.28,
+    "staked": 70997.52,
+    "t_stat": -3.21,
     "tier": "NONE"
    },
    "epl": {
@@ -366154,41 +366181,41 @@
     "tier": "NONE"
    },
    "nba": {
-    "avg_price": 0.941,
-    "hit_edge": -0.101,
-    "hit_rate": 0.841,
-    "n": 113,
-    "pnl": 242.47,
-    "roi": 0.0032,
-    "shrunk_roi": -0.0055,
+    "avg_price": 0.942,
+    "hit_edge": -0.104,
+    "hit_rate": 0.838,
+    "n": 117,
+    "pnl": 357.94,
+    "roi": 0.0045,
+    "shrunk_roi": -0.0043,
     "sport": "nba",
-    "staked": 76311.53,
-    "t_stat": -0.43,
+    "staked": 79821.42,
+    "t_stat": -0.44,
     "tier": "NONE"
    },
    "nfl": {
     "avg_price": 0.867,
-    "hit_edge": -0.076,
-    "hit_rate": 0.791,
-    "n": 86,
-    "pnl": 1746.72,
-    "roi": 0.0389,
-    "shrunk_roi": 0.017,
+    "hit_edge": -0.093,
+    "hit_rate": 0.774,
+    "n": 93,
+    "pnl": 1329.49,
+    "roi": 0.0274,
+    "shrunk_roi": 0.0102,
     "sport": "nfl",
-    "staked": 44864.38,
-    "t_stat": -0.96,
+    "staked": 48475.98,
+    "t_stat": -1.43,
     "tier": "NONE"
    },
    "nhl": {
-    "avg_price": 0.874,
-    "hit_edge": -0.168,
-    "hit_rate": 0.706,
-    "n": 68,
-    "pnl": -54.87,
-    "roi": -0.0015,
-    "shrunk_roi": -0.0121,
+    "avg_price": 0.872,
+    "hit_edge": -0.17,
+    "hit_rate": 0.701,
+    "n": 67,
+    "pnl": -56.21,
+    "roi": -0.0016,
+    "shrunk_roi": -0.0122,
     "sport": "nhl",
-    "staked": 36031.5,
+    "staked": 35361.67,
     "t_stat": -3.08,
     "tier": "NONE"
    }
@@ -420950,7 +420977,7 @@
   }
  },
  "0xdcac2fe30d9320b3fc9e8878428b5f7a03468880": {
-  "graded_at": "2026-12-20T06:50:21.297690+00:00",
+  "graded_at": "2026-12-27T07:00:26.577397+00:00",
   "grades": {
    "cbb": {
     "avg_price": 0.955,
