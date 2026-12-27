@@ -38947,9 +38947,9 @@
   "idx": 1,
   "market_type": "child_moneyline",
   "pick": "MODUS (Map 2)",
-  "pnl_100": null,
+  "pnl_100": -100.0,
   "replaced_scan_fill": 0.47,
-  "result": null,
+  "result": "LOSS",
   "source": "live",
   "sport": "dota2",
   "url": "https://polymarket.com/event/dota2-z10-modus-2026-12-27",
@@ -38958,6 +38958,7 @@
     "ask": 0.51,
     "ask_size": 371.0,
     "fee": 0.0175,
+    "pnl_100": -100.0,
     "status": "ok",
     "team": "MODUS",
     "ticker": "KXDOTA2MAP-26DEC271200MODUSZ10-2-MODUS",
@@ -38967,6 +38968,7 @@
     "ask": 0.44,
     "fee": 0.0234,
     "market": "astatc-dota2-z10-modus-2026-12-27-game2",
+    "pnl_100": -100.0,
     "raw_ask": 0.57,
     "raw_bid": 0.56,
     "side": 1,
@@ -39282,9 +39284,10 @@
   "elite_price": 0.16,
   "elite_roi": 0.328,
   "elite_ts": "2026-12-27T14:05:44+00:00",
-  "elite_usd": 540.0,
+  "elite_usd": 966.39,
   "elite_wallets": [
-   "0x0346afae2603313d2bbee96b628536c8cbe352a5"
+   "0x0346afae2603313d2bbee96b628536c8cbe352a5",
+   "0x32bb3f0f842da76d3c3bba7d6d76376334733c1a"
   ],
   "event_title": "Coventry City FC vs. Chelsea FC",
   "fill_price": 0.07,
@@ -39308,6 +39311,48 @@
     "status": "ok",
     "team": "Coventry",
     "ticker": "KXEPLGAME-26DEC27COVCFC-COV",
+    "url": "https://kalshi.com/markets/kxeplgame"
+   },
+   "pmus": {
+    "reason": "404 Client Error: Not Found for url: https://gateway.polymarket.us/v1/events/slug/epl-cov-che-2026-12-27",
+    "status": "not_listed"
+   }
+  }
+ },
+ {
+  "alerted_at": "2026-12-27T14:12:11.681482+00:00",
+  "cid": "0x02eaa661e201325f7dd47d3314a43709ab000300000000000000000000000100",
+  "delay_s": 262,
+  "elite_n": 49,
+  "elite_price": 0.85,
+  "elite_roi": 0.2552,
+  "elite_ts": "2026-12-27T14:07:49+00:00",
+  "elite_usd": 642.91,
+  "elite_wallets": [
+   "0x051adea0d16c85df8a8a9c7e400e0655905d1db9"
+  ],
+  "event_title": "Coventry City FC vs. Chelsea FC",
+  "fill_price": 0.84,
+  "fill_usd_available": 4969.69,
+  "grade": "B",
+  "id": "0x02eaa661-1-1798380731",
+  "idx": 1,
+  "market_type": "moneyline",
+  "pick": "No draw",
+  "pnl_100": null,
+  "result": null,
+  "source": "live",
+  "sport": "epl",
+  "url": "https://polymarket.com/event/epl-cov-che-2026-12-27",
+  "venues": {
+   "kalshi": {
+    "ask": 0.85,
+    "ask_size": 12369.42,
+    "fee": 0.0089,
+    "side": "no",
+    "status": "ok",
+    "team": "Tie",
+    "ticker": "KXEPLGAME-26DEC27COVCFC-TIE",
     "url": "https://kalshi.com/markets/kxeplgame"
    },
    "pmus": {
