@@ -38897,8 +38897,8 @@
   "idx": 1,
   "market_type": "child_moneyline",
   "pick": "MODUS (Map 1)",
-  "pnl_100": null,
-  "result": null,
+  "pnl_100": 143.9,
+  "result": "WIN",
   "source": "live",
   "sport": "dota2",
   "url": "https://polymarket.com/event/dota2-z10-modus-2026-12-27",
@@ -38907,6 +38907,7 @@
     "ask": 0.43,
     "ask_size": 5.0,
     "fee": 0.0172,
+    "pnl_100": 123.61,
     "status": "ok",
     "team": "MODUS",
     "ticker": "KXDOTA2MAP-26DEC271200MODUSZ10-1-MODUS",
@@ -38916,6 +38917,7 @@
     "ask": 0.44,
     "fee": 0.0234,
     "market": "astatc-dota2-z10-modus-2026-12-27-game1",
+    "pnl_100": 115.8,
     "raw_ask": 0.62,
     "raw_bid": 0.56,
     "side": 1,
@@ -39056,6 +39058,91 @@
     "side": 1,
     "status": "ok",
     "url": "https://polymarket.us/event/dota2-z10-modus-2026-12-27"
+   }
+  }
+ },
+ {
+  "alerted_at": "2026-12-27T13:06:06.363270+00:00",
+  "cid": "0x016449d7921bbc8b4058876f41417ce519000000000000000000000000000000",
+  "delay_s": 17,
+  "elite_n": 2227,
+  "elite_price": 0.6896,
+  "elite_roi": 0.1192,
+  "elite_ts": "2026-12-27T13:05:49+00:00",
+  "elite_usd": 4781.6,
+  "elite_wallets": [
+   "0xe16d3f2a5807999b358affd9445c3a09e45e5e30"
+  ],
+  "event_title": "Dota 2: Xtreme Gaming vs Team Tidebound (BO5) - ESL Challenger China Playoffs",
+  "fill_price": 0.71,
+  "fill_usd_available": 289.86,
+  "grade": "B",
+  "id": "0x016449d7-0-1798376766",
+  "idx": 0,
+  "market_type": "child_moneyline",
+  "pick": "Xtreme Gaming (Map 4)",
+  "pnl_100": null,
+  "result": null,
+  "source": "live",
+  "sport": "dota2",
+  "url": "https://polymarket.com/event/dota2-xtreme-tt2-2026-12-27",
+  "venues": {
+   "kalshi": {
+    "ask": 0.74,
+    "ask_size": 21.0,
+    "fee": 0.0135,
+    "status": "ok",
+    "team": "Xtreme Gaming",
+    "ticker": "KXDOTA2MAP-26DEC270400TTXTREME-4-XTREME",
+    "url": "https://kalshi.com/markets/kxdota2map"
+   },
+   "pmus": {
+    "reason": "404 Client Error: Not Found for url: https://gateway.polymarket.us/v1/events/slug/dota2-xtreme-tt2-2026-12-27",
+    "status": "not_listed"
+   }
+  }
+ },
+ {
+  "a_at": "2026-12-27T13:10:23.524485+00:00",
+  "a_elites": 2,
+  "a_price": 0.33,
+  "alerted_at": "2026-12-27T13:10:23.524485+00:00",
+  "cid": "0x013317b65b4f1abd7bc6b47f96d5860b33000000000000000000000000000000",
+  "delay_s": -8,
+  "elite_n": 475,
+  "elite_price": 0.34,
+  "elite_roi": 0.2343,
+  "elite_ts": "2026-12-27T13:10:31+00:00",
+  "elite_usd": 633.42,
+  "elite_wallets": [
+   "0xf7c2664cb29240811d6a89dd3960ebbc03a79b8d",
+   "0xeebb46fe81e5195f4b34f207a44d4d2b7a890b96"
+  ],
+  "event_title": "Dota 2: Yellow Submarine vs RISE (BO3) - EPL Masters Playoffs",
+  "fill_price": 0.33,
+  "fill_usd_available": 647.09,
+  "grade": "A",
+  "id": "0x013317b6-1-1798377023",
+  "idx": 1,
+  "market_type": "child_moneyline",
+  "pick": "RISE (Map 1)",
+  "pnl_100": null,
+  "result": null,
+  "sport": "dota2",
+  "url": "https://polymarket.com/event/dota2-yes-rise1-2026-12-27",
+  "venues": {
+   "kalshi": {
+    "ask": 0.35,
+    "ask_size": 104.0,
+    "fee": 0.0159,
+    "status": "ok",
+    "team": "RISE",
+    "ticker": "KXDOTA2MAP-26DEC270800YESRISE-1-RISE",
+    "url": "https://kalshi.com/markets/kxdota2map"
+   },
+   "pmus": {
+    "reason": "404 Client Error: Not Found for url: https://gateway.polymarket.us/v1/events/slug/dota2-yes-rise1-2026-12-27",
+    "status": "not_listed"
    }
   }
  }
