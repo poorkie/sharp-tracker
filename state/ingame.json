@@ -38063,9 +38063,9 @@
   "idx": 1,
   "market_type": "moneyline",
   "pick": "Jazz",
-  "pnl_100": null,
+  "pnl_100": -100.0,
   "replaced_scan_fill": 0.46,
-  "result": null,
+  "result": "LOSS",
   "source": "live",
   "sport": "nba",
   "url": "https://polymarket.com/event/nba-ind-uta-2026-12-26",
@@ -38074,6 +38074,7 @@
     "ask": 0.47,
     "ask_size": 156974.14,
     "fee": 0.0174,
+    "pnl_100": -100.0,
     "status": "ok",
     "team": "Utah",
     "ticker": "KXNBAGAME-26DEC26INDUTA-UTA",
@@ -38083,6 +38084,7 @@
     "ask": 0.462,
     "fee": 0.0236,
     "market": "aec-nba-ind-uta-2026-12-26-v2",
+    "pnl_100": -100.0,
     "raw_ask": 0.539,
     "raw_bid": 0.538,
     "side": 1,
@@ -38243,11 +38245,12 @@
   "elite_price": 0.6634,
   "elite_roi": 0.2389,
   "elite_ts": "2026-12-27T00:14:53+00:00",
-  "elite_usd": 7365.44,
+  "elite_usd": 7936.86,
   "elite_wallets": [
    "0x2005d16a84ceefa912d4e380cd32e7ff827875ea",
    "0xbca08c1bc204a34f2fddbe47b438b9bd42ac9705",
-   "0x0d530c144869e03178ccc59425abbc5931a1e4d8"
+   "0x0d530c144869e03178ccc59425abbc5931a1e4d8",
+   "0xb5527654d309c6617addabbb64e47931cf35b70c"
   ],
   "event_title": "Raptors vs. Magic",
   "fill_price": 0.69,
@@ -38328,6 +38331,52 @@
     "side": 0,
     "status": "ok",
     "url": "https://polymarket.us/event/nhl-wpg-min-2026-12-26"
+   }
+  }
+ },
+ {
+  "alerted_at": "2026-12-27T01:00:26.363153+00:00",
+  "cid": "0x0181c49ea3f0c6f790f3dcc14a9ac6c9dd000000000000000000000000000000",
+  "delay_s": 124,
+  "elite_n": 173,
+  "elite_price": 0.4462,
+  "elite_roi": 0.5025,
+  "elite_ts": "2026-12-27T00:58:22+00:00",
+  "elite_usd": 1154.28,
+  "elite_wallets": [
+   "0x0d6a1ada6d7ff785ab4b7263d9ce8e2baa85aa98"
+  ],
+  "event_title": "Toronto Maple Leafs vs. Montreal Canadiens",
+  "fill_price": 0.46,
+  "fill_usd_available": 448.33,
+  "grade": "B",
+  "id": "0x0181c49e-0-1798333226",
+  "idx": 0,
+  "market_type": "moneyline",
+  "pick": "Toronto Maple Leafs",
+  "pnl_100": null,
+  "result": null,
+  "sport": "nhl",
+  "url": "https://polymarket.com/event/nhl-tor-mon-2026-12-26",
+  "venues": {
+   "kalshi": {
+    "ask": 0.47,
+    "ask_size": 1359.59,
+    "fee": 0.0174,
+    "status": "ok",
+    "team": "Toronto",
+    "ticker": "KXNHLGAME-26DEC26TORMTL-TOR",
+    "url": "https://kalshi.com/markets/kxnhlgame"
+   },
+   "pmus": {
+    "ask": 0.47,
+    "fee": 0.0237,
+    "market": "aec-nhl-tor-mon-2026-12-26",
+    "raw_ask": 0.47,
+    "raw_bid": 0.46,
+    "side": 0,
+    "status": "ok",
+    "url": "https://polymarket.us/event/nhl-tor-mon-2026-12-26"
    }
   }
  }
