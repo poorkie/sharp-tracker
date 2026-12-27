@@ -1,6 +1,6 @@
 # Sharp Tracker: graded record
 
-Updated 2026-12-27 03:00 UTC. Every alert is logged at the price when it fired and graded automatically, losses included. CLV = price at game start minus alert price; consistently positive CLV is the strongest sign of real edge.
+Updated 2026-12-27 03:10 UTC. Every alert is logged at the price when it fired and graded automatically, losses included. CLV = price at game start minus alert price; consistently positive CLV is the strongest sign of real edge.
 
 ## Overall
 | | Record | Units ($100 = 1u) | ROI | Avg CLV | Beat close | Pending |
@@ -29,9 +29,9 @@ Updated 2026-12-27 03:00 UTC. Every alert is logged at the price when it fired a
 ## Last 50 alerts
 | Alerted (UTC) | Sport | Pick | Entry | Close | Books fair | Sharps | Result |
 |---|---|---|---|---|---|---|---|
-| 2026-12-27 01:30 | NFL | [Cardinals +14.5: Cardinals vs. Saints](https://polymarket.com/event/nfl-ari-no-2026-12-27) | 0.76 | 0.74 | – | 3 / $6,743 | pending |
+| 2026-12-27 01:30 | NFL | [Cardinals +14.5: Cardinals vs. Saints](https://polymarket.com/event/nfl-ari-no-2026-12-27) | 0.76 | 0.73 | – | 3 / $6,743 | pending |
 | 2026-12-26 23:30 | NBA | [Magic -4.5: Raptors vs. Magic](https://polymarket.com/event/nba-tor-orl-2026-12-26) | 0.49 | 0.48 | – | 6 / $6,891 | WIN (+102) |
-| 2026-12-26 23:20 | NBA | [Grizzlies -9.5: Grizzlies vs. Clippers](https://polymarket.com/event/nba-mem-lac-2026-12-26) | 0.48 | 0.49 | – | 4 / $15,182 | pending |
+| 2026-12-26 23:20 | NBA | [Grizzlies -9.5: Grizzlies vs. Clippers](https://polymarket.com/event/nba-mem-lac-2026-12-26) | 0.48 | 0.51 | – | 4 / $15,182 | pending |
 | 2026-12-26 22:50 | NHL | [Under 5.5: Toronto Maple Leafs vs. Montreal Canadiens](https://polymarket.com/event/nhl-tor-mon-2026-12-26) | 0.41 | 0.41 | – | 5 / $5,444 | pending |
 | 2026-12-26 22:10 | NBA | [Pistons -4.5: Pistons vs. Bulls](https://polymarket.com/event/nba-det-chi-2026-12-26) | 0.51 | 0.51 | – | 5 / $10,893 | pending |
 | 2026-12-26 18:27 | NBA | [Under 226.5: Pistons vs. Bulls](https://polymarket.com/event/nba-det-chi-2026-12-26) | 0.53 | 0.53 | – | 6 / $4,210 | pending |
