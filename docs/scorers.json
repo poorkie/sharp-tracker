@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T22:11:24.615580+00:00",
+ "updated": "2026-12-27T10:01:41.564951+00:00",
  "meta": {
   "credits_remaining": 2637,
   "fb_backtest": {
@@ -110,23 +110,23 @@
  },
  "nfl": {
   "record": {
-   "n": 107,
+   "n": 112,
    "w": 18,
-   "l": 89,
-   "units": 30.01,
-   "roi": 0.2805,
-   "expected_w": 16.53,
-   "pending": 8
+   "l": 94,
+   "units": 25.01,
+   "roi": 0.2233,
+   "expected_w": 17.32,
+   "pending": 0
   },
   "by_market": {
    "Anytime TD": {
-    "n": 104,
+    "n": 109,
     "w": 18,
-    "l": 86,
-    "units": 33.01,
-    "roi": 0.3174,
-    "expected_w": 16.39,
-    "pending": 8
+    "l": 91,
+    "units": 28.01,
+    "roi": 0.257,
+    "expected_w": 17.17,
+    "pending": 0
    },
    "First TD": {
     "n": 3,
@@ -140,25 +140,105 @@
   },
   "by_book": {
    "Novig": {
-    "n": 72,
+    "n": 74,
     "w": 10,
-    "l": 62,
-    "units": -3.8,
-    "roi": -0.0528,
-    "expected_w": 12.24,
-    "pending": 4
+    "l": 64,
+    "units": -5.8,
+    "roi": -0.0784,
+    "expected_w": 12.66,
+    "pending": 0
    },
    "polymarket_us": {
-    "n": 35,
+    "n": 38,
     "w": 8,
-    "l": 27,
-    "units": 33.81,
-    "roi": 0.966,
-    "expected_w": 4.29,
-    "pending": 4
+    "l": 30,
+    "units": 30.81,
+    "roi": 0.8108,
+    "expected_w": 4.66,
+    "pending": 0
    }
   },
-  "open": [
+  "open": [],
+  "board": [],
+  "scanned_at": "2026-12-26T22:11:24.615580+00:00",
+  "recent": [
+   {
+    "book": "polymarket_us",
+    "book_name": "polymarket_us",
+    "books_p": 0.1472,
+    "edge": 0.0508,
+    "event_id": "cf5cefa5556bcd0156bd394171ef6c8e",
+    "fair_now": 0.1483,
+    "fair_now_at": "2026-12-26T22:11:24.615580+00:00",
+    "fair_odds": "+579",
+    "fair_p": 0.1472,
+    "found_at": "2026-12-26T16:31:53.930627+00:00",
+    "game": "Washington Commanders @ Minnesota Vikings",
+    "grade": "B",
+    "id": "cf5cefa555-Myles Price-player_anytime_td",
+    "market": "player_anytime_td",
+    "model_p": null,
+    "player": "Myles Price",
+    "price": 614,
+    "quotes": {
+     "BetMGM": 550,
+     "BetOnline": 500,
+     "BetRivers": 525,
+     "Bovada": 600,
+     "Caesars": 525,
+     "DraftKings": 600,
+     "FanDuel": 550,
+     "Fanatics": 550,
+     "Novig": 590,
+     "Pinnacle": 500,
+     "Polymarket": 614,
+     "polymarket_us": 614,
+     "prophetx": 590
+    },
+    "result": "LOSS",
+    "sources": 12,
+    "sport": "nfl",
+    "start": "2026-12-27T01:00:00Z",
+    "stat": "Anytime TD"
+   },
+   {
+    "book": "polymarket_us",
+    "book_name": "polymarket_us",
+    "books_p": 0.0967,
+    "edge": 0.0749,
+    "event_id": "cf5cefa5556bcd0156bd394171ef6c8e",
+    "fair_now": 0.0946,
+    "fair_now_at": "2026-12-26T22:11:24.615580+00:00",
+    "fair_odds": "+934",
+    "fair_p": 0.0967,
+    "found_at": "2026-12-26T16:31:53.930627+00:00",
+    "game": "Washington Commanders @ Minnesota Vikings",
+    "grade": "B",
+    "id": "cf5cefa555-Van Jefferson-player_anytime_td",
+    "market": "player_anytime_td",
+    "model_p": null,
+    "player": "Van Jefferson",
+    "price": 1011,
+    "quotes": {
+     "BetMGM": 900,
+     "BetOnline": 750,
+     "BetRivers": 1300,
+     "Bovada": 825,
+     "Caesars": 750,
+     "DraftKings": 850,
+     "FanDuel": 850,
+     "Fanatics": 800,
+     "Novig": 953,
+     "Polymarket": 900,
+     "polymarket_us": 1011,
+     "prophetx": 880
+    },
+    "result": "VOID",
+    "sources": 11,
+    "sport": "nfl",
+    "start": "2026-12-27T01:00:00Z",
+    "stat": "Anytime TD"
+   },
    {
     "book": "novig",
     "book_name": "Novig",
@@ -189,326 +269,194 @@
      "polymarket_us": 1011,
      "prophetx": 900
     },
-    "result": null,
+    "result": "VOID",
     "sources": 11,
     "sport": "nfl",
     "start": "2026-12-27T01:00:00Z",
     "stat": "Anytime TD"
    },
    {
-    "book": "polymarket_us",
-    "book_name": "polymarket_us",
-    "books_p": 0.0967,
-    "edge": 0.0749,
-    "event_id": "cf5cefa5556bcd0156bd394171ef6c8e",
-    "fair_odds": "+934",
-    "fair_p": 0.0967,
+    "book": "novig",
+    "book_name": "Novig",
+    "books_p": 0.2188,
+    "edge": 0.0678,
+    "event_id": "ca8982dccb6c3ae01525800317287f02",
+    "fair_odds": "+357",
+    "fair_p": 0.2188,
     "found_at": "2026-12-26T16:31:53.930627+00:00",
-    "game": "Washington Commanders @ Minnesota Vikings",
+    "game": "Cincinnati Bengals @ Indianapolis Colts",
     "grade": "B",
-    "id": "cf5cefa555-Van Jefferson-player_anytime_td",
+    "id": "ca8982dccb-Seth McGowan-player_anytime_td",
     "market": "player_anytime_td",
     "model_p": null,
-    "player": "Van Jefferson",
-    "price": 1011,
+    "player": "Seth McGowan",
+    "price": 388,
     "quotes": {
-     "BetMGM": 900,
-     "BetOnline": 750,
-     "BetRivers": 1300,
-     "Bovada": 825,
-     "Caesars": 750,
-     "DraftKings": 850,
-     "FanDuel": 850,
-     "Fanatics": 800,
-     "Novig": 953,
-     "Polymarket": 900,
-     "polymarket_us": 1011,
-     "prophetx": 880
+     "BetMGM": 390,
+     "BetOnline": 300,
+     "BetRivers": 300,
+     "Bovada": 310,
+     "Caesars": 305,
+     "DraftKings": 310,
+     "FanDuel": 310,
+     "Fanatics": 310,
+     "Novig": 388,
+     "Pinnacle": 335,
+     "Polymarket": 355,
+     "polymarket_us": 376,
+     "prophetx": 360
     },
-    "result": null,
-    "sources": 11,
+    "result": "LOSS",
+    "sources": 12,
     "sport": "nfl",
-    "start": "2026-12-27T01:00:00Z",
-    "stat": "Anytime TD",
-    "fair_now": 0.0946,
-    "fair_now_at": "2026-12-26T22:11:24.615580+00:00"
+    "start": "2026-12-26T21:30:00Z",
+    "stat": "Anytime TD"
+   },
+   {
+    "book": "novig",
+    "book_name": "Novig",
+    "books_p": 0.1953,
+    "edge": 0.0857,
+    "event_id": "ca8982dccb6c3ae01525800317287f02",
+    "fair_odds": "+412",
+    "fair_p": 0.1953,
+    "found_at": "2026-12-26T16:31:53.930627+00:00",
+    "game": "Cincinnati Bengals @ Indianapolis Colts",
+    "grade": "B",
+    "id": "ca8982dccb-Laquon Treadwell-player_anytime_td",
+    "market": "player_anytime_td",
+    "model_p": null,
+    "player": "Laquon Treadwell",
+    "price": 456,
+    "quotes": {
+     "BetMGM": 425,
+     "BetOnline": 350,
+     "BetRivers": 320,
+     "Bovada": 460,
+     "Caesars": 400,
+     "DraftKings": 475,
+     "FanDuel": 400,
+     "Fanatics": 400,
+     "Novig": 456,
+     "Pinnacle": 340,
+     "Polymarket": 456,
+     "polymarket_us": 456,
+     "prophetx": 435
+    },
+    "result": "LOSS",
+    "sources": 12,
+    "sport": "nfl",
+    "start": "2026-12-26T21:30:00Z",
+    "stat": "Anytime TD"
    },
    {
     "book": "polymarket_us",
     "book_name": "polymarket_us",
-    "books_p": 0.1472,
-    "edge": 0.0508,
-    "event_id": "cf5cefa5556bcd0156bd394171ef6c8e",
-    "fair_odds": "+579",
-    "fair_p": 0.1472,
+    "books_p": 0.1054,
+    "edge": 0.0544,
+    "event_id": "ca8982dccb6c3ae01525800317287f02",
+    "fair_odds": "+849",
+    "fair_p": 0.1054,
     "found_at": "2026-12-26T16:31:53.930627+00:00",
-    "game": "Washington Commanders @ Minnesota Vikings",
+    "game": "Cincinnati Bengals @ Indianapolis Colts",
     "grade": "B",
-    "id": "cf5cefa555-Myles Price-player_anytime_td",
+    "id": "ca8982dccb-Dohnte Meyers-player_anytime_td",
     "market": "player_anytime_td",
     "model_p": null,
-    "player": "Myles Price",
-    "price": 614,
+    "player": "Dohnte Meyers",
+    "price": 900,
     "quotes": {
-     "BetMGM": 550,
-     "BetOnline": 500,
-     "BetRivers": 525,
-     "Bovada": 600,
-     "Caesars": 525,
-     "DraftKings": 600,
-     "FanDuel": 550,
-     "Fanatics": 550,
-     "Novig": 590,
-     "Pinnacle": 500,
-     "Polymarket": 614,
-     "polymarket_us": 614,
-     "prophetx": 590
+     "BetMGM": 775,
+     "BetOnline": 750,
+     "BetRivers": 1000,
+     "Bovada": 725,
+     "Caesars": 750,
+     "DraftKings": 750,
+     "FanDuel": 750,
+     "Fanatics": 750,
+     "Novig": 852,
+     "Pinnacle": 811,
+     "Polymarket": 809,
+     "polymarket_us": 900,
+     "prophetx": 800
     },
-    "result": null,
+    "result": "LOSS",
     "sources": 12,
     "sport": "nfl",
-    "start": "2026-12-27T01:00:00Z",
-    "stat": "Anytime TD",
-    "fair_now": 0.1483,
-    "fair_now_at": "2026-12-26T22:11:24.615580+00:00"
-   }
-  ],
-  "board": [
+    "start": "2026-12-26T21:30:00Z",
+    "stat": "Anytime TD"
+   },
    {
-    "event_id": "cf5cefa5556bcd0156bd394171ef6c8e",
+    "book": "polymarket_us",
+    "book_name": "polymarket_us",
+    "books_p": 0.1169,
+    "edge": 0.0627,
+    "event_id": "ca8982dccb6c3ae01525800317287f02",
+    "fair_odds": "+755",
+    "fair_p": 0.1169,
+    "found_at": "2026-12-26T16:31:53.930627+00:00",
+    "game": "Cincinnati Bengals @ Indianapolis Colts",
+    "grade": "B",
+    "id": "ca8982dccb-Ashton Dulin-player_anytime_td",
+    "market": "player_anytime_td",
+    "model_p": null,
+    "player": "Ashton Dulin",
+    "price": 809,
+    "quotes": {
+     "BetMGM": 625,
+     "BetOnline": 700,
+     "BetRivers": 750,
+     "Bovada": 800,
+     "Caesars": 750,
+     "DraftKings": 800,
+     "FanDuel": 800,
+     "Fanatics": 750,
+     "Novig": 770,
+     "Pinnacle": 642,
+     "Polymarket": 733,
+     "polymarket_us": 809,
+     "prophetx": 730
+    },
+    "result": "LOSS",
+    "sources": 12,
     "sport": "nfl",
-    "game": "Washington Commanders @ Minnesota Vikings",
-    "start": "2026-12-27T01:00:00Z",
-    "players": [
-     {
-      "player": "Justin Jefferson",
-      "player_anytime_td": {
-       "fair": 0.5297,
-       "n": 13,
-       "best": {
-        "book": "polymarket_us",
-        "book_name": "polymarket_us",
-        "price": -117,
-        "ev": -0.0181,
-        "fair_ex": 0.5294,
-        "books_ex": 0.5294,
-        "n": 12
-       }
-      }
-     },
-     {
-      "player": "Jacory Croskey-Merritt",
-      "player_anytime_td": {
-       "fair": 0.4156,
-       "n": 14,
-       "best": {
-        "book": "novig",
-        "book_name": "Novig",
-        "price": 144,
-        "ev": 0.0178,
-        "fair_ex": 0.4171,
-        "books_ex": 0.4171,
-        "n": 13
-       }
-      }
-     },
-     {
-      "player": "Jordan Mason",
-      "player_anytime_td": {
-       "fair": 0.3659,
-       "n": 14,
-       "best": {
-        "book": "novig",
-        "book_name": "Novig",
-        "price": 178,
-        "ev": 0.0217,
-        "fair_ex": 0.3675,
-        "books_ex": 0.3675,
-        "n": 13
-       }
-      }
-     },
-     {
-      "player": "Aaron Jones",
-      "player_anytime_td": {
-       "fair": 0.363,
-       "n": 14,
-       "best": {
-        "book": "polymarket_us",
-        "book_name": "polymarket_us",
-        "price": 170,
-        "ev": -0.0203,
-        "fair_ex": 0.3629,
-        "books_ex": 0.3629,
-        "n": 13
-       }
-      }
-     },
-     {
-      "player": "T.J. Hockenson",
-      "player_anytime_td": {
-       "fair": 0.3604,
-       "n": 13,
-       "best": {
-        "book": "polymarket_us",
-        "book_name": "polymarket_us",
-        "price": 170,
-        "ev": -0.0277,
-        "fair_ex": 0.3601,
-        "books_ex": 0.3601,
-        "n": 12
-       }
-      }
-     },
-     {
-      "player": "Jordan Addison",
-      "player_anytime_td": {
-       "fair": 0.3114,
-       "n": 13,
-       "best": {
-        "book": "novig",
-        "book_name": "Novig",
-        "price": 217,
-        "ev": -0.0136,
-        "fair_ex": 0.3112,
-        "books_ex": 0.3112,
-        "n": 12
-       }
-      }
-     },
-     {
-      "player": "Stefon Diggs",
-      "player_anytime_td": {
-       "fair": 0.2465,
-       "n": 13,
-       "best": {
-        "book": "novig",
-        "book_name": "Novig",
-        "price": 308,
-        "ev": 0.0084,
-        "fair_ex": 0.2472,
-        "books_ex": 0.2472,
-        "n": 12
-       }
-      }
-     },
-     {
-      "player": "Antonio Williams",
-      "player_anytime_td": {
-       "fair": 0.2023,
-       "n": 13,
-       "best": {
-        "book": "polymarket_us",
-        "book_name": "polymarket_us",
-        "price": 376,
-        "ev": -0.0388,
-        "fair_ex": 0.2019,
-        "books_ex": 0.2019,
-        "n": 12
-       }
-      }
-     },
-     {
-      "player": "Jayden Daniels",
-      "player_anytime_td": {
-       "fair": 0.1804,
-       "n": 14,
-       "best": {
-        "book": "polymarket_us",
-        "book_name": "polymarket_us",
-        "price": 456,
-        "ev": 0.0038,
-        "fair_ex": 0.1805,
-        "books_ex": 0.1805,
-        "n": 13
-       }
-      }
-     },
-     {
-      "player": "Chig Okonkwo",
-      "player_anytime_td": {
-       "fair": 0.1797,
-       "n": 13,
-       "best": {
-        "book": "novig",
-        "book_name": "Novig",
-        "price": 456,
-        "ev": 0.0003,
-        "fair_ex": 0.1799,
-        "books_ex": 0.1799,
-        "n": 12
-       }
-      }
-     },
-     {
-      "player": "Myles Price",
-      "player_anytime_td": {
-       "fair": 0.1483,
-       "n": 13,
-       "best": {
-        "book": "novig",
-        "book_name": "Novig",
-        "price": 641,
-        "ev": 0.1268,
-        "fair_ex": 0.1521,
-        "books_ex": 0.1521,
-        "n": 12
-       }
-      }
-     },
-     {
-      "player": "Austin Ekeler",
-      "player_anytime_td": {
-       "fair": 0.1326,
-       "n": 13,
-       "best": {
-        "book": "polymarket_us",
-        "book_name": "polymarket_us",
-        "price": 669,
-        "ev": 0.021,
-        "fair_ex": 0.1328,
-        "books_ex": 0.1328,
-        "n": 12
-       }
-      }
-     },
-     {
-      "player": "Van Jefferson",
-      "player_anytime_td": {
-       "fair": 0.0946,
-       "n": 12,
-       "best": {
-        "book": "novig",
-        "book_name": "Novig",
-        "price": 1011,
-        "ev": 0.0742,
-        "fair_ex": 0.0967,
-        "books_ex": 0.0967,
-        "n": 11
-       }
-      }
-     },
-     {
-      "player": "Rachaad White",
-      "player_anytime_td": {
-       "fair": 0.0923,
-       "n": 12,
-       "best": {
-        "book": "novig",
-        "book_name": "Novig",
-        "price": 953,
-        "ev": -0.0357,
-        "fair_ex": 0.0916,
-        "books_ex": 0.0916,
-        "n": 11
-       }
-      }
-     }
-    ]
-   }
-  ],
-  "scanned_at": "2026-12-26T22:11:24.615580+00:00",
-  "recent": [
+    "start": "2026-12-26T21:30:00Z",
+    "stat": "Anytime TD"
+   },
+   {
+    "book": "novig",
+    "book_name": "Novig",
+    "books_p": 0.0965,
+    "edge": 0.0726,
+    "event_id": "ca8982dccb6c3ae01525800317287f02",
+    "fair_odds": "+936",
+    "fair_p": 0.0965,
+    "found_at": "2026-12-26T16:31:53.930627+00:00",
+    "game": "Cincinnati Bengals @ Indianapolis Colts",
+    "grade": "B",
+    "id": "ca8982dccb-Colbie Young-player_anytime_td",
+    "market": "player_anytime_td",
+    "model_p": null,
+    "player": "Colbie Young",
+    "price": 1011,
+    "quotes": {
+     "BetMGM": 900,
+     "BetOnline": 800,
+     "BetRivers": 1200,
+     "Bovada": 900,
+     "Caesars": 800,
+     "DraftKings": 900,
+     "FanDuel": 850,
+     "Fanatics": 800,
+     "Novig": 1011,
+     "prophetx": 840
+    },
+    "result": "VOID",
+    "sources": 9,
+    "sport": "nfl",
+    "start": "2026-12-26T21:30:00Z",
+    "stat": "Anytime TD"
+   },
    {
     "book": "novig",
     "book_name": "Novig",
