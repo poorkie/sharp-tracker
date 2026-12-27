@@ -38997,8 +38997,8 @@
   "idx": 0,
   "market_type": "moneyline",
   "pick": "Xtreme Gaming",
-  "pnl_100": null,
-  "result": null,
+  "pnl_100": 7.07,
+  "result": "WIN",
   "sport": "dota2",
   "url": "https://polymarket.com/event/dota2-xtreme-tt2-2026-12-27",
   "venues": {
@@ -39006,6 +39006,7 @@
     "ask": 0.97,
     "ask_size": 6.47,
     "fee": 0.002,
+    "pnl_100": 2.88,
     "status": "ok",
     "team": "Xtreme Gaming",
     "ticker": "KXDOTA2GAME-26DEC270400TTXTREME-XTREME",
@@ -39084,8 +39085,8 @@
   "idx": 0,
   "market_type": "child_moneyline",
   "pick": "Xtreme Gaming (Map 4)",
-  "pnl_100": null,
-  "result": null,
+  "pnl_100": 40.85,
+  "result": "WIN",
   "source": "live",
   "sport": "dota2",
   "url": "https://polymarket.com/event/dota2-xtreme-tt2-2026-12-27",
@@ -39094,6 +39095,7 @@
     "ask": 0.74,
     "ask_size": 21.0,
     "fee": 0.0135,
+    "pnl_100": 32.71,
     "status": "ok",
     "team": "Xtreme Gaming",
     "ticker": "KXDOTA2MAP-26DEC270400TTXTREME-4-XTREME",
@@ -39242,11 +39244,12 @@
   "elite_price": 0.61,
   "elite_roi": 0.1192,
   "elite_ts": "2026-12-27T14:00:40+00:00",
-  "elite_usd": 1902.89,
+  "elite_usd": 2722.89,
   "elite_wallets": [
    "0xe16d3f2a5807999b358affd9445c3a09e45e5e30",
    "0xeebb46fe81e5195f4b34f207a44d4d2b7a890b96",
-   "0x5b100dbef7ec223acf02717598789ef90b679659"
+   "0x5b100dbef7ec223acf02717598789ef90b679659",
+   "0xc0e4f49b80a2162aa8c1c1ad1bd0867574e3dd38"
   ],
   "event_title": "Dota 2: Yellow Submarine vs RISE (BO3) - EPL Masters Playoffs",
   "fill_price": 0.63,
@@ -39365,6 +39368,99 @@
    "pmus": {
     "reason": "404 Client Error: Not Found for url: https://gateway.polymarket.us/v1/events/slug/epl-cov-che-2026-12-27",
     "status": "not_listed"
+   }
+  }
+ },
+ {
+  "alerted_at": "2026-12-27T14:47:52.142055+00:00",
+  "cid": "0x019d10ba173ab305f280912c021cea59cc000000000000000000000000000000",
+  "delay_s": 33,
+  "elite_n": 422,
+  "elite_price": 0.56,
+  "elite_roi": 0.1568,
+  "elite_ts": "2026-12-27T14:47:19+00:00",
+  "elite_usd": 210.79,
+  "elite_wallets": [
+   "0xeebb46fe81e5195f4b34f207a44d4d2b7a890b96"
+  ],
+  "event_title": "Dota 2: Monaspa vs 4Pirates (BO3) - CIS Battle Playoffs",
+  "fill_price": 0.59,
+  "fill_usd_available": 120.51,
+  "grade": "B",
+  "id": "0x019d10ba-0-1798382872",
+  "idx": 0,
+  "market_type": "child_moneyline",
+  "pick": "Monaspa (Map 1)",
+  "pnl_100": null,
+  "result": null,
+  "source": "live",
+  "sport": "dota2",
+  "url": "https://polymarket.com/event/dota2-mnsp-4p-2026-12-27",
+  "venues": {
+   "kalshi": {
+    "ask": 0.61,
+    "ask_size": 20.0,
+    "fee": 0.0167,
+    "status": "ok",
+    "team": "Monaspa",
+    "ticker": "KXDOTA2MAP-26DEC2703004PMNSP-1-MNSP",
+    "url": "https://kalshi.com/markets/kxdota2map"
+   },
+   "pmus": {
+    "ask": 0.68,
+    "fee": 0.0207,
+    "market": "astatc-dota2-mnsp-4p-2026-12-27-game1",
+    "raw_ask": 0.68,
+    "raw_bid": 0.67,
+    "side": 0,
+    "status": "ok",
+    "url": "https://polymarket.us/event/dota2-mnsp-4p-2026-12-27"
+   }
+  }
+ },
+ {
+  "alerted_at": "2026-12-27T14:50:21.503645+00:00",
+  "cid": "0x0104d3bf6835990f19d6de91d9fe045c95000000000000000000000000000000",
+  "delay_s": 881,
+  "elite_n": 564,
+  "elite_price": 0.33,
+  "elite_roi": 0.5393,
+  "elite_ts": "2026-12-27T14:35:40+00:00",
+  "elite_usd": 660.0,
+  "elite_wallets": [
+   "0x52b7fc8a97df5f18974c06a83909f60c81010aa1"
+  ],
+  "event_title": "Dota 2: Monaspa vs 4Pirates (BO3) - CIS Battle Playoffs",
+  "fill_price": 0.32,
+  "fill_usd_available": 136.56,
+  "grade": "B",
+  "id": "0x0104d3bf-1-1798383021",
+  "idx": 1,
+  "market_type": "moneyline",
+  "pick": "4Pirates",
+  "pnl_100": null,
+  "result": null,
+  "sport": "dota2",
+  "url": "https://polymarket.com/event/dota2-mnsp-4p-2026-12-27",
+  "venues": {
+   "kalshi": {
+    "ask": 0.33,
+    "ask_size": 157.6,
+    "fee": 0.0155,
+    "status": "ok",
+    "team": "4Pirates",
+    "ticker": "KXDOTA2GAME-26DEC2703004PMNSP-4P",
+    "url": "https://kalshi.com/markets/kxdota2game"
+   },
+   "pmus": {
+    "ask": 0.34,
+    "fee": 0.0213,
+    "market": "aec-dota2-mnsp-4p-2026-12-27",
+    "raw_ask": 0.7,
+    "raw_bid": 0.66,
+    "side": 1,
+    "status": "ok",
+    "url": "https://polymarket.us/event/dota2-mnsp-4p-2026-12-27"
    }
   }
  }
