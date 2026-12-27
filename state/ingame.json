@@ -39233,9 +39233,9 @@
   }
  },
  {
-  "alerted_at": "2026-12-27T14:00:27.729072+00:00",
+  "alerted_at": "2026-12-27T14:02:01.518444+00:00",
   "cid": "0x01b9afc198a6224afabe5304c87bf6aaa6000000000000000000000000000000",
-  "delay_s": -13,
+  "delay_s": 81,
   "elite_n": 2227,
   "elite_price": 0.61,
   "elite_roi": 0.1192,
@@ -39248,12 +39248,14 @@
   "fill_price": 0.63,
   "fill_usd_available": 1046.33,
   "grade": "B",
-  "id": "0x01b9afc1-0-1798380027",
+  "id": "0x01b9afc1-0-1798380121",
   "idx": 0,
   "market_type": "child_moneyline",
   "pick": "Yellow Submarine (Map 2)",
   "pnl_100": null,
+  "replaced_scan_fill": 0.63,
   "result": null,
+  "source": "live",
   "sport": "dota2",
   "url": "https://polymarket.com/event/dota2-yes-rise1-2026-12-27",
   "venues": {
@@ -39268,6 +39270,48 @@
    },
    "pmus": {
     "reason": "404 Client Error: Not Found for url: https://gateway.polymarket.us/v1/events/slug/dota2-yes-rise1-2026-12-27",
+    "status": "not_listed"
+   }
+  }
+ },
+ {
+  "alerted_at": "2026-12-27T14:07:07.668121+00:00",
+  "cid": "0x02eaa661e201325f7dd47d3314a43709ab000300000000000000000000000000",
+  "delay_s": 83,
+  "elite_n": 73,
+  "elite_price": 0.16,
+  "elite_roi": 0.328,
+  "elite_ts": "2026-12-27T14:05:44+00:00",
+  "elite_usd": 540.0,
+  "elite_wallets": [
+   "0x0346afae2603313d2bbee96b628536c8cbe352a5"
+  ],
+  "event_title": "Coventry City FC vs. Chelsea FC",
+  "fill_price": 0.07,
+  "fill_usd_available": 306.03,
+  "grade": "B",
+  "id": "0x02eaa661-0-1798380427",
+  "idx": 0,
+  "market_type": "moneyline",
+  "pick": "Coventry City FC to win",
+  "pnl_100": null,
+  "result": null,
+  "source": "live",
+  "sport": "epl",
+  "url": "https://polymarket.com/event/epl-cov-che-2026-12-27",
+  "venues": {
+   "kalshi": {
+    "ask": 0.07,
+    "ask_size": 5247.25,
+    "fee": 0.0046,
+    "side": "yes",
+    "status": "ok",
+    "team": "Coventry",
+    "ticker": "KXEPLGAME-26DEC27COVCFC-COV",
+    "url": "https://kalshi.com/markets/kxeplgame"
+   },
+   "pmus": {
+    "reason": "404 Client Error: Not Found for url: https://gateway.polymarket.us/v1/events/slug/epl-cov-che-2026-12-27",
     "status": "not_listed"
    }
   }
