@@ -1,18 +1,18 @@
 # Sharp Tracker: graded record
 
-Updated 2026-12-27 16:50 UTC. Every alert is logged at the price when it fired and graded automatically, losses included. CLV = price at game start minus alert price; consistently positive CLV is the strongest sign of real edge.
+Updated 2026-12-27 17:00 UTC. Every alert is logged at the price when it fired and graded automatically, losses included. CLV = price at game start minus alert price; consistently positive CLV is the strongest sign of real edge.
 
 ## Overall
 | | Record | Units ($100 = 1u) | ROI | Avg CLV | Beat close | Pending |
 |---|---|---|---|---|---|---|
-| All alerts | 158-141 | +4.99u | +1.7% | -0.1¢ | 36% | 20 |
+| All alerts | 158-142 | +3.99u | +1.3% | -0.1¢ | 36% | 20 |
 
 ## By signal
 | | Record | Units ($100 = 1u) | ROI | Avg CLV | Beat close | Pending |
 |---|---|---|---|---|---|---|
 | CONSENSUS | 5-5 | -1.90u | -19.0% | +0.4¢ | 30% | 0 |
 | ELITE | 0-3 | -3.00u | -100.0% | -1.3¢ | 33% | 0 |
-| ELITE_CONSENSUS | 153-133 | +9.89u | +3.5% | -0.1¢ | 36% | 20 |
+| ELITE_CONSENSUS | 153-134 | +8.89u | +3.1% | -0.1¢ | 36% | 20 |
 
 ## By sport
 | | Record | Units ($100 = 1u) | ROI | Avg CLV | Beat close | Pending |
@@ -21,14 +21,15 @@ Updated 2026-12-27 16:50 UTC. Every alert is logged at the price when it fired a
 | CBB | 3-3 | -0.09u | -1.5% | +1.0¢ | 33% | 0 |
 | CFB | 1-0 | +1.60u | +159.7% | +4.0¢ | 100% | 0 |
 | DOTA2 | 1-4 | -3.54u | -70.8% | -0.2¢ | 0% | 0 |
-| EPL | 12-9 | -0.78u | -3.7% | +0.6¢ | 48% | 4 |
+| EPL | 12-10 | -1.78u | -8.1% | +0.5¢ | 46% | 3 |
 | NBA | 95-77 | +14.33u | +8.3% | -0.1¢ | 43% | 3 |
-| NFL | 24-28 | -7.19u | -13.8% | +0.1¢ | 29% | 13 |
+| NFL | 24-28 | -7.19u | -13.8% | +0.1¢ | 29% | 14 |
 | NHL | 21-20 | -0.30u | -0.7% | -0.6¢ | 12% | 0 |
 
 ## Last 50 alerts
 | Alerted (UTC) | Sport | Pick | Entry | Close | Books fair | Sharps | Result |
 |---|---|---|---|---|---|---|---|
+| 2026-12-27 17:00 | NFL | [Patriots +3.5: Patriots vs. Jets](https://polymarket.com/event/nfl-ne-nyj-2026-12-27) | 0.57 | 0.57 | – | 5 / $3,978 | pending |
 | 2026-12-27 16:50 | NFL | [Chargers -4.5: Chargers vs. Dolphins](https://polymarket.com/event/nfl-lac-mia-2026-12-27) | 0.48 | 0.48 | – | 5 / $32,461 | pending |
 | 2026-12-27 16:20 | NBA | [Rockets -16.5: Thunder vs. Rockets](https://polymarket.com/event/nba-okc-hou-2026-12-27) | 0.53 | 0.52 | – | 3 / $5,274 | pending |
 | 2026-12-27 15:50 | NBA | [Cavaliers: Wizards vs. Cavaliers](https://polymarket.com/event/nba-was-cle-2026-12-27) | 0.80 | 0.80 | 80% | 4 / $2,180 | pending |
@@ -41,14 +42,14 @@ Updated 2026-12-27 16:50 UTC. Every alert is logged at the price when it fired a
 | 2026-12-27 14:00 | EPL | [Under 3.5: Manchester United FC vs. Nottingham Forest FC - More Markets](https://polymarket.com/event/epl-mun-not-2026-12-27-more-markets) | 0.64 | 0.62 | – | 3 / $3,402 | pending |
 | 2026-12-27 13:30 | NFL | [Under 48.5: 49ers vs. Chiefs](https://polymarket.com/event/nfl-sf-kc-2026-12-27) | 0.54 | 0.54 | – | 3 / $140,353 | pending |
 | 2026-12-27 13:20 | NFL | [Ravens: Browns vs. Ravens](https://polymarket.com/event/nfl-cle-bal-2026-12-27) | 0.59 | 0.59 | 60% | 3 / $14,345 | pending |
-| 2026-12-27 10:40 | EPL | [Coventry City FC +1.5: Coventry City FC vs. Chelsea FC - More Markets](https://polymarket.com/event/epl-cov-che-2026-12-27-more-markets) | 0.65 | 0.64 | – | 6 / $11,381 | pending |
+| 2026-12-27 10:40 | EPL | [Coventry City FC +1.5: Coventry City FC vs. Chelsea FC - More Markets](https://polymarket.com/event/epl-cov-che-2026-12-27-more-markets) | 0.65 | 0.64 | – | 6 / $11,381 | LOSS (-100) |
 | 2026-12-27 09:50 | NFL | [Chiefs +2.5: 49ers vs. Chiefs](https://polymarket.com/event/nfl-sf-kc-2026-12-27) | 0.47 | 0.48 | – | 4 / $3,241 | pending |
 | 2026-12-27 08:40 | EPL | [Nottingham Forest FC +1.5: Manchester United FC vs. Nottingham Forest FC - More Markets](https://polymarket.com/event/epl-mun-not-2026-12-27-more-markets) | 0.74 | 0.72 | – | 5 / $11,108 | pending |
 | 2026-12-27 07:20 | NFL | [Under 54.5: Jaguars vs. Cowboys](https://polymarket.com/event/nfl-jax-dal-2026-12-28) | 0.48 | 0.46 | – | 5 / $4,420 | pending |
 | 2026-12-27 06:50 | NFL | [Browns +2.5: Browns vs. Ravens](https://polymarket.com/event/nfl-cle-bal-2026-12-27) | 0.45 | 0.45 | – | 3 / $23,954 | pending |
 | 2026-12-27 04:50 | NFL | [Jets: Patriots vs. Jets](https://polymarket.com/event/nfl-ne-nyj-2026-12-27) | 0.56 | 0.56 | 57% | 4 / $304,179 | pending |
 | 2026-12-27 03:40 | NFL | [Under 44.5: Cardinals vs. Saints](https://polymarket.com/event/nfl-ari-no-2026-12-27) | 0.51 | 0.53 | – | 3 / $4,124 | pending |
-| 2026-12-27 01:30 | NFL | [Cardinals +14.5: Cardinals vs. Saints](https://polymarket.com/event/nfl-ari-no-2026-12-27) | 0.76 | 0.71 | – | 4 / $16,478 | pending |
+| 2026-12-27 01:30 | NFL | [Cardinals +14.5: Cardinals vs. Saints](https://polymarket.com/event/nfl-ari-no-2026-12-27) | 0.76 | 0.70 | – | 4 / $16,478 | pending |
 | 2026-12-26 23:30 | NBA | [Magic -4.5: Raptors vs. Magic](https://polymarket.com/event/nba-tor-orl-2026-12-26) | 0.49 | 0.48 | – | 6 / $6,891 | WIN (+102) |
 | 2026-12-26 23:20 | NBA | [Grizzlies -9.5: Grizzlies vs. Clippers](https://polymarket.com/event/nba-mem-lac-2026-12-26) | 0.48 | 0.52 | – | 4 / $15,182 | WIN (+106) |
 | 2026-12-26 22:50 | NHL | [Under 5.5: Toronto Maple Leafs vs. Montreal Canadiens](https://polymarket.com/event/nhl-tor-mon-2026-12-26) | 0.41 | 0.41 | – | 5 / $5,444 | WIN (+141) |
@@ -78,4 +79,3 @@ Updated 2026-12-27 16:50 UTC. Every alert is logged at the price when it fired a
 | 2026-12-25 23:50 | NFL | [Rams +10.5: Rams vs. Seahawks](https://polymarket.com/event/nfl-la-sea-2026-12-26) | 0.73 | 0.73 | – | 3 / $9,134 | WIN (+36) |
 | 2026-12-25 23:20 | NBA | [Under 225.5: Thunder vs. Timberwolves](https://polymarket.com/event/nba-okc-min-2026-12-25) | 0.56 | 0.55 | – | 3 / $3,065 | WIN (+80) |
 | 2026-12-25 21:20 | NFL | [Over 54.5: Bills vs. Broncos](https://polymarket.com/event/nfl-buf-den-2026-12-25) | 0.45 | 0.45 | – | 5 / $18,292 | LOSS (-100) |
-| 2026-12-25 21:10 | NFL | [Broncos +2.5: Bills vs. Broncos](https://polymarket.com/event/nfl-buf-den-2026-12-25) | 0.46 | 0.46 | – | 3 / $70,688 | LOSS (-100) |
