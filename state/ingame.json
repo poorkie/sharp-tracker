@@ -38925,9 +38925,9 @@
   }
  },
  {
-  "alerted_at": "2026-12-27T12:20:41.425103+00:00",
+  "alerted_at": "2026-12-27T12:20:12.086900+00:00",
   "cid": "0x01271c9a970c8fb483ba766735b0988dd3000000000000000000000000000000",
-  "delay_s": 130,
+  "delay_s": 101,
   "elite_n": 564,
   "elite_price": 0.45,
   "elite_roi": 0.5393,
@@ -38937,21 +38937,23 @@
    "0x52b7fc8a97df5f18974c06a83909f60c81010aa1"
   ],
   "event_title": "Dota 2: Zero Tenacity vs MODUS (BO3) - CIS Battle Playoffs",
-  "fill_price": 0.47,
-  "fill_usd_available": 76.9,
+  "fill_price": 0.5,
+  "fill_usd_available": 323.5,
   "grade": "B",
-  "id": "0x01271c9a-1-1798374041",
+  "id": "0x01271c9a-1-1798374012",
   "idx": 1,
   "market_type": "child_moneyline",
   "pick": "MODUS (Map 2)",
   "pnl_100": null,
+  "replaced_scan_fill": 0.47,
   "result": null,
+  "source": "live",
   "sport": "dota2",
   "url": "https://polymarket.com/event/dota2-z10-modus-2026-12-27",
   "venues": {
    "kalshi": {
-    "ask": 0.48,
-    "ask_size": 67.0,
+    "ask": 0.51,
+    "ask_size": 371.0,
     "fee": 0.0175,
     "status": "ok",
     "team": "MODUS",
@@ -38967,6 +38969,46 @@
     "side": 1,
     "status": "ok",
     "url": "https://polymarket.us/event/dota2-z10-modus-2026-12-27"
+   }
+  }
+ },
+ {
+  "alerted_at": "2026-12-27T12:30:25.873285+00:00",
+  "cid": "0x01562ab23d39b52e13863c30547c5dc69a000000000000000000000000000000",
+  "delay_s": 612,
+  "elite_n": 551,
+  "elite_price": 0.939,
+  "elite_roi": 0.2381,
+  "elite_ts": "2026-12-27T12:20:13+00:00",
+  "elite_usd": 298.63,
+  "elite_wallets": [
+   "0xce42b95fbb42774924263e8cb9cf6a97d9309090"
+  ],
+  "event_title": "Dota 2: Xtreme Gaming vs Team Tidebound (BO5) - ESL Challenger China Playoffs",
+  "fill_price": 0.934,
+  "fill_usd_available": 18.68,
+  "grade": "B",
+  "id": "0x01562ab2-0-1798374625",
+  "idx": 0,
+  "market_type": "moneyline",
+  "pick": "Xtreme Gaming",
+  "pnl_100": null,
+  "result": null,
+  "sport": "dota2",
+  "url": "https://polymarket.com/event/dota2-xtreme-tt2-2026-12-27",
+  "venues": {
+   "kalshi": {
+    "ask": 0.97,
+    "ask_size": 6.47,
+    "fee": 0.002,
+    "status": "ok",
+    "team": "Xtreme Gaming",
+    "ticker": "KXDOTA2GAME-26DEC270400TTXTREME-XTREME",
+    "url": "https://kalshi.com/markets/kxdota2game"
+   },
+   "pmus": {
+    "reason": "404 Client Error: Not Found for url: https://gateway.polymarket.us/v1/events/slug/dota2-xtreme-tt2-2026-12-27",
+    "status": "not_listed"
    }
   }
  }
