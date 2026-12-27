@@ -38366,9 +38366,9 @@
   "idx": 0,
   "market_type": "moneyline",
   "pick": "Toronto Maple Leafs",
-  "pnl_100": null,
+  "pnl_100": -100.0,
   "replaced_scan_fill": 0.46,
-  "result": null,
+  "result": "LOSS",
   "source": "live",
   "sport": "nhl",
   "url": "https://polymarket.com/event/nhl-tor-mon-2026-12-26",
@@ -38377,6 +38377,7 @@
     "ask": 0.47,
     "ask_size": 2260.39,
     "fee": 0.0174,
+    "pnl_100": -100.0,
     "status": "ok",
     "team": "Toronto",
     "ticker": "KXNHLGAME-26DEC26TORMTL-TOR",
@@ -38386,6 +38387,7 @@
     "ask": 0.47,
     "fee": 0.0237,
     "market": "aec-nhl-tor-mon-2026-12-26",
+    "pnl_100": -100.0,
     "raw_ask": 0.47,
     "raw_bid": 0.46,
     "side": 0,
@@ -38595,6 +38597,47 @@
     "side": 1,
     "status": "ok",
     "url": "https://polymarket.us/event/nhl-nj-buf-2026-12-26"
+   }
+  }
+ },
+ {
+  "alerted_at": "2026-12-27T03:16:35.591132+00:00",
+  "cid": "0x01f169cf81b52419c421da804d1316b4d7000000000000000000000000000000",
+  "delay_s": 247,
+  "elite_n": 173,
+  "elite_price": 0.4,
+  "elite_roi": 0.5025,
+  "elite_ts": "2026-12-27T03:12:28+00:00",
+  "elite_usd": 768.51,
+  "elite_wallets": [
+   "0x0d6a1ada6d7ff785ab4b7263d9ce8e2baa85aa98"
+  ],
+  "event_title": "Vancouver Canucks vs. Calgary Flames",
+  "fill_price": 0.4,
+  "fill_usd_available": 1567.88,
+  "grade": "B",
+  "id": "0x01f169cf-0-1798341395",
+  "idx": 0,
+  "market_type": "moneyline",
+  "pick": "Vancouver Canucks",
+  "pnl_100": null,
+  "result": null,
+  "source": "live",
+  "sport": "nhl",
+  "url": "https://polymarket.com/event/nhl-van-cal-2026-12-26",
+  "venues": {
+   "kalshi": {
+    "ask": 0.4,
+    "ask_size": 3408.09,
+    "fee": 0.0168,
+    "status": "ok",
+    "team": "Vancouver",
+    "ticker": "KXNHLGAME-26DEC26VANCGY-VAN",
+    "url": "https://kalshi.com/markets/kxnhlgame"
+   },
+   "pmus": {
+    "reason": "404 Client Error: Not Found for url: https://gateway.polymarket.us/v1/events/slug/nhl-van-cal-2026-12-26",
+    "status": "not_listed"
    }
   }
  }
