@@ -18190,7 +18190,7 @@
     "prob": 0.6139
    }
   ],
-  "close_price": 0.575,
+  "close_price": 0.565,
   "clv": null,
   "condition_id": "0x015d6fefa2235c13a58b6881921d4dba8b000000000000000000000000000000",
   "entry_price": 0.575,
@@ -18200,6 +18200,14 @@
   "grade_why": [],
   "id": "0x015d6fef-1-1798403424",
   "kind": "ELITE_CONSENSUS",
+  "lock": {
+   "at": "2026-12-27T20:50:21.642721+00:00",
+   "late": false,
+   "price": 0.565,
+   "reason": "Elite still in",
+   "rule": 2,
+   "verdict": "PLAY"
+  },
   "market_type": "moneyline",
   "max_prob": 0.617,
   "n_people": 4,
@@ -18212,5 +18220,32 @@
   "sharp_usd": 8465.68,
   "sport": "nfl",
   "url": "https://polymarket.com/event/nfl-ten-lv-2026-12-27"
+ },
+ {
+  "alerted_at": "2026-12-27T20:50:21.642721+00:00",
+  "book_fair": null,
+  "books": [],
+  "close_price": 0.54,
+  "clv": null,
+  "condition_id": "0x019dd194f235317ffe6de9fbcb596e7828000000000000000000000000000000",
+  "entry_price": 0.54,
+  "event_title": "Hawks vs. Spurs",
+  "game_start": "2026-12-28T00:00:00+00:00",
+  "grade": "A",
+  "grade_why": [],
+  "id": "0x019dd194-0-1798404621",
+  "kind": "ELITE_CONSENSUS",
+  "market_type": "spreads",
+  "max_prob": 0.5789,
+  "n_people": 3,
+  "n_wallets": 5,
+  "outcome": "Spurs -3.5",
+  "outcome_index": 0,
+  "pnl_100": null,
+  "question": "Spread: Spurs (-3.5)",
+  "result": null,
+  "sharp_usd": 12762.33,
+  "sport": "nba",
+  "url": "https://polymarket.com/event/nba-atl-sas-2026-12-27"
  }
 ]
