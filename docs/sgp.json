@@ -1,24 +1,24 @@
 {
- "updated": "2026-12-27T16:32:11.782280+00:00",
- "scanned_at": "2026-12-27T16:32:11.782280+00:00",
+ "updated": "2026-12-27T22:12:29.147043+00:00",
+ "scanned_at": "2026-12-27T22:12:29.147043+00:00",
  "record": {
-  "n": 23,
-  "w": 8,
-  "l": 15,
-  "units": 5.01,
-  "roi": 0.218,
-  "expected_w": 7.13,
-  "pending": 11
+  "n": 33,
+  "w": 9,
+  "l": 24,
+  "units": -1.53,
+  "roi": -0.0463,
+  "expected_w": 10.18,
+  "pending": 5
  },
  "by_cat": {
   "opp": {
-   "n": 3,
+   "n": 5,
    "w": 0,
-   "l": 3,
-   "units": -3.0,
+   "l": 5,
+   "units": -5.0,
    "roi": -1.0,
-   "expected_w": 0.74,
-   "pending": 2
+   "expected_w": 1.24,
+   "pending": 0
   },
   "own1": {
    "n": 1,
@@ -27,380 +27,557 @@
    "units": 2.77,
    "roi": 2.7736,
    "expected_w": 0.32,
-   "pending": 0
-  },
-  "own2": {
-   "n": 9,
-   "w": 2,
-   "l": 7,
-   "units": -2.54,
-   "roi": -0.2819,
-   "expected_w": 3.0,
-   "pending": 4
-  },
-  "own3": {
-   "n": 2,
-   "w": 1,
-   "l": 1,
-   "units": 1.6,
-   "roi": 0.7986,
-   "expected_w": 0.59,
    "pending": 1
   },
+  "own2": {
+   "n": 13,
+   "w": 3,
+   "l": 10,
+   "units": -3.08,
+   "roi": -0.2367,
+   "expected_w": 4.32,
+   "pending": 2
+  },
+  "own3": {
+   "n": 3,
+   "w": 1,
+   "l": 2,
+   "units": 0.6,
+   "roi": 0.199,
+   "expected_w": 0.89,
+   "pending": 0
+  },
   "own4": {
-   "n": 8,
+   "n": 11,
    "w": 4,
-   "l": 4,
-   "units": 6.18,
-   "roi": 0.7725,
-   "expected_w": 2.48,
-   "pending": 4
+   "l": 7,
+   "units": 3.18,
+   "roi": 0.2891,
+   "expected_w": 3.4,
+   "pending": 2
   }
  },
  "open": [
   {
-   "id": "8fd00347b6-spencer rattler-239.5-jordyn tyson-38.5",
-   "event_id": "8fd00347b6d77ce384d83cba814430d7",
-   "game": "Arizona Cardinals @ New Orleans Saints",
-   "start": "2026-12-27T18:00:00Z",
-   "sport": "nfl",
-   "cat": "own2",
-   "legs": [
-    {
-     "player": "Spencer Rattler",
-     "market": "player_pass_yds",
-     "line": 239.5,
-     "fair": 0.5
-    },
-    {
-     "player": "Jordyn Tyson",
-     "market": "player_reception_yds",
-     "line": 38.5,
-     "fair": 0.4967,
-     "team": "New Orleans Saints"
-    }
-   ],
-   "price": 0.289,
-   "fair_joint": 0.3301,
-   "phi": 0.327,
-   "novig_ratio": 1.164,
-   "true_ratio": 1.329,
-   "ev": 0.1423,
-   "found_at": "2026-12-27T16:32:11.782280+00:00",
-   "result": null
-  },
-  {
-   "id": "0f23afce92-jacoby brissett-228.5-mark andrews-23.5",
-   "event_id": "0f23afce92c2f0af28973c0a7533763e",
-   "game": "Cleveland Browns @ Baltimore Ravens",
-   "start": "2026-12-27T18:00:00Z",
-   "sport": "nfl",
-   "cat": "own3",
-   "legs": [
-    {
-     "player": "Jacoby Brissett",
-     "market": "player_pass_yds",
-     "line": 228.5,
-     "fair": 0.4922
-    },
-    {
-     "player": "Mark Andrews",
-     "market": "player_reception_yds",
-     "line": 23.5,
-     "fair": 0.4984,
-     "team": "Baltimore Ravens"
-    }
-   ],
-   "price": 0.27,
-   "fair_joint": 0.2982,
-   "phi": 0.2115,
-   "novig_ratio": 1.101,
-   "true_ratio": 1.216,
-   "ev": 0.1044,
-   "found_at": "2026-12-27T16:32:11.782280+00:00",
-   "result": null
-  },
-  {
-   "id": "fe2eb511d4-malik willis-188.5-greg dulcich-29.5",
-   "event_id": "fe2eb511d4c2da3a8e88b85b4f4e9f7e",
-   "game": "Los Angeles Chargers @ Miami Dolphins",
-   "start": "2026-12-27T18:00:00Z",
-   "sport": "nfl",
-   "cat": "own2",
-   "legs": [
-    {
-     "player": "Malik Willis",
-     "market": "player_pass_yds",
-     "line": 188.5,
-     "fair": 0.5
-    },
-    {
-     "player": "Greg Dulcich",
-     "market": "player_reception_yds",
-     "line": 29.5,
-     "fair": 0.4992,
-     "team": "Miami Dolphins"
-    }
-   ],
-   "price": 0.301,
-   "fair_joint": 0.3314,
-   "phi": 0.327,
-   "novig_ratio": 1.206,
-   "true_ratio": 1.328,
-   "ev": 0.1008,
-   "found_at": "2026-12-27T16:32:11.782280+00:00",
-   "result": null
-  },
-  {
-   "id": "0f23afce92-jacoby brissett-228.5-jakobi lane-39.5",
-   "event_id": "0f23afce92c2f0af28973c0a7533763e",
-   "game": "Cleveland Browns @ Baltimore Ravens",
-   "start": "2026-12-27T18:00:00Z",
-   "sport": "nfl",
-   "cat": "own2",
-   "legs": [
-    {
-     "player": "Jacoby Brissett",
-     "market": "player_pass_yds",
-     "line": 228.5,
-     "fair": 0.4922
-    },
-    {
-     "player": "Ja'Kobi Lane",
-     "market": "player_reception_yds",
-     "line": 39.5,
-     "fair": 0.5026,
-     "team": "Baltimore Ravens"
-    }
-   ],
-   "price": 0.305,
-   "fair_joint": 0.3291,
-   "phi": 0.327,
-   "novig_ratio": 1.233,
-   "true_ratio": 1.33,
-   "ev": 0.0791,
-   "found_at": "2026-12-27T16:32:11.782280+00:00",
-   "result": null
-  },
-  {
-   "id": "8fd00347b6-spencer rattler-239.5-devaughn vele-26.5",
-   "event_id": "8fd00347b6d77ce384d83cba814430d7",
-   "game": "Arizona Cardinals @ New Orleans Saints",
-   "start": "2026-12-27T18:00:00Z",
+   "id": "b1c4ec04c3-dak prescott-266.5-brevyn spann ford-17.5",
+   "event_id": "b1c4ec04c3398a9efa25492000858384",
+   "game": "Jacksonville Jaguars @ Dallas Cowboys",
+   "start": "2026-12-28T01:20:00Z",
    "sport": "nfl",
    "cat": "own4",
    "legs": [
     {
-     "player": "Spencer Rattler",
+     "player": "Dak Prescott",
      "market": "player_pass_yds",
-     "line": 239.5,
-     "fair": 0.5
+     "line": 266.5,
+     "fair": 0.5056
     },
     {
-     "player": "Devaughn Vele",
+     "player": "Brevyn Spann-Ford",
      "market": "player_reception_yds",
-     "line": 26.5,
-     "fair": 0.5009,
-     "team": "New Orleans Saints"
+     "line": 17.5,
+     "fair": 0.4978,
+     "team": "Dallas Cowboys"
     }
    ],
-   "price": 0.286,
-   "fair_joint": 0.3085,
-   "phi": 0.2322,
-   "novig_ratio": 1.142,
-   "true_ratio": 1.232,
-   "ev": 0.0786,
-   "found_at": "2026-12-27T16:32:11.782280+00:00",
+   "price": 0.274,
+   "fair_joint": 0.3154,
+   "phi": 0.2548,
+   "novig_ratio": 1.089,
+   "true_ratio": 1.253,
+   "ev": 0.151,
+   "found_at": "2026-12-27T22:12:29.147043+00:00",
    "result": null
   },
   {
-   "id": "0f23afce92-jacoby brissett-228.5-elijah sarratt-9.5",
-   "event_id": "0f23afce92c2f0af28973c0a7533763e",
-   "game": "Cleveland Browns @ Baltimore Ravens",
-   "start": "2026-12-27T18:00:00Z",
+   "id": "b1c4ec04c3-trevor lawrence-257.5-josh cameron-16.5",
+   "event_id": "b1c4ec04c3398a9efa25492000858384",
+   "game": "Jacksonville Jaguars @ Dallas Cowboys",
+   "start": "2026-12-28T01:20:00Z",
    "sport": "nfl",
    "cat": "own4",
    "legs": [
     {
-     "player": "Jacoby Brissett",
+     "player": "Trevor Lawrence",
      "market": "player_pass_yds",
-     "line": 228.5,
-     "fair": 0.4922
+     "line": 257.5,
+     "fair": 0.5096
     },
     {
-     "player": "Elijah Sarratt",
+     "player": "Josh Cameron",
      "market": "player_reception_yds",
-     "line": 9.5,
-     "fair": 0.5002,
-     "team": "Baltimore Ravens"
+     "line": 16.5,
+     "fair": 0.4981,
+     "team": "Jacksonville Jaguars"
     }
    ],
    "price": 0.284,
-   "fair_joint": 0.3043,
-   "phi": 0.2322,
-   "novig_ratio": 1.153,
-   "true_ratio": 1.236,
-   "ev": 0.0714,
-   "found_at": "2026-12-27T16:32:11.782280+00:00",
+   "fair_joint": 0.3175,
+   "phi": 0.2548,
+   "novig_ratio": 1.119,
+   "true_ratio": 1.251,
+   "ev": 0.118,
+   "found_at": "2026-12-27T22:12:29.147043+00:00",
    "result": null
   },
   {
-   "id": "8fd00347b6-spencer rattler-239.5-trey mcbride-61.5",
-   "event_id": "8fd00347b6d77ce384d83cba814430d7",
-   "game": "Arizona Cardinals @ New Orleans Saints",
-   "start": "2026-12-27T18:00:00Z",
-   "sport": "nfl",
-   "cat": "opp",
-   "legs": [
-    {
-     "player": "Spencer Rattler",
-     "market": "player_pass_yds",
-     "line": 239.5,
-     "fair": 0.5
-    },
-    {
-     "player": "Trey McBride",
-     "market": "player_reception_yds",
-     "line": 61.5,
-     "fair": 0.5006,
-     "team": "Arizona Cardinals"
-    }
-   ],
-   "price": 0.236,
-   "fair_joint": 0.2496,
-   "phi": -0.0029,
-   "novig_ratio": 0.943,
-   "true_ratio": 0.997,
-   "ev": 0.0575,
-   "found_at": "2026-12-27T16:32:11.782280+00:00",
-   "result": null
-  },
-  {
-   "id": "fe2eb511d4-malik willis-188.5-quentin johnston-45.5",
-   "event_id": "fe2eb511d4c2da3a8e88b85b4f4e9f7e",
-   "game": "Los Angeles Chargers @ Miami Dolphins",
-   "start": "2026-12-27T18:00:00Z",
-   "sport": "nfl",
-   "cat": "opp",
-   "legs": [
-    {
-     "player": "Malik Willis",
-     "market": "player_pass_yds",
-     "line": 188.5,
-     "fair": 0.5
-    },
-    {
-     "player": "Quentin Johnston",
-     "market": "player_reception_yds",
-     "line": 45.5,
-     "fair": 0.5004,
-     "team": "Los Angeles Chargers"
-    }
-   ],
-   "price": 0.236,
-   "fair_joint": 0.2495,
-   "phi": -0.0029,
-   "novig_ratio": 0.943,
-   "true_ratio": 0.997,
-   "ev": 0.0571,
-   "found_at": "2026-12-27T16:32:11.782280+00:00",
-   "result": null
-  },
-  {
-   "id": "fe2eb511d4-justin herbert-224.5-charlie kolar-15.5",
-   "event_id": "fe2eb511d4c2da3a8e88b85b4f4e9f7e",
-   "game": "Los Angeles Chargers @ Miami Dolphins",
-   "start": "2026-12-27T18:00:00Z",
-   "sport": "nfl",
-   "cat": "own4",
-   "legs": [
-    {
-     "player": "Justin Herbert",
-     "market": "player_pass_yds",
-     "line": 224.5,
-     "fair": 0.5
-    },
-    {
-     "player": "Charlie Kolar",
-     "market": "player_reception_yds",
-     "line": 15.5,
-     "fair": 0.5021,
-     "team": "Los Angeles Chargers"
-    }
-   ],
-   "price": 0.293,
-   "fair_joint": 0.3091,
-   "phi": 0.2322,
-   "novig_ratio": 1.167,
-   "true_ratio": 1.231,
-   "ev": 0.055,
-   "found_at": "2026-12-27T16:32:11.782280+00:00",
-   "result": null
-  },
-  {
-   "id": "74cb0e112d-bryce young-228.5-mitchell evans-14.5",
-   "event_id": "74cb0e112d069cdbda1671ae85531f43",
-   "game": "Carolina Panthers @ Pittsburgh Steelers",
-   "start": "2026-12-27T18:00:00Z",
-   "sport": "nfl",
-   "cat": "own4",
-   "legs": [
-    {
-     "player": "Bryce Young",
-     "market": "player_pass_yds",
-     "line": 228.5,
-     "fair": 0.5106
-    },
-    {
-     "player": "Mitchell Evans",
-     "market": "player_reception_yds",
-     "line": 14.5,
-     "fair": 0.5037,
-     "team": "Carolina Panthers"
-    }
-   ],
-   "price": 0.3,
-   "fair_joint": 0.3152,
-   "phi": 0.2322,
-   "novig_ratio": 1.166,
-   "true_ratio": 1.226,
-   "ev": 0.0507,
-   "found_at": "2026-12-27T16:32:11.782280+00:00",
-   "result": null
-  },
-  {
-   "id": "fe2eb511d4-justin herbert-224.5-quentin johnston-45.5",
-   "event_id": "fe2eb511d4c2da3a8e88b85b4f4e9f7e",
-   "game": "Los Angeles Chargers @ Miami Dolphins",
-   "start": "2026-12-27T18:00:00Z",
+   "id": "b1c4ec04c3-dak prescott-266.5-george pickens-72.5",
+   "event_id": "b1c4ec04c3398a9efa25492000858384",
+   "game": "Jacksonville Jaguars @ Dallas Cowboys",
+   "start": "2026-12-28T01:20:00Z",
    "sport": "nfl",
    "cat": "own2",
    "legs": [
     {
-     "player": "Justin Herbert",
+     "player": "Dak Prescott",
      "market": "player_pass_yds",
-     "line": 224.5,
-     "fair": 0.5
+     "line": 266.5,
+     "fair": 0.5056
     },
     {
-     "player": "Quentin Johnston",
+     "player": "George Pickens",
      "market": "player_reception_yds",
-     "line": 45.5,
-     "fair": 0.5004,
-     "team": "Los Angeles Chargers"
+     "line": 72.5,
+     "fair": 0.4995,
+     "team": "Dallas Cowboys"
     }
    ],
-   "price": 0.316,
-   "fair_joint": 0.332,
-   "phi": 0.327,
-   "novig_ratio": 1.263,
-   "true_ratio": 1.327,
-   "ev": 0.0505,
-   "found_at": "2026-12-27T16:32:11.782280+00:00",
+   "price": 0.301,
+   "fair_joint": 0.3298,
+   "phi": 0.3092,
+   "novig_ratio": 1.192,
+   "true_ratio": 1.306,
+   "ev": 0.0958,
+   "found_at": "2026-12-27T22:12:29.147043+00:00",
+   "result": null
+  },
+  {
+   "id": "b1c4ec04c3-trevor lawrence-257.5-jakobi meyers-47.5",
+   "event_id": "b1c4ec04c3398a9efa25492000858384",
+   "game": "Jacksonville Jaguars @ Dallas Cowboys",
+   "start": "2026-12-28T01:20:00Z",
+   "sport": "nfl",
+   "cat": "own2",
+   "legs": [
+    {
+     "player": "Trevor Lawrence",
+     "market": "player_pass_yds",
+     "line": 257.5,
+     "fair": 0.5096
+    },
+    {
+     "player": "Jakobi Meyers",
+     "market": "player_reception_yds",
+     "line": 47.5,
+     "fair": 0.4996,
+     "team": "Jacksonville Jaguars"
+    }
+   ],
+   "price": 0.308,
+   "fair_joint": 0.3319,
+   "phi": 0.3092,
+   "novig_ratio": 1.21,
+   "true_ratio": 1.304,
+   "ev": 0.0775,
+   "found_at": "2026-12-27T22:12:29.147043+00:00",
+   "result": null
+  },
+  {
+   "id": "b1c4ec04c3-dak prescott-266.5-ceedee lamb-85.5",
+   "event_id": "b1c4ec04c3398a9efa25492000858384",
+   "game": "Jacksonville Jaguars @ Dallas Cowboys",
+   "start": "2026-12-28T01:20:00Z",
+   "sport": "nfl",
+   "cat": "own1",
+   "legs": [
+    {
+     "player": "Dak Prescott",
+     "market": "player_pass_yds",
+     "line": 266.5,
+     "fair": 0.5056
+    },
+    {
+     "player": "CeeDee Lamb",
+     "market": "player_reception_yds",
+     "line": 85.5,
+     "fair": 0.5024,
+     "team": "Dallas Cowboys"
+    }
+   ],
+   "price": 0.308,
+   "fair_joint": 0.3291,
+   "phi": 0.3004,
+   "novig_ratio": 1.213,
+   "true_ratio": 1.296,
+   "ev": 0.0685,
+   "found_at": "2026-12-27T22:12:29.147043+00:00",
    "result": null
   }
  ],
  "recent": [
+  {
+   "cat": "own2",
+   "ev": 0.0505,
+   "event_id": "fe2eb511d4c2da3a8e88b85b4f4e9f7e",
+   "fair_joint": 0.332,
+   "found_at": "2026-12-27T16:32:11.782280+00:00",
+   "game": "Los Angeles Chargers @ Miami Dolphins",
+   "id": "fe2eb511d4-justin herbert-224.5-quentin johnston-45.5",
+   "legs": [
+    {
+     "actual": 213.0,
+     "fair": 0.5,
+     "line": 224.5,
+     "market": "player_pass_yds",
+     "player": "Justin Herbert"
+    },
+    {
+     "actual": 34.0,
+     "fair": 0.5004,
+     "line": 45.5,
+     "market": "player_reception_yds",
+     "player": "Quentin Johnston",
+     "team": "Los Angeles Chargers"
+    }
+   ],
+   "novig_ratio": 1.263,
+   "phi": 0.327,
+   "price": 0.316,
+   "result": "LOSS",
+   "sport": "nfl",
+   "start": "2026-12-27T18:00:00Z",
+   "true_ratio": 1.327
+  },
+  {
+   "cat": "own4",
+   "ev": 0.0507,
+   "event_id": "74cb0e112d069cdbda1671ae85531f43",
+   "fair_joint": 0.3152,
+   "found_at": "2026-12-27T16:32:11.782280+00:00",
+   "game": "Carolina Panthers @ Pittsburgh Steelers",
+   "id": "74cb0e112d-bryce young-228.5-mitchell evans-14.5",
+   "legs": [
+    {
+     "actual": 172.0,
+     "fair": 0.5106,
+     "line": 228.5,
+     "market": "player_pass_yds",
+     "player": "Bryce Young"
+    },
+    {
+     "actual": "DNP",
+     "fair": 0.5037,
+     "line": 14.5,
+     "market": "player_reception_yds",
+     "player": "Mitchell Evans",
+     "team": "Carolina Panthers"
+    }
+   ],
+   "novig_ratio": 1.166,
+   "phi": 0.2322,
+   "price": 0.3,
+   "result": "VOID",
+   "sport": "nfl",
+   "start": "2026-12-27T18:00:00Z",
+   "true_ratio": 1.226
+  },
+  {
+   "cat": "own4",
+   "ev": 0.055,
+   "event_id": "fe2eb511d4c2da3a8e88b85b4f4e9f7e",
+   "fair_joint": 0.3091,
+   "found_at": "2026-12-27T16:32:11.782280+00:00",
+   "game": "Los Angeles Chargers @ Miami Dolphins",
+   "id": "fe2eb511d4-justin herbert-224.5-charlie kolar-15.5",
+   "legs": [
+    {
+     "actual": 213.0,
+     "fair": 0.5,
+     "line": 224.5,
+     "market": "player_pass_yds",
+     "player": "Justin Herbert"
+    },
+    {
+     "actual": 44.0,
+     "fair": 0.5021,
+     "line": 15.5,
+     "market": "player_reception_yds",
+     "player": "Charlie Kolar",
+     "team": "Los Angeles Chargers"
+    }
+   ],
+   "novig_ratio": 1.167,
+   "phi": 0.2322,
+   "price": 0.293,
+   "result": "LOSS",
+   "sport": "nfl",
+   "start": "2026-12-27T18:00:00Z",
+   "true_ratio": 1.231
+  },
+  {
+   "cat": "opp",
+   "ev": 0.0571,
+   "event_id": "fe2eb511d4c2da3a8e88b85b4f4e9f7e",
+   "fair_joint": 0.2495,
+   "found_at": "2026-12-27T16:32:11.782280+00:00",
+   "game": "Los Angeles Chargers @ Miami Dolphins",
+   "id": "fe2eb511d4-malik willis-188.5-quentin johnston-45.5",
+   "legs": [
+    {
+     "actual": 233.0,
+     "fair": 0.5,
+     "line": 188.5,
+     "market": "player_pass_yds",
+     "player": "Malik Willis"
+    },
+    {
+     "actual": 34.0,
+     "fair": 0.5004,
+     "line": 45.5,
+     "market": "player_reception_yds",
+     "player": "Quentin Johnston",
+     "team": "Los Angeles Chargers"
+    }
+   ],
+   "novig_ratio": 0.943,
+   "phi": -0.0029,
+   "price": 0.236,
+   "result": "LOSS",
+   "sport": "nfl",
+   "start": "2026-12-27T18:00:00Z",
+   "true_ratio": 0.997
+  },
+  {
+   "cat": "opp",
+   "ev": 0.0575,
+   "event_id": "8fd00347b6d77ce384d83cba814430d7",
+   "fair_joint": 0.2496,
+   "found_at": "2026-12-27T16:32:11.782280+00:00",
+   "game": "Arizona Cardinals @ New Orleans Saints",
+   "id": "8fd00347b6-spencer rattler-239.5-trey mcbride-61.5",
+   "legs": [
+    {
+     "actual": 293.0,
+     "fair": 0.5,
+     "line": 239.5,
+     "market": "player_pass_yds",
+     "player": "Spencer Rattler"
+    },
+    {
+     "actual": 22.0,
+     "fair": 0.5006,
+     "line": 61.5,
+     "market": "player_reception_yds",
+     "player": "Trey McBride",
+     "team": "Arizona Cardinals"
+    }
+   ],
+   "novig_ratio": 0.943,
+   "phi": -0.0029,
+   "price": 0.236,
+   "result": "LOSS",
+   "sport": "nfl",
+   "start": "2026-12-27T18:00:00Z",
+   "true_ratio": 0.997
+  },
+  {
+   "cat": "own4",
+   "ev": 0.0714,
+   "event_id": "0f23afce92c2f0af28973c0a7533763e",
+   "fair_joint": 0.3043,
+   "found_at": "2026-12-27T16:32:11.782280+00:00",
+   "game": "Cleveland Browns @ Baltimore Ravens",
+   "id": "0f23afce92-jacoby brissett-228.5-elijah sarratt-9.5",
+   "legs": [
+    {
+     "actual": 217.0,
+     "fair": 0.4922,
+     "line": 228.5,
+     "market": "player_pass_yds",
+     "player": "Jacoby Brissett"
+    },
+    {
+     "actual": 16.0,
+     "fair": 0.5002,
+     "line": 9.5,
+     "market": "player_reception_yds",
+     "player": "Elijah Sarratt",
+     "team": "Baltimore Ravens"
+    }
+   ],
+   "novig_ratio": 1.153,
+   "phi": 0.2322,
+   "price": 0.284,
+   "result": "LOSS",
+   "sport": "nfl",
+   "start": "2026-12-27T18:00:00Z",
+   "true_ratio": 1.236
+  },
+  {
+   "cat": "own4",
+   "ev": 0.0786,
+   "event_id": "8fd00347b6d77ce384d83cba814430d7",
+   "fair_joint": 0.3085,
+   "found_at": "2026-12-27T16:32:11.782280+00:00",
+   "game": "Arizona Cardinals @ New Orleans Saints",
+   "id": "8fd00347b6-spencer rattler-239.5-devaughn vele-26.5",
+   "legs": [
+    {
+     "actual": 293.0,
+     "fair": 0.5,
+     "line": 239.5,
+     "market": "player_pass_yds",
+     "player": "Spencer Rattler"
+    },
+    {
+     "actual": 16.0,
+     "fair": 0.5009,
+     "line": 26.5,
+     "market": "player_reception_yds",
+     "player": "Devaughn Vele",
+     "team": "New Orleans Saints"
+    }
+   ],
+   "novig_ratio": 1.142,
+   "phi": 0.2322,
+   "price": 0.286,
+   "result": "LOSS",
+   "sport": "nfl",
+   "start": "2026-12-27T18:00:00Z",
+   "true_ratio": 1.232
+  },
+  {
+   "cat": "own2",
+   "ev": 0.0791,
+   "event_id": "0f23afce92c2f0af28973c0a7533763e",
+   "fair_joint": 0.3291,
+   "found_at": "2026-12-27T16:32:11.782280+00:00",
+   "game": "Cleveland Browns @ Baltimore Ravens",
+   "id": "0f23afce92-jacoby brissett-228.5-jakobi lane-39.5",
+   "legs": [
+    {
+     "actual": 217.0,
+     "fair": 0.4922,
+     "line": 228.5,
+     "market": "player_pass_yds",
+     "player": "Jacoby Brissett"
+    },
+    {
+     "actual": 78.0,
+     "fair": 0.5026,
+     "line": 39.5,
+     "market": "player_reception_yds",
+     "player": "Ja'Kobi Lane",
+     "team": "Baltimore Ravens"
+    }
+   ],
+   "novig_ratio": 1.233,
+   "phi": 0.327,
+   "price": 0.305,
+   "result": "LOSS",
+   "sport": "nfl",
+   "start": "2026-12-27T18:00:00Z",
+   "true_ratio": 1.33
+  },
+  {
+   "cat": "own2",
+   "ev": 0.1008,
+   "event_id": "fe2eb511d4c2da3a8e88b85b4f4e9f7e",
+   "fair_joint": 0.3314,
+   "found_at": "2026-12-27T16:32:11.782280+00:00",
+   "game": "Los Angeles Chargers @ Miami Dolphins",
+   "id": "fe2eb511d4-malik willis-188.5-greg dulcich-29.5",
+   "legs": [
+    {
+     "actual": 233.0,
+     "fair": 0.5,
+     "line": 188.5,
+     "market": "player_pass_yds",
+     "player": "Malik Willis"
+    },
+    {
+     "actual": 6.0,
+     "fair": 0.4992,
+     "line": 29.5,
+     "market": "player_reception_yds",
+     "player": "Greg Dulcich",
+     "team": "Miami Dolphins"
+    }
+   ],
+   "novig_ratio": 1.206,
+   "phi": 0.327,
+   "price": 0.301,
+   "result": "LOSS",
+   "sport": "nfl",
+   "start": "2026-12-27T18:00:00Z",
+   "true_ratio": 1.328
+  },
+  {
+   "cat": "own3",
+   "ev": 0.1044,
+   "event_id": "0f23afce92c2f0af28973c0a7533763e",
+   "fair_joint": 0.2982,
+   "found_at": "2026-12-27T16:32:11.782280+00:00",
+   "game": "Cleveland Browns @ Baltimore Ravens",
+   "id": "0f23afce92-jacoby brissett-228.5-mark andrews-23.5",
+   "legs": [
+    {
+     "actual": 217.0,
+     "fair": 0.4922,
+     "line": 228.5,
+     "market": "player_pass_yds",
+     "player": "Jacoby Brissett"
+    },
+    {
+     "actual": 39.0,
+     "fair": 0.4984,
+     "line": 23.5,
+     "market": "player_reception_yds",
+     "player": "Mark Andrews",
+     "team": "Baltimore Ravens"
+    }
+   ],
+   "novig_ratio": 1.101,
+   "phi": 0.2115,
+   "price": 0.27,
+   "result": "LOSS",
+   "sport": "nfl",
+   "start": "2026-12-27T18:00:00Z",
+   "true_ratio": 1.216
+  },
+  {
+   "cat": "own2",
+   "ev": 0.1423,
+   "event_id": "8fd00347b6d77ce384d83cba814430d7",
+   "fair_joint": 0.3301,
+   "found_at": "2026-12-27T16:32:11.782280+00:00",
+   "game": "Arizona Cardinals @ New Orleans Saints",
+   "id": "8fd00347b6-spencer rattler-239.5-jordyn tyson-38.5",
+   "legs": [
+    {
+     "actual": 293.0,
+     "fair": 0.5,
+     "line": 239.5,
+     "market": "player_pass_yds",
+     "player": "Spencer Rattler"
+    },
+    {
+     "actual": 86.0,
+     "fair": 0.4967,
+     "line": 38.5,
+     "market": "player_reception_yds",
+     "player": "Jordyn Tyson",
+     "team": "New Orleans Saints"
+    }
+   ],
+   "novig_ratio": 1.164,
+   "phi": 0.327,
+   "price": 0.289,
+   "result": "WIN",
+   "sport": "nfl",
+   "start": "2026-12-27T18:00:00Z",
+   "true_ratio": 1.329
+  },
   {
    "cat": "own2",
    "ev": 0.0642,
@@ -1328,1075 +1505,437 @@
  ],
  "board": [
   {
-   "id": "8fd00347b6-spencer rattler-239.5-jordyn tyson-38.5",
-   "event_id": "8fd00347b6d77ce384d83cba814430d7",
-   "game": "Arizona Cardinals @ New Orleans Saints",
-   "start": "2026-12-27T18:00:00Z",
-   "sport": "nfl",
-   "cat": "own2",
-   "legs": [
-    {
-     "player": "Spencer Rattler",
-     "market": "player_pass_yds",
-     "line": 239.5,
-     "fair": 0.5
-    },
-    {
-     "player": "Jordyn Tyson",
-     "market": "player_reception_yds",
-     "line": 38.5,
-     "fair": 0.4967,
-     "team": "New Orleans Saints"
-    }
-   ],
-   "price": 0.289,
-   "fair_joint": 0.3301,
-   "phi": 0.327,
-   "novig_ratio": 1.164,
-   "true_ratio": 1.329,
-   "ev": 0.1423
-  },
-  {
-   "id": "0f23afce92-jacoby brissett-228.5-mark andrews-23.5",
-   "event_id": "0f23afce92c2f0af28973c0a7533763e",
-   "game": "Cleveland Browns @ Baltimore Ravens",
-   "start": "2026-12-27T18:00:00Z",
-   "sport": "nfl",
-   "cat": "own3",
-   "legs": [
-    {
-     "player": "Jacoby Brissett",
-     "market": "player_pass_yds",
-     "line": 228.5,
-     "fair": 0.4922
-    },
-    {
-     "player": "Mark Andrews",
-     "market": "player_reception_yds",
-     "line": 23.5,
-     "fair": 0.4984,
-     "team": "Baltimore Ravens"
-    }
-   ],
-   "price": 0.27,
-   "fair_joint": 0.2982,
-   "phi": 0.2115,
-   "novig_ratio": 1.101,
-   "true_ratio": 1.216,
-   "ev": 0.1044
-  },
-  {
-   "id": "fe2eb511d4-malik willis-188.5-greg dulcich-29.5",
-   "event_id": "fe2eb511d4c2da3a8e88b85b4f4e9f7e",
-   "game": "Los Angeles Chargers @ Miami Dolphins",
-   "start": "2026-12-27T18:00:00Z",
-   "sport": "nfl",
-   "cat": "own2",
-   "legs": [
-    {
-     "player": "Malik Willis",
-     "market": "player_pass_yds",
-     "line": 188.5,
-     "fair": 0.5
-    },
-    {
-     "player": "Greg Dulcich",
-     "market": "player_reception_yds",
-     "line": 29.5,
-     "fair": 0.4992,
-     "team": "Miami Dolphins"
-    }
-   ],
-   "price": 0.301,
-   "fair_joint": 0.3314,
-   "phi": 0.327,
-   "novig_ratio": 1.206,
-   "true_ratio": 1.328,
-   "ev": 0.1008
-  },
-  {
-   "id": "0f23afce92-jacoby brissett-228.5-jakobi lane-39.5",
-   "event_id": "0f23afce92c2f0af28973c0a7533763e",
-   "game": "Cleveland Browns @ Baltimore Ravens",
-   "start": "2026-12-27T18:00:00Z",
-   "sport": "nfl",
-   "cat": "own2",
-   "legs": [
-    {
-     "player": "Jacoby Brissett",
-     "market": "player_pass_yds",
-     "line": 228.5,
-     "fair": 0.4922
-    },
-    {
-     "player": "Ja'Kobi Lane",
-     "market": "player_reception_yds",
-     "line": 39.5,
-     "fair": 0.5026,
-     "team": "Baltimore Ravens"
-    }
-   ],
-   "price": 0.305,
-   "fair_joint": 0.3291,
-   "phi": 0.327,
-   "novig_ratio": 1.233,
-   "true_ratio": 1.33,
-   "ev": 0.0791
-  },
-  {
-   "id": "8fd00347b6-spencer rattler-239.5-devaughn vele-26.5",
-   "event_id": "8fd00347b6d77ce384d83cba814430d7",
-   "game": "Arizona Cardinals @ New Orleans Saints",
-   "start": "2026-12-27T18:00:00Z",
+   "id": "b1c4ec04c3-dak prescott-266.5-brevyn spann ford-17.5",
+   "event_id": "b1c4ec04c3398a9efa25492000858384",
+   "game": "Jacksonville Jaguars @ Dallas Cowboys",
+   "start": "2026-12-28T01:20:00Z",
    "sport": "nfl",
    "cat": "own4",
    "legs": [
     {
-     "player": "Spencer Rattler",
+     "player": "Dak Prescott",
      "market": "player_pass_yds",
-     "line": 239.5,
-     "fair": 0.5
+     "line": 266.5,
+     "fair": 0.5056
     },
     {
-     "player": "Devaughn Vele",
+     "player": "Brevyn Spann-Ford",
      "market": "player_reception_yds",
-     "line": 26.5,
-     "fair": 0.5009,
-     "team": "New Orleans Saints"
+     "line": 17.5,
+     "fair": 0.4978,
+     "team": "Dallas Cowboys"
     }
    ],
-   "price": 0.286,
-   "fair_joint": 0.3085,
-   "phi": 0.2322,
-   "novig_ratio": 1.142,
-   "true_ratio": 1.232,
-   "ev": 0.0786
+   "price": 0.274,
+   "fair_joint": 0.3154,
+   "phi": 0.2548,
+   "novig_ratio": 1.089,
+   "true_ratio": 1.253,
+   "ev": 0.151
   },
   {
-   "id": "0f23afce92-jacoby brissett-228.5-elijah sarratt-9.5",
-   "event_id": "0f23afce92c2f0af28973c0a7533763e",
-   "game": "Cleveland Browns @ Baltimore Ravens",
-   "start": "2026-12-27T18:00:00Z",
+   "id": "b1c4ec04c3-trevor lawrence-257.5-josh cameron-16.5",
+   "event_id": "b1c4ec04c3398a9efa25492000858384",
+   "game": "Jacksonville Jaguars @ Dallas Cowboys",
+   "start": "2026-12-28T01:20:00Z",
    "sport": "nfl",
    "cat": "own4",
    "legs": [
     {
-     "player": "Jacoby Brissett",
+     "player": "Trevor Lawrence",
      "market": "player_pass_yds",
-     "line": 228.5,
-     "fair": 0.4922
+     "line": 257.5,
+     "fair": 0.5096
     },
     {
-     "player": "Elijah Sarratt",
+     "player": "Josh Cameron",
      "market": "player_reception_yds",
-     "line": 9.5,
-     "fair": 0.5002,
-     "team": "Baltimore Ravens"
+     "line": 16.5,
+     "fair": 0.4981,
+     "team": "Jacksonville Jaguars"
     }
    ],
    "price": 0.284,
-   "fair_joint": 0.3043,
-   "phi": 0.2322,
-   "novig_ratio": 1.153,
-   "true_ratio": 1.236,
-   "ev": 0.0714
+   "fair_joint": 0.3175,
+   "phi": 0.2548,
+   "novig_ratio": 1.119,
+   "true_ratio": 1.251,
+   "ev": 0.118
   },
   {
-   "id": "8fd00347b6-spencer rattler-239.5-trey mcbride-61.5",
-   "event_id": "8fd00347b6d77ce384d83cba814430d7",
-   "game": "Arizona Cardinals @ New Orleans Saints",
-   "start": "2026-12-27T18:00:00Z",
-   "sport": "nfl",
-   "cat": "opp",
-   "legs": [
-    {
-     "player": "Spencer Rattler",
-     "market": "player_pass_yds",
-     "line": 239.5,
-     "fair": 0.5
-    },
-    {
-     "player": "Trey McBride",
-     "market": "player_reception_yds",
-     "line": 61.5,
-     "fair": 0.5006,
-     "team": "Arizona Cardinals"
-    }
-   ],
-   "price": 0.236,
-   "fair_joint": 0.2496,
-   "phi": -0.0029,
-   "novig_ratio": 0.943,
-   "true_ratio": 0.997,
-   "ev": 0.0575
-  },
-  {
-   "id": "fe2eb511d4-malik willis-188.5-quentin johnston-45.5",
-   "event_id": "fe2eb511d4c2da3a8e88b85b4f4e9f7e",
-   "game": "Los Angeles Chargers @ Miami Dolphins",
-   "start": "2026-12-27T18:00:00Z",
-   "sport": "nfl",
-   "cat": "opp",
-   "legs": [
-    {
-     "player": "Malik Willis",
-     "market": "player_pass_yds",
-     "line": 188.5,
-     "fair": 0.5
-    },
-    {
-     "player": "Quentin Johnston",
-     "market": "player_reception_yds",
-     "line": 45.5,
-     "fair": 0.5004,
-     "team": "Los Angeles Chargers"
-    }
-   ],
-   "price": 0.236,
-   "fair_joint": 0.2495,
-   "phi": -0.0029,
-   "novig_ratio": 0.943,
-   "true_ratio": 0.997,
-   "ev": 0.0571
-  },
-  {
-   "id": "fe2eb511d4-justin herbert-224.5-charlie kolar-15.5",
-   "event_id": "fe2eb511d4c2da3a8e88b85b4f4e9f7e",
-   "game": "Los Angeles Chargers @ Miami Dolphins",
-   "start": "2026-12-27T18:00:00Z",
-   "sport": "nfl",
-   "cat": "own4",
-   "legs": [
-    {
-     "player": "Justin Herbert",
-     "market": "player_pass_yds",
-     "line": 224.5,
-     "fair": 0.5
-    },
-    {
-     "player": "Charlie Kolar",
-     "market": "player_reception_yds",
-     "line": 15.5,
-     "fair": 0.5021,
-     "team": "Los Angeles Chargers"
-    }
-   ],
-   "price": 0.293,
-   "fair_joint": 0.3091,
-   "phi": 0.2322,
-   "novig_ratio": 1.167,
-   "true_ratio": 1.231,
-   "ev": 0.055
-  },
-  {
-   "id": "74cb0e112d-bryce young-228.5-mitchell evans-14.5",
-   "event_id": "74cb0e112d069cdbda1671ae85531f43",
-   "game": "Carolina Panthers @ Pittsburgh Steelers",
-   "start": "2026-12-27T18:00:00Z",
-   "sport": "nfl",
-   "cat": "own4",
-   "legs": [
-    {
-     "player": "Bryce Young",
-     "market": "player_pass_yds",
-     "line": 228.5,
-     "fair": 0.5106
-    },
-    {
-     "player": "Mitchell Evans",
-     "market": "player_reception_yds",
-     "line": 14.5,
-     "fair": 0.5037,
-     "team": "Carolina Panthers"
-    }
-   ],
-   "price": 0.3,
-   "fair_joint": 0.3152,
-   "phi": 0.2322,
-   "novig_ratio": 1.166,
-   "true_ratio": 1.226,
-   "ev": 0.0507
-  },
-  {
-   "id": "fe2eb511d4-justin herbert-224.5-quentin johnston-45.5",
-   "event_id": "fe2eb511d4c2da3a8e88b85b4f4e9f7e",
-   "game": "Los Angeles Chargers @ Miami Dolphins",
-   "start": "2026-12-27T18:00:00Z",
+   "id": "b1c4ec04c3-dak prescott-266.5-george pickens-72.5",
+   "event_id": "b1c4ec04c3398a9efa25492000858384",
+   "game": "Jacksonville Jaguars @ Dallas Cowboys",
+   "start": "2026-12-28T01:20:00Z",
    "sport": "nfl",
    "cat": "own2",
    "legs": [
     {
-     "player": "Justin Herbert",
+     "player": "Dak Prescott",
      "market": "player_pass_yds",
-     "line": 224.5,
-     "fair": 0.5
+     "line": 266.5,
+     "fair": 0.5056
     },
     {
-     "player": "Quentin Johnston",
+     "player": "George Pickens",
      "market": "player_reception_yds",
-     "line": 45.5,
-     "fair": 0.5004,
-     "team": "Los Angeles Chargers"
+     "line": 72.5,
+     "fair": 0.4995,
+     "team": "Dallas Cowboys"
     }
    ],
-   "price": 0.316,
-   "fair_joint": 0.332,
-   "phi": 0.327,
-   "novig_ratio": 1.263,
-   "true_ratio": 1.327,
-   "ev": 0.0505
+   "price": 0.301,
+   "fair_joint": 0.3298,
+   "phi": 0.3092,
+   "novig_ratio": 1.192,
+   "true_ratio": 1.306,
+   "ev": 0.0958
   },
   {
-   "id": "8fd00347b6-spencer rattler-239.5-harrison wallace-50.5",
-   "event_id": "8fd00347b6d77ce384d83cba814430d7",
-   "game": "Arizona Cardinals @ New Orleans Saints",
-   "start": "2026-12-27T18:00:00Z",
+   "id": "b1c4ec04c3-trevor lawrence-257.5-jakobi meyers-47.5",
+   "event_id": "b1c4ec04c3398a9efa25492000858384",
+   "game": "Jacksonville Jaguars @ Dallas Cowboys",
+   "start": "2026-12-28T01:20:00Z",
    "sport": "nfl",
-   "cat": "opp",
+   "cat": "own2",
    "legs": [
     {
-     "player": "Spencer Rattler",
+     "player": "Trevor Lawrence",
      "market": "player_pass_yds",
-     "line": 239.5,
-     "fair": 0.5
+     "line": 257.5,
+     "fair": 0.5096
     },
     {
-     "player": "Harrison Wallace III",
+     "player": "Jakobi Meyers",
      "market": "player_reception_yds",
-     "line": 50.5,
-     "fair": 0.5191,
-     "team": "Arizona Cardinals"
+     "line": 47.5,
+     "fair": 0.4996,
+     "team": "Jacksonville Jaguars"
     }
    ],
-   "price": 0.247,
-   "fair_joint": 0.2588,
-   "phi": -0.0029,
-   "novig_ratio": 0.952,
-   "true_ratio": 0.997,
-   "ev": 0.0478
+   "price": 0.308,
+   "fair_joint": 0.3319,
+   "phi": 0.3092,
+   "novig_ratio": 1.21,
+   "true_ratio": 1.304,
+   "ev": 0.0775
   },
   {
-   "id": "8fd00347b6-spencer rattler-239.5-chris olave-69.5",
-   "event_id": "8fd00347b6d77ce384d83cba814430d7",
-   "game": "Arizona Cardinals @ New Orleans Saints",
-   "start": "2026-12-27T18:00:00Z",
+   "id": "b1c4ec04c3-dak prescott-266.5-ceedee lamb-85.5",
+   "event_id": "b1c4ec04c3398a9efa25492000858384",
+   "game": "Jacksonville Jaguars @ Dallas Cowboys",
+   "start": "2026-12-28T01:20:00Z",
    "sport": "nfl",
    "cat": "own1",
    "legs": [
     {
-     "player": "Spencer Rattler",
+     "player": "Dak Prescott",
      "market": "player_pass_yds",
-     "line": 239.5,
-     "fair": 0.5
+     "line": 266.5,
+     "fair": 0.5056
     },
     {
-     "player": "Chris Olave",
+     "player": "CeeDee Lamb",
      "market": "player_reception_yds",
-     "line": 69.5,
-     "fair": 0.5036,
-     "team": "New Orleans Saints"
+     "line": 85.5,
+     "fair": 0.5024,
+     "team": "Dallas Cowboys"
     }
    ],
-   "price": 0.315,
-   "fair_joint": 0.3299,
-   "phi": 0.3124,
-   "novig_ratio": 1.251,
-   "true_ratio": 1.31,
-   "ev": 0.0473
+   "price": 0.308,
+   "fair_joint": 0.3291,
+   "phi": 0.3004,
+   "novig_ratio": 1.213,
+   "true_ratio": 1.296,
+   "ev": 0.0685
   },
   {
-   "id": "0f23afce92-jacoby brissett-228.5-denzel boston-38.5",
-   "event_id": "0f23afce92c2f0af28973c0a7533763e",
-   "game": "Cleveland Browns @ Baltimore Ravens",
-   "start": "2026-12-27T18:00:00Z",
+   "id": "b1c4ec04c3-dak prescott-266.5-jakobi meyers-47.5",
+   "event_id": "b1c4ec04c3398a9efa25492000858384",
+   "game": "Jacksonville Jaguars @ Dallas Cowboys",
+   "start": "2026-12-28T01:20:00Z",
    "sport": "nfl",
    "cat": "opp",
    "legs": [
     {
-     "player": "Jacoby Brissett",
+     "player": "Dak Prescott",
      "market": "player_pass_yds",
-     "line": 228.5,
-     "fair": 0.4922
+     "line": 266.5,
+     "fair": 0.5056
     },
     {
-     "player": "Denzel Boston",
+     "player": "Jakobi Meyers",
      "market": "player_reception_yds",
-     "line": 38.5,
-     "fair": 0.4984,
-     "team": "Cleveland Browns"
+     "line": 47.5,
+     "fair": 0.4996,
+     "team": "Jacksonville Jaguars"
     }
    ],
-   "price": 0.237,
-   "fair_joint": 0.2446,
-   "phi": -0.0029,
+   "price": 0.244,
+   "fair_joint": 0.2521,
+   "phi": -0.0018,
    "novig_ratio": 0.966,
-   "true_ratio": 0.997,
-   "ev": 0.0321
+   "true_ratio": 0.998,
+   "ev": 0.0334
   },
   {
-   "id": "8fd00347b6-spencer rattler-239.5-juwan johnson-33.5",
-   "event_id": "8fd00347b6d77ce384d83cba814430d7",
-   "game": "Arizona Cardinals @ New Orleans Saints",
-   "start": "2026-12-27T18:00:00Z",
+   "id": "b1c4ec04c3-trevor lawrence-257.5-ceedee lamb-85.5",
+   "event_id": "b1c4ec04c3398a9efa25492000858384",
+   "game": "Jacksonville Jaguars @ Dallas Cowboys",
+   "start": "2026-12-28T01:20:00Z",
+   "sport": "nfl",
+   "cat": "opp",
+   "legs": [
+    {
+     "player": "Trevor Lawrence",
+     "market": "player_pass_yds",
+     "line": 257.5,
+     "fair": 0.5096
+    },
+    {
+     "player": "CeeDee Lamb",
+     "market": "player_reception_yds",
+     "line": 85.5,
+     "fair": 0.5024,
+     "team": "Dallas Cowboys"
+    }
+   ],
+   "price": 0.249,
+   "fair_joint": 0.2556,
+   "phi": -0.0018,
+   "novig_ratio": 0.973,
+   "true_ratio": 0.998,
+   "ev": 0.0264
+  },
+  {
+   "id": "b1c4ec04c3-dak prescott-266.5-ryan flournoy-29.5",
+   "event_id": "b1c4ec04c3398a9efa25492000858384",
+   "game": "Jacksonville Jaguars @ Dallas Cowboys",
+   "start": "2026-12-28T01:20:00Z",
    "sport": "nfl",
    "cat": "own3",
    "legs": [
     {
-     "player": "Spencer Rattler",
+     "player": "Dak Prescott",
      "market": "player_pass_yds",
-     "line": 239.5,
-     "fair": 0.5
+     "line": 266.5,
+     "fair": 0.5056
     },
     {
-     "player": "Juwan Johnson",
-     "market": "player_reception_yds",
-     "line": 33.5,
-     "fair": 0.4986,
-     "team": "New Orleans Saints"
-    }
-   ],
-   "price": 0.293,
-   "fair_joint": 0.3022,
-   "phi": 0.2115,
-   "novig_ratio": 1.175,
-   "true_ratio": 1.212,
-   "ev": 0.0313
-  },
-  {
-   "id": "0f23afce92-jacoby brissett-228.5-jerry jeudy-18.5",
-   "event_id": "0f23afce92c2f0af28973c0a7533763e",
-   "game": "Cleveland Browns @ Baltimore Ravens",
-   "start": "2026-12-27T18:00:00Z",
-   "sport": "nfl",
-   "cat": "opp",
-   "legs": [
-    {
-     "player": "Jacoby Brissett",
-     "market": "player_pass_yds",
-     "line": 228.5,
-     "fair": 0.4922
-    },
-    {
-     "player": "Jerry Jeudy",
-     "market": "player_reception_yds",
-     "line": 18.5,
-     "fair": 0.5,
-     "team": "Cleveland Browns"
-    }
-   ],
-   "price": 0.238,
-   "fair_joint": 0.2454,
-   "phi": -0.0029,
-   "novig_ratio": 0.967,
-   "true_ratio": 0.997,
-   "ev": 0.031
-  },
-  {
-   "id": "74cb0e112d-bryce young-228.5-jalen coker-40.5",
-   "event_id": "74cb0e112d069cdbda1671ae85531f43",
-   "game": "Carolina Panthers @ Pittsburgh Steelers",
-   "start": "2026-12-27T18:00:00Z",
-   "sport": "nfl",
-   "cat": "own2",
-   "legs": [
-    {
-     "player": "Bryce Young",
-     "market": "player_pass_yds",
-     "line": 228.5,
-     "fair": 0.5106
-    },
-    {
-     "player": "Jalen Coker",
-     "market": "player_reception_yds",
-     "line": 40.5,
-     "fair": 0.499,
-     "team": "Carolina Panthers"
-    }
-   ],
-   "price": 0.328,
-   "fair_joint": 0.3365,
-   "phi": 0.327,
-   "novig_ratio": 1.287,
-   "true_ratio": 1.321,
-   "ev": 0.026
-  },
-  {
-   "id": "8fd00347b6-spencer rattler-239.5-reggie virgil-35.5",
-   "event_id": "8fd00347b6d77ce384d83cba814430d7",
-   "game": "Arizona Cardinals @ New Orleans Saints",
-   "start": "2026-12-27T18:00:00Z",
-   "sport": "nfl",
-   "cat": "opp",
-   "legs": [
-    {
-     "player": "Spencer Rattler",
-     "market": "player_pass_yds",
-     "line": 239.5,
-     "fair": 0.5
-    },
-    {
-     "player": "Reggie Virgil",
-     "market": "player_reception_yds",
-     "line": 35.5,
-     "fair": 0.4992,
-     "team": "Arizona Cardinals"
-    }
-   ],
-   "price": 0.245,
-   "fair_joint": 0.2489,
-   "phi": -0.0029,
-   "novig_ratio": 0.982,
-   "true_ratio": 0.997,
-   "ev": 0.0157
-  },
-  {
-   "id": "bd13d00f06-daniel jones-198.5-ted hurst-36.5",
-   "event_id": "bd13d00f06ad222b0a1b6ea4d0add763",
-   "game": "Tampa Bay Buccaneers @ Atlanta Falcons",
-   "start": "2026-12-27T18:00:00Z",
-   "sport": "nfl",
-   "cat": "opp",
-   "legs": [
-    {
-     "player": "Daniel Jones",
-     "market": "player_pass_yds",
-     "line": 198.5,
-     "fair": 0.4957
-    },
-    {
-     "player": "Ted Hurst III",
-     "market": "player_reception_yds",
-     "line": 36.5,
-     "fair": 0.5034,
-     "team": "Tampa Bay Buccaneers"
-    }
-   ],
-   "price": 0.245,
-   "fair_joint": 0.2488,
-   "phi": -0.0029,
-   "novig_ratio": 0.982,
-   "true_ratio": 0.997,
-   "ev": 0.0156
-  },
-  {
-   "id": "0f23afce92-jacoby brissett-228.5-zay flowers-70.5",
-   "event_id": "0f23afce92c2f0af28973c0a7533763e",
-   "game": "Cleveland Browns @ Baltimore Ravens",
-   "start": "2026-12-27T18:00:00Z",
-   "sport": "nfl",
-   "cat": "own1",
-   "legs": [
-    {
-     "player": "Jacoby Brissett",
-     "market": "player_pass_yds",
-     "line": 228.5,
-     "fair": 0.4922
-    },
-    {
-     "player": "Zay Flowers",
-     "market": "player_reception_yds",
-     "line": 70.5,
-     "fair": 0.5004,
-     "team": "Baltimore Ravens"
-    }
-   ],
-   "price": 0.322,
-   "fair_joint": 0.3244,
-   "phi": 0.3124,
-   "novig_ratio": 1.307,
-   "true_ratio": 1.317,
-   "ev": 0.0075
-  },
-  {
-   "id": "fe2eb511d4-justin herbert-224.5-ladd mcconkey-61.5",
-   "event_id": "fe2eb511d4c2da3a8e88b85b4f4e9f7e",
-   "game": "Los Angeles Chargers @ Miami Dolphins",
-   "start": "2026-12-27T18:00:00Z",
-   "sport": "nfl",
-   "cat": "own1",
-   "legs": [
-    {
-     "player": "Justin Herbert",
-     "market": "player_pass_yds",
-     "line": 224.5,
-     "fair": 0.5
-    },
-    {
-     "player": "Ladd McConkey",
-     "market": "player_reception_yds",
-     "line": 61.5,
-     "fair": 0.5121,
-     "team": "Los Angeles Chargers"
-    }
-   ],
-   "price": 0.334,
-   "fair_joint": 0.3341,
-   "phi": 0.3124,
-   "novig_ratio": 1.304,
-   "true_ratio": 1.305,
-   "ev": 0.0004
-  },
-  {
-   "id": "bd13d00f06-daniel jones-198.5-emeka egbuka-36.5",
-   "event_id": "bd13d00f06ad222b0a1b6ea4d0add763",
-   "game": "Tampa Bay Buccaneers @ Atlanta Falcons",
-   "start": "2026-12-27T18:00:00Z",
-   "sport": "nfl",
-   "cat": "opp",
-   "legs": [
-    {
-     "player": "Daniel Jones",
-     "market": "player_pass_yds",
-     "line": 198.5,
-     "fair": 0.4957
-    },
-    {
-     "player": "Emeka Egbuka",
-     "market": "player_reception_yds",
-     "line": 36.5,
-     "fair": 0.5183,
-     "team": "Tampa Bay Buccaneers"
-    }
-   ],
-   "price": 0.257,
-   "fair_joint": 0.2562,
-   "phi": -0.0029,
-   "novig_ratio": 1.0,
-   "true_ratio": 0.997,
-   "ev": -0.0033
-  },
-  {
-   "id": "fe2eb511d4-justin herbert-224.5-david njoku-22.5",
-   "event_id": "fe2eb511d4c2da3a8e88b85b4f4e9f7e",
-   "game": "Los Angeles Chargers @ Miami Dolphins",
-   "start": "2026-12-27T18:00:00Z",
-   "sport": "nfl",
-   "cat": "own3",
-   "legs": [
-    {
-     "player": "Justin Herbert",
-     "market": "player_pass_yds",
-     "line": 224.5,
-     "fair": 0.5
-    },
-    {
-     "player": "David Njoku",
-     "market": "player_reception_yds",
-     "line": 22.5,
-     "fair": 0.5026,
-     "team": "Los Angeles Chargers"
-    }
-   ],
-   "price": 0.307,
-   "fair_joint": 0.3042,
-   "phi": 0.2115,
-   "novig_ratio": 1.222,
-   "true_ratio": 1.21,
-   "ev": -0.0091
-  },
-  {
-   "id": "74cb0e112d-bryce young-228.5-dk metcalf-43.5",
-   "event_id": "74cb0e112d069cdbda1671ae85531f43",
-   "game": "Carolina Panthers @ Pittsburgh Steelers",
-   "start": "2026-12-27T18:00:00Z",
-   "sport": "nfl",
-   "cat": "opp",
-   "legs": [
-    {
-     "player": "Bryce Young",
-     "market": "player_pass_yds",
-     "line": 228.5,
-     "fair": 0.5106
-    },
-    {
-     "player": "DK Metcalf",
-     "market": "player_reception_yds",
-     "line": 43.5,
-     "fair": 0.5005,
-     "team": "Pittsburgh Steelers"
-    }
-   ],
-   "price": 0.258,
-   "fair_joint": 0.2548,
-   "phi": -0.0029,
-   "novig_ratio": 1.01,
-   "true_ratio": 0.997,
-   "ev": -0.0122
-  },
-  {
-   "id": "fe2eb511d4-justin herbert-224.5-greg dulcich-29.5",
-   "event_id": "fe2eb511d4c2da3a8e88b85b4f4e9f7e",
-   "game": "Los Angeles Chargers @ Miami Dolphins",
-   "start": "2026-12-27T18:00:00Z",
-   "sport": "nfl",
-   "cat": "opp",
-   "legs": [
-    {
-     "player": "Justin Herbert",
-     "market": "player_pass_yds",
-     "line": 224.5,
-     "fair": 0.5
-    },
-    {
-     "player": "Greg Dulcich",
+     "player": "Ryan Flournoy",
      "market": "player_reception_yds",
      "line": 29.5,
-     "fair": 0.4992,
-     "team": "Miami Dolphins"
+     "fair": 0.5001,
+     "team": "Dallas Cowboys"
+    }
+   ],
+   "price": 0.298,
+   "fair_joint": 0.3033,
+   "phi": 0.2018,
+   "novig_ratio": 1.179,
+   "true_ratio": 1.2,
+   "ev": 0.0177
+  },
+  {
+   "id": "b1c4ec04c3-dak prescott-266.5-brenton strange-27.5",
+   "event_id": "b1c4ec04c3398a9efa25492000858384",
+   "game": "Jacksonville Jaguars @ Dallas Cowboys",
+   "start": "2026-12-28T01:20:00Z",
+   "sport": "nfl",
+   "cat": "opp",
+   "legs": [
+    {
+     "player": "Dak Prescott",
+     "market": "player_pass_yds",
+     "line": 266.5,
+     "fair": 0.5056
+    },
+    {
+     "player": "Brenton Strange",
+     "market": "player_reception_yds",
+     "line": 27.5,
+     "fair": 0.5,
+     "team": "Jacksonville Jaguars"
+    }
+   ],
+   "price": 0.249,
+   "fair_joint": 0.2523,
+   "phi": -0.0018,
+   "novig_ratio": 0.985,
+   "true_ratio": 0.998,
+   "ev": 0.0134
+  },
+  {
+   "id": "b1c4ec04c3-trevor lawrence-257.5-george pickens-72.5",
+   "event_id": "b1c4ec04c3398a9efa25492000858384",
+   "game": "Jacksonville Jaguars @ Dallas Cowboys",
+   "start": "2026-12-28T01:20:00Z",
+   "sport": "nfl",
+   "cat": "opp",
+   "legs": [
+    {
+     "player": "Trevor Lawrence",
+     "market": "player_pass_yds",
+     "line": 257.5,
+     "fair": 0.5096
+    },
+    {
+     "player": "George Pickens",
+     "market": "player_reception_yds",
+     "line": 72.5,
+     "fair": 0.4995,
+     "team": "Dallas Cowboys"
+    }
+   ],
+   "price": 0.251,
+   "fair_joint": 0.2541,
+   "phi": -0.0018,
+   "novig_ratio": 0.986,
+   "true_ratio": 0.998,
+   "ev": 0.0124
+  },
+  {
+   "id": "b1c4ec04c3-trevor lawrence-257.5-brenton strange-27.5",
+   "event_id": "b1c4ec04c3398a9efa25492000858384",
+   "game": "Jacksonville Jaguars @ Dallas Cowboys",
+   "start": "2026-12-28T01:20:00Z",
+   "sport": "nfl",
+   "cat": "own3",
+   "legs": [
+    {
+     "player": "Trevor Lawrence",
+     "market": "player_pass_yds",
+     "line": 257.5,
+     "fair": 0.5096
+    },
+    {
+     "player": "Brenton Strange",
+     "market": "player_reception_yds",
+     "line": 27.5,
+     "fair": 0.5,
+     "team": "Jacksonville Jaguars"
+    }
+   ],
+   "price": 0.303,
+   "fair_joint": 0.3052,
+   "phi": 0.2018,
+   "novig_ratio": 1.189,
+   "true_ratio": 1.198,
+   "ev": 0.0073
+  },
+  {
+   "id": "b1c4ec04c3-trevor lawrence-257.5-parker washington-79.5",
+   "event_id": "b1c4ec04c3398a9efa25492000858384",
+   "game": "Jacksonville Jaguars @ Dallas Cowboys",
+   "start": "2026-12-28T01:20:00Z",
+   "sport": "nfl",
+   "cat": "own1",
+   "legs": [
+    {
+     "player": "Trevor Lawrence",
+     "market": "player_pass_yds",
+     "line": 257.5,
+     "fair": 0.5096
+    },
+    {
+     "player": "Parker Washington",
+     "market": "player_reception_yds",
+     "line": 79.5,
+     "fair": 0.5019,
+     "team": "Jacksonville Jaguars"
+    }
+   ],
+   "price": 0.329,
+   "fair_joint": 0.3308,
+   "phi": 0.3004,
+   "novig_ratio": 1.286,
+   "true_ratio": 1.294,
+   "ev": 0.0056
+  },
+  {
+   "id": "b1c4ec04c3-dak prescott-266.5-parker washington-79.5",
+   "event_id": "b1c4ec04c3398a9efa25492000858384",
+   "game": "Jacksonville Jaguars @ Dallas Cowboys",
+   "start": "2026-12-28T01:20:00Z",
+   "sport": "nfl",
+   "cat": "opp",
+   "legs": [
+    {
+     "player": "Dak Prescott",
+     "market": "player_pass_yds",
+     "line": 266.5,
+     "fair": 0.5056
+    },
+    {
+     "player": "Parker Washington",
+     "market": "player_reception_yds",
+     "line": 79.5,
+     "fair": 0.5019,
+     "team": "Jacksonville Jaguars"
     }
    ],
    "price": 0.252,
-   "fair_joint": 0.2489,
-   "phi": -0.0029,
-   "novig_ratio": 1.01,
-   "true_ratio": 0.997,
-   "ev": -0.0124
+   "fair_joint": 0.2533,
+   "phi": -0.0018,
+   "novig_ratio": 0.993,
+   "true_ratio": 0.998,
+   "ev": 0.0051
   },
   {
-   "id": "74cb0e112d-bryce young-228.5-germie bernard-26.5",
-   "event_id": "74cb0e112d069cdbda1671ae85531f43",
-   "game": "Carolina Panthers @ Pittsburgh Steelers",
-   "start": "2026-12-27T18:00:00Z",
+   "id": "b1c4ec04c3-trevor lawrence-257.5-ryan flournoy-29.5",
+   "event_id": "b1c4ec04c3398a9efa25492000858384",
+   "game": "Jacksonville Jaguars @ Dallas Cowboys",
+   "start": "2026-12-28T01:20:00Z",
    "sport": "nfl",
    "cat": "opp",
    "legs": [
     {
-     "player": "Bryce Young",
+     "player": "Trevor Lawrence",
      "market": "player_pass_yds",
-     "line": 228.5,
-     "fair": 0.5106
+     "line": 257.5,
+     "fair": 0.5096
     },
     {
-     "player": "Germie Bernard",
-     "market": "player_reception_yds",
-     "line": 26.5,
-     "fair": 0.5083,
-     "team": "Pittsburgh Steelers"
-    }
-   ],
-   "price": 0.266,
-   "fair_joint": 0.2588,
-   "phi": -0.0029,
-   "novig_ratio": 1.025,
-   "true_ratio": 0.997,
-   "ev": -0.0269
-  },
-  {
-   "id": "fe2eb511d4-malik willis-188.5-chris bell-29.5",
-   "event_id": "fe2eb511d4c2da3a8e88b85b4f4e9f7e",
-   "game": "Los Angeles Chargers @ Miami Dolphins",
-   "start": "2026-12-27T18:00:00Z",
-   "sport": "nfl",
-   "cat": "own3",
-   "legs": [
-    {
-     "player": "Malik Willis",
-     "market": "player_pass_yds",
-     "line": 188.5,
-     "fair": 0.5
-    },
-    {
-     "player": "Chris Bell",
+     "player": "Ryan Flournoy",
      "market": "player_reception_yds",
      "line": 29.5,
-     "fair": 0.5,
-     "team": "Miami Dolphins"
-    }
-   ],
-   "price": 0.312,
-   "fair_joint": 0.3029,
-   "phi": 0.2115,
-   "novig_ratio": 1.248,
-   "true_ratio": 1.212,
-   "ev": -0.0292
-  },
-  {
-   "id": "fe2eb511d4-malik willis-188.5-david njoku-22.5",
-   "event_id": "fe2eb511d4c2da3a8e88b85b4f4e9f7e",
-   "game": "Los Angeles Chargers @ Miami Dolphins",
-   "start": "2026-12-27T18:00:00Z",
-   "sport": "nfl",
-   "cat": "opp",
-   "legs": [
-    {
-     "player": "Malik Willis",
-     "market": "player_pass_yds",
-     "line": 188.5,
-     "fair": 0.5
-    },
-    {
-     "player": "David Njoku",
-     "market": "player_reception_yds",
-     "line": 22.5,
-     "fair": 0.5026,
-     "team": "Los Angeles Chargers"
-    }
-   ],
-   "price": 0.263,
-   "fair_joint": 0.2506,
-   "phi": -0.0029,
-   "novig_ratio": 1.046,
-   "true_ratio": 0.997,
-   "ev": -0.0472
-  },
-  {
-   "id": "74cb0e112d-bryce young-228.5-tommy tremble-37.5",
-   "event_id": "74cb0e112d069cdbda1671ae85531f43",
-   "game": "Carolina Panthers @ Pittsburgh Steelers",
-   "start": "2026-12-27T18:00:00Z",
-   "sport": "nfl",
-   "cat": "own3",
-   "legs": [
-    {
-     "player": "Bryce Young",
-     "market": "player_pass_yds",
-     "line": 228.5,
-     "fair": 0.5106
-    },
-    {
-     "player": "Tommy Tremble",
-     "market": "player_reception_yds",
-     "line": 37.5,
      "fair": 0.5001,
-     "team": "Carolina Panthers"
+     "team": "Dallas Cowboys"
     }
    ],
-   "price": 0.324,
-   "fair_joint": 0.3082,
-   "phi": 0.2115,
-   "novig_ratio": 1.269,
-   "true_ratio": 1.207,
-   "ev": -0.0488
-  },
-  {
-   "id": "fe2eb511d4-justin herbert-224.5-chris bell-29.5",
-   "event_id": "fe2eb511d4c2da3a8e88b85b4f4e9f7e",
-   "game": "Los Angeles Chargers @ Miami Dolphins",
-   "start": "2026-12-27T18:00:00Z",
-   "sport": "nfl",
-   "cat": "opp",
-   "legs": [
-    {
-     "player": "Justin Herbert",
-     "market": "player_pass_yds",
-     "line": 224.5,
-     "fair": 0.5
-    },
-    {
-     "player": "Chris Bell",
-     "market": "player_reception_yds",
-     "line": 29.5,
-     "fair": 0.5,
-     "team": "Miami Dolphins"
-    }
-   ],
-   "price": 0.263,
-   "fair_joint": 0.2493,
-   "phi": -0.0029,
-   "novig_ratio": 1.052,
-   "true_ratio": 0.997,
-   "ev": -0.0522
-  },
-  {
-   "id": "74cb0e112d-bryce young-228.5-darnell washington-21.5",
-   "event_id": "74cb0e112d069cdbda1671ae85531f43",
-   "game": "Carolina Panthers @ Pittsburgh Steelers",
-   "start": "2026-12-27T18:00:00Z",
-   "sport": "nfl",
-   "cat": "opp",
-   "legs": [
-    {
-     "player": "Bryce Young",
-     "market": "player_pass_yds",
-     "line": 228.5,
-     "fair": 0.5106
-    },
-    {
-     "player": "Darnell Washington",
-     "market": "player_reception_yds",
-     "line": 21.5,
-     "fair": 0.5045,
-     "team": "Pittsburgh Steelers"
-    }
-   ],
-   "price": 0.273,
-   "fair_joint": 0.2569,
-   "phi": -0.0029,
-   "novig_ratio": 1.06,
-   "true_ratio": 0.997,
-   "ev": -0.059
-  },
-  {
-   "id": "74cb0e112d-bryce young-228.5-tetairoa mcmillan-67.5",
-   "event_id": "74cb0e112d069cdbda1671ae85531f43",
-   "game": "Carolina Panthers @ Pittsburgh Steelers",
-   "start": "2026-12-27T18:00:00Z",
-   "sport": "nfl",
-   "cat": "own1",
-   "legs": [
-    {
-     "player": "Bryce Young",
-     "market": "player_pass_yds",
-     "line": 228.5,
-     "fair": 0.5106
-    },
-    {
-     "player": "Tetairoa McMillan",
-     "market": "player_reception_yds",
-     "line": 67.5,
-     "fair": 0.5,
-     "team": "Carolina Panthers"
-    }
-   ],
-   "price": 0.355,
-   "fair_joint": 0.3334,
-   "phi": 0.3124,
-   "novig_ratio": 1.391,
-   "true_ratio": 1.306,
-   "ev": -0.0609
-  },
-  {
-   "id": "bd13d00f06-daniel jones-198.5-khalil herbert-8.5",
-   "event_id": "bd13d00f06ad222b0a1b6ea4d0add763",
-   "game": "Tampa Bay Buccaneers @ Atlanta Falcons",
-   "start": "2026-12-27T18:00:00Z",
-   "sport": "nfl",
-   "cat": "opp",
-   "legs": [
-    {
-     "player": "Daniel Jones",
-     "market": "player_pass_yds",
-     "line": 198.5,
-     "fair": 0.4957
-    },
-    {
-     "player": "Khalil Herbert",
-     "market": "player_reception_yds",
-     "line": 8.5,
-     "fair": 0.5045,
-     "team": "Atlanta Falcons"
-    }
-   ],
-   "price": 0.266,
-   "fair_joint": 0.2494,
-   "phi": -0.0029,
-   "novig_ratio": 1.064,
-   "true_ratio": 0.997,
-   "ev": -0.0626
-  },
-  {
-   "id": "fe2eb511d4-justin herbert-224.5-caleb douglas-44.5",
-   "event_id": "fe2eb511d4c2da3a8e88b85b4f4e9f7e",
-   "game": "Los Angeles Chargers @ Miami Dolphins",
-   "start": "2026-12-27T18:00:00Z",
-   "sport": "nfl",
-   "cat": "opp",
-   "legs": [
-    {
-     "player": "Justin Herbert",
-     "market": "player_pass_yds",
-     "line": 224.5,
-     "fair": 0.5
-    },
-    {
-     "player": "Caleb Douglas",
-     "market": "player_reception_yds",
-     "line": 44.5,
-     "fair": 0.5,
-     "team": "Miami Dolphins"
-    }
-   ],
-   "price": 0.266,
-   "fair_joint": 0.2493,
-   "phi": -0.0029,
-   "novig_ratio": 1.064,
-   "true_ratio": 0.997,
-   "ev": -0.0629
-  },
-  {
-   "id": "bd13d00f06-daniel jones-198.5-jalen mcmillan-28.5",
-   "event_id": "bd13d00f06ad222b0a1b6ea4d0add763",
-   "game": "Tampa Bay Buccaneers @ Atlanta Falcons",
-   "start": "2026-12-27T18:00:00Z",
-   "sport": "nfl",
-   "cat": "opp",
-   "legs": [
-    {
-     "player": "Daniel Jones",
-     "market": "player_pass_yds",
-     "line": 198.5,
-     "fair": 0.4957
-    },
-    {
-     "player": "Jalen McMillan",
-     "market": "player_reception_yds",
-     "line": 28.5,
-     "fair": 0.4996,
-     "team": "Tampa Bay Buccaneers"
-    }
-   ],
-   "price": 0.267,
-   "fair_joint": 0.2469,
-   "phi": -0.0029,
-   "novig_ratio": 1.078,
-   "true_ratio": 0.997,
-   "ev": -0.0753
-  },
-  {
-   "id": "bd13d00f06-daniel jones-198.5-kyle pitts-43.5",
-   "event_id": "bd13d00f06ad222b0a1b6ea4d0add763",
-   "game": "Tampa Bay Buccaneers @ Atlanta Falcons",
-   "start": "2026-12-27T18:00:00Z",
-   "sport": "nfl",
-   "cat": "opp",
-   "legs": [
-    {
-     "player": "Daniel Jones",
-     "market": "player_pass_yds",
-     "line": 198.5,
-     "fair": 0.4957
-    },
-    {
-     "player": "Kyle Pitts",
-     "market": "player_reception_yds",
-     "line": 43.5,
-     "fair": 0.5,
-     "team": "Atlanta Falcons"
-    }
-   ],
-   "price": 0.324,
-   "fair_joint": 0.2471,
-   "phi": -0.0029,
-   "novig_ratio": 1.307,
-   "true_ratio": 0.997,
-   "ev": -0.2373
+   "price": 0.26,
+   "fair_joint": 0.2544,
+   "phi": -0.0018,
+   "novig_ratio": 1.02,
+   "true_ratio": 0.998,
+   "ev": -0.0217
   }
  ],
  "correlations": {
   "own3": {
-   "phi": 0.2115,
-   "ratio": 1.213,
-   "n": 339
+   "phi": 0.2018,
+   "ratio": 1.192,
+   "n": 348
   },
   "own1": {
-   "phi": 0.3124,
-   "ratio": 1.306,
-   "n": 366
+   "phi": 0.3004,
+   "ratio": 1.292,
+   "n": 368
   },
   "own2": {
-   "phi": 0.327,
-   "ratio": 1.327,
-   "n": 332
+   "phi": 0.3092,
+   "ratio": 1.309,
+   "n": 334
   },
   "opp": {
-   "phi": -0.0029,
-   "ratio": 0.997,
-   "n": 1032
+   "phi": -0.0018,
+   "ratio": 0.998,
+   "n": 1050
   },
   "own4": {
-   "phi": 0.2322,
-   "ratio": 1.236,
-   "n": 330
+   "phi": 0.2548,
+   "ratio": 1.249,
+   "n": 329
   }
  },
  "min_ev": 0.05
