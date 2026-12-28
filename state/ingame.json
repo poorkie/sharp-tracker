@@ -40548,8 +40548,8 @@
   "idx": 0,
   "market_type": "moneyline",
   "pick": "Hornets",
-  "pnl_100": null,
-  "result": null,
+  "pnl_100": 525.0,
+  "result": "WIN",
   "source": "live",
   "sport": "nba",
   "url": "https://polymarket.com/event/nba-cha-mia-2026-12-27",
@@ -40558,6 +40558,7 @@
     "ask": 0.16,
     "ask_size": 1.3,
     "fee": 0.0094,
+    "pnl_100": 490.32,
     "status": "ok",
     "team": "Charlotte",
     "ticker": "KXNBAGAME-26DEC27CHAMIA-CHA",
@@ -40567,6 +40568,7 @@
     "ask": 0.163,
     "fee": 0.013,
     "market": "aec-nba-cha-mia-2026-12-27-v2",
+    "pnl_100": 468.18,
     "raw_ask": 0.163,
     "raw_bid": 0.158,
     "side": 0,
@@ -40735,12 +40737,15 @@
   "elite_price": 0.4956,
   "elite_roi": 0.1614,
   "elite_ts": "2026-12-28T01:30:44+00:00",
-  "elite_usd": 14272.41,
+  "elite_usd": 15508.0,
   "elite_wallets": [
    "0xf9dcbb0a9b740625738cdd7cf83db99c7deaaba7",
    "0x0d6a1ada6d7ff785ab4b7263d9ce8e2baa85aa98",
    "0x7c1ee865a785de4c00ee90ed86a38489fb8bbab3",
-   "0xebe6d42fbbd15b89ef9af70e459dd05e20679278"
+   "0xebe6d42fbbd15b89ef9af70e459dd05e20679278",
+   "0x2005d16a84ceefa912d4e380cd32e7ff827875ea",
+   "0xb5527654d309c6617addabbb64e47931cf35b70c",
+   "0x228b8d11eba89bf1c554f8879a9293b7106daf4c"
   ],
   "event_title": "Timberwolves vs. Warriors",
   "fill_price": 0.51,
@@ -40814,6 +40819,98 @@
     "side": 1,
     "status": "ok",
     "url": "https://polymarket.us/event/nba-phi-lac-2026-12-27"
+   }
+  }
+ },
+ {
+  "alerted_at": "2026-12-28T02:10:21.314871+00:00",
+  "cid": "0x015443f61d87c444d8373e05abd7d20f38000000000000000000000000000000",
+  "delay_s": 484,
+  "elite_n": 183,
+  "elite_price": 0.53,
+  "elite_roi": 0.193,
+  "elite_ts": "2026-12-28T02:02:17+00:00",
+  "elite_usd": 234.27,
+  "elite_wallets": [
+   "0xb5527654d309c6617addabbb64e47931cf35b70c"
+  ],
+  "event_title": "Grizzlies vs. Lakers",
+  "fill_price": 0.51,
+  "fill_usd_available": 3462.06,
+  "grade": "B",
+  "id": "0x015443f6-1-1798423821",
+  "idx": 1,
+  "market_type": "moneyline",
+  "pick": "Lakers",
+  "pnl_100": null,
+  "result": null,
+  "sport": "nba",
+  "url": "https://polymarket.com/event/nba-mem-lal-2026-12-27",
+  "venues": {
+   "kalshi": {
+    "ask": 0.51,
+    "ask_size": 5164.92,
+    "fee": 0.0175,
+    "status": "ok",
+    "team": "Los Angeles L",
+    "ticker": "KXNBAGAME-26DEC27MEMLAL-LAL",
+    "url": "https://kalshi.com/markets/kxnbagame"
+   },
+   "pmus": {
+    "ask": 0.506,
+    "fee": 0.0237,
+    "market": "aec-nba-mem-lal-2026-12-27-v2",
+    "raw_ask": 0.495,
+    "raw_bid": 0.494,
+    "side": 1,
+    "status": "ok",
+    "url": "https://polymarket.us/event/nba-mem-lal-2026-12-27"
+   }
+  }
+ },
+ {
+  "alerted_at": "2026-12-28T02:10:21.314871+00:00",
+  "cid": "0x01ae9e47cfde1b82722ca5b91a7c487120000000000000000000000000000000",
+  "delay_s": 301,
+  "elite_n": 605,
+  "elite_price": 0.5811,
+  "elite_roi": 0.0734,
+  "elite_ts": "2026-12-28T02:05:20+00:00",
+  "elite_usd": 1403.0,
+  "elite_wallets": [
+   "0xc0e4f49b80a2162aa8c1c1ad1bd0867574e3dd38"
+  ],
+  "event_title": "Colorado Avalanche vs. Anaheim Ducks",
+  "fill_price": 0.42,
+  "fill_usd_available": 216.89,
+  "grade": "B",
+  "id": "0x01ae9e47-0-1798423821",
+  "idx": 0,
+  "market_type": "moneyline",
+  "pick": "Colorado Avalanche",
+  "pnl_100": null,
+  "result": null,
+  "sport": "nhl",
+  "url": "https://polymarket.com/event/nhl-col-ana-2026-12-27",
+  "venues": {
+   "kalshi": {
+    "ask": 0.43,
+    "ask_size": 11351.65,
+    "fee": 0.0172,
+    "status": "ok",
+    "team": "Colorado",
+    "ticker": "KXNHLGAME-26DEC27COLANA-COL",
+    "url": "https://kalshi.com/markets/kxnhlgame"
+   },
+   "pmus": {
+    "ask": 0.43,
+    "fee": 0.0233,
+    "market": "aec-nhl-col-ana-2026-12-27",
+    "raw_ask": 0.43,
+    "raw_bid": 0.42,
+    "side": 0,
+    "status": "ok",
+    "url": "https://polymarket.us/event/nhl-col-ana-2026-12-27"
    }
   }
  }
