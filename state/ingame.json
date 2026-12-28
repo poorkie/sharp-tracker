@@ -41386,9 +41386,9 @@
   "idx": 1,
   "market_type": "child_moneyline",
   "pick": "LEGION (Map 2)",
-  "pnl_100": null,
+  "pnl_100": -100.0,
   "replaced_scan_fill": 0.21,
-  "result": null,
+  "result": "LOSS",
   "source": "live",
   "sport": "dota2",
   "url": "https://polymarket.com/event/dota2-navi-legion1-2026-12-28",
@@ -41397,6 +41397,7 @@
     "ask": 0.22,
     "ask_size": 401.0,
     "fee": 0.012,
+    "pnl_100": -100.0,
     "status": "ok",
     "team": "LEGION",
     "ticker": "KXDOTA2MAP-26DEC280900LEGNAVI-2-LEG",
@@ -41536,6 +41537,57 @@
    "pmus": {
     "reason": "404 Client Error: Not Found for url: https://gateway.polymarket.us/v1/events/slug/nhl-las-min-2026-12-28",
     "status": "not_listed"
+   }
+  }
+ },
+ {
+  "a_at": "2026-12-28T19:17:23.697518+00:00",
+  "a_elites": 2,
+  "a_price": 0.3,
+  "alerted_at": "2026-12-28T19:17:23.697518+00:00",
+  "cid": "0x01f9b86807b8db32ab9af56826cccb2320000000000000000000000000000000",
+  "delay_s": 170,
+  "elite_n": 564,
+  "elite_price": 0.38,
+  "elite_roi": 0.5393,
+  "elite_ts": "2026-12-28T19:14:33+00:00",
+  "elite_usd": 578.13,
+  "elite_wallets": [
+   "0x52b7fc8a97df5f18974c06a83909f60c81010aa1",
+   "0xeebb46fe81e5195f4b34f207a44d4d2b7a890b96"
+  ],
+  "event_title": "Dota 2: Yellow Submarine vs Zero Tenacity (BO3) - CIS Battle Playoffs",
+  "fill_price": 0.3,
+  "fill_usd_available": 6.12,
+  "grade": "A",
+  "id": "0x01f9b868-1-1798485443",
+  "idx": 1,
+  "market_type": "child_moneyline",
+  "pick": "Zero Tenacity (Map 2)",
+  "pnl_100": null,
+  "result": null,
+  "source": "live",
+  "sport": "dota2",
+  "url": "https://polymarket.com/event/dota2-yes-z10-2026-12-28",
+  "venues": {
+   "kalshi": {
+    "ask": 0.31,
+    "ask_size": 90.0,
+    "fee": 0.015,
+    "status": "ok",
+    "team": "Zero Tenacity",
+    "ticker": "KXDOTA2MAP-26DEC280900Z10YES-2-Z10",
+    "url": "https://kalshi.com/markets/kxdota2map"
+   },
+   "pmus": {
+    "ask": 0.31,
+    "fee": 0.0203,
+    "market": "astatc-dota2-yes-z10-2026-12-28-game2",
+    "raw_ask": 0.7,
+    "raw_bid": 0.69,
+    "side": 1,
+    "status": "ok",
+    "url": "https://polymarket.us/event/dota2-yes-z10-2026-12-28"
    }
   }
  }
