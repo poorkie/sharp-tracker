@@ -1,14 +1,14 @@
 {
- "updated": "2026-12-27T22:12:29.147043+00:00",
+ "updated": "2026-12-28T10:01:46.893858+00:00",
  "scanned_at": "2026-12-27T22:12:29.147043+00:00",
  "record": {
-  "n": 33,
-  "w": 9,
-  "l": 24,
-  "units": -1.53,
-  "roi": -0.0463,
-  "expected_w": 10.18,
-  "pending": 5
+  "n": 37,
+  "w": 11,
+  "l": 26,
+  "units": 1.45,
+  "roi": 0.0391,
+  "expected_w": 11.48,
+  "pending": 0
  },
  "by_cat": {
   "opp": {
@@ -21,22 +21,22 @@
    "pending": 0
   },
   "own1": {
-   "n": 1,
+   "n": 2,
    "w": 1,
-   "l": 0,
-   "units": 2.77,
-   "roi": 2.7736,
-   "expected_w": 0.32,
-   "pending": 1
+   "l": 1,
+   "units": 1.77,
+   "roi": 0.8868,
+   "expected_w": 0.65,
+   "pending": 0
   },
   "own2": {
-   "n": 13,
-   "w": 3,
-   "l": 10,
-   "units": -3.08,
-   "roi": -0.2367,
-   "expected_w": 4.32,
-   "pending": 2
+   "n": 15,
+   "w": 4,
+   "l": 11,
+   "units": -1.75,
+   "roi": -0.117,
+   "expected_w": 4.98,
+   "pending": 0
   },
   "own3": {
    "n": 3,
@@ -48,173 +48,182 @@
    "pending": 0
   },
   "own4": {
-   "n": 11,
-   "w": 4,
+   "n": 12,
+   "w": 5,
    "l": 7,
-   "units": 3.18,
-   "roi": 0.2891,
-   "expected_w": 3.4,
-   "pending": 2
+   "units": 5.83,
+   "roi": 0.4858,
+   "expected_w": 3.72,
+   "pending": 0
   }
  },
- "open": [
-  {
-   "id": "b1c4ec04c3-dak prescott-266.5-brevyn spann ford-17.5",
-   "event_id": "b1c4ec04c3398a9efa25492000858384",
-   "game": "Jacksonville Jaguars @ Dallas Cowboys",
-   "start": "2026-12-28T01:20:00Z",
-   "sport": "nfl",
-   "cat": "own4",
-   "legs": [
-    {
-     "player": "Dak Prescott",
-     "market": "player_pass_yds",
-     "line": 266.5,
-     "fair": 0.5056
-    },
-    {
-     "player": "Brevyn Spann-Ford",
-     "market": "player_reception_yds",
-     "line": 17.5,
-     "fair": 0.4978,
-     "team": "Dallas Cowboys"
-    }
-   ],
-   "price": 0.274,
-   "fair_joint": 0.3154,
-   "phi": 0.2548,
-   "novig_ratio": 1.089,
-   "true_ratio": 1.253,
-   "ev": 0.151,
-   "found_at": "2026-12-27T22:12:29.147043+00:00",
-   "result": null
-  },
-  {
-   "id": "b1c4ec04c3-trevor lawrence-257.5-josh cameron-16.5",
-   "event_id": "b1c4ec04c3398a9efa25492000858384",
-   "game": "Jacksonville Jaguars @ Dallas Cowboys",
-   "start": "2026-12-28T01:20:00Z",
-   "sport": "nfl",
-   "cat": "own4",
-   "legs": [
-    {
-     "player": "Trevor Lawrence",
-     "market": "player_pass_yds",
-     "line": 257.5,
-     "fair": 0.5096
-    },
-    {
-     "player": "Josh Cameron",
-     "market": "player_reception_yds",
-     "line": 16.5,
-     "fair": 0.4981,
-     "team": "Jacksonville Jaguars"
-    }
-   ],
-   "price": 0.284,
-   "fair_joint": 0.3175,
-   "phi": 0.2548,
-   "novig_ratio": 1.119,
-   "true_ratio": 1.251,
-   "ev": 0.118,
-   "found_at": "2026-12-27T22:12:29.147043+00:00",
-   "result": null
-  },
-  {
-   "id": "b1c4ec04c3-dak prescott-266.5-george pickens-72.5",
-   "event_id": "b1c4ec04c3398a9efa25492000858384",
-   "game": "Jacksonville Jaguars @ Dallas Cowboys",
-   "start": "2026-12-28T01:20:00Z",
-   "sport": "nfl",
-   "cat": "own2",
-   "legs": [
-    {
-     "player": "Dak Prescott",
-     "market": "player_pass_yds",
-     "line": 266.5,
-     "fair": 0.5056
-    },
-    {
-     "player": "George Pickens",
-     "market": "player_reception_yds",
-     "line": 72.5,
-     "fair": 0.4995,
-     "team": "Dallas Cowboys"
-    }
-   ],
-   "price": 0.301,
-   "fair_joint": 0.3298,
-   "phi": 0.3092,
-   "novig_ratio": 1.192,
-   "true_ratio": 1.306,
-   "ev": 0.0958,
-   "found_at": "2026-12-27T22:12:29.147043+00:00",
-   "result": null
-  },
-  {
-   "id": "b1c4ec04c3-trevor lawrence-257.5-jakobi meyers-47.5",
-   "event_id": "b1c4ec04c3398a9efa25492000858384",
-   "game": "Jacksonville Jaguars @ Dallas Cowboys",
-   "start": "2026-12-28T01:20:00Z",
-   "sport": "nfl",
-   "cat": "own2",
-   "legs": [
-    {
-     "player": "Trevor Lawrence",
-     "market": "player_pass_yds",
-     "line": 257.5,
-     "fair": 0.5096
-    },
-    {
-     "player": "Jakobi Meyers",
-     "market": "player_reception_yds",
-     "line": 47.5,
-     "fair": 0.4996,
-     "team": "Jacksonville Jaguars"
-    }
-   ],
-   "price": 0.308,
-   "fair_joint": 0.3319,
-   "phi": 0.3092,
-   "novig_ratio": 1.21,
-   "true_ratio": 1.304,
-   "ev": 0.0775,
-   "found_at": "2026-12-27T22:12:29.147043+00:00",
-   "result": null
-  },
-  {
-   "id": "b1c4ec04c3-dak prescott-266.5-ceedee lamb-85.5",
-   "event_id": "b1c4ec04c3398a9efa25492000858384",
-   "game": "Jacksonville Jaguars @ Dallas Cowboys",
-   "start": "2026-12-28T01:20:00Z",
-   "sport": "nfl",
-   "cat": "own1",
-   "legs": [
-    {
-     "player": "Dak Prescott",
-     "market": "player_pass_yds",
-     "line": 266.5,
-     "fair": 0.5056
-    },
-    {
-     "player": "CeeDee Lamb",
-     "market": "player_reception_yds",
-     "line": 85.5,
-     "fair": 0.5024,
-     "team": "Dallas Cowboys"
-    }
-   ],
-   "price": 0.308,
-   "fair_joint": 0.3291,
-   "phi": 0.3004,
-   "novig_ratio": 1.213,
-   "true_ratio": 1.296,
-   "ev": 0.0685,
-   "found_at": "2026-12-27T22:12:29.147043+00:00",
-   "result": null
-  }
- ],
+ "open": [],
  "recent": [
+  {
+   "cat": "own1",
+   "ev": 0.0685,
+   "event_id": "b1c4ec04c3398a9efa25492000858384",
+   "fair_joint": 0.3291,
+   "found_at": "2026-12-27T22:12:29.147043+00:00",
+   "game": "Jacksonville Jaguars @ Dallas Cowboys",
+   "id": "b1c4ec04c3-dak prescott-266.5-ceedee lamb-85.5",
+   "legs": [
+    {
+     "fair": 0.5056,
+     "line": 266.5,
+     "market": "player_pass_yds",
+     "player": "Dak Prescott",
+     "actual": 287.0
+    },
+    {
+     "fair": 0.5024,
+     "line": 85.5,
+     "market": "player_reception_yds",
+     "player": "CeeDee Lamb",
+     "team": "Dallas Cowboys",
+     "actual": 72.0
+    }
+   ],
+   "novig_ratio": 1.213,
+   "phi": 0.3004,
+   "price": 0.308,
+   "result": "LOSS",
+   "sport": "nfl",
+   "start": "2026-12-28T01:20:00Z",
+   "true_ratio": 1.296
+  },
+  {
+   "cat": "own2",
+   "ev": 0.0775,
+   "event_id": "b1c4ec04c3398a9efa25492000858384",
+   "fair_joint": 0.3319,
+   "found_at": "2026-12-27T22:12:29.147043+00:00",
+   "game": "Jacksonville Jaguars @ Dallas Cowboys",
+   "id": "b1c4ec04c3-trevor lawrence-257.5-jakobi meyers-47.5",
+   "legs": [
+    {
+     "fair": 0.5096,
+     "line": 257.5,
+     "market": "player_pass_yds",
+     "player": "Trevor Lawrence",
+     "actual": 141.0
+    },
+    {
+     "fair": 0.4996,
+     "line": 47.5,
+     "market": "player_reception_yds",
+     "player": "Jakobi Meyers",
+     "team": "Jacksonville Jaguars",
+     "actual": 41.0
+    }
+   ],
+   "novig_ratio": 1.21,
+   "phi": 0.3092,
+   "price": 0.308,
+   "result": "LOSS",
+   "sport": "nfl",
+   "start": "2026-12-28T01:20:00Z",
+   "true_ratio": 1.304
+  },
+  {
+   "cat": "own2",
+   "ev": 0.0958,
+   "event_id": "b1c4ec04c3398a9efa25492000858384",
+   "fair_joint": 0.3298,
+   "found_at": "2026-12-27T22:12:29.147043+00:00",
+   "game": "Jacksonville Jaguars @ Dallas Cowboys",
+   "id": "b1c4ec04c3-dak prescott-266.5-george pickens-72.5",
+   "legs": [
+    {
+     "fair": 0.5056,
+     "line": 266.5,
+     "market": "player_pass_yds",
+     "player": "Dak Prescott",
+     "actual": 287.0
+    },
+    {
+     "fair": 0.4995,
+     "line": 72.5,
+     "market": "player_reception_yds",
+     "player": "George Pickens",
+     "team": "Dallas Cowboys",
+     "actual": 93.0
+    }
+   ],
+   "novig_ratio": 1.192,
+   "phi": 0.3092,
+   "price": 0.301,
+   "result": "WIN",
+   "sport": "nfl",
+   "start": "2026-12-28T01:20:00Z",
+   "true_ratio": 1.306
+  },
+  {
+   "cat": "own4",
+   "ev": 0.118,
+   "event_id": "b1c4ec04c3398a9efa25492000858384",
+   "fair_joint": 0.3175,
+   "found_at": "2026-12-27T22:12:29.147043+00:00",
+   "game": "Jacksonville Jaguars @ Dallas Cowboys",
+   "id": "b1c4ec04c3-trevor lawrence-257.5-josh cameron-16.5",
+   "legs": [
+    {
+     "fair": 0.5096,
+     "line": 257.5,
+     "market": "player_pass_yds",
+     "player": "Trevor Lawrence",
+     "actual": 141.0
+    },
+    {
+     "fair": 0.4981,
+     "line": 16.5,
+     "market": "player_reception_yds",
+     "player": "Josh Cameron",
+     "team": "Jacksonville Jaguars",
+     "actual": "DNP"
+    }
+   ],
+   "novig_ratio": 1.119,
+   "phi": 0.2548,
+   "price": 0.284,
+   "result": "VOID",
+   "sport": "nfl",
+   "start": "2026-12-28T01:20:00Z",
+   "true_ratio": 1.251
+  },
+  {
+   "cat": "own4",
+   "ev": 0.151,
+   "event_id": "b1c4ec04c3398a9efa25492000858384",
+   "fair_joint": 0.3154,
+   "found_at": "2026-12-27T22:12:29.147043+00:00",
+   "game": "Jacksonville Jaguars @ Dallas Cowboys",
+   "id": "b1c4ec04c3-dak prescott-266.5-brevyn spann ford-17.5",
+   "legs": [
+    {
+     "fair": 0.5056,
+     "line": 266.5,
+     "market": "player_pass_yds",
+     "player": "Dak Prescott",
+     "actual": 287.0
+    },
+    {
+     "fair": 0.4978,
+     "line": 17.5,
+     "market": "player_reception_yds",
+     "player": "Brevyn Spann-Ford",
+     "team": "Dallas Cowboys",
+     "actual": 93.0
+    }
+   ],
+   "novig_ratio": 1.089,
+   "phi": 0.2548,
+   "price": 0.274,
+   "result": "WIN",
+   "sport": "nfl",
+   "start": "2026-12-28T01:20:00Z",
+   "true_ratio": 1.253
+  },
   {
    "cat": "own2",
    "ev": 0.0505,
@@ -1369,573 +1378,441 @@
    "sport": "nfl",
    "start": "2026-12-22T01:15:00Z",
    "true_ratio": 1.324
-  },
-  {
-   "cat": "own1",
-   "ev": 0.2056,
-   "event_id": "b2759105c27a25289ea1938f290c50fd",
-   "fair_joint": 0.3195,
-   "found_at": "2026-12-21T16:31:46.850534+00:00",
-   "game": "New England Patriots @ Kansas City Chiefs",
-   "id": "b2759105c2-tommy devito-159.5-demario douglas-23.5",
-   "legs": [
-    {
-     "actual": 255.0,
-     "fair": 0.498,
-     "line": 159.5,
-     "market": "player_pass_yds",
-     "player": "Tommy DeVito"
-    },
-    {
-     "actual": 25.0,
-     "fair": 0.4947,
-     "line": 23.5,
-     "market": "player_reception_yds",
-     "player": "DeMario Douglas",
-     "team": "New England Patriots"
-    }
-   ],
-   "novig_ratio": 1.076,
-   "phi": 0.2924,
-   "price": 0.265,
-   "result": "WIN",
-   "sport": "nfl",
-   "start": "2026-12-22T01:15:00Z",
-   "true_ratio": 1.297
-  },
-  {
-   "cat": "own4",
-   "ev": 0.1051,
-   "event_id": "b2759105c27a25289ea1938f290c50fd",
-   "fair_joint": 0.3061,
-   "found_at": "2026-12-21T16:31:46.850534+00:00",
-   "game": "New England Patriots @ Kansas City Chiefs",
-   "id": "b2759105c2-tommy devito-159.5-hunter henry-26.5",
-   "legs": [
-    {
-     "actual": 255.0,
-     "fair": 0.498,
-     "line": 159.5,
-     "market": "player_pass_yds",
-     "player": "Tommy DeVito"
-    },
-    {
-     "actual": 40.0,
-     "fair": 0.5003,
-     "line": 26.5,
-     "market": "player_reception_yds",
-     "player": "Hunter Henry",
-     "team": "New England Patriots"
-    }
-   ],
-   "novig_ratio": 1.112,
-   "phi": 0.2278,
-   "price": 0.277,
-   "result": "WIN",
-   "sport": "nfl",
-   "start": "2026-12-22T01:15:00Z",
-   "true_ratio": 1.229
-  },
-  {
-   "cat": "own2",
-   "ev": 0.0543,
-   "event_id": "b2759105c27a25289ea1938f290c50fd",
-   "fair_joint": 0.3311,
-   "found_at": "2026-12-21T16:31:46.850534+00:00",
-   "game": "New England Patriots @ Kansas City Chiefs",
-   "id": "b2759105c2-patrick mahomes-226.5-rashee rice-34.5",
-   "legs": [
-    {
-     "actual": 109.0,
-     "fair": 0.5,
-     "line": 226.5,
-     "market": "player_pass_yds",
-     "player": "Patrick Mahomes"
-    },
-    {
-     "actual": 7.0,
-     "fair": 0.5011,
-     "line": 34.5,
-     "market": "player_reception_yds",
-     "player": "Rashee Rice",
-     "team": "Kansas City Chiefs"
-    }
-   ],
-   "novig_ratio": 1.253,
-   "phi": 0.322,
-   "price": 0.314,
-   "result": "LOSS",
-   "sport": "nfl",
-   "start": "2026-12-22T01:15:00Z",
-   "true_ratio": 1.321
-  },
-  {
-   "cat": "opp",
-   "ev": 0.0663,
-   "event_id": "b2759105c27a25289ea1938f290c50fd",
-   "fair_joint": 0.2474,
-   "found_at": "2026-12-21T16:31:46.850534+00:00",
-   "game": "New England Patriots @ Kansas City Chiefs",
-   "id": "b2759105c2-patrick mahomes-226.5-demario douglas-23.5",
-   "legs": [
-    {
-     "actual": 109.0,
-     "fair": 0.5,
-     "line": 226.5,
-     "market": "player_pass_yds",
-     "player": "Patrick Mahomes"
-    },
-    {
-     "actual": 25.0,
-     "fair": 0.4947,
-     "line": 23.5,
-     "market": "player_reception_yds",
-     "player": "DeMario Douglas",
-     "team": "New England Patriots"
-    }
-   ],
-   "novig_ratio": 0.938,
-   "phi": 0.0001,
-   "price": 0.232,
-   "result": "LOSS",
-   "sport": "nfl",
-   "start": "2026-12-22T01:15:00Z",
-   "true_ratio": 1.0
   }
  ],
  "board": [
   {
-   "id": "b1c4ec04c3-dak prescott-266.5-brevyn spann ford-17.5",
-   "event_id": "b1c4ec04c3398a9efa25492000858384",
-   "game": "Jacksonville Jaguars @ Dallas Cowboys",
-   "start": "2026-12-28T01:20:00Z",
-   "sport": "nfl",
    "cat": "own4",
-   "legs": [
-    {
-     "player": "Dak Prescott",
-     "market": "player_pass_yds",
-     "line": 266.5,
-     "fair": 0.5056
-    },
-    {
-     "player": "Brevyn Spann-Ford",
-     "market": "player_reception_yds",
-     "line": 17.5,
-     "fair": 0.4978,
-     "team": "Dallas Cowboys"
-    }
-   ],
-   "price": 0.274,
+   "ev": 0.151,
+   "event_id": "b1c4ec04c3398a9efa25492000858384",
    "fair_joint": 0.3154,
-   "phi": 0.2548,
+   "game": "Jacksonville Jaguars @ Dallas Cowboys",
+   "id": "b1c4ec04c3-dak prescott-266.5-brevyn spann ford-17.5",
+   "legs": [
+    {
+     "fair": 0.5056,
+     "line": 266.5,
+     "market": "player_pass_yds",
+     "player": "Dak Prescott"
+    },
+    {
+     "fair": 0.4978,
+     "line": 17.5,
+     "market": "player_reception_yds",
+     "player": "Brevyn Spann-Ford",
+     "team": "Dallas Cowboys"
+    }
+   ],
    "novig_ratio": 1.089,
-   "true_ratio": 1.253,
-   "ev": 0.151
-  },
-  {
-   "id": "b1c4ec04c3-trevor lawrence-257.5-josh cameron-16.5",
-   "event_id": "b1c4ec04c3398a9efa25492000858384",
-   "game": "Jacksonville Jaguars @ Dallas Cowboys",
-   "start": "2026-12-28T01:20:00Z",
-   "sport": "nfl",
-   "cat": "own4",
-   "legs": [
-    {
-     "player": "Trevor Lawrence",
-     "market": "player_pass_yds",
-     "line": 257.5,
-     "fair": 0.5096
-    },
-    {
-     "player": "Josh Cameron",
-     "market": "player_reception_yds",
-     "line": 16.5,
-     "fair": 0.4981,
-     "team": "Jacksonville Jaguars"
-    }
-   ],
-   "price": 0.284,
-   "fair_joint": 0.3175,
    "phi": 0.2548,
+   "price": 0.274,
+   "sport": "nfl",
+   "start": "2026-12-28T01:20:00Z",
+   "true_ratio": 1.253
+  },
+  {
+   "cat": "own4",
+   "ev": 0.118,
+   "event_id": "b1c4ec04c3398a9efa25492000858384",
+   "fair_joint": 0.3175,
+   "game": "Jacksonville Jaguars @ Dallas Cowboys",
+   "id": "b1c4ec04c3-trevor lawrence-257.5-josh cameron-16.5",
+   "legs": [
+    {
+     "fair": 0.5096,
+     "line": 257.5,
+     "market": "player_pass_yds",
+     "player": "Trevor Lawrence"
+    },
+    {
+     "fair": 0.4981,
+     "line": 16.5,
+     "market": "player_reception_yds",
+     "player": "Josh Cameron",
+     "team": "Jacksonville Jaguars"
+    }
+   ],
    "novig_ratio": 1.119,
-   "true_ratio": 1.251,
-   "ev": 0.118
+   "phi": 0.2548,
+   "price": 0.284,
+   "sport": "nfl",
+   "start": "2026-12-28T01:20:00Z",
+   "true_ratio": 1.251
   },
   {
-   "id": "b1c4ec04c3-dak prescott-266.5-george pickens-72.5",
-   "event_id": "b1c4ec04c3398a9efa25492000858384",
-   "game": "Jacksonville Jaguars @ Dallas Cowboys",
-   "start": "2026-12-28T01:20:00Z",
-   "sport": "nfl",
    "cat": "own2",
-   "legs": [
-    {
-     "player": "Dak Prescott",
-     "market": "player_pass_yds",
-     "line": 266.5,
-     "fair": 0.5056
-    },
-    {
-     "player": "George Pickens",
-     "market": "player_reception_yds",
-     "line": 72.5,
-     "fair": 0.4995,
-     "team": "Dallas Cowboys"
-    }
-   ],
-   "price": 0.301,
+   "ev": 0.0958,
+   "event_id": "b1c4ec04c3398a9efa25492000858384",
    "fair_joint": 0.3298,
-   "phi": 0.3092,
-   "novig_ratio": 1.192,
-   "true_ratio": 1.306,
-   "ev": 0.0958
-  },
-  {
-   "id": "b1c4ec04c3-trevor lawrence-257.5-jakobi meyers-47.5",
-   "event_id": "b1c4ec04c3398a9efa25492000858384",
    "game": "Jacksonville Jaguars @ Dallas Cowboys",
-   "start": "2026-12-28T01:20:00Z",
-   "sport": "nfl",
-   "cat": "own2",
+   "id": "b1c4ec04c3-dak prescott-266.5-george pickens-72.5",
    "legs": [
     {
-     "player": "Trevor Lawrence",
-     "market": "player_pass_yds",
-     "line": 257.5,
-     "fair": 0.5096
-    },
-    {
-     "player": "Jakobi Meyers",
-     "market": "player_reception_yds",
-     "line": 47.5,
-     "fair": 0.4996,
-     "team": "Jacksonville Jaguars"
-    }
-   ],
-   "price": 0.308,
-   "fair_joint": 0.3319,
-   "phi": 0.3092,
-   "novig_ratio": 1.21,
-   "true_ratio": 1.304,
-   "ev": 0.0775
-  },
-  {
-   "id": "b1c4ec04c3-dak prescott-266.5-ceedee lamb-85.5",
-   "event_id": "b1c4ec04c3398a9efa25492000858384",
-   "game": "Jacksonville Jaguars @ Dallas Cowboys",
-   "start": "2026-12-28T01:20:00Z",
-   "sport": "nfl",
-   "cat": "own1",
-   "legs": [
-    {
-     "player": "Dak Prescott",
-     "market": "player_pass_yds",
+     "fair": 0.5056,
      "line": 266.5,
-     "fair": 0.5056
-    },
-    {
-     "player": "CeeDee Lamb",
-     "market": "player_reception_yds",
-     "line": 85.5,
-     "fair": 0.5024,
-     "team": "Dallas Cowboys"
-    }
-   ],
-   "price": 0.308,
-   "fair_joint": 0.3291,
-   "phi": 0.3004,
-   "novig_ratio": 1.213,
-   "true_ratio": 1.296,
-   "ev": 0.0685
-  },
-  {
-   "id": "b1c4ec04c3-dak prescott-266.5-jakobi meyers-47.5",
-   "event_id": "b1c4ec04c3398a9efa25492000858384",
-   "game": "Jacksonville Jaguars @ Dallas Cowboys",
-   "start": "2026-12-28T01:20:00Z",
-   "sport": "nfl",
-   "cat": "opp",
-   "legs": [
-    {
-     "player": "Dak Prescott",
      "market": "player_pass_yds",
-     "line": 266.5,
-     "fair": 0.5056
+     "player": "Dak Prescott"
     },
     {
-     "player": "Jakobi Meyers",
-     "market": "player_reception_yds",
-     "line": 47.5,
-     "fair": 0.4996,
-     "team": "Jacksonville Jaguars"
-    }
-   ],
-   "price": 0.244,
-   "fair_joint": 0.2521,
-   "phi": -0.0018,
-   "novig_ratio": 0.966,
-   "true_ratio": 0.998,
-   "ev": 0.0334
-  },
-  {
-   "id": "b1c4ec04c3-trevor lawrence-257.5-ceedee lamb-85.5",
-   "event_id": "b1c4ec04c3398a9efa25492000858384",
-   "game": "Jacksonville Jaguars @ Dallas Cowboys",
-   "start": "2026-12-28T01:20:00Z",
-   "sport": "nfl",
-   "cat": "opp",
-   "legs": [
-    {
-     "player": "Trevor Lawrence",
-     "market": "player_pass_yds",
-     "line": 257.5,
-     "fair": 0.5096
-    },
-    {
-     "player": "CeeDee Lamb",
-     "market": "player_reception_yds",
-     "line": 85.5,
-     "fair": 0.5024,
-     "team": "Dallas Cowboys"
-    }
-   ],
-   "price": 0.249,
-   "fair_joint": 0.2556,
-   "phi": -0.0018,
-   "novig_ratio": 0.973,
-   "true_ratio": 0.998,
-   "ev": 0.0264
-  },
-  {
-   "id": "b1c4ec04c3-dak prescott-266.5-ryan flournoy-29.5",
-   "event_id": "b1c4ec04c3398a9efa25492000858384",
-   "game": "Jacksonville Jaguars @ Dallas Cowboys",
-   "start": "2026-12-28T01:20:00Z",
-   "sport": "nfl",
-   "cat": "own3",
-   "legs": [
-    {
-     "player": "Dak Prescott",
-     "market": "player_pass_yds",
-     "line": 266.5,
-     "fair": 0.5056
-    },
-    {
-     "player": "Ryan Flournoy",
-     "market": "player_reception_yds",
-     "line": 29.5,
-     "fair": 0.5001,
-     "team": "Dallas Cowboys"
-    }
-   ],
-   "price": 0.298,
-   "fair_joint": 0.3033,
-   "phi": 0.2018,
-   "novig_ratio": 1.179,
-   "true_ratio": 1.2,
-   "ev": 0.0177
-  },
-  {
-   "id": "b1c4ec04c3-dak prescott-266.5-brenton strange-27.5",
-   "event_id": "b1c4ec04c3398a9efa25492000858384",
-   "game": "Jacksonville Jaguars @ Dallas Cowboys",
-   "start": "2026-12-28T01:20:00Z",
-   "sport": "nfl",
-   "cat": "opp",
-   "legs": [
-    {
-     "player": "Dak Prescott",
-     "market": "player_pass_yds",
-     "line": 266.5,
-     "fair": 0.5056
-    },
-    {
-     "player": "Brenton Strange",
-     "market": "player_reception_yds",
-     "line": 27.5,
-     "fair": 0.5,
-     "team": "Jacksonville Jaguars"
-    }
-   ],
-   "price": 0.249,
-   "fair_joint": 0.2523,
-   "phi": -0.0018,
-   "novig_ratio": 0.985,
-   "true_ratio": 0.998,
-   "ev": 0.0134
-  },
-  {
-   "id": "b1c4ec04c3-trevor lawrence-257.5-george pickens-72.5",
-   "event_id": "b1c4ec04c3398a9efa25492000858384",
-   "game": "Jacksonville Jaguars @ Dallas Cowboys",
-   "start": "2026-12-28T01:20:00Z",
-   "sport": "nfl",
-   "cat": "opp",
-   "legs": [
-    {
-     "player": "Trevor Lawrence",
-     "market": "player_pass_yds",
-     "line": 257.5,
-     "fair": 0.5096
-    },
-    {
-     "player": "George Pickens",
-     "market": "player_reception_yds",
-     "line": 72.5,
      "fair": 0.4995,
+     "line": 72.5,
+     "market": "player_reception_yds",
+     "player": "George Pickens",
      "team": "Dallas Cowboys"
     }
    ],
-   "price": 0.251,
-   "fair_joint": 0.2541,
-   "phi": -0.0018,
-   "novig_ratio": 0.986,
-   "true_ratio": 0.998,
-   "ev": 0.0124
+   "novig_ratio": 1.192,
+   "phi": 0.3092,
+   "price": 0.301,
+   "sport": "nfl",
+   "start": "2026-12-28T01:20:00Z",
+   "true_ratio": 1.306
   },
   {
-   "id": "b1c4ec04c3-trevor lawrence-257.5-brenton strange-27.5",
+   "cat": "own2",
+   "ev": 0.0775,
    "event_id": "b1c4ec04c3398a9efa25492000858384",
+   "fair_joint": 0.3319,
    "game": "Jacksonville Jaguars @ Dallas Cowboys",
-   "start": "2026-12-28T01:20:00Z",
-   "sport": "nfl",
-   "cat": "own3",
+   "id": "b1c4ec04c3-trevor lawrence-257.5-jakobi meyers-47.5",
    "legs": [
     {
-     "player": "Trevor Lawrence",
-     "market": "player_pass_yds",
+     "fair": 0.5096,
      "line": 257.5,
-     "fair": 0.5096
+     "market": "player_pass_yds",
+     "player": "Trevor Lawrence"
     },
     {
-     "player": "Brenton Strange",
+     "fair": 0.4996,
+     "line": 47.5,
      "market": "player_reception_yds",
-     "line": 27.5,
-     "fair": 0.5,
+     "player": "Jakobi Meyers",
      "team": "Jacksonville Jaguars"
     }
    ],
-   "price": 0.303,
-   "fair_joint": 0.3052,
-   "phi": 0.2018,
-   "novig_ratio": 1.189,
-   "true_ratio": 1.198,
-   "ev": 0.0073
+   "novig_ratio": 1.21,
+   "phi": 0.3092,
+   "price": 0.308,
+   "sport": "nfl",
+   "start": "2026-12-28T01:20:00Z",
+   "true_ratio": 1.304
   },
   {
-   "id": "b1c4ec04c3-trevor lawrence-257.5-parker washington-79.5",
-   "event_id": "b1c4ec04c3398a9efa25492000858384",
-   "game": "Jacksonville Jaguars @ Dallas Cowboys",
-   "start": "2026-12-28T01:20:00Z",
-   "sport": "nfl",
    "cat": "own1",
-   "legs": [
-    {
-     "player": "Trevor Lawrence",
-     "market": "player_pass_yds",
-     "line": 257.5,
-     "fair": 0.5096
-    },
-    {
-     "player": "Parker Washington",
-     "market": "player_reception_yds",
-     "line": 79.5,
-     "fair": 0.5019,
-     "team": "Jacksonville Jaguars"
-    }
-   ],
-   "price": 0.329,
-   "fair_joint": 0.3308,
-   "phi": 0.3004,
-   "novig_ratio": 1.286,
-   "true_ratio": 1.294,
-   "ev": 0.0056
-  },
-  {
-   "id": "b1c4ec04c3-dak prescott-266.5-parker washington-79.5",
+   "ev": 0.0685,
    "event_id": "b1c4ec04c3398a9efa25492000858384",
+   "fair_joint": 0.3291,
    "game": "Jacksonville Jaguars @ Dallas Cowboys",
-   "start": "2026-12-28T01:20:00Z",
-   "sport": "nfl",
-   "cat": "opp",
+   "id": "b1c4ec04c3-dak prescott-266.5-ceedee lamb-85.5",
    "legs": [
     {
-     "player": "Dak Prescott",
-     "market": "player_pass_yds",
+     "fair": 0.5056,
      "line": 266.5,
-     "fair": 0.5056
-    },
-    {
-     "player": "Parker Washington",
-     "market": "player_reception_yds",
-     "line": 79.5,
-     "fair": 0.5019,
-     "team": "Jacksonville Jaguars"
-    }
-   ],
-   "price": 0.252,
-   "fair_joint": 0.2533,
-   "phi": -0.0018,
-   "novig_ratio": 0.993,
-   "true_ratio": 0.998,
-   "ev": 0.0051
-  },
-  {
-   "id": "b1c4ec04c3-trevor lawrence-257.5-ryan flournoy-29.5",
-   "event_id": "b1c4ec04c3398a9efa25492000858384",
-   "game": "Jacksonville Jaguars @ Dallas Cowboys",
-   "start": "2026-12-28T01:20:00Z",
-   "sport": "nfl",
-   "cat": "opp",
-   "legs": [
-    {
-     "player": "Trevor Lawrence",
      "market": "player_pass_yds",
-     "line": 257.5,
-     "fair": 0.5096
+     "player": "Dak Prescott"
     },
     {
-     "player": "Ryan Flournoy",
+     "fair": 0.5024,
+     "line": 85.5,
      "market": "player_reception_yds",
-     "line": 29.5,
-     "fair": 0.5001,
+     "player": "CeeDee Lamb",
      "team": "Dallas Cowboys"
     }
    ],
-   "price": 0.26,
-   "fair_joint": 0.2544,
+   "novig_ratio": 1.213,
+   "phi": 0.3004,
+   "price": 0.308,
+   "sport": "nfl",
+   "start": "2026-12-28T01:20:00Z",
+   "true_ratio": 1.296
+  },
+  {
+   "cat": "opp",
+   "ev": 0.0334,
+   "event_id": "b1c4ec04c3398a9efa25492000858384",
+   "fair_joint": 0.2521,
+   "game": "Jacksonville Jaguars @ Dallas Cowboys",
+   "id": "b1c4ec04c3-dak prescott-266.5-jakobi meyers-47.5",
+   "legs": [
+    {
+     "fair": 0.5056,
+     "line": 266.5,
+     "market": "player_pass_yds",
+     "player": "Dak Prescott"
+    },
+    {
+     "fair": 0.4996,
+     "line": 47.5,
+     "market": "player_reception_yds",
+     "player": "Jakobi Meyers",
+     "team": "Jacksonville Jaguars"
+    }
+   ],
+   "novig_ratio": 0.966,
    "phi": -0.0018,
+   "price": 0.244,
+   "sport": "nfl",
+   "start": "2026-12-28T01:20:00Z",
+   "true_ratio": 0.998
+  },
+  {
+   "cat": "opp",
+   "ev": 0.0264,
+   "event_id": "b1c4ec04c3398a9efa25492000858384",
+   "fair_joint": 0.2556,
+   "game": "Jacksonville Jaguars @ Dallas Cowboys",
+   "id": "b1c4ec04c3-trevor lawrence-257.5-ceedee lamb-85.5",
+   "legs": [
+    {
+     "fair": 0.5096,
+     "line": 257.5,
+     "market": "player_pass_yds",
+     "player": "Trevor Lawrence"
+    },
+    {
+     "fair": 0.5024,
+     "line": 85.5,
+     "market": "player_reception_yds",
+     "player": "CeeDee Lamb",
+     "team": "Dallas Cowboys"
+    }
+   ],
+   "novig_ratio": 0.973,
+   "phi": -0.0018,
+   "price": 0.249,
+   "sport": "nfl",
+   "start": "2026-12-28T01:20:00Z",
+   "true_ratio": 0.998
+  },
+  {
+   "cat": "own3",
+   "ev": 0.0177,
+   "event_id": "b1c4ec04c3398a9efa25492000858384",
+   "fair_joint": 0.3033,
+   "game": "Jacksonville Jaguars @ Dallas Cowboys",
+   "id": "b1c4ec04c3-dak prescott-266.5-ryan flournoy-29.5",
+   "legs": [
+    {
+     "fair": 0.5056,
+     "line": 266.5,
+     "market": "player_pass_yds",
+     "player": "Dak Prescott"
+    },
+    {
+     "fair": 0.5001,
+     "line": 29.5,
+     "market": "player_reception_yds",
+     "player": "Ryan Flournoy",
+     "team": "Dallas Cowboys"
+    }
+   ],
+   "novig_ratio": 1.179,
+   "phi": 0.2018,
+   "price": 0.298,
+   "sport": "nfl",
+   "start": "2026-12-28T01:20:00Z",
+   "true_ratio": 1.2
+  },
+  {
+   "cat": "opp",
+   "ev": 0.0134,
+   "event_id": "b1c4ec04c3398a9efa25492000858384",
+   "fair_joint": 0.2523,
+   "game": "Jacksonville Jaguars @ Dallas Cowboys",
+   "id": "b1c4ec04c3-dak prescott-266.5-brenton strange-27.5",
+   "legs": [
+    {
+     "fair": 0.5056,
+     "line": 266.5,
+     "market": "player_pass_yds",
+     "player": "Dak Prescott"
+    },
+    {
+     "fair": 0.5,
+     "line": 27.5,
+     "market": "player_reception_yds",
+     "player": "Brenton Strange",
+     "team": "Jacksonville Jaguars"
+    }
+   ],
+   "novig_ratio": 0.985,
+   "phi": -0.0018,
+   "price": 0.249,
+   "sport": "nfl",
+   "start": "2026-12-28T01:20:00Z",
+   "true_ratio": 0.998
+  },
+  {
+   "cat": "opp",
+   "ev": 0.0124,
+   "event_id": "b1c4ec04c3398a9efa25492000858384",
+   "fair_joint": 0.2541,
+   "game": "Jacksonville Jaguars @ Dallas Cowboys",
+   "id": "b1c4ec04c3-trevor lawrence-257.5-george pickens-72.5",
+   "legs": [
+    {
+     "fair": 0.5096,
+     "line": 257.5,
+     "market": "player_pass_yds",
+     "player": "Trevor Lawrence"
+    },
+    {
+     "fair": 0.4995,
+     "line": 72.5,
+     "market": "player_reception_yds",
+     "player": "George Pickens",
+     "team": "Dallas Cowboys"
+    }
+   ],
+   "novig_ratio": 0.986,
+   "phi": -0.0018,
+   "price": 0.251,
+   "sport": "nfl",
+   "start": "2026-12-28T01:20:00Z",
+   "true_ratio": 0.998
+  },
+  {
+   "cat": "own3",
+   "ev": 0.0073,
+   "event_id": "b1c4ec04c3398a9efa25492000858384",
+   "fair_joint": 0.3052,
+   "game": "Jacksonville Jaguars @ Dallas Cowboys",
+   "id": "b1c4ec04c3-trevor lawrence-257.5-brenton strange-27.5",
+   "legs": [
+    {
+     "fair": 0.5096,
+     "line": 257.5,
+     "market": "player_pass_yds",
+     "player": "Trevor Lawrence"
+    },
+    {
+     "fair": 0.5,
+     "line": 27.5,
+     "market": "player_reception_yds",
+     "player": "Brenton Strange",
+     "team": "Jacksonville Jaguars"
+    }
+   ],
+   "novig_ratio": 1.189,
+   "phi": 0.2018,
+   "price": 0.303,
+   "sport": "nfl",
+   "start": "2026-12-28T01:20:00Z",
+   "true_ratio": 1.198
+  },
+  {
+   "cat": "own1",
+   "ev": 0.0056,
+   "event_id": "b1c4ec04c3398a9efa25492000858384",
+   "fair_joint": 0.3308,
+   "game": "Jacksonville Jaguars @ Dallas Cowboys",
+   "id": "b1c4ec04c3-trevor lawrence-257.5-parker washington-79.5",
+   "legs": [
+    {
+     "fair": 0.5096,
+     "line": 257.5,
+     "market": "player_pass_yds",
+     "player": "Trevor Lawrence"
+    },
+    {
+     "fair": 0.5019,
+     "line": 79.5,
+     "market": "player_reception_yds",
+     "player": "Parker Washington",
+     "team": "Jacksonville Jaguars"
+    }
+   ],
+   "novig_ratio": 1.286,
+   "phi": 0.3004,
+   "price": 0.329,
+   "sport": "nfl",
+   "start": "2026-12-28T01:20:00Z",
+   "true_ratio": 1.294
+  },
+  {
+   "cat": "opp",
+   "ev": 0.0051,
+   "event_id": "b1c4ec04c3398a9efa25492000858384",
+   "fair_joint": 0.2533,
+   "game": "Jacksonville Jaguars @ Dallas Cowboys",
+   "id": "b1c4ec04c3-dak prescott-266.5-parker washington-79.5",
+   "legs": [
+    {
+     "fair": 0.5056,
+     "line": 266.5,
+     "market": "player_pass_yds",
+     "player": "Dak Prescott"
+    },
+    {
+     "fair": 0.5019,
+     "line": 79.5,
+     "market": "player_reception_yds",
+     "player": "Parker Washington",
+     "team": "Jacksonville Jaguars"
+    }
+   ],
+   "novig_ratio": 0.993,
+   "phi": -0.0018,
+   "price": 0.252,
+   "sport": "nfl",
+   "start": "2026-12-28T01:20:00Z",
+   "true_ratio": 0.998
+  },
+  {
+   "cat": "opp",
+   "ev": -0.0217,
+   "event_id": "b1c4ec04c3398a9efa25492000858384",
+   "fair_joint": 0.2544,
+   "game": "Jacksonville Jaguars @ Dallas Cowboys",
+   "id": "b1c4ec04c3-trevor lawrence-257.5-ryan flournoy-29.5",
+   "legs": [
+    {
+     "fair": 0.5096,
+     "line": 257.5,
+     "market": "player_pass_yds",
+     "player": "Trevor Lawrence"
+    },
+    {
+     "fair": 0.5001,
+     "line": 29.5,
+     "market": "player_reception_yds",
+     "player": "Ryan Flournoy",
+     "team": "Dallas Cowboys"
+    }
+   ],
    "novig_ratio": 1.02,
-   "true_ratio": 0.998,
-   "ev": -0.0217
+   "phi": -0.0018,
+   "price": 0.26,
+   "sport": "nfl",
+   "start": "2026-12-28T01:20:00Z",
+   "true_ratio": 0.998
   }
  ],
  "correlations": {
-  "own3": {
-   "phi": 0.2018,
-   "ratio": 1.192,
-   "n": 348
+  "opp": {
+   "n": 1050,
+   "phi": -0.0018,
+   "ratio": 0.998
   },
   "own1": {
+   "n": 368,
    "phi": 0.3004,
-   "ratio": 1.292,
-   "n": 368
+   "ratio": 1.292
   },
   "own2": {
+   "n": 334,
    "phi": 0.3092,
-   "ratio": 1.309,
-   "n": 334
+   "ratio": 1.309
   },
-  "opp": {
-   "phi": -0.0018,
-   "ratio": 0.998,
-   "n": 1050
+  "own3": {
+   "n": 348,
+   "phi": 0.2018,
+   "ratio": 1.192
   },
   "own4": {
+   "n": 329,
    "phi": 0.2548,
-   "ratio": 1.249,
-   "n": 329
+   "ratio": 1.249
   }
  },
  "min_ev": 0.05
