@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-28T16:31:34.132852+00:00",
+ "updated": "2026-12-28T22:11:49.852217+00:00",
  "meta": {
   "credit_day": {
    "date": "2026-12-28",
    "start": 1812
   },
-  "credits_remaining": 1734,
+  "credits_remaining": 1659,
   "dispersion": {
    "player_points": 3.08,
    "player_rebounds": 1.3,
@@ -970,14 +970,26 @@
    },
    {
     "at": "2026-12-28T16:31:34.132852+00:00",
-    "sport": "nba",
+    "events": 4,
     "remaining": 1746,
-    "events": 4
+    "sport": "nba"
    },
    {
     "at": "2026-12-28T16:31:34.132852+00:00",
-    "sport": "nfl",
+    "events": 1,
     "remaining": 1734,
+    "sport": "nfl"
+   },
+   {
+    "at": "2026-12-28T22:11:49.852217+00:00",
+    "sport": "nba",
+    "remaining": 1671,
+    "events": 4
+   },
+   {
+    "at": "2026-12-28T22:11:49.852217+00:00",
+    "sport": "nfl",
+    "remaining": 1659,
     "events": 1
    }
   ],
@@ -985,7 +997,7 @@
    "closing": "2026-12-10",
    "grade": "2026-12-28",
    "morning": "2026-12-28",
-   "pretip": "2026-12-27",
+   "pretip": "2026-12-28",
    "soccer": "2026-12-28"
   }
  },
@@ -997,7 +1009,7 @@
   "expected_hit": 0.4736,
   "units": 1.08,
   "roi": 0.0246,
-  "pending": 0,
+  "pending": 1,
   "moved_our_way_pp": -1.57,
   "moved_n": 11
  },
@@ -1023,7 +1035,7 @@
    "expected_hit": 0.4793,
    "units": 2.62,
    "roi": 0.069,
-   "pending": 0,
+   "pending": 1,
    "moved_our_way_pp": -1.7,
    "moved_n": 8
   }
@@ -1049,7 +1061,7 @@
    "expected_hit": 0.4675,
    "units": 4.08,
    "roi": 0.0996,
-   "pending": 0,
+   "pending": 1,
    "moved_our_way_pp": -1.57,
    "moved_n": 11
   }
@@ -1075,7 +1087,7 @@
    "expected_hit": 0.4169,
    "units": 3.33,
    "roi": 0.37,
-   "pending": 0,
+   "pending": 1,
    "moved_our_way_pp": null,
    "moved_n": 0
   },
@@ -1125,7 +1137,7 @@
    "expected_hit": 0.4696,
    "units": -3.63,
    "roi": -0.1099,
-   "pending": 0,
+   "pending": 1,
    "moved_our_way_pp": -1.57,
    "moved_n": 11
   },
@@ -1151,7 +1163,7 @@
    "expected_hit": 0.4251,
    "units": -0.33,
    "roi": -0.0413,
-   "pending": 0,
+   "pending": 1,
    "moved_our_way_pp": -4.36,
    "moved_n": 2
   },
@@ -1261,7 +1273,7 @@
    "expected_hit": 0.4625,
    "units": 3.25,
    "roi": 0.1047,
-   "pending": 0,
+   "pending": 1,
    "moved_our_way_pp": -1.75,
    "moved_n": 8
   },
@@ -1278,7 +1290,67 @@
    "moved_n": 3
   }
  },
- "open": [],
+ "open": [
+  {
+   "sport": "nba",
+   "event_id": "0089ab0a60332be8537d525b8b1f2d65",
+   "game": "Minnesota Timberwolves @ Denver Nuggets",
+   "start": "2026-12-29T03:40:00Z",
+   "player": "Ayo Dosunmu",
+   "market": "player_threes",
+   "stat": "3-Pointers",
+   "line": 2.5,
+   "side": "Over",
+   "app": "kalshi",
+   "app_name": "Kalshi",
+   "price": 189,
+   "fair_p": 0.3582,
+   "fair_odds": "+179",
+   "books": [
+    {
+     "book": "pinnacle",
+     "over": 158,
+     "under": -215,
+     "p": 0.3622
+    },
+    {
+     "book": "fanduel",
+     "over": 162,
+     "under": -220,
+     "p": 0.357
+    },
+    {
+     "book": "bovada",
+     "over": 175,
+     "under": -240,
+     "p": 0.34
+    }
+   ],
+   "size_usd": 369.27,
+   "kind": "exchange",
+   "edge": 0.0351,
+   "grade": "B",
+   "id": "0089ab0a60-Ayo Dosunmu-player_threes-2.5-Over-kalshi",
+   "found_at": "2026-12-28T22:11:49.852217+00:00",
+   "result": null,
+   "actual": null,
+   "form": {
+    "n": 10,
+    "avg": 1.7,
+    "avg5": 1.4,
+    "hits": 2,
+    "last": [
+     2.0,
+     1.0,
+     0.0,
+     3.0,
+     1.0
+    ]
+   },
+   "why": "Sharp books make Over 2.5 about 36% (Pinnacle +158, Fanduel +162, Bovada +175). Kalshi pays +189 (2.89x, after Kalshi's fee), worth about +4% per bet at that chance. Form: averaging 1.4 over his last 5 and 1.7 over 10; over 2.5 in 2 of 10.",
+   "also": []
+  }
+ ],
  "recent": [
   {
    "actual": 14.0,

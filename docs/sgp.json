@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-28T16:31:34.132852+00:00",
- "scanned_at": "2026-12-28T16:31:34.132852+00:00",
+ "updated": "2026-12-28T22:11:49.852217+00:00",
+ "scanned_at": "2026-12-28T22:11:49.852217+00:00",
  "record": {
   "n": 37,
   "w": 11,
@@ -59,35 +59,35 @@
  },
  "open": [
   {
-   "id": "ca92c191eb-jj mccarthy-223.5-tyrone tracy-7.5",
-   "event_id": "ca92c191ebf7361ea56f9bbc09a5f51b",
-   "game": "New York Giants @ Detroit Lions",
-   "start": "2026-12-29T01:15:00Z",
-   "sport": "nfl",
    "cat": "own4",
+   "ev": 0.1334,
+   "event_id": "ca92c191ebf7361ea56f9bbc09a5f51b",
+   "fair_joint": 0.331,
+   "found_at": "2026-12-28T16:31:34.132852+00:00",
+   "game": "New York Giants @ Detroit Lions",
+   "id": "ca92c191eb-jj mccarthy-223.5-tyrone tracy-7.5",
    "legs": [
     {
-     "player": "J.J. McCarthy",
-     "market": "player_pass_yds",
+     "fair": 0.5255,
      "line": 223.5,
-     "fair": 0.5255
+     "market": "player_pass_yds",
+     "player": "J.J. McCarthy"
     },
     {
-     "player": "Tyrone Tracy Jr.",
-     "market": "player_reception_yds",
-     "line": 7.5,
      "fair": 0.5143,
+     "line": 7.5,
+     "market": "player_reception_yds",
+     "player": "Tyrone Tracy Jr.",
      "team": "New York Giants"
     }
    ],
-   "price": 0.292,
-   "fair_joint": 0.331,
-   "phi": 0.2431,
    "novig_ratio": 1.08,
-   "true_ratio": 1.224,
-   "ev": 0.1334,
-   "found_at": "2026-12-28T16:31:34.132852+00:00",
-   "result": null
+   "phi": 0.2431,
+   "price": 0.292,
+   "result": null,
+   "sport": "nfl",
+   "start": "2026-12-29T01:15:00Z",
+   "true_ratio": 1.224
   }
  ],
  "recent": [
@@ -1414,7 +1414,7 @@
  ],
  "board": [
   {
-   "id": "ca92c191eb-jj mccarthy-223.5-tyrone tracy-7.5",
+   "id": "ca92c191eb-jj mccarthy-224.5-tyrone tracy-8.5",
    "event_id": "ca92c191ebf7361ea56f9bbc09a5f51b",
    "game": "New York Giants @ Detroit Lions",
    "start": "2026-12-29T01:15:00Z",
@@ -1424,55 +1424,84 @@
     {
      "player": "J.J. McCarthy",
      "market": "player_pass_yds",
-     "line": 223.5,
-     "fair": 0.5255
+     "line": 224.5,
+     "fair": 0.4996
     },
     {
      "player": "Tyrone Tracy Jr.",
      "market": "player_reception_yds",
-     "line": 7.5,
-     "fair": 0.5143,
+     "line": 8.5,
+     "fair": 0.5014,
      "team": "New York Giants"
     }
    ],
-   "price": 0.292,
-   "fair_joint": 0.331,
+   "price": 0.293,
+   "fair_joint": 0.3113,
    "phi": 0.2431,
-   "novig_ratio": 1.08,
-   "true_ratio": 1.224,
-   "ev": 0.1334
+   "novig_ratio": 1.17,
+   "true_ratio": 1.243,
+   "ev": 0.0624
   },
   {
-   "id": "ca92c191eb-jj mccarthy-223.5-amon ra st brown-67.5",
+   "id": "ca92c191eb-jared goff-257.5-amon ra st brown-66.5",
    "event_id": "ca92c191ebf7361ea56f9bbc09a5f51b",
    "game": "New York Giants @ Detroit Lions",
    "start": "2026-12-29T01:15:00Z",
    "sport": "nfl",
-   "cat": "opp",
+   "cat": "own2",
    "legs": [
     {
-     "player": "J.J. McCarthy",
+     "player": "Jared Goff",
      "market": "player_pass_yds",
-     "line": 223.5,
-     "fair": 0.5255
+     "line": 257.5,
+     "fair": 0.5
     },
     {
      "player": "Amon-Ra St. Brown",
      "market": "player_reception_yds",
-     "line": 67.5,
-     "fair": 0.4932,
+     "line": 66.5,
+     "fair": 0.4987,
      "team": "Detroit Lions"
     }
    ],
-   "price": 0.251,
-   "fair_joint": 0.2587,
-   "phi": -0.0021,
-   "novig_ratio": 0.968,
-   "true_ratio": 0.998,
-   "ev": 0.0306
+   "price": 0.324,
+   "fair_joint": 0.331,
+   "phi": 0.3268,
+   "novig_ratio": 1.299,
+   "true_ratio": 1.328,
+   "ev": 0.0217
   },
   {
-   "id": "ca92c191eb-jj mccarthy-223.5-isaiah likely-53.5",
+   "id": "ca92c191eb-jared goff-257.5-jameson williams-71.5",
+   "event_id": "ca92c191ebf7361ea56f9bbc09a5f51b",
+   "game": "New York Giants @ Detroit Lions",
+   "start": "2026-12-29T01:15:00Z",
+   "sport": "nfl",
+   "cat": "own1",
+   "legs": [
+    {
+     "player": "Jared Goff",
+     "market": "player_pass_yds",
+     "line": 257.5,
+     "fair": 0.5
+    },
+    {
+     "player": "Jameson Williams",
+     "market": "player_reception_yds",
+     "line": 71.5,
+     "fair": 0.5,
+     "team": "Detroit Lions"
+    }
+   ],
+   "price": 0.324,
+   "fair_joint": 0.3284,
+   "phi": 0.3136,
+   "novig_ratio": 1.296,
+   "true_ratio": 1.314,
+   "ev": 0.0136
+  },
+  {
+   "id": "ca92c191eb-jj mccarthy-224.5-isaiah likely-53.5",
    "event_id": "ca92c191ebf7361ea56f9bbc09a5f51b",
    "game": "New York Giants @ Detroit Lions",
    "start": "2026-12-29T01:15:00Z",
@@ -1482,229 +1511,26 @@
     {
      "player": "J.J. McCarthy",
      "market": "player_pass_yds",
-     "line": 223.5,
-     "fair": 0.5255
+     "line": 224.5,
+     "fair": 0.4996
     },
     {
      "player": "Isaiah Likely",
      "market": "player_reception_yds",
      "line": 53.5,
-     "fair": 0.5007,
+     "fair": 0.5077,
      "team": "New York Giants"
     }
    ],
-   "price": 0.341,
-   "fair_joint": 0.3447,
+   "price": 0.338,
+   "fair_joint": 0.3353,
    "phi": 0.3268,
-   "novig_ratio": 1.296,
-   "true_ratio": 1.31,
-   "ev": 0.0109
+   "novig_ratio": 1.333,
+   "true_ratio": 1.322,
+   "ev": -0.0079
   },
   {
-   "id": "ca92c191eb-jared goff-257.5-amon ra st brown-67.5",
-   "event_id": "ca92c191ebf7361ea56f9bbc09a5f51b",
-   "game": "New York Giants @ Detroit Lions",
-   "start": "2026-12-29T01:15:00Z",
-   "sport": "nfl",
-   "cat": "own1",
-   "legs": [
-    {
-     "player": "Jared Goff",
-     "market": "player_pass_yds",
-     "line": 257.5,
-     "fair": 0.5002
-    },
-    {
-     "player": "Amon-Ra St. Brown",
-     "market": "player_reception_yds",
-     "line": 67.5,
-     "fair": 0.4932,
-     "team": "Detroit Lions"
-    }
-   ],
-   "price": 0.322,
-   "fair_joint": 0.3251,
-   "phi": 0.3136,
-   "novig_ratio": 1.305,
-   "true_ratio": 1.318,
-   "ev": 0.0097
-  },
-  {
-   "id": "ca92c191eb-jared goff-257.5-jameson williams-64.5",
-   "event_id": "ca92c191ebf7361ea56f9bbc09a5f51b",
-   "game": "New York Giants @ Detroit Lions",
-   "start": "2026-12-29T01:15:00Z",
-   "sport": "nfl",
-   "cat": "own2",
-   "legs": [
-    {
-     "player": "Jared Goff",
-     "market": "player_pass_yds",
-     "line": 257.5,
-     "fair": 0.5002
-    },
-    {
-     "player": "Jameson Williams",
-     "market": "player_reception_yds",
-     "line": 64.5,
-     "fair": 0.5005,
-     "team": "Detroit Lions"
-    }
-   ],
-   "price": 0.335,
-   "fair_joint": 0.3321,
-   "phi": 0.3268,
-   "novig_ratio": 1.338,
-   "true_ratio": 1.326,
-   "ev": -0.0087
-  },
-  {
-   "id": "ca92c191eb-jj mccarthy-223.5-malik nabers-74.5",
-   "event_id": "ca92c191ebf7361ea56f9bbc09a5f51b",
-   "game": "New York Giants @ Detroit Lions",
-   "start": "2026-12-29T01:15:00Z",
-   "sport": "nfl",
-   "cat": "own1",
-   "legs": [
-    {
-     "player": "J.J. McCarthy",
-     "market": "player_pass_yds",
-     "line": 223.5,
-     "fair": 0.5255
-    },
-    {
-     "player": "Malik Nabers",
-     "market": "player_reception_yds",
-     "line": 74.5,
-     "fair": 0.5016,
-     "team": "New York Giants"
-    }
-   ],
-   "price": 0.345,
-   "fair_joint": 0.3419,
-   "phi": 0.3136,
-   "novig_ratio": 1.309,
-   "true_ratio": 1.297,
-   "ev": -0.009
-  },
-  {
-   "id": "ca92c191eb-jj mccarthy-223.5-sam laporta-42.5",
-   "event_id": "ca92c191ebf7361ea56f9bbc09a5f51b",
-   "game": "New York Giants @ Detroit Lions",
-   "start": "2026-12-29T01:15:00Z",
-   "sport": "nfl",
-   "cat": "opp",
-   "legs": [
-    {
-     "player": "J.J. McCarthy",
-     "market": "player_pass_yds",
-     "line": 223.5,
-     "fair": 0.5255
-    },
-    {
-     "player": "Sam LaPorta",
-     "market": "player_reception_yds",
-     "line": 42.5,
-     "fair": 0.5,
-     "team": "Detroit Lions"
-    }
-   ],
-   "price": 0.268,
-   "fair_joint": 0.2622,
-   "phi": -0.0021,
-   "novig_ratio": 1.02,
-   "true_ratio": 0.998,
-   "ev": -0.0215
-  },
-  {
-   "id": "ca92c191eb-jj mccarthy-223.5-malachi fields-39.5",
-   "event_id": "ca92c191ebf7361ea56f9bbc09a5f51b",
-   "game": "New York Giants @ Detroit Lions",
-   "start": "2026-12-29T01:15:00Z",
-   "sport": "nfl",
-   "cat": "own3",
-   "legs": [
-    {
-     "player": "J.J. McCarthy",
-     "market": "player_pass_yds",
-     "line": 223.5,
-     "fair": 0.5255
-    },
-    {
-     "player": "Malachi Fields",
-     "market": "player_reception_yds",
-     "line": 39.5,
-     "fair": 0.4977,
-     "team": "New York Giants"
-    }
-   ],
-   "price": 0.319,
-   "fair_joint": 0.3112,
-   "phi": 0.1988,
-   "novig_ratio": 1.22,
-   "true_ratio": 1.19,
-   "ev": -0.0245
-  },
-  {
-   "id": "ca92c191eb-jj mccarthy-223.5-jameson williams-64.5",
-   "event_id": "ca92c191ebf7361ea56f9bbc09a5f51b",
-   "game": "New York Giants @ Detroit Lions",
-   "start": "2026-12-29T01:15:00Z",
-   "sport": "nfl",
-   "cat": "opp",
-   "legs": [
-    {
-     "player": "J.J. McCarthy",
-     "market": "player_pass_yds",
-     "line": 223.5,
-     "fair": 0.5255
-    },
-    {
-     "player": "Jameson Williams",
-     "market": "player_reception_yds",
-     "line": 64.5,
-     "fair": 0.5005,
-     "team": "Detroit Lions"
-    }
-   ],
-   "price": 0.273,
-   "fair_joint": 0.2625,
-   "phi": -0.0021,
-   "novig_ratio": 1.038,
-   "true_ratio": 0.998,
-   "ev": -0.0384
-  },
-  {
-   "id": "ca92c191eb-jared goff-257.5-malachi fields-39.5",
-   "event_id": "ca92c191ebf7361ea56f9bbc09a5f51b",
-   "game": "New York Giants @ Detroit Lions",
-   "start": "2026-12-29T01:15:00Z",
-   "sport": "nfl",
-   "cat": "opp",
-   "legs": [
-    {
-     "player": "Jared Goff",
-     "market": "player_pass_yds",
-     "line": 257.5,
-     "fair": 0.5002
-    },
-    {
-     "player": "Malachi Fields",
-     "market": "player_reception_yds",
-     "line": 39.5,
-     "fair": 0.4977,
-     "team": "New York Giants"
-    }
-   ],
-   "price": 0.259,
-   "fair_joint": 0.2484,
-   "phi": -0.0021,
-   "novig_ratio": 1.04,
-   "true_ratio": 0.998,
-   "ev": -0.0408
-  },
-  {
-   "id": "ca92c191eb-jared goff-257.5-sam laporta-42.5",
+   "id": "ca92c191eb-jared goff-257.5-sam laporta-46.5",
    "event_id": "ca92c191ebf7361ea56f9bbc09a5f51b",
    "game": "New York Giants @ Detroit Lions",
    "start": "2026-12-29T01:15:00Z",
@@ -1715,51 +1541,22 @@
      "player": "Jared Goff",
      "market": "player_pass_yds",
      "line": 257.5,
-     "fair": 0.5002
+     "fair": 0.5
     },
     {
      "player": "Sam LaPorta",
      "market": "player_reception_yds",
-     "line": 42.5,
-     "fair": 0.5,
+     "line": 46.5,
+     "fair": 0.4995,
      "team": "Detroit Lions"
     }
    ],
-   "price": 0.314,
-   "fair_joint": 0.2998,
+   "price": 0.308,
+   "fair_joint": 0.2994,
    "phi": 0.1988,
-   "novig_ratio": 1.255,
+   "novig_ratio": 1.233,
    "true_ratio": 1.199,
-   "ev": -0.0452
-  },
-  {
-   "id": "ca92c191eb-jared goff-257.5-malik nabers-74.5",
-   "event_id": "ca92c191ebf7361ea56f9bbc09a5f51b",
-   "game": "New York Giants @ Detroit Lions",
-   "start": "2026-12-29T01:15:00Z",
-   "sport": "nfl",
-   "cat": "opp",
-   "legs": [
-    {
-     "player": "Jared Goff",
-     "market": "player_pass_yds",
-     "line": 257.5,
-     "fair": 0.5002
-    },
-    {
-     "player": "Malik Nabers",
-     "market": "player_reception_yds",
-     "line": 74.5,
-     "fair": 0.5016,
-     "team": "New York Giants"
-    }
-   ],
-   "price": 0.266,
-   "fair_joint": 0.2504,
-   "phi": -0.0021,
-   "novig_ratio": 1.06,
-   "true_ratio": 0.998,
-   "ev": -0.0587
+   "ev": -0.0278
   },
   {
    "id": "ca92c191eb-jared goff-257.5-isaiah likely-53.5",
@@ -1773,22 +1570,225 @@
      "player": "Jared Goff",
      "market": "player_pass_yds",
      "line": 257.5,
-     "fair": 0.5002
+     "fair": 0.5
     },
     {
      "player": "Isaiah Likely",
      "market": "player_reception_yds",
      "line": 53.5,
-     "fair": 0.5007,
+     "fair": 0.5077,
      "team": "New York Giants"
     }
    ],
-   "price": 0.273,
-   "fair_joint": 0.2499,
+   "price": 0.266,
+   "fair_joint": 0.2533,
    "phi": -0.0021,
-   "novig_ratio": 1.09,
+   "novig_ratio": 1.048,
    "true_ratio": 0.998,
-   "ev": -0.0845
+   "ev": -0.0477
+  },
+  {
+   "id": "ca92c191eb-jj mccarthy-224.5-jameson williams-71.5",
+   "event_id": "ca92c191ebf7361ea56f9bbc09a5f51b",
+   "game": "New York Giants @ Detroit Lions",
+   "start": "2026-12-29T01:15:00Z",
+   "sport": "nfl",
+   "cat": "opp",
+   "legs": [
+    {
+     "player": "J.J. McCarthy",
+     "market": "player_pass_yds",
+     "line": 224.5,
+     "fair": 0.4996
+    },
+    {
+     "player": "Jameson Williams",
+     "market": "player_reception_yds",
+     "line": 71.5,
+     "fair": 0.5,
+     "team": "Detroit Lions"
+    }
+   ],
+   "price": 0.262,
+   "fair_joint": 0.2493,
+   "phi": -0.0021,
+   "novig_ratio": 1.049,
+   "true_ratio": 0.998,
+   "ev": -0.0485
+  },
+  {
+   "id": "ca92c191eb-jj mccarthy-224.5-amon ra st brown-66.5",
+   "event_id": "ca92c191ebf7361ea56f9bbc09a5f51b",
+   "game": "New York Giants @ Detroit Lions",
+   "start": "2026-12-29T01:15:00Z",
+   "sport": "nfl",
+   "cat": "opp",
+   "legs": [
+    {
+     "player": "J.J. McCarthy",
+     "market": "player_pass_yds",
+     "line": 224.5,
+     "fair": 0.4996
+    },
+    {
+     "player": "Amon-Ra St. Brown",
+     "market": "player_reception_yds",
+     "line": 66.5,
+     "fair": 0.4987,
+     "team": "Detroit Lions"
+    }
+   ],
+   "price": 0.262,
+   "fair_joint": 0.2486,
+   "phi": -0.0021,
+   "novig_ratio": 1.052,
+   "true_ratio": 0.998,
+   "ev": -0.0511
+  },
+  {
+   "id": "ca92c191eb-jj mccarthy-224.5-sam laporta-46.5",
+   "event_id": "ca92c191ebf7361ea56f9bbc09a5f51b",
+   "game": "New York Giants @ Detroit Lions",
+   "start": "2026-12-29T01:15:00Z",
+   "sport": "nfl",
+   "cat": "opp",
+   "legs": [
+    {
+     "player": "J.J. McCarthy",
+     "market": "player_pass_yds",
+     "line": 224.5,
+     "fair": 0.4996
+    },
+    {
+     "player": "Sam LaPorta",
+     "market": "player_reception_yds",
+     "line": 46.5,
+     "fair": 0.4995,
+     "team": "Detroit Lions"
+    }
+   ],
+   "price": 0.264,
+   "fair_joint": 0.249,
+   "phi": -0.0021,
+   "novig_ratio": 1.058,
+   "true_ratio": 0.998,
+   "ev": -0.0567
+  },
+  {
+   "id": "ca92c191eb-jared goff-257.5-malachi fields-37.5",
+   "event_id": "ca92c191ebf7361ea56f9bbc09a5f51b",
+   "game": "New York Giants @ Detroit Lions",
+   "start": "2026-12-29T01:15:00Z",
+   "sport": "nfl",
+   "cat": "opp",
+   "legs": [
+    {
+     "player": "Jared Goff",
+     "market": "player_pass_yds",
+     "line": 257.5,
+     "fair": 0.5
+    },
+    {
+     "player": "Malachi Fields",
+     "market": "player_reception_yds",
+     "line": 37.5,
+     "fair": 0.4995,
+     "team": "New York Giants"
+    }
+   ],
+   "price": 0.269,
+   "fair_joint": 0.2492,
+   "phi": -0.0021,
+   "novig_ratio": 1.077,
+   "true_ratio": 0.998,
+   "ev": -0.0736
+  },
+  {
+   "id": "ca92c191eb-jj mccarthy-224.5-malik nabers-74.5",
+   "event_id": "ca92c191ebf7361ea56f9bbc09a5f51b",
+   "game": "New York Giants @ Detroit Lions",
+   "start": "2026-12-29T01:15:00Z",
+   "sport": "nfl",
+   "cat": "own1",
+   "legs": [
+    {
+     "player": "J.J. McCarthy",
+     "market": "player_pass_yds",
+     "line": 224.5,
+     "fair": 0.4996
+    },
+    {
+     "player": "Malik Nabers",
+     "market": "player_reception_yds",
+     "line": 74.5,
+     "fair": 0.5069,
+     "team": "New York Giants"
+    }
+   ],
+   "price": 0.36,
+   "fair_joint": 0.3317,
+   "phi": 0.3136,
+   "novig_ratio": 1.421,
+   "true_ratio": 1.31,
+   "ev": -0.0787
+  },
+  {
+   "id": "ca92c191eb-jared goff-257.5-malik nabers-74.5",
+   "event_id": "ca92c191ebf7361ea56f9bbc09a5f51b",
+   "game": "New York Giants @ Detroit Lions",
+   "start": "2026-12-29T01:15:00Z",
+   "sport": "nfl",
+   "cat": "opp",
+   "legs": [
+    {
+     "player": "Jared Goff",
+     "market": "player_pass_yds",
+     "line": 257.5,
+     "fair": 0.5
+    },
+    {
+     "player": "Malik Nabers",
+     "market": "player_reception_yds",
+     "line": 74.5,
+     "fair": 0.5069,
+     "team": "New York Giants"
+    }
+   ],
+   "price": 0.278,
+   "fair_joint": 0.2529,
+   "phi": -0.0021,
+   "novig_ratio": 1.097,
+   "true_ratio": 0.998,
+   "ev": -0.0902
+  },
+  {
+   "id": "ca92c191eb-jj mccarthy-224.5-malachi fields-37.5",
+   "event_id": "ca92c191ebf7361ea56f9bbc09a5f51b",
+   "game": "New York Giants @ Detroit Lions",
+   "start": "2026-12-29T01:15:00Z",
+   "sport": "nfl",
+   "cat": "own3",
+   "legs": [
+    {
+     "player": "J.J. McCarthy",
+     "market": "player_pass_yds",
+     "line": 224.5,
+     "fair": 0.4996
+    },
+    {
+     "player": "Malachi Fields",
+     "market": "player_reception_yds",
+     "line": 37.5,
+     "fair": 0.4995,
+     "team": "New York Giants"
+    }
+   ],
+   "price": 0.331,
+   "fair_joint": 0.2992,
+   "phi": 0.1988,
+   "novig_ratio": 1.326,
+   "true_ratio": 1.199,
+   "ev": -0.0959
   }
  ],
  "correlations": {
