@@ -40999,6 +40999,9 @@
   }
  },
  {
+  "a_at": "2026-12-28T12:25:12.317343+00:00",
+  "a_elites": 2,
+  "a_price": 0.35,
   "alerted_at": "2026-12-28T12:15:00.792133+00:00",
   "cid": "0x01fc83a2d727e91c71f6c78bf1dd867584000000000000000000000000000000",
   "delay_s": 14,
@@ -41008,12 +41011,13 @@
   "elite_ts": "2026-12-28T12:14:46+00:00",
   "elite_usd": 272.0,
   "elite_wallets": [
-   "0xeebb46fe81e5195f4b34f207a44d4d2b7a890b96"
+   "0xeebb46fe81e5195f4b34f207a44d4d2b7a890b96",
+   "0x5b100dbef7ec223acf02717598789ef90b679659"
   ],
   "event_title": "Dota 2: MODUS vs Monaspa (BO3) - CIS Battle Playoffs",
   "fill_price": 0.37,
   "fill_usd_available": 35.01,
-  "grade": "B",
+  "grade": "A",
   "id": "0x01fc83a2-1-1798460100",
   "idx": 1,
   "market_type": "child_moneyline",
@@ -41042,6 +41046,46 @@
     "side": 1,
     "status": "ok",
     "url": "https://polymarket.us/event/dota2-modus-mnsp-2026-12-28"
+   }
+  }
+ },
+ {
+  "alerted_at": "2026-12-28T12:30:28.956688+00:00",
+  "cid": "0x017a3a5188fbb1938dd6465a3579f751a1000000000000000000000000000000",
+  "delay_s": -69,
+  "elite_n": 689,
+  "elite_price": 0.48,
+  "elite_roi": 0.1061,
+  "elite_ts": "2026-12-28T12:31:37+00:00",
+  "elite_usd": 527.78,
+  "elite_wallets": [
+   "0x5b100dbef7ec223acf02717598789ef90b679659"
+  ],
+  "event_title": "Dota 2: Spirit Academy vs Team Synapse (BO3) - Esports Pro Circuit  Decider stage A",
+  "fill_price": 0.48,
+  "fill_usd_available": 311.46,
+  "grade": "B",
+  "id": "0x017a3a51-0-1798461028",
+  "idx": 0,
+  "market_type": "child_moneyline",
+  "pick": "Spirit Academy (Map 1)",
+  "pnl_100": null,
+  "result": null,
+  "sport": "dota2",
+  "url": "https://polymarket.com/event/dota2-spirit1-synaps-2026-12-28",
+  "venues": {
+   "kalshi": {
+    "ask": 0.49,
+    "ask_size": 108.0,
+    "fee": 0.0175,
+    "status": "ok",
+    "team": "Spirit Academy",
+    "ticker": "KXDOTA2MAP-26DEC280700SYNSPIRITAC-1-SPIRITAC",
+    "url": "https://kalshi.com/markets/kxdota2map"
+   },
+   "pmus": {
+    "reason": "404 Client Error: Not Found for url: https://gateway.polymarket.us/v1/events/slug/dota2-spirit1-synaps-2026-12-28",
+    "status": "not_listed"
    }
   }
  }
