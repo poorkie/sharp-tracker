@@ -40524,11 +40524,13 @@
   "elite_price": 0.15,
   "elite_roi": 0.0818,
   "elite_ts": "2026-12-27T23:14:05+00:00",
-  "elite_usd": 2973.29,
+  "elite_usd": 3717.91,
   "elite_wallets": [
    "0x0d530c144869e03178ccc59425abbc5931a1e4d8",
    "0x0d6a1ada6d7ff785ab4b7263d9ce8e2baa85aa98",
-   "0xb5527654d309c6617addabbb64e47931cf35b70c"
+   "0xb5527654d309c6617addabbb64e47931cf35b70c",
+   "0x228b8d11eba89bf1c554f8879a9293b7106daf4c",
+   "0x2005d16a84ceefa912d4e380cd32e7ff827875ea"
   ],
   "event_title": "Hornets vs. Heat",
   "fill_price": 0.16,
@@ -40671,9 +40673,10 @@
   "elite_price": 0.85,
   "elite_roi": 0.0818,
   "elite_ts": "2026-12-28T01:11:49+00:00",
-  "elite_usd": 445.4,
+  "elite_usd": 853.63,
   "elite_wallets": [
-   "0x0d530c144869e03178ccc59425abbc5931a1e4d8"
+   "0x0d530c144869e03178ccc59425abbc5931a1e4d8",
+   "0x228b8d11eba89bf1c554f8879a9293b7106daf4c"
   ],
   "event_title": "Pacers vs. Nuggets",
   "fill_price": 0.89,
@@ -40707,6 +40710,47 @@
     "side": 1,
     "status": "ok",
     "url": "https://polymarket.us/event/nba-ind-den-2026-12-27"
+   }
+  }
+ },
+ {
+  "alerted_at": "2026-12-28T01:30:26.799571+00:00",
+  "cid": "0x016109370978a3fb24bcdbc5e2e4067318000000000000000000000000000000",
+  "delay_s": -18,
+  "elite_n": 1162,
+  "elite_price": 0.4956,
+  "elite_roi": 0.1614,
+  "elite_ts": "2026-12-28T01:30:44+00:00",
+  "elite_usd": 14017.41,
+  "elite_wallets": [
+   "0xf9dcbb0a9b740625738cdd7cf83db99c7deaaba7",
+   "0x0d6a1ada6d7ff785ab4b7263d9ce8e2baa85aa98"
+  ],
+  "event_title": "Timberwolves vs. Warriors",
+  "fill_price": 0.51,
+  "fill_usd_available": 44062.19,
+  "grade": "B",
+  "id": "0x01610937-1-1798421426",
+  "idx": 1,
+  "market_type": "moneyline",
+  "pick": "Warriors",
+  "pnl_100": null,
+  "result": null,
+  "sport": "nba",
+  "url": "https://polymarket.com/event/nba-min-gsw-2026-12-27",
+  "venues": {
+   "kalshi": {
+    "ask": 0.51,
+    "ask_size": 224714.61,
+    "fee": 0.0175,
+    "status": "ok",
+    "team": "Golden State",
+    "ticker": "KXNBAGAME-26DEC27MINGSW-GSW",
+    "url": "https://kalshi.com/markets/kxnbagame"
+   },
+   "pmus": {
+    "reason": "404 Client Error: Not Found for url: https://gateway.polymarket.us/v1/events/slug/nba-min-gsw-2026-12-27",
+    "status": "not_listed"
    }
   }
  }
