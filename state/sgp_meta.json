@@ -1,438 +1,409 @@
 {
  "board": [
   {
-   "cat": "own2",
-   "ev": 0.0775,
-   "event_id": "b1c4ec04c3398a9efa25492000858384",
-   "fair_joint": 0.3319,
-   "game": "Jacksonville Jaguars @ Dallas Cowboys",
-   "id": "b1c4ec04c3-trevor lawrence-257.5-jakobi meyers-47.5",
+   "cat": "opp",
+   "ev": -0.0587,
+   "event_id": "ca92c191ebf7361ea56f9bbc09a5f51b",
+   "fair_joint": 0.2504,
+   "game": "New York Giants @ Detroit Lions",
+   "id": "ca92c191eb-jared goff-257.5-malik nabers-74.5",
    "legs": [
     {
-     "fair": 0.5096,
+     "fair": 0.5002,
      "line": 257.5,
      "market": "player_pass_yds",
-     "player": "Trevor Lawrence"
+     "player": "Jared Goff"
     },
     {
-     "fair": 0.4996,
-     "line": 47.5,
+     "fair": 0.5016,
+     "line": 74.5,
      "market": "player_reception_yds",
-     "player": "Jakobi Meyers",
-     "team": "Jacksonville Jaguars"
+     "player": "Malik Nabers",
+     "team": "New York Giants"
     }
    ],
-   "novig_ratio": 1.21,
-   "phi": 0.3092,
-   "price": 0.308,
+   "novig_ratio": 1.06,
+   "phi": -0.0021,
+   "price": 0.266,
    "sport": "nfl",
-   "start": "2026-12-28T01:20:00Z",
-   "true_ratio": 1.304
+   "start": "2026-12-29T01:15:00Z",
+   "true_ratio": 0.998
+  },
+  {
+   "cat": "own2",
+   "ev": -0.0087,
+   "event_id": "ca92c191ebf7361ea56f9bbc09a5f51b",
+   "fair_joint": 0.3321,
+   "game": "New York Giants @ Detroit Lions",
+   "id": "ca92c191eb-jared goff-257.5-jameson williams-64.5",
+   "legs": [
+    {
+     "fair": 0.5002,
+     "line": 257.5,
+     "market": "player_pass_yds",
+     "player": "Jared Goff"
+    },
+    {
+     "fair": 0.5005,
+     "line": 64.5,
+     "market": "player_reception_yds",
+     "player": "Jameson Williams",
+     "team": "Detroit Lions"
+    }
+   ],
+   "novig_ratio": 1.338,
+   "phi": 0.3268,
+   "price": 0.335,
+   "sport": "nfl",
+   "start": "2026-12-29T01:15:00Z",
+   "true_ratio": 1.326
   },
   {
    "cat": "opp",
-   "ev": -0.0217,
-   "event_id": "b1c4ec04c3398a9efa25492000858384",
-   "fair_joint": 0.2544,
-   "game": "Jacksonville Jaguars @ Dallas Cowboys",
-   "id": "b1c4ec04c3-trevor lawrence-257.5-ryan flournoy-29.5",
+   "ev": -0.0845,
+   "event_id": "ca92c191ebf7361ea56f9bbc09a5f51b",
+   "fair_joint": 0.2499,
+   "game": "New York Giants @ Detroit Lions",
+   "id": "ca92c191eb-jared goff-257.5-isaiah likely-53.5",
    "legs": [
     {
-     "fair": 0.5096,
+     "fair": 0.5002,
      "line": 257.5,
      "market": "player_pass_yds",
-     "player": "Trevor Lawrence"
+     "player": "Jared Goff"
     },
     {
-     "fair": 0.5001,
-     "line": 29.5,
+     "fair": 0.5007,
+     "line": 53.5,
      "market": "player_reception_yds",
-     "player": "Ryan Flournoy",
-     "team": "Dallas Cowboys"
+     "player": "Isaiah Likely",
+     "team": "New York Giants"
+    }
+   ],
+   "novig_ratio": 1.09,
+   "phi": -0.0021,
+   "price": 0.273,
+   "sport": "nfl",
+   "start": "2026-12-29T01:15:00Z",
+   "true_ratio": 0.998
+  },
+  {
+   "cat": "own3",
+   "ev": -0.0452,
+   "event_id": "ca92c191ebf7361ea56f9bbc09a5f51b",
+   "fair_joint": 0.2998,
+   "game": "New York Giants @ Detroit Lions",
+   "id": "ca92c191eb-jared goff-257.5-sam laporta-42.5",
+   "legs": [
+    {
+     "fair": 0.5002,
+     "line": 257.5,
+     "market": "player_pass_yds",
+     "player": "Jared Goff"
+    },
+    {
+     "fair": 0.5,
+     "line": 42.5,
+     "market": "player_reception_yds",
+     "player": "Sam LaPorta",
+     "team": "Detroit Lions"
+    }
+   ],
+   "novig_ratio": 1.255,
+   "phi": 0.1988,
+   "price": 0.314,
+   "sport": "nfl",
+   "start": "2026-12-29T01:15:00Z",
+   "true_ratio": 1.199
+  },
+  {
+   "cat": "own1",
+   "ev": 0.0097,
+   "event_id": "ca92c191ebf7361ea56f9bbc09a5f51b",
+   "fair_joint": 0.3251,
+   "game": "New York Giants @ Detroit Lions",
+   "id": "ca92c191eb-jared goff-257.5-amon ra st brown-67.5",
+   "legs": [
+    {
+     "fair": 0.5002,
+     "line": 257.5,
+     "market": "player_pass_yds",
+     "player": "Jared Goff"
+    },
+    {
+     "fair": 0.4932,
+     "line": 67.5,
+     "market": "player_reception_yds",
+     "player": "Amon-Ra St. Brown",
+     "team": "Detroit Lions"
+    }
+   ],
+   "novig_ratio": 1.305,
+   "phi": 0.3136,
+   "price": 0.322,
+   "sport": "nfl",
+   "start": "2026-12-29T01:15:00Z",
+   "true_ratio": 1.318
+  },
+  {
+   "cat": "opp",
+   "ev": -0.0408,
+   "event_id": "ca92c191ebf7361ea56f9bbc09a5f51b",
+   "fair_joint": 0.2484,
+   "game": "New York Giants @ Detroit Lions",
+   "id": "ca92c191eb-jared goff-257.5-malachi fields-39.5",
+   "legs": [
+    {
+     "fair": 0.5002,
+     "line": 257.5,
+     "market": "player_pass_yds",
+     "player": "Jared Goff"
+    },
+    {
+     "fair": 0.4977,
+     "line": 39.5,
+     "market": "player_reception_yds",
+     "player": "Malachi Fields",
+     "team": "New York Giants"
+    }
+   ],
+   "novig_ratio": 1.04,
+   "phi": -0.0021,
+   "price": 0.259,
+   "sport": "nfl",
+   "start": "2026-12-29T01:15:00Z",
+   "true_ratio": 0.998
+  },
+  {
+   "cat": "own1",
+   "ev": -0.009,
+   "event_id": "ca92c191ebf7361ea56f9bbc09a5f51b",
+   "fair_joint": 0.3419,
+   "game": "New York Giants @ Detroit Lions",
+   "id": "ca92c191eb-jj mccarthy-223.5-malik nabers-74.5",
+   "legs": [
+    {
+     "fair": 0.5255,
+     "line": 223.5,
+     "market": "player_pass_yds",
+     "player": "J.J. McCarthy"
+    },
+    {
+     "fair": 0.5016,
+     "line": 74.5,
+     "market": "player_reception_yds",
+     "player": "Malik Nabers",
+     "team": "New York Giants"
+    }
+   ],
+   "novig_ratio": 1.309,
+   "phi": 0.3136,
+   "price": 0.345,
+   "sport": "nfl",
+   "start": "2026-12-29T01:15:00Z",
+   "true_ratio": 1.297
+  },
+  {
+   "cat": "opp",
+   "ev": -0.0384,
+   "event_id": "ca92c191ebf7361ea56f9bbc09a5f51b",
+   "fair_joint": 0.2625,
+   "game": "New York Giants @ Detroit Lions",
+   "id": "ca92c191eb-jj mccarthy-223.5-jameson williams-64.5",
+   "legs": [
+    {
+     "fair": 0.5255,
+     "line": 223.5,
+     "market": "player_pass_yds",
+     "player": "J.J. McCarthy"
+    },
+    {
+     "fair": 0.5005,
+     "line": 64.5,
+     "market": "player_reception_yds",
+     "player": "Jameson Williams",
+     "team": "Detroit Lions"
+    }
+   ],
+   "novig_ratio": 1.038,
+   "phi": -0.0021,
+   "price": 0.273,
+   "sport": "nfl",
+   "start": "2026-12-29T01:15:00Z",
+   "true_ratio": 0.998
+  },
+  {
+   "cat": "own2",
+   "ev": 0.0109,
+   "event_id": "ca92c191ebf7361ea56f9bbc09a5f51b",
+   "fair_joint": 0.3447,
+   "game": "New York Giants @ Detroit Lions",
+   "id": "ca92c191eb-jj mccarthy-223.5-isaiah likely-53.5",
+   "legs": [
+    {
+     "fair": 0.5255,
+     "line": 223.5,
+     "market": "player_pass_yds",
+     "player": "J.J. McCarthy"
+    },
+    {
+     "fair": 0.5007,
+     "line": 53.5,
+     "market": "player_reception_yds",
+     "player": "Isaiah Likely",
+     "team": "New York Giants"
+    }
+   ],
+   "novig_ratio": 1.296,
+   "phi": 0.3268,
+   "price": 0.341,
+   "sport": "nfl",
+   "start": "2026-12-29T01:15:00Z",
+   "true_ratio": 1.31
+  },
+  {
+   "cat": "own4",
+   "ev": 0.1334,
+   "event_id": "ca92c191ebf7361ea56f9bbc09a5f51b",
+   "fair_joint": 0.331,
+   "game": "New York Giants @ Detroit Lions",
+   "id": "ca92c191eb-jj mccarthy-223.5-tyrone tracy-7.5",
+   "legs": [
+    {
+     "fair": 0.5255,
+     "line": 223.5,
+     "market": "player_pass_yds",
+     "player": "J.J. McCarthy"
+    },
+    {
+     "fair": 0.5143,
+     "line": 7.5,
+     "market": "player_reception_yds",
+     "player": "Tyrone Tracy Jr.",
+     "team": "New York Giants"
+    }
+   ],
+   "novig_ratio": 1.08,
+   "phi": 0.2431,
+   "price": 0.292,
+   "sport": "nfl",
+   "start": "2026-12-29T01:15:00Z",
+   "true_ratio": 1.224
+  },
+  {
+   "cat": "opp",
+   "ev": -0.0215,
+   "event_id": "ca92c191ebf7361ea56f9bbc09a5f51b",
+   "fair_joint": 0.2622,
+   "game": "New York Giants @ Detroit Lions",
+   "id": "ca92c191eb-jj mccarthy-223.5-sam laporta-42.5",
+   "legs": [
+    {
+     "fair": 0.5255,
+     "line": 223.5,
+     "market": "player_pass_yds",
+     "player": "J.J. McCarthy"
+    },
+    {
+     "fair": 0.5,
+     "line": 42.5,
+     "market": "player_reception_yds",
+     "player": "Sam LaPorta",
+     "team": "Detroit Lions"
     }
    ],
    "novig_ratio": 1.02,
-   "phi": -0.0018,
-   "price": 0.26,
+   "phi": -0.0021,
+   "price": 0.268,
    "sport": "nfl",
-   "start": "2026-12-28T01:20:00Z",
+   "start": "2026-12-29T01:15:00Z",
    "true_ratio": 0.998
   },
   {
-   "cat": "own4",
-   "ev": 0.118,
-   "event_id": "b1c4ec04c3398a9efa25492000858384",
-   "fair_joint": 0.3175,
-   "game": "Jacksonville Jaguars @ Dallas Cowboys",
-   "id": "b1c4ec04c3-trevor lawrence-257.5-josh cameron-16.5",
-   "legs": [
-    {
-     "fair": 0.5096,
-     "line": 257.5,
-     "market": "player_pass_yds",
-     "player": "Trevor Lawrence"
-    },
-    {
-     "fair": 0.4981,
-     "line": 16.5,
-     "market": "player_reception_yds",
-     "player": "Josh Cameron",
-     "team": "Jacksonville Jaguars"
-    }
-   ],
-   "novig_ratio": 1.119,
-   "phi": 0.2548,
-   "price": 0.284,
-   "sport": "nfl",
-   "start": "2026-12-28T01:20:00Z",
-   "true_ratio": 1.251
-  },
-  {
    "cat": "opp",
-   "ev": 0.0124,
-   "event_id": "b1c4ec04c3398a9efa25492000858384",
-   "fair_joint": 0.2541,
-   "game": "Jacksonville Jaguars @ Dallas Cowboys",
-   "id": "b1c4ec04c3-trevor lawrence-257.5-george pickens-72.5",
+   "ev": 0.0306,
+   "event_id": "ca92c191ebf7361ea56f9bbc09a5f51b",
+   "fair_joint": 0.2587,
+   "game": "New York Giants @ Detroit Lions",
+   "id": "ca92c191eb-jj mccarthy-223.5-amon ra st brown-67.5",
    "legs": [
     {
-     "fair": 0.5096,
-     "line": 257.5,
+     "fair": 0.5255,
+     "line": 223.5,
      "market": "player_pass_yds",
-     "player": "Trevor Lawrence"
+     "player": "J.J. McCarthy"
     },
     {
-     "fair": 0.4995,
-     "line": 72.5,
+     "fair": 0.4932,
+     "line": 67.5,
      "market": "player_reception_yds",
-     "player": "George Pickens",
-     "team": "Dallas Cowboys"
+     "player": "Amon-Ra St. Brown",
+     "team": "Detroit Lions"
     }
    ],
-   "novig_ratio": 0.986,
-   "phi": -0.0018,
+   "novig_ratio": 0.968,
+   "phi": -0.0021,
    "price": 0.251,
    "sport": "nfl",
-   "start": "2026-12-28T01:20:00Z",
+   "start": "2026-12-29T01:15:00Z",
    "true_ratio": 0.998
   },
   {
    "cat": "own3",
-   "ev": 0.0073,
-   "event_id": "b1c4ec04c3398a9efa25492000858384",
-   "fair_joint": 0.3052,
-   "game": "Jacksonville Jaguars @ Dallas Cowboys",
-   "id": "b1c4ec04c3-trevor lawrence-257.5-brenton strange-27.5",
+   "ev": -0.0245,
+   "event_id": "ca92c191ebf7361ea56f9bbc09a5f51b",
+   "fair_joint": 0.3112,
+   "game": "New York Giants @ Detroit Lions",
+   "id": "ca92c191eb-jj mccarthy-223.5-malachi fields-39.5",
    "legs": [
     {
-     "fair": 0.5096,
-     "line": 257.5,
+     "fair": 0.5255,
+     "line": 223.5,
      "market": "player_pass_yds",
-     "player": "Trevor Lawrence"
+     "player": "J.J. McCarthy"
     },
     {
-     "fair": 0.5,
-     "line": 27.5,
+     "fair": 0.4977,
+     "line": 39.5,
      "market": "player_reception_yds",
-     "player": "Brenton Strange",
-     "team": "Jacksonville Jaguars"
+     "player": "Malachi Fields",
+     "team": "New York Giants"
     }
    ],
-   "novig_ratio": 1.189,
-   "phi": 0.2018,
-   "price": 0.303,
+   "novig_ratio": 1.22,
+   "phi": 0.1988,
+   "price": 0.319,
    "sport": "nfl",
-   "start": "2026-12-28T01:20:00Z",
-   "true_ratio": 1.198
-  },
-  {
-   "cat": "own1",
-   "ev": 0.0056,
-   "event_id": "b1c4ec04c3398a9efa25492000858384",
-   "fair_joint": 0.3308,
-   "game": "Jacksonville Jaguars @ Dallas Cowboys",
-   "id": "b1c4ec04c3-trevor lawrence-257.5-parker washington-79.5",
-   "legs": [
-    {
-     "fair": 0.5096,
-     "line": 257.5,
-     "market": "player_pass_yds",
-     "player": "Trevor Lawrence"
-    },
-    {
-     "fair": 0.5019,
-     "line": 79.5,
-     "market": "player_reception_yds",
-     "player": "Parker Washington",
-     "team": "Jacksonville Jaguars"
-    }
-   ],
-   "novig_ratio": 1.286,
-   "phi": 0.3004,
-   "price": 0.329,
-   "sport": "nfl",
-   "start": "2026-12-28T01:20:00Z",
-   "true_ratio": 1.294
-  },
-  {
-   "cat": "opp",
-   "ev": 0.0264,
-   "event_id": "b1c4ec04c3398a9efa25492000858384",
-   "fair_joint": 0.2556,
-   "game": "Jacksonville Jaguars @ Dallas Cowboys",
-   "id": "b1c4ec04c3-trevor lawrence-257.5-ceedee lamb-85.5",
-   "legs": [
-    {
-     "fair": 0.5096,
-     "line": 257.5,
-     "market": "player_pass_yds",
-     "player": "Trevor Lawrence"
-    },
-    {
-     "fair": 0.5024,
-     "line": 85.5,
-     "market": "player_reception_yds",
-     "player": "CeeDee Lamb",
-     "team": "Dallas Cowboys"
-    }
-   ],
-   "novig_ratio": 0.973,
-   "phi": -0.0018,
-   "price": 0.249,
-   "sport": "nfl",
-   "start": "2026-12-28T01:20:00Z",
-   "true_ratio": 0.998
-  },
-  {
-   "cat": "opp",
-   "ev": 0.0334,
-   "event_id": "b1c4ec04c3398a9efa25492000858384",
-   "fair_joint": 0.2521,
-   "game": "Jacksonville Jaguars @ Dallas Cowboys",
-   "id": "b1c4ec04c3-dak prescott-266.5-jakobi meyers-47.5",
-   "legs": [
-    {
-     "fair": 0.5056,
-     "line": 266.5,
-     "market": "player_pass_yds",
-     "player": "Dak Prescott"
-    },
-    {
-     "fair": 0.4996,
-     "line": 47.5,
-     "market": "player_reception_yds",
-     "player": "Jakobi Meyers",
-     "team": "Jacksonville Jaguars"
-    }
-   ],
-   "novig_ratio": 0.966,
-   "phi": -0.0018,
-   "price": 0.244,
-   "sport": "nfl",
-   "start": "2026-12-28T01:20:00Z",
-   "true_ratio": 0.998
-  },
-  {
-   "cat": "own3",
-   "ev": 0.0177,
-   "event_id": "b1c4ec04c3398a9efa25492000858384",
-   "fair_joint": 0.3033,
-   "game": "Jacksonville Jaguars @ Dallas Cowboys",
-   "id": "b1c4ec04c3-dak prescott-266.5-ryan flournoy-29.5",
-   "legs": [
-    {
-     "fair": 0.5056,
-     "line": 266.5,
-     "market": "player_pass_yds",
-     "player": "Dak Prescott"
-    },
-    {
-     "fair": 0.5001,
-     "line": 29.5,
-     "market": "player_reception_yds",
-     "player": "Ryan Flournoy",
-     "team": "Dallas Cowboys"
-    }
-   ],
-   "novig_ratio": 1.179,
-   "phi": 0.2018,
-   "price": 0.298,
-   "sport": "nfl",
-   "start": "2026-12-28T01:20:00Z",
-   "true_ratio": 1.2
-  },
-  {
-   "cat": "own4",
-   "ev": 0.151,
-   "event_id": "b1c4ec04c3398a9efa25492000858384",
-   "fair_joint": 0.3154,
-   "game": "Jacksonville Jaguars @ Dallas Cowboys",
-   "id": "b1c4ec04c3-dak prescott-266.5-brevyn spann ford-17.5",
-   "legs": [
-    {
-     "fair": 0.5056,
-     "line": 266.5,
-     "market": "player_pass_yds",
-     "player": "Dak Prescott"
-    },
-    {
-     "fair": 0.4978,
-     "line": 17.5,
-     "market": "player_reception_yds",
-     "player": "Brevyn Spann-Ford",
-     "team": "Dallas Cowboys"
-    }
-   ],
-   "novig_ratio": 1.089,
-   "phi": 0.2548,
-   "price": 0.274,
-   "sport": "nfl",
-   "start": "2026-12-28T01:20:00Z",
-   "true_ratio": 1.253
-  },
-  {
-   "cat": "own2",
-   "ev": 0.0958,
-   "event_id": "b1c4ec04c3398a9efa25492000858384",
-   "fair_joint": 0.3298,
-   "game": "Jacksonville Jaguars @ Dallas Cowboys",
-   "id": "b1c4ec04c3-dak prescott-266.5-george pickens-72.5",
-   "legs": [
-    {
-     "fair": 0.5056,
-     "line": 266.5,
-     "market": "player_pass_yds",
-     "player": "Dak Prescott"
-    },
-    {
-     "fair": 0.4995,
-     "line": 72.5,
-     "market": "player_reception_yds",
-     "player": "George Pickens",
-     "team": "Dallas Cowboys"
-    }
-   ],
-   "novig_ratio": 1.192,
-   "phi": 0.3092,
-   "price": 0.301,
-   "sport": "nfl",
-   "start": "2026-12-28T01:20:00Z",
-   "true_ratio": 1.306
-  },
-  {
-   "cat": "opp",
-   "ev": 0.0134,
-   "event_id": "b1c4ec04c3398a9efa25492000858384",
-   "fair_joint": 0.2523,
-   "game": "Jacksonville Jaguars @ Dallas Cowboys",
-   "id": "b1c4ec04c3-dak prescott-266.5-brenton strange-27.5",
-   "legs": [
-    {
-     "fair": 0.5056,
-     "line": 266.5,
-     "market": "player_pass_yds",
-     "player": "Dak Prescott"
-    },
-    {
-     "fair": 0.5,
-     "line": 27.5,
-     "market": "player_reception_yds",
-     "player": "Brenton Strange",
-     "team": "Jacksonville Jaguars"
-    }
-   ],
-   "novig_ratio": 0.985,
-   "phi": -0.0018,
-   "price": 0.249,
-   "sport": "nfl",
-   "start": "2026-12-28T01:20:00Z",
-   "true_ratio": 0.998
-  },
-  {
-   "cat": "opp",
-   "ev": 0.0051,
-   "event_id": "b1c4ec04c3398a9efa25492000858384",
-   "fair_joint": 0.2533,
-   "game": "Jacksonville Jaguars @ Dallas Cowboys",
-   "id": "b1c4ec04c3-dak prescott-266.5-parker washington-79.5",
-   "legs": [
-    {
-     "fair": 0.5056,
-     "line": 266.5,
-     "market": "player_pass_yds",
-     "player": "Dak Prescott"
-    },
-    {
-     "fair": 0.5019,
-     "line": 79.5,
-     "market": "player_reception_yds",
-     "player": "Parker Washington",
-     "team": "Jacksonville Jaguars"
-    }
-   ],
-   "novig_ratio": 0.993,
-   "phi": -0.0018,
-   "price": 0.252,
-   "sport": "nfl",
-   "start": "2026-12-28T01:20:00Z",
-   "true_ratio": 0.998
-  },
-  {
-   "cat": "own1",
-   "ev": 0.0685,
-   "event_id": "b1c4ec04c3398a9efa25492000858384",
-   "fair_joint": 0.3291,
-   "game": "Jacksonville Jaguars @ Dallas Cowboys",
-   "id": "b1c4ec04c3-dak prescott-266.5-ceedee lamb-85.5",
-   "legs": [
-    {
-     "fair": 0.5056,
-     "line": 266.5,
-     "market": "player_pass_yds",
-     "player": "Dak Prescott"
-    },
-    {
-     "fair": 0.5024,
-     "line": 85.5,
-     "market": "player_reception_yds",
-     "player": "CeeDee Lamb",
-     "team": "Dallas Cowboys"
-    }
-   ],
-   "novig_ratio": 1.213,
-   "phi": 0.3004,
-   "price": 0.308,
-   "sport": "nfl",
-   "start": "2026-12-28T01:20:00Z",
-   "true_ratio": 1.296
+   "start": "2026-12-29T01:15:00Z",
+   "true_ratio": 1.19
   }
  ],
  "correlations": {
   "opp": {
-   "n": 1050,
-   "phi": -0.0018,
+   "n": 1064,
+   "phi": -0.0021,
    "ratio": 0.998
   },
   "own1": {
-   "n": 368,
-   "phi": 0.3004,
-   "ratio": 1.292
+   "n": 372,
+   "phi": 0.3136,
+   "ratio": 1.307
   },
   "own2": {
-   "n": 334,
-   "phi": 0.3092,
-   "ratio": 1.309
+   "n": 340,
+   "phi": 0.3268,
+   "ratio": 1.329
   },
   "own3": {
-   "n": 348,
-   "phi": 0.2018,
-   "ratio": 1.192
+   "n": 352,
+   "phi": 0.1988,
+   "ratio": 1.189
   },
   "own4": {
-   "n": 329,
-   "phi": 0.2548,
-   "ratio": 1.249
+   "n": 332,
+   "phi": 0.2431,
+   "ratio": 1.237
   }
  },
- "scanned_at": "2026-12-27T22:12:29.147043+00:00"
+ "scanned_at": "2026-12-28T16:31:34.132852+00:00"
 }

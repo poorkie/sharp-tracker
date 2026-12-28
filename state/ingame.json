@@ -39545,8 +39545,8 @@
   "idx": 1,
   "market_type": "moneyline",
   "pick": "Troll Division",
-  "pnl_100": null,
-  "result": null,
+  "pnl_100": 0.0,
+  "result": "VOID",
   "source": "live",
   "sport": "dota2",
   "url": "https://polymarket.com/event/dota2-pandil-trolld-2026-12-27",
@@ -39555,6 +39555,7 @@
     "ask": 0.79,
     "ask_size": 81.26,
     "fee": 0.0116,
+    "pnl_100": 0.0,
     "status": "ok",
     "team": "Troll Division",
     "ticker": "KXDOTA2GAME-26DEC271000TROPAN-TRO",
@@ -41310,6 +41311,47 @@
    },
    "pmus": {
     "reason": "404 Client Error: Not Found for url: https://gateway.polymarket.us/v1/events/slug/dota2-modus-legend1-2026-12-28",
+    "status": "not_listed"
+   }
+  }
+ },
+ {
+  "alerted_at": "2026-12-28T16:24:15.323558+00:00",
+  "cid": "0x01b6b08dbe24e704a44fe5bf5e7c4bab5d000000000000000000000000000000",
+  "delay_s": 72,
+  "elite_n": 136,
+  "elite_price": 0.8,
+  "elite_roi": 0.301,
+  "elite_ts": "2026-12-28T16:23:03+00:00",
+  "elite_usd": 1307.78,
+  "elite_wallets": [
+   "0xc0e4f49b80a2162aa8c1c1ad1bd0867574e3dd38"
+  ],
+  "event_title": "Dota 2: Natus Vincere vs LEGION (BO5) - EPL Masters Playoffs",
+  "fill_price": 0.79,
+  "fill_usd_available": 643.85,
+  "grade": "B",
+  "id": "0x01b6b08d-0-1798475055",
+  "idx": 0,
+  "market_type": "child_moneyline",
+  "pick": "Natus Vincere (Map 1)",
+  "pnl_100": null,
+  "result": null,
+  "source": "live",
+  "sport": "dota2",
+  "url": "https://polymarket.com/event/dota2-navi-legion1-2026-12-28",
+  "venues": {
+   "kalshi": {
+    "ask": 0.79,
+    "ask_size": 59.84,
+    "fee": 0.0116,
+    "status": "ok",
+    "team": "Natus Vincere",
+    "ticker": "KXDOTA2MAP-26DEC280900LEGNAVI-1-NAVI",
+    "url": "https://kalshi.com/markets/kxdota2map"
+   },
+   "pmus": {
+    "reason": "404 Client Error: Not Found for url: https://gateway.polymarket.us/v1/events/slug/dota2-navi-legion1-2026-12-28",
     "status": "not_listed"
    }
   }
