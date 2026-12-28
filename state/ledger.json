@@ -18899,7 +18899,7 @@
     "prob": 0.3636
    }
   ],
-  "close_price": 0.315,
+  "close_price": 0.305,
   "clv": null,
   "condition_id": "0x0156cd0f3fcf882e20538c9162fcc2744e000000000000000000000000000000",
   "entry_price": 0.335,
@@ -18909,17 +18909,26 @@
   "grade_why": [],
   "id": "0x0156cd0f-0-1798474223",
   "kind": "ELITE_CONSENSUS",
+  "lock": {
+   "at": "2026-12-28T23:50:24.435966+00:00",
+   "late": false,
+   "price": 0.305,
+   "reason": "Elite still in",
+   "rule": 2,
+   "verdict": "PLAY"
+  },
   "market_type": "moneyline",
   "max_prob": 0.35,
   "n_people": 3,
-  "n_wallets": 4,
+  "n_wallets": 5,
   "outcome": "Tampa Bay Lightning",
   "outcome_index": 0,
   "pnl_100": null,
   "question": "Tampa Bay Lightning vs. Carolina Hurricanes",
   "result": null,
-  "sharp_usd": 3524.36,
+  "sharp_usd": 8710.8,
   "sport": "nhl",
+  "updates": 1,
   "url": "https://polymarket.com/event/nhl-tb-car-2026-12-28"
  },
  {
@@ -19002,5 +19011,40 @@
   "sharp_usd": 3978.27,
   "sport": "nba",
   "url": "https://polymarket.com/event/nba-cle-bos-2026-12-28"
+ },
+ {
+  "alerted_at": "2026-12-28T23:50:24.435966+00:00",
+  "book_fair": null,
+  "books": [],
+  "close_price": 0.545,
+  "clv": null,
+  "condition_id": "0x017907f689e4db6141c818f384892c1aea000000000000000000000000000000",
+  "entry_price": 0.545,
+  "event_title": "Edmonton Oilers vs. Washington Capitals",
+  "game_start": "2026-12-29T00:00:00+00:00",
+  "grade": "A",
+  "grade_why": [],
+  "id": "0x017907f6-1-1798501824",
+  "kind": "ELITE_CONSENSUS",
+  "lock": {
+   "at": "2026-12-28T23:50:24.435966+00:00",
+   "late": false,
+   "price": 0.545,
+   "reason": "Elite still in",
+   "rule": 2,
+   "verdict": "PLAY"
+  },
+  "market_type": "totals",
+  "max_prob": 0.56,
+  "n_people": 4,
+  "n_wallets": 4,
+  "outcome": "Under 6.5",
+  "outcome_index": 1,
+  "pnl_100": null,
+  "question": "Edmonton Oilers vs. Washington Capitals: O/U 6.5",
+  "result": null,
+  "sharp_usd": 4842.3,
+  "sport": "nhl",
+  "url": "https://polymarket.com/event/nhl-edm-wsh-2026-12-28"
  }
 ]
