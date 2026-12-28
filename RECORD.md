@@ -1,18 +1,18 @@
 # Sharp Tracker: graded record
 
-Updated 2026-12-28 00:30 UTC. Every alert is logged at the price when it fired and graded automatically, losses included. CLV = price at game start minus alert price; consistently positive CLV is the strongest sign of real edge.
+Updated 2026-12-28 00:40 UTC. Every alert is logged at the price when it fired and graded automatically, losses included. CLV = price at game start minus alert price; consistently positive CLV is the strongest sign of real edge.
 
 ## Overall
 | | Record | Units ($100 = 1u) | ROI | Avg CLV | Beat close | Pending |
 |---|---|---|---|---|---|---|
-| All alerts | 165-153 | -2.54u | -0.8% | -0.1¢ | 35% | 18 |
+| All alerts | 167-153 | -0.57u | -0.2% | -0.1¢ | 36% | 18 |
 
 ## By signal
 | | Record | Units ($100 = 1u) | ROI | Avg CLV | Beat close | Pending |
 |---|---|---|---|---|---|---|
 | CONSENSUS | 5-5 | -1.90u | -19.0% | +0.4¢ | 30% | 0 |
 | ELITE | 0-3 | -3.00u | -100.0% | -1.3¢ | 33% | 0 |
-| ELITE_CONSENSUS | 160-145 | +2.36u | +0.8% | -0.1¢ | 35% | 18 |
+| ELITE_CONSENSUS | 162-145 | +4.33u | +1.4% | -0.1¢ | 36% | 18 |
 
 ## By sport
 | | Record | Units ($100 = 1u) | ROI | Avg CLV | Beat close | Pending |
@@ -22,13 +22,15 @@ Updated 2026-12-28 00:30 UTC. Every alert is logged at the price when it fired a
 | CFB | 1-0 | +1.60u | +159.7% | +4.0¢ | 100% | 0 |
 | DOTA2 | 1-4 | -3.54u | -70.8% | -0.2¢ | 0% | 0 |
 | EPL | 14-12 | -3.12u | -12.0% | +0.4¢ | 38% | 0 |
-| NBA | 96-78 | +14.20u | +8.2% | -0.1¢ | 43% | 14 |
-| NFL | 28-36 | -12.26u | -19.2% | -0.1¢ | 28% | 4 |
+| NBA | 96-78 | +14.20u | +8.2% | -0.1¢ | 43% | 15 |
+| NFL | 30-36 | -10.29u | -15.6% | +0.1¢ | 30% | 3 |
 | NHL | 21-20 | -0.30u | -0.7% | -0.6¢ | 12% | 0 |
 
 ## Last 50 alerts
 | Alerted (UTC) | Sport | Pick | Entry | Close | Books fair | Sharps | Result |
 |---|---|---|---|---|---|---|---|
+| 2026-12-28 00:40 | NFL | [Jaguars: Jaguars vs. Cowboys](https://polymarket.com/event/nfl-jax-dal-2026-12-28) | 0.60 | 0.60 | 61% | 5 / $63,116 | pending |
+| 2026-12-28 00:40 | NBA | [Over 224.5: Grizzlies vs. Lakers](https://polymarket.com/event/nba-mem-lal-2026-12-27) | 0.39 | 0.39 | – | 4 / $4,522 | pending |
 | 2026-12-27 23:40 | NBA | [Under 221.5: Trail Blazers vs. Pistons](https://polymarket.com/event/nba-por-det-2026-12-27) | 0.55 | 0.54 | – | 3 / $21,360 | pending |
 | 2026-12-27 23:00 | NBA | [Under 217.5: Hawks vs. Spurs](https://polymarket.com/event/nba-atl-sas-2026-12-27) | 0.51 | 0.48 | – | 3 / $5,302 | pending |
 | 2026-12-27 23:00 | NFL | [Cowboys +2.5: Jaguars vs. Cowboys](https://polymarket.com/event/nfl-jax-dal-2026-12-28) | 0.42 | 0.43 | – | 4 / $2,837 | pending |
@@ -56,10 +58,10 @@ Updated 2026-12-28 00:30 UTC. Every alert is logged at the price when it fired a
 | 2026-12-27 14:40 | NFL | [Buccaneers -2.5: Buccaneers vs. Falcons](https://polymarket.com/event/nfl-tb-atl-2026-12-27) | 0.57 | 0.56 | – | 3 / $86,273 | WIN (+74) |
 | 2026-12-27 14:40 | NFL | [Steelers +3.5: Panthers vs. Steelers](https://polymarket.com/event/nfl-car-pit-2026-12-27) | 0.56 | 0.54 | – | 5 / $11,253 | LOSS (-100) |
 | 2026-12-27 14:00 | EPL | [Under 3.5: Manchester United FC vs. Nottingham Forest FC - More Markets](https://polymarket.com/event/epl-mun-not-2026-12-27-more-markets) | 0.64 | 0.62 | – | 3 / $3,402 | WIN (+57) |
-| 2026-12-27 13:30 | NFL | [Under 48.5: 49ers vs. Chiefs](https://polymarket.com/event/nfl-sf-kc-2026-12-27) | 0.54 | 0.55 | – | 3 / $140,353 | pending |
+| 2026-12-27 13:30 | NFL | [Under 48.5: 49ers vs. Chiefs](https://polymarket.com/event/nfl-sf-kc-2026-12-27) | 0.54 | 0.55 | – | 3 / $140,353 | WIN (+87) |
 | 2026-12-27 13:20 | NFL | [Ravens: Browns vs. Ravens](https://polymarket.com/event/nfl-cle-bal-2026-12-27) | 0.59 | 0.58 | 60% | 3 / $14,345 | WIN (+68) |
 | 2026-12-27 10:40 | EPL | [Coventry City FC +1.5: Coventry City FC vs. Chelsea FC - More Markets](https://polymarket.com/event/epl-cov-che-2026-12-27-more-markets) | 0.65 | 0.64 | – | 6 / $11,381 | LOSS (-100) |
-| 2026-12-27 09:50 | NFL | [Chiefs +2.5: 49ers vs. Chiefs](https://polymarket.com/event/nfl-sf-kc-2026-12-27) | 0.47 | 0.55 | – | 4 / $3,241 | pending |
+| 2026-12-27 09:50 | NFL | [Chiefs +2.5: 49ers vs. Chiefs](https://polymarket.com/event/nfl-sf-kc-2026-12-27) | 0.47 | 0.55 | – | 4 / $3,241 | WIN (+111) |
 | 2026-12-27 08:40 | EPL | [Nottingham Forest FC +1.5: Manchester United FC vs. Nottingham Forest FC - More Markets](https://polymarket.com/event/epl-mun-not-2026-12-27-more-markets) | 0.74 | 0.72 | – | 5 / $11,108 | LOSS (-100) |
 | 2026-12-27 07:20 | NFL | [Under 54.5: Jaguars vs. Cowboys](https://polymarket.com/event/nfl-jax-dal-2026-12-28) | 0.48 | 0.42 | – | 5 / $4,420 | pending |
 | 2026-12-27 06:50 | NFL | [Browns +2.5: Browns vs. Ravens](https://polymarket.com/event/nfl-cle-bal-2026-12-27) | 0.45 | 0.47 | – | 3 / $23,954 | LOSS (-100) |
@@ -77,5 +79,3 @@ Updated 2026-12-28 00:30 UTC. Every alert is logged at the price when it fired a
 | 2026-12-26 17:30 | NBA | [Over 233.5: Pacers vs. Jazz](https://polymarket.com/event/nba-ind-uta-2026-12-26) | 0.49 | 0.47 | – | 5 / $4,214 | LOSS (-100) |
 | 2026-12-26 17:10 | NHL | [Montreal Canadiens: Toronto Maple Leafs vs. Montreal Canadiens](https://polymarket.com/event/nhl-tor-mon-2026-12-26) | 0.57 | 0.56 | 59% | 7 / $12,726 | WIN (+74) |
 | 2026-12-26 17:00 | NBA | [Wizards +3.5: Trail Blazers vs. Wizards](https://polymarket.com/event/nba-por-was-2026-12-26) | 0.41 | 0.35 | – | 3 / $3,477 | WIN (+147) |
-| 2026-12-26 16:50 | EPL | [Hull City AFC +1.5: Hull City AFC vs. Liverpool FC - More Markets](https://polymarket.com/event/epl-hul-liv-2026-12-26-more-markets) | 0.65 | 0.65 | – | 5 / $12,313 | WIN (+55) |
-| 2026-12-26 16:50 | NBA | [Under 214.5: Hornets vs. Hawks](https://polymarket.com/event/nba-cha-atl-2026-12-26) | 0.52 | 0.58 | – | 3 / $8,860 | LOSS (-100) |
