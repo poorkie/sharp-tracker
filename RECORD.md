@@ -1,18 +1,18 @@
 # Sharp Tracker: graded record
 
-Updated 2026-12-29 22:40 UTC. Every alert is logged at the price when it fired and graded automatically, losses included. CLV = price at game start minus alert price; consistently positive CLV is the strongest sign of real edge.
+Updated 2026-12-29 22:47 UTC. Every alert is logged at the price when it fired and graded automatically, losses included. CLV = price at game start minus alert price; consistently positive CLV is the strongest sign of real edge.
 
 ## Overall
 | | Record | Units ($100 = 1u) | ROI | Avg CLV | Beat close | Pending |
 |---|---|---|---|---|---|---|
-| All alerts | 183-169 | -2.32u | -0.7% | -0.0¢ | 35% | 16 |
+| All alerts | 183-169 | -2.32u | -0.7% | -0.0¢ | 35% | 18 |
 
 ## By signal
 | | Record | Units ($100 = 1u) | ROI | Avg CLV | Beat close | Pending |
 |---|---|---|---|---|---|---|
 | CONSENSUS | 5-5 | -1.90u | -19.0% | +0.4¢ | 30% | 0 |
 | ELITE | 0-3 | -3.00u | -100.0% | -1.3¢ | 33% | 0 |
-| ELITE_CONSENSUS | 178-161 | +2.58u | +0.8% | -0.1¢ | 35% | 16 |
+| ELITE_CONSENSUS | 178-161 | +2.58u | +0.8% | -0.1¢ | 35% | 18 |
 
 ## By sport
 | | Record | Units ($100 = 1u) | ROI | Avg CLV | Beat close | Pending |
@@ -22,13 +22,15 @@ Updated 2026-12-29 22:40 UTC. Every alert is logged at the price when it fired a
 | CFB | 1-0 | +1.60u | +159.7% | +4.0¢ | 100% | 0 |
 | DOTA2 | 1-4 | -3.54u | -70.8% | -0.2¢ | 0% | 0 |
 | EPL | 15-14 | -3.97u | -13.7% | +0.5¢ | 41% | 1 |
-| NBA | 108-89 | +13.75u | +7.0% | -0.1¢ | 42% | 12 |
+| NBA | 108-89 | +13.75u | +7.0% | -0.1¢ | 42% | 13 |
 | NFL | 32-38 | -10.57u | -15.1% | -0.1¢ | 30% | 0 |
-| NHL | 22-21 | -0.46u | -1.1% | -0.6¢ | 12% | 2 |
+| NHL | 22-21 | -0.46u | -1.1% | -0.6¢ | 12% | 3 |
 
 ## Last 50 alerts
 | Alerted (UTC) | Sport | Pick | Entry | Close | Books fair | Sharps | Result |
 |---|---|---|---|---|---|---|---|
+| 2026-12-29 22:47 | NHL | [Toronto Maple Leafs: Toronto Maple Leafs vs. Anaheim Ducks](https://polymarket.com/event/nhl-tor-ana-2026-12-29) | 0.49 | 0.49 | 51% | 3 / $14,573 | pending |
+| 2026-12-29 22:47 | NBA | [Clippers +8.5: Clippers vs. Pacers](https://polymarket.com/event/nba-lac-ind-2026-12-29) | 0.47 | 0.47 | – | 5 / $2,115 | pending |
 | 2026-12-29 22:40 | NHL | [Dallas Stars +1.5: Dallas Stars vs. Ottawa Senators](https://polymarket.com/event/nhl-dal-ott-2026-12-29) | 0.65 | 0.65 | – | 3 / $15,263 | pending |
 | 2026-12-29 22:40 | NBA | [Mavericks +1.5: Heat vs. Mavericks](https://polymarket.com/event/nba-mia-dal-2026-12-29) | 0.48 | 0.48 | – | 4 / $5,212 | pending |
 | 2026-12-29 22:40 | NBA | [Under 223.5: Rockets vs. Lakers](https://polymarket.com/event/nba-hou-lal-2026-12-29) | 0.46 | 0.46 | – | 3 / $2,786 | pending |
@@ -77,5 +79,3 @@ Updated 2026-12-29 22:40 UTC. Every alert is logged at the price when it fired a
 | 2026-12-27 19:20 | NBA | [Over 218.5: Bucks vs. Magic](https://polymarket.com/event/nba-mil-orl-2026-12-27) | 0.58 | 0.59 | – | 3 / $2,703 | LOSS (-100) |
 | 2026-12-27 18:50 | EPL | [Under 5.5: Crystal Palace FC vs. Arsenal FC - More Markets](https://polymarket.com/event/epl-cry-ars-2026-12-27-more-markets) | 0.92 | 0.92 | – | 3 / $2,244 | WIN (+9) |
 | 2026-12-27 18:00 | NBA | [Over 230.5: Wizards vs. Cavaliers](https://polymarket.com/event/nba-was-cle-2026-12-27) | 0.45 | 0.44 | – | 4 / $4,778 | LOSS (-100) |
-| 2026-12-27 17:00 | NFL | [Patriots +3.5: Patriots vs. Jets](https://polymarket.com/event/nfl-ne-nyj-2026-12-27) | 0.57 | 0.58 | – | 5 / $3,978 | LOSS (-100) |
-| 2026-12-27 16:50 | NFL | [Chargers -4.5: Chargers vs. Dolphins](https://polymarket.com/event/nfl-lac-mia-2026-12-27) | 0.48 | 0.48 | – | 5 / $32,461 | LOSS (-100) |
