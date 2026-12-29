@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T21:33:43.858075+00:00",
+ "updated": "2026-12-29T17:07:13.699282+00:00",
  "mode": "parlay",
  "start": 10.0,
  "goals": [
@@ -20,73 +20,76 @@
   1.85,
   2.35
  ],
- "current": {
-  "n": 4,
-  "started": "2026-12-27T13:01:47.809452+00:00",
-  "steps": [
-   {
-    "legs": [
-     {
-      "event_id": "0f23afce92c2f0af28973c0a7533763e",
-      "sport_key": "americanfootball_nfl",
-      "game": "Cleveland Browns @ Baltimore Ravens",
-      "home": "Baltimore Ravens",
-      "away": "Cleveland Browns",
-      "start": "2026-12-27T18:00:00Z",
-      "market": "h2h",
-      "name": "Baltimore Ravens",
-      "point": null,
-      "label": "Baltimore Ravens to win",
-      "book": "novig",
-      "book_name": "Novig",
-      "price": -147,
-      "dec": 1.6803,
-      "fair": 0.6008,
-      "ev": 0.0095,
-      "result": null
-     },
-     {
-      "event_id": "1d08c42d1c7e9e05aa7999caa59e843d",
-      "sport_key": "basketball_nba",
-      "game": "Oklahoma City Thunder @ Houston Rockets",
-      "home": "Houston Rockets",
-      "away": "Oklahoma City Thunder",
-      "start": "2026-12-27T20:40:00Z",
-      "market": "h2h",
-      "name": "Houston Rockets",
-      "point": null,
-      "label": "Houston Rockets to win",
-      "book": "novig",
-      "book_name": "Novig",
-      "price": -900,
-      "dec": 1.1111,
-      "fair": 0.8784,
-      "ev": -0.024,
-      "result": null
-     }
-    ],
-    "label": "Baltimore Ravens to win + Houston Rockets to win",
-    "game": "Cleveland Browns @ Baltimore Ravens / Oklahoma City Thunder @ Houston Rockets",
-    "start": "2026-12-27T20:40:00Z",
-    "first_start": "2026-12-27T18:00:00Z",
-    "dec": 1.867,
-    "price": -115,
-    "fair": 0.5277,
-    "ev": -0.0148,
-    "book_name": "Novig",
-    "rollable": false,
-    "stake": 10.0,
-    "to_win": 18.67,
-    "placed_at": "2026-12-27T13:01:47.809452+00:00",
-    "result": null
-   }
-  ],
-  "status": "climbing",
-  "bank": 10.0,
-  "peak": 10.0,
-  "goals": []
- },
+ "current": null,
  "history": [
+  {
+   "n": 4,
+   "started": "2026-12-27T13:01:47.809452+00:00",
+   "steps": [
+    {
+     "legs": [
+      {
+       "event_id": "0f23afce92c2f0af28973c0a7533763e",
+       "sport_key": "americanfootball_nfl",
+       "game": "Cleveland Browns @ Baltimore Ravens",
+       "home": "Baltimore Ravens",
+       "away": "Cleveland Browns",
+       "start": "2026-12-27T18:00:00Z",
+       "market": "h2h",
+       "name": "Baltimore Ravens",
+       "point": null,
+       "label": "Baltimore Ravens to win",
+       "book": "novig",
+       "book_name": "Novig",
+       "price": -147,
+       "dec": 1.6803,
+       "fair": 0.6008,
+       "ev": 0.0095,
+       "result": "WIN"
+      },
+      {
+       "event_id": "1d08c42d1c7e9e05aa7999caa59e843d",
+       "sport_key": "basketball_nba",
+       "game": "Oklahoma City Thunder @ Houston Rockets",
+       "home": "Houston Rockets",
+       "away": "Oklahoma City Thunder",
+       "start": "2026-12-27T20:40:00Z",
+       "market": "h2h",
+       "name": "Houston Rockets",
+       "point": null,
+       "label": "Houston Rockets to win",
+       "book": "novig",
+       "book_name": "Novig",
+       "price": -900,
+       "dec": 1.1111,
+       "fair": 0.8784,
+       "ev": -0.024,
+       "result": "LOSS"
+      }
+     ],
+     "label": "Baltimore Ravens to win + Houston Rockets to win",
+     "game": "Cleveland Browns @ Baltimore Ravens / Oklahoma City Thunder @ Houston Rockets",
+     "start": "2026-12-27T20:40:00Z",
+     "first_start": "2026-12-27T18:00:00Z",
+     "dec": 1.867,
+     "price": -115,
+     "fair": 0.5277,
+     "ev": -0.0148,
+     "book_name": "Novig",
+     "rollable": false,
+     "stake": 10.0,
+     "to_win": 18.67,
+     "placed_at": "2026-12-27T13:01:47.809452+00:00",
+     "result": "LOSS",
+     "graded_at": "2026-12-29T17:07:13.699282+00:00"
+    }
+   ],
+   "status": "busted",
+   "bank": 0.0,
+   "peak": 10.0,
+   "goals": [],
+   "ended": "2026-12-29T17:07:13.699282+00:00"
+  },
   {
    "n": 3,
    "started": "2026-12-24T13:01:13.333370+00:00",
@@ -521,10 +524,10 @@
   }
  ],
  "stats": {
-  "climbs": 3,
-  "steps_graded": 7,
+  "climbs": 4,
+  "steps_graded": 8,
   "step_wins": 4,
-  "expected_wins": 3.4,
+  "expected_wins": 3.9,
   "spent": 40.0,
   "reached": {
    "$100": 0,

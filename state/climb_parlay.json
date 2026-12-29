@@ -455,7 +455,7 @@
        "dec": 1.6803,
        "fair": 0.6008,
        "ev": 0.0095,
-       "result": null
+       "result": "WIN"
       },
       {
        "event_id": "1d08c42d1c7e9e05aa7999caa59e843d",
@@ -474,7 +474,7 @@
        "dec": 1.1111,
        "fair": 0.8784,
        "ev": -0.024,
-       "result": null
+       "result": "LOSS"
       }
      ],
      "label": "Baltimore Ravens to win + Houston Rockets to win",
@@ -490,13 +490,15 @@
      "stake": 10.0,
      "to_win": 18.67,
      "placed_at": "2026-12-27T13:01:47.809452+00:00",
-     "result": null
+     "result": "LOSS",
+     "graded_at": "2026-12-29T17:07:13.699282+00:00"
     }
    ],
-   "status": "climbing",
-   "bank": 10.0,
+   "status": "busted",
+   "bank": 0.0,
    "peak": 10.0,
-   "goals": []
+   "goals": [],
+   "ended": "2026-12-29T17:07:13.699282+00:00"
   }
  ],
  "last_look": "2026-12-27T13:01:47.809452+00:00",
@@ -773,5 +775,5 @@
    "ev": -0.0197
   }
  ],
- "last_grade_try": "2026-12-27T21:33:43.858075+00:00"
+ "last_grade_try": "2026-12-29T17:07:13.699282+00:00"
 }

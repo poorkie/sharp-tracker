@@ -349,7 +349,7 @@
        "dec": 1.1111,
        "fair": 0.8784,
        "ev": -0.024,
-       "result": null
+       "result": "LOSS"
       },
       {
        "event_id": "c5c7e995033853dc33d3f59eec77f0d5",
@@ -368,7 +368,7 @@
        "dec": 1.2268,
        "fair": 0.8018,
        "ev": -0.0164,
-       "result": null
+       "result": "WIN"
       },
       {
        "event_id": "5629844b64f516e3ac845e724ab277ff",
@@ -387,7 +387,7 @@
        "dec": 1.361,
        "fair": 0.7256,
        "ev": -0.0124,
-       "result": null
+       "result": "WIN"
       }
      ],
      "label": "Houston Rockets to win + Cleveland Cavaliers to win + Orlando Magic to win",
@@ -403,13 +403,15 @@
      "stake": 10.0,
      "to_win": 18.55,
      "placed_at": "2026-12-27T13:01:47.809452+00:00",
-     "result": null
+     "result": "LOSS",
+     "graded_at": "2026-12-29T17:07:13.699282+00:00"
     }
    ],
-   "status": "climbing",
-   "bank": 10.0,
+   "status": "busted",
+   "bank": 0.0,
    "peak": 10.0,
-   "goals": []
+   "goals": [],
+   "ended": "2026-12-29T17:07:13.699282+00:00"
   }
  ],
  "last_look": "2026-12-27T13:01:47.809452+00:00",
@@ -686,5 +688,5 @@
    "ev": -0.0197
   }
  ],
- "last_grade_try": "2026-12-27T04:42:03.178895+00:00"
+ "last_grade_try": "2026-12-29T17:07:13.699282+00:00"
 }

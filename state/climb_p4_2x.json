@@ -319,7 +319,7 @@
        "dec": 1.1111,
        "fair": 0.8784,
        "ev": -0.024,
-       "result": null
+       "result": "LOSS"
       },
       {
        "event_id": "c5c7e995033853dc33d3f59eec77f0d5",
@@ -338,7 +338,7 @@
        "dec": 1.2268,
        "fair": 0.8018,
        "ev": -0.0164,
-       "result": null
+       "result": "WIN"
       },
       {
        "event_id": "0bc6f06ce733090aebc162502efa0d7d",
@@ -357,7 +357,7 @@
        "dec": 1.2193,
        "fair": 0.8002,
        "ev": -0.0243,
-       "result": null
+       "result": "WIN"
       },
       {
        "event_id": "169054107e05e46cd457492d878e90fe",
@@ -376,7 +376,7 @@
        "dec": 1.274,
        "fair": 0.7752,
        "ev": -0.0124,
-       "result": null
+       "result": "WIN"
       }
      ],
      "label": "Houston Rockets to win + Cleveland Cavaliers to win + New York Knicks to win + Denver Nuggets to win",
@@ -392,13 +392,15 @@
      "stake": 41.79,
      "to_win": 88.49,
      "placed_at": "2026-12-27T13:01:47.809452+00:00",
-     "result": null
+     "result": "LOSS",
+     "graded_at": "2026-12-29T17:07:13.699282+00:00"
     }
    ],
-   "status": "climbing",
-   "bank": 41.79,
+   "status": "busted",
+   "bank": 0.0,
    "peak": 41.79,
-   "goals": []
+   "goals": [],
+   "ended": "2026-12-29T17:07:13.699282+00:00"
   }
  ],
  "last_look": "2026-12-27T13:01:47.809452+00:00",
@@ -675,5 +677,5 @@
    "ev": -0.0197
   }
  ],
- "last_grade_try": "2026-12-24T03:41:13.642834+00:00"
+ "last_grade_try": "2026-12-29T17:07:13.699282+00:00"
 }

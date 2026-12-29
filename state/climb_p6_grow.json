@@ -618,7 +618,7 @@
        "dec": 1.6803,
        "fair": 0.6008,
        "ev": 0.0095,
-       "result": null
+       "result": "WIN"
       },
       {
        "event_id": "1d08c42d1c7e9e05aa7999caa59e843d",
@@ -637,7 +637,7 @@
        "dec": 1.1111,
        "fair": 0.8784,
        "ev": -0.024,
-       "result": null
+       "result": "LOSS"
       },
       {
        "event_id": "6096ed1bf26268622d4bc6f3da0f0c7d",
@@ -656,7 +656,7 @@
        "dec": 1.2907,
        "fair": 0.7693,
        "ev": -0.007,
-       "result": null
+       "result": "LOSS"
       },
       {
        "event_id": "183d00f3b95fd677662f3e82848834a2",
@@ -675,7 +675,7 @@
        "dec": 1.5495,
        "fair": 0.643,
        "ev": -0.0036,
-       "result": null
+       "result": "LOSS"
       },
       {
        "event_id": "63b6ce78d173fb2b424ca34daf663502",
@@ -694,7 +694,7 @@
        "dec": 1.8,
        "fair": 0.5583,
        "ev": 0.0049,
-       "result": null
+       "result": "WIN"
       }
      ],
      "label": "Los Angeles Chargers to win + Baltimore Ravens to win + Houston Rockets to win + Miami Heat to win + New Jersey Devils to win + Los Angeles Lakers to win",
@@ -710,13 +710,15 @@
      "stake": 10.0,
      "to_win": 100.32,
      "placed_at": "2026-12-27T13:01:47.809452+00:00",
-     "result": null
+     "result": "LOSS",
+     "graded_at": "2026-12-29T17:07:13.699282+00:00"
     }
    ],
-   "status": "climbing",
-   "bank": 10.0,
+   "status": "busted",
+   "bank": 0.0,
    "peak": 10.0,
-   "goals": []
+   "goals": [],
+   "ended": "2026-12-29T17:07:13.699282+00:00"
   }
  ],
  "last_look": "2026-12-27T13:01:47.809452+00:00",
@@ -993,5 +995,5 @@
    "ev": -0.0197
   }
  ],
- "last_grade_try": "2026-12-27T21:33:43.858075+00:00"
+ "last_grade_try": "2026-12-29T17:07:13.699282+00:00"
 }
