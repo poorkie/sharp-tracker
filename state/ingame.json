@@ -41597,9 +41597,9 @@
   }
  },
  {
-  "alerted_at": "2026-12-29T00:00:30.065851+00:00",
+  "alerted_at": "2026-12-29T00:02:13.648243+00:00",
   "cid": "0x014d48dfd9706818a6df591714074c4db6000000000000000000000000000000",
-  "delay_s": 11,
+  "delay_s": 114,
   "elite_n": 474,
   "elite_price": 0.59,
   "elite_roi": 0.1463,
@@ -41612,12 +41612,14 @@
   "fill_price": 0.6,
   "fill_usd_available": 7380.4,
   "grade": "B",
-  "id": "0x014d48df-1-1798502430",
+  "id": "0x014d48df-1-1798502533",
   "idx": 1,
   "market_type": "moneyline",
   "pick": "Washington Capitals",
   "pnl_100": null,
+  "replaced_scan_fill": 0.6,
   "result": null,
+  "source": "live",
   "sport": "nhl",
   "url": "https://polymarket.com/event/nhl-edm-wsh-2026-12-28",
   "venues": {
@@ -41637,9 +41639,9 @@
   }
  },
  {
-  "alerted_at": "2026-12-29T00:00:30.065851+00:00",
+  "alerted_at": "2026-12-29T00:02:13.648243+00:00",
   "cid": "0x012fe6e1014065370fe60df07408c93dbb000000000000000000000000000000",
-  "delay_s": -45,
+  "delay_s": 58,
   "elite_n": 474,
   "elite_price": 0.53,
   "elite_roi": 0.1463,
@@ -41650,14 +41652,16 @@
   ],
   "event_title": "Detroit Red Wings vs. Buffalo Sabres",
   "fill_price": 0.54,
-  "fill_usd_available": 44112.15,
+  "fill_usd_available": 44079.35,
   "grade": "B",
-  "id": "0x012fe6e1-1-1798502430",
+  "id": "0x012fe6e1-1-1798502533",
   "idx": 1,
   "market_type": "moneyline",
   "pick": "Buffalo Sabres",
   "pnl_100": null,
+  "replaced_scan_fill": 0.54,
   "result": null,
+  "source": "live",
   "sport": "nhl",
   "url": "https://polymarket.com/event/nhl-det-buf-2026-12-28",
   "venues": {
@@ -41679,6 +41683,54 @@
     "side": 1,
     "status": "ok",
     "url": "https://polymarket.us/event/nhl-det-buf-2026-12-28"
+   }
+  }
+ },
+ {
+  "alerted_at": "2026-12-29T00:07:17.660291+00:00",
+  "cid": "0x0156cd0f3fcf882e20538c9162fcc2744e000000000000000000000000000000",
+  "delay_s": 38,
+  "elite_n": 474,
+  "elite_price": 0.3,
+  "elite_roi": 0.1463,
+  "elite_ts": "2026-12-29T00:06:39+00:00",
+  "elite_usd": 1205.16,
+  "elite_wallets": [
+   "0xf9dcbb0a9b740625738cdd7cf83db99c7deaaba7",
+   "0x5268527977f700f9bf9b6d5cd843859e4e70135d"
+  ],
+  "event_title": "Tampa Bay Lightning vs. Carolina Hurricanes",
+  "fill_price": 0.31,
+  "fill_usd_available": 3138.76,
+  "grade": "B",
+  "id": "0x0156cd0f-0-1798502837",
+  "idx": 0,
+  "market_type": "moneyline",
+  "pick": "Tampa Bay Lightning",
+  "pnl_100": null,
+  "result": null,
+  "source": "live",
+  "sport": "nhl",
+  "url": "https://polymarket.com/event/nhl-tb-car-2026-12-28",
+  "venues": {
+   "kalshi": {
+    "ask": 0.31,
+    "ask_size": 114836.32,
+    "fee": 0.015,
+    "status": "ok",
+    "team": "Tampa Bay",
+    "ticker": "KXNHLGAME-26DEC28TBCAR-TB",
+    "url": "https://kalshi.com/markets/kxnhlgame"
+   },
+   "pmus": {
+    "ask": 0.31,
+    "fee": 0.0203,
+    "market": "aec-nhl-tb-car-2026-12-28",
+    "raw_ask": 0.31,
+    "raw_bid": 0.3,
+    "side": 0,
+    "status": "ok",
+    "url": "https://polymarket.us/event/nhl-tb-car-2026-12-28"
    }
   }
  }
