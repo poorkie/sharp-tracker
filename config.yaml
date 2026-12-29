@@ -237,5 +237,15 @@ climb:
   look_hours_et: [[8, 10], [14, 20]]   # look for the next bet only in these Eastern-time windows
   single: false                # Ladder Challenge (single near-even bets) removed Dec 26
   parlay: true
+  xev:                         # +EV on my exchanges (Dec 29), PRACTICE: Novig / Polymarket US / Kalshi vs Pinnacle
+    enabled: true
+    min_ev: 0.02               # log a $100 practice bet at +2% or more (after the app's fee)
+    stake: 100
+    look_minutes: 30           # shared main-line look, ~6 credits per sport with games soon
+    hours_et: [[8, 24], [0, 1]]
+    reserve_credits: 10000     # stop looking below this
+    alerts: true
+    alert_ev: 0.03             # phone alert at +3% or more
+    max_alerts: 8              # per day
   flat_stake: 100              # Dec 29: parlay ladders bet $100 flat per ticket (practice), no rolling / busting
   parlay_ladders: [p3_2x, p3_grow, p4_2x, p4_grow, p5_2x, p5_grow, p6_2x, p6_grow]   # Dec 21, no alerts               # second ladder: each step is a 2-leg parlay of +EV favourites around -200

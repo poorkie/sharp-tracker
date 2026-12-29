@@ -30,6 +30,7 @@ FAV_BANDS = ((-2500, -120),)            # parlay ladder legs: any favourite (Dec
 PARLAY_DEC = (1.85, 2.35)               # the 2-leg ticket pays about 2x
 PARLAY_MIN_EV = -0.03                   # legs may be a little worse than Pinnacle fair, not more
 ALL_BANDS = SINGLE_BANDS + FAV_BANDS
+WIDE_BAND = ((-2500, 300),)             # the shared look (Dec 29): ladders and the +EV watcher each filter it
 ROLL_GAP = timedelta(hours=3)           # leg 2 starts 3h+ after leg 1 (shown on the ticket)
 MIN_EV = 0.01                           # at least +1% vs Pinnacle's no-vig price
 LOOK_EVERY = timedelta(minutes=60)
@@ -42,8 +43,9 @@ SPORTS = {"nba": "basketball_nba", "ncaab": "basketball_ncaab", "nfl": "american
           "ncaaf": "americanfootball_ncaaf", "nhl": "icehockey_nhl", "epl": "soccer_epl",
           "ucl": "soccer_uefa_champs_league", "laliga": "soccer_spain_la_liga",
           "bundesliga": "soccer_germany_bundesliga", "seriea": "soccer_italy_serie_a"}
-BOOKS = {"novig": "Novig", "polymarket_us": "Polymarket US"}
-FEE = {"polymarket_us": 0.095}          # taker fee coefficient x p(1-p); Novig has none
+BOOKS = {"novig": "Novig", "polymarket_us": "Polymarket US", "kalshi": "Kalshi"}
+LADDER_BOOKS = {"novig", "polymarket_us"}  # parlay ladders build tickets on these (Kalshi added Dec 29 for +EV only)
+FEE = {"polymarket_us": 0.095, "kalshi": 0.07}   # taker fee coefficient x p(1-p); Novig has none
 MARKETS = "h2h,spreads,totals"
 REGIONS = "eu,us_ex"
 
@@ -198,7 +200,7 @@ def make_ticket(found: list[dict], legs: int = 2, target: tuple = None) -> dict 
     win by Pinnacle's no-vig price. At a fixed payout that is also the best value, so no edge is
     required, but legs more than 3% worse than Pinnacle are skipped."""
     lo, hi = target or PARLAY_DEC
-    favs = [c for c in found if in_band(c["price"], FAV_BANDS) and c["ev"] >= PARLAY_MIN_EV]
+    favs = [c for c in found if in_band(c["price"], FAV_BANDS) and c["ev"] >= PARLAY_MIN_EV and c["book"] in LADDER_BOOKS]
     favs = sorted(favs, key=lambda c: -c["fair"])[:200]
     pick = _best_combo(favs, legs, lo, hi)
     if not pick:
@@ -347,7 +349,7 @@ def run(state: dict, now: datetime, api_key: str | None, notify=None, look_hours
     found, left = (looker or (lambda n: look(api_key, n)))(now)
     state["credits_left"] = left
     if mode != "single":
-        favs = [c for c in found if in_band(c["price"], FAV_BANDS) and c["ev"] >= PARLAY_MIN_EV]
+        favs = [c for c in found if in_band(c["price"], FAV_BANDS) and c["ev"] >= PARLAY_MIN_EV and c["book"] in LADDER_BOOKS]
         state["last_found"] = sorted(favs, key=lambda c: -c["fair"])[:15]
         c = make_ticket(found, MODES[mode]["legs"], MODES[mode]["target"])
     else:
