@@ -164,3 +164,20 @@ def test_multi_leg_matches_brute_force():
         else:
             assert tk and abs(tk["fair"] - round(math.prod(c["fair"] for c in best), 4)) < 0.01, mode
             assert lo <= tk["dec"] <= hi and len(tk["legs"]) == n
+
+
+def test_flat_stake_never_busts_and_scores_history(monkeypatch):
+    monkeypatch.setattr(climb, "_grade", lambda step, key, now: ("LOSS", 0.0))
+    st = {"attempts": [{"n": 1, "started": None, "status": "busted", "bank": 0, "peak": 20, "goals": [],
+                        "steps": [{"dec": 2.0, "fair": 0.48, "result": "WIN", "stake": 10},
+                                  {"dec": 2.1, "fair": 0.47, "result": "LOSS", "stake": 20}]}]}
+    r = climb.flat_record(st, 100)
+    assert (r["w"], r["l"], r["profit"]) == (1, 1, 0.0)
+    a = {"n": 2, "started": None, "status": "climbing", "bank": 10, "peak": 10, "goals": [],
+         "steps": [{"dec": 2.0, "fair": 0.5, "result": None, "stake": 100, "label": "x", "game": "g",
+                    "legs": [{"start": "2026-12-20T00:00:00+00:00", "result": None, "dec": 2.0}]}]}
+    st["attempts"].append(a)
+    later = datetime(2026, 12, 21, tzinfo=timezone.utc)
+    assert climb.run(st, later, "key", mode="parlay", flat=100)
+    assert a["status"] == "climbing" and a["steps"][0]["pnl"] == -100
+    assert climb.flat_record(st, 100)["profit"] == -100.0

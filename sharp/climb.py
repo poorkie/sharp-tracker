@@ -293,8 +293,9 @@ def _grade(step: dict, api_key: str, now: datetime) -> tuple[str | None, float]:
 
 
 def run(state: dict, now: datetime, api_key: str | None, notify=None, look_hours=None,
-        mode: str = "single", looker=None) -> bool:
-    """Grade the riding step if decided; otherwise place the next step. Returns True if changed."""
+        mode: str = "single", looker=None, flat: float | None = None) -> bool:
+    """Grade the riding step if decided; otherwise place the next step. Returns True if changed.
+    flat (Dec 29): a fixed stake per ticket instead of rolling the bank; nothing ever busts."""
     a = current(state)
     nm = MODES[mode]["name"]
     step = a["steps"][-1] if a["steps"] and a["steps"][-1]["result"] is None else None
@@ -310,6 +311,12 @@ def run(state: dict, now: datetime, api_key: str | None, notify=None, look_hours
         if not res:
             return True
         step["result"], step["graded_at"] = res, now.isoformat()
+        step["mult"] = mult
+        if flat:
+            step["pnl"] = round(step["stake"] * (mult - 1), 2) if res != "LOSS" else -step["stake"]
+            if notify:
+                notify(f"{nm} {res}", f"{step['label']}: {step['pnl']:+,.2f}")
+            return True
         if res == "LOSS":
             a["bank"], a["status"], a["ended"] = 0.0, "busted", now.isoformat()
         else:
@@ -350,7 +357,7 @@ def run(state: dict, now: datetime, api_key: str | None, notify=None, look_hours
     if not c:
         log.info("climb (%s): nothing qualified right now", mode)
         return True
-    stake = a["bank"]
+    stake = float(flat) if flat else a["bank"]
     a["started"] = a["started"] or now.isoformat()
     a["steps"].append({**c, "stake": stake, "to_win": round(stake * c["dec"], 2), "placed_at": now.isoformat(),
                        "result": None})
@@ -367,7 +374,26 @@ def run(state: dict, now: datetime, api_key: str | None, notify=None, look_hours
     return True
 
 
-def site_data(state: dict, now: datetime, mode: str = "single") -> dict:
+def flat_record(state: dict, stake: float) -> dict:
+    """Every ticket ever placed, scored at a flat stake (also the old rolling-climb tickets)."""
+    tk = [s for a in state.get("attempts", []) for s in a["steps"]]
+    done = [s for s in tk if s.get("result") in ("WIN", "LOSS", "PUSH")]
+    def pnl(s):
+        if s["result"] == "LOSS":
+            return -stake
+        m = s.get("mult") or (s["dec"] if s["result"] == "WIN" else 1.0)
+        return round(stake * (m - 1), 2)
+    profit = sum(pnl(s) for s in done)
+    rows = [dict(s, flat_pnl=pnl(s)) for s in done]
+    return {"stake": stake, "tickets": len(done), "w": sum(s["result"] == "WIN" for s in done),
+            "l": sum(s["result"] == "LOSS" for s in done), "push": sum(s["result"] == "PUSH" for s in done),
+            "profit": round(profit, 2), "roi": round(profit / (stake * len(done)), 4) if done else 0.0,
+            "expected_w": round(sum(s["fair"] for s in done), 1),
+            "riding": next((s for s in reversed(tk) if s.get("result") is None), None),
+            "recent": list(reversed(rows))[:60]}
+
+
+def site_data(state: dict, now: datetime, mode: str = "single", flat: float | None = None) -> dict:
     att = state.get("attempts", [])
     done = [a for a in att if a["status"] != "climbing"]
     steps = [s for a in att for s in a["steps"] if s["result"] in ("WIN", "LOSS")]
@@ -383,4 +409,5 @@ def site_data(state: dict, now: datetime, mode: str = "single") -> dict:
                       "reached": {f"${int(g):,}": sum(g in a["goals"] for a in att) for g in GOALS},
                       "best_peak": max([a["peak"] for a in att] or [START]),
                       "longest": max([sum(s["result"] == "WIN" for s in a["steps"]) for a in att] or [0])},
-            "next_look": state.get("last_found", [])[:10]}
+            "next_look": state.get("last_found", [])[:10],
+            "flat": flat_record(state, flat) if flat else None}

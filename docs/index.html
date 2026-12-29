@@ -145,10 +145,10 @@ footer{color:var(--dim);font-size:12px;margin-top:40px;border-top:1px solid var(
   <section id="tab-climbparlay" class="hide">
     <div class="filters" id="climbparlay-pick"></div>
     <div class="stats" id="climbparlay-stats"></div>
-    <p class="note"><b>Practice only, no money.</b> Start with $10 and try to climb to $1K by rolling every win into the next bet; each step is a <b>parlay</b>. Pick a ladder above: <b>2-6 legs</b>, each either paying about <b>2x</b> (more legs = heavier favourites) or <b>growing</b> like stacking -200s (3 legs ~3.4x, 4 ~5.1x, 5 ~7.6x, 6 ~11.4x). The 2-leg ladder pays about 2x (1.85-2.35x) with the <b>strongest favourites</b> from <b>different games</b> on the <b>same app</b> (Novig or Polymarket US, fees included). "Strongest" = the highest chance both win by Pinnacle&#39;s no-vig price, so a -400 + -130 pair can beat two -200s. At a fixed ~2x payout the most likely pair is also the best value, so no edge is required, but a leg more than 3% worse than Pinnacle&#39;s price is skipped. Expect tickets to win a bit under half the time and roughly break even over many tickets: this is a challenge, not an edge. A win rolls everything into the next ticket; a loss ends the climb and a new one starts at $10. About 7 wins in a row reach $1K. Looks 8-10am and 2-8pm Eastern. No phone alerts for parlay ladders. Every ladder uses the same price check, so the extra ladders cost no odds credits. ● = a ticket is riding. The app&#39;s own parlay price can differ a little from the two prices multiplied. (Until Dec 21 each leg had to beat Pinnacle by 1%+, which almost never happened: 1 ticket in 9 days.)</p>
-    <h2>Current climb</h2>
+    <p class="note"><b>Practice only, no money.</b> Since Dec 29 every ticket is a flat <b>$100 bet</b> (no more rolling the bank or busting), so each ladder shows a plain profit and record. Older tickets from the $10 climbs are re-scored at $100 too. Pick a ladder above: <b>2-6 legs</b>, each paying about <b>2x</b> (more legs = heavier favourites) or <b>growing</b> like stacking -200s (3 legs ~3.4x, 4 ~5.1x, 5 ~7.6x, 6 ~11.4x). Each ticket takes the <b>strongest favourites</b> (highest chance all win by Pinnacle&#39;s no-vig price) from <b>different games</b> on the <b>same app</b> (Novig or Polymarket US, fees included); a leg more than 3% worse than Pinnacle&#39;s price is skipped. No edge is required, so expect roughly break even over many tickets, a little worse with more legs. One ticket per ladder at a time; looks 8-10am and 2-8pm Eastern when nothing is riding. Pauses when odds credits run low. The app&#39;s own parlay price can differ a little from the prices multiplied. ● = a ticket is riding.</p>
+    <h2 id="climbparlay-h-now">Riding now</h2>
     <div class="cards" id="climbparlay-now"></div>
-    <h2>Past climbs</h2>
+    <h2 id="climbparlay-h-hist">Past tickets ($100 each)</h2>
     <div class="tw"><table id="climbparlay-hist"></table></div>
     <h2>Strongest favourites at the last look</h2>
     <div class="tw"><table id="climbparlay-next"></table></div>
@@ -766,6 +766,30 @@ function renderClimb(C, tab = "climb") {
   const sg = v => (v >= 0 ? "+" : "−") + Math.abs(v * 100).toFixed(1) + "%";
   const money = v => "$" + Number(v).toLocaleString(undefined, {minimumFractionDigits: 2, maximumFractionDigits: 2});
   const am = v => (v > 0 ? "+" : "") + v;
+  const F = C.flat;
+  if (F) {
+    const am2 = v => (v > 0 ? "+" : "") + v;
+    const when2 = t => t ? new Date(t).toLocaleString([], {weekday: "short", hour: "numeric", minute: "2-digit"}) : "";
+    const lt = x => (x.legs || [x]).map(l => `${sportTag(l.sport_key)}${esc(l.label)} <span class="mute">${esc(l.game)} · ${when2(l.start)} · ${am2(l.price)}${l.result ? " · " + l.result : ""}</span>`).join("<br>");
+    const pm = v => (v >= 0 ? "+" : "−") + "$" + Math.abs(v).toLocaleString(undefined, {minimumFractionDigits: 2, maximumFractionDigits: 2});
+    $(`#${tab}-stats`).innerHTML = [["Tickets", F.tickets], ["Record", `${F.w}-${F.l}${F.push ? "-" + F.push : ""}`],
+      ["Profit at $100 each", `<span class="${F.profit >= 0 ? "pos" : "neg"}">${pm(F.profit)}</span>`], ["ROI", F.tickets ? sg(F.roi) : "–"],
+      ["Wins the prices expected", F.expected_w]].map(([k, v]) => `<div class="stat"><div class="k">${k}</div><div class="v">${v}</div></div>`).join("");
+    const r = F.riding;
+    $(`#ct-${tab}`).textContent = r ? "1" : "";
+    $(`#${tab}-now`).innerHTML = r ? `<div class="card alerted" style="grid-column:1/-1">
+      <div class="top"><span class="sport">$100 ticket</span><span>${esc(r.book_name)} · ${am2(r.price)} · pays $${(100 * r.dec).toFixed(2)}</span></div>
+      <div class="why">${lt(r)}</div><div class="px">Chance all win (Pinnacle fair) ${(r.fair * 100).toFixed(1)}% · ${sg(r.ev)}</div></div>`
+      : `<div class="empty"><b>Nothing riding</b>Looks hourly in the windows for the next ticket.</div>`;
+    $(`#${tab}-hist`).innerHTML = `<tr><th>Ticket</th><th>App / price</th><th>Fair</th><th>Result</th><th>Profit</th></tr>` +
+      ((F.recent || []).map(x => `<tr><td>${lt(x)}</td><td>${esc(x.book_name)} ${am2(x.price)}</td><td>${(x.fair * 100).toFixed(1)}%</td>
+        <td class="${x.result === "WIN" ? "pos" : x.result === "LOSS" ? "neg" : "mute"}">${x.result}</td><td class="${x.flat_pnl >= 0 ? "pos" : "neg"}">${pm(x.flat_pnl)}</td></tr>`).join("") ||
+       `<tr><td colspan="5" class="mute">No graded tickets yet.</td></tr>`);
+    $(`#${tab}-next`).innerHTML = `<tr><th>Bet</th><th>App</th><th>Price</th><th>Pinnacle fair</th><th>Edge</th><th>Starts</th></tr>` +
+      ((C.next_look || []).map(x => `<tr><td>${sportTag(x.sport_key)}${esc(x.label)}<br><span class="mute">${esc(x.game)}</span></td><td>${esc(x.book_name)}</td><td>${am2(x.price)}</td>
+        <td>${(x.fair * 100).toFixed(1)}%</td><td>${sg(x.ev)}</td><td>${when2(x.start)}</td></tr>`).join("") || `<tr><td colspan="6" class="mute">Nothing qualified at the last look.</td></tr>`);
+    return;
+  }
   const st = C.stats || {};
   $(`#${tab}-stats`).innerHTML = [["Climbs finished", st.climbs || 0], ["Spent ($10 each)", money(st.spent || 0)],
     ["Reached $100 / $1K / $10K", Object.values(st.reached || {}).join(" / ")], ["Best climb", money(st.best_peak || 10) + ` (${st.longest || 0} wins)`]]

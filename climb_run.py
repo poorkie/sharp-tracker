@@ -43,13 +43,15 @@ def main():
         send = ((lambda t, b, tab=tab: notify.send(["ntfy"], t, b, f"https://sharpersharp.com/#{tab}"))
                 if os.environ.get("NTFY_TOPIC") and cfg.get("alerts", True) and mode == "single" else None)
         try:
-            changed = climb.run(state, now, key, send, hours, mode=mode, looker=looker)
+            flat = cfg.get("flat_stake") if mode != "single" else None
+            changed = climb.run(state, now, key, send, hours, mode=mode, looker=looker, flat=flat)
         except Exception:
             logging.exception("climb %s failed", mode)
             continue
-        if changed or not (ROOT / "docs" / f"{fname}.json").exists():
+        if changed or not (ROOT / "docs" / f"{fname}.json").exists() or \
+                (flat and not (json.loads((ROOT / "docs" / f"{fname}.json").read_text()) or {}).get("flat")):
             p.write_text(json.dumps(state, indent=1))
-            (ROOT / "docs" / f"{fname}.json").write_text(json.dumps(climb.site_data(state, now, mode), indent=1))
+            (ROOT / "docs" / f"{fname}.json").write_text(json.dumps(climb.site_data(state, now, mode, flat), indent=1))
 
 
 if __name__ == "__main__":
