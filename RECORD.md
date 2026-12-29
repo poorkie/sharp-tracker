@@ -1,18 +1,18 @@
 # Sharp Tracker: graded record
 
-Updated 2026-12-29 04:50 UTC. Every alert is logged at the price when it fired and graded automatically, losses included. CLV = price at game start minus alert price; consistently positive CLV is the strongest sign of real edge.
+Updated 2026-12-29 05:00 UTC. Every alert is logged at the price when it fired and graded automatically, losses included. CLV = price at game start minus alert price; consistently positive CLV is the strongest sign of real edge.
 
 ## Overall
 | | Record | Units ($100 = 1u) | ROI | Avg CLV | Beat close | Pending |
 |---|---|---|---|---|---|---|
-| All alerts | 182-163 | +2.53u | +0.7% | -0.1¢ | 35% | 5 |
+| All alerts | 182-165 | +0.53u | +0.1% | -0.1¢ | 35% | 3 |
 
 ## By signal
 | | Record | Units ($100 = 1u) | ROI | Avg CLV | Beat close | Pending |
 |---|---|---|---|---|---|---|
 | CONSENSUS | 5-5 | -1.90u | -19.0% | +0.4¢ | 30% | 0 |
 | ELITE | 0-3 | -3.00u | -100.0% | -1.3¢ | 33% | 0 |
-| ELITE_CONSENSUS | 177-155 | +7.43u | +2.2% | -0.1¢ | 35% | 5 |
+| ELITE_CONSENSUS | 177-157 | +5.43u | +1.6% | -0.1¢ | 35% | 3 |
 
 ## By sport
 | | Record | Units ($100 = 1u) | ROI | Avg CLV | Beat close | Pending |
@@ -22,7 +22,7 @@ Updated 2026-12-29 04:50 UTC. Every alert is logged at the price when it fired a
 | CFB | 1-0 | +1.60u | +159.7% | +4.0¢ | 100% | 0 |
 | DOTA2 | 1-4 | -3.54u | -70.8% | -0.2¢ | 0% | 0 |
 | EPL | 14-12 | -3.12u | -12.0% | +0.4¢ | 38% | 1 |
-| NBA | 108-85 | +17.75u | +9.2% | -0.1¢ | 42% | 4 |
+| NBA | 108-87 | +15.75u | +8.1% | -0.1¢ | 42% | 2 |
 | NFL | 32-38 | -10.57u | -15.1% | -0.1¢ | 30% | 0 |
 | NHL | 22-21 | -0.46u | -1.1% | -0.6¢ | 12% | 0 |
 
@@ -31,11 +31,11 @@ Updated 2026-12-29 04:50 UTC. Every alert is logged at the price when it fired a
 |---|---|---|---|---|---|---|---|
 | 2026-12-29 03:20 | NBA | [Nuggets: Timberwolves vs. Nuggets](https://polymarket.com/event/nba-min-den-2026-12-28) | 0.69 | 0.69 | 69% | 5 / $36,431 | pending |
 | 2026-12-29 02:50 | NBA | [Nuggets -6.5: Timberwolves vs. Nuggets](https://polymarket.com/event/nba-min-den-2026-12-28) | 0.51 | 0.51 | – | 3 / $3,052 | pending |
-| 2026-12-29 01:40 | NBA | [Suns -8.5: Warriors vs. Suns](https://polymarket.com/event/nba-gsw-phx-2026-12-28) | 0.52 | 0.52 | – | 4 / $4,262 | pending |
+| 2026-12-29 01:40 | NBA | [Suns -8.5: Warriors vs. Suns](https://polymarket.com/event/nba-gsw-phx-2026-12-28) | 0.52 | 0.52 | – | 4 / $4,262 | LOSS (-100) |
 | 2026-12-29 01:30 | EPL | [Over 2.5: Tottenham Hotspur FC vs. Brighton & Hove Albion FC - More Markets](https://polymarket.com/event/epl-tot-bri-2026-12-29-more-markets) | 0.53 | 0.54 | – | 3 / $5,004 | pending |
 | 2026-12-28 23:50 | NHL | [Under 6.5: Edmonton Oilers vs. Washington Capitals](https://polymarket.com/event/nhl-edm-wsh-2026-12-28) | 0.55 | 0.55 | – | 4 / $4,842 | WIN (+83) |
 | 2026-12-28 22:40 | NBA | [Under 222.5: Cavaliers vs. Celtics](https://polymarket.com/event/nba-cle-bos-2026-12-28) | 0.49 | 0.48 | – | 3 / $3,978 | LOSS (-100) |
-| 2026-12-28 20:40 | NBA | [Over 217.5: Warriors vs. Suns](https://polymarket.com/event/nba-gsw-phx-2026-12-28) | 0.56 | 0.56 | – | 3 / $7,036 | pending |
+| 2026-12-28 20:40 | NBA | [Over 217.5: Warriors vs. Suns](https://polymarket.com/event/nba-gsw-phx-2026-12-28) | 0.56 | 0.56 | – | 3 / $7,036 | LOSS (-100) |
 | 2026-12-28 18:10 | NBA | [Celtics -10.5: Cavaliers vs. Celtics](https://polymarket.com/event/nba-cle-bos-2026-12-28) | 0.47 | 0.46 | – | 4 / $3,802 | WIN (+111) |
 | 2026-12-28 16:10 | NHL | [Tampa Bay Lightning: Tampa Bay Lightning vs. Carolina Hurricanes](https://polymarket.com/event/nhl-tb-car-2026-12-28) | 0.34 | 0.30 | 34% | 5 / $8,711 | LOSS (-100) |
 | 2026-12-28 09:20 | NBA | [Raptors -5.5: Pelicans vs. Raptors](https://polymarket.com/event/nba-nop-tor-2026-12-28) | 0.47 | 0.47 | – | 3 / $4,685 | WIN (+115) |
