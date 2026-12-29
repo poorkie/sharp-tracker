@@ -42,7 +42,7 @@ Updated 2026-12-29 21:48 UTC. Every alert is logged at the price when it fired a
 | 2026-12-29 15:50 | NBA | [Over 217.5: Spurs vs. Grizzlies](https://polymarket.com/event/nba-sas-mem-2026-12-29) | 0.51 | 0.54 | – | 4 / $2,066 | pending |
 | 2026-12-29 15:20 | EPL | [Over 2.5: Hull City AFC vs. Leeds United FC - More Markets](https://polymarket.com/event/epl-hul-lee-2026-12-29-more-markets) | 0.47 | 0.48 | – | 3 / $21,608 | pending |
 | 2026-12-29 15:00 | NBA | [Nets +6.5: Nets vs. Trail Blazers](https://polymarket.com/event/nba-bkn-por-2026-12-29) | 0.43 | 0.40 | – | 4 / $2,799 | pending |
-| 2026-12-29 13:10 | NBA | [Kings +8.5: 76ers vs. Kings](https://polymarket.com/event/nba-phi-sac-2026-12-29) | 0.47 | 0.48 | – | 3 / $4,384 | pending |
+| 2026-12-29 13:10 | NBA | [Kings +8.5: 76ers vs. Kings](https://polymarket.com/event/nba-phi-sac-2026-12-29) | 0.47 | 0.49 | – | 3 / $4,384 | pending |
 | 2026-12-29 13:00 | EPL | [Everton FC +1.5: Everton FC vs. Manchester City FC - More Markets](https://polymarket.com/event/epl-eve-mac-2026-12-29-more-markets) | 0.65 | 0.64 | – | 3 / $4,146 | pending |
 | 2026-12-29 03:20 | NBA | [Nuggets: Timberwolves vs. Nuggets](https://polymarket.com/event/nba-min-den-2026-12-28) | 0.69 | 0.69 | 69% | 5 / $36,431 | LOSS (-100) |
 | 2026-12-29 02:50 | NBA | [Nuggets -6.5: Timberwolves vs. Nuggets](https://polymarket.com/event/nba-min-den-2026-12-28) | 0.51 | 0.51 | – | 3 / $3,052 | LOSS (-100) |
