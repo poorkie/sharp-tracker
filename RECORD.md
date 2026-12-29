@@ -1,6 +1,6 @@
 # Sharp Tracker: graded record
 
-Updated 2026-12-29 22:47 UTC. Every alert is logged at the price when it fired and graded automatically, losses included. CLV = price at game start minus alert price; consistently positive CLV is the strongest sign of real edge.
+Updated 2026-12-29 23:00 UTC. Every alert is logged at the price when it fired and graded automatically, losses included. CLV = price at game start minus alert price; consistently positive CLV is the strongest sign of real edge.
 
 ## Overall
 | | Record | Units ($100 = 1u) | ROI | Avg CLV | Beat close | Pending |
@@ -29,10 +29,10 @@ Updated 2026-12-29 22:47 UTC. Every alert is logged at the price when it fired a
 ## Last 50 alerts
 | Alerted (UTC) | Sport | Pick | Entry | Close | Books fair | Sharps | Result |
 |---|---|---|---|---|---|---|---|
-| 2026-12-29 22:47 | NHL | [Toronto Maple Leafs: Toronto Maple Leafs vs. Anaheim Ducks](https://polymarket.com/event/nhl-tor-ana-2026-12-29) | 0.49 | 0.49 | 51% | 3 / $14,573 | pending |
+| 2026-12-29 22:47 | NHL | [Toronto Maple Leafs: Toronto Maple Leafs vs. Anaheim Ducks](https://polymarket.com/event/nhl-tor-ana-2026-12-29) | 0.49 | 0.51 | 51% | 3 / $14,573 | pending |
 | 2026-12-29 22:47 | NBA | [Clippers +8.5: Clippers vs. Pacers](https://polymarket.com/event/nba-lac-ind-2026-12-29) | 0.47 | 0.47 | – | 5 / $2,115 | pending |
 | 2026-12-29 22:40 | NHL | [Dallas Stars +1.5: Dallas Stars vs. Ottawa Senators](https://polymarket.com/event/nhl-dal-ott-2026-12-29) | 0.65 | 0.65 | – | 3 / $15,263 | pending |
-| 2026-12-29 22:40 | NBA | [Mavericks +1.5: Heat vs. Mavericks](https://polymarket.com/event/nba-mia-dal-2026-12-29) | 0.48 | 0.48 | – | 4 / $5,212 | pending |
+| 2026-12-29 22:40 | NBA | [Mavericks +1.5: Heat vs. Mavericks](https://polymarket.com/event/nba-mia-dal-2026-12-29) | 0.48 | 0.47 | – | 4 / $5,212 | pending |
 | 2026-12-29 22:40 | NBA | [Under 223.5: Rockets vs. Lakers](https://polymarket.com/event/nba-hou-lal-2026-12-29) | 0.46 | 0.46 | – | 3 / $2,786 | pending |
 | 2026-12-29 21:48 | CBB | [UC Irvine Anteaters: Fresno State Bulldogs vs. UC Irvine Anteaters](https://polymarket.com/event/cbb-frest-ucirv-2026-12-29) | 0.84 | 0.84 | 85% | 3 / $2,642 | pending |
 | 2026-12-29 20:10 | NBA | [Pacers: Clippers vs. Pacers](https://polymarket.com/event/nba-lac-ind-2026-12-29) | 0.77 | 0.76 | 77% | 5 / $5,025 | pending |
