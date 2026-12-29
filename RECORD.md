@@ -1,6 +1,6 @@
 # Sharp Tracker: graded record
 
-Updated 2026-12-29 13:10 UTC. Every alert is logged at the price when it fired and graded automatically, losses included. CLV = price at game start minus alert price; consistently positive CLV is the strongest sign of real edge.
+Updated 2026-12-29 13:20 UTC. Every alert is logged at the price when it fired and graded automatically, losses included. CLV = price at game start minus alert price; consistently positive CLV is the strongest sign of real edge.
 
 ## Overall
 | | Record | Units ($100 = 1u) | ROI | Avg CLV | Beat close | Pending |
@@ -29,7 +29,7 @@ Updated 2026-12-29 13:10 UTC. Every alert is logged at the price when it fired a
 ## Last 50 alerts
 | Alerted (UTC) | Sport | Pick | Entry | Close | Books fair | Sharps | Result |
 |---|---|---|---|---|---|---|---|
-| 2026-12-29 13:10 | NBA | [Kings +8.5: 76ers vs. Kings](https://polymarket.com/event/nba-phi-sac-2026-12-29) | 0.47 | 0.47 | – | 3 / $4,384 | pending |
+| 2026-12-29 13:10 | NBA | [Kings +8.5: 76ers vs. Kings](https://polymarket.com/event/nba-phi-sac-2026-12-29) | 0.47 | 0.46 | – | 3 / $4,384 | pending |
 | 2026-12-29 13:00 | EPL | [Everton FC +1.5: Everton FC vs. Manchester City FC - More Markets](https://polymarket.com/event/epl-eve-mac-2026-12-29-more-markets) | 0.65 | 0.66 | – | 3 / $4,146 | pending |
 | 2026-12-29 03:20 | NBA | [Nuggets: Timberwolves vs. Nuggets](https://polymarket.com/event/nba-min-den-2026-12-28) | 0.69 | 0.69 | 69% | 5 / $36,431 | LOSS (-100) |
 | 2026-12-29 02:50 | NBA | [Nuggets -6.5: Timberwolves vs. Nuggets](https://polymarket.com/event/nba-min-den-2026-12-28) | 0.51 | 0.51 | – | 3 / $3,052 | LOSS (-100) |
