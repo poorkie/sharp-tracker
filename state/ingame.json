@@ -42376,5 +42376,87 @@
     "url": "https://polymarket.us/event/dota2-yes-z10-2026-12-29"
    }
   }
+ },
+ {
+  "alerted_at": "2026-12-29T19:30:28.177671+00:00",
+  "cid": "0x025b3e1caebdea313970436d47647c2dc2000300000000000000000000000200",
+  "delay_s": -42,
+  "elite_n": 65,
+  "elite_price": 0.44,
+  "elite_roi": 0.2501,
+  "elite_ts": "2026-12-29T19:31:10+00:00",
+  "elite_usd": 499.51,
+  "elite_wallets": [
+   "0x52d93dcf81444f793dda7fedc370f7a35101fb1a"
+  ],
+  "event_title": "Tottenham Hotspur FC vs. Brighton & Hove Albion FC",
+  "fill_price": 0.46,
+  "fill_usd_available": 9122.62,
+  "grade": "B",
+  "id": "0x025b3e1c-0-1798572628",
+  "idx": 0,
+  "market_type": "moneyline",
+  "pick": "Brighton & Hove Albion FC to win",
+  "pnl_100": null,
+  "result": null,
+  "sport": "epl",
+  "url": "https://polymarket.com/event/epl-tot-bri-2026-12-29",
+  "venues": {
+   "kalshi": {
+    "ask": 0.46,
+    "ask_size": 51473.41,
+    "fee": 0.0174,
+    "side": "yes",
+    "status": "ok",
+    "team": "Brighton",
+    "ticker": "KXEPLGAME-26DEC29TOTBRI-BRI",
+    "url": "https://kalshi.com/markets/kxeplgame"
+   },
+   "pmus": {
+    "reason": "404 Client Error: Not Found for url: https://gateway.polymarket.us/v1/events/slug/epl-tot-bri-2026-12-29",
+    "status": "not_listed"
+   }
+  }
+ },
+ {
+  "alerted_at": "2026-12-29T19:30:28.177671+00:00",
+  "cid": "0x02348f9f1f93401d65fc8e52a710b58799000300000000000000000000000000",
+  "delay_s": -149,
+  "elite_n": 73,
+  "elite_price": 0.81,
+  "elite_roi": 0.328,
+  "elite_ts": "2026-12-29T19:32:57+00:00",
+  "elite_usd": 2659.88,
+  "elite_wallets": [
+   "0x0346afae2603313d2bbee96b628536c8cbe352a5"
+  ],
+  "event_title": "Hull City AFC vs. Leeds United FC",
+  "fill_price": 0.82,
+  "fill_usd_available": 19636.04,
+  "grade": "B",
+  "id": "0x02348f9f-1-1798572628",
+  "idx": 1,
+  "market_type": "moneyline",
+  "pick": "Hull City AFC not to win",
+  "pnl_100": null,
+  "result": null,
+  "sport": "epl",
+  "url": "https://polymarket.com/event/epl-hul-lee-2026-12-29",
+  "venues": {
+   "kalshi": {
+    "ask": 0.82,
+    "ask_size": 46729.47,
+    "fee": 0.0103,
+    "side": "no",
+    "status": "ok",
+    "team": "Hull City",
+    "ticker": "KXEPLGAME-26DEC29HULLEE-HUL",
+    "url": "https://kalshi.com/markets/kxeplgame"
+   },
+   "pmus": {
+    "reason": "no match-winner market",
+    "status": "no_market"
+   }
+  }
  }
 ]
