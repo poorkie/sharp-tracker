@@ -42504,12 +42504,12 @@
   }
  },
  {
-  "a_at": "2026-12-29T19:40:22.616528+00:00",
+  "a_at": "2026-12-29T19:43:09.145728+00:00",
   "a_elites": 3,
   "a_price": 0.51,
-  "alerted_at": "2026-12-29T19:40:22.616528+00:00",
+  "alerted_at": "2026-12-29T19:43:09.145728+00:00",
   "cid": "0x025b3e1caebdea313970436d47647c2dc2000300000000000000000000000000",
-  "delay_s": 81,
+  "delay_s": 248,
   "elite_n": 65,
   "elite_price": 0.4807,
   "elite_roi": 0.4169,
@@ -42522,20 +42522,22 @@
   ],
   "event_title": "Tottenham Hotspur FC vs. Brighton & Hove Albion FC",
   "fill_price": 0.51,
-  "fill_usd_available": 3530.56,
+  "fill_usd_available": 1678.57,
   "grade": "A",
-  "id": "0x025b3e1c-0-1798573222",
+  "id": "0x025b3e1c-0-1798573389",
   "idx": 0,
   "market_type": "moneyline",
   "pick": "Tottenham Hotspur FC to win",
   "pnl_100": null,
+  "replaced_scan_fill": 0.51,
   "result": null,
+  "source": "live",
   "sport": "epl",
   "url": "https://polymarket.com/event/epl-tot-bri-2026-12-29",
   "venues": {
    "kalshi": {
     "ask": 0.51,
-    "ask_size": 41460.38,
+    "ask_size": 25860.5,
     "fee": 0.0175,
     "side": "yes",
     "status": "ok",
@@ -42550,9 +42552,9 @@
   }
  },
  {
-  "alerted_at": "2026-12-29T19:40:22.616528+00:00",
+  "alerted_at": "2026-12-29T19:43:09.145728+00:00",
   "cid": "0x025b3e1caebdea313970436d47647c2dc2000300000000000000000000000100",
-  "delay_s": 81,
+  "delay_s": 248,
   "elite_n": 73,
   "elite_price": 0.74,
   "elite_roi": 0.328,
@@ -42563,20 +42565,22 @@
   ],
   "event_title": "Tottenham Hotspur FC vs. Brighton & Hove Albion FC",
   "fill_price": 0.75,
-  "fill_usd_available": 12397.77,
+  "fill_usd_available": 12502.51,
   "grade": "B",
-  "id": "0x025b3e1c-1-1798573222",
+  "id": "0x025b3e1c-1-1798573389",
   "idx": 1,
   "market_type": "moneyline",
   "pick": "No draw",
   "pnl_100": null,
+  "replaced_scan_fill": 0.75,
   "result": null,
+  "source": "live",
   "sport": "epl",
   "url": "https://polymarket.com/event/epl-tot-bri-2026-12-29",
   "venues": {
    "kalshi": {
     "ask": 0.75,
-    "ask_size": 17974.15,
+    "ask_size": 40499.16,
     "fee": 0.0131,
     "side": "no",
     "status": "ok",
@@ -42587,6 +42591,57 @@
    "pmus": {
     "reason": "404 Client Error: Not Found for url: https://gateway.polymarket.us/v1/events/slug/epl-tot-bri-2026-12-29",
     "status": "not_listed"
+   }
+  }
+ },
+ {
+  "a_at": "2026-12-29T19:48:12.442277+00:00",
+  "a_elites": 2,
+  "a_price": 0.57,
+  "alerted_at": "2026-12-29T19:48:12.442277+00:00",
+  "cid": "0x01660be03bdae0f04b0850972f6430ead6000000000000000000000000000000",
+  "delay_s": 57,
+  "elite_n": 730,
+  "elite_price": 0.65,
+  "elite_roi": 0.0967,
+  "elite_ts": "2026-12-29T19:47:15+00:00",
+  "elite_usd": 1966.6,
+  "elite_wallets": [
+   "0x5b100dbef7ec223acf02717598789ef90b679659",
+   "0xeebb46fe81e5195f4b34f207a44d4d2b7a890b96"
+  ],
+  "event_title": "Dota 2: Yellow Submarine vs Zero Tenacity (BO5) - CIS Battle Playoffs",
+  "fill_price": 0.57,
+  "fill_usd_available": 1037.77,
+  "grade": "A",
+  "id": "0x01660be0-0-1798573692",
+  "idx": 0,
+  "market_type": "child_moneyline",
+  "pick": "Yellow Submarine (Map 4)",
+  "pnl_100": null,
+  "result": null,
+  "source": "live",
+  "sport": "dota2",
+  "url": "https://polymarket.com/event/dota2-yes-z10-2026-12-29",
+  "venues": {
+   "kalshi": {
+    "ask": 0.59,
+    "ask_size": 17.0,
+    "fee": 0.0169,
+    "status": "ok",
+    "team": "Yellow Submarine",
+    "ticker": "KXDOTA2MAP-26DEC291100Z10YES-4-YES",
+    "url": "https://kalshi.com/markets/kxdota2map"
+   },
+   "pmus": {
+    "ask": 0.74,
+    "fee": 0.0183,
+    "market": "astatc-dota2-yes-z10-2026-12-29-game4",
+    "raw_ask": 0.74,
+    "raw_bid": null,
+    "side": 0,
+    "status": "ok",
+    "url": "https://polymarket.us/event/dota2-yes-z10-2026-12-29"
    }
   }
  }
