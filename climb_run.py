@@ -20,15 +20,17 @@ def main():
     now = datetime.now(timezone.utc)
     meta = json.loads((ROOT / "state" / "ev_meta.json").read_text()) if (ROOT / "state" / "ev_meta.json").exists() else {}
     key = os.environ.get("ODDS_API_KEY")
-    if key and (meta.get("credits_remaining") or 99999) < cfg.get("min_credits", 2000):
-        logging.warning("climb: credits low, not looking")
-        key = None
+    # Low credits stop the price LOOKS only. Grading (2 credits per sport) always runs, so
+    # riding tickets still settle (Dec 29: Sunday's tickets sat ungraded for two days).
+    low = bool(key) and (meta.get("credits_remaining") or 99999) < cfg.get("min_credits", 2000)
+    if low:
+        logging.warning("climb: credits low, grading only (no new looks)")
     hours = [tuple(x) for x in cfg["look_hours_et"]] if cfg.get("look_hours_et") else None
     memo = {}
 
     def looker(n):                          # one price look shared by both ladders
         if "r" not in memo:
-            memo["r"] = climb.look(key, n)
+            memo["r"] = ([], meta.get("credits_remaining")) if low else climb.look(key, n)
         return memo["r"]
 
     modes = ([("single", "climb", "climb")] if cfg.get("single", True) else []) + \

@@ -238,7 +238,7 @@ def settle(step: dict, score: dict) -> str | None:
 
 
 def scores(api_key: str, sport_key: str) -> list[dict]:
-    body, _ = _get(f"{ODDS}/sports/{sport_key}/scores", {"apiKey": api_key, "daysFrom": 2})
+    body, _ = _get(f"{ODDS}/sports/{sport_key}/scores", {"apiKey": api_key, "daysFrom": 3})   # the API's max
     return body or []
 
 
