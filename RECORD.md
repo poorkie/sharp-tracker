@@ -1,6 +1,6 @@
 # Sharp Tracker: graded record
 
-Updated 2026-12-29 00:10 UTC. Every alert is logged at the price when it fired and graded automatically, losses included. CLV = price at game start minus alert price; consistently positive CLV is the strongest sign of real edge.
+Updated 2026-12-29 00:20 UTC. Every alert is logged at the price when it fired and graded automatically, losses included. CLV = price at game start minus alert price; consistently positive CLV is the strongest sign of real edge.
 
 ## Overall
 | | Record | Units ($100 = 1u) | ROI | Avg CLV | Beat close | Pending |
@@ -34,7 +34,7 @@ Updated 2026-12-29 00:10 UTC. Every alert is logged at the price when it fired a
 | 2026-12-28 20:40 | NBA | [Over 217.5: Warriors vs. Suns](https://polymarket.com/event/nba-gsw-phx-2026-12-28) | 0.56 | 0.56 | – | 3 / $7,036 | pending |
 | 2026-12-28 18:10 | NBA | [Celtics -10.5: Cavaliers vs. Celtics](https://polymarket.com/event/nba-cle-bos-2026-12-28) | 0.47 | 0.47 | – | 4 / $3,802 | pending |
 | 2026-12-28 16:10 | NHL | [Tampa Bay Lightning: Tampa Bay Lightning vs. Carolina Hurricanes](https://polymarket.com/event/nhl-tb-car-2026-12-28) | 0.34 | 0.30 | 34% | 5 / $8,711 | pending |
-| 2026-12-28 09:20 | NBA | [Raptors -5.5: Pelicans vs. Raptors](https://polymarket.com/event/nba-nop-tor-2026-12-28) | 0.47 | 0.46 | – | 3 / $4,685 | pending |
+| 2026-12-28 09:20 | NBA | [Raptors -5.5: Pelicans vs. Raptors](https://polymarket.com/event/nba-nop-tor-2026-12-28) | 0.47 | 0.47 | – | 3 / $4,685 | pending |
 | 2026-12-28 05:10 | NFL | [Giants +5.5: Giants vs. Lions](https://polymarket.com/event/nfl-nyg-det-2026-12-29) | 0.46 | 0.43 | – | 4 / $10,435 | pending |
 | 2026-12-28 01:00 | NBA | [Under 225.5: Timberwolves vs. Warriors](https://polymarket.com/event/nba-min-gsw-2026-12-27) | 0.41 | 0.41 | – | 4 / $3,532 | WIN (+147) |
 | 2026-12-28 00:40 | NFL | [Jaguars: Jaguars vs. Cowboys](https://polymarket.com/event/nfl-jax-dal-2026-12-28) | 0.60 | 0.60 | 61% | 5 / $63,116 | WIN (+65) |
