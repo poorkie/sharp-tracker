@@ -41742,10 +41742,11 @@
   "elite_price": 0.62,
   "elite_roi": 0.1614,
   "elite_ts": "2026-12-29T00:30:51+00:00",
-  "elite_usd": 13087.11,
+  "elite_usd": 13955.65,
   "elite_wallets": [
    "0xf9dcbb0a9b740625738cdd7cf83db99c7deaaba7",
-   "0x0d6a1ada6d7ff785ab4b7263d9ce8e2baa85aa98"
+   "0x0d6a1ada6d7ff785ab4b7263d9ce8e2baa85aa98",
+   "0xbca08c1bc204a34f2fddbe47b438b9bd42ac9705"
   ],
   "event_title": "Pelicans vs. Raptors",
   "fill_price": 0.63,
@@ -41773,6 +41774,94 @@
    },
    "pmus": {
     "reason": "404 Client Error: Not Found for url: https://gateway.polymarket.us/v1/events/slug/nba-nop-tor-2026-12-28",
+    "status": "not_listed"
+   }
+  }
+ },
+ {
+  "alerted_at": "2026-12-29T01:17:13.260995+00:00",
+  "cid": "0x01b0bda8c874e2277f4e1d3e02f0480f3d000000000000000000000000000000",
+  "delay_s": 144,
+  "elite_n": 1515,
+  "elite_price": 0.78,
+  "elite_roi": 0.0818,
+  "elite_ts": "2026-12-29T01:14:49+00:00",
+  "elite_usd": 1481.9,
+  "elite_wallets": [
+   "0x0d530c144869e03178ccc59425abbc5931a1e4d8",
+   "0x2005d16a84ceefa912d4e380cd32e7ff827875ea"
+  ],
+  "event_title": "Cavaliers vs. Celtics",
+  "fill_price": 0.85,
+  "fill_usd_available": 13796.32,
+  "grade": "B",
+  "id": "0x01b0bda8-1-1798507033",
+  "idx": 1,
+  "market_type": "moneyline",
+  "pick": "Celtics",
+  "pnl_100": null,
+  "result": null,
+  "source": "live",
+  "sport": "nba",
+  "url": "https://polymarket.com/event/nba-cle-bos-2026-12-28",
+  "venues": {
+   "kalshi": {
+    "ask": 0.84,
+    "ask_size": 34909.14,
+    "fee": 0.0094,
+    "status": "ok",
+    "team": "Boston",
+    "ticker": "KXNBAGAME-26DEC28CLEBOS-BOS",
+    "url": "https://kalshi.com/markets/kxnbagame"
+   },
+   "pmus": {
+    "ask": 0.84,
+    "fee": 0.0128,
+    "market": "aec-nba-cle-bos-2026-12-28-v2",
+    "raw_ask": 0.162,
+    "raw_bid": 0.16,
+    "side": 1,
+    "status": "ok",
+    "url": "https://polymarket.us/event/nba-cle-bos-2026-12-28"
+   }
+  }
+ },
+ {
+  "alerted_at": "2026-12-29T01:20:23.924519+00:00",
+  "cid": "0x01dedc4a424a76ead7243fb37ff732dd33000000000000000000000000000000",
+  "delay_s": -44,
+  "elite_n": 173,
+  "elite_price": 0.41,
+  "elite_roi": 0.5025,
+  "elite_ts": "2026-12-29T01:21:07+00:00",
+  "elite_usd": 510.52,
+  "elite_wallets": [
+   "0x0d6a1ada6d7ff785ab4b7263d9ce8e2baa85aa98"
+  ],
+  "event_title": "Nashville Predators vs. Florida Panthers",
+  "fill_price": 0.41,
+  "fill_usd_available": 443.34,
+  "grade": "B",
+  "id": "0x01dedc4a-0-1798507223",
+  "idx": 0,
+  "market_type": "moneyline",
+  "pick": "Nashville Predators",
+  "pnl_100": null,
+  "result": null,
+  "sport": "nhl",
+  "url": "https://polymarket.com/event/nhl-nsh-fla-2026-12-28",
+  "venues": {
+   "kalshi": {
+    "ask": 0.41,
+    "ask_size": 5091.56,
+    "fee": 0.0169,
+    "status": "ok",
+    "team": "Nashville",
+    "ticker": "KXNHLGAME-26DEC28NSHFLA-NSH",
+    "url": "https://kalshi.com/markets/kxnhlgame"
+   },
+   "pmus": {
+    "reason": "404 Client Error: Not Found for url: https://gateway.polymarket.us/v1/events/slug/nhl-nsh-fla-2026-12-28",
     "status": "not_listed"
    }
   }
