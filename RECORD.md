@@ -1,24 +1,24 @@
 # Sharp Tracker: graded record
 
-Updated 2026-12-29 21:40 UTC. Every alert is logged at the price when it fired and graded automatically, losses included. CLV = price at game start minus alert price; consistently positive CLV is the strongest sign of real edge.
+Updated 2026-12-29 21:48 UTC. Every alert is logged at the price when it fired and graded automatically, losses included. CLV = price at game start minus alert price; consistently positive CLV is the strongest sign of real edge.
 
 ## Overall
 | | Record | Units ($100 = 1u) | ROI | Avg CLV | Beat close | Pending |
 |---|---|---|---|---|---|---|
-| All alerts | 182-167 | -1.47u | -0.4% | -0.1¢ | 35% | 15 |
+| All alerts | 182-167 | -1.47u | -0.4% | -0.1¢ | 35% | 16 |
 
 ## By signal
 | | Record | Units ($100 = 1u) | ROI | Avg CLV | Beat close | Pending |
 |---|---|---|---|---|---|---|
 | CONSENSUS | 5-5 | -1.90u | -19.0% | +0.4¢ | 30% | 0 |
 | ELITE | 0-3 | -3.00u | -100.0% | -1.3¢ | 33% | 0 |
-| ELITE_CONSENSUS | 177-159 | +3.43u | +1.0% | -0.1¢ | 35% | 15 |
+| ELITE_CONSENSUS | 177-159 | +3.43u | +1.0% | -0.1¢ | 35% | 16 |
 
 ## By sport
 | | Record | Units ($100 = 1u) | ROI | Avg CLV | Beat close | Pending |
 |---|---|---|---|---|---|---|
 | ATP | 1-0 | +0.96u | +96.1% | +2.2¢ | 50% | 0 |
-| CBB | 3-3 | -0.09u | -1.5% | +1.0¢ | 33% | 0 |
+| CBB | 3-3 | -0.09u | -1.5% | +1.0¢ | 33% | 1 |
 | CFB | 1-0 | +1.60u | +159.7% | +4.0¢ | 100% | 0 |
 | DOTA2 | 1-4 | -3.54u | -70.8% | -0.2¢ | 0% | 0 |
 | EPL | 14-12 | -3.12u | -12.0% | +0.4¢ | 38% | 4 |
@@ -29,6 +29,7 @@ Updated 2026-12-29 21:40 UTC. Every alert is logged at the price when it fired a
 ## Last 50 alerts
 | Alerted (UTC) | Sport | Pick | Entry | Close | Books fair | Sharps | Result |
 |---|---|---|---|---|---|---|---|
+| 2026-12-29 21:48 | CBB | [UC Irvine Anteaters: Fresno State Bulldogs vs. UC Irvine Anteaters](https://polymarket.com/event/cbb-frest-ucirv-2026-12-29) | 0.84 | 0.84 | 85% | 3 / $2,642 | pending |
 | 2026-12-29 20:10 | NBA | [Pacers: Clippers vs. Pacers](https://polymarket.com/event/nba-lac-ind-2026-12-29) | 0.77 | 0.77 | 77% | 5 / $5,025 | pending |
 | 2026-12-29 19:20 | NHL | [New Jersey Devils +1.5: New Jersey Devils vs. Utah](https://polymarket.com/event/nhl-nj-utah-2026-12-29) | 0.69 | 0.69 | – | 4 / $13,258 | pending |
 | 2026-12-29 19:10 | NBA | [Over 231.5: Heat vs. Mavericks](https://polymarket.com/event/nba-mia-dal-2026-12-29) | 0.46 | 0.47 | – | 6 / $3,008 | pending |
@@ -78,4 +79,3 @@ Updated 2026-12-29 21:40 UTC. Every alert is logged at the price when it fired a
 | 2026-12-27 16:20 | NBA | [Rockets -16.5: Thunder vs. Rockets](https://polymarket.com/event/nba-okc-hou-2026-12-27) | 0.53 | 0.56 | – | 3 / $5,274 | LOSS (-100) |
 | 2026-12-27 15:50 | NBA | [Cavaliers: Wizards vs. Cavaliers](https://polymarket.com/event/nba-was-cle-2026-12-27) | 0.80 | 0.78 | 80% | 9 / $5,883 | WIN (+26) |
 | 2026-12-27 15:20 | EPL | [No draw: Crystal Palace FC vs. Arsenal FC](https://polymarket.com/event/epl-cry-ars-2026-12-27) | 0.81 | 0.81 | – | 6 / $14,964 | LOSS (-100) |
-| 2026-12-27 15:00 | NBA | [Over 218.5: Thunder vs. Rockets](https://polymarket.com/event/nba-okc-hou-2026-12-27) | 0.54 | 0.53 | – | 3 / $13,412 | WIN (+87) |
