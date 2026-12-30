@@ -825,10 +825,11 @@ function renderClimb(C, tab = "climb") {
       ${!locked ? `<div class="mute" style="font-size:12px;margin:4px 0">Re-checked hourly (8-10am and 2-8pm Eastern). If a stronger ticket at the same payout shows up, it replaces this one. Final 30 minutes before the first game.${r.swaps ? ` Swapped ${r.swaps}× so far.` : ""}</div>` : (r.swaps ? `<div class="mute" style="font-size:12px;margin:4px 0">Swapped ${r.swaps}× before locking.</div>` : "")}
       <div class="why">${lt(r)}</div><div class="px">Chance all win (Pinnacle fair) ${(r.fair * 100).toFixed(1)}% · ${sg(r.ev)}</div></div>`
       : `<div class="empty"><b>Nothing riding</b>Looks hourly in the windows for the next ticket.</div>`;
-    $(`#${tab}-hist`).innerHTML = `<tr><th>Ticket</th><th>App / price</th><th>Fair</th><th>Result</th><th>Profit</th></tr>` +
+    $(`#${tab}-hist`).innerHTML = `<tr><th>Ticket</th><th>App / price</th><th>Fair</th><th>EV</th><th>Result</th><th>Profit</th></tr>` +
       ((F.recent || []).map(x => `<tr><td>${lt(x)}</td><td>${esc(x.book_name)} ${am2(x.price)}</td><td>${(x.fair * 100).toFixed(1)}%</td>
+        <td class="${x.ev >= 0 ? "pos" : "neg"}">${sg(x.ev)}</td>
         <td class="${x.result === "WIN" ? "pos" : x.result === "LOSS" ? "neg" : "mute"}">${x.result}</td><td class="${x.flat_pnl >= 0 ? "pos" : "neg"}">${pm(x.flat_pnl)}</td></tr>`).join("") ||
-       `<tr><td colspan="5" class="mute">No graded tickets yet.</td></tr>`);
+       `<tr><td colspan="6" class="mute">No graded tickets yet.</td></tr>`);
     $(`#${tab}-next`).innerHTML = `<tr><th>Bet</th><th>App</th><th>Price</th><th>Pinnacle fair</th><th>Edge</th><th>Starts</th></tr>` +
       ((C.next_look || []).map(x => `<tr><td>${sportTag(x.sport_key)}${esc(x.label)}<br><span class="mute">${esc(x.game)}</span></td><td>${esc(x.book_name)}</td><td>${am2(x.price)}</td>
         <td>${(x.fair * 100).toFixed(1)}%</td><td>${sg(x.ev)}</td><td>${when2(x.start)}</td></tr>`).join("") || `<tr><td colspan="6" class="mute">Nothing qualified at the last look.</td></tr>`);
