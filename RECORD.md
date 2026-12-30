@@ -1,24 +1,24 @@
 # Sharp Tracker: graded record
 
-Updated 2026-12-30 20:30 UTC. Every alert is logged at the price when it fired and graded automatically, losses included. CLV = price at game start minus alert price; consistently positive CLV is the strongest sign of real edge.
+Updated 2026-12-30 20:40 UTC. Every alert is logged at the price when it fired and graded automatically, losses included. CLV = price at game start minus alert price; consistently positive CLV is the strongest sign of real edge.
 
 ## Overall
 | | Record | Units ($100 = 1u) | ROI | Avg CLV | Beat close | Pending |
 |---|---|---|---|---|---|---|
-| All alerts | 193-179 | -5.18u | -1.4% | -0.0¢ | 36% | 20 |
+| All alerts | 193-179 | -5.18u | -1.4% | -0.0¢ | 36% | 21 |
 
 ## By signal
 | | Record | Units ($100 = 1u) | ROI | Avg CLV | Beat close | Pending |
 |---|---|---|---|---|---|---|
 | CONSENSUS | 5-5 | -1.90u | -19.0% | +0.4¢ | 30% | 0 |
 | ELITE | 0-3 | -3.00u | -100.0% | -1.3¢ | 33% | 0 |
-| ELITE_CONSENSUS | 188-171 | -0.28u | -0.1% | -0.0¢ | 36% | 20 |
+| ELITE_CONSENSUS | 188-171 | -0.28u | -0.1% | -0.0¢ | 36% | 21 |
 
 ## By sport
 | | Record | Units ($100 = 1u) | ROI | Avg CLV | Beat close | Pending |
 |---|---|---|---|---|---|---|
 | ATP | 1-0 | +0.96u | +96.1% | +2.2¢ | 50% | 0 |
-| CBB | 4-3 | +0.09u | +1.4% | +0.9¢ | 29% | 2 |
+| CBB | 4-3 | +0.09u | +1.4% | +0.9¢ | 29% | 3 |
 | CFB | 1-0 | +1.60u | +159.7% | +4.0¢ | 100% | 0 |
 | DOTA2 | 1-4 | -3.54u | -70.8% | -0.2¢ | 0% | 0 |
 | EPL | 16-14 | -3.42u | -11.4% | +0.4¢ | 40% | 9 |
@@ -29,6 +29,7 @@ Updated 2026-12-30 20:30 UTC. Every alert is logged at the price when it fired a
 ## Last 50 alerts
 | Alerted (UTC) | Sport | Pick | Entry | Close | Books fair | Sharps | Result |
 |---|---|---|---|---|---|---|---|
+| 2026-12-30 20:40 | CBB | [Seton Hall Pirates: Seton Hall Pirates vs. DePaul Blue Demons](https://polymarket.com/event/cbb-seton-depaul-2026-12-30) | 0.33 | 0.33 | 35% | 4 / $2,979 | pending |
 | 2026-12-30 20:10 | CBB | [George Mason Patriots: Richmond Spiders vs. George Mason Patriots](https://polymarket.com/event/cbb-rich-gmsn-2026-12-30) | 0.78 | 0.78 | 78% | 3 / $2,085 | pending |
 | 2026-12-30 19:50 | NBA | [Over 220.5: Rockets vs. Warriors](https://polymarket.com/event/nba-hou-gsw-2026-12-30) | 0.55 | 0.55 | – | 7 / $2,100 | pending |
 | 2026-12-30 19:20 | NBA | [Over 221.5: Wizards vs. Raptors](https://polymarket.com/event/nba-was-tor-2026-12-30) | 0.41 | 0.41 | – | 4 / $2,565 | pending |
@@ -78,4 +79,3 @@ Updated 2026-12-30 20:30 UTC. Every alert is logged at the price when it fired a
 | 2026-12-28 23:50 | NHL | [Under 6.5: Edmonton Oilers vs. Washington Capitals](https://polymarket.com/event/nhl-edm-wsh-2026-12-28) | 0.55 | 0.55 | – | 4 / $4,842 | WIN (+83) |
 | 2026-12-28 22:40 | NBA | [Under 222.5: Cavaliers vs. Celtics](https://polymarket.com/event/nba-cle-bos-2026-12-28) | 0.49 | 0.48 | – | 3 / $3,978 | LOSS (-100) |
 | 2026-12-28 20:40 | NBA | [Over 217.5: Warriors vs. Suns](https://polymarket.com/event/nba-gsw-phx-2026-12-28) | 0.56 | 0.56 | – | 3 / $7,036 | LOSS (-100) |
-| 2026-12-28 18:10 | NBA | [Celtics -10.5: Cavaliers vs. Celtics](https://polymarket.com/event/nba-cle-bos-2026-12-28) | 0.47 | 0.46 | – | 4 / $3,802 | WIN (+111) |

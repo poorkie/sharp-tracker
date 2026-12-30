@@ -44448,11 +44448,12 @@
   "elite_price": 0.42,
   "elite_roi": 0.328,
   "elite_ts": "2026-12-30T20:17:33+00:00",
-  "elite_usd": 1652.0,
+  "elite_usd": 1969.46,
   "elite_wallets": [
    "0x0346afae2603313d2bbee96b628536c8cbe352a5",
    "0x2559b5bae55fc693e15896e816aae2761d8eb2e3",
-   "0x32bb3f0f842da76d3c3bba7d6d76376334733c1a"
+   "0x32bb3f0f842da76d3c3bba7d6d76376334733c1a",
+   "0xbb6418f9db6d1c765965dc4c9d48cd5b4d2bdb86"
   ],
   "event_title": "Ipswich Town FC vs. Chelsea FC",
   "fill_price": 0.43,
@@ -44661,9 +44662,9 @@
   }
  },
  {
-  "alerted_at": "2026-12-30T20:30:26.568201+00:00",
+  "alerted_at": "2026-12-30T20:30:53.949135+00:00",
   "cid": "0x026cae59002860dee1b3acb99f50eda1eb000300000000000000000000000100",
-  "delay_s": 212,
+  "delay_s": 239,
   "elite_n": 39,
   "elite_price": 0.26,
   "elite_roi": 0.3841,
@@ -44674,20 +44675,22 @@
   ],
   "event_title": "Ipswich Town FC vs. Chelsea FC",
   "fill_price": 0.27,
-  "fill_usd_available": 9028.43,
+  "fill_usd_available": 2387.7,
   "grade": "B",
-  "id": "0x026cae59-0-1798662626",
+  "id": "0x026cae59-0-1798662653",
   "idx": 0,
   "market_type": "moneyline",
   "pick": "Draw",
   "pnl_100": null,
+  "replaced_scan_fill": 0.27,
   "result": null,
+  "source": "live",
   "sport": "epl",
   "url": "https://polymarket.com/event/epl-ips-che-2026-12-30",
   "venues": {
    "kalshi": {
     "ask": 0.27,
-    "ask_size": 30842.96,
+    "ask_size": 21342.27,
     "fee": 0.0138,
     "side": "yes",
     "status": "ok",
@@ -44698,6 +44701,47 @@
    "pmus": {
     "reason": "404 Client Error: Not Found for url: https://gateway.polymarket.us/v1/events/slug/epl-ips-che-2026-12-30",
     "status": "not_listed"
+   }
+  }
+ },
+ {
+  "alerted_at": "2026-12-30T20:40:19.882018+00:00",
+  "cid": "0x02f5e02cd0d04594c4f0ba6209d4db54e2000300000000000000000000000200",
+  "delay_s": -15,
+  "elite_n": 73,
+  "elite_price": 0.0721,
+  "elite_roi": 0.328,
+  "elite_ts": "2026-12-30T20:40:34+00:00",
+  "elite_usd": 541.9,
+  "elite_wallets": [
+   "0x0346afae2603313d2bbee96b628536c8cbe352a5"
+  ],
+  "event_title": "Newcastle United FC vs. Nottingham Forest FC",
+  "fill_price": 0.071,
+  "fill_usd_available": 138.67,
+  "grade": "B",
+  "id": "0x02f5e02c-0-1798663219",
+  "idx": 0,
+  "market_type": "moneyline",
+  "pick": "Nottingham Forest FC to win",
+  "pnl_100": null,
+  "result": null,
+  "sport": "epl",
+  "url": "https://polymarket.com/event/epl-new-not-2026-12-30",
+  "venues": {
+   "kalshi": {
+    "ask": 0.07,
+    "ask_size": 18712.85,
+    "fee": 0.0046,
+    "side": "yes",
+    "status": "ok",
+    "team": "Nottingham Forest",
+    "ticker": "KXEPLGAME-26DEC30NEWNFO-NFO",
+    "url": "https://kalshi.com/markets/kxeplgame"
+   },
+   "pmus": {
+    "reason": "no match-winner market",
+    "status": "no_market"
    }
   }
  }
