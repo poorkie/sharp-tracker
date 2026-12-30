@@ -743,7 +743,7 @@
        "dec": 1.4926,
        "fair": 0.6701,
        "ev": 0.0002,
-       "result": null
+       "result": "WIN"
       },
       {
        "event_id": "8956e9f16efb08b6d85b85283cf29ca1",
@@ -762,7 +762,7 @@
        "dec": 1.8333,
        "fair": 0.544,
        "ev": -0.0026,
-       "result": null
+       "result": "LOSS"
       },
       {
        "event_id": "8c4290a778a296857e993e9afd56a4ce",
@@ -854,7 +854,10 @@
      "stake": 100.0,
      "to_win": 1002.62,
      "placed_at": "2026-12-29T23:32:52.054085+00:00",
-     "result": null
+     "result": "LOSS",
+     "graded_at": "2026-12-30T03:01:52.162230+00:00",
+     "mult": 0.0,
+     "pnl": -100.0
     }
    ],
    "status": "climbing",
@@ -1137,5 +1140,5 @@
    "ev": -0.0148
   }
  ],
- "last_grade_try": "2026-12-30T02:31:49.703562+00:00"
+ "last_grade_try": "2026-12-30T03:01:52.162230+00:00"
 }
