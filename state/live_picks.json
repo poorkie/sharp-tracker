@@ -34231,6 +34231,9 @@
   }
  },
  {
+  "a_at": "2026-12-30T00:32:57.215531+00:00",
+  "a_elites": 3,
+  "a_price": 0.76,
   "alerted_at": "2026-12-30T00:07:36.692610+00:00",
   "cid": "0x0124333aa906f63b3e73709ab19f1c5aec000000000000000000000000000000",
   "delay_s": 5,
@@ -34238,14 +34241,16 @@
   "elite_price": 0.76,
   "elite_roi": 0.193,
   "elite_ts": "2026-12-30T00:07:31+00:00",
-  "elite_usd": 247.61,
+  "elite_usd": 2300.52,
   "elite_wallets": [
-   "0xb5527654d309c6617addabbb64e47931cf35b70c"
+   "0xb5527654d309c6617addabbb64e47931cf35b70c",
+   "0x2005d16a84ceefa912d4e380cd32e7ff827875ea",
+   "0x6daae04265d65cb2aae7fe6db4210568de7d954a"
   ],
   "event_title": "Clippers vs. Pacers",
   "fill_price": 0.76,
   "fill_usd_available": 293157.46,
-  "grade": "B",
+  "grade": "A",
   "id": "0x0124333a-1-1798589256",
   "idx": 1,
   "market_type": "moneyline",
@@ -34321,6 +34326,53 @@
     "side": 1,
     "status": "ok",
     "url": "https://polymarket.us/event/nhl-dal-ott-2026-12-29"
+   }
+  }
+ },
+ {
+  "alerted_at": "2026-12-30T00:32:57.215531+00:00",
+  "cid": "0x01f687b4d3726a1ec8e4d099a6b96ea9cc000000000000000000000000000000",
+  "delay_s": 114,
+  "elite_n": 1246,
+  "elite_price": 0.45,
+  "elite_roi": 0.169,
+  "elite_ts": "2026-12-30T00:31:03+00:00",
+  "elite_usd": 1000.0,
+  "elite_wallets": [
+   "0x4f29e103339919c4baaea2a60195cf1c8bb27a7e"
+  ],
+  "event_title": "Columbus Blue Jackets vs. Montreal Canadiens",
+  "fill_price": 0.46,
+  "fill_usd_available": 1946.04,
+  "grade": "B",
+  "id": "0x01f687b4-0-1798590777",
+  "idx": 0,
+  "market_type": "moneyline",
+  "pick": "Columbus Blue Jackets",
+  "pnl_100": null,
+  "result": null,
+  "source": "live",
+  "sport": "nhl",
+  "url": "https://polymarket.com/event/nhl-cbj-mon-2026-12-29",
+  "venues": {
+   "kalshi": {
+    "ask": 0.46,
+    "ask_size": 4800.49,
+    "fee": 0.0174,
+    "status": "ok",
+    "team": "Columbus",
+    "ticker": "KXNHLGAME-26DEC29CBJMTL-CBJ",
+    "url": "https://kalshi.com/markets/kxnhlgame"
+   },
+   "pmus": {
+    "ask": 0.46,
+    "fee": 0.0236,
+    "market": "aec-nhl-cbj-mon-2026-12-29",
+    "raw_ask": 0.46,
+    "raw_bid": 0.45,
+    "side": 0,
+    "status": "ok",
+    "url": "https://polymarket.us/event/nhl-cbj-mon-2026-12-29"
    }
   }
  }
