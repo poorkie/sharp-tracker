@@ -44048,14 +44048,15 @@
   "elite_price": 0.35,
   "elite_roi": 0.3445,
   "elite_ts": "2026-12-30T19:34:09+00:00",
-  "elite_usd": 7466.91,
+  "elite_usd": 7775.4,
   "elite_wallets": [
    "0xbb6418f9db6d1c765965dc4c9d48cd5b4d2bdb86",
    "0x2559b5bae55fc693e15896e816aae2761d8eb2e3",
    "0x051adea0d16c85df8a8a9c7e400e0655905d1db9",
    "0x0346afae2603313d2bbee96b628536c8cbe352a5",
    "0x6d11cd749eb59c8ffa6d38be80ad0ad0a255c449",
-   "0x7c1ee865a785de4c00ee90ed86a38489fb8bbab3"
+   "0x7c1ee865a785de4c00ee90ed86a38489fb8bbab3",
+   "0x5d40576be2e9c61d283f4fd80d7a5ccf2331ba95"
   ],
   "event_title": "Fulham FC vs. Arsenal FC",
   "fill_price": 0.35,
@@ -44095,9 +44096,10 @@
   "elite_price": 0.09,
   "elite_roi": 0.3445,
   "elite_ts": "2026-12-30T19:35:34+00:00",
-  "elite_usd": 212.88,
+  "elite_usd": 464.88,
   "elite_wallets": [
-   "0xbb6418f9db6d1c765965dc4c9d48cd5b4d2bdb86"
+   "0xbb6418f9db6d1c765965dc4c9d48cd5b4d2bdb86",
+   "0x0346afae2603313d2bbee96b628536c8cbe352a5"
   ],
   "event_title": "Coventry City FC vs. Brentford FC",
   "fill_price": 0.09,
@@ -44137,9 +44139,10 @@
   "elite_price": 0.45,
   "elite_roi": 0.2552,
   "elite_ts": "2026-12-30T19:37:01+00:00",
-  "elite_usd": 317.64,
+  "elite_usd": 560.1,
   "elite_wallets": [
-   "0x051adea0d16c85df8a8a9c7e400e0655905d1db9"
+   "0x051adea0d16c85df8a8a9c7e400e0655905d1db9",
+   "0x32bb3f0f842da76d3c3bba7d6d76376334733c1a"
   ],
   "event_title": "Crystal Palace FC vs. AFC Bournemouth",
   "fill_price": 0.46,
@@ -44221,9 +44224,10 @@
   "elite_price": 0.73,
   "elite_roi": 0.4169,
   "elite_ts": "2026-12-30T19:35:34+00:00",
-  "elite_usd": 768.41,
+  "elite_usd": 3601.41,
   "elite_wallets": [
-   "0x32bb3f0f842da76d3c3bba7d6d76376334733c1a"
+   "0x32bb3f0f842da76d3c3bba7d6d76376334733c1a",
+   "0x0346afae2603313d2bbee96b628536c8cbe352a5"
   ],
   "event_title": "Coventry City FC vs. Brentford FC",
   "fill_price": 0.77,
@@ -44246,6 +44250,88 @@
     "status": "ok",
     "team": "Brentford",
     "ticker": "KXEPLGAME-26DEC30COVBRE-BRE",
+    "url": "https://kalshi.com/markets/kxeplgame"
+   },
+   "pmus": {
+    "reason": "no match-winner market",
+    "status": "no_market"
+   }
+  }
+ },
+ {
+  "alerted_at": "2026-12-30T19:50:42.415015+00:00",
+  "cid": "0x0202ee56adf7baf86b8d767f54bc141302000300000000000000000000000100",
+  "delay_s": 273,
+  "elite_n": 55,
+  "elite_price": 0.71,
+  "elite_roi": 0.1291,
+  "elite_ts": "2026-12-30T19:46:09+00:00",
+  "elite_usd": 2130.0,
+  "elite_wallets": [
+   "0x7c1ee865a785de4c00ee90ed86a38489fb8bbab3"
+  ],
+  "event_title": "Fulham FC vs. Arsenal FC",
+  "fill_price": 0.77,
+  "fill_usd_available": 21691.32,
+  "grade": "B",
+  "id": "0x0202ee56-1-1798660242",
+  "idx": 1,
+  "market_type": "moneyline",
+  "pick": "No draw",
+  "pnl_100": null,
+  "result": null,
+  "sport": "epl",
+  "url": "https://polymarket.com/event/epl-ful-ars-2026-12-30",
+  "venues": {
+   "kalshi": {
+    "ask": 0.76,
+    "ask_size": 35679.08,
+    "fee": 0.0128,
+    "side": "no",
+    "status": "ok",
+    "team": "Tie",
+    "ticker": "KXEPLGAME-26DEC30FULARS-TIE",
+    "url": "https://kalshi.com/markets/kxeplgame"
+   },
+   "pmus": {
+    "reason": "no match-winner market",
+    "status": "no_market"
+   }
+  }
+ },
+ {
+  "alerted_at": "2026-12-30T19:50:42.415015+00:00",
+  "cid": "0x02f5e02cd0d04594c4f0ba6209d4db54e2000300000000000000000000000000",
+  "delay_s": 167,
+  "elite_n": 55,
+  "elite_price": 0.34,
+  "elite_roi": 0.1291,
+  "elite_ts": "2026-12-30T19:47:55+00:00",
+  "elite_usd": 350.86,
+  "elite_wallets": [
+   "0x7c1ee865a785de4c00ee90ed86a38489fb8bbab3"
+  ],
+  "event_title": "Newcastle United FC vs. Nottingham Forest FC",
+  "fill_price": 0.15,
+  "fill_usd_available": 2785.21,
+  "grade": "B",
+  "id": "0x02f5e02c-1-1798660242",
+  "idx": 1,
+  "market_type": "moneyline",
+  "pick": "Newcastle United FC not to win",
+  "pnl_100": null,
+  "result": null,
+  "sport": "epl",
+  "url": "https://polymarket.com/event/epl-new-not-2026-12-30",
+  "venues": {
+   "kalshi": {
+    "ask": 0.15,
+    "ask_size": 17467.02,
+    "fee": 0.0089,
+    "side": "no",
+    "status": "ok",
+    "team": "Newcastle",
+    "ticker": "KXEPLGAME-26DEC30NEWNFO-NEW",
     "url": "https://kalshi.com/markets/kxeplgame"
    },
    "pmus": {
