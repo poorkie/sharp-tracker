@@ -42881,10 +42881,11 @@
   "elite_price": 0.65,
   "elite_roi": 0.1614,
   "elite_ts": "2026-12-30T00:00:46+00:00",
-  "elite_usd": 4842.93,
+  "elite_usd": 5857.52,
   "elite_wallets": [
    "0xf9dcbb0a9b740625738cdd7cf83db99c7deaaba7",
-   "0x2005d16a84ceefa912d4e380cd32e7ff827875ea"
+   "0x2005d16a84ceefa912d4e380cd32e7ff827875ea",
+   "0x0d6a1ada6d7ff785ab4b7263d9ce8e2baa85aa98"
   ],
   "event_title": "Bulls vs. Hawks",
   "fill_price": 0.66,
@@ -42971,6 +42972,9 @@
   }
  },
  {
+  "a_at": "2026-12-30T00:12:40.742251+00:00",
+  "a_elites": 3,
+  "a_price": 0.51,
   "alerted_at": "2026-12-30T00:03:20.666589+00:00",
   "cid": "0x013f6686f6a1471e51317fef46af2e918c000000000000000000000000000000",
   "delay_s": 55,
@@ -42978,15 +42982,20 @@
   "elite_price": 0.51,
   "elite_roi": 0.193,
   "elite_ts": "2026-12-30T00:02:25+00:00",
-  "elite_usd": 20780.95,
+  "elite_usd": 23544.78,
   "elite_wallets": [
    "0xb5527654d309c6617addabbb64e47931cf35b70c",
-   "0xf0e9c339e5006231de664d025eee0ec172221a15"
+   "0xf0e9c339e5006231de664d025eee0ec172221a15",
+   "0xebe6d42fbbd15b89ef9af70e459dd05e20679278",
+   "0x6daae04265d65cb2aae7fe6db4210568de7d954a",
+   "0x0d6a1ada6d7ff785ab4b7263d9ce8e2baa85aa98",
+   "0xbca08c1bc204a34f2fddbe47b438b9bd42ac9705",
+   "0x7c1ee865a785de4c00ee90ed86a38489fb8bbab3"
   ],
   "event_title": "Magic vs. Hornets",
   "fill_price": 0.51,
   "fill_usd_available": 117306.33,
-  "grade": "B",
+  "grade": "A",
   "id": "0x013f6686-1-1798589000",
   "idx": 1,
   "market_type": "moneyline",
@@ -43027,9 +43036,10 @@
   "elite_price": 0.76,
   "elite_roi": 0.193,
   "elite_ts": "2026-12-30T00:07:31+00:00",
-  "elite_usd": 247.61,
+  "elite_usd": 586.24,
   "elite_wallets": [
-   "0xb5527654d309c6617addabbb64e47931cf35b70c"
+   "0xb5527654d309c6617addabbb64e47931cf35b70c",
+   "0x2005d16a84ceefa912d4e380cd32e7ff827875ea"
   ],
   "event_title": "Clippers vs. Pacers",
   "fill_price": 0.76,
@@ -43063,6 +43073,52 @@
     "side": 1,
     "status": "ok",
     "url": "https://polymarket.us/event/nba-lac-ind-2026-12-29"
+   }
+  }
+ },
+ {
+  "alerted_at": "2026-12-30T00:20:23.265588+00:00",
+  "cid": "0x01e22e57137ee38e7f81e0bb2af08ad1ec000000000000000000000000000000",
+  "delay_s": 100,
+  "elite_n": 1246,
+  "elite_price": 0.83,
+  "elite_roi": 0.169,
+  "elite_ts": "2026-12-30T00:18:43+00:00",
+  "elite_usd": 781.18,
+  "elite_wallets": [
+   "0x4f29e103339919c4baaea2a60195cf1c8bb27a7e"
+  ],
+  "event_title": "Dallas Stars vs. Ottawa Senators",
+  "fill_price": 0.93,
+  "fill_usd_available": 1292.67,
+  "grade": "B",
+  "id": "0x01e22e57-1-1798590023",
+  "idx": 1,
+  "market_type": "moneyline",
+  "pick": "Ottawa Senators",
+  "pnl_100": null,
+  "result": null,
+  "sport": "nhl",
+  "url": "https://polymarket.com/event/nhl-dal-ott-2026-12-29",
+  "venues": {
+   "kalshi": {
+    "ask": 0.93,
+    "ask_size": 1648.29,
+    "fee": 0.0046,
+    "status": "ok",
+    "team": "Ottawa",
+    "ticker": "KXNHLGAME-26DEC29DALOTT-OTT",
+    "url": "https://kalshi.com/markets/kxnhlgame"
+   },
+   "pmus": {
+    "ask": 0.93,
+    "fee": 0.0062,
+    "market": "aec-nhl-dal-ott-2026-12-29",
+    "raw_ask": 0.08,
+    "raw_bid": 0.07,
+    "side": 1,
+    "status": "ok",
+    "url": "https://polymarket.us/event/nhl-dal-ott-2026-12-29"
    }
   }
  }
