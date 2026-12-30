@@ -44009,9 +44009,10 @@
   "elite_price": 0.71,
   "elite_roi": 0.328,
   "elite_ts": "2026-12-30T19:31:45+00:00",
-  "elite_usd": 411.84,
+  "elite_usd": 686.02,
   "elite_wallets": [
-   "0x0346afae2603313d2bbee96b628536c8cbe352a5"
+   "0x0346afae2603313d2bbee96b628536c8cbe352a5",
+   "0x75234e66c4ece58fc586b0d9323b1105993968a0"
   ],
   "event_title": "Crystal Palace FC vs. AFC Bournemouth",
   "fill_price": 0.72,
@@ -44144,11 +44145,12 @@
   "elite_price": 0.45,
   "elite_roi": 0.2552,
   "elite_ts": "2026-12-30T19:37:01+00:00",
-  "elite_usd": 784.48,
+  "elite_usd": 1594.8,
   "elite_wallets": [
    "0x051adea0d16c85df8a8a9c7e400e0655905d1db9",
    "0x32bb3f0f842da76d3c3bba7d6d76376334733c1a",
-   "0x0d6a1ada6d7ff785ab4b7263d9ce8e2baa85aa98"
+   "0x0d6a1ada6d7ff785ab4b7263d9ce8e2baa85aa98",
+   "0xbb6418f9db6d1c765965dc4c9d48cd5b4d2bdb86"
   ],
   "event_title": "Crystal Palace FC vs. AFC Bournemouth",
   "fill_price": 0.46,
@@ -44705,9 +44707,9 @@
   }
  },
  {
-  "alerted_at": "2026-12-30T20:40:19.882018+00:00",
+  "alerted_at": "2026-12-30T20:41:07.390254+00:00",
   "cid": "0x02f5e02cd0d04594c4f0ba6209d4db54e2000300000000000000000000000200",
-  "delay_s": -15,
+  "delay_s": 33,
   "elite_n": 73,
   "elite_price": 0.0721,
   "elite_roi": 0.328,
@@ -44718,20 +44720,22 @@
   ],
   "event_title": "Newcastle United FC vs. Nottingham Forest FC",
   "fill_price": 0.071,
-  "fill_usd_available": 138.67,
+  "fill_usd_available": 10.6,
   "grade": "B",
-  "id": "0x02f5e02c-0-1798663219",
+  "id": "0x02f5e02c-0-1798663267",
   "idx": 0,
   "market_type": "moneyline",
   "pick": "Nottingham Forest FC to win",
   "pnl_100": null,
+  "replaced_scan_fill": 0.071,
   "result": null,
+  "source": "live",
   "sport": "epl",
   "url": "https://polymarket.com/event/epl-new-not-2026-12-30",
   "venues": {
    "kalshi": {
     "ask": 0.07,
-    "ask_size": 18712.85,
+    "ask_size": 18814.62,
     "fee": 0.0046,
     "side": "yes",
     "status": "ok",
@@ -44742,6 +44746,89 @@
    "pmus": {
     "reason": "no match-winner market",
     "status": "no_market"
+   }
+  }
+ },
+ {
+  "alerted_at": "2026-12-30T20:50:22.188862+00:00",
+  "cid": "0x02e9ae58d7fffc082dae2bc3ce636d605d000300000000000000000000000100",
+  "delay_s": 247,
+  "elite_n": 73,
+  "elite_price": 0.81,
+  "elite_roi": 0.328,
+  "elite_ts": "2026-12-30T20:46:15+00:00",
+  "elite_usd": 242.53,
+  "elite_wallets": [
+   "0x0346afae2603313d2bbee96b628536c8cbe352a5"
+  ],
+  "event_title": "Coventry City FC vs. Brentford FC",
+  "fill_price": 0.81,
+  "fill_usd_available": 22.21,
+  "grade": "B",
+  "id": "0x02e9ae58-1-1798663822",
+  "idx": 1,
+  "market_type": "moneyline",
+  "pick": "No draw",
+  "pnl_100": null,
+  "result": null,
+  "sport": "epl",
+  "url": "https://polymarket.com/event/epl-cov-bre-2026-12-30",
+  "venues": {
+   "kalshi": {
+    "ask": 0.82,
+    "ask_size": 31429.71,
+    "fee": 0.0103,
+    "side": "no",
+    "status": "ok",
+    "team": "Tie",
+    "ticker": "KXEPLGAME-26DEC30COVBRE-TIE",
+    "url": "https://kalshi.com/markets/kxeplgame"
+   },
+   "pmus": {
+    "reason": "no match-winner market",
+    "status": "no_market"
+   }
+  }
+ },
+ {
+  "alerted_at": "2026-12-30T20:50:22.188862+00:00",
+  "cid": "0x0268529b6ef37686d06d9b1211b1024086000300000000000000000000000100",
+  "delay_s": 63,
+  "elite_n": 40,
+  "elite_price": 0.38,
+  "elite_roi": 0.3445,
+  "elite_ts": "2026-12-30T20:49:19+00:00",
+  "elite_usd": 1345.26,
+  "elite_wallets": [
+   "0xbb6418f9db6d1c765965dc4c9d48cd5b4d2bdb86",
+   "0x32bb3f0f842da76d3c3bba7d6d76376334733c1a"
+  ],
+  "event_title": "Crystal Palace FC vs. AFC Bournemouth",
+  "fill_price": 0.42,
+  "fill_usd_available": 8228.07,
+  "grade": "B",
+  "id": "0x0268529b-0-1798663822",
+  "idx": 0,
+  "market_type": "moneyline",
+  "pick": "Draw",
+  "pnl_100": null,
+  "result": null,
+  "sport": "epl",
+  "url": "https://polymarket.com/event/epl-cry-bou-2026-12-30",
+  "venues": {
+   "kalshi": {
+    "ask": 0.42,
+    "ask_size": 18203.03,
+    "fee": 0.0171,
+    "side": "yes",
+    "status": "ok",
+    "team": "Tie",
+    "ticker": "KXEPLGAME-26DEC30CRYBOU-TIE",
+    "url": "https://kalshi.com/markets/kxeplgame"
+   },
+   "pmus": {
+    "reason": "404 Client Error: Not Found for url: https://gateway.polymarket.us/v1/events/slug/epl-cry-bou-2026-12-30",
+    "status": "not_listed"
    }
   }
  }
