@@ -82,9 +82,10 @@
    ],
    "stake": 100,
    "found_at": "2026-12-29T23:06:20.147061+00:00",
-   "result": null,
-   "pnl": null,
-   "id": "53f76d19454a095c52d3b5e40e43f9e5|spreads|Philadelphia Flyers|-1.5|novig"
+   "result": "LOSS",
+   "pnl": -100,
+   "id": "53f76d19454a095c52d3b5e40e43f9e5|spreads|Philadelphia Flyers|-1.5|novig",
+   "graded_at": "2026-12-30T05:21:38.569498+00:00"
   },
   {
    "event_id": "f12b83cd3cfcf3896bc121d2f1996b2e",
@@ -197,9 +198,10 @@
    ],
    "stake": 100,
    "found_at": "2026-12-29T23:06:20.147061+00:00",
-   "result": null,
-   "pnl": null,
-   "id": "a2b4c3eee3eda91e38eaf57d903e2ccd|h2h|Yale Bulldogs|None|novig"
+   "result": "LOSS",
+   "pnl": -100,
+   "id": "a2b4c3eee3eda91e38eaf57d903e2ccd|h2h|Yale Bulldogs|None|novig",
+   "graded_at": "2026-12-30T05:21:38.569498+00:00"
   },
   {
    "event_id": "13517b835ce722c42b965a7fad917f75",
@@ -340,9 +342,10 @@
    ],
    "stake": 100,
    "found_at": "2026-12-29T23:42:26.844630+00:00",
-   "result": null,
-   "pnl": null,
-   "id": "979c941765eac08f41ddf5573ad69daf|totals|Over|168.5|novig"
+   "result": "LOSS",
+   "pnl": -100,
+   "id": "979c941765eac08f41ddf5573ad69daf|totals|Over|168.5|novig",
+   "graded_at": "2026-12-30T05:21:38.569498+00:00"
   },
   {
    "event_id": "d5e77dee970e2d7daf31e876b6f6e367",
@@ -483,9 +486,10 @@
    ],
    "stake": 100,
    "found_at": "2026-12-30T01:01:53.831472+00:00",
-   "result": null,
-   "pnl": null,
-   "id": "3082078e6a56568eb27e7a87b641c9da|h2h|St Louis Blues|None|novig"
+   "result": "LOSS",
+   "pnl": -100,
+   "id": "3082078e6a56568eb27e7a87b641c9da|h2h|St Louis Blues|None|novig",
+   "graded_at": "2026-12-30T05:21:38.569498+00:00"
   },
   {
    "event_id": "46773eaac67bf0807379e790a989ad85",
@@ -539,9 +543,10 @@
    ],
    "stake": 100,
    "found_at": "2026-12-30T02:02:26.264678+00:00",
-   "result": null,
-   "pnl": null,
-   "id": "53f76d19454a095c52d3b5e40e43f9e5|totals|Over|6.5|novig"
+   "result": "LOSS",
+   "pnl": -100,
+   "id": "53f76d19454a095c52d3b5e40e43f9e5|totals|Over|6.5|novig",
+   "graded_at": "2026-12-30T05:21:38.569498+00:00"
   },
   {
    "event_id": "d71e6cdb6fb61191229763c7fbf314cb",
@@ -570,10 +575,103 @@
    "result": null,
    "pnl": null,
    "id": "d71e6cdb6fb61191229763c7fbf314cb|h2h|Houston Rockets|None|novig"
+  },
+  {
+   "event_id": "b5684e4149607193eb33e9e7e5197796",
+   "sport_key": "basketball_ncaab",
+   "game": "Chattanooga Mocs @ Western Carolina Catamounts",
+   "home": "Western Carolina Catamounts",
+   "away": "Chattanooga Mocs",
+   "start": "2026-12-30T18:00:00Z",
+   "market": "h2h",
+   "name": "Chattanooga Mocs",
+   "point": null,
+   "label": "Chattanooga Mocs to win",
+   "book": "novig",
+   "book_name": "Novig",
+   "price": 141,
+   "dec": 2.41,
+   "fair": 0.43,
+   "ev": 0.0362,
+   "side": [
+    "b5684e4149607193eb33e9e7e5197796",
+    "h2h",
+    "Chattanooga Mocs"
+   ],
+   "stake": 100,
+   "found_at": "2026-12-30T05:21:38.569498+00:00",
+   "result": null,
+   "pnl": null,
+   "id": "b5684e4149607193eb33e9e7e5197796|h2h|Chattanooga Mocs|None|novig"
+  },
+  {
+   "event_id": "6e6b797aac4d4e0fee358396a090cf80",
+   "sport_key": "basketball_ncaab",
+   "game": "Temple Owls @ Rice Owls",
+   "home": "Rice Owls",
+   "away": "Temple Owls",
+   "start": "2026-12-30T19:00:00Z",
+   "market": "h2h",
+   "name": "Rice Owls",
+   "point": null,
+   "label": "Rice Owls to win",
+   "book": "novig",
+   "book_name": "Novig",
+   "price": 117,
+   "dec": 2.17,
+   "fair": 0.4724,
+   "ev": 0.0251,
+   "side": [
+    "6e6b797aac4d4e0fee358396a090cf80",
+    "h2h",
+    "Rice Owls"
+   ],
+   "stake": 100,
+   "found_at": "2026-12-30T05:21:38.569498+00:00",
+   "result": null,
+   "pnl": null,
+   "id": "6e6b797aac4d4e0fee358396a090cf80|h2h|Rice Owls|None|novig"
   }
  ],
- "last_grade": "2026-12-30T04:42:05.782757+00:00",
- "last_look": "2026-12-30T04:42:05.782757+00:00",
- "now": [],
+ "last_grade": "2026-12-30T05:21:38.569498+00:00",
+ "last_look": "2026-12-30T05:21:38.569498+00:00",
+ "now": [
+  {
+   "event_id": "b5684e4149607193eb33e9e7e5197796",
+   "sport_key": "basketball_ncaab",
+   "game": "Chattanooga Mocs @ Western Carolina Catamounts",
+   "home": "Western Carolina Catamounts",
+   "away": "Chattanooga Mocs",
+   "start": "2026-12-30T18:00:00Z",
+   "market": "h2h",
+   "name": "Chattanooga Mocs",
+   "point": null,
+   "label": "Chattanooga Mocs to win",
+   "book": "novig",
+   "book_name": "Novig",
+   "price": 141,
+   "dec": 2.41,
+   "fair": 0.43,
+   "ev": 0.0362
+  },
+  {
+   "event_id": "6e6b797aac4d4e0fee358396a090cf80",
+   "sport_key": "basketball_ncaab",
+   "game": "Temple Owls @ Rice Owls",
+   "home": "Rice Owls",
+   "away": "Temple Owls",
+   "start": "2026-12-30T19:00:00Z",
+   "market": "h2h",
+   "name": "Rice Owls",
+   "point": null,
+   "label": "Rice Owls to win",
+   "book": "novig",
+   "book_name": "Novig",
+   "price": 117,
+   "dec": 2.17,
+   "fair": 0.4724,
+   "ev": 0.0251
+  }
+ ],
  "alerts": {}
 }
