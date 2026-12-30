@@ -1,6 +1,6 @@
 # Sharp Tracker: graded record
 
-Updated 2026-12-30 15:40 UTC. Every alert is logged at the price when it fired and graded automatically, losses included. CLV = price at game start minus alert price; consistently positive CLV is the strongest sign of real edge.
+Updated 2026-12-30 15:50 UTC. Every alert is logged at the price when it fired and graded automatically, losses included. CLV = price at game start minus alert price; consistently positive CLV is the strongest sign of real edge.
 
 ## Overall
 | | Record | Units ($100 = 1u) | ROI | Avg CLV | Beat close | Pending |
@@ -29,7 +29,7 @@ Updated 2026-12-30 15:40 UTC. Every alert is logged at the price when it fired a
 ## Last 50 alerts
 | Alerted (UTC) | Sport | Pick | Entry | Close | Books fair | Sharps | Result |
 |---|---|---|---|---|---|---|---|
-| 2026-12-30 15:40 | NBA | [Under 221.5: 76ers vs. Suns](https://polymarket.com/event/nba-phi-phx-2026-12-30) | 0.54 | 0.54 | – | 5 / $2,660 | pending |
+| 2026-12-30 15:40 | NBA | [Under 221.5: 76ers vs. Suns](https://polymarket.com/event/nba-phi-phx-2026-12-30) | 0.54 | 0.52 | – | 5 / $2,660 | pending |
 | 2026-12-30 13:00 | NBA | [Knicks -5.5: Knicks vs. Jazz](https://polymarket.com/event/nba-nyk-uta-2026-12-30) | 0.52 | 0.47 | – | 3 / $5,793 | pending |
 | 2026-12-30 12:30 | NBA | [Suns -1.5: 76ers vs. Suns](https://polymarket.com/event/nba-phi-phx-2026-12-30) | 0.58 | 0.56 | – | 3 / $2,316 | pending |
 | 2026-12-30 10:00 | EPL | [No draw: Aston Villa FC vs. Liverpool FC](https://polymarket.com/event/epl-ast-liv-2026-12-30) | 0.76 | 0.76 | – | 4 / $2,827 | pending |
