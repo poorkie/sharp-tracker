@@ -43921,13 +43921,14 @@
   "elite_price": 0.65,
   "elite_roi": 0.3445,
   "elite_ts": "2026-12-30T19:30:42+00:00",
-  "elite_usd": 4548.76,
+  "elite_usd": 4866.39,
   "elite_wallets": [
    "0xbb6418f9db6d1c765965dc4c9d48cd5b4d2bdb86",
    "0x0d6a1ada6d7ff785ab4b7263d9ce8e2baa85aa98",
    "0x75234e66c4ece58fc586b0d9323b1105993968a0",
    "0x0346afae2603313d2bbee96b628536c8cbe352a5",
-   "0x7c1ee865a785de4c00ee90ed86a38489fb8bbab3"
+   "0x7c1ee865a785de4c00ee90ed86a38489fb8bbab3",
+   "0x2559b5bae55fc693e15896e816aae2761d8eb2e3"
   ],
   "event_title": "Manchester United FC vs. Sunderland AFC",
   "fill_price": 0.81,
@@ -44271,9 +44272,10 @@
   "elite_price": 0.71,
   "elite_roi": 0.1291,
   "elite_ts": "2026-12-30T19:46:09+00:00",
-  "elite_usd": 2130.0,
+  "elite_usd": 2368.92,
   "elite_wallets": [
-   "0x7c1ee865a785de4c00ee90ed86a38489fb8bbab3"
+   "0x7c1ee865a785de4c00ee90ed86a38489fb8bbab3",
+   "0x051adea0d16c85df8a8a9c7e400e0655905d1db9"
   ],
   "event_title": "Fulham FC vs. Arsenal FC",
   "fill_price": 0.76,
@@ -44393,9 +44395,9 @@
   }
  },
  {
-  "alerted_at": "2026-12-30T20:10:23.149833+00:00",
+  "alerted_at": "2026-12-30T20:10:28.758092+00:00",
   "cid": "0x026fb7ea998a34a45515bcf98b22ce5669000300000000000000000000000200",
-  "delay_s": 40,
+  "delay_s": 45,
   "elite_n": 97,
   "elite_price": 0.04,
   "elite_roi": 0.1616,
@@ -44406,20 +44408,22 @@
   ],
   "event_title": "Manchester United FC vs. Sunderland AFC",
   "fill_price": 0.05,
-  "fill_usd_available": 1127.29,
+  "fill_usd_available": 1103.04,
   "grade": "B",
-  "id": "0x026fb7ea-0-1798661423",
+  "id": "0x026fb7ea-0-1798661428",
   "idx": 0,
   "market_type": "moneyline",
   "pick": "Sunderland AFC to win",
   "pnl_100": null,
+  "replaced_scan_fill": 0.05,
   "result": null,
+  "source": "live",
   "sport": "epl",
   "url": "https://polymarket.com/event/epl-mun-sun-2026-12-30",
   "venues": {
    "kalshi": {
     "ask": 0.05,
-    "ask_size": 63634.43,
+    "ask_size": 62474.18,
     "fee": 0.0033,
     "side": "yes",
     "status": "ok",
@@ -44430,6 +44434,129 @@
    "pmus": {
     "reason": "404 Client Error: Not Found for url: https://gateway.polymarket.us/v1/events/slug/epl-mun-sun-2026-12-30",
     "status": "not_listed"
+   }
+  }
+ },
+ {
+  "alerted_at": "2026-12-30T20:20:20.989403+00:00",
+  "cid": "0x026cae59002860dee1b3acb99f50eda1eb000300000000000000000000000200",
+  "delay_s": 167,
+  "elite_n": 73,
+  "elite_price": 0.42,
+  "elite_roi": 0.328,
+  "elite_ts": "2026-12-30T20:17:33+00:00",
+  "elite_usd": 1177.97,
+  "elite_wallets": [
+   "0x0346afae2603313d2bbee96b628536c8cbe352a5"
+  ],
+  "event_title": "Ipswich Town FC vs. Chelsea FC",
+  "fill_price": 0.43,
+  "fill_usd_available": 10241.57,
+  "grade": "B",
+  "id": "0x026cae59-1-1798662020",
+  "idx": 1,
+  "market_type": "moneyline",
+  "pick": "Chelsea FC not to win",
+  "pnl_100": null,
+  "result": null,
+  "sport": "epl",
+  "url": "https://polymarket.com/event/epl-ips-che-2026-12-30",
+  "venues": {
+   "kalshi": {
+    "ask": 0.42,
+    "ask_size": 1036.18,
+    "fee": 0.0171,
+    "side": "no",
+    "status": "ok",
+    "team": "Chelsea",
+    "ticker": "KXEPLGAME-26DEC30IPSCFC-CFC",
+    "url": "https://kalshi.com/markets/kxeplgame"
+   },
+   "pmus": {
+    "reason": "404 Client Error: Not Found for url: https://gateway.polymarket.us/v1/events/slug/epl-ips-che-2026-12-30",
+    "status": "not_listed"
+   }
+  }
+ },
+ {
+  "alerted_at": "2026-12-30T20:20:20.989403+00:00",
+  "cid": "0x02c5216626c53573787deb3eea9aefd307000300000000000000000000000200",
+  "delay_s": 44,
+  "elite_n": 49,
+  "elite_price": 0.39,
+  "elite_roi": 0.2552,
+  "elite_ts": "2026-12-30T20:19:36+00:00",
+  "elite_usd": 317.64,
+  "elite_wallets": [
+   "0x051adea0d16c85df8a8a9c7e400e0655905d1db9"
+  ],
+  "event_title": "Aston Villa FC vs. Liverpool FC",
+  "fill_price": 0.39,
+  "fill_usd_available": 54.6,
+  "grade": "B",
+  "id": "0x02c52166-0-1798662020",
+  "idx": 0,
+  "market_type": "moneyline",
+  "pick": "Liverpool FC to win",
+  "pnl_100": null,
+  "result": null,
+  "sport": "epl",
+  "url": "https://polymarket.com/event/epl-ast-liv-2026-12-30",
+  "venues": {
+   "kalshi": {
+    "ask": 0.38,
+    "ask_size": 19362.07,
+    "fee": 0.0165,
+    "side": "yes",
+    "status": "ok",
+    "team": "Liverpool",
+    "ticker": "KXEPLGAME-26DEC30AVLLFC-LFC",
+    "url": "https://kalshi.com/markets/kxeplgame"
+   },
+   "pmus": {
+    "reason": "no match-winner market",
+    "status": "no_market"
+   }
+  }
+ },
+ {
+  "alerted_at": "2026-12-30T20:20:20.989403+00:00",
+  "cid": "0x02c5216626c53573787deb3eea9aefd307000300000000000000000000000100",
+  "delay_s": -35,
+  "elite_n": 35,
+  "elite_price": 0.25,
+  "elite_roi": 0.2744,
+  "elite_ts": "2026-12-30T20:20:55+00:00",
+  "elite_usd": 613.06,
+  "elite_wallets": [
+   "0x0d6a1ada6d7ff785ab4b7263d9ce8e2baa85aa98"
+  ],
+  "event_title": "Aston Villa FC vs. Liverpool FC",
+  "fill_price": 0.26,
+  "fill_usd_available": 6010.61,
+  "grade": "B",
+  "id": "0x02c52166-0-1798662020",
+  "idx": 0,
+  "market_type": "moneyline",
+  "pick": "Draw",
+  "pnl_100": null,
+  "result": null,
+  "sport": "epl",
+  "url": "https://polymarket.com/event/epl-ast-liv-2026-12-30",
+  "venues": {
+   "kalshi": {
+    "ask": 0.26,
+    "ask_size": 47248.76,
+    "fee": 0.0135,
+    "side": "yes",
+    "status": "ok",
+    "team": "Tie",
+    "ticker": "KXEPLGAME-26DEC30AVLLFC-TIE",
+    "url": "https://kalshi.com/markets/kxeplgame"
+   },
+   "pmus": {
+    "reason": "no match-winner market",
+    "status": "no_market"
    }
   }
  }
