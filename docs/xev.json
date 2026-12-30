@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-30T00:22:31.180457+00:00",
- "last_look": "2026-12-30T00:22:31.180457+00:00",
+ "updated": "2026-12-30T01:01:53.831472+00:00",
+ "last_look": "2026-12-30T01:01:53.831472+00:00",
  "min_ev": 0.02,
  "stake": 100.0,
  "record": {
@@ -12,7 +12,7 @@
   "roi": 0.0,
   "expected_w": 0,
   "avg_ev": 0.0,
-  "pending": 16
+  "pending": 17
  },
  "by_book": {
   "Kalshi": {
@@ -35,7 +35,7 @@
    "roi": 0.0,
    "expected_w": 0,
    "avg_ev": 0.0,
-   "pending": 15
+   "pending": 16
   }
  },
  "by_sport": {
@@ -70,7 +70,7 @@
    "roi": 0.0,
    "expected_w": 0,
    "avg_ev": 0.0,
-   "pending": 4
+   "pending": 5
   }
  },
  "by_market": {
@@ -83,7 +83,7 @@
    "roi": 0.0,
    "expected_w": 0,
    "avg_ev": 0.0,
-   "pending": 8
+   "pending": 9
   },
   "spreads": {
    "n": 0,
@@ -140,37 +140,37 @@
    "roi": 0.0,
    "expected_w": 0,
    "avg_ev": 0.0,
-   "pending": 2
+   "pending": 3
   }
  },
  "open": [
   {
-   "event_id": "598782d0301371e066f4f56997a48730",
-   "sport_key": "basketball_ncaab",
-   "game": "Illinois St Redbirds @ Evansville Purple Aces",
-   "home": "Evansville Purple Aces",
-   "away": "Illinois St Redbirds",
-   "start": "2026-12-30T01:00:00Z",
+   "event_id": "3082078e6a56568eb27e7a87b641c9da",
+   "sport_key": "icehockey_nhl",
+   "game": "St Louis Blues @ Colorado Avalanche",
+   "home": "Colorado Avalanche",
+   "away": "St Louis Blues",
+   "start": "2026-12-30T02:10:00Z",
    "market": "h2h",
-   "name": "Evansville Purple Aces",
+   "name": "St Louis Blues",
    "point": null,
-   "label": "Evansville Purple Aces to win",
+   "label": "St Louis Blues to win",
    "book": "novig",
    "book_name": "Novig",
-   "price": 264,
-   "dec": 3.64,
-   "fair": 0.2908,
-   "ev": 0.0585,
+   "price": 203,
+   "dec": 3.03,
+   "fair": 0.3493,
+   "ev": 0.0583,
    "side": [
-    "598782d0301371e066f4f56997a48730",
+    "3082078e6a56568eb27e7a87b641c9da",
     "h2h",
-    "Evansville Purple Aces"
+    "St Louis Blues"
    ],
    "stake": 100,
-   "found_at": "2026-12-29T23:06:20.147061+00:00",
+   "found_at": "2026-12-30T01:01:53.831472+00:00",
    "result": null,
    "pnl": null,
-   "id": "598782d0301371e066f4f56997a48730|h2h|Evansville Purple Aces|None|novig"
+   "id": "3082078e6a56568eb27e7a87b641c9da|h2h|St Louis Blues|None|novig"
   },
   {
    "event_id": "53f76d19454a095c52d3b5e40e43f9e5",
@@ -257,62 +257,6 @@
    "id": "f12b83cd3cfcf3896bc121d2f1996b2e|spreads|Lamar Cardinals|19.5|novig"
   },
   {
-   "event_id": "ffb6d22da2bad13c50717a891e342c18",
-   "sport_key": "basketball_ncaab",
-   "game": "Chicago St Cougars @ Northwestern Wildcats",
-   "home": "Northwestern Wildcats",
-   "away": "Chicago St Cougars",
-   "start": "2026-12-30T01:00:00Z",
-   "market": "spreads",
-   "name": "Northwestern Wildcats",
-   "point": -15.5,
-   "label": "Northwestern Wildcats -15.5",
-   "book": "novig",
-   "book_name": "Novig",
-   "price": 106,
-   "dec": 2.06,
-   "fair": 0.4978,
-   "ev": 0.0254,
-   "side": [
-    "ffb6d22da2bad13c50717a891e342c18",
-    "spreads",
-    "Northwestern Wildcats"
-   ],
-   "stake": 100,
-   "found_at": "2026-12-30T00:22:31.180457+00:00",
-   "result": null,
-   "pnl": null,
-   "id": "ffb6d22da2bad13c50717a891e342c18|spreads|Northwestern Wildcats|-15.5|novig"
-  },
-  {
-   "event_id": "0f7d26fc3feaefcf4af8de21b00bdc72",
-   "sport_key": "basketball_ncaab",
-   "game": "Denver Pioneers @ Colorado Buffaloes",
-   "home": "Colorado Buffaloes",
-   "away": "Denver Pioneers",
-   "start": "2026-12-30T01:00:00Z",
-   "market": "totals",
-   "name": "Under",
-   "point": 148.5,
-   "label": "Under 148.5",
-   "book": "kalshi",
-   "book_name": "Kalshi",
-   "price": 101,
-   "dec": 2.0071,
-   "fair": 0.5108,
-   "ev": 0.0253,
-   "side": [
-    "0f7d26fc3feaefcf4af8de21b00bdc72",
-    "totals",
-    "Under"
-   ],
-   "stake": 100,
-   "found_at": "2026-12-30T00:22:31.180457+00:00",
-   "result": null,
-   "pnl": null,
-   "id": "0f7d26fc3feaefcf4af8de21b00bdc72|totals|Under|148.5|kalshi"
-  },
-  {
    "event_id": "d5e77dee970e2d7daf31e876b6f6e367",
    "sport_key": "basketball_ncaab",
    "game": "Pepperdine Waves @ Loyola Marymount Lions",
@@ -339,34 +283,6 @@
    "result": null,
    "pnl": null,
    "id": "d5e77dee970e2d7daf31e876b6f6e367|h2h|Loyola Marymount Lions|None|novig"
-  },
-  {
-   "event_id": "4e5bd174a173b9eb136d3ee68fb68c7c",
-   "sport_key": "basketball_ncaab",
-   "game": "Omaha Mavericks @ Kansas St Wildcats",
-   "home": "Kansas St Wildcats",
-   "away": "Omaha Mavericks",
-   "start": "2026-12-30T01:00:00Z",
-   "market": "totals",
-   "name": "Over",
-   "point": 147.5,
-   "label": "Over 147.5",
-   "book": "novig",
-   "book_name": "Novig",
-   "price": 104,
-   "dec": 2.04,
-   "fair": 0.5022,
-   "ev": 0.0244,
-   "side": [
-    "4e5bd174a173b9eb136d3ee68fb68c7c",
-    "totals",
-    "Over"
-   ],
-   "stake": 100,
-   "found_at": "2026-12-29T23:06:20.147061+00:00",
-   "result": null,
-   "pnl": null,
-   "id": "4e5bd174a173b9eb136d3ee68fb68c7c|totals|Over|147.5|novig"
   },
   {
    "event_id": "a2b4c3eee3eda91e38eaf57d903e2ccd",
@@ -511,22 +427,22 @@
  ],
  "now": [
   {
-   "event_id": "598782d0301371e066f4f56997a48730",
-   "sport_key": "basketball_ncaab",
-   "game": "Illinois St Redbirds @ Evansville Purple Aces",
-   "home": "Evansville Purple Aces",
-   "away": "Illinois St Redbirds",
-   "start": "2026-12-30T01:00:00Z",
+   "event_id": "3082078e6a56568eb27e7a87b641c9da",
+   "sport_key": "icehockey_nhl",
+   "game": "St Louis Blues @ Colorado Avalanche",
+   "home": "Colorado Avalanche",
+   "away": "St Louis Blues",
+   "start": "2026-12-30T02:10:00Z",
    "market": "h2h",
-   "name": "Evansville Purple Aces",
+   "name": "St Louis Blues",
    "point": null,
-   "label": "Evansville Purple Aces to win",
+   "label": "St Louis Blues to win",
    "book": "novig",
    "book_name": "Novig",
-   "price": 264,
-   "dec": 3.64,
-   "fair": 0.2908,
-   "ev": 0.0585
+   "price": 203,
+   "dec": 3.03,
+   "fair": 0.3493,
+   "ev": 0.0583
   },
   {
    "event_id": "681cf916ab7113a00794853dc5ecf510",
@@ -547,24 +463,6 @@
    "ev": 0.053
   },
   {
-   "event_id": "979c941765eac08f41ddf5573ad69daf",
-   "sport_key": "basketball_ncaab",
-   "game": "Samford Bulldogs @ Alabama Crimson Tide",
-   "home": "Alabama Crimson Tide",
-   "away": "Samford Bulldogs",
-   "start": "2026-12-30T03:00:00Z",
-   "market": "totals",
-   "name": "Over",
-   "point": 168.5,
-   "label": "Over 168.5",
-   "book": "novig",
-   "book_name": "Novig",
-   "price": 100,
-   "dec": 2.0,
-   "fair": 0.5205,
-   "ev": 0.041
-  },
-  {
    "event_id": "53f76d19454a095c52d3b5e40e43f9e5",
    "sport_key": "icehockey_nhl",
    "game": "Philadelphia Flyers @ Seattle Kraken",
@@ -581,42 +479,6 @@
    "dec": 3.08,
    "fair": 0.334,
    "ev": 0.0288
-  },
-  {
-   "event_id": "ffb6d22da2bad13c50717a891e342c18",
-   "sport_key": "basketball_ncaab",
-   "game": "Chicago St Cougars @ Northwestern Wildcats",
-   "home": "Northwestern Wildcats",
-   "away": "Chicago St Cougars",
-   "start": "2026-12-30T01:00:00Z",
-   "market": "spreads",
-   "name": "Northwestern Wildcats",
-   "point": -15.5,
-   "label": "Northwestern Wildcats -15.5",
-   "book": "novig",
-   "book_name": "Novig",
-   "price": 106,
-   "dec": 2.06,
-   "fair": 0.4978,
-   "ev": 0.0254
-  },
-  {
-   "event_id": "0f7d26fc3feaefcf4af8de21b00bdc72",
-   "sport_key": "basketball_ncaab",
-   "game": "Denver Pioneers @ Colorado Buffaloes",
-   "home": "Colorado Buffaloes",
-   "away": "Denver Pioneers",
-   "start": "2026-12-30T01:00:00Z",
-   "market": "totals",
-   "name": "Under",
-   "point": 148.5,
-   "label": "Under 148.5",
-   "book": "kalshi",
-   "book_name": "Kalshi",
-   "price": 101,
-   "dec": 2.0071,
-   "fair": 0.5108,
-   "ev": 0.0253
   },
   {
    "event_id": "d5e77dee970e2d7daf31e876b6f6e367",
