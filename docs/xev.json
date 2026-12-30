@@ -1,18 +1,18 @@
 {
- "updated": "2026-12-30T05:21:38.569498+00:00",
- "last_look": "2026-12-30T05:21:38.569498+00:00",
+ "updated": "2026-12-30T05:51:58.387987+00:00",
+ "last_look": "2026-12-30T05:51:58.387987+00:00",
  "min_ev": 0.02,
  "stake": 100.0,
  "record": {
-  "n": 16,
-  "w": 5,
-  "l": 11,
+  "n": 19,
+  "w": 7,
+  "l": 12,
   "push": 0,
-  "profit": -429.25,
-  "roi": -0.2683,
-  "expected_w": 6.6,
-  "avg_ev": 0.0307,
-  "pending": 6
+  "profit": -292.25,
+  "roi": -0.1538,
+  "expected_w": 8.1,
+  "avg_ev": 0.0294,
+  "pending": 3
  },
  "by_book": {
   "Kalshi": {
@@ -27,15 +27,15 @@
    "pending": 0
   },
   "Novig": {
-   "n": 15,
-   "w": 4,
-   "l": 11,
+   "n": 18,
+   "w": 6,
+   "l": 12,
    "push": 0,
-   "profit": -529.96,
-   "roi": -0.3533,
-   "expected_w": 6.1,
-   "avg_ev": 0.0311,
-   "pending": 6
+   "profit": -392.96,
+   "roi": -0.2183,
+   "expected_w": 7.6,
+   "avg_ev": 0.0297,
+   "pending": 3
   }
  },
  "by_sport": {
@@ -51,15 +51,15 @@
    "pending": 1
   },
   "basketball_ncaab": {
-   "n": 9,
-   "w": 4,
-   "l": 5,
+   "n": 12,
+   "w": 6,
+   "l": 6,
    "push": 0,
-   "profit": 43.75,
-   "roi": 0.0486,
-   "expected_w": 3.7,
-   "avg_ev": 0.0322,
-   "pending": 5
+   "profit": 180.75,
+   "roi": 0.1506,
+   "expected_w": 5.2,
+   "avg_ev": 0.0298,
+   "pending": 2
   },
   "icehockey_nhl": {
    "n": 6,
@@ -75,50 +75,50 @@
  },
  "by_market": {
   "h2h": {
-   "n": 8,
-   "w": 1,
+   "n": 9,
+   "w": 2,
    "l": 7,
    "push": 0,
-   "profit": -461.0,
-   "roi": -0.5763,
-   "expected_w": 2.8,
-   "avg_ev": 0.0355,
-   "pending": 4
+   "profit": -328.0,
+   "roi": -0.3644,
+   "expected_w": 3.2,
+   "avg_ev": 0.0343,
+   "pending": 3
   },
   "spreads": {
-   "n": 3,
+   "n": 4,
    "w": 2,
-   "l": 1,
+   "l": 2,
    "push": 0,
-   "profit": 104.04,
-   "roi": 0.3468,
-   "expected_w": 1.4,
-   "avg_ev": 0.028,
-   "pending": 1
+   "profit": 4.04,
+   "roi": 0.0101,
+   "expected_w": 1.9,
+   "avg_ev": 0.0268,
+   "pending": 0
   },
   "totals": {
-   "n": 5,
-   "w": 2,
+   "n": 6,
+   "w": 3,
    "l": 3,
    "push": 0,
-   "profit": -72.29,
-   "roi": -0.1446,
-   "expected_w": 2.5,
-   "avg_ev": 0.0247,
-   "pending": 1
+   "profit": 31.71,
+   "roi": 0.0528,
+   "expected_w": 3.0,
+   "avg_ev": 0.0239,
+   "pending": 0
   }
  },
  "by_edge": {
   "+2-3%": {
-   "n": 11,
-   "w": 5,
-   "l": 6,
+   "n": 14,
+   "w": 7,
+   "l": 7,
    "push": 0,
-   "profit": 70.75,
-   "roi": 0.0643,
-   "expected_w": 4.8,
-   "avg_ev": 0.0231,
-   "pending": 4
+   "profit": 207.75,
+   "roi": 0.1484,
+   "expected_w": 6.3,
+   "avg_ev": 0.023,
+   "pending": 1
   },
   "+3-5%": {
    "n": 2,
@@ -203,24 +203,6 @@
  ],
  "now": [
   {
-   "event_id": "b5684e4149607193eb33e9e7e5197796",
-   "sport_key": "basketball_ncaab",
-   "game": "Chattanooga Mocs @ Western Carolina Catamounts",
-   "home": "Western Carolina Catamounts",
-   "away": "Chattanooga Mocs",
-   "start": "2026-12-30T18:00:00Z",
-   "market": "h2h",
-   "name": "Chattanooga Mocs",
-   "point": null,
-   "label": "Chattanooga Mocs to win",
-   "book": "novig",
-   "book_name": "Novig",
-   "price": 141,
-   "dec": 2.41,
-   "fair": 0.43,
-   "ev": 0.0362
-  },
-  {
    "event_id": "6e6b797aac4d4e0fee358396a090cf80",
    "sport_key": "basketball_ncaab",
    "game": "Temple Owls @ Rice Owls",
@@ -237,6 +219,24 @@
    "dec": 2.17,
    "fair": 0.4724,
    "ev": 0.0251
+  },
+  {
+   "event_id": "b5684e4149607193eb33e9e7e5197796",
+   "sport_key": "basketball_ncaab",
+   "game": "Chattanooga Mocs @ Western Carolina Catamounts",
+   "home": "Western Carolina Catamounts",
+   "away": "Chattanooga Mocs",
+   "start": "2026-12-30T18:00:00Z",
+   "market": "h2h",
+   "name": "Chattanooga Mocs",
+   "point": null,
+   "label": "Chattanooga Mocs to win",
+   "book": "novig",
+   "book_name": "Novig",
+   "price": 138,
+   "dec": 2.38,
+   "fair": 0.43,
+   "ev": 0.0233
   }
  ],
  "recent": [
@@ -270,6 +270,35 @@
    "graded_at": "2026-12-30T05:21:38.569498+00:00"
   },
   {
+   "event_id": "acfeda6cc1ee0242b2126833f73262d5",
+   "sport_key": "basketball_ncaab",
+   "game": "San Diego St Aztecs @ UCLA Bruins",
+   "home": "UCLA Bruins",
+   "away": "San Diego St Aztecs",
+   "start": "2026-12-30T03:00:00Z",
+   "market": "totals",
+   "name": "Over",
+   "point": 147.5,
+   "label": "Over 147.5",
+   "book": "novig",
+   "book_name": "Novig",
+   "price": 104,
+   "dec": 2.04,
+   "fair": 0.5,
+   "ev": 0.02,
+   "side": [
+    "acfeda6cc1ee0242b2126833f73262d5",
+    "totals",
+    "Over"
+   ],
+   "stake": 100,
+   "found_at": "2026-12-29T23:06:20.147061+00:00",
+   "result": "WIN",
+   "pnl": 104.0,
+   "id": "acfeda6cc1ee0242b2126833f73262d5|totals|Over|147.5|novig",
+   "graded_at": "2026-12-30T05:51:58.387987+00:00"
+  },
+  {
    "event_id": "979c941765eac08f41ddf5573ad69daf",
    "sport_key": "basketball_ncaab",
    "game": "Samford Bulldogs @ Alabama Crimson Tide",
@@ -297,6 +326,64 @@
    "pnl": -100,
    "id": "979c941765eac08f41ddf5573ad69daf|totals|Over|168.5|novig",
    "graded_at": "2026-12-30T05:21:38.569498+00:00"
+  },
+  {
+   "event_id": "d5e77dee970e2d7daf31e876b6f6e367",
+   "sport_key": "basketball_ncaab",
+   "game": "Pepperdine Waves @ Loyola Marymount Lions",
+   "home": "Loyola Marymount Lions",
+   "away": "Pepperdine Waves",
+   "start": "2026-12-30T03:00:00Z",
+   "market": "h2h",
+   "name": "Loyola Marymount Lions",
+   "point": null,
+   "label": "Loyola Marymount Lions to win",
+   "book": "novig",
+   "book_name": "Novig",
+   "price": 133,
+   "dec": 2.33,
+   "fair": 0.4398,
+   "ev": 0.0248,
+   "side": [
+    "d5e77dee970e2d7daf31e876b6f6e367",
+    "h2h",
+    "Loyola Marymount Lions"
+   ],
+   "stake": 100,
+   "found_at": "2026-12-29T23:42:26.844630+00:00",
+   "result": "WIN",
+   "pnl": 133.0,
+   "id": "d5e77dee970e2d7daf31e876b6f6e367|h2h|Loyola Marymount Lions|None|novig",
+   "graded_at": "2026-12-30T05:51:58.387987+00:00"
+  },
+  {
+   "event_id": "46773eaac67bf0807379e790a989ad85",
+   "sport_key": "basketball_ncaab",
+   "game": "Air Force Falcons @ Utah Utes",
+   "home": "Utah Utes",
+   "away": "Air Force Falcons",
+   "start": "2026-12-30T03:00:00Z",
+   "market": "spreads",
+   "name": "Utah Utes",
+   "point": -11.5,
+   "label": "Utah Utes -11.5",
+   "book": "novig",
+   "book_name": "Novig",
+   "price": -102,
+   "dec": 1.9804,
+   "fair": 0.5166,
+   "ev": 0.0231,
+   "side": [
+    "46773eaac67bf0807379e790a989ad85",
+    "spreads",
+    "Utah Utes"
+   ],
+   "stake": 100,
+   "found_at": "2026-12-30T01:32:00.104588+00:00",
+   "result": "LOSS",
+   "pnl": -100,
+   "id": "46773eaac67bf0807379e790a989ad85|spreads|Utah Utes|-11.5|novig",
+   "graded_at": "2026-12-30T05:51:58.387987+00:00"
   },
   {
    "event_id": "53f76d19454a095c52d3b5e40e43f9e5",
