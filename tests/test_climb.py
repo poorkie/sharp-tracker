@@ -181,3 +181,28 @@ def test_flat_stake_never_busts_and_scores_history(monkeypatch):
     assert climb.run(st, later, "key", mode="parlay", flat=100)
     assert a["status"] == "climbing" and a["steps"][0]["pnl"] == -100
     assert climb.flat_record(st, 100)["profit"] == -100.0
+
+
+def _fav(eid, price, fair, start):
+    dec = 1 + 100 / -price
+    return {"event_id": eid, "book": "novig", "book_name": "Novig", "price": price, "dec": dec, "fair": fair,
+            "ev": fair * dec - 1, "label": eid, "game": eid, "start": start.isoformat(), "sport_key": "basketball_nba",
+            "market": "h2h", "name": eid, "point": None}
+
+
+def test_ticket_swaps_until_locked():
+    base = datetime(2026, 12, 30, 20, 0, tzinfo=timezone.utc)          # 3pm ET, inside the look window
+    g = base + timedelta(hours=4)
+    weak = [_fav("a", -200, 0.655, g), _fav("b", -200, 0.655, g)]
+    strong = weak + [_fav("c", -400, 0.80, g), _fav("d", -150, 0.62, g)]
+    st = {"attempts": []}
+    assert climb.run(st, base, "k", mode="parlay", looker=lambda n: (weak, 99999), flat=100)
+    t = st["attempts"][-1]["steps"][-1]
+    assert t["lock_at"] == (g - climb.LOCK_BEFORE).isoformat() and t["swaps"] == 0
+    later = base + timedelta(hours=1, minutes=1)
+    assert climb.run(st, later, "k", mode="parlay", looker=lambda n: (strong, 99999), flat=100)
+    t = st["attempts"][-1]["steps"][-1]
+    assert t["swaps"] == 1 and "c" in {l["event_id"] for l in t["legs"]} and t["stake"] == 100 and t["fair"] > 0.5
+    locked = g - timedelta(minutes=10)                                  # past the lock: no more swaps
+    assert not climb.run(st, locked, "k", mode="parlay", looker=lambda n: (weak, 99999), flat=100)
+    assert st["attempts"][-1]["steps"][-1]["swaps"] == 1

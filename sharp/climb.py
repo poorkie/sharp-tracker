@@ -34,6 +34,8 @@ WIDE_BAND = ((-2500, 300),)             # the shared look (Dec 29): ladders and 
 ROLL_GAP = timedelta(hours=3)           # leg 2 starts 3h+ after leg 1 (shown on the ticket)
 MIN_EV = 0.01                           # at least +1% vs Pinnacle's no-vig price
 LOOK_EVERY = timedelta(minutes=60)
+LOCK_BEFORE = timedelta(minutes=30)     # Dec 30: a parlay ticket can be swapped for a stronger one until
+SWAP_MIN_GAIN = 0.005                   # 30 min before its first game, if the chance all win rises 0.5+ pts
 # When to look for the next bet (Eastern time, [start, end) hours): morning for European soccer,
 # then 2pm on, when the night slate is posted and Pinnacle's lines have settled.
 LOOK_HOURS_ET = ((8, 10), (14, 20))
@@ -294,6 +296,40 @@ def _grade(step: dict, api_key: str, now: datetime) -> tuple[str | None, float]:
     return ("PUSH" if mult == 1.0 else "WIN"), round(mult, 4)
 
 
+def lock_time(t: dict) -> datetime:
+    """When a parlay ticket becomes final: 30 minutes before its first game."""
+    first = min(_ts(l["start"]) for l in (t.get("legs") or [t]))
+    return first - LOCK_BEFORE
+
+
+def _maybe_swap(state: dict, step: dict, now: datetime, api_key, look_hours, mode, looker) -> bool:
+    """Before a ticket locks, re-check hourly (in the look windows) and swap it for a stronger
+    ticket at the same payout if the chance that all legs win is 0.5+ points higher."""
+    from zoneinfo import ZoneInfo
+    hour = now.astimezone(ZoneInfo("America/New_York")).hour
+    if not any(h1 <= hour < h2 for h1, h2 in (look_hours or LOOK_HOURS_ET)):
+        return False
+    last = state.get("last_look")
+    if last and now - _ts(last) < LOOK_EVERY:
+        return False
+    state["last_look"] = now.isoformat()
+    found, left = (looker or (lambda n: look(api_key, n)))(now)
+    state["credits_left"] = left
+    favs = [c for c in found if in_band(c["price"], FAV_BANDS) and c["ev"] >= PARLAY_MIN_EV and c["book"] in LADDER_BOOKS]
+    state["last_found"] = sorted(favs, key=lambda c: -c["fair"])[:15]
+    c = make_ticket(found, MODES[mode]["legs"], MODES[mode]["target"])
+    same = c and sorted(l["label"] + l["game"] for l in c["legs"]) == sorted(l["label"] + l["game"] for l in step["legs"])
+    if c and not same and c["fair"] >= step["fair"] + SWAP_MIN_GAIN and lock_time(c) > now:
+        old = {k: step[k] for k in ("label", "price", "fair")}
+        keep = {k: step[k] for k in ("stake", "placed_at") if k in step}
+        n = step.get("swaps", 0) + 1
+        step.clear()
+        step.update({**c, **keep, "to_win": round(keep["stake"] * c["dec"], 2), "result": None,
+                     "lock_at": lock_time(c).isoformat(), "swaps": n, "swapped_at": now.isoformat(), "replaced": old})
+        log.info("climb %s: swapped ticket (%.1f%% -> %.1f%%)", mode, old["fair"] * 100, c["fair"] * 100)
+    return True
+
+
 def run(state: dict, now: datetime, api_key: str | None, notify=None, look_hours=None,
         mode: str = "single", looker=None, flat: float | None = None) -> bool:
     """Grade the riding step if decided; otherwise place the next step. Returns True if changed.
@@ -301,6 +337,8 @@ def run(state: dict, now: datetime, api_key: str | None, notify=None, look_hours
     a = current(state)
     nm = MODES[mode]["name"]
     step = a["steps"][-1] if a["steps"] and a["steps"][-1]["result"] is None else None
+    if step and mode != "single" and api_key and now < lock_time(step):
+        return _maybe_swap(state, step, now, api_key, look_hours, mode, looker)
     if step:
         legs = step.get("legs") or [step]
         if not api_key or not any(now >= _ts(l["start"]) + GRADE_AFTER for l in legs if not l.get("result")):
@@ -362,7 +400,7 @@ def run(state: dict, now: datetime, api_key: str | None, notify=None, look_hours
     stake = float(flat) if flat else a["bank"]
     a["started"] = a["started"] or now.isoformat()
     a["steps"].append({**c, "stake": stake, "to_win": round(stake * c["dec"], 2), "placed_at": now.isoformat(),
-                       "result": None})
+                       "result": None, "lock_at": lock_time(c).isoformat(), "swaps": 0})
     log.info("climb %s #%d step %d: $%.2f on %s (%+d, fair %.1f%%)", mode, a["n"], len(a["steps"]), stake,
              c["label"], c["price"], c["fair"] * 100)
     if notify:
