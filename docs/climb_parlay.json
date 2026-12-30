@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T05:01:56.023163+00:00",
+ "updated": "2026-12-30T05:42:06.677463+00:00",
  "mode": "parlay",
  "start": 10.0,
  "goals": [
@@ -62,7 +62,7 @@
       "dec": 1.4808,
       "fair": 0.674,
       "ev": -0.002,
-      "result": null
+      "result": "WIN"
      }
     ],
     "label": "Miami Hurricanes to win + Oregon Ducks to win",
@@ -78,7 +78,10 @@
     "stake": 100.0,
     "to_win": 185.1,
     "placed_at": "2026-12-29T23:32:52.054085+00:00",
-    "result": null
+    "result": "WIN",
+    "graded_at": "2026-12-30T05:42:06.677463+00:00",
+    "mult": 1.851,
+    "pnl": 85.1
    }
   ],
   "status": "climbing",
@@ -590,9 +593,9 @@
  ],
  "stats": {
   "climbs": 4,
-  "steps_graded": 8,
-  "step_wins": 4,
-  "expected_wins": 3.9,
+  "steps_graded": 9,
+  "step_wins": 5,
+  "expected_wins": 4.4,
   "spent": 50.0,
   "reached": {
    "$100": 0,
@@ -786,70 +789,75 @@
  ],
  "flat": {
   "stake": 100,
-  "tickets": 8,
-  "w": 4,
+  "tickets": 9,
+  "w": 5,
   "l": 4,
   "push": 0,
-  "profit": 75.6,
-  "roi": 0.0945,
-  "expected_w": 3.9,
-  "riding": {
-   "legs": [
-    {
-     "event_id": "234bc707ac290092cf9301880e952769",
-     "sport_key": "basketball_ncaab",
-     "game": "NC State Wolfpack @ Miami Hurricanes",
-     "home": "Miami Hurricanes",
-     "away": "NC State Wolfpack",
-     "start": "2026-12-30T01:00:00Z",
-     "market": "h2h",
-     "name": "Miami Hurricanes",
-     "point": null,
-     "label": "Miami Hurricanes to win",
-     "book": "novig",
-     "book_name": "Novig",
-     "price": -400,
-     "dec": 1.25,
-     "fair": 0.7902,
-     "ev": -0.0123,
-     "result": "WIN"
-    },
-    {
-     "event_id": "6c1917fc0261e4f15e82c480e4eccedc",
-     "sport_key": "americanfootball_ncaaf",
-     "game": "Houston Cougars @ Oregon Ducks",
-     "home": "Oregon Ducks",
-     "away": "Houston Cougars",
-     "start": "2026-12-30T02:00:00Z",
-     "market": "h2h",
-     "name": "Oregon Ducks",
-     "point": null,
-     "label": "Oregon Ducks to win",
-     "book": "novig",
-     "book_name": "Novig",
-     "price": -208,
-     "dec": 1.4808,
-     "fair": 0.674,
-     "ev": -0.002,
-     "result": null
-    }
-   ],
-   "label": "Miami Hurricanes to win + Oregon Ducks to win",
-   "game": "NC State Wolfpack @ Miami Hurricanes / Houston Cougars @ Oregon Ducks",
-   "start": "2026-12-30T02:00:00Z",
-   "first_start": "2026-12-30T01:00:00Z",
-   "dec": 1.851,
-   "price": -118,
-   "fair": 0.5326,
-   "ev": -0.0142,
-   "book_name": "Novig",
-   "rollable": false,
-   "stake": 100.0,
-   "to_win": 185.1,
-   "placed_at": "2026-12-29T23:32:52.054085+00:00",
-   "result": null
-  },
+  "profit": 160.7,
+  "roi": 0.1786,
+  "expected_w": 4.4,
+  "riding": null,
   "recent": [
+   {
+    "legs": [
+     {
+      "event_id": "234bc707ac290092cf9301880e952769",
+      "sport_key": "basketball_ncaab",
+      "game": "NC State Wolfpack @ Miami Hurricanes",
+      "home": "Miami Hurricanes",
+      "away": "NC State Wolfpack",
+      "start": "2026-12-30T01:00:00Z",
+      "market": "h2h",
+      "name": "Miami Hurricanes",
+      "point": null,
+      "label": "Miami Hurricanes to win",
+      "book": "novig",
+      "book_name": "Novig",
+      "price": -400,
+      "dec": 1.25,
+      "fair": 0.7902,
+      "ev": -0.0123,
+      "result": "WIN"
+     },
+     {
+      "event_id": "6c1917fc0261e4f15e82c480e4eccedc",
+      "sport_key": "americanfootball_ncaaf",
+      "game": "Houston Cougars @ Oregon Ducks",
+      "home": "Oregon Ducks",
+      "away": "Houston Cougars",
+      "start": "2026-12-30T02:00:00Z",
+      "market": "h2h",
+      "name": "Oregon Ducks",
+      "point": null,
+      "label": "Oregon Ducks to win",
+      "book": "novig",
+      "book_name": "Novig",
+      "price": -208,
+      "dec": 1.4808,
+      "fair": 0.674,
+      "ev": -0.002,
+      "result": "WIN"
+     }
+    ],
+    "label": "Miami Hurricanes to win + Oregon Ducks to win",
+    "game": "NC State Wolfpack @ Miami Hurricanes / Houston Cougars @ Oregon Ducks",
+    "start": "2026-12-30T02:00:00Z",
+    "first_start": "2026-12-30T01:00:00Z",
+    "dec": 1.851,
+    "price": -118,
+    "fair": 0.5326,
+    "ev": -0.0142,
+    "book_name": "Novig",
+    "rollable": false,
+    "stake": 100.0,
+    "to_win": 185.1,
+    "placed_at": "2026-12-29T23:32:52.054085+00:00",
+    "result": "WIN",
+    "graded_at": "2026-12-30T05:42:06.677463+00:00",
+    "mult": 1.851,
+    "pnl": 85.1,
+    "flat_pnl": 85.1
+   },
    {
     "legs": [
      {
