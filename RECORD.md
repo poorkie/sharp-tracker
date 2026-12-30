@@ -1,6 +1,6 @@
 # Sharp Tracker: graded record
 
-Updated 2026-12-30 22:10 UTC. Every alert is logged at the price when it fired and graded automatically, losses included. CLV = price at game start minus alert price; consistently positive CLV is the strongest sign of real edge.
+Updated 2026-12-30 22:20 UTC. Every alert is logged at the price when it fired and graded automatically, losses included. CLV = price at game start minus alert price; consistently positive CLV is the strongest sign of real edge.
 
 ## Overall
 | | Record | Units ($100 = 1u) | ROI | Avg CLV | Beat close | Pending |
@@ -30,9 +30,9 @@ Updated 2026-12-30 22:10 UTC. Every alert is logged at the price when it fired a
 | Alerted (UTC) | Sport | Pick | Entry | Close | Books fair | Sharps | Result |
 |---|---|---|---|---|---|---|---|
 | 2026-12-30 22:00 | NBA | [Pistons: Pelicans vs. Pistons](https://polymarket.com/event/nba-nop-det-2026-12-30) | 0.77 | 0.80 | 77% | 7 / $13,737 | pending |
-| 2026-12-30 21:50 | CBB | [Providence Friars +3.5: St. John's Red Storm vs. Providence Friars](https://polymarket.com/event/cbb-stjohn-prov-2026-12-30) | 0.49 | 0.53 | – | 5 / $2,090 | pending |
-| 2026-12-30 21:40 | NBA | [Pelicans +9.5: Pelicans vs. Pistons](https://polymarket.com/event/nba-nop-det-2026-12-30) | 0.48 | 0.47 | – | 5 / $3,723 | pending |
-| 2026-12-30 20:50 | NBA | [Over 225.5: Knicks vs. Jazz](https://polymarket.com/event/nba-nyk-uta-2026-12-30) | 0.48 | 0.48 | – | 4 / $3,156 | pending |
+| 2026-12-30 21:50 | CBB | [Providence Friars +3.5: St. John's Red Storm vs. Providence Friars](https://polymarket.com/event/cbb-stjohn-prov-2026-12-30) | 0.49 | 0.54 | – | 5 / $2,090 | pending |
+| 2026-12-30 21:40 | NBA | [Pelicans +9.5: Pelicans vs. Pistons](https://polymarket.com/event/nba-nop-det-2026-12-30) | 0.48 | 0.48 | – | 5 / $3,723 | pending |
+| 2026-12-30 20:50 | NBA | [Over 225.5: Knicks vs. Jazz](https://polymarket.com/event/nba-nyk-uta-2026-12-30) | 0.48 | 0.47 | – | 4 / $3,156 | pending |
 | 2026-12-30 20:50 | NHL | [Under 5.5: Washington Capitals vs. New York Islanders](https://polymarket.com/event/nhl-wsh-nyi-2026-12-30) | 0.45 | 0.45 | – | 3 / $2,742 | pending |
 | 2026-12-30 20:40 | CBB | [Seton Hall Pirates: Seton Hall Pirates vs. DePaul Blue Demons](https://polymarket.com/event/cbb-seton-depaul-2026-12-30) | 0.33 | 0.33 | 35% | 4 / $2,979 | pending |
 | 2026-12-30 20:10 | CBB | [George Mason Patriots: Richmond Spiders vs. George Mason Patriots](https://polymarket.com/event/cbb-rich-gmsn-2026-12-30) | 0.78 | 0.79 | 78% | 3 / $2,085 | pending |
