@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-30T01:01:53.831472+00:00",
- "last_look": "2026-12-30T01:01:53.831472+00:00",
+ "updated": "2026-12-30T01:32:00.104588+00:00",
+ "last_look": "2026-12-30T01:32:00.104588+00:00",
  "min_ev": 0.02,
  "stake": 100.0,
  "record": {
@@ -12,7 +12,7 @@
   "roi": 0.0,
   "expected_w": 0,
   "avg_ev": 0.0,
-  "pending": 17
+  "pending": 18
  },
  "by_book": {
   "Kalshi": {
@@ -35,7 +35,7 @@
    "roi": 0.0,
    "expected_w": 0,
    "avg_ev": 0.0,
-   "pending": 16
+   "pending": 17
   }
  },
  "by_sport": {
@@ -59,7 +59,7 @@
    "roi": 0.0,
    "expected_w": 0,
    "avg_ev": 0.0,
-   "pending": 11
+   "pending": 12
   },
   "icehockey_nhl": {
    "n": 0,
@@ -94,7 +94,7 @@
    "roi": 0.0,
    "expected_w": 0,
    "avg_ev": 0.0,
-   "pending": 3
+   "pending": 4
   },
   "totals": {
    "n": 0,
@@ -118,7 +118,7 @@
    "roi": 0.0,
    "expected_w": 0,
    "avg_ev": 0.0,
-   "pending": 12
+   "pending": 13
   },
   "+3-5%": {
    "n": 0,
@@ -313,60 +313,32 @@
    "id": "a2b4c3eee3eda91e38eaf57d903e2ccd|h2h|Yale Bulldogs|None|novig"
   },
   {
-   "event_id": "cf3589e758deb68e44f918cd909db615",
-   "sport_key": "icehockey_nhl",
-   "game": "San Jose Sharks @ Calgary Flames",
-   "home": "Calgary Flames",
-   "away": "San Jose Sharks",
-   "start": "2026-12-30T01:10:00Z",
-   "market": "h2h",
-   "name": "San Jose Sharks",
-   "point": null,
-   "label": "San Jose Sharks to win",
+   "event_id": "46773eaac67bf0807379e790a989ad85",
+   "sport_key": "basketball_ncaab",
+   "game": "Air Force Falcons @ Utah Utes",
+   "home": "Utah Utes",
+   "away": "Air Force Falcons",
+   "start": "2026-12-30T03:00:00Z",
+   "market": "spreads",
+   "name": "Utah Utes",
+   "point": -11.5,
+   "label": "Utah Utes -11.5",
    "book": "novig",
    "book_name": "Novig",
-   "price": 125,
-   "dec": 2.25,
-   "fair": 0.454,
-   "ev": 0.0214,
+   "price": -102,
+   "dec": 1.9804,
+   "fair": 0.5166,
+   "ev": 0.0231,
    "side": [
-    "cf3589e758deb68e44f918cd909db615",
-    "h2h",
-    "San Jose Sharks"
+    "46773eaac67bf0807379e790a989ad85",
+    "spreads",
+    "Utah Utes"
    ],
    "stake": 100,
-   "found_at": "2026-12-29T23:42:26.844630+00:00",
+   "found_at": "2026-12-30T01:32:00.104588+00:00",
    "result": null,
    "pnl": null,
-   "id": "cf3589e758deb68e44f918cd909db615|h2h|San Jose Sharks|None|novig"
-  },
-  {
-   "event_id": "0fbfb5212bfa372cab98c23f8177d015",
-   "sport_key": "basketball_nba",
-   "game": "San Antonio Spurs @ Memphis Grizzlies",
-   "home": "Memphis Grizzlies",
-   "away": "San Antonio Spurs",
-   "start": "2026-12-30T01:10:00Z",
-   "market": "h2h",
-   "name": "Memphis Grizzlies",
-   "point": null,
-   "label": "Memphis Grizzlies to win",
-   "book": "novig",
-   "book_name": "Novig",
-   "price": 163,
-   "dec": 2.63,
-   "fair": 0.388,
-   "ev": 0.0204,
-   "side": [
-    "0fbfb5212bfa372cab98c23f8177d015",
-    "h2h",
-    "Memphis Grizzlies"
-   ],
-   "stake": 100,
-   "found_at": "2026-12-29T23:06:20.147061+00:00",
-   "result": null,
-   "pnl": null,
-   "id": "0fbfb5212bfa372cab98c23f8177d015|h2h|Memphis Grizzlies|None|novig"
+   "id": "46773eaac67bf0807379e790a989ad85|spreads|Utah Utes|-11.5|novig"
   },
   {
    "event_id": "681cf916ab7113a00794853dc5ecf510",
@@ -457,10 +429,10 @@
    "label": "Bradley Braves to win",
    "book": "novig",
    "book_name": "Novig",
-   "price": 228,
-   "dec": 3.28,
+   "price": 223,
+   "dec": 3.23,
    "fair": 0.321,
-   "ev": 0.053
+   "ev": 0.0369
   },
   {
    "event_id": "53f76d19454a095c52d3b5e40e43f9e5",
@@ -497,6 +469,24 @@
    "dec": 2.33,
    "fair": 0.4398,
    "ev": 0.0248
+  },
+  {
+   "event_id": "46773eaac67bf0807379e790a989ad85",
+   "sport_key": "basketball_ncaab",
+   "game": "Air Force Falcons @ Utah Utes",
+   "home": "Utah Utes",
+   "away": "Air Force Falcons",
+   "start": "2026-12-30T03:00:00Z",
+   "market": "spreads",
+   "name": "Utah Utes",
+   "point": -11.5,
+   "label": "Utah Utes -11.5",
+   "book": "novig",
+   "book_name": "Novig",
+   "price": -102,
+   "dec": 1.9804,
+   "fair": 0.5166,
+   "ev": 0.0231
   }
  ],
  "recent": []
