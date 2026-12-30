@@ -1,18 +1,18 @@
 {
- "updated": "2026-12-30T03:22:11.800397+00:00",
- "last_look": "2026-12-30T03:22:11.800397+00:00",
+ "updated": "2026-12-30T04:02:03.014941+00:00",
+ "last_look": "2026-12-30T04:02:03.014941+00:00",
  "min_ev": 0.02,
  "stake": 100.0,
  "record": {
-  "n": 7,
+  "n": 9,
   "w": 3,
-  "l": 4,
+  "l": 6,
   "push": 0,
-  "profit": -66.29,
-  "roi": -0.0947,
-  "expected_w": 2.9,
-  "avg_ev": 0.0339,
-  "pending": 13
+  "profit": -266.29,
+  "roi": -0.2959,
+  "expected_w": 3.8,
+  "avg_ev": 0.031,
+  "pending": 11
  },
  "by_book": {
   "Kalshi": {
@@ -27,28 +27,28 @@
    "pending": 0
   },
   "Novig": {
-   "n": 6,
+   "n": 8,
    "w": 2,
-   "l": 4,
+   "l": 6,
    "push": 0,
-   "profit": -167.0,
-   "roi": -0.2783,
-   "expected_w": 2.4,
-   "avg_ev": 0.0353,
-   "pending": 13
+   "profit": -367.0,
+   "roi": -0.4587,
+   "expected_w": 3.3,
+   "avg_ev": 0.0317,
+   "pending": 11
   }
  },
  "by_sport": {
   "basketball_nba": {
-   "n": 0,
+   "n": 1,
    "w": 0,
-   "l": 0,
+   "l": 1,
    "push": 0,
-   "profit": 0,
-   "roi": 0.0,
-   "expected_w": 0,
-   "avg_ev": 0.0,
-   "pending": 2
+   "profit": -100,
+   "roi": -1.0,
+   "expected_w": 0.4,
+   "avg_ev": 0.0204,
+   "pending": 1
   },
   "basketball_ncaab": {
    "n": 5,
@@ -62,28 +62,28 @@
    "pending": 7
   },
   "icehockey_nhl": {
-   "n": 2,
+   "n": 3,
    "w": 1,
-   "l": 1,
+   "l": 2,
    "push": 0,
-   "profit": 27.0,
-   "roi": 0.135,
-   "expected_w": 0.9,
-   "avg_ev": 0.0235,
-   "pending": 4
+   "profit": -73.0,
+   "roi": -0.2433,
+   "expected_w": 1.3,
+   "avg_ev": 0.0228,
+   "pending": 3
   }
  },
  "by_market": {
   "h2h": {
-   "n": 3,
+   "n": 5,
    "w": 0,
-   "l": 3,
+   "l": 5,
    "push": 0,
-   "profit": -300,
+   "profit": -500,
    "roi": -1.0,
-   "expected_w": 1.0,
-   "avg_ev": 0.0467,
-   "pending": 7
+   "expected_w": 1.8,
+   "avg_ev": 0.0364,
+   "pending": 5
   },
   "spreads": {
    "n": 1,
@@ -110,15 +110,15 @@
  },
  "by_edge": {
   "+2-3%": {
-   "n": 5,
+   "n": 7,
    "w": 3,
-   "l": 2,
+   "l": 4,
    "push": 0,
-   "profit": 133.71,
-   "roi": 0.2674,
-   "expected_w": 2.4,
-   "avg_ev": 0.0244,
-   "pending": 9
+   "profit": -66.29,
+   "roi": -0.0947,
+   "expected_w": 3.2,
+   "avg_ev": 0.0234,
+   "pending": 7
   },
   "+3-5%": {
    "n": 0,
@@ -143,38 +143,67 @@
    "pending": 2
   }
  },
- "open": [
-  {
-   "event_id": "d71e6cdb6fb61191229763c7fbf314cb",
-   "sport_key": "basketball_nba",
-   "game": "Houston Rockets @ Los Angeles Lakers",
-   "home": "Los Angeles Lakers",
-   "away": "Houston Rockets",
-   "start": "2026-12-30T03:40:00Z",
-   "market": "h2h",
-   "name": "Houston Rockets",
-   "point": null,
-   "label": "Houston Rockets to win",
-   "book": "novig",
-   "book_name": "Novig",
-   "price": -106,
-   "dec": 1.9434,
-   "fair": 0.5525,
-   "ev": 0.0737,
-   "side": [
-    "d71e6cdb6fb61191229763c7fbf314cb",
-    "h2h",
-    "Houston Rockets"
-   ],
-   "stake": 100,
-   "found_at": "2026-12-30T02:41:46.936727+00:00",
-   "result": null,
-   "pnl": null,
-   "id": "d71e6cdb6fb61191229763c7fbf314cb|h2h|Houston Rockets|None|novig"
-  }
- ],
+ "open": [],
  "now": [],
  "recent": [
+  {
+   "event_id": "0fbfb5212bfa372cab98c23f8177d015",
+   "sport_key": "basketball_nba",
+   "game": "San Antonio Spurs @ Memphis Grizzlies",
+   "home": "Memphis Grizzlies",
+   "away": "San Antonio Spurs",
+   "start": "2026-12-30T01:10:00Z",
+   "market": "h2h",
+   "name": "Memphis Grizzlies",
+   "point": null,
+   "label": "Memphis Grizzlies to win",
+   "book": "novig",
+   "book_name": "Novig",
+   "price": 163,
+   "dec": 2.63,
+   "fair": 0.388,
+   "ev": 0.0204,
+   "side": [
+    "0fbfb5212bfa372cab98c23f8177d015",
+    "h2h",
+    "Memphis Grizzlies"
+   ],
+   "stake": 100,
+   "found_at": "2026-12-29T23:06:20.147061+00:00",
+   "result": "LOSS",
+   "pnl": -100,
+   "id": "0fbfb5212bfa372cab98c23f8177d015|h2h|Memphis Grizzlies|None|novig",
+   "graded_at": "2026-12-30T04:02:03.014941+00:00"
+  },
+  {
+   "event_id": "cf3589e758deb68e44f918cd909db615",
+   "sport_key": "icehockey_nhl",
+   "game": "San Jose Sharks @ Calgary Flames",
+   "home": "Calgary Flames",
+   "away": "San Jose Sharks",
+   "start": "2026-12-30T01:10:00Z",
+   "market": "h2h",
+   "name": "San Jose Sharks",
+   "point": null,
+   "label": "San Jose Sharks to win",
+   "book": "novig",
+   "book_name": "Novig",
+   "price": 125,
+   "dec": 2.25,
+   "fair": 0.454,
+   "ev": 0.0214,
+   "side": [
+    "cf3589e758deb68e44f918cd909db615",
+    "h2h",
+    "San Jose Sharks"
+   ],
+   "stake": 100,
+   "found_at": "2026-12-29T23:42:26.844630+00:00",
+   "result": "LOSS",
+   "pnl": -100,
+   "id": "cf3589e758deb68e44f918cd909db615|h2h|San Jose Sharks|None|novig",
+   "graded_at": "2026-12-30T04:02:03.014941+00:00"
+  },
   {
    "event_id": "598782d0301371e066f4f56997a48730",
    "sport_key": "basketball_ncaab",
