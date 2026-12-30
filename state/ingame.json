@@ -44438,33 +44438,40 @@
   }
  },
  {
-  "alerted_at": "2026-12-30T20:20:20.989403+00:00",
+  "a_at": "2026-12-30T20:30:26.568201+00:00",
+  "a_elites": 3,
+  "a_price": 0.44,
+  "alerted_at": "2026-12-30T20:20:41.304483+00:00",
   "cid": "0x026cae59002860dee1b3acb99f50eda1eb000300000000000000000000000200",
-  "delay_s": 167,
+  "delay_s": 188,
   "elite_n": 73,
   "elite_price": 0.42,
   "elite_roi": 0.328,
   "elite_ts": "2026-12-30T20:17:33+00:00",
-  "elite_usd": 1177.97,
+  "elite_usd": 1652.0,
   "elite_wallets": [
-   "0x0346afae2603313d2bbee96b628536c8cbe352a5"
+   "0x0346afae2603313d2bbee96b628536c8cbe352a5",
+   "0x2559b5bae55fc693e15896e816aae2761d8eb2e3",
+   "0x32bb3f0f842da76d3c3bba7d6d76376334733c1a"
   ],
   "event_title": "Ipswich Town FC vs. Chelsea FC",
   "fill_price": 0.43,
-  "fill_usd_available": 10241.57,
-  "grade": "B",
-  "id": "0x026cae59-1-1798662020",
+  "fill_usd_available": 11229.68,
+  "grade": "A",
+  "id": "0x026cae59-1-1798662041",
   "idx": 1,
   "market_type": "moneyline",
   "pick": "Chelsea FC not to win",
   "pnl_100": null,
+  "replaced_scan_fill": 0.43,
   "result": null,
+  "source": "live",
   "sport": "epl",
   "url": "https://polymarket.com/event/epl-ips-che-2026-12-30",
   "venues": {
    "kalshi": {
     "ask": 0.42,
-    "ask_size": 1036.18,
+    "ask_size": 1317.5,
     "fee": 0.0171,
     "side": "no",
     "status": "ok",
@@ -44479,33 +44486,40 @@
   }
  },
  {
-  "alerted_at": "2026-12-30T20:20:20.989403+00:00",
+  "a_at": "2026-12-30T20:30:26.568201+00:00",
+  "a_elites": 3,
+  "a_price": 0.39,
+  "alerted_at": "2026-12-30T20:20:41.304483+00:00",
   "cid": "0x02c5216626c53573787deb3eea9aefd307000300000000000000000000000200",
-  "delay_s": 44,
+  "delay_s": 65,
   "elite_n": 49,
   "elite_price": 0.39,
   "elite_roi": 0.2552,
   "elite_ts": "2026-12-30T20:19:36+00:00",
-  "elite_usd": 317.64,
+  "elite_usd": 1673.29,
   "elite_wallets": [
-   "0x051adea0d16c85df8a8a9c7e400e0655905d1db9"
+   "0x051adea0d16c85df8a8a9c7e400e0655905d1db9",
+   "0x2559b5bae55fc693e15896e816aae2761d8eb2e3",
+   "0x0346afae2603313d2bbee96b628536c8cbe352a5"
   ],
   "event_title": "Aston Villa FC vs. Liverpool FC",
-  "fill_price": 0.39,
-  "fill_usd_available": 54.6,
-  "grade": "B",
-  "id": "0x02c52166-0-1798662020",
+  "fill_price": 0.38,
+  "fill_usd_available": 8620.49,
+  "grade": "A",
+  "id": "0x02c52166-0-1798662041",
   "idx": 0,
   "market_type": "moneyline",
   "pick": "Liverpool FC to win",
   "pnl_100": null,
+  "replaced_scan_fill": 0.39,
   "result": null,
+  "source": "live",
   "sport": "epl",
   "url": "https://polymarket.com/event/epl-ast-liv-2026-12-30",
   "venues": {
    "kalshi": {
     "ask": 0.38,
-    "ask_size": 19362.07,
+    "ask_size": 30764.33,
     "fee": 0.0165,
     "side": "yes",
     "status": "ok",
@@ -44520,9 +44534,9 @@
   }
  },
  {
-  "alerted_at": "2026-12-30T20:20:20.989403+00:00",
+  "alerted_at": "2026-12-30T20:25:49.851018+00:00",
   "cid": "0x02c5216626c53573787deb3eea9aefd307000300000000000000000000000100",
-  "delay_s": -35,
+  "delay_s": 294,
   "elite_n": 35,
   "elite_price": 0.25,
   "elite_roi": 0.2744,
@@ -44533,20 +44547,22 @@
   ],
   "event_title": "Aston Villa FC vs. Liverpool FC",
   "fill_price": 0.26,
-  "fill_usd_available": 6010.61,
+  "fill_usd_available": 2681.66,
   "grade": "B",
-  "id": "0x02c52166-0-1798662020",
+  "id": "0x02c52166-0-1798662349",
   "idx": 0,
   "market_type": "moneyline",
   "pick": "Draw",
   "pnl_100": null,
+  "replaced_scan_fill": 0.26,
   "result": null,
+  "source": "live",
   "sport": "epl",
   "url": "https://polymarket.com/event/epl-ast-liv-2026-12-30",
   "venues": {
    "kalshi": {
     "ask": 0.26,
-    "ask_size": 47248.76,
+    "ask_size": 27945.11,
     "fee": 0.0135,
     "side": "yes",
     "status": "ok",
@@ -44557,6 +44573,131 @@
    "pmus": {
     "reason": "no match-winner market",
     "status": "no_market"
+   }
+  }
+ },
+ {
+  "alerted_at": "2026-12-30T20:25:49.851018+00:00",
+  "cid": "0x026cae59002860dee1b3acb99f50eda1eb000300000000000000000000000000",
+  "delay_s": 234,
+  "elite_n": 73,
+  "elite_price": 0.17,
+  "elite_roi": 0.328,
+  "elite_ts": "2026-12-30T20:21:55+00:00",
+  "elite_usd": 625.0,
+  "elite_wallets": [
+   "0x0346afae2603313d2bbee96b628536c8cbe352a5"
+  ],
+  "event_title": "Ipswich Town FC vs. Chelsea FC",
+  "fill_price": 0.19,
+  "fill_usd_available": 5291.24,
+  "grade": "B",
+  "id": "0x026cae59-0-1798662349",
+  "idx": 0,
+  "market_type": "moneyline",
+  "pick": "Ipswich Town FC to win",
+  "pnl_100": null,
+  "result": null,
+  "source": "live",
+  "sport": "epl",
+  "url": "https://polymarket.com/event/epl-ips-che-2026-12-30",
+  "venues": {
+   "kalshi": {
+    "ask": 0.21,
+    "ask_size": 154.36,
+    "fee": 0.0116,
+    "side": "yes",
+    "status": "ok",
+    "team": "Ipswich Town",
+    "ticker": "KXEPLGAME-26DEC30IPSCFC-IPS",
+    "url": "https://kalshi.com/markets/kxeplgame"
+   },
+   "pmus": {
+    "reason": "404 Client Error: Not Found for url: https://gateway.polymarket.us/v1/events/slug/epl-ips-che-2026-12-30",
+    "status": "not_listed"
+   }
+  }
+ },
+ {
+  "alerted_at": "2026-12-30T20:25:49.851018+00:00",
+  "cid": "0x02c5216626c53573787deb3eea9aefd307000300000000000000000000000000",
+  "delay_s": 196,
+  "elite_n": 55,
+  "elite_price": 0.63,
+  "elite_roi": 0.1291,
+  "elite_ts": "2026-12-30T20:22:33+00:00",
+  "elite_usd": 1890.0,
+  "elite_wallets": [
+   "0x7c1ee865a785de4c00ee90ed86a38489fb8bbab3"
+  ],
+  "event_title": "Aston Villa FC vs. Liverpool FC",
+  "fill_price": 0.64,
+  "fill_usd_available": 11844.51,
+  "grade": "B",
+  "id": "0x02c52166-1-1798662349",
+  "idx": 1,
+  "market_type": "moneyline",
+  "pick": "Aston Villa FC not to win",
+  "pnl_100": null,
+  "result": null,
+  "source": "live",
+  "sport": "epl",
+  "url": "https://polymarket.com/event/epl-ast-liv-2026-12-30",
+  "venues": {
+   "kalshi": {
+    "ask": 0.64,
+    "ask_size": 19393.6,
+    "fee": 0.0161,
+    "side": "no",
+    "status": "ok",
+    "team": "Aston Villa",
+    "ticker": "KXEPLGAME-26DEC30AVLLFC-AVL",
+    "url": "https://kalshi.com/markets/kxeplgame"
+   },
+   "pmus": {
+    "reason": "no match-winner market",
+    "status": "no_market"
+   }
+  }
+ },
+ {
+  "alerted_at": "2026-12-30T20:30:26.568201+00:00",
+  "cid": "0x026cae59002860dee1b3acb99f50eda1eb000300000000000000000000000100",
+  "delay_s": 212,
+  "elite_n": 39,
+  "elite_price": 0.26,
+  "elite_roi": 0.3841,
+  "elite_ts": "2026-12-30T20:26:54+00:00",
+  "elite_usd": 437.94,
+  "elite_wallets": [
+   "0x2559b5bae55fc693e15896e816aae2761d8eb2e3"
+  ],
+  "event_title": "Ipswich Town FC vs. Chelsea FC",
+  "fill_price": 0.27,
+  "fill_usd_available": 9028.43,
+  "grade": "B",
+  "id": "0x026cae59-0-1798662626",
+  "idx": 0,
+  "market_type": "moneyline",
+  "pick": "Draw",
+  "pnl_100": null,
+  "result": null,
+  "sport": "epl",
+  "url": "https://polymarket.com/event/epl-ips-che-2026-12-30",
+  "venues": {
+   "kalshi": {
+    "ask": 0.27,
+    "ask_size": 30842.96,
+    "fee": 0.0138,
+    "side": "yes",
+    "status": "ok",
+    "team": "Tie",
+    "ticker": "KXEPLGAME-26DEC30IPSCFC-TIE",
+    "url": "https://kalshi.com/markets/kxeplgame"
+   },
+   "pmus": {
+    "reason": "404 Client Error: Not Found for url: https://gateway.polymarket.us/v1/events/slug/epl-ips-che-2026-12-30",
+    "status": "not_listed"
    }
   }
  }
