@@ -99,6 +99,8 @@ footer{color:var(--dim);font-size:12px;margin-top:40px;border-top:1px solid var(
   .cards{grid-template-columns:1fr}
   .pick .team{font-size:26px}
 }
+#climbparlay-hist td:first-child{white-space:normal;min-width:260px}
+@media (max-width:700px){#climbparlay-hist td:not(:first-child),#climbparlay-hist th:not(:first-child){display:none}#climbparlay-hist td:first-child{min-width:0}}
 </style>
 </head>
 <body>
@@ -823,10 +825,11 @@ function renderClimb(C, tab = "climb") {
     $(`#${tab}-now`).innerHTML = r ? `<div class="card alerted" style="grid-column:1/-1">
       <div class="top"><span>${lockTag} <span class="sport">$100 ticket</span></span><span>${esc(r.book_name)} · ${am2(r.price)} · pays $${(100 * r.dec).toFixed(2)}</span></div>
       ${!locked ? `<div class="mute" style="font-size:12px;margin:4px 0">Re-checked hourly (8-10am and 2-8pm Eastern). If a stronger ticket at the same payout shows up, it replaces this one. Final 30 minutes before the first game.${r.swaps ? ` Swapped ${r.swaps}× so far.` : ""}</div>` : (r.swaps ? `<div class="mute" style="font-size:12px;margin:4px 0">Swapped ${r.swaps}× before locking.</div>` : "")}
-      <div class="why">${lt(r)}</div><div class="px">Chance all win (Pinnacle fair) ${(r.fair * 100).toFixed(1)}% · ${sg(r.ev)}</div></div>`
+      <div class="why">${lt(r)}</div><div class="px">Chance all win (Pinnacle fair) ${(r.fair * 100).toFixed(1)}% · <span class="${r.ev >= 0 ? "pos" : "neg"}">EV ${sg(r.ev)}</span></div></div>`
       : `<div class="empty"><b>Nothing riding</b>Looks hourly in the windows for the next ticket.</div>`;
     $(`#${tab}-hist`).innerHTML = `<tr><th>Ticket</th><th>App / price</th><th>Fair</th><th>EV</th><th>Result</th><th>Profit</th></tr>` +
-      ((F.recent || []).map(x => `<tr><td>${lt(x)}</td><td>${esc(x.book_name)} ${am2(x.price)}</td><td>${(x.fair * 100).toFixed(1)}%</td>
+      ((F.recent || []).map(x => `<tr><td>${lt(x)}<div style="margin-top:6px;font-size:13px"><b class="${x.result === "WIN" ? "pos" : x.result === "LOSS" ? "neg" : "mute"}">${x.result} ${pm(x.flat_pnl)}</b>
+        <span class="mute"> · </span><span class="${x.ev >= 0 ? "pos" : "neg"}">EV ${sg(x.ev)}</span><span class="mute"> · fair ${(x.fair * 100).toFixed(1)}% · ${esc(x.book_name)} ${am2(x.price)}</span></div></td><td>${esc(x.book_name)} ${am2(x.price)}</td><td>${(x.fair * 100).toFixed(1)}%</td>
         <td class="${x.ev >= 0 ? "pos" : "neg"}">${sg(x.ev)}</td>
         <td class="${x.result === "WIN" ? "pos" : x.result === "LOSS" ? "neg" : "mute"}">${x.result}</td><td class="${x.flat_pnl >= 0 ? "pos" : "neg"}">${pm(x.flat_pnl)}</td></tr>`).join("") ||
        `<tr><td colspan="6" class="mute">No graded tickets yet.</td></tr>`);
