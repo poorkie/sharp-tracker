@@ -1,6 +1,6 @@
 # Sharp Tracker: graded record
 
-Updated 2026-12-30 23:30 UTC. Every alert is logged at the price when it fired and graded automatically, losses included. CLV = price at game start minus alert price; consistently positive CLV is the strongest sign of real edge.
+Updated 2026-12-30 23:40 UTC. Every alert is logged at the price when it fired and graded automatically, losses included. CLV = price at game start minus alert price; consistently positive CLV is the strongest sign of real edge.
 
 ## Overall
 | | Record | Units ($100 = 1u) | ROI | Avg CLV | Beat close | Pending |
@@ -30,7 +30,7 @@ Updated 2026-12-30 23:30 UTC. Every alert is logged at the price when it fired a
 | Alerted (UTC) | Sport | Pick | Entry | Close | Books fair | Sharps | Result |
 |---|---|---|---|---|---|---|---|
 | 2026-12-30 23:20 | CBB | [Under 157.5: South Florida Bulls vs. Tulsa Golden Hurricane](https://polymarket.com/event/cbb-sfl-tulsa-2026-12-30) | 0.47 | 0.47 | – | 3 / $3,056 | pending |
-| 2026-12-30 23:10 | NHL | [Under 6.5: Buffalo Sabres vs. Florida Panthers](https://polymarket.com/event/nhl-buf-fla-2026-12-30) | 0.49 | 0.49 | – | 4 / $4,990 | pending |
+| 2026-12-30 23:10 | NHL | [Under 6.5: Buffalo Sabres vs. Florida Panthers](https://polymarket.com/event/nhl-buf-fla-2026-12-30) | 0.49 | 0.48 | – | 4 / $4,990 | pending |
 | 2026-12-30 23:00 | NBA | [Raptors: Wizards vs. Raptors](https://polymarket.com/event/nba-was-tor-2026-12-30) | 0.71 | 0.71 | 72% | 7 / $11,982 | pending |
 | 2026-12-30 22:40 | CBB | [Providence Friars: St. John's Red Storm vs. Providence Friars](https://polymarket.com/event/cbb-stjohn-prov-2026-12-30) | 0.41 | 0.41 | 42% | 3 / $2,132 | pending |
 | 2026-12-30 22:00 | NBA | [Pistons: Pelicans vs. Pistons](https://polymarket.com/event/nba-nop-det-2026-12-30) | 0.77 | 0.80 | 77% | 7 / $13,737 | pending |
@@ -41,7 +41,7 @@ Updated 2026-12-30 23:30 UTC. Every alert is logged at the price when it fired a
 | 2026-12-30 20:40 | CBB | [Seton Hall Pirates: Seton Hall Pirates vs. DePaul Blue Demons](https://polymarket.com/event/cbb-seton-depaul-2026-12-30) | 0.33 | 0.33 | 35% | 4 / $2,979 | pending |
 | 2026-12-30 20:10 | CBB | [George Mason Patriots: Richmond Spiders vs. George Mason Patriots](https://polymarket.com/event/cbb-rich-gmsn-2026-12-30) | 0.78 | 0.79 | 78% | 3 / $2,085 | pending |
 | 2026-12-30 19:50 | NBA | [Over 220.5: Rockets vs. Warriors](https://polymarket.com/event/nba-hou-gsw-2026-12-30) | 0.55 | 0.47 | – | 7 / $6,604 | pending |
-| 2026-12-30 19:20 | NBA | [Over 221.5: Wizards vs. Raptors](https://polymarket.com/event/nba-was-tor-2026-12-30) | 0.41 | 0.42 | – | 4 / $2,565 | pending |
+| 2026-12-30 19:20 | NBA | [Over 221.5: Wizards vs. Raptors](https://polymarket.com/event/nba-was-tor-2026-12-30) | 0.41 | 0.43 | – | 4 / $2,565 | pending |
 | 2026-12-30 19:20 | NBA | [Over 218.5: Pelicans vs. Pistons](https://polymarket.com/event/nba-nop-det-2026-12-30) | 0.48 | 0.47 | – | 6 / $2,525 | pending |
 | 2026-12-30 19:10 | EPL | [Over 2.5: Ipswich Town FC vs. Chelsea FC - More Markets](https://polymarket.com/event/epl-ips-che-2026-12-30-more-markets) | 0.55 | 0.53 | – | 3 / $27,573 | WIN (+83) |
 | 2026-12-30 18:20 | EPL | [Fulham FC +1.5: Fulham FC vs. Arsenal FC - More Markets](https://polymarket.com/event/epl-ful-ars-2026-12-30-more-markets) | 0.65 | 0.64 | – | 5 / $23,359 | WIN (+55) |
