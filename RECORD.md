@@ -1,6 +1,6 @@
 # Sharp Tracker: graded record
 
-Updated 2026-12-30 18:20 UTC. Every alert is logged at the price when it fired and graded automatically, losses included. CLV = price at game start minus alert price; consistently positive CLV is the strongest sign of real edge.
+Updated 2026-12-30 18:30 UTC. Every alert is logged at the price when it fired and graded automatically, losses included. CLV = price at game start minus alert price; consistently positive CLV is the strongest sign of real edge.
 
 ## Overall
 | | Record | Units ($100 = 1u) | ROI | Avg CLV | Beat close | Pending |
@@ -29,9 +29,9 @@ Updated 2026-12-30 18:20 UTC. Every alert is logged at the price when it fired a
 ## Last 50 alerts
 | Alerted (UTC) | Sport | Pick | Entry | Close | Books fair | Sharps | Result |
 |---|---|---|---|---|---|---|---|
-| 2026-12-30 18:20 | EPL | [Fulham FC +1.5: Fulham FC vs. Arsenal FC - More Markets](https://polymarket.com/event/epl-ful-ars-2026-12-30-more-markets) | 0.65 | 0.65 | – | 4 / $5,946 | pending |
-| 2026-12-30 18:20 | EPL | [Fulham FC to win: Fulham FC vs. Arsenal FC](https://polymarket.com/event/epl-ful-ars-2026-12-30) | 0.12 | 0.12 | 14% | 4 / $2,623 | pending |
-| 2026-12-30 18:00 | EPL | [Under 2.5: Fulham FC vs. Arsenal FC - More Markets](https://polymarket.com/event/epl-ful-ars-2026-12-30-more-markets) | 0.53 | 0.53 | – | 3 / $8,561 | pending |
+| 2026-12-30 18:20 | EPL | [Fulham FC +1.5: Fulham FC vs. Arsenal FC - More Markets](https://polymarket.com/event/epl-ful-ars-2026-12-30-more-markets) | 0.65 | 0.64 | – | 5 / $23,359 | pending |
+| 2026-12-30 18:20 | EPL | [Fulham FC to win: Fulham FC vs. Arsenal FC](https://polymarket.com/event/epl-ful-ars-2026-12-30) | 0.12 | 0.14 | 14% | 4 / $2,623 | pending |
+| 2026-12-30 18:00 | EPL | [Under 2.5: Fulham FC vs. Arsenal FC - More Markets](https://polymarket.com/event/epl-ful-ars-2026-12-30-more-markets) | 0.53 | 0.52 | – | 3 / $8,561 | pending |
 | 2026-12-30 17:50 | NBA | [Raptors -7.5: Wizards vs. Raptors](https://polymarket.com/event/nba-was-tor-2026-12-30) | 0.52 | 0.54 | – | 3 / $6,901 | pending |
 | 2026-12-30 16:50 | EPL | [Over 2.5: Newcastle United FC vs. Nottingham Forest FC - More Markets](https://polymarket.com/event/epl-new-not-2026-12-30-more-markets) | 0.55 | 0.55 | – | 3 / $2,016 | pending |
 | 2026-12-30 16:00 | CBB | [Under 137.5: Colgate Raiders vs. Bucknell Bison](https://polymarket.com/event/cbb-colg-buck-2026-12-30) | 0.46 | 0.46 | – | 5 / $4,577 | pending |
@@ -43,7 +43,7 @@ Updated 2026-12-30 18:20 UTC. Every alert is logged at the price when it fired a
 | 2026-12-30 10:00 | EPL | [No draw: Aston Villa FC vs. Liverpool FC](https://polymarket.com/event/epl-ast-liv-2026-12-30) | 0.76 | 0.74 | – | 4 / $2,827 | pending |
 | 2026-12-30 09:50 | EPL | [Over 3.5: Aston Villa FC vs. Liverpool FC - More Markets](https://polymarket.com/event/epl-ast-liv-2026-12-30-more-markets) | 0.49 | 0.47 | – | 5 / $10,789 | pending |
 | 2026-12-30 08:20 | EPL | [Sunderland AFC +1.5: Manchester United FC vs. Sunderland AFC - More Markets](https://polymarket.com/event/epl-mun-sun-2026-12-30-more-markets) | 0.64 | 0.61 | – | 3 / $3,967 | pending |
-| 2026-12-30 06:40 | EPL | [Under 2.5: Manchester United FC vs. Sunderland AFC - More Markets](https://polymarket.com/event/epl-mun-sun-2026-12-30-more-markets) | 0.42 | 0.46 | – | 4 / $2,795 | pending |
+| 2026-12-30 06:40 | EPL | [Under 2.5: Manchester United FC vs. Sunderland AFC - More Markets](https://polymarket.com/event/epl-mun-sun-2026-12-30-more-markets) | 0.42 | 0.43 | – | 4 / $2,795 | pending |
 | 2026-12-30 02:10 | NBA | [Over 228.5: 76ers vs. Kings](https://polymarket.com/event/nba-phi-sac-2026-12-29) | 0.46 | 0.48 | – | 3 / $2,960 | LOSS (-100) |
 | 2026-12-30 00:20 | NBA | [Rockets -1.5: Rockets vs. Lakers](https://polymarket.com/event/nba-hou-lal-2026-12-29) | 0.55 | 0.49 | – | 7 / $19,840 | LOSS (-100) |
 | 2026-12-29 22:47 | NHL | [Toronto Maple Leafs: Toronto Maple Leafs vs. Anaheim Ducks](https://polymarket.com/event/nhl-tor-ana-2026-12-29) | 0.49 | 0.52 | 51% | 3 / $14,573 | WIN (+102) |
