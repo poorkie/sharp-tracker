@@ -97,7 +97,7 @@ Any key reads these routes, a management key included.
 > }
 > ```
 
-A market with a line carries `strike`, a decimal string. A spread's line is the home side's handicap, so `"-3.5"` makes the home side a 3.5-point favorite. A moneyline has no line and omits `strike`.
+A market with a line carries `strike`, a decimal string. A spread's line is the home side's handicap, so `"-3.5"` makes the home side a 3.5-point favorite. A moneyline or a `CUSTOM` market has no line and omits `strike`.
 
 `voids` says how the market settles if it voids: `PUSH` refunds every fill at its cost, and `FMV` settles each outcome at a fair price.
 

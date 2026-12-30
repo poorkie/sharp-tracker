@@ -219,7 +219,8 @@ You can read each event on its own, without matching it to an earlier one.
 >   "clientId": "0b3f5f20-…",
 >   "outcomeId": "3f2504e0-…",
 >   "limit": "0.665",
->   "originalQty": 110
+>   "originalQty": 110,
+>   "reason": "UNFILLED"
 > }
 > ```
 >
@@ -227,7 +228,12 @@ You can read each event on its own, without matching it to an earlier one.
 >
 > We accepted the order, then refused it. **No HTTP status reports this refusal.**
 >
-> An unfilled `IOC`, `FOK`, or `PO` order also arrives as `reject`.
+> | `reason` | Meaning |
+> | - | - |
+> | `UNFILLED` | An `IOC` or `GFC` filled nothing, or a `FOK` couldn't fill completely |
+> | `WOULD_TAKE` | A `PO` would have taken liquidity |
+>
+> Any other refusal carries no `reason`, such as one for an insufficient balance. We may add reasons, so ignore any you don't recognize.
 
 ## Positions
 

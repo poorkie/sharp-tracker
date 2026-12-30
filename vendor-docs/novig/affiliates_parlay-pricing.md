@@ -22,6 +22,10 @@ You send the outcome IDs of the legs, and we answer with one price for the whole
 It's a price a user could get on Novig right now.
 You don't need a key, and you don't sign the request.
 
+> [!NOTE]
+>
+> **This route keeps working after December 31, 2026.** We'll post its replacement in the [changelog](https://docs.novig.com/api-reference/changelog.md) before this route ends.
+
 Every example reads the host from `NOVIG_HOST`. On Production that is `https://api.novig.com`.
 
 ```bash theme={"dark"}

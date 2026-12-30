@@ -19,6 +19,7 @@
 - [Tape](https://docs.novig.com/api/streaming/tape.md): Every execution on a market.
 - [Private](https://docs.novig.com/api/streaming/private.md): Your own orders and positions: open, fill, cancel, reject.
 - [FIX overview](https://docs.novig.com/api/fix/overview.md): FIX 4.4 is a second encoding of the v3 websocket: the same requests, replies, and pushes as JSON.
+- [FIX quickstart](https://docs.novig.com/api/fix/quickstart.md): Open a FIX connection, place an order, and cancel it, in one script.
 - [FIX conventions](https://docs.novig.com/api/fix/conventions.md): The FIX data types, header rules, and ID tags of the v3 websocket.
 - [Connect with FIX](https://docs.novig.com/api/fix/connect.md): Open a FIX connection on the v3 websocket, and the rules for each websocket message.
 - [FIX orders](https://docs.novig.com/api/fix/orders.md): Place and cancel orders over FIX, and the ExecutionReport of each order event.
@@ -44,9 +45,10 @@
 - [Executions](https://docs.novig.com/api/rfq/executions.md): Reconcile the parlays your maker filled, and check its open collateral.
 - [Settlement](https://docs.novig.com/api/rfq/settlement.md): How an RFQ parlay grades, and what it pays.
 - [Trading Fees](https://docs.novig.com/fees.md): How Novig prices trading fees, and when they apply
-- [Exchange Data](https://docs.novig.com/public-data/overview.md): Two anonymized CSVs a day, published as static files behind a CDN
+- [Exchange Data](https://docs.novig.com/public-data/overview.md): Three anonymized CSVs a day, published as static files behind a CDN
 - [Trades](https://docs.novig.com/public-data/trades.md): Every executed trade, one row per side
 - [Markets](https://docs.novig.com/public-data/markets.md): One row per market per day: open interest, volume, OHLC
+- [Legs](https://docs.novig.com/public-data/legs.md): The legs of each parlay marketId that traded, one row per leg
 - [Get the account balance](https://docs.novig.com/api-reference/accounts/get-the-account-balance.md): | | | | --- | --- | | **Key** | `management` `management::read` | | **Throttle** | `account` | | **Cost** | `1 /request` | | **Answers** | <span class="st st-ok">200</span> <span class="st st-warn">401</span> <span class="st st-warn">403</span> <span class="st st-warn">404</span> <span class="st st-…
 - [Get the geolocation status](https://docs.novig.com/api-reference/accounts/get-the-geolocation-status.md): | | | | --- | --- | | **Key** | `any` | | **Throttle** | `account` | | **Cost** | `1 /request` | | **Answers** | <span class="st st-ok">200</span> <span class="st st-warn">401</span> <span class="st st-warn">403</span> <span class="st st-hold">423</span> <span class="st st-hold">429</span> | | **Ide…
 - [List subaccounts](https://docs.novig.com/api-reference/accounts/list-subaccounts.md): | | | | --- | --- | | **Key** | `management` `management::read` | | **Throttle** | `account` | | **Cost** | `1 /request` | | **Answers** | <span class="st st-ok">200</span> <span class="st st-warn">401</span> <span class="st st-warn">403</span> <span class="st st-hold">423</span> <span class="st st-…

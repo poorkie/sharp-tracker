@@ -610,10 +610,26 @@
                 {
                   "allOf": [
                     {
-                      "$ref": "#/components/schemas/EventOrderTerms",
-                      "description": "The exchange rejected the order after it accepted the place request."
+                      "$ref": "#/components/schemas/EventOrderTerms"
                     },
                     {
+                      "properties": {
+                        "reason": {
+                          "oneOf": [
+                            {
+                              "type": "null"
+                            },
+                            {
+                              "$ref": "#/components/schemas/RejectReason",
+                              "description": "Why it was rejected. Absent when the exchange states no cause."
+                            }
+                          ]
+                        }
+                      },
+                      "type": "object"
+                    },
+                    {
+                      "description": "The exchange rejected the order after it accepted the place request.",
                       "properties": {
                         "kind": {
                           "enum": [
@@ -2936,10 +2952,26 @@
           {
             "allOf": [
               {
-                "$ref": "#/components/schemas/EventOrderTerms",
-                "description": "The exchange rejected the order after it accepted the place request."
+                "$ref": "#/components/schemas/EventOrderTerms"
               },
               {
+                "properties": {
+                  "reason": {
+                    "oneOf": [
+                      {
+                        "type": "null"
+                      },
+                      {
+                        "$ref": "#/components/schemas/RejectReason",
+                        "description": "Why it was rejected. Absent when the exchange states no cause."
+                      }
+                    ]
+                  }
+                },
+                "type": "object"
+              },
+              {
+                "description": "The exchange rejected the order after it accepted the place request.",
                 "properties": {
                   "kind": {
                     "enum": [
@@ -5154,6 +5186,14 @@
           "TIER2",
           "TIER3",
           "TIER4"
+        ],
+        "type": "string"
+      },
+      "RejectReason": {
+        "description": "Why the exchange rejected one of the caller's orders, when the cause is known.",
+        "enum": [
+          "UNFILLED",
+          "WOULD_TAKE"
         ],
         "type": "string"
       },
@@ -16479,11 +16519,33 @@
     },
     "/v3/ws": {
       "get": {
-        "description": "| | |\n| --- | --- |\n| **Key** | `trading` `trading::read` |\n| **Throttle** | `stream` |\n| **Cost** | `32 /request` |\n| **Answers** | <span class=\"st st-info\">101</span> <span class=\"st st-warn\">401</span> <span class=\"st st-warn\">403</span> <span class=\"st st-hold\">423</span> <span class=\"st st-hold\">429</span> <span class=\"st st-warn\">451</span> |\n| **Idempotent** | `true` |\n\nSign the upgrade request like any route. The subjects are `market:<id>`,\n`event:<id>`, and `PRIVATE`. The channels are `lifecycle`, `trades`, `bbo`,\n`book`, `orders`, and `positions`. Once per interval, a `heartbeat` message\nstates your last seq on each subscribed private channel.",
+        "description": "| | |\n| --- | --- |\n| **Key** | `trading` `trading::read` |\n| **Throttle** | `stream` |\n| **Cost** | `32 /request` |\n| **Answers** | <span class=\"st st-info\">101</span> <span class=\"st st-warn\">401</span> <span class=\"st st-warn\">403</span> <span class=\"st st-hold\">423</span> <span class=\"st st-hold\">429</span> <span class=\"st st-warn\">451</span> |\n| **Idempotent** | `true` |\n\nSign the upgrade request like any route. The subjects are `market:<id>`,\n`event:<id>`, and `PRIVATE`. The channels are `lifecycle`, `trades`, `bbo`,\n`book`, `orders`, and `positions`. Once per interval, a `heartbeat` message\nstates your last seq on each subscribed private channel.\n\nA trading key may send `X-Novig-WS-Cancel-On-Disconnect: true`. When the wallet's last such\nsocket closes or stops answering pings, its orders are cancelled. The 101 answers `true` once\nthe guard request is queued, or `false` for a key that cannot trade. Without the header, or\nwhen the gateway has cancel-on-disconnect off, the 101 omits it.",
         "operationId": "connectWebsocket",
+        "parameters": [
+          {
+            "description": "`true` cancels the wallet's orders when its last guarded socket dies.",
+            "in": "header",
+            "name": "x-novig-ws-cancel-on-disconnect",
+            "required": false,
+            "schema": {
+              "type": [
+                "string",
+                "null"
+              ]
+            }
+          }
+        ],
         "responses": {
           "101": {
-            "description": "The connection continues as a websocket."
+            "description": "The connection continues as a websocket.",
+            "headers": {
+              "x-novig-ws-cancel-on-disconnect": {
+                "description": "`true` when the socket guards the wallet, `false` when the key cannot trade; absent when not asked or when the gateway has cancel-on-disconnect off.",
+                "schema": {
+                  "type": "string"
+                }
+              }
+            }
           },
           "401": {
             "content": {
