@@ -1,6 +1,6 @@
 # Sharp Tracker: graded record
 
-Updated 2026-12-30 02:40 UTC. Every alert is logged at the price when it fired and graded automatically, losses included. CLV = price at game start minus alert price; consistently positive CLV is the strongest sign of real edge.
+Updated 2026-12-30 02:50 UTC. Every alert is logged at the price when it fired and graded automatically, losses included. CLV = price at game start minus alert price; consistently positive CLV is the strongest sign of real edge.
 
 ## Overall
 | | Record | Units ($100 = 1u) | ROI | Avg CLV | Beat close | Pending |
@@ -29,13 +29,13 @@ Updated 2026-12-30 02:40 UTC. Every alert is logged at the price when it fired a
 ## Last 50 alerts
 | Alerted (UTC) | Sport | Pick | Entry | Close | Books fair | Sharps | Result |
 |---|---|---|---|---|---|---|---|
-| 2026-12-30 02:10 | NBA | [Over 228.5: 76ers vs. Kings](https://polymarket.com/event/nba-phi-sac-2026-12-29) | 0.46 | 0.49 | – | 3 / $2,960 | pending |
+| 2026-12-30 02:10 | NBA | [Over 228.5: 76ers vs. Kings](https://polymarket.com/event/nba-phi-sac-2026-12-29) | 0.46 | 0.48 | – | 3 / $2,960 | pending |
 | 2026-12-30 00:20 | NBA | [Rockets -1.5: Rockets vs. Lakers](https://polymarket.com/event/nba-hou-lal-2026-12-29) | 0.55 | 0.48 | – | 7 / $19,840 | pending |
 | 2026-12-29 22:47 | NHL | [Toronto Maple Leafs: Toronto Maple Leafs vs. Anaheim Ducks](https://polymarket.com/event/nhl-tor-ana-2026-12-29) | 0.49 | 0.52 | 51% | 3 / $14,573 | pending |
 | 2026-12-29 22:47 | NBA | [Clippers +8.5: Clippers vs. Pacers](https://polymarket.com/event/nba-lac-ind-2026-12-29) | 0.47 | 0.47 | – | 5 / $2,115 | pending |
 | 2026-12-29 22:40 | NHL | [Dallas Stars +1.5: Dallas Stars vs. Ottawa Senators](https://polymarket.com/event/nhl-dal-ott-2026-12-29) | 0.65 | 0.66 | – | 3 / $15,263 | pending |
 | 2026-12-29 22:40 | NBA | [Mavericks +1.5: Heat vs. Mavericks](https://polymarket.com/event/nba-mia-dal-2026-12-29) | 0.48 | 0.47 | – | 4 / $5,212 | pending |
-| 2026-12-29 22:40 | NBA | [Under 223.5: Rockets vs. Lakers](https://polymarket.com/event/nba-hou-lal-2026-12-29) | 0.46 | 0.46 | – | 3 / $2,786 | pending |
+| 2026-12-29 22:40 | NBA | [Under 223.5: Rockets vs. Lakers](https://polymarket.com/event/nba-hou-lal-2026-12-29) | 0.46 | 0.43 | – | 3 / $2,786 | pending |
 | 2026-12-29 21:48 | CBB | [UC Irvine Anteaters: Fresno State Bulldogs vs. UC Irvine Anteaters](https://polymarket.com/event/cbb-frest-ucirv-2026-12-29) | 0.84 | 0.84 | 85% | 3 / $2,642 | pending |
 | 2026-12-29 20:10 | NBA | [Pacers: Clippers vs. Pacers](https://polymarket.com/event/nba-lac-ind-2026-12-29) | 0.77 | 0.77 | 77% | 5 / $5,025 | pending |
 | 2026-12-29 19:20 | NHL | [New Jersey Devils +1.5: New Jersey Devils vs. Utah](https://polymarket.com/event/nhl-nj-utah-2026-12-29) | 0.69 | 0.69 | – | 4 / $13,258 | pending |
@@ -48,7 +48,7 @@ Updated 2026-12-30 02:40 UTC. Every alert is logged at the price when it fired a
 | 2026-12-29 16:00 | NBA | [Spurs -4.5: Spurs vs. Grizzlies](https://polymarket.com/event/nba-sas-mem-2026-12-29) | 0.46 | 0.55 | – | 3 / $5,590 | pending |
 | 2026-12-29 15:50 | NBA | [Over 217.5: Spurs vs. Grizzlies](https://polymarket.com/event/nba-sas-mem-2026-12-29) | 0.51 | 0.54 | – | 4 / $2,066 | pending |
 | 2026-12-29 15:20 | EPL | [Over 2.5: Hull City AFC vs. Leeds United FC - More Markets](https://polymarket.com/event/epl-hul-lee-2026-12-29-more-markets) | 0.47 | 0.48 | – | 3 / $21,608 | WIN (+115) |
-| 2026-12-29 15:00 | NBA | [Nets +6.5: Nets vs. Trail Blazers](https://polymarket.com/event/nba-bkn-por-2026-12-29) | 0.43 | 0.39 | – | 4 / $2,799 | pending |
+| 2026-12-29 15:00 | NBA | [Nets +6.5: Nets vs. Trail Blazers](https://polymarket.com/event/nba-bkn-por-2026-12-29) | 0.43 | 0.40 | – | 4 / $2,799 | pending |
 | 2026-12-29 13:10 | NBA | [Kings +8.5: 76ers vs. Kings](https://polymarket.com/event/nba-phi-sac-2026-12-29) | 0.47 | 0.41 | – | 3 / $4,384 | pending |
 | 2026-12-29 13:00 | EPL | [Everton FC +1.5: Everton FC vs. Manchester City FC - More Markets](https://polymarket.com/event/epl-eve-mac-2026-12-29-more-markets) | 0.65 | 0.64 | – | 3 / $4,146 | WIN (+55) |
 | 2026-12-29 03:20 | NBA | [Nuggets: Timberwolves vs. Nuggets](https://polymarket.com/event/nba-min-den-2026-12-28) | 0.69 | 0.69 | 69% | 5 / $36,431 | LOSS (-100) |
