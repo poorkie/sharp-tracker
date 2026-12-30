@@ -43279,12 +43279,14 @@
   "elite_price": 0.54,
   "elite_roi": 0.1614,
   "elite_ts": "2026-12-30T01:03:37+00:00",
-  "elite_usd": 33723.57,
+  "elite_usd": 34350.42,
   "elite_wallets": [
    "0xf9dcbb0a9b740625738cdd7cf83db99c7deaaba7",
    "0xf0e9c339e5006231de664d025eee0ec172221a15",
    "0x2005d16a84ceefa912d4e380cd32e7ff827875ea",
-   "0x7c1ee865a785de4c00ee90ed86a38489fb8bbab3"
+   "0x7c1ee865a785de4c00ee90ed86a38489fb8bbab3",
+   "0xb5527654d309c6617addabbb64e47931cf35b70c",
+   "0x0d6a1ada6d7ff785ab4b7263d9ce8e2baa85aa98"
   ],
   "event_title": "Heat vs. Mavericks",
   "fill_price": 0.55,
@@ -43430,8 +43432,8 @@
   "idx": 1,
   "market_type": "moneyline",
   "pick": "Tampa Bay Lightning",
-  "pnl_100": null,
-  "result": null,
+  "pnl_100": -100.0,
+  "result": "LOSS",
   "source": "live",
   "sport": "nhl",
   "url": "https://polymarket.com/event/nhl-nsh-tb-2026-12-29",
@@ -43440,6 +43442,7 @@
     "ask": 0.95,
     "ask_size": 13000.74,
     "fee": 0.0033,
+    "pnl_100": -100.0,
     "status": "ok",
     "team": "Tampa Bay",
     "ticker": "KXNHLGAME-26DEC29NSHTB-TB",
@@ -43513,8 +43516,8 @@
   "idx": 1,
   "market_type": "moneyline",
   "pick": "New York Rangers",
-  "pnl_100": null,
-  "result": null,
+  "pnl_100": 13.64,
+  "result": "WIN",
   "source": "live",
   "sport": "nhl",
   "url": "https://polymarket.com/event/nhl-det-nyr-2026-12-29",
@@ -43523,6 +43526,7 @@
     "ask": 0.88,
     "ask_size": 21744.27,
     "fee": 0.0074,
+    "pnl_100": 12.69,
     "status": "ok",
     "team": "New York R",
     "ticker": "KXNHLGAME-26DEC29DETNYR-NYR",
@@ -43532,6 +43536,7 @@
     "ask": 0.88,
     "fee": 0.01,
     "market": "aec-nhl-det-nyr-2026-12-29",
+    "pnl_100": 12.36,
     "raw_ask": 0.13,
     "raw_bid": 0.12,
     "side": 1,
@@ -43726,6 +43731,53 @@
     "side": 1,
     "status": "ok",
     "url": "https://polymarket.us/event/nhl-tor-ana-2026-12-29"
+   }
+  }
+ },
+ {
+  "alerted_at": "2026-12-30T03:16:57.224764+00:00",
+  "cid": "0x015300b2ac7176216424d62e1a2721f428000000000000000000000000000000",
+  "delay_s": 278,
+  "elite_n": 1434,
+  "elite_price": 0.23,
+  "elite_roi": 0.2389,
+  "elite_ts": "2026-12-30T03:12:19+00:00",
+  "elite_usd": 281.98,
+  "elite_wallets": [
+   "0x2005d16a84ceefa912d4e380cd32e7ff827875ea"
+  ],
+  "event_title": "Nets vs. Trail Blazers",
+  "fill_price": 0.18,
+  "fill_usd_available": 475.71,
+  "grade": "B",
+  "id": "0x015300b2-0-1798600617",
+  "idx": 0,
+  "market_type": "moneyline",
+  "pick": "Nets",
+  "pnl_100": null,
+  "result": null,
+  "source": "live",
+  "sport": "nba",
+  "url": "https://polymarket.com/event/nba-bkn-por-2026-12-29",
+  "venues": {
+   "kalshi": {
+    "ask": 0.19,
+    "ask_size": 28496.99,
+    "fee": 0.0108,
+    "status": "ok",
+    "team": "Brooklyn",
+    "ticker": "KXNBAGAME-26DEC29BKNPOR-BKN",
+    "url": "https://kalshi.com/markets/kxnbagame"
+   },
+   "pmus": {
+    "ask": 0.18,
+    "fee": 0.014,
+    "market": "aec-nba-bkn-por-2026-12-29-v2",
+    "raw_ask": 0.18,
+    "raw_bid": 0.177,
+    "side": 0,
+    "status": "ok",
+    "url": "https://polymarket.us/event/nba-bkn-por-2026-12-29"
    }
   }
  }
