@@ -34377,6 +34377,9 @@
   }
  },
  {
+  "a_at": "2026-12-30T01:24:41.012806+00:00",
+  "a_elites": 3,
+  "a_price": 0.48,
   "alerted_at": "2026-12-30T01:04:23.819974+00:00",
   "cid": "0x012a7eb5e6538dd002b6634d85edeab0c6000000000000000000000000000000",
   "delay_s": 46,
@@ -34384,15 +34387,16 @@
   "elite_price": 0.54,
   "elite_roi": 0.1614,
   "elite_ts": "2026-12-30T01:03:37+00:00",
-  "elite_usd": 33278.57,
+  "elite_usd": 33746.7,
   "elite_wallets": [
    "0xf9dcbb0a9b740625738cdd7cf83db99c7deaaba7",
-   "0xf0e9c339e5006231de664d025eee0ec172221a15"
+   "0xf0e9c339e5006231de664d025eee0ec172221a15",
+   "0x2005d16a84ceefa912d4e380cd32e7ff827875ea"
   ],
   "event_title": "Heat vs. Mavericks",
   "fill_price": 0.55,
   "fill_usd_available": 79050.77,
-  "grade": "B",
+  "grade": "A",
   "id": "0x012a7eb5-0-1798592663",
   "idx": 0,
   "market_type": "moneyline",
@@ -34597,6 +34601,94 @@
    "pmus": {
     "reason": "404 Client Error: Not Found for url: https://gateway.polymarket.us/v1/events/slug/nhl-nsh-tb-2026-12-29",
     "status": "not_listed"
+   }
+  }
+ },
+ {
+  "alerted_at": "2026-12-30T01:24:41.012806+00:00",
+  "cid": "0x015ec53c99e0e0ab61e1e294e27a62e14c000000000000000000000000000000",
+  "delay_s": 266,
+  "elite_n": 605,
+  "elite_price": 0.5181,
+  "elite_roi": 0.0734,
+  "elite_ts": "2026-12-30T01:20:15+00:00",
+  "elite_usd": 302.56,
+  "elite_wallets": [
+   "0xc0e4f49b80a2162aa8c1c1ad1bd0867574e3dd38"
+  ],
+  "event_title": "Vegas Golden Knights vs. Chicago Blackhawks",
+  "fill_price": 0.41,
+  "fill_usd_available": 982.31,
+  "grade": "B",
+  "id": "0x015ec53c-1-1798593881",
+  "idx": 1,
+  "market_type": "moneyline",
+  "pick": "Chicago Blackhawks",
+  "pnl_100": null,
+  "result": null,
+  "source": "live",
+  "sport": "nhl",
+  "url": "https://polymarket.com/event/nhl-las-chi-2026-12-29",
+  "venues": {
+   "kalshi": {
+    "ask": 0.42,
+    "ask_size": 9724.39,
+    "fee": 0.0171,
+    "status": "ok",
+    "team": "Chicago",
+    "ticker": "KXNHLGAME-26DEC29VGKCHI-CHI",
+    "url": "https://kalshi.com/markets/kxnhlgame"
+   },
+   "pmus": {
+    "reason": "404 Client Error: Not Found for url: https://gateway.polymarket.us/v1/events/slug/nhl-las-chi-2026-12-29",
+    "status": "not_listed"
+   }
+  }
+ },
+ {
+  "alerted_at": "2026-12-30T01:24:41.012806+00:00",
+  "cid": "0x01cc10d0fb7457c94b927f2e36c8feeb9a000000000000000000000000000000",
+  "delay_s": 227,
+  "elite_n": 605,
+  "elite_price": 0.9029,
+  "elite_roi": 0.0734,
+  "elite_ts": "2026-12-30T01:20:54+00:00",
+  "elite_usd": 615.44,
+  "elite_wallets": [
+   "0xc0e4f49b80a2162aa8c1c1ad1bd0867574e3dd38"
+  ],
+  "event_title": "Detroit Red Wings vs. New York Rangers",
+  "fill_price": 0.88,
+  "fill_usd_available": 13189.92,
+  "grade": "B",
+  "id": "0x01cc10d0-1-1798593881",
+  "idx": 1,
+  "market_type": "moneyline",
+  "pick": "New York Rangers",
+  "pnl_100": null,
+  "result": null,
+  "source": "live",
+  "sport": "nhl",
+  "url": "https://polymarket.com/event/nhl-det-nyr-2026-12-29",
+  "venues": {
+   "kalshi": {
+    "ask": 0.88,
+    "ask_size": 21744.27,
+    "fee": 0.0074,
+    "status": "ok",
+    "team": "New York R",
+    "ticker": "KXNHLGAME-26DEC29DETNYR-NYR",
+    "url": "https://kalshi.com/markets/kxnhlgame"
+   },
+   "pmus": {
+    "ask": 0.88,
+    "fee": 0.01,
+    "market": "aec-nhl-det-nyr-2026-12-29",
+    "raw_ask": 0.13,
+    "raw_bid": 0.12,
+    "side": 1,
+    "status": "ok",
+    "url": "https://polymarket.us/event/nhl-det-nyr-2026-12-29"
    }
   }
  }
