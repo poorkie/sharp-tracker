@@ -1,6 +1,6 @@
 # Sharp Tracker: graded record
 
-Updated 2026-12-31 16:00 UTC. Every alert is logged at the price when it fired and graded automatically, losses included. CLV = price at game start minus alert price; consistently positive CLV is the strongest sign of real edge.
+Updated 2026-12-31 16:10 UTC. Every alert is logged at the price when it fired and graded automatically, losses included. CLV = price at game start minus alert price; consistently positive CLV is the strongest sign of real edge.
 
 ## Overall
 | | Record | Units ($100 = 1u) | ROI | Avg CLV | Beat close | Pending |
@@ -29,9 +29,9 @@ Updated 2026-12-31 16:00 UTC. Every alert is logged at the price when it fired a
 ## Last 50 alerts
 | Alerted (UTC) | Sport | Pick | Entry | Close | Books fair | Sharps | Result |
 |---|---|---|---|---|---|---|---|
-| 2026-12-31 15:40 | NBA | [Over 228.5: Heat vs. Thunder](https://polymarket.com/event/nba-mia-okc-2026-12-31) | 0.47 | 0.47 | – | 5 / $3,591 | pending |
+| 2026-12-31 15:40 | NBA | [Over 228.5: Heat vs. Thunder](https://polymarket.com/event/nba-mia-okc-2026-12-31) | 0.47 | 0.46 | – | 5 / $3,591 | pending |
 | 2026-12-31 15:00 | NBA | [Over 214.5: Knicks vs. Suns](https://polymarket.com/event/nba-nyk-phx-2026-12-31) | 0.50 | 0.47 | – | 3 / $3,132 | pending |
-| 2026-12-31 11:50 | NHL | [Tampa Bay Lightning +1.5: Montreal Canadiens vs. Tampa Bay Lightning](https://polymarket.com/event/nhl-mon-tb-2026-12-31) | 0.72 | 0.71 | – | 3 / $7,078 | pending |
+| 2026-12-31 11:50 | NHL | [Tampa Bay Lightning +1.5: Montreal Canadiens vs. Tampa Bay Lightning](https://polymarket.com/event/nhl-mon-tb-2026-12-31) | 0.72 | 0.70 | – | 3 / $7,078 | pending |
 | 2026-12-31 10:10 | NBA | [Pelicans +14.5: Lakers vs. Pelicans](https://polymarket.com/event/nba-lal-nop-2026-12-31) | 0.57 | 0.60 | – | 3 / $2,417 | pending |
 | 2026-12-31 01:40 | NHL | [Over 6.5: Seattle Kraken vs. Vancouver Canucks](https://polymarket.com/event/nhl-sea-van-2026-12-30) | 0.52 | 0.49 | – | 4 / $3,033 | LOSS (-100) |
 | 2026-12-30 23:20 | CBB | [Under 157.5: South Florida Bulls vs. Tulsa Golden Hurricane](https://polymarket.com/event/cbb-sfl-tulsa-2026-12-30) | 0.47 | 0.44 | – | 3 / $3,056 | LOSS (-100) |
