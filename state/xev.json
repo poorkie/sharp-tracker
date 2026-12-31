@@ -3362,9 +3362,10 @@
    ],
    "stake": 100,
    "found_at": "2026-12-31T15:51:44.151958+00:00",
-   "result": null,
-   "pnl": null,
-   "id": "d1a909f847c9085dbe2bc5f154f47fe5|totals|Over|216.5|novig"
+   "result": "WIN",
+   "pnl": 96.15,
+   "id": "d1a909f847c9085dbe2bc5f154f47fe5|totals|Over|216.5|novig",
+   "graded_at": "2026-12-31T22:33:57.984423+00:00"
   },
   {
    "event_id": "14dfe4693bfe67f4f3cd6c93b185d065",
@@ -3418,9 +3419,10 @@
    ],
    "stake": 100,
    "found_at": "2026-12-31T15:51:44.151958+00:00",
-   "result": null,
-   "pnl": null,
-   "id": "90d5fb4fb6b33dbdc9fdd350ca7d98b5|spreads|Lipscomb Bisons|-5.5|novig"
+   "result": "WIN",
+   "pnl": 104.0,
+   "id": "90d5fb4fb6b33dbdc9fdd350ca7d98b5|spreads|Lipscomb Bisons|-5.5|novig",
+   "graded_at": "2026-12-31T22:33:57.984423+00:00"
   },
   {
    "event_id": "c9e00c69a90563d4531b5f964427bde6",
@@ -3645,9 +3647,10 @@
    ],
    "stake": 100,
    "found_at": "2026-12-31T17:12:17.166083+00:00",
-   "result": null,
-   "pnl": null,
-   "id": "1cb16ad5e5d0dd34d9655220b5be52a7|totals|Over|228.5|novig"
+   "result": "WIN",
+   "pnl": 102.0,
+   "id": "1cb16ad5e5d0dd34d9655220b5be52a7|totals|Over|228.5|novig",
+   "graded_at": "2026-12-31T22:33:57.984423+00:00"
   },
   {
    "event_id": "91d9b5450820012394d4b3a0bd87590e",
@@ -3871,9 +3874,10 @@
    ],
    "stake": 100,
    "found_at": "2026-12-31T18:22:01.049636+00:00",
-   "result": null,
-   "pnl": null,
-   "id": "8318d0545489d6448ec2f4ebf97fb896|spreads|UT-Arlington Mavericks|-3.5|novig"
+   "result": "LOSS",
+   "pnl": -100,
+   "id": "8318d0545489d6448ec2f4ebf97fb896|spreads|UT-Arlington Mavericks|-3.5|novig",
+   "graded_at": "2026-12-31T22:33:57.984423+00:00"
   },
   {
    "event_id": "7f574a0b266a333e413928b1db45dea6",
@@ -4126,10 +4130,38 @@
    "result": null,
    "pnl": null,
    "id": "590204d89fcaa813a7cbdd5f27df4465|totals|Over|139.5|novig"
+  },
+  {
+   "event_id": "beeb3b029b1b138857f81fde05503439",
+   "sport_key": "icehockey_nhl",
+   "game": "Winnipeg Jets @ Calgary Flames",
+   "home": "Calgary Flames",
+   "away": "Winnipeg Jets",
+   "start": "2027-01-01T01:10:00Z",
+   "market": "spreads",
+   "name": "Winnipeg Jets",
+   "point": -1.5,
+   "label": "Winnipeg Jets -1.5",
+   "book": "novig",
+   "book_name": "Novig",
+   "price": 203,
+   "dec": 3.03,
+   "fair": 0.3402,
+   "ev": 0.0308,
+   "side": [
+    "beeb3b029b1b138857f81fde05503439",
+    "spreads",
+    "Winnipeg Jets"
+   ],
+   "stake": 100,
+   "found_at": "2026-12-31T22:33:57.984423+00:00",
+   "result": null,
+   "pnl": null,
+   "id": "beeb3b029b1b138857f81fde05503439|spreads|Winnipeg Jets|-1.5|novig"
   }
  ],
- "last_grade": "2026-12-31T22:01:45.810579+00:00",
- "last_look": "2026-12-31T22:01:45.810579+00:00",
+ "last_grade": "2026-12-31T22:33:57.984423+00:00",
+ "last_look": "2026-12-31T22:33:57.984423+00:00",
  "now": [
   {
    "event_id": "7113db38254fa87ca75fab4587d0f8f7",
@@ -4144,46 +4176,28 @@
    "label": "Utah Tech Trailblazers to win",
    "book": "novig",
    "book_name": "Novig",
-   "price": 233,
-   "dec": 3.33,
+   "price": 239,
+   "dec": 3.39,
    "fair": 0.3127,
-   "ev": 0.0414
+   "ev": 0.0602
   },
   {
-   "event_id": "ed40f38985b21820efafde652ce12530",
-   "sport_key": "americanfootball_ncaaf",
-   "game": "Baylor Bears @ Missouri Tigers",
-   "home": "Missouri Tigers",
-   "away": "Baylor Bears",
-   "start": "2027-01-01T00:30:00Z",
-   "market": "h2h",
-   "name": "Baylor Bears",
-   "point": null,
-   "label": "Baylor Bears to win",
+   "event_id": "beeb3b029b1b138857f81fde05503439",
+   "sport_key": "icehockey_nhl",
+   "game": "Winnipeg Jets @ Calgary Flames",
+   "home": "Calgary Flames",
+   "away": "Winnipeg Jets",
+   "start": "2027-01-01T01:10:00Z",
+   "market": "spreads",
+   "name": "Winnipeg Jets",
+   "point": -1.5,
+   "label": "Winnipeg Jets -1.5",
    "book": "novig",
    "book_name": "Novig",
-   "price": 153,
-   "dec": 2.53,
-   "fair": 0.4061,
-   "ev": 0.0274
-  },
-  {
-   "event_id": "93094f24b56ca93a1279aa6c9f2fd5fb",
-   "sport_key": "basketball_ncaab",
-   "game": "N Colorado Bears @ Montana Grizzlies",
-   "home": "Montana Grizzlies",
-   "away": "N Colorado Bears",
-   "start": "2026-12-31T23:00:00Z",
-   "market": "h2h",
-   "name": "N Colorado Bears",
-   "point": null,
-   "label": "N Colorado Bears to win",
-   "book": "novig",
-   "book_name": "Novig",
-   "price": 213,
-   "dec": 3.13,
-   "fair": 0.3274,
-   "ev": 0.0247
+   "price": 203,
+   "dec": 3.03,
+   "fair": 0.3402,
+   "ev": 0.0308
   },
   {
    "event_id": "3de253ddbb2553556bde3adc7a86c49f",
@@ -4200,8 +4214,8 @@
    "book_name": "Novig",
    "price": 141,
    "dec": 2.41,
-   "fair": 0.424,
-   "ev": 0.0219
+   "fair": 0.4264,
+   "ev": 0.0277
   }
  ],
  "alerts": {}
