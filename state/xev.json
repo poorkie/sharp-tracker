@@ -1452,9 +1452,10 @@
    ],
    "stake": 100,
    "found_at": "2026-12-30T14:42:12.014718+00:00",
-   "result": null,
-   "pnl": null,
-   "id": "f397a9535619951b45220373042e8089|h2h|Lehigh Mountain Hawks|None|novig"
+   "result": "LOSS",
+   "pnl": -100,
+   "id": "f397a9535619951b45220373042e8089|h2h|Lehigh Mountain Hawks|None|novig",
+   "graded_at": "2026-12-31T00:02:02.681343+00:00"
   },
   {
    "event_id": "3e00f8daf5646955b7505f170fcb7e1a",
@@ -1649,9 +1650,10 @@
    ],
    "stake": 100,
    "found_at": "2026-12-30T15:21:49.777811+00:00",
-   "result": null,
-   "pnl": null,
-   "id": "82accebb69088402498766087ab25628|totals|Under|5.5|novig"
+   "result": "LOSS",
+   "pnl": -100,
+   "id": "82accebb69088402498766087ab25628|totals|Under|5.5|novig",
+   "graded_at": "2026-12-31T00:02:02.681343+00:00"
   },
   {
    "event_id": "b5684e4149607193eb33e9e7e5197796",
@@ -1818,9 +1820,10 @@
    ],
    "stake": 100,
    "found_at": "2026-12-30T16:22:08.258416+00:00",
-   "result": null,
-   "pnl": null,
-   "id": "2e4a59a16f781cbe48729602229c826b|h2h|Penn State Nittany Lions|None|novig"
+   "result": "WIN",
+   "pnl": 115.0,
+   "id": "2e4a59a16f781cbe48729602229c826b|h2h|Penn State Nittany Lions|None|novig",
+   "graded_at": "2026-12-31T00:02:02.681343+00:00"
   },
   {
    "event_id": "07ccd6d514e65a8a31a3dd41323b6560",
@@ -2071,9 +2074,10 @@
    ],
    "stake": 100,
    "found_at": "2026-12-30T18:12:00.206861+00:00",
-   "result": null,
-   "pnl": null,
-   "id": "2e4a59a16f781cbe48729602229c826b|spreads|Penn State Nittany Lions|2.5|novig"
+   "result": "WIN",
+   "pnl": 111.0,
+   "id": "2e4a59a16f781cbe48729602229c826b|spreads|Penn State Nittany Lions|2.5|novig",
+   "graded_at": "2026-12-31T00:02:02.681343+00:00"
   },
   {
    "event_id": "d97bd6e3adb2652a3e83ae69b18e92bb",
@@ -2155,9 +2159,10 @@
    ],
    "stake": 100,
    "found_at": "2026-12-30T19:32:03.135640+00:00",
-   "result": null,
-   "pnl": null,
-   "id": "f397a9535619951b45220373042e8089|spreads|Lehigh Mountain Hawks|1.5|novig"
+   "result": "LOSS",
+   "pnl": -100,
+   "id": "f397a9535619951b45220373042e8089|spreads|Lehigh Mountain Hawks|1.5|novig",
+   "graded_at": "2026-12-31T00:02:02.681343+00:00"
   },
   {
    "event_id": "2067f17f6f4960ab53cebd83111bac60",
@@ -2298,11 +2303,57 @@
    "result": null,
    "pnl": null,
    "id": "05fba81f657a7476a1c21368034063a0|totals|Under|138.5|novig"
+  },
+  {
+   "event_id": "3a6f1aa778073678bf480e7ea6a4f2a5",
+   "sport_key": "americanfootball_ncaaf",
+   "game": "Miami Hurricanes @ Utah Utes",
+   "home": "Utah Utes",
+   "away": "Miami Hurricanes",
+   "start": "2026-12-31T00:30:00Z",
+   "market": "totals",
+   "name": "Under",
+   "point": 60.5,
+   "label": "Under 60.5",
+   "book": "novig",
+   "book_name": "Novig",
+   "price": 108,
+   "dec": 2.08,
+   "fair": 0.5023,
+   "ev": 0.0448,
+   "side": [
+    "3a6f1aa778073678bf480e7ea6a4f2a5",
+    "totals",
+    "Under"
+   ],
+   "stake": 100,
+   "found_at": "2026-12-31T00:02:02.681343+00:00",
+   "result": null,
+   "pnl": null,
+   "id": "3a6f1aa778073678bf480e7ea6a4f2a5|totals|Under|60.5|novig"
   }
  ],
- "last_grade": "2026-12-30T23:22:22.124466+00:00",
- "last_look": "2026-12-30T23:22:22.124466+00:00",
+ "last_grade": "2026-12-31T00:02:02.681343+00:00",
+ "last_look": "2026-12-31T00:02:02.681343+00:00",
  "now": [
+  {
+   "event_id": "3a6f1aa778073678bf480e7ea6a4f2a5",
+   "sport_key": "americanfootball_ncaaf",
+   "game": "Miami Hurricanes @ Utah Utes",
+   "home": "Utah Utes",
+   "away": "Miami Hurricanes",
+   "start": "2026-12-31T00:30:00Z",
+   "market": "totals",
+   "name": "Under",
+   "point": 60.5,
+   "label": "Under 60.5",
+   "book": "novig",
+   "book_name": "Novig",
+   "price": 108,
+   "dec": 2.08,
+   "fair": 0.5023,
+   "ev": 0.0448
+  },
   {
    "event_id": "05df6f0820408b5569146323c81e0bbf",
    "sport_key": "basketball_ncaab",
@@ -2322,22 +2373,40 @@
    "ev": 0.0369
   },
   {
-   "event_id": "07ccd6d514e65a8a31a3dd41323b6560",
-   "sport_key": "icehockey_nhl",
-   "game": "Buffalo Sabres @ Florida Panthers",
-   "home": "Florida Panthers",
-   "away": "Buffalo Sabres",
-   "start": "2026-12-31T00:10:00Z",
-   "market": "h2h",
-   "name": "Buffalo Sabres",
-   "point": null,
-   "label": "Buffalo Sabres to win",
+   "event_id": "ee61d6b96d1d5e521c6beed90d57b651",
+   "sport_key": "basketball_ncaab",
+   "game": "Tulane Green Wave @ UAB Blazers",
+   "home": "UAB Blazers",
+   "away": "Tulane Green Wave",
+   "start": "2026-12-31T00:30:00Z",
+   "market": "spreads",
+   "name": "UAB Blazers",
+   "point": -4.5,
+   "label": "UAB Blazers -4.5",
    "book": "novig",
    "book_name": "Novig",
-   "price": 182,
-   "dec": 2.82,
-   "fair": 0.3663,
-   "ev": 0.033
+   "price": 111,
+   "dec": 2.11,
+   "fair": 0.4911,
+   "ev": 0.0362
+  },
+  {
+   "event_id": "b03bb31a8f8c5b7a9caa90957425dc63",
+   "sport_key": "basketball_ncaab",
+   "game": "Duke Blue Devils @ Georgia Tech Yellow Jackets",
+   "home": "Georgia Tech Yellow Jackets",
+   "away": "Duke Blue Devils",
+   "start": "2026-12-31T00:30:00Z",
+   "market": "spreads",
+   "name": "Georgia Tech Yellow Jackets",
+   "point": 20.5,
+   "label": "Georgia Tech Yellow Jackets +20.5",
+   "book": "novig",
+   "book_name": "Novig",
+   "price": 106,
+   "dec": 2.06,
+   "fair": 0.5,
+   "ev": 0.03
   },
   {
    "event_id": "21e3ee7b8471f99224a410b92d4d22c8",
@@ -2358,22 +2427,22 @@
    "ev": 0.0255
   },
   {
-   "event_id": "7597e7ce31ae87b2bdb91812e87cfaf6",
-   "sport_key": "basketball_ncaab",
-   "game": "Xavier Musketeers @ Georgetown Hoyas",
-   "home": "Georgetown Hoyas",
-   "away": "Xavier Musketeers",
-   "start": "2026-12-31T01:00:00Z",
+   "event_id": "9391e1cfef8d16e9f36568a37301f825",
+   "sport_key": "basketball_nba",
+   "game": "Houston Rockets @ Golden State Warriors",
+   "home": "Golden State Warriors",
+   "away": "Houston Rockets",
+   "start": "2026-12-31T03:10:00Z",
    "market": "h2h",
-   "name": "Georgetown Hoyas",
+   "name": "Golden State Warriors",
    "point": null,
-   "label": "Georgetown Hoyas to win",
+   "label": "Golden State Warriors to win",
    "book": "novig",
    "book_name": "Novig",
-   "price": 113,
-   "dec": 2.13,
-   "fair": 0.4799,
-   "ev": 0.0222
+   "price": 167,
+   "dec": 2.67,
+   "fair": 0.3836,
+   "ev": 0.0243
   },
   {
    "event_id": "05fba81f657a7476a1c21368034063a0",
@@ -2392,24 +2461,6 @@
    "dec": 3.33,
    "fair": 0.3067,
    "ev": 0.0213
-  },
-  {
-   "event_id": "b03bb31a8f8c5b7a9caa90957425dc63",
-   "sport_key": "basketball_ncaab",
-   "game": "Duke Blue Devils @ Georgia Tech Yellow Jackets",
-   "home": "Georgia Tech Yellow Jackets",
-   "away": "Duke Blue Devils",
-   "start": "2026-12-31T00:30:00Z",
-   "market": "spreads",
-   "name": "Georgia Tech Yellow Jackets",
-   "point": 20.5,
-   "label": "Georgia Tech Yellow Jackets +20.5",
-   "book": "novig",
-   "book_name": "Novig",
-   "price": 104,
-   "dec": 2.04,
-   "fair": 0.5,
-   "ev": 0.02
   },
   {
    "event_id": "05fba81f657a7476a1c21368034063a0",
