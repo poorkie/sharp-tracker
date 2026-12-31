@@ -193,7 +193,7 @@ def maybe_bet(pick: dict, market: dict | None, cfg: dict, log_: list, client: "K
     a = cfg.get("autobet") or {}
     if not a.get("enabled") or not market:
         return None
-    if any(same_side(b["pick_id"], b.get("pick"), pick["id"], pick.get("pick")) for b in log_):
+    if any(b["pick_id"] == pick["id"] or side_key(b["pick_id"]) == side_key(pick["id"]) for b in log_):
         return None
     why = eligible(pick, cfg)
     if why:
@@ -268,7 +268,7 @@ def shadow_bet(pick: dict, market: dict | None, cfg: dict, log_: list, now: date
     sh = cfg.get("shadow") or {}
     if not sh.get("enabled") or not market:
         return None
-    if any(same_side(b["pick_id"], b.get("pick"), pick["id"], pick.get("pick")) for b in log_):
+    if any(b["pick_id"] == pick["id"] or side_key(b["pick_id"]) == side_key(pick["id"]) for b in log_):
         return None
     now = now or datetime.now(timezone.utc)
     a = cfg.get("autobet") or {}

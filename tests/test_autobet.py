@@ -274,8 +274,9 @@ def test_soccer_markets_of_one_game_are_not_mixed_up():
             {"id": "0x02c52166-0-1798662349", "pick": "Draw", "result": "LOSS"}]
     assert autobet.grade([b], book) == 1
     assert b["result"] == "WIN" and b["pnl"] == round(23 - 8.74 - 0.38, 2)
-    # a Draw pick on the same game is a different bet, not a duplicate
+    assert not autobet.same_side(b["pick_id"], b["pick"], "0x02c52166-0-1798662349", "Draw")
+    # betting still stays conservative: no second bet on any market of that game side
     draw = pick(id="0x02c52166-0-1798662349", pick="Draw")
-    assert not autobet.same_side(b["pick_id"], b["pick"], draw["id"], draw["pick"])
+    assert autobet.maybe_bet(draw, MKT, CFG, [b], None, NOW, q()) is None
     again = pick(id="0x02c52166-0-1798662999", pick="Liverpool FC to win")
     assert autobet.maybe_bet(again, MKT, CFG, [b], None, NOW, q()) is None
