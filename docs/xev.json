@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-31T15:11:41.126513+00:00",
- "last_look": "2026-12-31T15:11:41.126513+00:00",
+ "updated": "2026-12-31T15:51:44.151958+00:00",
+ "last_look": "2026-12-31T15:51:44.151958+00:00",
  "min_ev": 0.02,
  "stake": 100.0,
  "record": {
@@ -12,7 +12,7 @@
   "roi": -0.0828,
   "expected_w": 36.3,
   "avg_ev": 0.0298,
-  "pending": 31
+  "pending": 37
  },
  "by_book": {
   "Kalshi": {
@@ -35,7 +35,7 @@
    "roi": -0.0963,
    "expected_w": 35.8,
    "avg_ev": 0.0299,
-   "pending": 31
+   "pending": 37
   }
  },
  "by_sport": {
@@ -59,7 +59,7 @@
    "roi": -0.3437,
    "expected_w": 3.4,
    "avg_ev": 0.042,
-   "pending": 1
+   "pending": 2
   },
   "basketball_ncaab": {
    "n": 59,
@@ -70,7 +70,7 @@
    "roi": 0.0398,
    "expected_w": 26.3,
    "avg_ev": 0.0283,
-   "pending": 22
+   "pending": 26
   },
   "icehockey_nhl": {
    "n": 10,
@@ -81,7 +81,7 @@
    "roi": -0.773,
    "expected_w": 4.2,
    "avg_ev": 0.0309,
-   "pending": 6
+   "pending": 7
   }
  },
  "by_market": {
@@ -94,7 +94,7 @@
    "roi": -0.1088,
    "expected_w": 17.1,
    "avg_ev": 0.0343,
-   "pending": 21
+   "pending": 22
   },
   "spreads": {
    "n": 23,
@@ -105,7 +105,7 @@
    "roi": -0.0265,
    "expected_w": 11.2,
    "avg_ev": 0.0245,
-   "pending": 6
+   "pending": 8
   },
   "totals": {
    "n": 16,
@@ -116,7 +116,7 @@
    "roi": -0.0939,
    "expected_w": 8.0,
    "avg_ev": 0.0253,
-   "pending": 4
+   "pending": 7
   }
  },
  "by_edge": {
@@ -129,7 +129,7 @@
    "roi": 0.0741,
    "expected_w": 25.4,
    "avg_ev": 0.0234,
-   "pending": 22
+   "pending": 26
   },
   "+3-5%": {
    "n": 20,
@@ -140,7 +140,7 @@
    "roi": -0.1935,
    "expected_w": 8.3,
    "avg_ev": 0.036,
-   "pending": 8
+   "pending": 10
   },
   "+5% or more": {
    "n": 7,
@@ -164,7 +164,7 @@
    "roi": -0.3665,
    "expected_w": 4.8,
    "avg_ev": 0.0326,
-   "pending": 1
+   "pending": 4
   },
   "2 +100 to +149": {
    "n": 44,
@@ -175,7 +175,7 @@
    "roi": 0.0972,
    "expected_w": 21.5,
    "avg_ev": 0.025,
-   "pending": 18
+   "pending": 21
   },
   "3 +150 to +249": {
    "n": 24,
@@ -426,6 +426,34 @@
    "id": "ed40f38985b21820efafde652ce12530|h2h|Baylor Bears|None|novig"
   },
   {
+   "event_id": "22ab64e8edd73b42f95a1ef5acc4675c",
+   "sport_key": "basketball_ncaab",
+   "game": "Cal Poly Mustangs @ UC Riverside Highlanders",
+   "home": "UC Riverside Highlanders",
+   "away": "Cal Poly Mustangs",
+   "start": "2026-12-31T22:00:00Z",
+   "market": "h2h",
+   "name": "UC Riverside Highlanders",
+   "point": null,
+   "label": "UC Riverside Highlanders to win",
+   "book": "novig",
+   "book_name": "Novig",
+   "price": -102,
+   "dec": 1.9804,
+   "fair": 0.5211,
+   "ev": 0.0319,
+   "side": [
+    "22ab64e8edd73b42f95a1ef5acc4675c",
+    "h2h",
+    "UC Riverside Highlanders"
+   ],
+   "stake": 100,
+   "found_at": "2026-12-31T15:51:44.151958+00:00",
+   "result": null,
+   "pnl": null,
+   "id": "22ab64e8edd73b42f95a1ef5acc4675c|h2h|UC Riverside Highlanders|None|novig"
+  },
+  {
    "event_id": "7113db38254fa87ca75fab4587d0f8f7",
    "sport_key": "basketball_ncaab",
    "game": "Utah Tech Trailblazers @ Idaho Vandals",
@@ -452,6 +480,34 @@
    "result": null,
    "pnl": null,
    "id": "7113db38254fa87ca75fab4587d0f8f7|h2h|Utah Tech Trailblazers|None|novig"
+  },
+  {
+   "event_id": "22ab64e8edd73b42f95a1ef5acc4675c",
+   "sport_key": "basketball_ncaab",
+   "game": "Cal Poly Mustangs @ UC Riverside Highlanders",
+   "home": "UC Riverside Highlanders",
+   "away": "Cal Poly Mustangs",
+   "start": "2026-12-31T22:00:00Z",
+   "market": "spreads",
+   "name": "UC Riverside Highlanders",
+   "point": -1.5,
+   "label": "UC Riverside Highlanders -1.5",
+   "book": "novig",
+   "book_name": "Novig",
+   "price": 108,
+   "dec": 2.08,
+   "fair": 0.4955,
+   "ev": 0.0307,
+   "side": [
+    "22ab64e8edd73b42f95a1ef5acc4675c",
+    "spreads",
+    "UC Riverside Highlanders"
+   ],
+   "stake": 100,
+   "found_at": "2026-12-31T15:51:44.151958+00:00",
+   "result": null,
+   "pnl": null,
+   "id": "22ab64e8edd73b42f95a1ef5acc4675c|spreads|UC Riverside Highlanders|-1.5|novig"
   },
   {
    "event_id": "03cb08c26d41dbec6d1661db77685caa",
@@ -790,6 +846,34 @@
    "id": "88bac99e478a7b944e09bb8af5b9d141|h2h|Sacramento St Hornets|None|novig"
   },
   {
+   "event_id": "66a76c7f11627c9a53b23b6e705da200",
+   "sport_key": "icehockey_nhl",
+   "game": "Pittsburgh Penguins @ Ottawa Senators",
+   "home": "Ottawa Senators",
+   "away": "Pittsburgh Penguins",
+   "start": "2026-12-31T19:10:00Z",
+   "market": "totals",
+   "name": "Over",
+   "point": 6.5,
+   "label": "Over 6.5",
+   "book": "novig",
+   "book_name": "Novig",
+   "price": 113,
+   "dec": 2.13,
+   "fair": 0.4807,
+   "ev": 0.0238,
+   "side": [
+    "66a76c7f11627c9a53b23b6e705da200",
+    "totals",
+    "Over"
+   ],
+   "stake": 100,
+   "found_at": "2026-12-31T15:51:44.151958+00:00",
+   "result": null,
+   "pnl": null,
+   "id": "66a76c7f11627c9a53b23b6e705da200|totals|Over|6.5|novig"
+  },
+  {
    "event_id": "93094f24b56ca93a1279aa6c9f2fd5fb",
    "sport_key": "basketball_ncaab",
    "game": "N Colorado Bears @ Montana Grizzlies",
@@ -930,6 +1014,62 @@
    "id": "61e03c85bd6c12fea4fb57774c1bdfcd|h2h|Marquette Golden Eagles|None|novig"
   },
   {
+   "event_id": "d1a909f847c9085dbe2bc5f154f47fe5",
+   "sport_key": "basketball_nba",
+   "game": "Orlando Magic @ Indiana Pacers",
+   "home": "Indiana Pacers",
+   "away": "Orlando Magic",
+   "start": "2026-12-31T20:10:00Z",
+   "market": "totals",
+   "name": "Over",
+   "point": 216.5,
+   "label": "Over 216.5",
+   "book": "novig",
+   "book_name": "Novig",
+   "price": -104,
+   "dec": 1.9615,
+   "fair": 0.5206,
+   "ev": 0.0211,
+   "side": [
+    "d1a909f847c9085dbe2bc5f154f47fe5",
+    "totals",
+    "Over"
+   ],
+   "stake": 100,
+   "found_at": "2026-12-31T15:51:44.151958+00:00",
+   "result": null,
+   "pnl": null,
+   "id": "d1a909f847c9085dbe2bc5f154f47fe5|totals|Over|216.5|novig"
+  },
+  {
+   "event_id": "14dfe4693bfe67f4f3cd6c93b185d065",
+   "sport_key": "basketball_ncaab",
+   "game": "South Alabama Jaguars @ Marshall Thundering Herd",
+   "home": "Marshall Thundering Herd",
+   "away": "South Alabama Jaguars",
+   "start": "2026-12-31T21:00:00Z",
+   "market": "totals",
+   "name": "Over",
+   "point": 146.5,
+   "label": "Over 146.5",
+   "book": "novig",
+   "book_name": "Novig",
+   "price": -104,
+   "dec": 1.9615,
+   "fair": 0.5205,
+   "ev": 0.021,
+   "side": [
+    "14dfe4693bfe67f4f3cd6c93b185d065",
+    "totals",
+    "Over"
+   ],
+   "stake": 100,
+   "found_at": "2026-12-31T15:51:44.151958+00:00",
+   "result": null,
+   "pnl": null,
+   "id": "14dfe4693bfe67f4f3cd6c93b185d065|totals|Over|146.5|novig"
+  },
+  {
    "event_id": "c8d2563c60ca1f6e321faf043b0a7c10",
    "sport_key": "basketball_ncaab",
    "game": "Louisiana Ragin' Cajuns @ Georgia Southern Eagles",
@@ -1068,6 +1208,34 @@
    "result": null,
    "pnl": null,
    "id": "ed40f38985b21820efafde652ce12530|spreads|Baylor Bears|2.5|novig"
+  },
+  {
+   "event_id": "90d5fb4fb6b33dbdc9fdd350ca7d98b5",
+   "sport_key": "basketball_ncaab",
+   "game": "West Georgia Wolves @ Lipscomb Bisons",
+   "home": "Lipscomb Bisons",
+   "away": "West Georgia Wolves",
+   "start": "2026-12-31T20:00:00Z",
+   "market": "spreads",
+   "name": "Lipscomb Bisons",
+   "point": -5.5,
+   "label": "Lipscomb Bisons -5.5",
+   "book": "novig",
+   "book_name": "Novig",
+   "price": 104,
+   "dec": 2.04,
+   "fair": 0.5,
+   "ev": 0.02,
+   "side": [
+    "90d5fb4fb6b33dbdc9fdd350ca7d98b5",
+    "spreads",
+    "Lipscomb Bisons"
+   ],
+   "stake": 100,
+   "found_at": "2026-12-31T15:51:44.151958+00:00",
+   "result": null,
+   "pnl": null,
+   "id": "90d5fb4fb6b33dbdc9fdd350ca7d98b5|spreads|Lipscomb Bisons|-5.5|novig"
   }
  ],
  "now": [
@@ -1084,46 +1252,10 @@
    "label": "Utah Tech Trailblazers to win",
    "book": "novig",
    "book_name": "Novig",
-   "price": 264,
-   "dec": 3.64,
-   "fair": 0.2908,
-   "ev": 0.0585
-  },
-  {
-   "event_id": "6c594a435c0f1511508e48aa3e23bc1a",
-   "sport_key": "basketball_ncaab",
-   "game": "Southern Utah Thunderbirds @ Eastern Washington Eagles",
-   "home": "Eastern Washington Eagles",
-   "away": "Southern Utah Thunderbirds",
-   "start": "2026-12-31T22:00:00Z",
-   "market": "h2h",
-   "name": "Southern Utah Thunderbirds",
-   "point": null,
-   "label": "Southern Utah Thunderbirds to win",
-   "book": "novig",
-   "book_name": "Novig",
-   "price": 213,
-   "dec": 3.13,
-   "fair": 0.3368,
-   "ev": 0.0542
-  },
-  {
-   "event_id": "f52db1f71b4d7adc75f1feab11cb95c0",
-   "sport_key": "basketball_ncaab",
-   "game": "Florida Gulf Coast Eagles @ Central Arkansas Bears",
-   "home": "Central Arkansas Bears",
-   "away": "Florida Gulf Coast Eagles",
-   "start": "2026-12-31T19:00:00Z",
-   "market": "h2h",
-   "name": "Florida Gulf Coast Eagles",
-   "point": null,
-   "label": "Florida Gulf Coast Eagles to win",
-   "book": "novig",
-   "book_name": "Novig",
-   "price": 264,
-   "dec": 3.64,
-   "fair": 0.2874,
-   "ev": 0.046
+   "price": 245,
+   "dec": 3.45,
+   "fair": 0.3058,
+   "ev": 0.055
   },
   {
    "event_id": "2958af830f32a2a42e59cd8e7cc1e643",
@@ -1162,22 +1294,40 @@
    "ev": 0.0372
   },
   {
-   "event_id": "97701826fb0b87b001f928fae465c632",
+   "event_id": "22ab64e8edd73b42f95a1ef5acc4675c",
    "sport_key": "basketball_ncaab",
-   "game": "SE Missouri St Redhawks @ Eastern Illinois Panthers",
-   "home": "Eastern Illinois Panthers",
-   "away": "SE Missouri St Redhawks",
-   "start": "2026-12-31T21:30:00Z",
-   "market": "spreads",
-   "name": "Eastern Illinois Panthers",
-   "point": 4.5,
-   "label": "Eastern Illinois Panthers +4.5",
+   "game": "Cal Poly Mustangs @ UC Riverside Highlanders",
+   "home": "UC Riverside Highlanders",
+   "away": "Cal Poly Mustangs",
+   "start": "2026-12-31T22:00:00Z",
+   "market": "h2h",
+   "name": "UC Riverside Highlanders",
+   "point": null,
+   "label": "UC Riverside Highlanders to win",
    "book": "novig",
    "book_name": "Novig",
-   "price": 104,
-   "dec": 2.04,
-   "fair": 0.5067,
-   "ev": 0.0336
+   "price": -102,
+   "dec": 1.9804,
+   "fair": 0.5211,
+   "ev": 0.0319
+  },
+  {
+   "event_id": "22ab64e8edd73b42f95a1ef5acc4675c",
+   "sport_key": "basketball_ncaab",
+   "game": "Cal Poly Mustangs @ UC Riverside Highlanders",
+   "home": "UC Riverside Highlanders",
+   "away": "Cal Poly Mustangs",
+   "start": "2026-12-31T22:00:00Z",
+   "market": "spreads",
+   "name": "UC Riverside Highlanders",
+   "point": -1.5,
+   "label": "UC Riverside Highlanders -1.5",
+   "book": "novig",
+   "book_name": "Novig",
+   "price": 108,
+   "dec": 2.08,
+   "fair": 0.4955,
+   "ev": 0.0307
   },
   {
    "event_id": "ed40f38985b21820efafde652ce12530",
@@ -1198,22 +1348,40 @@
    "ev": 0.0304
   },
   {
-   "event_id": "179d3867fda46f575ed3f59f5714b6d6",
-   "sport_key": "basketball_ncaab",
-   "game": "Southern Miss Golden Eagles @ Georgia St Panthers",
-   "home": "Georgia St Panthers",
-   "away": "Southern Miss Golden Eagles",
-   "start": "2026-12-31T18:00:00Z",
-   "market": "totals",
-   "name": "Over",
-   "point": 148.5,
-   "label": "Over 148.5",
+   "event_id": "b7ccf8b2dade04b0ca055b43a1591b9b",
+   "sport_key": "basketball_nba",
+   "game": "Brooklyn Nets @ Sacramento Kings",
+   "home": "Sacramento Kings",
+   "away": "Brooklyn Nets",
+   "start": "2026-12-31T23:10:00Z",
+   "market": "h2h",
+   "name": "Sacramento Kings",
+   "point": null,
+   "label": "Sacramento Kings to win",
    "book": "novig",
    "book_name": "Novig",
-   "price": 104,
-   "dec": 2.04,
-   "fair": 0.5043,
-   "ev": 0.0288
+   "price": 178,
+   "dec": 2.78,
+   "fair": 0.3703,
+   "ev": 0.0294
+  },
+  {
+   "event_id": "66a76c7f11627c9a53b23b6e705da200",
+   "sport_key": "icehockey_nhl",
+   "game": "Pittsburgh Penguins @ Ottawa Senators",
+   "home": "Ottawa Senators",
+   "away": "Pittsburgh Penguins",
+   "start": "2026-12-31T19:10:00Z",
+   "market": "totals",
+   "name": "Over",
+   "point": 6.5,
+   "label": "Over 6.5",
+   "book": "novig",
+   "book_name": "Novig",
+   "price": 113,
+   "dec": 2.13,
+   "fair": 0.4807,
+   "ev": 0.0238
   },
   {
    "event_id": "c104514a0d5a1f1723eb1c6e13410a96",
@@ -1228,46 +1396,10 @@
    "label": "West Florida Argonauts to win",
    "book": "novig",
    "book_name": "Novig",
-   "price": 100,
-   "dec": 2.0,
-   "fair": 0.5134,
-   "ev": 0.0268
-  },
-  {
-   "event_id": "c8d2563c60ca1f6e321faf043b0a7c10",
-   "sport_key": "basketball_ncaab",
-   "game": "Louisiana Ragin' Cajuns @ Georgia Southern Eagles",
-   "home": "Georgia Southern Eagles",
-   "away": "Louisiana Ragin' Cajuns",
-   "start": "2026-12-31T20:00:00Z",
-   "market": "h2h",
-   "name": "Louisiana Ragin' Cajuns",
-   "point": null,
-   "label": "Louisiana Ragin' Cajuns to win",
-   "book": "novig",
-   "book_name": "Novig",
-   "price": 111,
-   "dec": 2.11,
-   "fair": 0.4856,
-   "ev": 0.0246
-  },
-  {
-   "event_id": "93094f24b56ca93a1279aa6c9f2fd5fb",
-   "sport_key": "basketball_ncaab",
-   "game": "N Colorado Bears @ Montana Grizzlies",
-   "home": "Montana Grizzlies",
-   "away": "N Colorado Bears",
-   "start": "2026-12-31T23:00:00Z",
-   "market": "h2h",
-   "name": "N Colorado Bears",
-   "point": null,
-   "label": "N Colorado Bears to win",
-   "book": "novig",
-   "book_name": "Novig",
-   "price": 199,
-   "dec": 2.99,
-   "fair": 0.3424,
-   "ev": 0.0237
+   "price": 102,
+   "dec": 2.02,
+   "fair": 0.5067,
+   "ev": 0.0235
   },
   {
    "event_id": "97701826fb0b87b001f928fae465c632",
@@ -1288,22 +1420,76 @@
    "ev": 0.023
   },
   {
-   "event_id": "b99000fb6de5782563a48e05c5a88e8c",
-   "sport_key": "icehockey_nhl",
-   "game": "Washington Capitals @ Columbus Blue Jackets",
-   "home": "Columbus Blue Jackets",
-   "away": "Washington Capitals",
-   "start": "2026-12-31T19:10:00Z",
-   "market": "totals",
-   "name": "Over",
-   "point": 6.5,
-   "label": "Over 6.5",
+   "event_id": "a55332ac3c7c814b83238fffb88c24d1",
+   "sport_key": "basketball_ncaab",
+   "game": "Northern Arizona Lumberjacks @ Weber State Wildcats",
+   "home": "Weber State Wildcats",
+   "away": "Northern Arizona Lumberjacks",
+   "start": "2026-12-31T21:00:00Z",
+   "market": "h2h",
+   "name": "Weber State Wildcats",
+   "point": null,
+   "label": "Weber State Wildcats to win",
    "book": "novig",
    "book_name": "Novig",
-   "price": -111,
-   "dec": 1.9009,
-   "fair": 0.5367,
-   "ev": 0.0202
+   "price": 178,
+   "dec": 2.78,
+   "fair": 0.3677,
+   "ev": 0.0222
+  },
+  {
+   "event_id": "d1a909f847c9085dbe2bc5f154f47fe5",
+   "sport_key": "basketball_nba",
+   "game": "Orlando Magic @ Indiana Pacers",
+   "home": "Indiana Pacers",
+   "away": "Orlando Magic",
+   "start": "2026-12-31T20:10:00Z",
+   "market": "totals",
+   "name": "Over",
+   "point": 216.5,
+   "label": "Over 216.5",
+   "book": "novig",
+   "book_name": "Novig",
+   "price": -104,
+   "dec": 1.9615,
+   "fair": 0.5206,
+   "ev": 0.0211
+  },
+  {
+   "event_id": "14dfe4693bfe67f4f3cd6c93b185d065",
+   "sport_key": "basketball_ncaab",
+   "game": "South Alabama Jaguars @ Marshall Thundering Herd",
+   "home": "Marshall Thundering Herd",
+   "away": "South Alabama Jaguars",
+   "start": "2026-12-31T21:00:00Z",
+   "market": "totals",
+   "name": "Over",
+   "point": 146.5,
+   "label": "Over 146.5",
+   "book": "novig",
+   "book_name": "Novig",
+   "price": -104,
+   "dec": 1.9615,
+   "fair": 0.5205,
+   "ev": 0.021
+  },
+  {
+   "event_id": "90d5fb4fb6b33dbdc9fdd350ca7d98b5",
+   "sport_key": "basketball_ncaab",
+   "game": "West Georgia Wolves @ Lipscomb Bisons",
+   "home": "Lipscomb Bisons",
+   "away": "West Georgia Wolves",
+   "start": "2026-12-31T20:00:00Z",
+   "market": "spreads",
+   "name": "Lipscomb Bisons",
+   "point": -5.5,
+   "label": "Lipscomb Bisons -5.5",
+   "book": "novig",
+   "book_name": "Novig",
+   "price": 104,
+   "dec": 2.04,
+   "fair": 0.5,
+   "ev": 0.02
   },
   {
    "event_id": "ed40f38985b21820efafde652ce12530",
