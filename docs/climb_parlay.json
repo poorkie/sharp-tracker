@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T23:32:29.268561+00:00",
+ "updated": "2026-12-31T02:52:00.673989+00:00",
  "mode": "parlay",
  "start": 10.0,
  "goals": [
@@ -102,7 +102,7 @@
       "dec": 1.5495,
       "fair": 0.6473,
       "ev": 0.0029,
-      "result": null
+      "result": "LOSS"
      },
      {
       "event_id": "fdb88538dbdb99b3b20d4597662d98dc",
@@ -137,7 +137,10 @@
     "stake": 100.0,
     "to_win": 186.7,
     "placed_at": "2026-12-30T13:01:51.238275+00:00",
-    "result": null
+    "result": "LOSS",
+    "graded_at": "2026-12-31T02:52:00.673989+00:00",
+    "mult": 0.0,
+    "pnl": -100.0
    }
   ],
   "status": "climbing",
@@ -649,9 +652,9 @@
  ],
  "stats": {
   "climbs": 4,
-  "steps_graded": 9,
+  "steps_graded": 10,
   "step_wins": 5,
-  "expected_wins": 4.4,
+  "expected_wins": 5.0,
   "spent": 50.0,
   "reached": {
    "$100": 0,
@@ -845,70 +848,75 @@
  ],
  "flat": {
   "stake": 100,
-  "tickets": 9,
+  "tickets": 10,
   "w": 5,
-  "l": 4,
+  "l": 5,
   "push": 0,
-  "profit": 160.7,
-  "roi": 0.1786,
-  "expected_w": 4.4,
-  "riding": {
-   "legs": [
-    {
-     "event_id": "ee61d6b96d1d5e521c6beed90d57b651",
-     "sport_key": "basketball_ncaab",
-     "game": "Tulane Green Wave @ UAB Blazers",
-     "home": "UAB Blazers",
-     "away": "Tulane Green Wave",
-     "start": "2026-12-31T00:30:00Z",
-     "market": "h2h",
-     "name": "UAB Blazers",
-     "point": null,
-     "label": "UAB Blazers to win",
-     "book": "novig",
-     "book_name": "Novig",
-     "price": -182,
-     "dec": 1.5495,
-     "fair": 0.6473,
-     "ev": 0.0029,
-     "result": null
-    },
-    {
-     "event_id": "fdb88538dbdb99b3b20d4597662d98dc",
-     "sport_key": "basketball_ncaab",
-     "game": "Morehead St Eagles @ Tenn-Martin Skyhawks",
-     "home": "Tenn-Martin Skyhawks",
-     "away": "Morehead St Eagles",
-     "start": "2026-12-31T02:00:00Z",
-     "market": "h2h",
-     "name": "Tenn-Martin Skyhawks",
-     "point": null,
-     "label": "Tenn-Martin Skyhawks to win",
-     "book": "novig",
-     "book_name": "Novig",
-     "price": -488,
-     "dec": 1.2049,
-     "fair": 0.823,
-     "ev": -0.0084,
-     "result": null
-    }
-   ],
-   "label": "UAB Blazers to win + Tenn-Martin Skyhawks to win",
-   "game": "Tulane Green Wave @ UAB Blazers / Morehead St Eagles @ Tenn-Martin Skyhawks",
-   "start": "2026-12-31T02:00:00Z",
-   "first_start": "2026-12-31T00:30:00Z",
-   "dec": 1.867,
-   "price": -115,
-   "fair": 0.5327,
-   "ev": -0.0054,
-   "book_name": "Novig",
-   "rollable": false,
-   "stake": 100.0,
-   "to_win": 186.7,
-   "placed_at": "2026-12-30T13:01:51.238275+00:00",
-   "result": null
-  },
+  "profit": 60.7,
+  "roi": 0.0607,
+  "expected_w": 5.0,
+  "riding": null,
   "recent": [
+   {
+    "legs": [
+     {
+      "event_id": "ee61d6b96d1d5e521c6beed90d57b651",
+      "sport_key": "basketball_ncaab",
+      "game": "Tulane Green Wave @ UAB Blazers",
+      "home": "UAB Blazers",
+      "away": "Tulane Green Wave",
+      "start": "2026-12-31T00:30:00Z",
+      "market": "h2h",
+      "name": "UAB Blazers",
+      "point": null,
+      "label": "UAB Blazers to win",
+      "book": "novig",
+      "book_name": "Novig",
+      "price": -182,
+      "dec": 1.5495,
+      "fair": 0.6473,
+      "ev": 0.0029,
+      "result": "LOSS"
+     },
+     {
+      "event_id": "fdb88538dbdb99b3b20d4597662d98dc",
+      "sport_key": "basketball_ncaab",
+      "game": "Morehead St Eagles @ Tenn-Martin Skyhawks",
+      "home": "Tenn-Martin Skyhawks",
+      "away": "Morehead St Eagles",
+      "start": "2026-12-31T02:00:00Z",
+      "market": "h2h",
+      "name": "Tenn-Martin Skyhawks",
+      "point": null,
+      "label": "Tenn-Martin Skyhawks to win",
+      "book": "novig",
+      "book_name": "Novig",
+      "price": -488,
+      "dec": 1.2049,
+      "fair": 0.823,
+      "ev": -0.0084,
+      "result": null
+     }
+    ],
+    "label": "UAB Blazers to win + Tenn-Martin Skyhawks to win",
+    "game": "Tulane Green Wave @ UAB Blazers / Morehead St Eagles @ Tenn-Martin Skyhawks",
+    "start": "2026-12-31T02:00:00Z",
+    "first_start": "2026-12-31T00:30:00Z",
+    "dec": 1.867,
+    "price": -115,
+    "fair": 0.5327,
+    "ev": -0.0054,
+    "book_name": "Novig",
+    "rollable": false,
+    "stake": 100.0,
+    "to_win": 186.7,
+    "placed_at": "2026-12-30T13:01:51.238275+00:00",
+    "result": "LOSS",
+    "graded_at": "2026-12-31T02:52:00.673989+00:00",
+    "mult": 0.0,
+    "pnl": -100.0,
+    "flat_pnl": -100
+   },
    {
     "legs": [
      {

@@ -1,6 +1,6 @@
 # Sharp Tracker: graded record
 
-Updated 2026-12-31 02:40 UTC. Every alert is logged at the price when it fired and graded automatically, losses included. CLV = price at game start minus alert price; consistently positive CLV is the strongest sign of real edge.
+Updated 2026-12-31 02:50 UTC. Every alert is logged at the price when it fired and graded automatically, losses included. CLV = price at game start minus alert price; consistently positive CLV is the strongest sign of real edge.
 
 ## Overall
 | | Record | Units ($100 = 1u) | ROI | Avg CLV | Beat close | Pending |
@@ -41,7 +41,7 @@ Updated 2026-12-31 02:40 UTC. Every alert is logged at the price when it fired a
 | 2026-12-30 20:50 | NHL | [Under 5.5: Washington Capitals vs. New York Islanders](https://polymarket.com/event/nhl-wsh-nyi-2026-12-30) | 0.45 | 0.45 | – | 3 / $2,742 | LOSS (-100) |
 | 2026-12-30 20:40 | CBB | [Seton Hall Pirates: Seton Hall Pirates vs. DePaul Blue Demons](https://polymarket.com/event/cbb-seton-depaul-2026-12-30) | 0.33 | 0.33 | 35% | 4 / $2,979 | LOSS (-100) |
 | 2026-12-30 20:10 | CBB | [George Mason Patriots: Richmond Spiders vs. George Mason Patriots](https://polymarket.com/event/cbb-rich-gmsn-2026-12-30) | 0.78 | 0.79 | 78% | 3 / $2,085 | pending |
-| 2026-12-30 19:50 | NBA | [Over 220.5: Rockets vs. Warriors](https://polymarket.com/event/nba-hou-gsw-2026-12-30) | 0.55 | 0.53 | – | 7 / $6,604 | pending |
+| 2026-12-30 19:50 | NBA | [Over 220.5: Rockets vs. Warriors](https://polymarket.com/event/nba-hou-gsw-2026-12-30) | 0.55 | 0.54 | – | 7 / $6,604 | pending |
 | 2026-12-30 19:20 | NBA | [Over 221.5: Wizards vs. Raptors](https://polymarket.com/event/nba-was-tor-2026-12-30) | 0.41 | 0.43 | – | 4 / $2,565 | pending |
 | 2026-12-30 19:20 | NBA | [Over 218.5: Pelicans vs. Pistons](https://polymarket.com/event/nba-nop-det-2026-12-30) | 0.48 | 0.47 | – | 6 / $2,525 | pending |
 | 2026-12-30 19:10 | EPL | [Over 2.5: Ipswich Town FC vs. Chelsea FC - More Markets](https://polymarket.com/event/epl-ips-che-2026-12-30-more-markets) | 0.55 | 0.53 | – | 3 / $27,573 | WIN (+83) |
