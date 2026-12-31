@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-31T13:22:04.386826+00:00",
- "last_look": "2026-12-31T13:01:43.191664+00:00",
+ "updated": "2026-12-31T13:31:54.040099+00:00",
+ "last_look": "2026-12-31T13:31:54.040099+00:00",
  "min_ev": 0.02,
  "stake": 100.0,
  "record": {
@@ -12,7 +12,7 @@
   "roi": -0.0828,
   "expected_w": 36.3,
   "avg_ev": 0.0298,
-  "pending": 16
+  "pending": 19
  },
  "by_book": {
   "Kalshi": {
@@ -35,7 +35,7 @@
    "roi": -0.0963,
    "expected_w": 35.8,
    "avg_ev": 0.0299,
-   "pending": 16
+   "pending": 19
   }
  },
  "by_sport": {
@@ -70,7 +70,7 @@
    "roi": 0.0398,
    "expected_w": 26.3,
    "avg_ev": 0.0283,
-   "pending": 9
+   "pending": 12
   },
   "icehockey_nhl": {
    "n": 10,
@@ -94,7 +94,7 @@
    "roi": -0.1088,
    "expected_w": 17.1,
    "avg_ev": 0.0343,
-   "pending": 10
+   "pending": 12
   },
   "spreads": {
    "n": 23,
@@ -116,7 +116,7 @@
    "roi": -0.0939,
    "expected_w": 8.0,
    "avg_ev": 0.0253,
-   "pending": 2
+   "pending": 3
   }
  },
  "by_edge": {
@@ -129,7 +129,7 @@
    "roi": 0.0741,
    "expected_w": 25.4,
    "avg_ev": 0.0234,
-   "pending": 11
+   "pending": 14
   },
   "+3-5%": {
    "n": 20,
@@ -175,7 +175,7 @@
    "roi": 0.0972,
    "expected_w": 21.5,
    "avg_ev": 0.025,
-   "pending": 9
+   "pending": 11
   },
   "3 +150 to +249": {
    "n": 24,
@@ -186,7 +186,7 @@
    "roi": -0.2617,
    "expected_w": 8.6,
    "avg_ev": 0.0346,
-   "pending": 3
+   "pending": 4
   },
   "4 +250 or longer": {
    "n": 5,
@@ -510,6 +510,62 @@
    "id": "b99000fb6de5782563a48e05c5a88e8c|totals|Over|6.5|novig"
   },
   {
+   "event_id": "590204d89fcaa813a7cbdd5f27df4465",
+   "sport_key": "basketball_ncaab",
+   "game": "Middle Tennessee Blue Raiders @ Jacksonville St Gamecocks",
+   "home": "Jacksonville St Gamecocks",
+   "away": "Middle Tennessee Blue Raiders",
+   "start": "2026-12-31T22:00:00Z",
+   "market": "h2h",
+   "name": "Middle Tennessee Blue Raiders",
+   "point": null,
+   "label": "Middle Tennessee Blue Raiders to win",
+   "book": "novig",
+   "book_name": "Novig",
+   "price": 115,
+   "dec": 2.15,
+   "fair": 0.4767,
+   "ev": 0.025,
+   "side": [
+    "590204d89fcaa813a7cbdd5f27df4465",
+    "h2h",
+    "Middle Tennessee Blue Raiders"
+   ],
+   "stake": 100,
+   "found_at": "2026-12-31T13:31:54.040099+00:00",
+   "result": null,
+   "pnl": null,
+   "id": "590204d89fcaa813a7cbdd5f27df4465|h2h|Middle Tennessee Blue Raiders|None|novig"
+  },
+  {
+   "event_id": "97701826fb0b87b001f928fae465c632",
+   "sport_key": "basketball_ncaab",
+   "game": "SE Missouri St Redhawks @ Eastern Illinois Panthers",
+   "home": "Eastern Illinois Panthers",
+   "away": "SE Missouri St Redhawks",
+   "start": "2026-12-31T21:30:00Z",
+   "market": "h2h",
+   "name": "Eastern Illinois Panthers",
+   "point": null,
+   "label": "Eastern Illinois Panthers to win",
+   "book": "novig",
+   "book_name": "Novig",
+   "price": 170,
+   "dec": 2.7,
+   "fair": 0.3794,
+   "ev": 0.0242,
+   "side": [
+    "97701826fb0b87b001f928fae465c632",
+    "h2h",
+    "Eastern Illinois Panthers"
+   ],
+   "stake": 100,
+   "found_at": "2026-12-31T13:31:54.040099+00:00",
+   "result": null,
+   "pnl": null,
+   "id": "97701826fb0b87b001f928fae465c632|h2h|Eastern Illinois Panthers|None|novig"
+  },
+  {
    "event_id": "dc83a8422cf53c31693c45e12069ad76",
    "sport_key": "basketball_ncaab",
    "game": "Northeastern Huskies @ Charleston Cougars",
@@ -648,44 +704,54 @@
    "result": null,
    "pnl": null,
    "id": "7f574a0b266a333e413928b1db45dea6|totals|Over|6.5|novig"
+  },
+  {
+   "event_id": "93094f24b56ca93a1279aa6c9f2fd5fb",
+   "sport_key": "basketball_ncaab",
+   "game": "N Colorado Bears @ Montana Grizzlies",
+   "home": "Montana Grizzlies",
+   "away": "N Colorado Bears",
+   "start": "2026-12-31T23:00:00Z",
+   "market": "totals",
+   "name": "Under",
+   "point": 144.5,
+   "label": "Under 144.5",
+   "book": "novig",
+   "book_name": "Novig",
+   "price": 104,
+   "dec": 2.04,
+   "fair": 0.5,
+   "ev": 0.02,
+   "side": [
+    "93094f24b56ca93a1279aa6c9f2fd5fb",
+    "totals",
+    "Under"
+   ],
+   "stake": 100,
+   "found_at": "2026-12-31T13:31:54.040099+00:00",
+   "result": null,
+   "pnl": null,
+   "id": "93094f24b56ca93a1279aa6c9f2fd5fb|totals|Under|144.5|novig"
   }
  ],
  "now": [
   {
-   "event_id": "a2c4b2d6dca9176a28784f7708b9082d",
-   "sport_key": "icehockey_nhl",
-   "game": "New York Rangers @ Dallas Stars",
-   "home": "Dallas Stars",
-   "away": "New York Rangers",
-   "start": "2027-01-01T02:10:00Z",
+   "event_id": "03cb08c26d41dbec6d1661db77685caa",
+   "sport_key": "basketball_ncaab",
+   "game": "Monmouth Hawks @ Stony Brook Seawolves",
+   "home": "Stony Brook Seawolves",
+   "away": "Monmouth Hawks",
+   "start": "2026-12-31T18:00:00Z",
    "market": "h2h",
-   "name": "New York Rangers",
+   "name": "Monmouth Hawks",
    "point": null,
-   "label": "New York Rangers to win",
+   "label": "Monmouth Hawks to win",
    "book": "novig",
    "book_name": "Novig",
-   "price": 147,
-   "dec": 2.47,
-   "fair": 0.4242,
-   "ev": 0.0478
-  },
-  {
-   "event_id": "b7ccf8b2dade04b0ca055b43a1591b9b",
-   "sport_key": "basketball_nba",
-   "game": "Brooklyn Nets @ Sacramento Kings",
-   "home": "Sacramento Kings",
-   "away": "Brooklyn Nets",
-   "start": "2026-12-31T23:10:00Z",
-   "market": "h2h",
-   "name": "Sacramento Kings",
-   "point": null,
-   "label": "Sacramento Kings to win",
-   "book": "novig",
-   "book_name": "Novig",
-   "price": 182,
-   "dec": 2.82,
-   "fair": 0.3703,
-   "ev": 0.0442
+   "price": 300,
+   "dec": 4.0,
+   "fair": 0.2631,
+   "ev": 0.0524
   },
   {
    "event_id": "ee9a6d3217908963b69bd3bb6c35f3f8",
@@ -706,24 +772,6 @@
    "ev": 0.0425
   },
   {
-   "event_id": "7f574a0b266a333e413928b1db45dea6",
-   "sport_key": "icehockey_nhl",
-   "game": "St Louis Blues @ Vegas Golden Knights",
-   "home": "Vegas Golden Knights",
-   "away": "St Louis Blues",
-   "start": "2026-12-31T20:10:00Z",
-   "market": "h2h",
-   "name": "St Louis Blues",
-   "point": null,
-   "label": "St Louis Blues to win",
-   "book": "novig",
-   "book_name": "Novig",
-   "price": 147,
-   "dec": 2.47,
-   "fair": 0.4183,
-   "ev": 0.0333
-  },
-  {
    "event_id": "7113db38254fa87ca75fab4587d0f8f7",
    "sport_key": "basketball_ncaab",
    "game": "Utah Tech Trailblazers @ Idaho Vandals",
@@ -742,42 +790,6 @@
    "ev": 0.0313
   },
   {
-   "event_id": "aa65fbb172ada9e244854dfd761df9b2",
-   "sport_key": "basketball_ncaab",
-   "game": "CSU Bakersfield Roadrunners @ Utah Valley Wolverines",
-   "home": "Utah Valley Wolverines",
-   "away": "CSU Bakersfield Roadrunners",
-   "start": "2026-12-31T21:00:00Z",
-   "market": "h2h",
-   "name": "CSU Bakersfield Roadrunners",
-   "point": null,
-   "label": "CSU Bakersfield Roadrunners to win",
-   "book": "novig",
-   "book_name": "Novig",
-   "price": 208,
-   "dec": 3.08,
-   "fair": 0.3343,
-   "ev": 0.0297
-  },
-  {
-   "event_id": "3de253ddbb2553556bde3adc7a86c49f",
-   "sport_key": "basketball_ncaab",
-   "game": "Charlotte 49ers @ Florida Atlantic Owls",
-   "home": "Florida Atlantic Owls",
-   "away": "Charlotte 49ers",
-   "start": "2026-12-31T23:00:00Z",
-   "market": "h2h",
-   "name": "Florida Atlantic Owls",
-   "point": null,
-   "label": "Florida Atlantic Owls to win",
-   "book": "novig",
-   "book_name": "Novig",
-   "price": 125,
-   "dec": 2.25,
-   "fair": 0.4569,
-   "ev": 0.0281
-  },
-  {
    "event_id": "b99000fb6de5782563a48e05c5a88e8c",
    "sport_key": "icehockey_nhl",
    "game": "Washington Capitals @ Columbus Blue Jackets",
@@ -792,26 +804,44 @@
    "book_name": "Novig",
    "price": -111,
    "dec": 1.9009,
-   "fair": 0.5393,
-   "ev": 0.0252
+   "fair": 0.5396,
+   "ev": 0.0258
   },
   {
-   "event_id": "dc83a8422cf53c31693c45e12069ad76",
+   "event_id": "590204d89fcaa813a7cbdd5f27df4465",
    "sport_key": "basketball_ncaab",
-   "game": "Northeastern Huskies @ Charleston Cougars",
-   "home": "Charleston Cougars",
-   "away": "Northeastern Huskies",
-   "start": "2026-12-31T21:00:00Z",
-   "market": "spreads",
-   "name": "Charleston Cougars",
-   "point": -7.5,
-   "label": "Charleston Cougars -7.5",
+   "game": "Middle Tennessee Blue Raiders @ Jacksonville St Gamecocks",
+   "home": "Jacksonville St Gamecocks",
+   "away": "Middle Tennessee Blue Raiders",
+   "start": "2026-12-31T22:00:00Z",
+   "market": "h2h",
+   "name": "Middle Tennessee Blue Raiders",
+   "point": null,
+   "label": "Middle Tennessee Blue Raiders to win",
    "book": "novig",
    "book_name": "Novig",
-   "price": 102,
-   "dec": 2.02,
-   "fair": 0.5067,
-   "ev": 0.0235
+   "price": 115,
+   "dec": 2.15,
+   "fair": 0.4767,
+   "ev": 0.025
+  },
+  {
+   "event_id": "97701826fb0b87b001f928fae465c632",
+   "sport_key": "basketball_ncaab",
+   "game": "SE Missouri St Redhawks @ Eastern Illinois Panthers",
+   "home": "Eastern Illinois Panthers",
+   "away": "SE Missouri St Redhawks",
+   "start": "2026-12-31T21:30:00Z",
+   "market": "h2h",
+   "name": "Eastern Illinois Panthers",
+   "point": null,
+   "label": "Eastern Illinois Panthers to win",
+   "book": "novig",
+   "book_name": "Novig",
+   "price": 170,
+   "dec": 2.7,
+   "fair": 0.3794,
+   "ev": 0.0242
   },
   {
    "event_id": "61e03c85bd6c12fea4fb57774c1bdfcd",
@@ -832,52 +862,34 @@
    "ev": 0.0231
   },
   {
-   "event_id": "c8d2563c60ca1f6e321faf043b0a7c10",
-   "sport_key": "basketball_ncaab",
-   "game": "Louisiana Ragin' Cajuns @ Georgia Southern Eagles",
-   "home": "Georgia Southern Eagles",
-   "away": "Louisiana Ragin' Cajuns",
-   "start": "2026-12-31T20:00:00Z",
-   "market": "spreads",
-   "name": "Georgia Southern Eagles",
-   "point": -1.5,
-   "label": "Georgia Southern Eagles -1.5",
-   "book": "novig",
-   "book_name": "Novig",
-   "price": 106,
-   "dec": 2.06,
-   "fair": 0.4955,
-   "ev": 0.0208
-  },
-  {
-   "event_id": "14dfe4693bfe67f4f3cd6c93b185d065",
-   "sport_key": "basketball_ncaab",
-   "game": "South Alabama Jaguars @ Marshall Thundering Herd",
-   "home": "Marshall Thundering Herd",
-   "away": "South Alabama Jaguars",
-   "start": "2026-12-31T21:00:00Z",
-   "market": "spreads",
-   "name": "South Alabama Jaguars",
-   "point": 8.5,
-   "label": "South Alabama Jaguars +8.5",
-   "book": "novig",
-   "book_name": "Novig",
-   "price": 106,
-   "dec": 2.06,
-   "fair": 0.4955,
-   "ev": 0.0208
-  },
-  {
    "event_id": "7f574a0b266a333e413928b1db45dea6",
    "sport_key": "icehockey_nhl",
    "game": "St Louis Blues @ Vegas Golden Knights",
    "home": "Vegas Golden Knights",
    "away": "St Louis Blues",
    "start": "2026-12-31T20:10:00Z",
+   "market": "h2h",
+   "name": "St Louis Blues",
+   "point": null,
+   "label": "St Louis Blues to win",
+   "book": "novig",
+   "book_name": "Novig",
+   "price": 138,
+   "dec": 2.38,
+   "fair": 0.4295,
+   "ev": 0.0223
+  },
+  {
+   "event_id": "93094f24b56ca93a1279aa6c9f2fd5fb",
+   "sport_key": "basketball_ncaab",
+   "game": "N Colorado Bears @ Montana Grizzlies",
+   "home": "Montana Grizzlies",
+   "away": "N Colorado Bears",
+   "start": "2026-12-31T23:00:00Z",
    "market": "totals",
-   "name": "Over",
-   "point": 6.5,
-   "label": "Over 6.5",
+   "name": "Under",
+   "point": 144.5,
+   "label": "Under 144.5",
    "book": "novig",
    "book_name": "Novig",
    "price": 104,
