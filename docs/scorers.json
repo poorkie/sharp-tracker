@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-31T16:31:57.900306+00:00",
+ "updated": "2026-12-31T22:13:49.358255+00:00",
  "meta": {
-  "credits_remaining": 98047,
+  "credits_remaining": 97500,
   "fb_backtest": {
    "games": 206,
    "log_loss_model": 2.3101,
@@ -71,11 +71,11 @@
   },
   "fb_weight": 0.0,
   "scanned_at": {
-   "epl": "2026-12-31T16:31:57.900306+00:00",
+   "epl": "2026-12-31T22:13:49.358255+00:00",
    "nba": "2026-12-23T16:31:57.531801+00:00",
-   "nfl": "2026-12-31T16:31:57.900306+00:00",
+   "nfl": "2026-12-31T22:13:49.358255+00:00",
    "nhl": "2026-12-22T16:32:23.435433+00:00",
-   "ucl": "2026-12-31T16:31:57.900306+00:00"
+   "ucl": "2026-12-31T22:13:49.358255+00:00"
   }
  },
  "rules": {
@@ -116,7 +116,7 @@
    "units": 4.01,
    "roi": 0.0302,
    "expected_w": 20.14,
-   "pending": 2
+   "pending": 4
   },
   "by_market": {
    "Anytime TD": {
@@ -126,7 +126,7 @@
     "units": 7.01,
     "roi": 0.0539,
     "expected_w": 20.0,
-    "pending": 2
+    "pending": 4
    },
    "First TD": {
     "n": 3,
@@ -146,7 +146,7 @@
     "units": -18.8,
     "roi": -0.2161,
     "expected_w": 14.26,
-    "pending": 2
+    "pending": 3
    },
    "polymarket_us": {
     "n": 46,
@@ -155,80 +155,154 @@
     "units": 22.81,
     "roi": 0.4959,
     "expected_w": 5.88,
-    "pending": 0
+    "pending": 1
    }
   },
   "open": [
    {
-    "id": "be268ce293-Drew Sample-player_anytime_td",
-    "event_id": "be268ce293cf4fad1c0c867a3ca4c257",
-    "sport": "nfl",
-    "game": "Baltimore Ravens @ Cincinnati Bengals",
-    "start": "2027-01-01T01:16:00Z",
-    "player": "Drew Sample",
-    "market": "player_anytime_td",
-    "stat": "Anytime TD",
     "book": "novig",
     "book_name": "Novig",
-    "price": 700,
-    "fair_p": 0.1336,
-    "fair_odds": "+649",
-    "edge": 0.0684,
-    "sources": 11,
-    "model_p": null,
     "books_p": 0.1336,
+    "edge": 0.0684,
+    "event_id": "be268ce293cf4fad1c0c867a3ca4c257",
+    "fair_odds": "+649",
+    "fair_p": 0.1336,
+    "found_at": "2026-12-31T16:31:57.900306+00:00",
+    "game": "Baltimore Ravens @ Cincinnati Bengals",
     "grade": "B",
+    "id": "be268ce293-Drew Sample-player_anytime_td",
+    "market": "player_anytime_td",
+    "model_p": null,
+    "player": "Drew Sample",
+    "price": 700,
     "quotes": {
-     "DraftKings": 650,
-     "Caesars": 550,
-     "FanDuel": 550,
+     "BetMGM": 700,
      "BetOnline": 550,
-     "Novig": 700,
      "BetRivers": 700,
-     "prophetx": 590,
+     "Bovada": 625,
+     "Caesars": 550,
+     "DraftKings": 650,
+     "FanDuel": 550,
+     "Fanatics": 550,
+     "Novig": 700,
      "Polymarket": 669,
      "polymarket_us": 669,
-     "Fanatics": 550,
-     "BetMGM": 700,
-     "Bovada": 625
+     "prophetx": 590
     },
-    "found_at": "2026-12-31T16:31:57.900306+00:00",
-    "result": null
+    "result": null,
+    "sources": 11,
+    "sport": "nfl",
+    "start": "2027-01-01T01:16:00Z",
+    "stat": "Anytime TD",
+    "fair_now": 0.1255,
+    "fair_now_at": "2026-12-31T22:13:49.358255+00:00"
    },
    {
-    "id": "be268ce293-Elijah Sarratt-player_anytime_td",
+    "id": "be268ce293-Josh Cuevas-player_anytime_td",
     "event_id": "be268ce293cf4fad1c0c867a3ca4c257",
     "sport": "nfl",
     "game": "Baltimore Ravens @ Cincinnati Bengals",
     "start": "2027-01-01T01:16:00Z",
-    "player": "Elijah Sarratt",
+    "player": "Josh Cuevas",
     "market": "player_anytime_td",
     "stat": "Anytime TD",
     "book": "novig",
     "book_name": "Novig",
-    "price": 1150,
-    "fair_p": 0.0843,
-    "fair_odds": "+1086",
-    "edge": 0.054,
+    "price": 1011,
+    "fair_p": 0.0949,
+    "fair_odds": "+954",
+    "edge": 0.0546,
     "sources": 11,
     "model_p": null,
-    "books_p": 0.0843,
+    "books_p": 0.0949,
     "grade": "B",
     "quotes": {
      "DraftKings": 950,
-     "Caesars": 900,
-     "FanDuel": 1000,
+     "Caesars": 850,
+     "FanDuel": 850,
      "BetOnline": 900,
-     "Novig": 1150,
-     "BetRivers": 1300,
-     "prophetx": 990,
-     "Polymarket": 1011,
-     "polymarket_us": 1150,
-     "Fanatics": 1000,
-     "BetMGM": 1150,
+     "Novig": 1011,
+     "BetRivers": 1400,
+     "prophetx": 840,
+     "Polymarket": 900,
+     "polymarket_us": 1011,
+     "Fanatics": 800,
+     "BetMGM": 1050,
      "Bovada": 900
     },
+    "found_at": "2026-12-31T22:13:49.358255+00:00",
+    "result": null
+   },
+   {
+    "book": "novig",
+    "book_name": "Novig",
+    "books_p": 0.0843,
+    "edge": 0.054,
+    "event_id": "be268ce293cf4fad1c0c867a3ca4c257",
+    "fair_odds": "+1086",
+    "fair_p": 0.0843,
     "found_at": "2026-12-31T16:31:57.900306+00:00",
+    "game": "Baltimore Ravens @ Cincinnati Bengals",
+    "grade": "B",
+    "id": "be268ce293-Elijah Sarratt-player_anytime_td",
+    "market": "player_anytime_td",
+    "model_p": null,
+    "player": "Elijah Sarratt",
+    "price": 1150,
+    "quotes": {
+     "BetMGM": 1150,
+     "BetOnline": 900,
+     "BetRivers": 1300,
+     "Bovada": 900,
+     "Caesars": 900,
+     "DraftKings": 950,
+     "FanDuel": 1000,
+     "Fanatics": 1000,
+     "Novig": 1150,
+     "Polymarket": 1011,
+     "polymarket_us": 1150,
+     "prophetx": 990
+    },
+    "result": null,
+    "sources": 11,
+    "sport": "nfl",
+    "start": "2027-01-01T01:16:00Z",
+    "stat": "Anytime TD"
+   },
+   {
+    "id": "be268ce293-Dohnte Meyers-player_anytime_td",
+    "event_id": "be268ce293cf4fad1c0c867a3ca4c257",
+    "sport": "nfl",
+    "game": "Baltimore Ravens @ Cincinnati Bengals",
+    "start": "2027-01-01T01:16:00Z",
+    "player": "Dohnte Meyers",
+    "market": "player_anytime_td",
+    "stat": "Anytime TD",
+    "book": "polymarket_us",
+    "book_name": "polymarket_us",
+    "price": 900,
+    "fair_p": 0.1053,
+    "fair_odds": "+850",
+    "edge": 0.0531,
+    "sources": 11,
+    "model_p": null,
+    "books_p": 0.1053,
+    "grade": "B",
+    "quotes": {
+     "DraftKings": 850,
+     "Caesars": 800,
+     "FanDuel": 850,
+     "BetOnline": 800,
+     "Novig": 852,
+     "BetRivers": 600,
+     "prophetx": 840,
+     "Polymarket": 809,
+     "polymarket_us": 900,
+     "Fanatics": 900,
+     "BetMGM": 700,
+     "Bovada": 825
+    },
+    "found_at": "2026-12-31T22:13:49.358255+00:00",
     "result": null
    }
   ],
@@ -242,15 +316,31 @@
      {
       "player": "Ja'Marr Chase",
       "player_anytime_td": {
-       "fair": 0.5757,
+       "fair": 0.576,
        "n": 14,
        "best": {
-        "book": "polymarket_us",
-        "book_name": "polymarket_us",
-        "price": -144,
-        "ev": -0.0252,
-        "fair_ex": 0.5753,
-        "books_ex": 0.5753,
+        "book": "novig",
+        "book_name": "Novig",
+        "price": -135,
+        "ev": 0.0038,
+        "fair_ex": 0.5767,
+        "books_ex": 0.5767,
+        "n": 13
+       }
+      }
+     },
+     {
+      "player": "Tee Higgins",
+      "player_anytime_td": {
+       "fair": 0.5038,
+       "n": 14,
+       "best": {
+        "book": "novig",
+        "book_name": "Novig",
+        "price": -102,
+        "ev": -0.0008,
+        "fair_ex": 0.5046,
+        "books_ex": 0.5046,
         "n": 13
        }
       }
@@ -258,31 +348,15 @@
      {
       "player": "Chase Brown",
       "player_anytime_td": {
-       "fair": 0.502,
-       "n": 12,
+       "fair": 0.4955,
+       "n": 14,
        "best": {
         "book": "novig",
         "book_name": "Novig",
         "price": 102,
-        "ev": 0.0206,
-        "fair_ex": 0.5052,
-        "books_ex": 0.5052,
-        "n": 11
-       }
-      }
-     },
-     {
-      "player": "Tee Higgins",
-      "player_anytime_td": {
-       "fair": 0.5014,
-       "n": 14,
-       "best": {
-        "book": "polymarket_us",
-        "book_name": "polymarket_us",
-        "price": -104,
-        "ev": -0.0167,
-        "fair_ex": 0.5013,
-        "books_ex": 0.5013,
+        "ev": 0.002,
+        "fair_ex": 0.496,
+        "books_ex": 0.496,
         "n": 13
        }
       }
@@ -290,15 +364,15 @@
      {
       "player": "Derrick Henry",
       "player_anytime_td": {
-       "fair": 0.4258,
+       "fair": 0.4333,
        "n": 14,
        "best": {
         "book": "polymarket_us",
         "book_name": "polymarket_us",
         "price": 127,
-        "ev": -0.0344,
-        "fair_ex": 0.4254,
-        "books_ex": 0.4254,
+        "ev": -0.0167,
+        "fair_ex": 0.4332,
+        "books_ex": 0.4332,
         "n": 13
        }
       }
@@ -306,32 +380,32 @@
      {
       "player": "Samaje Perine",
       "player_anytime_td": {
-       "fair": 0.417,
-       "n": 12,
+       "fair": 0.4264,
+       "n": 13,
        "best": {
-        "book": "novig",
-        "book_name": "Novig",
+        "book": "polymarket_us",
+        "book_name": "polymarket_us",
         "price": 138,
-        "ev": -0.0069,
-        "fair_ex": 0.4173,
-        "books_ex": 0.4173,
-        "n": 11
+        "ev": 0.0162,
+        "fair_ex": 0.427,
+        "books_ex": 0.427,
+        "n": 12
        }
       }
      },
      {
       "player": "Justice Hill",
       "player_anytime_td": {
-       "fair": 0.3142,
-       "n": 13,
+       "fair": 0.3154,
+       "n": 14,
        "best": {
         "book": "novig",
         "book_name": "Novig",
-        "price": 213,
-        "ev": -0.0198,
-        "fair_ex": 0.3132,
-        "books_ex": 0.3132,
-        "n": 12
+        "price": 217,
+        "ev": 0.0008,
+        "fair_ex": 0.3157,
+        "books_ex": 0.3157,
+        "n": 13
        }
       }
      },
@@ -343,10 +417,10 @@
        "best": {
         "book": "novig",
         "book_name": "Novig",
-        "price": 213,
-        "ev": -0.0206,
-        "fair_ex": 0.3129,
-        "books_ex": 0.3129,
+        "price": 217,
+        "ev": -0.0051,
+        "fair_ex": 0.3138,
+        "books_ex": 0.3138,
         "n": 13
        }
       }
@@ -354,15 +428,15 @@
      {
       "player": "Mike Gesicki",
       "player_anytime_td": {
-       "fair": 0.2613,
+       "fair": 0.2824,
        "n": 14,
        "best": {
         "book": "novig",
         "book_name": "Novig",
-        "price": 277,
-        "ev": -0.0147,
-        "fair_ex": 0.2614,
-        "books_ex": 0.2614,
+        "price": 257,
+        "ev": 0.0108,
+        "fair_ex": 0.2831,
+        "books_ex": 0.2831,
         "n": 13
        }
       }
@@ -370,15 +444,15 @@
      {
       "player": "Ja'Kobi Lane",
       "player_anytime_td": {
-       "fair": 0.2556,
+       "fair": 0.2578,
        "n": 14,
        "best": {
-        "book": "novig",
-        "book_name": "Novig",
-        "price": 292,
-        "ev": 0.0032,
-        "fair_ex": 0.2559,
-        "books_ex": 0.2559,
+        "book": "polymarket_us",
+        "book_name": "polymarket_us",
+        "price": 285,
+        "ev": -0.0075,
+        "fair_ex": 0.2578,
+        "books_ex": 0.2578,
         "n": 13
        }
       }
@@ -386,15 +460,31 @@
      {
       "player": "Mark Andrews",
       "player_anytime_td": {
-       "fair": 0.1926,
+       "fair": 0.1967,
+       "n": 14,
+       "best": {
+        "book": "polymarket_us",
+        "book_name": "polymarket_us",
+        "price": 426,
+        "ev": 0.0364,
+        "fair_ex": 0.197,
+        "books_ex": 0.197,
+        "n": 13
+       }
+      }
+     },
+     {
+      "player": "Joe Burrow",
+      "player_anytime_td": {
+       "fair": 0.1826,
        "n": 14,
        "best": {
         "book": "novig",
         "book_name": "Novig",
-        "price": 426,
-        "ev": 0.0174,
-        "fair_ex": 0.1934,
-        "books_ex": 0.1934,
+        "price": 456,
+        "ev": 0.019,
+        "fair_ex": 0.1833,
+        "books_ex": 0.1833,
         "n": 13
        }
       }
@@ -402,47 +492,31 @@
      {
       "player": "Andrei Iosivas",
       "player_anytime_td": {
-       "fair": 0.1851,
+       "fair": 0.1638,
        "n": 12,
        "best": {
         "book": "novig",
         "book_name": "Novig",
-        "price": 456,
-        "ev": 0.0458,
-        "fair_ex": 0.1881,
-        "books_ex": 0.1881,
+        "price": 506,
+        "ev": -0.0062,
+        "fair_ex": 0.164,
+        "books_ex": 0.164,
         "n": 11
-       }
-      }
-     },
-     {
-      "player": "Joe Burrow",
-      "player_anytime_td": {
-       "fair": 0.1731,
-       "n": 14,
-       "best": {
-        "book": "novig",
-        "book_name": "Novig",
-        "price": 488,
-        "ev": 0.0221,
-        "fair_ex": 0.1738,
-        "books_ex": 0.1738,
-        "n": 13
        }
       }
      },
      {
       "player": "Jack Endries",
       "player_anytime_td": {
-       "fair": 0.1424,
+       "fair": 0.1383,
        "n": 12,
        "best": {
-        "book": "novig",
-        "book_name": "Novig",
+        "book": "polymarket_us",
+        "book_name": "polymarket_us",
         "price": 614,
-        "ev": 0.0261,
-        "fair_ex": 0.1437,
-        "books_ex": 0.1437,
+        "ev": -0.0125,
+        "fair_ex": 0.1383,
+        "books_ex": 0.1383,
         "n": 11
        }
       }
@@ -450,15 +524,15 @@
      {
       "player": "Drew Sample",
       "player_anytime_td": {
-       "fair": 0.1306,
+       "fair": 0.1255,
        "n": 12,
        "best": {
         "book": "novig",
         "book_name": "Novig",
-        "price": 700,
-        "ev": 0.0684,
-        "fair_ex": 0.1336,
-        "books_ex": 0.1336,
+        "price": 733,
+        "ev": 0.0692,
+        "fair_ex": 0.1284,
+        "books_ex": 0.1284,
         "n": 11
        }
       }
@@ -466,7 +540,7 @@
     ]
    }
   ],
-  "scanned_at": "2026-12-31T16:31:57.900306+00:00",
+  "scanned_at": "2026-12-31T22:13:49.358255+00:00",
   "recent": [
    {
     "book": "novig",
@@ -6259,7 +6333,7 @@
   "by_book": {},
   "open": [],
   "board": [],
-  "scanned_at": "2026-12-31T16:31:57.900306+00:00",
+  "scanned_at": "2026-12-31T22:13:49.358255+00:00",
   "recent": []
  }
 }

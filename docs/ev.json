@@ -1,17 +1,17 @@
 {
- "updated": "2026-12-31T16:31:57.900306+00:00",
+ "updated": "2026-12-31T22:13:49.358255+00:00",
  "meta": {
   "credit_day": {
    "date": "2026-12-31",
    "start": 98384
   },
-  "credits_remaining": 98050,
+  "credits_remaining": 97503,
   "dispersion": {
    "player_points": 3.14,
    "player_rebounds": 1.3,
    "player_assists": 1.18,
    "player_threes": 1.12,
-   "player_points_rebounds_assists": 3.31,
+   "player_points_rebounds_assists": 3.33,
    "player_receptions": 1.03,
    "player_reception_yds": 16.33,
    "player_rush_yds": 13.47,
@@ -1042,14 +1042,26 @@
    },
    {
     "at": "2026-12-31T16:31:57.900306+00:00",
-    "sport": "nba",
+    "events": 9,
     "remaining": 98062,
-    "events": 9
+    "sport": "nba"
    },
    {
     "at": "2026-12-31T16:31:57.900306+00:00",
-    "sport": "nfl",
+    "events": 1,
     "remaining": 98050,
+    "sport": "nfl"
+   },
+   {
+    "at": "2026-12-31T22:13:49.358255+00:00",
+    "sport": "nba",
+    "remaining": 97515,
+    "events": 4
+   },
+   {
+    "at": "2026-12-31T22:13:49.358255+00:00",
+    "sport": "nfl",
+    "remaining": 97503,
     "events": 1
    }
   ],
@@ -1057,21 +1069,21 @@
    "closing": "2026-12-10",
    "grade": "2026-12-31",
    "morning": "2026-12-31",
-   "pretip": "2026-12-30",
+   "pretip": "2026-12-31",
    "soccer": "2026-12-31"
   }
  },
  "record": {
-  "n": 45,
+  "n": 46,
   "w": 20,
-  "l": 25,
-  "hit": 0.4444,
-  "expected_hit": 0.471,
-  "units": 0.08,
-  "roi": 0.0018,
-  "pending": 2,
-  "moved_our_way_pp": -1.57,
-  "moved_n": 11
+  "l": 26,
+  "hit": 0.4348,
+  "expected_hit": 0.4707,
+  "units": -0.92,
+  "roi": -0.02,
+  "pending": 1,
+  "moved_our_way_pp": -1.47,
+  "moved_n": 12
  },
  "ladders": [],
  "by_grade": {
@@ -1088,16 +1100,16 @@
    "moved_n": 3
   },
   "B": {
-   "n": 39,
+   "n": 40,
    "w": 18,
-   "l": 21,
-   "hit": 0.4615,
-   "expected_hit": 0.4762,
-   "units": 1.62,
-   "roi": 0.0416,
-   "pending": 2,
-   "moved_our_way_pp": -1.7,
-   "moved_n": 8
+   "l": 22,
+   "hit": 0.45,
+   "expected_hit": 0.4756,
+   "units": 0.62,
+   "roi": 0.0155,
+   "pending": 1,
+   "moved_our_way_pp": -1.56,
+   "moved_n": 9
   }
  },
  "by_kind": {
@@ -1114,16 +1126,16 @@
    "moved_n": 0
   },
   "exchange": {
-   "n": 42,
+   "n": 43,
    "w": 20,
-   "l": 22,
-   "hit": 0.4762,
-   "expected_hit": 0.4649,
-   "units": 3.08,
-   "roi": 0.0734,
-   "pending": 2,
-   "moved_our_way_pp": -1.57,
-   "moved_n": 11
+   "l": 23,
+   "hit": 0.4651,
+   "expected_hit": 0.4647,
+   "units": 2.08,
+   "roi": 0.0484,
+   "pending": 1,
+   "moved_our_way_pp": -1.47,
+   "moved_n": 12
   }
  },
  "by_app": {
@@ -1152,16 +1164,16 @@
    "moved_n": 0
   },
   "Novig": {
-   "n": 30,
+   "n": 31,
    "w": 13,
-   "l": 17,
-   "hit": 0.4333,
-   "expected_hit": 0.4854,
-   "units": -2.18,
-   "roi": -0.0726,
-   "pending": 2,
-   "moved_our_way_pp": -0.88,
-   "moved_n": 10
+   "l": 18,
+   "hit": 0.4194,
+   "expected_hit": 0.4844,
+   "units": -3.18,
+   "roi": -0.1025,
+   "pending": 1,
+   "moved_our_way_pp": -0.84,
+   "moved_n": 11
   },
   "Polymarket US": {
    "n": 2,
@@ -1190,16 +1202,16 @@
  },
  "by_sport": {
   "nba": {
-   "n": 34,
+   "n": 35,
    "w": 13,
-   "l": 21,
-   "hit": 0.3824,
-   "expected_hit": 0.4663,
-   "units": -4.63,
-   "roi": -0.1361,
-   "pending": 2,
-   "moved_our_way_pp": -1.57,
-   "moved_n": 11
+   "l": 22,
+   "hit": 0.3714,
+   "expected_hit": 0.4659,
+   "units": -5.63,
+   "roi": -0.1608,
+   "pending": 1,
+   "moved_our_way_pp": -1.47,
+   "moved_n": 12
   },
   "nfl": {
    "n": 11,
@@ -1260,8 +1272,8 @@
    "units": -0.26,
    "roi": -0.0289,
    "pending": 1,
-   "moved_our_way_pp": -0.55,
-   "moved_n": 1
+   "moved_our_way_pp": -0.49,
+   "moved_n": 2
   },
   "Pts+Reb+Ast": {
    "n": 2,
@@ -1276,14 +1288,14 @@
    "moved_n": 2
   },
   "Rebounds": {
-   "n": 12,
+   "n": 13,
    "w": 6,
-   "l": 6,
-   "hit": 0.5,
-   "expected_hit": 0.4736,
-   "units": 0.96,
-   "roi": 0.0801,
-   "pending": 1,
+   "l": 7,
+   "hit": 0.4615,
+   "expected_hit": 0.4721,
+   "units": -0.04,
+   "roi": -0.0029,
+   "pending": 0,
    "moved_our_way_pp": -0.86,
    "moved_n": 6
   },
@@ -1326,14 +1338,14 @@
  },
  "by_side": {
   "Over": {
-   "n": 32,
+   "n": 33,
    "w": 15,
-   "l": 17,
-   "hit": 0.4688,
-   "expected_hit": 0.4593,
-   "units": 2.25,
-   "roi": 0.0702,
-   "pending": 1,
+   "l": 18,
+   "hit": 0.4545,
+   "expected_hit": 0.4591,
+   "units": 1.25,
+   "roi": 0.0378,
+   "pending": 0,
    "moved_our_way_pp": -1.75,
    "moved_n": 8
   },
@@ -1346,139 +1358,40 @@
    "units": -2.17,
    "roi": -0.1665,
    "pending": 1,
-   "moved_our_way_pp": -1.09,
-   "moved_n": 3
+   "moved_our_way_pp": -0.93,
+   "moved_n": 4
   }
  },
  "open": [
   {
-   "sport": "nba",
-   "event_id": "387a0bb14c3c956ac5d8064d804c8442",
-   "game": "San Antonio Spurs @ Charlotte Hornets",
-   "start": "2026-12-31T18:10:00Z",
-   "player": "Ryan Kalkbrenner",
-   "market": "player_rebounds",
-   "stat": "Rebounds",
-   "line": 5.5,
-   "side": "Over",
-   "app": "novig",
-   "app_name": "Novig",
-   "price": 130,
-   "fair_p": 0.454,
-   "fair_odds": "+120",
-   "books": [
-    {
-     "book": "fanduel",
-     "over": 106,
-     "under": -136,
-     "p": 0.4572
-    },
-    {
-     "book": "draftkings",
-     "over": 114,
-     "under": -150,
-     "p": 0.4378
-    },
-    {
-     "book": "betrivers",
-     "over": -109,
-     "under": -124,
-     "p": 0.4851
-    },
-    {
-     "book": "bovada",
-     "over": 110,
-     "under": -145,
-     "p": 0.4459
-    },
-    {
-     "book": "betonlineag",
-     "over": 112,
-     "under": -145,
-     "p": 0.4435
-    },
-    {
-     "book": "williamhill_us",
-     "over": 108,
-     "under": -145,
-     "p": 0.4482
-    },
-    {
-     "book": "fanatics",
-     "over": 105,
-     "under": -140,
-     "p": 0.4554
-    }
-   ],
-   "size_usd": 93.19,
-   "kind": "exchange",
-   "edge": 0.0442,
-   "grade": "B",
-   "id": "387a0bb14c-Ryan Kalkbrenner-player_rebounds-5.5-Over-novig",
-   "found_at": "2026-12-31T16:31:57.900306+00:00",
-   "result": null,
    "actual": null,
-   "form": {
-    "n": 10,
-    "avg": 6.2,
-    "avg5": 5.6,
-    "hits": 5,
-    "last": [
-     7.0,
-     9.0,
-     5.0,
-     4.0,
-     3.0
-    ]
-   },
-   "why": "Sharp books make Over 5.5 about 45% (Fanduel +106, Draftkings +114, Betrivers -109). Novig pays +130 (2.30x), worth about +4% per bet at that chance. Form: averaging 5.6 over his last 5 and 6.2 over 10; over 5.5 in 5 of 10.",
-   "also": []
-  },
-  {
-   "sport": "nba",
-   "event_id": "8d621fd7ab8d2863f8d1423ea8953741",
-   "game": "Miami Heat @ Oklahoma City Thunder",
-   "start": "2027-01-01T01:10:00Z",
-   "player": "Shai Gilgeous-Alexander",
-   "market": "player_points",
-   "stat": "Points",
-   "line": 30.5,
-   "side": "Under",
    "app": "novig",
    "app_name": "Novig",
-   "price": 125,
-   "fair_p": 0.4609,
-   "fair_odds": "+117",
    "books": [
     {
      "book": "pinnacle",
      "over": -141,
-     "under": 106,
-     "p": 0.4535
+     "p": 0.4535,
+     "under": 106
     },
     {
      "book": "draftkings",
      "over": -124,
-     "under": -103,
-     "p": 0.4782
+     "p": 0.4782,
+     "under": -103
     },
     {
      "book": "bovada",
      "over": -125,
-     "under": -105,
-     "p": 0.4797
+     "p": 0.4797,
+     "under": -105
     }
    ],
-   "size_usd": 1172.82,
-   "kind": "exchange",
    "edge": 0.0371,
-   "grade": "B",
-   "id": "8d621fd7ab-Shai Gilgeous-Alexander-player_points-30.5-Under-novig",
-   "found_at": "2026-12-31T16:31:57.900306+00:00",
-   "result": null,
-   "actual": null,
+   "event_id": "8d621fd7ab8d2863f8d1423ea8953741",
+   "fair_odds": "+117",
+   "fair_p": 0.4609,
    "form": {
-    "n": 10,
     "avg": 29.0,
     "avg5": 32.6,
     "hits": 5,
@@ -1488,13 +1401,114 @@
      20.0,
      38.0,
      40.0
-    ]
+    ],
+    "n": 10
    },
+   "found_at": "2026-12-31T16:31:57.900306+00:00",
+   "game": "Miami Heat @ Oklahoma City Thunder",
+   "grade": "B",
+   "id": "8d621fd7ab-Shai Gilgeous-Alexander-player_points-30.5-Under-novig",
+   "kind": "exchange",
+   "line": 30.5,
+   "market": "player_points",
+   "player": "Shai Gilgeous-Alexander",
+   "price": 125,
+   "result": null,
+   "side": "Under",
+   "size_usd": 1172.82,
+   "sport": "nba",
+   "start": "2027-01-01T01:10:00Z",
+   "stat": "Points",
    "why": "Sharp books make Under 30.5 about 46% (Pinnacle +106, Draftkings -103, Bovada -105). Novig pays +125 (2.25x), worth about +4% per bet at that chance. Form: averaging 32.6 over his last 5 and 29 over 10; under 30.5 in 5 of 10.",
+   "fair_now": 0.4566,
+   "fair_now_at": "2026-12-31T22:13:49.358255+00:00",
    "also": []
   }
  ],
  "recent": [
+  {
+   "actual": 2.0,
+   "app": "novig",
+   "app_name": "Novig",
+   "books": [
+    {
+     "book": "fanduel",
+     "over": 106,
+     "p": 0.4572,
+     "under": -136
+    },
+    {
+     "book": "draftkings",
+     "over": 114,
+     "p": 0.4378,
+     "under": -150
+    },
+    {
+     "book": "betrivers",
+     "over": -109,
+     "p": 0.4851,
+     "under": -124
+    },
+    {
+     "book": "bovada",
+     "over": 110,
+     "p": 0.4459,
+     "under": -145
+    },
+    {
+     "book": "betonlineag",
+     "over": 112,
+     "p": 0.4435,
+     "under": -145
+    },
+    {
+     "book": "williamhill_us",
+     "over": 108,
+     "p": 0.4482,
+     "under": -145
+    },
+    {
+     "book": "fanatics",
+     "over": 105,
+     "p": 0.4554,
+     "under": -140
+    }
+   ],
+   "edge": 0.0442,
+   "event_id": "387a0bb14c3c956ac5d8064d804c8442",
+   "fair_odds": "+120",
+   "fair_p": 0.454,
+   "form": {
+    "avg": 6.2,
+    "avg5": 5.6,
+    "hits": 5,
+    "last": [
+     7.0,
+     9.0,
+     5.0,
+     4.0,
+     3.0
+    ],
+    "n": 10
+   },
+   "found_at": "2026-12-31T16:31:57.900306+00:00",
+   "game": "San Antonio Spurs @ Charlotte Hornets",
+   "grade": "B",
+   "id": "387a0bb14c-Ryan Kalkbrenner-player_rebounds-5.5-Over-novig",
+   "kind": "exchange",
+   "line": 5.5,
+   "market": "player_rebounds",
+   "player": "Ryan Kalkbrenner",
+   "price": 130,
+   "result": "LOSS",
+   "side": "Over",
+   "size_usd": 93.19,
+   "sport": "nba",
+   "start": "2026-12-31T18:10:00Z",
+   "stat": "Rebounds",
+   "why": "Sharp books make Over 5.5 about 45% (Fanduel +106, Draftkings +114, Betrivers -109). Novig pays +130 (2.30x), worth about +4% per bet at that chance. Form: averaging 5.6 over his last 5 and 6.2 over 10; over 5.5 in 5 of 10.",
+   "also": []
+  },
   {
    "actual": 2.0,
    "app": "kalshi",
