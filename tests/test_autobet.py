@@ -263,3 +263,19 @@ def test_shadow_bets_everything_but_never_orders():
     sm = autobet.shadow_summary(log)
     assert sm["all"]["w"] == 1 and sm["all"]["bets"] == 1 and sm["all"]["full_fills"] == 0 and "nba" in sm["by_sport"]
     assert autobet.shadow_bet(pick(id="p8"), MKT, {**CFG}, log, NOW, q()) is None    # off unless enabled
+
+
+def test_soccer_markets_of_one_game_are_not_mixed_up():
+    # Dec 30: "Liverpool to win" and "Draw" share cid[:10] and idx 0; the live
+    # bet was graded with the Draw's LOSS though Liverpool won
+    b = {"pick_id": "0x02c52166-0-1798662020", "pick": "Liverpool FC to win", "filled": 23, "cost": 8.74,
+         "fees": 0.38, "result": None, "pnl": None, "mode": "live"}
+    book = [{"id": "0x02c52166-0-1798662041", "pick": "Liverpool FC to win", "result": "WIN"},
+            {"id": "0x02c52166-0-1798662349", "pick": "Draw", "result": "LOSS"}]
+    assert autobet.grade([b], book) == 1
+    assert b["result"] == "WIN" and b["pnl"] == round(23 - 8.74 - 0.38, 2)
+    # a Draw pick on the same game is a different bet, not a duplicate
+    draw = pick(id="0x02c52166-0-1798662349", pick="Draw")
+    assert not autobet.same_side(b["pick_id"], b["pick"], draw["id"], draw["pick"])
+    again = pick(id="0x02c52166-0-1798662999", pick="Liverpool FC to win")
+    assert autobet.maybe_bet(again, MKT, CFG, [b], None, NOW, q()) is None

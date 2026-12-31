@@ -178,13 +178,22 @@ def side_key(pick_id: str) -> str:
     return "-".join(parts[:2]) if len(parts) == 3 else str(pick_id)
 
 
+def same_side(a_id: str, a_pick, b_id: str, b_pick) -> bool:
+    """Same market side. cid[:10] is shared by every market of one soccer game
+    (home / draw / away), so with idx alone "Liverpool to win" and "Draw" look
+    the same: also require the same pick text when both have it."""
+    if a_id == b_id:
+        return True
+    return side_key(a_id) == side_key(b_id) and (not a_pick or not b_pick or a_pick == b_pick)
+
+
 def maybe_bet(pick: dict, market: dict | None, cfg: dict, log_: list, client: "Kalshi | None",
               now: datetime | None = None, quote_fn=None) -> dict | None:
     """Bet (or practice-bet) one pick. Returns the log entry, or None if skipped silently."""
     a = cfg.get("autobet") or {}
     if not a.get("enabled") or not market:
         return None
-    if any(b["pick_id"] == pick["id"] or side_key(b["pick_id"]) == side_key(pick["id"]) for b in log_):
+    if any(same_side(b["pick_id"], b.get("pick"), pick["id"], pick.get("pick")) for b in log_):
         return None
     why = eligible(pick, cfg)
     if why:
@@ -259,7 +268,7 @@ def shadow_bet(pick: dict, market: dict | None, cfg: dict, log_: list, now: date
     sh = cfg.get("shadow") or {}
     if not sh.get("enabled") or not market:
         return None
-    if any(b["pick_id"] == pick["id"] or side_key(b["pick_id"]) == side_key(pick["id"]) for b in log_):
+    if any(same_side(b["pick_id"], b.get("pick"), pick["id"], pick.get("pick")) for b in log_):
         return None
     now = now or datetime.now(timezone.utc)
     a = cfg.get("autobet") or {}
@@ -314,12 +323,15 @@ def shadow_summary(log_: list) -> dict:
 def grade(log_: list, book: list) -> int:
     """Settle bets from the in-game pick results."""
     res = {e["id"]: e.get("result") for e in book}
-    by_side = {side_key(e["id"]): e.get("result") for e in book}
     n = 0
     for b in log_:
         if b.get("result") is not None or not b.get("filled"):
             continue
-        r = res.get(b["pick_id"]) if b["pick_id"] in res else by_side.get(side_key(b["pick_id"]))
+        if b["pick_id"] in res:
+            r = res[b["pick_id"]]
+        else:
+            r = next((e.get("result") for e in reversed(book)
+                      if same_side(e["id"], e.get("pick"), b["pick_id"], b.get("pick"))), None)
         if r not in ("WIN", "LOSS", "VOID"):
             continue
         b["result"] = r
