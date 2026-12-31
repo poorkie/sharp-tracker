@@ -611,7 +611,7 @@
        "dec": 1.0811,
        "fair": 0.9134,
        "ev": -0.0125,
-       "result": null
+       "result": "LOSS"
       },
       {
        "event_id": "175001708f68b45d10385cec622aacab",
@@ -646,7 +646,7 @@
      "stake": 100.0,
      "placed_at": "2026-12-31T13:01:43.191664+00:00",
      "to_win": 186.53,
-     "result": null,
+     "result": "LOSS",
      "lock_at": "2026-12-31T18:40:00+00:00",
      "swaps": 1,
      "swapped_at": "2026-12-31T14:01:55.455333+00:00",
@@ -654,7 +654,10 @@
       "label": "Old Dominion Monarchs to win + UNC Wilmington Seahawks to win + Tennessee St Tigers to win",
       "price": -117,
       "fair": 0.518
-     }
+     },
+     "graded_at": "2026-12-31T22:51:46.786893+00:00",
+     "mult": 0.0,
+     "pnl": -100.0
     }
    ],
    "status": "climbing",
@@ -937,5 +940,5 @@
    "ev": -0.0286
   }
  ],
- "last_grade_try": "2026-12-31T22:15:04.918526+00:00"
+ "last_grade_try": "2026-12-31T22:51:46.786893+00:00"
 }
