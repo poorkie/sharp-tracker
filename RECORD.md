@@ -33,7 +33,7 @@ Updated 2026-12-31 22:17 UTC. Every alert is logged at the price when it fired a
 | 2026-12-31 20:50 | NBA | [Nets -5.5: Nets vs. Kings](https://polymarket.com/event/nba-bkn-sac-2026-12-31) | 0.48 | 0.48 | – | 3 / $2,571 | pending |
 | 2026-12-31 20:40 | NBA | [Timberwolves +2.5: Nuggets vs. Timberwolves](https://polymarket.com/event/nba-den-min-2026-12-31) | 0.52 | 0.52 | – | 3 / $5,611 | pending |
 | 2026-12-31 20:10 | NBA | [Knicks: Knicks vs. Suns](https://polymarket.com/event/nba-nyk-phx-2026-12-31) | 0.47 | 0.46 | 55% | 8 / $29,177 | pending |
-| 2026-12-31 20:10 | NBA | [Suns +2.5: Knicks vs. Suns](https://polymarket.com/event/nba-nyk-phx-2026-12-31) | 0.57 | 0.59 | – | 3 / $7,115 | pending |
+| 2026-12-31 20:10 | NBA | [Suns +2.5: Knicks vs. Suns](https://polymarket.com/event/nba-nyk-phx-2026-12-31) | 0.57 | 0.60 | – | 3 / $7,115 | pending |
 | 2026-12-31 19:50 | NHL | [St. Louis Blues: St. Louis Blues vs. Vegas Golden Knights](https://polymarket.com/event/nhl-stl-las-2026-12-31) | 0.39 | 0.39 | 40% | 5 / $6,281 | pending |
 | 2026-12-31 19:20 | NBA | [Over 229.5: Clippers vs. Cavaliers](https://polymarket.com/event/nba-lac-cle-2026-12-31) | 0.48 | 0.54 | – | 3 / $11,009 | pending |
 | 2026-12-31 19:00 | NBA | [Over 231.5: Bucks vs. Hawks](https://polymarket.com/event/nba-mil-atl-2026-12-31) | 0.42 | 0.42 | – | 3 / $5,914 | pending |
