@@ -35835,6 +35835,9 @@
   }
  },
  {
+  "a_at": "2026-12-31T00:46:43.885016+00:00",
+  "a_elites": 3,
+  "a_price": 0.73,
   "alerted_at": "2026-12-31T00:41:39.854681+00:00",
   "cid": "0x01605fa4939487f523b1406007b2a70d8e000000000000000000000000000000",
   "delay_s": 194,
@@ -35842,14 +35845,16 @@
   "elite_price": 0.71,
   "elite_roi": 0.2942,
   "elite_ts": "2026-12-31T00:38:25+00:00",
-  "elite_usd": 627.5,
+  "elite_usd": 1558.5,
   "elite_wallets": [
-   "0x2dedc0cd5189460fcb3bcd18f0de10fb75ace107"
+   "0x2dedc0cd5189460fcb3bcd18f0de10fb75ace107",
+   "0x7c1ee865a785de4c00ee90ed86a38489fb8bbab3",
+   "0xebe6d42fbbd15b89ef9af70e459dd05e20679278"
   ],
   "event_title": "Wizards vs. Raptors",
   "fill_price": 0.7,
   "fill_usd_available": 2400.32,
-  "grade": "B",
+  "grade": "A",
   "id": "0x01605fa4-1-1798677699",
   "idx": 1,
   "market_type": "moneyline",
@@ -35878,6 +35883,53 @@
     "side": 1,
     "status": "ok",
     "url": "https://polymarket.us/event/nba-was-tor-2026-12-30"
+   }
+  }
+ },
+ {
+  "alerted_at": "2026-12-31T00:46:43.885016+00:00",
+  "cid": "0x0171c24270afcf13036622f02f93c47c95000000000000000000000000000000",
+  "delay_s": 186,
+  "elite_n": 1246,
+  "elite_price": 0.69,
+  "elite_roi": 0.169,
+  "elite_ts": "2026-12-31T00:43:37+00:00",
+  "elite_usd": 1000.0,
+  "elite_wallets": [
+   "0x4f29e103339919c4baaea2a60195cf1c8bb27a7e"
+  ],
+  "event_title": "Buffalo Sabres vs. Florida Panthers",
+  "fill_price": 0.71,
+  "fill_usd_available": 5174.42,
+  "grade": "B",
+  "id": "0x0171c242-0-1798678003",
+  "idx": 0,
+  "market_type": "moneyline",
+  "pick": "Buffalo Sabres",
+  "pnl_100": null,
+  "result": null,
+  "source": "live",
+  "sport": "nhl",
+  "url": "https://polymarket.com/event/nhl-buf-fla-2026-12-30",
+  "venues": {
+   "kalshi": {
+    "ask": 0.71,
+    "ask_size": 7466.85,
+    "fee": 0.0144,
+    "status": "ok",
+    "team": "Buffalo",
+    "ticker": "KXNHLGAME-26DEC30BUFFLA-BUF",
+    "url": "https://kalshi.com/markets/kxnhlgame"
+   },
+   "pmus": {
+    "ask": 0.7,
+    "fee": 0.0199,
+    "market": "aec-nhl-buf-fla-2026-12-30",
+    "raw_ask": 0.7,
+    "raw_bid": 0.69,
+    "side": 0,
+    "status": "ok",
+    "url": "https://polymarket.us/event/nhl-buf-fla-2026-12-30"
    }
   }
  }
