@@ -1,41 +1,41 @@
 # Sharp Tracker: graded record
 
-Updated 2026-12-31 03:10 UTC. Every alert is logged at the price when it fired and graded automatically, losses included. CLV = price at game start minus alert price; consistently positive CLV is the strongest sign of real edge.
+Updated 2026-12-31 03:20 UTC. Every alert is logged at the price when it fired and graded automatically, losses included. CLV = price at game start minus alert price; consistently positive CLV is the strongest sign of real edge.
 
 ## Overall
 | | Record | Units ($100 = 1u) | ROI | Avg CLV | Beat close | Pending |
 |---|---|---|---|---|---|---|
-| All alerts | 200-186 | -6.96u | -1.8% | -0.0¢ | 35% | 17 |
+| All alerts | 202-187 | -5.47u | -1.4% | -0.0¢ | 35% | 14 |
 
 ## By signal
 | | Record | Units ($100 = 1u) | ROI | Avg CLV | Beat close | Pending |
 |---|---|---|---|---|---|---|
 | CONSENSUS | 5-5 | -1.90u | -19.0% | +0.4¢ | 30% | 0 |
 | ELITE | 0-3 | -3.00u | -100.0% | -1.3¢ | 33% | 0 |
-| ELITE_CONSENSUS | 195-178 | -2.06u | -0.5% | -0.0¢ | 35% | 17 |
+| ELITE_CONSENSUS | 197-179 | -0.57u | -0.1% | -0.0¢ | 35% | 14 |
 
 ## By sport
 | | Record | Units ($100 = 1u) | ROI | Avg CLV | Beat close | Pending |
 |---|---|---|---|---|---|---|
 | ATP | 1-0 | +0.96u | +96.1% | +2.2¢ | 50% | 0 |
-| CBB | 4-4 | -0.91u | -11.3% | +0.8¢ | 25% | 5 |
+| CBB | 6-4 | +1.58u | +15.8% | +1.0¢ | 30% | 3 |
 | CFB | 1-0 | +1.60u | +159.7% | +4.0¢ | 100% | 0 |
 | DOTA2 | 1-4 | -3.54u | -70.8% | -0.2¢ | 0% | 0 |
 | EPL | 22-17 | -1.50u | -3.8% | -0.1¢ | 31% | 0 |
 | NBA | 116-99 | +9.44u | +4.4% | -0.0¢ | 42% | 10 |
 | NFL | 32-38 | -10.57u | -15.1% | -0.1¢ | 30% | 0 |
-| NHL | 23-24 | -2.44u | -5.2% | -0.5¢ | 15% | 2 |
+| NHL | 23-25 | -3.44u | -7.2% | -0.5¢ | 15% | 1 |
 
 ## Last 50 alerts
 | Alerted (UTC) | Sport | Pick | Entry | Close | Books fair | Sharps | Result |
 |---|---|---|---|---|---|---|---|
 | 2026-12-31 01:40 | NHL | [Over 6.5: Seattle Kraken vs. Vancouver Canucks](https://polymarket.com/event/nhl-sea-van-2026-12-30) | 0.52 | 0.49 | – | 4 / $3,033 | pending |
 | 2026-12-30 23:20 | CBB | [Under 157.5: South Florida Bulls vs. Tulsa Golden Hurricane](https://polymarket.com/event/cbb-sfl-tulsa-2026-12-30) | 0.47 | 0.44 | – | 3 / $3,056 | pending |
-| 2026-12-30 23:10 | NHL | [Under 6.5: Buffalo Sabres vs. Florida Panthers](https://polymarket.com/event/nhl-buf-fla-2026-12-30) | 0.49 | 0.48 | – | 4 / $4,990 | pending |
+| 2026-12-30 23:10 | NHL | [Under 6.5: Buffalo Sabres vs. Florida Panthers](https://polymarket.com/event/nhl-buf-fla-2026-12-30) | 0.49 | 0.48 | – | 4 / $4,990 | LOSS (-100) |
 | 2026-12-30 23:00 | NBA | [Raptors: Wizards vs. Raptors](https://polymarket.com/event/nba-was-tor-2026-12-30) | 0.71 | 0.71 | 72% | 8 / $22,337 | pending |
-| 2026-12-30 22:40 | CBB | [Providence Friars: St. John's Red Storm vs. Providence Friars](https://polymarket.com/event/cbb-stjohn-prov-2026-12-30) | 0.41 | 0.41 | 42% | 3 / $2,132 | pending |
+| 2026-12-30 22:40 | CBB | [Providence Friars: St. John's Red Storm vs. Providence Friars](https://polymarket.com/event/cbb-stjohn-prov-2026-12-30) | 0.41 | 0.41 | 42% | 3 / $2,132 | WIN (+147) |
 | 2026-12-30 22:00 | NBA | [Pistons: Pelicans vs. Pistons](https://polymarket.com/event/nba-nop-det-2026-12-30) | 0.77 | 0.80 | 77% | 7 / $13,737 | WIN (+31) |
-| 2026-12-30 21:50 | CBB | [Providence Friars +3.5: St. John's Red Storm vs. Providence Friars](https://polymarket.com/event/cbb-stjohn-prov-2026-12-30) | 0.49 | 0.54 | – | 5 / $2,090 | pending |
+| 2026-12-30 21:50 | CBB | [Providence Friars +3.5: St. John's Red Storm vs. Providence Friars](https://polymarket.com/event/cbb-stjohn-prov-2026-12-30) | 0.49 | 0.54 | – | 5 / $2,090 | WIN (+102) |
 | 2026-12-30 21:40 | NBA | [Pelicans +9.5: Pelicans vs. Pistons](https://polymarket.com/event/nba-nop-det-2026-12-30) | 0.48 | 0.48 | – | 5 / $3,723 | LOSS (-100) |
 | 2026-12-30 20:50 | NBA | [Over 225.5: Knicks vs. Jazz](https://polymarket.com/event/nba-nyk-uta-2026-12-30) | 0.48 | 0.47 | – | 4 / $3,156 | pending |
 | 2026-12-30 20:50 | NHL | [Under 5.5: Washington Capitals vs. New York Islanders](https://polymarket.com/event/nhl-wsh-nyi-2026-12-30) | 0.45 | 0.45 | – | 3 / $2,742 | LOSS (-100) |
