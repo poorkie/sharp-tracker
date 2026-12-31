@@ -101,6 +101,8 @@ footer{color:var(--dim);font-size:12px;margin-top:40px;border-top:1px solid var(
 }
 #climbparlay-hist td:first-child{white-space:normal;min-width:260px}
 @media (max-width:700px){#climbparlay-hist td:not(:first-child),#climbparlay-hist th:not(:first-child){display:none}#climbparlay-hist td:first-child{min-width:0}}
+#xev-recent td:first-child{white-space:normal;min-width:260px}
+@media (max-width:700px){#xev-recent td:not(:first-child),#xev-recent th:not(:first-child){display:none}#xev-recent td:first-child{min-width:0}}
 </style>
 </head>
 <body>
@@ -137,6 +139,7 @@ footer{color:var(--dim);font-size:12px;margin-top:40px;border-top:1px solid var(
     <div class="stats" id="xev-stats"></div>
     <h2>Edges right now</h2>
     <div class="cards" id="xev-now"></div>
+    <h2>Record by price</h2><div class="tw"><table id="xev-price"></table></div>
     <h2>Record by edge size</h2><div class="tw"><table id="xev-edge"></table></div>
     <h2>Record by app</h2><div class="tw"><table id="xev-book"></table></div>
     <h2>Record by sport</h2><div class="tw"><table id="xev-sport"></table></div>
@@ -792,11 +795,12 @@ function renderXEV(X) {
       <div class="why">${esc(e.game)} · ${mk[e.market] || e.market} · Pinnacle fair ${(e.fair * 100).toFixed(1)}%</div></div></div>`).join("") ||
     `<div class="empty"><b>No edges right now</b>Nothing on Novig, Polymarket US or Kalshi beats Pinnacle by 2%+ at the last check.</div>`;
   const tbl = (el, G, name) => { $(el).innerHTML = `<tr><th>${name}</th><th>Bets</th><th>Record</th><th>Profit</th><th>ROI</th><th>Expected wins</th><th>Pending</th></tr>` +
-    (Object.entries(G || {}).map(([k, r]) => `<tr><td>${esc(SPORT_LBL[k] || mk[k] || k)}</td><td>${r.n}</td><td>${r.w}-${r.l}</td><td class="${sign(r.profit)}">${pm(r.profit)}</td>
+    (Object.entries(G || {}).map(([k, r]) => `<tr><td>${esc(SPORT_LBL[k] || mk[k] || k.replace(/^\d /, ""))}</td><td>${r.n}</td><td>${r.w}-${r.l}</td><td class="${sign(r.profit)}">${pm(r.profit)}</td>
       <td class="${sign(r.roi)}">${r.n ? pctS(r.roi) : "–"}</td><td>${r.expected_w}</td><td>${r.pending}</td></tr>`).join("") || `<tr><td colspan="7" class="mute">Nothing graded yet.</td></tr>`); };
-  tbl("#xev-edge", X.by_edge, "Edge"); tbl("#xev-book", X.by_book, "App"); tbl("#xev-sport", X.by_sport, "Sport"); tbl("#xev-mkt", X.by_market, "Bet type");
+  tbl("#xev-price", X.by_price, "Price"); tbl("#xev-edge", X.by_edge, "Edge"); tbl("#xev-book", X.by_book, "App"); tbl("#xev-sport", X.by_sport, "Sport"); tbl("#xev-mkt", X.by_market, "Bet type");
   $("#xev-recent").innerHTML = `<tr><th>Bet</th><th>App / price</th><th>Edge</th><th>Result</th><th>Profit</th></tr>` +
-    ((X.recent || []).map(e => `<tr><td>${sportTag(e.sport_key)}${esc(e.label)}<br><span class="mute">${esc(e.game)} · ${when(e.start)}</span></td>
+    ((X.recent || []).map(e => `<tr><td>${sportTag(e.sport_key)}${esc(e.label)} <b>${am(e.price)}</b><br><span class="mute">${esc(e.game)} · ${when(e.start)}</span>
+      <div style="margin-top:4px;font-size:13px"><b class="${e.result === "WIN" ? "pos" : e.result === "LOSS" ? "neg" : "mute"}">${e.result} ${pm(e.pnl)}</b><span class="mute"> · ${esc(e.book_name)} ${am(e.price)} · </span><span class="pos">EV ${pctS(e.ev)}</span></div></td>
       <td>${esc(e.book_name)} ${am(e.price)}</td><td>${pctS(e.ev)}</td><td><span class="res ${e.result}">${e.result}</span></td>
       <td class="${sign(e.pnl)}">${pm(e.pnl)}</td></tr>`).join("") || `<tr><td colspan="5" class="mute">Nothing graded yet.</td></tr>`);
 }

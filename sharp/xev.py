@@ -104,10 +104,12 @@ def summary(rows: list[dict]) -> dict:
 def site_data(book: list, state: dict, now: datetime) -> dict:
     group = lambda key: {k: summary([e for e in book if key(e) == k]) for k in sorted({key(e) for e in book})}
     band = lambda e: "+2-3%" if e["ev"] < 0.03 else "+3-5%" if e["ev"] < 0.05 else "+5% or more"
+    pband = lambda e: ("1 Favorite (-101 or shorter)" if e["price"] < 0 else "2 +100 to +149" if e["price"] < 150
+                       else "3 +150 to +249" if e["price"] < 250 else "4 +250 or longer")
     return {"updated": now.isoformat(), "last_look": state.get("last_look"), "min_ev": MIN_EV, "stake": STAKE,
             "record": summary(book), "by_book": group(lambda e: e["book_name"]),
             "by_sport": group(lambda e: e["sport_key"]), "by_market": group(lambda e: e["market"]),
-            "by_edge": group(band),
+            "by_edge": group(band), "by_price": group(pband),
             "open": sorted([e for e in book if e["result"] is None and e["start"] > now.isoformat()], key=lambda e: -e["ev"]),
             "now": state.get("now") or [],
             "recent": sorted([e for e in book if e.get("result")], key=lambda e: e["start"], reverse=True)[:80]}
