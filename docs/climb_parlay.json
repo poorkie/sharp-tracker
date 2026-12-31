@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T14:01:55.455333+00:00",
+ "updated": "2026-12-31T20:23:29.569016+00:00",
  "mode": "parlay",
  "start": 10.0,
  "goals": [
@@ -161,7 +161,7 @@
       "dec": 1.25,
       "fair": 0.7907,
       "ev": -0.0117,
-      "result": null
+      "result": "LOSS"
      },
      {
       "event_id": "6c594a435c0f1511508e48aa3e23bc1a",
@@ -196,9 +196,12 @@
     "stake": 100.0,
     "to_win": 185.1,
     "placed_at": "2026-12-31T13:01:43.191664+00:00",
-    "result": null,
+    "result": "LOSS",
     "lock_at": "2026-12-31T17:30:00+00:00",
-    "swaps": 0
+    "swaps": 0,
+    "graded_at": "2026-12-31T20:23:29.569016+00:00",
+    "mult": 0.0,
+    "pnl": -100.0
    }
   ],
   "status": "climbing",
@@ -710,9 +713,9 @@
  ],
  "stats": {
   "climbs": 4,
-  "steps_graded": 10,
+  "steps_graded": 11,
   "step_wins": 5,
-  "expected_wins": 5.0,
+  "expected_wins": 5.5,
   "spent": 50.0,
   "reached": {
    "$100": 0,
@@ -906,72 +909,77 @@
  ],
  "flat": {
   "stake": 100,
-  "tickets": 10,
+  "tickets": 11,
   "w": 5,
-  "l": 5,
+  "l": 6,
   "push": 0,
-  "profit": 60.7,
-  "roi": 0.0607,
-  "expected_w": 5.0,
-  "riding": {
-   "legs": [
-    {
-     "event_id": "585deb2b0a8024a5720abcaec350c64c",
-     "sport_key": "basketball_ncaab",
-     "game": "Troy Trojans @ Appalachian St Mountaineers",
-     "home": "Appalachian St Mountaineers",
-     "away": "Troy Trojans",
-     "start": "2026-12-31T18:00:00Z",
-     "market": "h2h",
-     "name": "Appalachian St Mountaineers",
-     "point": null,
-     "label": "Appalachian St Mountaineers to win",
-     "book": "novig",
-     "book_name": "Novig",
-     "price": -400,
-     "dec": 1.25,
-     "fair": 0.7907,
-     "ev": -0.0117,
-     "result": null
-    },
-    {
-     "event_id": "6c594a435c0f1511508e48aa3e23bc1a",
-     "sport_key": "basketball_ncaab",
-     "game": "Southern Utah Thunderbirds @ Eastern Washington Eagles",
-     "home": "Eastern Washington Eagles",
-     "away": "Southern Utah Thunderbirds",
-     "start": "2026-12-31T22:00:00Z",
-     "market": "h2h",
-     "name": "Eastern Washington Eagles",
-     "point": null,
-     "label": "Eastern Washington Eagles to win",
-     "book": "novig",
-     "book_name": "Novig",
-     "price": -208,
-     "dec": 1.4808,
-     "fair": 0.6812,
-     "ev": 0.0087,
-     "result": null
-    }
-   ],
-   "label": "Appalachian St Mountaineers to win + Eastern Washington Eagles to win",
-   "game": "Troy Trojans @ Appalachian St Mountaineers / Southern Utah Thunderbirds @ Eastern Washington Eagles",
-   "start": "2026-12-31T22:00:00Z",
-   "first_start": "2026-12-31T18:00:00Z",
-   "dec": 1.851,
-   "price": -118,
-   "fair": 0.5386,
-   "ev": -0.0031,
-   "book_name": "Novig",
-   "rollable": true,
-   "stake": 100.0,
-   "to_win": 185.1,
-   "placed_at": "2026-12-31T13:01:43.191664+00:00",
-   "result": null,
-   "lock_at": "2026-12-31T17:30:00+00:00",
-   "swaps": 0
-  },
+  "profit": -39.3,
+  "roi": -0.0357,
+  "expected_w": 5.5,
+  "riding": null,
   "recent": [
+   {
+    "legs": [
+     {
+      "event_id": "585deb2b0a8024a5720abcaec350c64c",
+      "sport_key": "basketball_ncaab",
+      "game": "Troy Trojans @ Appalachian St Mountaineers",
+      "home": "Appalachian St Mountaineers",
+      "away": "Troy Trojans",
+      "start": "2026-12-31T18:00:00Z",
+      "market": "h2h",
+      "name": "Appalachian St Mountaineers",
+      "point": null,
+      "label": "Appalachian St Mountaineers to win",
+      "book": "novig",
+      "book_name": "Novig",
+      "price": -400,
+      "dec": 1.25,
+      "fair": 0.7907,
+      "ev": -0.0117,
+      "result": "LOSS"
+     },
+     {
+      "event_id": "6c594a435c0f1511508e48aa3e23bc1a",
+      "sport_key": "basketball_ncaab",
+      "game": "Southern Utah Thunderbirds @ Eastern Washington Eagles",
+      "home": "Eastern Washington Eagles",
+      "away": "Southern Utah Thunderbirds",
+      "start": "2026-12-31T22:00:00Z",
+      "market": "h2h",
+      "name": "Eastern Washington Eagles",
+      "point": null,
+      "label": "Eastern Washington Eagles to win",
+      "book": "novig",
+      "book_name": "Novig",
+      "price": -208,
+      "dec": 1.4808,
+      "fair": 0.6812,
+      "ev": 0.0087,
+      "result": null
+     }
+    ],
+    "label": "Appalachian St Mountaineers to win + Eastern Washington Eagles to win",
+    "game": "Troy Trojans @ Appalachian St Mountaineers / Southern Utah Thunderbirds @ Eastern Washington Eagles",
+    "start": "2026-12-31T22:00:00Z",
+    "first_start": "2026-12-31T18:00:00Z",
+    "dec": 1.851,
+    "price": -118,
+    "fair": 0.5386,
+    "ev": -0.0031,
+    "book_name": "Novig",
+    "rollable": true,
+    "stake": 100.0,
+    "to_win": 185.1,
+    "placed_at": "2026-12-31T13:01:43.191664+00:00",
+    "result": "LOSS",
+    "lock_at": "2026-12-31T17:30:00+00:00",
+    "swaps": 0,
+    "graded_at": "2026-12-31T20:23:29.569016+00:00",
+    "mult": 0.0,
+    "pnl": -100.0,
+    "flat_pnl": -100
+   },
    {
     "legs": [
      {

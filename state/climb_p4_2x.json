@@ -627,7 +627,7 @@
        "dec": 1.266,
        "fair": 0.7712,
        "ev": -0.0236,
-       "result": null
+       "result": "LOSS"
       },
       {
        "event_id": "263f3330353075c54ec4819e0e756f02",
@@ -700,7 +700,7 @@
      "stake": 100.0,
      "placed_at": "2026-12-31T13:01:43.191664+00:00",
      "to_win": 187.84,
-     "result": null,
+     "result": "LOSS",
      "lock_at": "2026-12-31T17:30:00+00:00",
      "swaps": 1,
      "swapped_at": "2026-12-31T14:01:55.455333+00:00",
@@ -708,7 +708,10 @@
       "label": "Old Dominion Monarchs to win + William & Mary Tribe to win + Wichita St Shockers to win + Los Angeles Lakers to win",
       "price": -110,
       "fair": 0.4789
-     }
+     },
+     "graded_at": "2026-12-31T20:23:29.569016+00:00",
+     "mult": 0.0,
+     "pnl": -100.0
     }
    ],
    "status": "climbing",
@@ -991,5 +994,5 @@
    "ev": -0.0286
   }
  ],
- "last_grade_try": "2026-12-31T05:01:46.262139+00:00"
+ "last_grade_try": "2026-12-31T20:23:29.569016+00:00"
 }
