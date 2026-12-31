@@ -1,18 +1,18 @@
 # Sharp Tracker: graded record
 
-Updated 2026-12-31 21:50 UTC. Every alert is logged at the price when it fired and graded automatically, losses included. CLV = price at game start minus alert price; consistently positive CLV is the strongest sign of real edge.
+Updated 2026-12-31 22:00 UTC. Every alert is logged at the price when it fired and graded automatically, losses included. CLV = price at game start minus alert price; consistently positive CLV is the strongest sign of real edge.
 
 ## Overall
 | | Record | Units ($100 = 1u) | ROI | Avg CLV | Beat close | Pending |
 |---|---|---|---|---|---|---|
-| All alerts | 209-194 | -6.94u | -1.7% | -0.1¢ | 34% | 21 |
+| All alerts | 209-195 | -7.94u | -2.0% | -0.1¢ | 34% | 20 |
 
 ## By signal
 | | Record | Units ($100 = 1u) | ROI | Avg CLV | Beat close | Pending |
 |---|---|---|---|---|---|---|
 | CONSENSUS | 5-5 | -1.90u | -19.0% | +0.4¢ | 30% | 0 |
 | ELITE | 0-3 | -3.00u | -100.0% | -1.3¢ | 33% | 0 |
-| ELITE_CONSENSUS | 204-186 | -2.04u | -0.5% | -0.1¢ | 34% | 21 |
+| ELITE_CONSENSUS | 204-187 | -3.04u | -0.8% | -0.1¢ | 34% | 20 |
 
 ## By sport
 | | Record | Units ($100 = 1u) | ROI | Avg CLV | Beat close | Pending |
@@ -24,13 +24,13 @@ Updated 2026-12-31 21:50 UTC. Every alert is logged at the price when it fired a
 | EPL | 22-17 | -1.50u | -3.8% | -0.1¢ | 31% | 0 |
 | NBA | 121-104 | +8.49u | +3.8% | -0.1¢ | 41% | 15 |
 | NFL | 32-38 | -10.57u | -15.1% | -0.1¢ | 30% | 0 |
-| NHL | 23-26 | -4.44u | -9.1% | -0.5¢ | 14% | 4 |
+| NHL | 23-27 | -5.44u | -10.9% | -0.5¢ | 14% | 3 |
 
 ## Last 50 alerts
 | Alerted (UTC) | Sport | Pick | Entry | Close | Books fair | Sharps | Result |
 |---|---|---|---|---|---|---|---|
 | 2026-12-31 21:30 | NBA | [Under 222.5: Nets vs. Kings](https://polymarket.com/event/nba-bkn-sac-2026-12-31) | 0.46 | 0.46 | – | 4 / $7,566 | pending |
-| 2026-12-31 20:50 | NBA | [Nets -5.5: Nets vs. Kings](https://polymarket.com/event/nba-bkn-sac-2026-12-31) | 0.48 | 0.49 | – | 3 / $2,571 | pending |
+| 2026-12-31 20:50 | NBA | [Nets -5.5: Nets vs. Kings](https://polymarket.com/event/nba-bkn-sac-2026-12-31) | 0.48 | 0.48 | – | 3 / $2,571 | pending |
 | 2026-12-31 20:40 | NBA | [Timberwolves +2.5: Nuggets vs. Timberwolves](https://polymarket.com/event/nba-den-min-2026-12-31) | 0.52 | 0.52 | – | 3 / $5,611 | pending |
 | 2026-12-31 20:10 | NBA | [Knicks: Knicks vs. Suns](https://polymarket.com/event/nba-nyk-phx-2026-12-31) | 0.47 | 0.46 | 55% | 8 / $29,177 | pending |
 | 2026-12-31 20:10 | NBA | [Suns +2.5: Knicks vs. Suns](https://polymarket.com/event/nba-nyk-phx-2026-12-31) | 0.57 | 0.59 | – | 3 / $7,115 | pending |
@@ -38,7 +38,7 @@ Updated 2026-12-31 21:50 UTC. Every alert is logged at the price when it fired a
 | 2026-12-31 19:20 | NBA | [Over 229.5: Clippers vs. Cavaliers](https://polymarket.com/event/nba-lac-cle-2026-12-31) | 0.48 | 0.54 | – | 3 / $11,009 | pending |
 | 2026-12-31 19:00 | NBA | [Over 231.5: Bucks vs. Hawks](https://polymarket.com/event/nba-mil-atl-2026-12-31) | 0.42 | 0.42 | – | 3 / $5,914 | pending |
 | 2026-12-31 19:00 | NBA | [Pacers -1.5: Magic vs. Pacers](https://polymarket.com/event/nba-orl-ind-2026-12-31) | 0.51 | 0.51 | – | 3 / $5,596 | pending |
-| 2026-12-31 18:50 | NHL | [Columbus Blue Jackets: Washington Capitals vs. Columbus Blue Jackets](https://polymarket.com/event/nhl-wsh-cbj-2026-12-31) | 0.48 | 0.48 | 49% | 4 / $3,172 | pending |
+| 2026-12-31 18:50 | NHL | [Columbus Blue Jackets: Washington Capitals vs. Columbus Blue Jackets](https://polymarket.com/event/nhl-wsh-cbj-2026-12-31) | 0.48 | 0.48 | 49% | 4 / $3,172 | LOSS (-100) |
 | 2026-12-31 18:40 | NBA | [Over 233.5: Nuggets vs. Timberwolves](https://polymarket.com/event/nba-den-min-2026-12-31) | 0.42 | 0.41 | – | 3 / $6,176 | pending |
 | 2026-12-31 18:30 | CBB | [Campbell Fighting Camels +7.5: Campbell Fighting Camels vs. UNCW Seahawks](https://polymarket.com/event/cbb-camp-ncw-2026-12-31) | 0.52 | 0.52 | – | 4 / $8,435 | pending |
 | 2026-12-31 18:30 | CBB | [William & Mary Tribe -9.5: Drexel Dragons vs. William & Mary Tribe](https://polymarket.com/event/cbb-drexel-wm-2026-12-31) | 0.53 | 0.56 | – | 3 / $7,504 | pending |
