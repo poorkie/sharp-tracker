@@ -1,6 +1,6 @@
 # Sharp Tracker: graded record
 
-Updated 2026-12-31 00:40 UTC. Every alert is logged at the price when it fired and graded automatically, losses included. CLV = price at game start minus alert price; consistently positive CLV is the strongest sign of real edge.
+Updated 2026-12-31 00:50 UTC. Every alert is logged at the price when it fired and graded automatically, losses included. CLV = price at game start minus alert price; consistently positive CLV is the strongest sign of real edge.
 
 ## Overall
 | | Record | Units ($100 = 1u) | ROI | Avg CLV | Beat close | Pending |
@@ -29,7 +29,7 @@ Updated 2026-12-31 00:40 UTC. Every alert is logged at the price when it fired a
 ## Last 50 alerts
 | Alerted (UTC) | Sport | Pick | Entry | Close | Books fair | Sharps | Result |
 |---|---|---|---|---|---|---|---|
-| 2026-12-30 23:20 | CBB | [Under 157.5: South Florida Bulls vs. Tulsa Golden Hurricane](https://polymarket.com/event/cbb-sfl-tulsa-2026-12-30) | 0.47 | 0.43 | – | 3 / $3,056 | pending |
+| 2026-12-30 23:20 | CBB | [Under 157.5: South Florida Bulls vs. Tulsa Golden Hurricane](https://polymarket.com/event/cbb-sfl-tulsa-2026-12-30) | 0.47 | 0.44 | – | 3 / $3,056 | pending |
 | 2026-12-30 23:10 | NHL | [Under 6.5: Buffalo Sabres vs. Florida Panthers](https://polymarket.com/event/nhl-buf-fla-2026-12-30) | 0.49 | 0.48 | – | 4 / $4,990 | pending |
 | 2026-12-30 23:00 | NBA | [Raptors: Wizards vs. Raptors](https://polymarket.com/event/nba-was-tor-2026-12-30) | 0.71 | 0.71 | 72% | 8 / $22,337 | pending |
 | 2026-12-30 22:40 | CBB | [Providence Friars: St. John's Red Storm vs. Providence Friars](https://polymarket.com/event/cbb-stjohn-prov-2026-12-30) | 0.41 | 0.41 | 42% | 3 / $2,132 | pending |
