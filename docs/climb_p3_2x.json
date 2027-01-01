@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T04:11:42.967218+00:00",
+ "updated": "2027-01-01T04:51:04.725875+00:00",
  "mode": "p3_2x",
  "start": 10.0,
  "goals": [
@@ -323,7 +323,7 @@
       "dec": 1.2421,
       "fair": 0.7856,
       "ev": -0.0242,
-      "result": null
+      "result": "WIN"
      }
     ],
     "label": "Los Angeles Lakers to win + Tennessee St Tigers to win + UC Santa Barbara Gauchos to win",
@@ -339,9 +339,12 @@
     "stake": 100.0,
     "to_win": 187.09,
     "placed_at": "2026-12-31T23:01:42.578872+00:00",
-    "result": null,
+    "result": "WIN",
     "lock_at": "2027-01-01T00:40:00+00:00",
-    "swaps": 0
+    "swaps": 0,
+    "graded_at": "2027-01-01T04:51:04.725875+00:00",
+    "mult": 1.8709,
+    "pnl": 87.09
    }
   ],
   "status": "climbing",
@@ -766,9 +769,9 @@
  ],
  "stats": {
   "climbs": 3,
-  "steps_graded": 8,
-  "step_wins": 4,
-  "expected_wins": 4.1,
+  "steps_graded": 9,
+  "step_wins": 5,
+  "expected_wins": 4.6,
   "spent": 40.0,
   "reached": {
    "$100": 0,
@@ -776,7 +779,7 @@
    "$10,000": 0
   },
   "best_peak": 34.69,
-  "longest": 2
+  "longest": 3
  },
  "next_look": [
   {
@@ -962,91 +965,96 @@
  ],
  "flat": {
   "stake": 100,
-  "tickets": 8,
-  "w": 4,
+  "tickets": 9,
+  "w": 5,
   "l": 4,
   "push": 0,
-  "profit": -55.96,
-  "roi": -0.07,
-  "expected_w": 4.1,
-  "riding": {
-   "legs": [
-    {
-     "event_id": "676fea61db81a60da331758e3f6c434b",
-     "sport_key": "basketball_nba",
-     "game": "Los Angeles Lakers @ New Orleans Pelicans",
-     "home": "New Orleans Pelicans",
-     "away": "Los Angeles Lakers",
-     "start": "2027-01-01T01:10:00Z",
-     "market": "h2h",
-     "name": "Los Angeles Lakers",
-     "point": null,
-     "label": "Los Angeles Lakers to win",
-     "book": "novig",
-     "book_name": "Novig",
-     "price": -506,
-     "dec": 1.1976,
-     "fair": 0.8184,
-     "ev": -0.0199,
-     "result": "WIN"
-    },
-    {
-     "event_id": "65842e86ae38e18c9b410e662081fa5b",
-     "sport_key": "basketball_ncaab",
-     "game": "Tennessee St Tigers @ Southern Indiana Screaming Eagles",
-     "home": "Southern Indiana Screaming Eagles",
-     "away": "Tennessee St Tigers",
-     "start": "2027-01-01T01:30:00Z",
-     "market": "h2h",
-     "name": "Tennessee St Tigers",
-     "point": null,
-     "label": "Tennessee St Tigers to win",
-     "book": "novig",
-     "book_name": "Novig",
-     "price": -388,
-     "dec": 1.2577,
-     "fair": 0.7806,
-     "ev": -0.0182,
-     "result": "WIN"
-    },
-    {
-     "event_id": "68ef9e294ed7c94b4fcaddc125f9327c",
-     "sport_key": "basketball_ncaab",
-     "game": "UC Santa Barbara Gauchos @ Cal Baptist Lancers",
-     "home": "Cal Baptist Lancers",
-     "away": "UC Santa Barbara Gauchos",
-     "start": "2027-01-01T02:00:00Z",
-     "market": "h2h",
-     "name": "UC Santa Barbara Gauchos",
-     "point": null,
-     "label": "UC Santa Barbara Gauchos to win",
-     "book": "novig",
-     "book_name": "Novig",
-     "price": -413,
-     "dec": 1.2421,
-     "fair": 0.7856,
-     "ev": -0.0242,
-     "result": null
-    }
-   ],
-   "label": "Los Angeles Lakers to win + Tennessee St Tigers to win + UC Santa Barbara Gauchos to win",
-   "game": "Los Angeles Lakers @ New Orleans Pelicans / Tennessee St Tigers @ Southern Indiana Screaming Eagles / UC Santa Barbara Gauchos @ Cal Baptist Lancers",
-   "start": "2027-01-01T02:00:00Z",
-   "first_start": "2027-01-01T01:10:00Z",
-   "dec": 1.8709,
-   "price": -115,
-   "fair": 0.5019,
-   "ev": -0.061,
-   "book_name": "Novig",
-   "rollable": false,
-   "stake": 100.0,
-   "to_win": 187.09,
-   "placed_at": "2026-12-31T23:01:42.578872+00:00",
-   "result": null,
-   "lock_at": "2027-01-01T00:40:00+00:00",
-   "swaps": 0
-  },
+  "profit": 31.13,
+  "roi": 0.0346,
+  "expected_w": 4.6,
+  "riding": null,
   "recent": [
+   {
+    "legs": [
+     {
+      "event_id": "676fea61db81a60da331758e3f6c434b",
+      "sport_key": "basketball_nba",
+      "game": "Los Angeles Lakers @ New Orleans Pelicans",
+      "home": "New Orleans Pelicans",
+      "away": "Los Angeles Lakers",
+      "start": "2027-01-01T01:10:00Z",
+      "market": "h2h",
+      "name": "Los Angeles Lakers",
+      "point": null,
+      "label": "Los Angeles Lakers to win",
+      "book": "novig",
+      "book_name": "Novig",
+      "price": -506,
+      "dec": 1.1976,
+      "fair": 0.8184,
+      "ev": -0.0199,
+      "result": "WIN"
+     },
+     {
+      "event_id": "65842e86ae38e18c9b410e662081fa5b",
+      "sport_key": "basketball_ncaab",
+      "game": "Tennessee St Tigers @ Southern Indiana Screaming Eagles",
+      "home": "Southern Indiana Screaming Eagles",
+      "away": "Tennessee St Tigers",
+      "start": "2027-01-01T01:30:00Z",
+      "market": "h2h",
+      "name": "Tennessee St Tigers",
+      "point": null,
+      "label": "Tennessee St Tigers to win",
+      "book": "novig",
+      "book_name": "Novig",
+      "price": -388,
+      "dec": 1.2577,
+      "fair": 0.7806,
+      "ev": -0.0182,
+      "result": "WIN"
+     },
+     {
+      "event_id": "68ef9e294ed7c94b4fcaddc125f9327c",
+      "sport_key": "basketball_ncaab",
+      "game": "UC Santa Barbara Gauchos @ Cal Baptist Lancers",
+      "home": "Cal Baptist Lancers",
+      "away": "UC Santa Barbara Gauchos",
+      "start": "2027-01-01T02:00:00Z",
+      "market": "h2h",
+      "name": "UC Santa Barbara Gauchos",
+      "point": null,
+      "label": "UC Santa Barbara Gauchos to win",
+      "book": "novig",
+      "book_name": "Novig",
+      "price": -413,
+      "dec": 1.2421,
+      "fair": 0.7856,
+      "ev": -0.0242,
+      "result": "WIN"
+     }
+    ],
+    "label": "Los Angeles Lakers to win + Tennessee St Tigers to win + UC Santa Barbara Gauchos to win",
+    "game": "Los Angeles Lakers @ New Orleans Pelicans / Tennessee St Tigers @ Southern Indiana Screaming Eagles / UC Santa Barbara Gauchos @ Cal Baptist Lancers",
+    "start": "2027-01-01T02:00:00Z",
+    "first_start": "2027-01-01T01:10:00Z",
+    "dec": 1.8709,
+    "price": -115,
+    "fair": 0.5019,
+    "ev": -0.061,
+    "book_name": "Novig",
+    "rollable": false,
+    "stake": 100.0,
+    "to_win": 187.09,
+    "placed_at": "2026-12-31T23:01:42.578872+00:00",
+    "result": "WIN",
+    "lock_at": "2027-01-01T00:40:00+00:00",
+    "swaps": 0,
+    "graded_at": "2027-01-01T04:51:04.725875+00:00",
+    "mult": 1.8709,
+    "pnl": 87.09,
+    "flat_pnl": 87.09
+   },
    {
     "legs": [
      {
