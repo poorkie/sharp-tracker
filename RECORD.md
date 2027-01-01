@@ -1,6 +1,6 @@
 # Sharp Tracker: graded record
 
-Updated 2027-01-01 15:00 UTC. Every alert is logged at the price when it fired and graded automatically, losses included. CLV = price at game start minus alert price; consistently positive CLV is the strongest sign of real edge.
+Updated 2027-01-01 15:10 UTC. Every alert is logged at the price when it fired and graded automatically, losses included. CLV = price at game start minus alert price; consistently positive CLV is the strongest sign of real edge.
 
 ## Overall
 | | Record | Units ($100 = 1u) | ROI | Avg CLV | Beat close | Pending |
@@ -29,7 +29,7 @@ Updated 2027-01-01 15:00 UTC. Every alert is logged at the price when it fired a
 ## Last 50 alerts
 | Alerted (UTC) | Sport | Pick | Entry | Close | Books fair | Sharps | Result |
 |---|---|---|---|---|---|---|---|
-| 2027-01-01 15:00 | NBA | [Spurs -12.5: Spurs vs. Wizards](https://polymarket.com/event/nba-sas-was-2027-01-01) | 0.52 | 0.52 | – | 5 / $10,013 | pending |
+| 2027-01-01 15:00 | NBA | [Spurs -12.5: Spurs vs. Wizards](https://polymarket.com/event/nba-sas-was-2027-01-01) | 0.52 | 0.51 | – | 5 / $10,013 | pending |
 | 2027-01-01 14:40 | NBA | [Bucks +11.5: 76ers vs. Bucks](https://polymarket.com/event/nba-phi-mil-2027-01-01) | 0.46 | 0.45 | – | 4 / $2,905 | pending |
 | 2027-01-01 07:10 | EPL | [Leeds United FC not to win: Leeds United FC vs. Everton FC](https://polymarket.com/event/epl-lee-eve-2027-01-01) | 0.47 | 0.47 | 48% | 5 / $9,167 | pending |
 | 2027-01-01 01:30 | NBA | [Rockets: Mavericks vs. Rockets](https://polymarket.com/event/nba-dal-hou-2027-01-01) | 0.88 | 0.86 | 88% | 10 / $7,437 | pending |
