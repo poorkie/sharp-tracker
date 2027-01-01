@@ -1,6 +1,6 @@
 # Sharp Tracker: graded record
 
-Updated 2027-01-01 06:20 UTC. Every alert is logged at the price when it fired and graded automatically, losses included. CLV = price at game start minus alert price; consistently positive CLV is the strongest sign of real edge.
+Updated 2027-01-01 06:30 UTC. Every alert is logged at the price when it fired and graded automatically, losses included. CLV = price at game start minus alert price; consistently positive CLV is the strongest sign of real edge.
 
 ## Overall
 | | Record | Units ($100 = 1u) | ROI | Avg CLV | Beat close | Pending |
@@ -29,7 +29,7 @@ Updated 2027-01-01 06:20 UTC. Every alert is logged at the price when it fired a
 ## Last 50 alerts
 | Alerted (UTC) | Sport | Pick | Entry | Close | Books fair | Sharps | Result |
 |---|---|---|---|---|---|---|---|
-| 2027-01-01 01:30 | NBA | [Rockets: Mavericks vs. Rockets](https://polymarket.com/event/nba-dal-hou-2027-01-01) | 0.88 | 0.85 | 88% | 7 / $4,763 | pending |
+| 2027-01-01 01:30 | NBA | [Rockets: Mavericks vs. Rockets](https://polymarket.com/event/nba-dal-hou-2027-01-01) | 0.88 | 0.86 | 88% | 7 / $4,763 | pending |
 | 2027-01-01 00:50 | NBA | [Thunder -1.5: Heat vs. Thunder](https://polymarket.com/event/nba-mia-okc-2026-12-31) | 0.54 | 0.54 | – | 3 / $8,201 | WIN (+87) |
 | 2027-01-01 00:50 | NHL | [Under 6.5: Winnipeg Jets vs. Calgary Flames](https://polymarket.com/event/nhl-wpg-cal-2026-12-31) | 0.53 | 0.53 | – | 3 / $6,905 | LOSS (-100) |
 | 2027-01-01 00:10 | NFL | [Ravens +13.5: Ravens vs. Bengals](https://polymarket.com/event/nfl-bal-cin-2027-01-01) | 0.56 | 0.56 | – | 3 / $9,266 | pending |
