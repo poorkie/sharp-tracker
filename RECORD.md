@@ -1,6 +1,6 @@
 # Sharp Tracker: graded record
 
-Updated 2027-01-01 00:10 UTC. Every alert is logged at the price when it fired and graded automatically, losses included. CLV = price at game start minus alert price; consistently positive CLV is the strongest sign of real edge.
+Updated 2027-01-01 00:20 UTC. Every alert is logged at the price when it fired and graded automatically, losses included. CLV = price at game start minus alert price; consistently positive CLV is the strongest sign of real edge.
 
 ## Overall
 | | Record | Units ($100 = 1u) | ROI | Avg CLV | Beat close | Pending |
@@ -33,7 +33,7 @@ Updated 2027-01-01 00:10 UTC. Every alert is logged at the price when it fired a
 | 2026-12-31 21:30 | NBA | [Under 222.5: Nets vs. Kings](https://polymarket.com/event/nba-bkn-sac-2026-12-31) | 0.46 | 0.45 | – | 4 / $7,566 | pending |
 | 2026-12-31 20:50 | NBA | [Nets -5.5: Nets vs. Kings](https://polymarket.com/event/nba-bkn-sac-2026-12-31) | 0.48 | 0.48 | – | 3 / $2,571 | pending |
 | 2026-12-31 20:40 | NBA | [Timberwolves +2.5: Nuggets vs. Timberwolves](https://polymarket.com/event/nba-den-min-2026-12-31) | 0.52 | 0.52 | – | 3 / $5,611 | LOSS (-100) |
-| 2026-12-31 20:10 | NBA | [Knicks: Knicks vs. Suns](https://polymarket.com/event/nba-nyk-phx-2026-12-31) | 0.47 | 0.52 | 55% | 8 / $29,177 | pending |
+| 2026-12-31 20:10 | NBA | [Knicks: Knicks vs. Suns](https://polymarket.com/event/nba-nyk-phx-2026-12-31) | 0.47 | 0.53 | 55% | 8 / $29,177 | pending |
 | 2026-12-31 20:10 | NBA | [Suns +2.5: Knicks vs. Suns](https://polymarket.com/event/nba-nyk-phx-2026-12-31) | 0.57 | 0.55 | – | 3 / $7,115 | pending |
 | 2026-12-31 19:50 | NHL | [St. Louis Blues: St. Louis Blues vs. Vegas Golden Knights](https://polymarket.com/event/nhl-stl-las-2026-12-31) | 0.39 | 0.39 | 40% | 5 / $6,281 | WIN (+160) |
 | 2026-12-31 19:20 | NBA | [Over 229.5: Clippers vs. Cavaliers](https://polymarket.com/event/nba-lac-cle-2026-12-31) | 0.48 | 0.54 | – | 3 / $11,009 | WIN (+106) |
@@ -50,7 +50,7 @@ Updated 2027-01-01 00:10 UTC. Every alert is logged at the price when it fired a
 | 2026-12-31 15:40 | NBA | [Over 228.5: Heat vs. Thunder](https://polymarket.com/event/nba-mia-okc-2026-12-31) | 0.47 | 0.45 | – | 5 / $3,591 | pending |
 | 2026-12-31 15:00 | NBA | [Over 214.5: Knicks vs. Suns](https://polymarket.com/event/nba-nyk-phx-2026-12-31) | 0.50 | 0.49 | – | 3 / $3,132 | pending |
 | 2026-12-31 11:50 | NHL | [Tampa Bay Lightning +1.5: Montreal Canadiens vs. Tampa Bay Lightning](https://polymarket.com/event/nhl-mon-tb-2026-12-31) | 0.72 | 0.71 | – | 3 / $7,078 | LOSS (-100) |
-| 2026-12-31 10:10 | NBA | [Pelicans +14.5: Lakers vs. Pelicans](https://polymarket.com/event/nba-lal-nop-2026-12-31) | 0.57 | 0.62 | – | 3 / $4,193 | pending |
+| 2026-12-31 10:10 | NBA | [Pelicans +14.5: Lakers vs. Pelicans](https://polymarket.com/event/nba-lal-nop-2026-12-31) | 0.57 | 0.61 | – | 3 / $4,193 | pending |
 | 2026-12-31 01:40 | NHL | [Over 6.5: Seattle Kraken vs. Vancouver Canucks](https://polymarket.com/event/nhl-sea-van-2026-12-30) | 0.52 | 0.49 | – | 4 / $3,033 | LOSS (-100) |
 | 2026-12-30 23:20 | CBB | [Under 157.5: South Florida Bulls vs. Tulsa Golden Hurricane](https://polymarket.com/event/cbb-sfl-tulsa-2026-12-30) | 0.47 | 0.44 | – | 3 / $3,056 | LOSS (-100) |
 | 2026-12-30 23:10 | NHL | [Under 6.5: Buffalo Sabres vs. Florida Panthers](https://polymarket.com/event/nhl-buf-fla-2026-12-30) | 0.49 | 0.48 | – | 4 / $4,990 | LOSS (-100) |
