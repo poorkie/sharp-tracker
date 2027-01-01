@@ -1,6 +1,6 @@
 # Sharp Tracker: graded record
 
-Updated 2027-01-01 22:10 UTC. Every alert is logged at the price when it fired and graded automatically, losses included. CLV = price at game start minus alert price; consistently positive CLV is the strongest sign of real edge.
+Updated 2027-01-01 22:20 UTC. Every alert is logged at the price when it fired and graded automatically, losses included. CLV = price at game start minus alert price; consistently positive CLV is the strongest sign of real edge.
 
 ## Overall
 | | Record | Units ($100 = 1u) | ROI | Avg CLV | Beat close | Pending |
@@ -35,7 +35,7 @@ Updated 2027-01-01 22:10 UTC. Every alert is logged at the price when it fired a
 | 2027-01-01 20:10 | NBA | [Under 218.5: Clippers vs. Raptors](https://polymarket.com/event/nba-lac-tor-2027-01-01) | 0.49 | 0.52 | – | 7 / $2,833 | pending |
 | 2027-01-01 19:50 | NHL | [Under 5.5: Boston Bruins vs. Chicago Blackhawks](https://polymarket.com/event/nhl-bos-chi-2027-01-01) | 0.40 | 0.40 | – | 3 / $2,953 | pending |
 | 2027-01-01 19:10 | NBA | [76ers: 76ers vs. Bucks](https://polymarket.com/event/nba-phi-mil-2027-01-01) | 0.83 | 0.82 | 84% | 6 / $18,790 | pending |
-| 2027-01-01 19:10 | NBA | [Celtics -8.5: Celtics vs. Jazz](https://polymarket.com/event/nba-bos-uta-2027-01-01) | 0.46 | 0.49 | – | 7 / $16,708 | pending |
+| 2027-01-01 19:10 | NBA | [Celtics -8.5: Celtics vs. Jazz](https://polymarket.com/event/nba-bos-uta-2027-01-01) | 0.46 | 0.51 | – | 7 / $16,708 | pending |
 | 2027-01-01 18:50 | NBA | [Magic +7.5: Magic vs. Pistons](https://polymarket.com/event/nba-orl-det-2027-01-01) | 0.53 | 0.54 | – | 3 / $6,246 | pending |
 | 2027-01-01 18:10 | NBA | [Raptors -9.5: Clippers vs. Raptors](https://polymarket.com/event/nba-lac-tor-2027-01-01) | 0.52 | 0.49 | – | 3 / $3,780 | pending |
 | 2027-01-01 17:30 | NBA | [Under 226.5: Celtics vs. Jazz](https://polymarket.com/event/nba-bos-uta-2027-01-01) | 0.52 | 0.56 | – | 3 / $6,203 | pending |
