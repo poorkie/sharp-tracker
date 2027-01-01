@@ -1,6 +1,6 @@
 # Sharp Tracker: graded record
 
-Updated 2027-01-01 01:40 UTC. Every alert is logged at the price when it fired and graded automatically, losses included. CLV = price at game start minus alert price; consistently positive CLV is the strongest sign of real edge.
+Updated 2027-01-01 01:50 UTC. Every alert is logged at the price when it fired and graded automatically, losses included. CLV = price at game start minus alert price; consistently positive CLV is the strongest sign of real edge.
 
 ## Overall
 | | Record | Units ($100 = 1u) | ROI | Avg CLV | Beat close | Pending |
@@ -48,7 +48,7 @@ Updated 2027-01-01 01:40 UTC. Every alert is logged at the price when it fired a
 | 2026-12-31 18:30 | CBB | [William & Mary Tribe -9.5: Drexel Dragons vs. William & Mary Tribe](https://polymarket.com/event/cbb-drexel-wm-2026-12-31) | 0.53 | 0.56 | – | 3 / $7,504 | WIN (+90) |
 | 2026-12-31 18:30 | NBA | [Bucks +10.5: Bucks vs. Hawks](https://polymarket.com/event/nba-mil-atl-2026-12-31) | 0.48 | 0.47 | – | 3 / $5,710 | LOSS (-100) |
 | 2026-12-31 17:30 | NBA | [Nuggets: Nuggets vs. Timberwolves](https://polymarket.com/event/nba-den-min-2026-12-31) | 0.53 | 0.56 | 53% | 4 / $4,145 | WIN (+90) |
-| 2026-12-31 17:00 | NHL | [Dallas Stars: New York Rangers vs. Dallas Stars](https://polymarket.com/event/nhl-nyr-dal-2026-12-31) | 0.56 | 0.56 | 57% | 3 / $2,616 | pending |
+| 2026-12-31 17:00 | NHL | [Dallas Stars: New York Rangers vs. Dallas Stars](https://polymarket.com/event/nhl-nyr-dal-2026-12-31) | 0.56 | 0.57 | 57% | 3 / $2,616 | pending |
 | 2026-12-31 16:30 | NBA | [Over 216.5: Magic vs. Pacers](https://polymarket.com/event/nba-orl-ind-2026-12-31) | 0.51 | 0.52 | – | 4 / $5,699 | WIN (+98) |
 | 2026-12-31 15:40 | NBA | [Over 228.5: Heat vs. Thunder](https://polymarket.com/event/nba-mia-okc-2026-12-31) | 0.47 | 0.43 | – | 5 / $3,591 | pending |
 | 2026-12-31 15:00 | NBA | [Over 214.5: Knicks vs. Suns](https://polymarket.com/event/nba-nyk-phx-2026-12-31) | 0.50 | 0.51 | – | 3 / $3,132 | pending |
