@@ -1,6 +1,6 @@
 {
- "updated": "2027-01-01T19:32:45.678168+00:00",
- "last_look": "2027-01-01T19:32:45.678168+00:00",
+ "updated": "2027-01-01T20:12:14.076128+00:00",
+ "last_look": "2027-01-01T20:12:14.076128+00:00",
  "min_ev": 0.02,
  "stake": 100.0,
  "record": {
@@ -12,7 +12,7 @@
   "roi": -0.1357,
   "expected_w": 65.0,
   "avg_ev": 0.0306,
-  "pending": 16
+  "pending": 18
  },
  "by_book": {
   "Kalshi": {
@@ -35,7 +35,7 @@
    "roi": -0.1435,
    "expected_w": 64.5,
    "avg_ev": 0.0307,
-   "pending": 16
+   "pending": 18
   }
  },
  "by_sport": {
@@ -48,7 +48,7 @@
    "roi": -0.0755,
    "expected_w": 4.2,
    "avg_ev": 0.0313,
-   "pending": 2
+   "pending": 3
   },
   "basketball_nba": {
    "n": 13,
@@ -70,7 +70,7 @@
    "roi": -0.0808,
    "expected_w": 45.4,
    "avg_ev": 0.0282,
-   "pending": 8
+   "pending": 9
   },
   "icehockey_nhl": {
    "n": 23,
@@ -94,7 +94,7 @@
    "roi": -0.1984,
    "expected_w": 29.3,
    "avg_ev": 0.0357,
-   "pending": 9
+   "pending": 10
   },
   "spreads": {
    "n": 42,
@@ -116,7 +116,7 @@
    "roi": -0.1387,
    "expected_w": 15.6,
    "avg_ev": 0.0257,
-   "pending": 4
+   "pending": 5
   }
  },
  "by_edge": {
@@ -129,7 +129,7 @@
    "roi": -0.0281,
    "expected_w": 45.9,
    "avg_ev": 0.0236,
-   "pending": 7
+   "pending": 9
   },
   "+3-5%": {
    "n": 36,
@@ -175,7 +175,7 @@
    "roi": -0.0065,
    "expected_w": 39.7,
    "avg_ev": 0.0282,
-   "pending": 9
+   "pending": 10
   },
   "3 +150 to +249": {
    "n": 38,
@@ -186,7 +186,7 @@
    "roi": -0.4526,
    "expected_w": 13.5,
    "avg_ev": 0.0342,
-   "pending": 7
+   "pending": 8
   },
   "4 +250 or longer": {
    "n": 12,
@@ -342,6 +342,34 @@
    "id": "641e60c8f48f57a221fc315cb5330534|totals|Over|6.5|novig"
   },
   {
+   "event_id": "02b88c739a71904e3d56b4d8a114e37d",
+   "sport_key": "basketball_ncaab",
+   "game": "Charleston Southern Buccaneers @ Longwood Lancers",
+   "home": "Longwood Lancers",
+   "away": "Charleston Southern Buccaneers",
+   "start": "2027-01-01T22:00:00Z",
+   "market": "h2h",
+   "name": "Charleston Southern Buccaneers",
+   "point": null,
+   "label": "Charleston Southern Buccaneers to win",
+   "book": "novig",
+   "book_name": "Novig",
+   "price": 174,
+   "dec": 2.74,
+   "fair": 0.3748,
+   "ev": 0.0269,
+   "side": [
+    "02b88c739a71904e3d56b4d8a114e37d",
+    "h2h",
+    "Charleston Southern Buccaneers"
+   ],
+   "stake": 100,
+   "found_at": "2027-01-01T20:12:14.076128+00:00",
+   "result": null,
+   "pnl": null,
+   "id": "02b88c739a71904e3d56b4d8a114e37d|h2h|Charleston Southern Buccaneers|None|novig"
+  },
+  {
    "event_id": "5baeead62b33b3045724e68cfa228992",
    "sport_key": "americanfootball_ncaaf",
    "game": "Texas Longhorns @ Wake Forest Demon Deacons",
@@ -368,6 +396,34 @@
    "result": null,
    "pnl": null,
    "id": "5baeead62b33b3045724e68cfa228992|h2h|Wake Forest Demon Deacons|None|novig"
+  },
+  {
+   "event_id": "876cebe00ff18f156e21963b04d2db57",
+   "sport_key": "americanfootball_ncaaf",
+   "game": "BYU Cougars @ Georgia Bulldogs",
+   "home": "Georgia Bulldogs",
+   "away": "BYU Cougars",
+   "start": "2027-01-01T21:00:00Z",
+   "market": "totals",
+   "name": "Under",
+   "point": 48.5,
+   "label": "Under 48.5",
+   "book": "novig",
+   "book_name": "Novig",
+   "price": 104,
+   "dec": 2.04,
+   "fair": 0.5023,
+   "ev": 0.0247,
+   "side": [
+    "876cebe00ff18f156e21963b04d2db57",
+    "totals",
+    "Under"
+   ],
+   "stake": 100,
+   "found_at": "2027-01-01T20:12:14.076128+00:00",
+   "result": null,
+   "pnl": null,
+   "id": "876cebe00ff18f156e21963b04d2db57|totals|Under|48.5|novig"
   },
   {
    "event_id": "5ee4c90ae3b0e36645afdfc5b4e6ce29",
@@ -428,6 +484,42 @@
  ],
  "now": [
   {
+   "event_id": "02b88c739a71904e3d56b4d8a114e37d",
+   "sport_key": "basketball_ncaab",
+   "game": "Charleston Southern Buccaneers @ Longwood Lancers",
+   "home": "Longwood Lancers",
+   "away": "Charleston Southern Buccaneers",
+   "start": "2027-01-01T22:00:00Z",
+   "market": "h2h",
+   "name": "Charleston Southern Buccaneers",
+   "point": null,
+   "label": "Charleston Southern Buccaneers to win",
+   "book": "novig",
+   "book_name": "Novig",
+   "price": 174,
+   "dec": 2.74,
+   "fair": 0.3748,
+   "ev": 0.0269
+  },
+  {
+   "event_id": "876cebe00ff18f156e21963b04d2db57",
+   "sport_key": "americanfootball_ncaaf",
+   "game": "BYU Cougars @ Georgia Bulldogs",
+   "home": "Georgia Bulldogs",
+   "away": "BYU Cougars",
+   "start": "2027-01-01T21:00:00Z",
+   "market": "totals",
+   "name": "Under",
+   "point": 48.5,
+   "label": "Under 48.5",
+   "book": "novig",
+   "book_name": "Novig",
+   "price": 104,
+   "dec": 2.04,
+   "fair": 0.5023,
+   "ev": 0.0247
+  },
+  {
    "event_id": "fd7f1e2627194d4c3aac56e52b2313f2",
    "sport_key": "basketball_nba",
    "game": "Orlando Magic @ Detroit Pistons",
@@ -440,28 +532,10 @@
    "label": "Orlando Magic to win",
    "book": "novig",
    "book_name": "Novig",
-   "price": 233,
-   "dec": 3.33,
-   "fair": 0.3112,
-   "ev": 0.0362
-  },
-  {
-   "event_id": "ea45dd769f60f2e0e0770554f0f1d3fe",
-   "sport_key": "icehockey_nhl",
-   "game": "Minnesota Wild @ Pittsburgh Penguins",
-   "home": "Pittsburgh Penguins",
-   "away": "Minnesota Wild",
-   "start": "2027-01-01T23:10:00Z",
-   "market": "h2h",
-   "name": "Pittsburgh Penguins",
-   "point": null,
-   "label": "Pittsburgh Penguins to win",
-   "book": "novig",
-   "book_name": "Novig",
-   "price": 213,
-   "dec": 3.13,
-   "fair": 0.3289,
-   "ev": 0.0294
+   "price": 223,
+   "dec": 3.23,
+   "fair": 0.3168,
+   "ev": 0.0233
   }
  ],
  "recent": [
