@@ -1,6 +1,6 @@
 {
- "updated": "2027-01-01T15:41:51.671194+00:00",
- "last_look": "2027-01-01T15:41:51.671194+00:00",
+ "updated": "2027-01-01T16:21:31.673109+00:00",
+ "last_look": "2027-01-01T16:21:31.673109+00:00",
  "min_ev": 0.02,
  "stake": 100.0,
  "record": {
@@ -12,7 +12,7 @@
   "roi": -0.1357,
   "expected_w": 65.0,
   "avg_ev": 0.0306,
-  "pending": 9
+  "pending": 12
  },
  "by_book": {
   "Kalshi": {
@@ -35,7 +35,7 @@
    "roi": -0.1435,
    "expected_w": 64.5,
    "avg_ev": 0.0307,
-   "pending": 9
+   "pending": 12
   }
  },
  "by_sport": {
@@ -48,7 +48,7 @@
    "roi": -0.0755,
    "expected_w": 4.2,
    "avg_ev": 0.0313,
-   "pending": 1
+   "pending": 2
   },
   "basketball_nba": {
    "n": 13,
@@ -59,7 +59,7 @@
    "roi": -0.2898,
    "expected_w": 5.9,
    "avg_ev": 0.0518,
-   "pending": 0
+   "pending": 1
   },
   "basketball_ncaab": {
    "n": 102,
@@ -81,7 +81,7 @@
    "roi": -0.3156,
    "expected_w": 9.5,
    "avg_ev": 0.0289,
-   "pending": 2
+   "pending": 3
   }
  },
  "by_market": {
@@ -94,7 +94,7 @@
    "roi": -0.1984,
    "expected_w": 29.3,
    "avg_ev": 0.0357,
-   "pending": 6
+   "pending": 9
   },
   "spreads": {
    "n": 42,
@@ -129,7 +129,7 @@
    "roi": -0.0281,
    "expected_w": 45.9,
    "avg_ev": 0.0236,
-   "pending": 3
+   "pending": 5
   },
   "+3-5%": {
    "n": 36,
@@ -140,7 +140,7 @@
    "roi": -0.1703,
    "expected_w": 14.8,
    "avg_ev": 0.0369,
-   "pending": 5
+   "pending": 6
   },
   "+5% or more": {
    "n": 11,
@@ -175,7 +175,7 @@
    "roi": -0.0065,
    "expected_w": 39.7,
    "avg_ev": 0.0282,
-   "pending": 5
+   "pending": 6
   },
   "3 +150 to +249": {
    "n": 38,
@@ -186,7 +186,7 @@
    "roi": -0.4526,
    "expected_w": 13.5,
    "avg_ev": 0.0342,
-   "pending": 4
+   "pending": 6
   },
   "4 +250 or longer": {
    "n": 12,
@@ -342,6 +342,34 @@
    "id": "7d65fa032a7a74195bb104295a1f07c5|h2h|Manhattan Jaspers|None|novig"
   },
   {
+   "event_id": "fd7f1e2627194d4c3aac56e52b2313f2",
+   "sport_key": "basketball_nba",
+   "game": "Orlando Magic @ Detroit Pistons",
+   "home": "Detroit Pistons",
+   "away": "Orlando Magic",
+   "start": "2027-01-02T00:40:00Z",
+   "market": "h2h",
+   "name": "Orlando Magic",
+   "point": null,
+   "label": "Orlando Magic to win",
+   "book": "novig",
+   "book_name": "Novig",
+   "price": 233,
+   "dec": 3.33,
+   "fair": 0.3102,
+   "ev": 0.0331,
+   "side": [
+    "fd7f1e2627194d4c3aac56e52b2313f2",
+    "h2h",
+    "Orlando Magic"
+   ],
+   "stake": 100,
+   "found_at": "2027-01-01T16:21:31.673109+00:00",
+   "result": null,
+   "pnl": null,
+   "id": "fd7f1e2627194d4c3aac56e52b2313f2|h2h|Orlando Magic|None|novig"
+  },
+  {
    "event_id": "366e07cb355b054b5747aa173e789f93",
    "sport_key": "americanfootball_ncaaf",
    "game": "Iowa Hawkeyes @ Notre Dame Fighting Irish",
@@ -368,6 +396,34 @@
    "result": null,
    "pnl": null,
    "id": "366e07cb355b054b5747aa173e789f93|totals|Under|43.5|novig"
+  },
+  {
+   "event_id": "5baeead62b33b3045724e68cfa228992",
+   "sport_key": "americanfootball_ncaaf",
+   "game": "Texas Longhorns @ Wake Forest Demon Deacons",
+   "home": "Wake Forest Demon Deacons",
+   "away": "Texas Longhorns",
+   "start": "2027-01-02T01:00:00Z",
+   "market": "h2h",
+   "name": "Wake Forest Demon Deacons",
+   "point": null,
+   "label": "Wake Forest Demon Deacons to win",
+   "book": "novig",
+   "book_name": "Novig",
+   "price": 160,
+   "dec": 2.6,
+   "fair": 0.3946,
+   "ev": 0.0259,
+   "side": [
+    "5baeead62b33b3045724e68cfa228992",
+    "h2h",
+    "Wake Forest Demon Deacons"
+   ],
+   "stake": 100,
+   "found_at": "2027-01-01T16:21:31.673109+00:00",
+   "result": null,
+   "pnl": null,
+   "id": "5baeead62b33b3045724e68cfa228992|h2h|Wake Forest Demon Deacons|None|novig"
   },
   {
    "event_id": "8c4029dc5c2b1627434fddf5d274ec73",
@@ -452,6 +508,34 @@
    "result": null,
    "pnl": null,
    "id": "5ee4c90ae3b0e36645afdfc5b4e6ce29|h2h|Anaheim Ducks|None|novig"
+  },
+  {
+   "event_id": "641e60c8f48f57a221fc315cb5330534",
+   "sport_key": "icehockey_nhl",
+   "game": "Philadelphia Flyers @ San Jose Sharks",
+   "home": "San Jose Sharks",
+   "away": "Philadelphia Flyers",
+   "start": "2027-01-01T21:10:00Z",
+   "market": "h2h",
+   "name": "Philadelphia Flyers",
+   "point": null,
+   "label": "Philadelphia Flyers to win",
+   "book": "novig",
+   "book_name": "Novig",
+   "price": 111,
+   "dec": 2.11,
+   "fair": 0.4838,
+   "ev": 0.0207,
+   "side": [
+    "641e60c8f48f57a221fc315cb5330534",
+    "h2h",
+    "Philadelphia Flyers"
+   ],
+   "stake": 100,
+   "found_at": "2027-01-01T16:21:31.673109+00:00",
+   "result": null,
+   "pnl": null,
+   "id": "641e60c8f48f57a221fc315cb5330534|h2h|Philadelphia Flyers|None|novig"
   }
  ],
  "now": [
@@ -468,10 +552,10 @@
    "label": "Niagara Purple Eagles to win",
    "book": "novig",
    "book_name": "Novig",
-   "price": 217,
-   "dec": 3.17,
-   "fair": 0.3343,
-   "ev": 0.0598
+   "price": 223,
+   "dec": 3.23,
+   "fair": 0.3308,
+   "ev": 0.0685
   },
   {
    "event_id": "7d65fa032a7a74195bb104295a1f07c5",
@@ -492,6 +576,24 @@
    "ev": 0.0471
   },
   {
+   "event_id": "fd7f1e2627194d4c3aac56e52b2313f2",
+   "sport_key": "basketball_nba",
+   "game": "Orlando Magic @ Detroit Pistons",
+   "home": "Detroit Pistons",
+   "away": "Orlando Magic",
+   "start": "2027-01-02T00:40:00Z",
+   "market": "h2h",
+   "name": "Orlando Magic",
+   "point": null,
+   "label": "Orlando Magic to win",
+   "book": "novig",
+   "book_name": "Novig",
+   "price": 233,
+   "dec": 3.33,
+   "fair": 0.3102,
+   "ev": 0.0331
+  },
+  {
    "event_id": "f46cf046471187472bcfddb6cfd70b0b",
    "sport_key": "basketball_ncaab",
    "game": "Saint Peter's Peacocks @ Quinnipiac Bobcats",
@@ -508,6 +610,24 @@
    "dec": 2.56,
    "fair": 0.4015,
    "ev": 0.0277
+  },
+  {
+   "event_id": "5baeead62b33b3045724e68cfa228992",
+   "sport_key": "americanfootball_ncaaf",
+   "game": "Texas Longhorns @ Wake Forest Demon Deacons",
+   "home": "Wake Forest Demon Deacons",
+   "away": "Texas Longhorns",
+   "start": "2027-01-02T01:00:00Z",
+   "market": "h2h",
+   "name": "Wake Forest Demon Deacons",
+   "point": null,
+   "label": "Wake Forest Demon Deacons to win",
+   "book": "novig",
+   "book_name": "Novig",
+   "price": 160,
+   "dec": 2.6,
+   "fair": 0.3946,
+   "ev": 0.0259
   },
   {
    "event_id": "ea45dd769f60f2e0e0770554f0f1d3fe",
@@ -528,22 +648,22 @@
    "ev": 0.0237
   },
   {
-   "event_id": "5ee4c90ae3b0e36645afdfc5b4e6ce29",
+   "event_id": "641e60c8f48f57a221fc315cb5330534",
    "sport_key": "icehockey_nhl",
-   "game": "New Jersey Devils @ Anaheim Ducks",
-   "home": "Anaheim Ducks",
-   "away": "New Jersey Devils",
+   "game": "Philadelphia Flyers @ San Jose Sharks",
+   "home": "San Jose Sharks",
+   "away": "Philadelphia Flyers",
    "start": "2027-01-01T21:10:00Z",
    "market": "h2h",
-   "name": "Anaheim Ducks",
+   "name": "Philadelphia Flyers",
    "point": null,
-   "label": "Anaheim Ducks to win",
+   "label": "Philadelphia Flyers to win",
    "book": "novig",
    "book_name": "Novig",
-   "price": 135,
-   "dec": 2.35,
-   "fair": 0.435,
-   "ev": 0.0223
+   "price": 111,
+   "dec": 2.11,
+   "fair": 0.4838,
+   "ev": 0.0207
   }
  ],
  "recent": [
