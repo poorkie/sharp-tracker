@@ -46037,10 +46037,11 @@
   "elite_price": 0.56,
   "elite_roi": 0.1614,
   "elite_ts": "2027-01-01T01:01:01+00:00",
-  "elite_usd": 2192.4,
+  "elite_usd": 3247.88,
   "elite_wallets": [
    "0xf9dcbb0a9b740625738cdd7cf83db99c7deaaba7",
-   "0xd9e0aaca471f489be338fd0f91a26e8669a805f2"
+   "0xd9e0aaca471f489be338fd0f91a26e8669a805f2",
+   "0x2005d16a84ceefa912d4e380cd32e7ff827875ea"
   ],
   "event_title": "Heat vs. Thunder",
   "fill_price": 0.57,
@@ -46113,6 +46114,48 @@
    },
    "pmus": {
     "reason": "404 Client Error: Not Found for url: https://gateway.polymarket.us/v1/events/slug/nhl-wpg-cal-2026-12-31",
+    "status": "not_listed"
+   }
+  }
+ },
+ {
+  "alerted_at": "2027-01-01T01:16:43.620694+00:00",
+  "cid": "0x01520cde823f6b0d168e019900a0674992000000000000000000000000000000",
+  "delay_s": 238,
+  "elite_n": 1175,
+  "elite_price": 0.1838,
+  "elite_roi": 0.2941,
+  "elite_ts": "2027-01-01T01:12:45+00:00",
+  "elite_usd": 579.38,
+  "elite_wallets": [
+   "0x7c1b3a6db8a1d57de8ee5d7bca620dc0623185c8",
+   "0x228b8d11eba89bf1c554f8879a9293b7106daf4c"
+  ],
+  "event_title": "Lakers vs. Pelicans",
+  "fill_price": 0.13,
+  "fill_usd_available": 6627.87,
+  "grade": "B",
+  "id": "0x01520cde-1-1798766203",
+  "idx": 1,
+  "market_type": "moneyline",
+  "pick": "Pelicans",
+  "pnl_100": null,
+  "result": null,
+  "source": "live",
+  "sport": "nba",
+  "url": "https://polymarket.com/event/nba-lal-nop-2026-12-31",
+  "venues": {
+   "kalshi": {
+    "ask": 0.13,
+    "ask_size": 121609.58,
+    "fee": 0.0079,
+    "status": "ok",
+    "team": "New Orleans",
+    "ticker": "KXNBAGAME-26DEC31LALNOP-NOP",
+    "url": "https://kalshi.com/markets/kxnbagame"
+   },
+   "pmus": {
+    "reason": "404 Client Error: Not Found for url: https://gateway.polymarket.us/v1/events/slug/nba-lal-nop-2026-12-31",
     "status": "not_listed"
    }
   }
