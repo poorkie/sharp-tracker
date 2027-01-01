@@ -46345,8 +46345,8 @@
   "idx": 0,
   "market_type": "moneyline",
   "pick": "Boston Bruins",
-  "pnl_100": null,
-  "result": null,
+  "pnl_100": -100.0,
+  "result": "LOSS",
   "sport": "nhl",
   "url": "https://polymarket.com/event/nhl-bos-chi-2027-01-01",
   "venues": {
@@ -46354,6 +46354,7 @@
     "ask": 0.54,
     "ask_size": 56771.83,
     "fee": 0.0174,
+    "pnl_100": -100.0,
     "status": "ok",
     "team": "Boston",
     "ticker": "KXNHLGAME-27JAN01BOSCHI-BOS",
@@ -46363,6 +46364,7 @@
     "ask": 0.54,
     "fee": 0.0236,
     "market": "aec-nhl-bos-chi-2027-01-01",
+    "pnl_100": -100.0,
     "raw_ask": 0.54,
     "raw_bid": 0.53,
     "side": 0,
@@ -46608,6 +46610,53 @@
    "pmus": {
     "reason": "404 Client Error: Not Found for url: https://gateway.polymarket.us/v1/events/slug/nba-sas-was-2027-01-01",
     "status": "not_listed"
+   }
+  }
+ },
+ {
+  "alerted_at": "2027-01-01T23:05:48.236413+00:00",
+  "cid": "0x015f37dad5b1fc8f5f190a6595d74ad9e6000000000000000000000000000000",
+  "delay_s": 209,
+  "elite_n": 474,
+  "elite_price": 0.3,
+  "elite_roi": 0.1463,
+  "elite_ts": "2027-01-01T23:02:19+00:00",
+  "elite_usd": 897.0,
+  "elite_wallets": [
+   "0xf9dcbb0a9b740625738cdd7cf83db99c7deaaba7"
+  ],
+  "event_title": "Minnesota Wild vs. Pittsburgh Penguins",
+  "fill_price": 0.3,
+  "fill_usd_available": 181.5,
+  "grade": "B",
+  "id": "0x015f37da-1-1798844748",
+  "idx": 1,
+  "market_type": "moneyline",
+  "pick": "Pittsburgh Penguins",
+  "pnl_100": null,
+  "result": null,
+  "source": "live",
+  "sport": "nhl",
+  "url": "https://polymarket.com/event/nhl-min-pit-2027-01-01",
+  "venues": {
+   "kalshi": {
+    "ask": 0.31,
+    "ask_size": 29670.84,
+    "fee": 0.015,
+    "status": "ok",
+    "team": "Pittsburgh",
+    "ticker": "KXNHLGAME-27JAN01MINPIT-PIT",
+    "url": "https://kalshi.com/markets/kxnhlgame"
+   },
+   "pmus": {
+    "ask": 0.31,
+    "fee": 0.0203,
+    "market": "aec-nhl-min-pit-2027-01-01",
+    "raw_ask": 0.7,
+    "raw_bid": 0.69,
+    "side": 1,
+    "status": "ok",
+    "url": "https://polymarket.us/event/nhl-min-pit-2027-01-01"
    }
   }
  }
