@@ -1,6 +1,6 @@
 {
- "updated": "2027-01-01T12:21:37.916276+00:00",
- "last_look": "2027-01-01T05:51:14.703522+00:00",
+ "updated": "2027-01-01T13:01:40.760585+00:00",
+ "last_look": "2027-01-01T13:01:40.760585+00:00",
  "min_ev": 0.02,
  "stake": 100.0,
  "record": {
@@ -12,7 +12,7 @@
   "roi": -0.1357,
   "expected_w": 65.0,
   "avg_ev": 0.0306,
-  "pending": 1
+  "pending": 5
  },
  "by_book": {
   "Kalshi": {
@@ -35,7 +35,7 @@
    "roi": -0.1435,
    "expected_w": 64.5,
    "avg_ev": 0.0307,
-   "pending": 1
+   "pending": 5
   }
  },
  "by_sport": {
@@ -70,7 +70,7 @@
    "roi": -0.0808,
    "expected_w": 45.4,
    "avg_ev": 0.0282,
-   "pending": 0
+   "pending": 3
   },
   "icehockey_nhl": {
    "n": 23,
@@ -81,7 +81,7 @@
    "roi": -0.3156,
    "expected_w": 9.5,
    "avg_ev": 0.0289,
-   "pending": 0
+   "pending": 1
   }
  },
  "by_market": {
@@ -94,7 +94,7 @@
    "roi": -0.1984,
    "expected_w": 29.3,
    "avg_ev": 0.0357,
-   "pending": 0
+   "pending": 3
   },
   "spreads": {
    "n": 42,
@@ -105,7 +105,7 @@
    "roi": -0.0228,
    "expected_w": 20.1,
    "avg_ev": 0.0254,
-   "pending": 0
+   "pending": 1
   },
   "totals": {
    "n": 31,
@@ -129,7 +129,7 @@
    "roi": -0.0281,
    "expected_w": 45.9,
    "avg_ev": 0.0236,
-   "pending": 0
+   "pending": 1
   },
   "+3-5%": {
    "n": 36,
@@ -140,7 +140,7 @@
    "roi": -0.1703,
    "expected_w": 14.8,
    "avg_ev": 0.0369,
-   "pending": 1
+   "pending": 3
   },
   "+5% or more": {
    "n": 11,
@@ -151,7 +151,7 @@
    "roi": -1.0,
    "expected_w": 4.3,
    "avg_ev": 0.0739,
-   "pending": 0
+   "pending": 1
   }
  },
  "by_price": {
@@ -175,7 +175,7 @@
    "roi": -0.0065,
    "expected_w": 39.7,
    "avg_ev": 0.0282,
-   "pending": 1
+   "pending": 3
   },
   "3 +150 to +249": {
    "n": 38,
@@ -186,7 +186,7 @@
    "roi": -0.4526,
    "expected_w": 13.5,
    "avg_ev": 0.0342,
-   "pending": 0
+   "pending": 2
   },
   "4 +250 or longer": {
    "n": 12,
@@ -201,6 +201,90 @@
   }
  },
  "open": [
+  {
+   "event_id": "8ac5a8398bd1a495f71ebd50357ecf93",
+   "sport_key": "basketball_ncaab",
+   "game": "Niagara Purple Eagles @ Sacred Heart Pioneers",
+   "home": "Sacred Heart Pioneers",
+   "away": "Niagara Purple Eagles",
+   "start": "2027-01-01T19:00:00Z",
+   "market": "h2h",
+   "name": "Niagara Purple Eagles",
+   "point": null,
+   "label": "Niagara Purple Eagles to win",
+   "book": "novig",
+   "book_name": "Novig",
+   "price": 213,
+   "dec": 3.13,
+   "fair": 0.3405,
+   "ev": 0.0656,
+   "side": [
+    "8ac5a8398bd1a495f71ebd50357ecf93",
+    "h2h",
+    "Niagara Purple Eagles"
+   ],
+   "stake": 100,
+   "found_at": "2027-01-01T13:01:40.760585+00:00",
+   "result": null,
+   "pnl": null,
+   "id": "8ac5a8398bd1a495f71ebd50357ecf93|h2h|Niagara Purple Eagles|None|novig"
+  },
+  {
+   "event_id": "ea45dd769f60f2e0e0770554f0f1d3fe",
+   "sport_key": "icehockey_nhl",
+   "game": "Minnesota Wild @ Pittsburgh Penguins",
+   "home": "Pittsburgh Penguins",
+   "away": "Minnesota Wild",
+   "start": "2027-01-01T23:10:00Z",
+   "market": "h2h",
+   "name": "Pittsburgh Penguins",
+   "point": null,
+   "label": "Pittsburgh Penguins to win",
+   "book": "novig",
+   "book_name": "Novig",
+   "price": 203,
+   "dec": 3.03,
+   "fair": 0.3442,
+   "ev": 0.043,
+   "side": [
+    "ea45dd769f60f2e0e0770554f0f1d3fe",
+    "h2h",
+    "Pittsburgh Penguins"
+   ],
+   "stake": 100,
+   "found_at": "2027-01-01T13:01:40.760585+00:00",
+   "result": null,
+   "pnl": null,
+   "id": "ea45dd769f60f2e0e0770554f0f1d3fe|h2h|Pittsburgh Penguins|None|novig"
+  },
+  {
+   "event_id": "be0c477711bf07b464662259c000e141",
+   "sport_key": "basketball_ncaab",
+   "game": "UIC Flames @ Belmont Bruins",
+   "home": "Belmont Bruins",
+   "away": "UIC Flames",
+   "start": "2027-01-01T22:00:00Z",
+   "market": "h2h",
+   "name": "Belmont Bruins",
+   "point": null,
+   "label": "Belmont Bruins to win",
+   "book": "novig",
+   "book_name": "Novig",
+   "price": 111,
+   "dec": 2.11,
+   "fair": 0.4911,
+   "ev": 0.0362,
+   "side": [
+    "be0c477711bf07b464662259c000e141",
+    "h2h",
+    "Belmont Bruins"
+   ],
+   "stake": 100,
+   "found_at": "2027-01-01T13:01:40.760585+00:00",
+   "result": null,
+   "pnl": null,
+   "id": "be0c477711bf07b464662259c000e141|h2h|Belmont Bruins|None|novig"
+  },
   {
    "event_id": "366e07cb355b054b5747aa173e789f93",
    "sport_key": "americanfootball_ncaaf",
@@ -228,9 +312,110 @@
    "result": null,
    "pnl": null,
    "id": "366e07cb355b054b5747aa173e789f93|totals|Under|43.5|novig"
+  },
+  {
+   "event_id": "8c4029dc5c2b1627434fddf5d274ec73",
+   "sport_key": "basketball_ncaab",
+   "game": "Canisius Golden Griffins @ Marist Red Foxes",
+   "home": "Marist Red Foxes",
+   "away": "Canisius Golden Griffins",
+   "start": "2027-01-01T19:00:00Z",
+   "market": "spreads",
+   "name": "Canisius Golden Griffins",
+   "point": 12.5,
+   "label": "Canisius Golden Griffins +12.5",
+   "book": "novig",
+   "book_name": "Novig",
+   "price": 106,
+   "dec": 2.06,
+   "fair": 0.4978,
+   "ev": 0.0254,
+   "side": [
+    "8c4029dc5c2b1627434fddf5d274ec73",
+    "spreads",
+    "Canisius Golden Griffins"
+   ],
+   "stake": 100,
+   "found_at": "2027-01-01T13:01:40.760585+00:00",
+   "result": null,
+   "pnl": null,
+   "id": "8c4029dc5c2b1627434fddf5d274ec73|spreads|Canisius Golden Griffins|12.5|novig"
   }
  ],
- "now": [],
+ "now": [
+  {
+   "event_id": "8ac5a8398bd1a495f71ebd50357ecf93",
+   "sport_key": "basketball_ncaab",
+   "game": "Niagara Purple Eagles @ Sacred Heart Pioneers",
+   "home": "Sacred Heart Pioneers",
+   "away": "Niagara Purple Eagles",
+   "start": "2027-01-01T19:00:00Z",
+   "market": "h2h",
+   "name": "Niagara Purple Eagles",
+   "point": null,
+   "label": "Niagara Purple Eagles to win",
+   "book": "novig",
+   "book_name": "Novig",
+   "price": 213,
+   "dec": 3.13,
+   "fair": 0.3405,
+   "ev": 0.0656
+  },
+  {
+   "event_id": "ea45dd769f60f2e0e0770554f0f1d3fe",
+   "sport_key": "icehockey_nhl",
+   "game": "Minnesota Wild @ Pittsburgh Penguins",
+   "home": "Pittsburgh Penguins",
+   "away": "Minnesota Wild",
+   "start": "2027-01-01T23:10:00Z",
+   "market": "h2h",
+   "name": "Pittsburgh Penguins",
+   "point": null,
+   "label": "Pittsburgh Penguins to win",
+   "book": "novig",
+   "book_name": "Novig",
+   "price": 203,
+   "dec": 3.03,
+   "fair": 0.3442,
+   "ev": 0.043
+  },
+  {
+   "event_id": "be0c477711bf07b464662259c000e141",
+   "sport_key": "basketball_ncaab",
+   "game": "UIC Flames @ Belmont Bruins",
+   "home": "Belmont Bruins",
+   "away": "UIC Flames",
+   "start": "2027-01-01T22:00:00Z",
+   "market": "h2h",
+   "name": "Belmont Bruins",
+   "point": null,
+   "label": "Belmont Bruins to win",
+   "book": "novig",
+   "book_name": "Novig",
+   "price": 111,
+   "dec": 2.11,
+   "fair": 0.4911,
+   "ev": 0.0362
+  },
+  {
+   "event_id": "8c4029dc5c2b1627434fddf5d274ec73",
+   "sport_key": "basketball_ncaab",
+   "game": "Canisius Golden Griffins @ Marist Red Foxes",
+   "home": "Marist Red Foxes",
+   "away": "Canisius Golden Griffins",
+   "start": "2027-01-01T19:00:00Z",
+   "market": "spreads",
+   "name": "Canisius Golden Griffins",
+   "point": 12.5,
+   "label": "Canisius Golden Griffins +12.5",
+   "book": "novig",
+   "book_name": "Novig",
+   "price": 106,
+   "dec": 2.06,
+   "fair": 0.4978,
+   "ev": 0.0254
+  }
+ ],
  "recent": [
   {
    "event_id": "a2c4b2d6dca9176a28784f7708b9082d",
