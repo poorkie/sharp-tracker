@@ -1,18 +1,18 @@
 # Sharp Tracker: graded record
 
-Updated 2027-01-01 17:20 UTC. Every alert is logged at the price when it fired and graded automatically, losses included. CLV = price at game start minus alert price; consistently positive CLV is the strongest sign of real edge.
+Updated 2027-01-01 17:30 UTC. Every alert is logged at the price when it fired and graded automatically, losses included. CLV = price at game start minus alert price; consistently positive CLV is the strongest sign of real edge.
 
 ## Overall
 | | Record | Units ($100 = 1u) | ROI | Avg CLV | Beat close | Pending |
 |---|---|---|---|---|---|---|
-| All alerts | 223-204 | -2.63u | -0.6% | -0.1¢ | 34% | 7 |
+| All alerts | 223-204 | -2.63u | -0.6% | -0.1¢ | 34% | 9 |
 
 ## By signal
 | | Record | Units ($100 = 1u) | ROI | Avg CLV | Beat close | Pending |
 |---|---|---|---|---|---|---|
 | CONSENSUS | 5-5 | -1.90u | -19.0% | +0.4¢ | 30% | 0 |
 | ELITE | 0-3 | -3.00u | -100.0% | -1.3¢ | 33% | 0 |
-| ELITE_CONSENSUS | 218-196 | +2.27u | +0.5% | -0.1¢ | 34% | 7 |
+| ELITE_CONSENSUS | 218-196 | +2.27u | +0.5% | -0.1¢ | 34% | 9 |
 
 ## By sport
 | | Record | Units ($100 = 1u) | ROI | Avg CLV | Beat close | Pending |
@@ -22,17 +22,19 @@ Updated 2027-01-01 17:20 UTC. Every alert is logged at the price when it fired a
 | CFB | 1-0 | +1.60u | +159.7% | +4.0¢ | 100% | 0 |
 | DOTA2 | 1-4 | -3.54u | -70.8% | -0.2¢ | 0% | 0 |
 | EPL | 22-17 | -1.50u | -3.8% | -0.1¢ | 31% | 1 |
-| NBA | 131-110 | +12.58u | +5.2% | -0.0¢ | 41% | 6 |
+| NBA | 131-110 | +12.58u | +5.2% | -0.0¢ | 41% | 7 |
 | NFL | 33-38 | -9.80u | -13.8% | -0.1¢ | 30% | 0 |
-| NHL | 24-30 | -6.84u | -12.7% | -0.5¢ | 15% | 0 |
+| NHL | 24-30 | -6.84u | -12.7% | -0.5¢ | 15% | 1 |
 
 ## Last 50 alerts
 | Alerted (UTC) | Sport | Pick | Entry | Close | Books fair | Sharps | Result |
 |---|---|---|---|---|---|---|---|
-| 2027-01-01 17:20 | NBA | [Spurs: Spurs vs. Wizards](https://polymarket.com/event/nba-sas-was-2027-01-01) | 0.82 | 0.82 | 84% | 7 / $36,969 | pending |
+| 2027-01-01 17:30 | NBA | [Under 226.5: Celtics vs. Jazz](https://polymarket.com/event/nba-bos-uta-2027-01-01) | 0.52 | 0.52 | – | 3 / $6,203 | pending |
+| 2027-01-01 17:30 | NHL | [Philadelphia Flyers: Philadelphia Flyers vs. San Jose Sharks](https://polymarket.com/event/nhl-phi-sj-2027-01-01) | 0.47 | 0.47 | 49% | 3 / $5,061 | pending |
+| 2027-01-01 17:20 | NBA | [Spurs: Spurs vs. Wizards](https://polymarket.com/event/nba-sas-was-2027-01-01) | 0.82 | 0.83 | 84% | 7 / $36,969 | pending |
 | 2027-01-01 16:30 | NBA | [Over 220.5: Mavericks vs. Rockets](https://polymarket.com/event/nba-dal-hou-2027-01-01) | 0.47 | 0.47 | – | 3 / $4,643 | pending |
-| 2027-01-01 16:10 | NBA | [Over 215.5: Spurs vs. Wizards](https://polymarket.com/event/nba-sas-was-2027-01-01) | 0.54 | 0.53 | – | 4 / $3,376 | pending |
-| 2027-01-01 15:00 | NBA | [Spurs -12.5: Spurs vs. Wizards](https://polymarket.com/event/nba-sas-was-2027-01-01) | 0.52 | 0.46 | – | 5 / $10,013 | pending |
+| 2027-01-01 16:10 | NBA | [Over 215.5: Spurs vs. Wizards](https://polymarket.com/event/nba-sas-was-2027-01-01) | 0.54 | 0.52 | – | 4 / $3,376 | pending |
+| 2027-01-01 15:00 | NBA | [Spurs -12.5: Spurs vs. Wizards](https://polymarket.com/event/nba-sas-was-2027-01-01) | 0.52 | 0.47 | – | 5 / $10,013 | pending |
 | 2027-01-01 14:40 | NBA | [Bucks +11.5: 76ers vs. Bucks](https://polymarket.com/event/nba-phi-mil-2027-01-01) | 0.46 | 0.45 | – | 4 / $2,905 | pending |
 | 2027-01-01 07:10 | EPL | [Leeds United FC not to win: Leeds United FC vs. Everton FC](https://polymarket.com/event/epl-lee-eve-2027-01-01) | 0.47 | 0.47 | 48% | 5 / $9,167 | pending |
 | 2027-01-01 01:30 | NBA | [Rockets: Mavericks vs. Rockets](https://polymarket.com/event/nba-dal-hou-2027-01-01) | 0.88 | 0.85 | 88% | 10 / $7,437 | pending |
@@ -77,5 +79,3 @@ Updated 2027-01-01 17:20 UTC. Every alert is logged at the price when it fired a
 | 2026-12-30 19:20 | NBA | [Over 218.5: Pelicans vs. Pistons](https://polymarket.com/event/nba-nop-det-2026-12-30) | 0.48 | 0.47 | – | 6 / $2,525 | LOSS (-100) |
 | 2026-12-30 19:10 | EPL | [Over 2.5: Ipswich Town FC vs. Chelsea FC - More Markets](https://polymarket.com/event/epl-ips-che-2026-12-30-more-markets) | 0.55 | 0.53 | – | 3 / $27,573 | WIN (+83) |
 | 2026-12-30 18:20 | EPL | [Fulham FC +1.5: Fulham FC vs. Arsenal FC - More Markets](https://polymarket.com/event/epl-ful-ars-2026-12-30-more-markets) | 0.65 | 0.64 | – | 5 / $23,359 | WIN (+55) |
-| 2026-12-30 18:20 | EPL | [Fulham FC to win: Fulham FC vs. Arsenal FC](https://polymarket.com/event/epl-ful-ars-2026-12-30) | 0.12 | 0.12 | 14% | 4 / $2,623 | LOSS (-100) |
-| 2026-12-30 18:00 | EPL | [Under 2.5: Fulham FC vs. Arsenal FC - More Markets](https://polymarket.com/event/epl-ful-ars-2026-12-30-more-markets) | 0.53 | 0.49 | – | 5 / $27,849 | LOSS (-100) |
