@@ -1,6 +1,6 @@
 {
- "updated": "2027-01-01T10:01:43.364951+00:00",
- "scanned_at": "2026-12-31T22:13:49.358255+00:00",
+ "updated": "2027-01-01T16:31:34.292222+00:00",
+ "scanned_at": "2027-01-01T16:31:34.292222+00:00",
  "record": {
   "n": 40,
   "w": 13,
@@ -69,19 +69,19 @@
    "id": "be268ce293-jacoby brissett-236.5-josh cuevas-8.5",
    "legs": [
     {
+     "actual": 328.0,
      "fair": 0.4991,
      "line": 236.5,
      "market": "player_pass_yds",
-     "player": "Jacoby Brissett",
-     "actual": 328.0
+     "player": "Jacoby Brissett"
     },
     {
+     "actual": 21.0,
      "fair": 0.4975,
      "line": 8.5,
      "market": "player_reception_yds",
      "player": "Josh Cuevas",
-     "team": "Baltimore Ravens",
-     "actual": 21.0
+     "team": "Baltimore Ravens"
     }
    ],
    "novig_ratio": 1.119,
@@ -102,19 +102,19 @@
    "id": "be268ce293-joe burrow-279.5-andrei iosivas-10.5",
    "legs": [
     {
+     "actual": 410.0,
      "fair": 0.5,
      "line": 279.5,
      "market": "player_pass_yds",
-     "player": "Joe Burrow",
-     "actual": 410.0
+     "player": "Joe Burrow"
     },
     {
+     "actual": 15.0,
      "fair": 0.4999,
      "line": 10.5,
      "market": "player_reception_yds",
      "player": "Andrei Iosivas",
-     "team": "Cincinnati Bengals",
-     "actual": 15.0
+     "team": "Cincinnati Bengals"
     }
    ],
    "novig_ratio": 1.108,
@@ -1380,439 +1380,32 @@
    "true_ratio": 1.225
   }
  ],
- "board": [
-  {
-   "cat": "own4",
-   "ev": 0.0856,
-   "event_id": "be268ce293cf4fad1c0c867a3ca4c257",
-   "fair_joint": 0.3105,
-   "game": "Baltimore Ravens @ Cincinnati Bengals",
-   "id": "be268ce293-jacoby brissett-237.5-josh cuevas-7.5",
-   "legs": [
-    {
-     "fair": 0.4996,
-     "line": 237.5,
-     "market": "player_pass_yds",
-     "player": "Jacoby Brissett"
-    },
-    {
-     "fair": 0.4998,
-     "line": 7.5,
-     "market": "player_reception_yds",
-     "player": "Josh Cuevas",
-     "team": "Baltimore Ravens"
-    }
-   ],
-   "novig_ratio": 1.145,
-   "phi": 0.2431,
-   "price": 0.286,
-   "sport": "nfl",
-   "start": "2027-01-01T01:16:00Z",
-   "true_ratio": 1.243
-  },
-  {
-   "cat": "own4",
-   "ev": 0.0811,
-   "event_id": "be268ce293cf4fad1c0c867a3ca4c257",
-   "fair_joint": 0.3124,
-   "game": "Baltimore Ravens @ Cincinnati Bengals",
-   "id": "be268ce293-joe burrow-280.5-andrei iosivas-10.5",
-   "legs": [
-    {
-     "fair": 0.506,
-     "line": 280.5,
-     "market": "player_pass_yds",
-     "player": "Joe Burrow"
-    },
-    {
-     "fair": 0.4974,
-     "line": 10.5,
-     "market": "player_reception_yds",
-     "player": "Andrei Iosivas",
-     "team": "Cincinnati Bengals"
-    }
-   ],
-   "novig_ratio": 1.148,
-   "phi": 0.2431,
-   "price": 0.289,
-   "sport": "nfl",
-   "start": "2027-01-01T01:16:00Z",
-   "true_ratio": 1.241
-  },
-  {
-   "cat": "own3",
-   "ev": 0.0021,
-   "event_id": "be268ce293cf4fad1c0c867a3ca4c257",
-   "fair_joint": 0.2896,
-   "game": "Baltimore Ravens @ Cincinnati Bengals",
-   "id": "be268ce293-jacoby brissett-237.5-mark andrews-27.5",
-   "legs": [
-    {
-     "fair": 0.4996,
-     "line": 237.5,
-     "market": "player_pass_yds",
-     "player": "Jacoby Brissett"
-    },
-    {
-     "fair": 0.4779,
-     "line": 27.5,
-     "market": "player_reception_yds",
-     "player": "Mark Andrews",
-     "team": "Baltimore Ravens"
-    }
-   ],
-   "novig_ratio": 1.21,
-   "phi": 0.2035,
-   "price": 0.289,
-   "sport": "nfl",
-   "start": "2027-01-01T01:16:00Z",
-   "true_ratio": 1.213
-  },
-  {
-   "cat": "own2",
-   "ev": -0.0011,
-   "event_id": "be268ce293cf4fad1c0c867a3ca4c257",
-   "fair_joint": 0.3167,
-   "game": "Baltimore Ravens @ Cincinnati Bengals",
-   "id": "be268ce293-joe burrow-280.5-tee higgins-70.5",
-   "legs": [
-    {
-     "fair": 0.506,
-     "line": 280.5,
-     "market": "player_pass_yds",
-     "player": "Joe Burrow"
-    },
-    {
-     "fair": 0.4742,
-     "line": 70.5,
-     "market": "player_reception_yds",
-     "player": "Tee Higgins",
-     "team": "Cincinnati Bengals"
-    }
-   ],
-   "novig_ratio": 1.321,
-   "phi": 0.3073,
-   "price": 0.317,
-   "sport": "nfl",
-   "start": "2027-01-01T01:16:00Z",
-   "true_ratio": 1.32
-  },
-  {
-   "cat": "own2",
-   "ev": -0.0089,
-   "event_id": "be268ce293cf4fad1c0c867a3ca4c257",
-   "fair_joint": 0.3271,
-   "game": "Baltimore Ravens @ Cincinnati Bengals",
-   "id": "be268ce293-jacoby brissett-237.5-jakobi lane-49.5",
-   "legs": [
-    {
-     "fair": 0.4996,
-     "line": 237.5,
-     "market": "player_pass_yds",
-     "player": "Jacoby Brissett"
-    },
-    {
-     "fair": 0.5008,
-     "line": 49.5,
-     "market": "player_reception_yds",
-     "player": "Ja'Kobi Lane",
-     "team": "Baltimore Ravens"
-    }
-   ],
-   "novig_ratio": 1.319,
-   "phi": 0.3073,
-   "price": 0.33,
-   "sport": "nfl",
-   "start": "2027-01-01T01:16:00Z",
-   "true_ratio": 1.307
-  },
-  {
-   "cat": "own3",
-   "ev": -0.0164,
-   "event_id": "be268ce293cf4fad1c0c867a3ca4c257",
-   "fair_joint": 0.303,
-   "game": "Baltimore Ravens @ Cincinnati Bengals",
-   "id": "be268ce293-joe burrow-280.5-mike gesicki-17.5",
-   "legs": [
-    {
-     "fair": 0.506,
-     "line": 280.5,
-     "market": "player_pass_yds",
-     "player": "Joe Burrow"
-    },
-    {
-     "fair": 0.4982,
-     "line": 17.5,
-     "market": "player_reception_yds",
-     "player": "Mike Gesicki",
-     "team": "Cincinnati Bengals"
-    }
-   ],
-   "novig_ratio": 1.222,
-   "phi": 0.2035,
-   "price": 0.308,
-   "sport": "nfl",
-   "start": "2027-01-01T01:16:00Z",
-   "true_ratio": 1.202
-  },
-  {
-   "cat": "own1",
-   "ev": -0.0329,
-   "event_id": "be268ce293cf4fad1c0c867a3ca4c257",
-   "fair_joint": 0.3211,
-   "game": "Baltimore Ravens @ Cincinnati Bengals",
-   "id": "be268ce293-joe burrow-280.5-jamarr chase-87.5",
-   "legs": [
-    {
-     "fair": 0.506,
-     "line": 280.5,
-     "market": "player_pass_yds",
-     "player": "Joe Burrow"
-    },
-    {
-     "fair": 0.4832,
-     "line": 87.5,
-     "market": "player_reception_yds",
-     "player": "Ja'Marr Chase",
-     "team": "Cincinnati Bengals"
-    }
-   ],
-   "novig_ratio": 1.358,
-   "phi": 0.3066,
-   "price": 0.332,
-   "sport": "nfl",
-   "start": "2027-01-01T01:16:00Z",
-   "true_ratio": 1.313
-  },
-  {
-   "cat": "own1",
-   "ev": -0.0345,
-   "event_id": "be268ce293cf4fad1c0c867a3ca4c257",
-   "fair_joint": 0.3273,
-   "game": "Baltimore Ravens @ Cincinnati Bengals",
-   "id": "be268ce293-jacoby brissett-237.5-zay flowers-76.5",
-   "legs": [
-    {
-     "fair": 0.4996,
-     "line": 237.5,
-     "market": "player_pass_yds",
-     "player": "Jacoby Brissett"
-    },
-    {
-     "fair": 0.5017,
-     "line": 76.5,
-     "market": "player_reception_yds",
-     "player": "Zay Flowers",
-     "team": "Baltimore Ravens"
-    }
-   ],
-   "novig_ratio": 1.352,
-   "phi": 0.3066,
-   "price": 0.339,
-   "sport": "nfl",
-   "start": "2027-01-01T01:16:00Z",
-   "true_ratio": 1.306
-  },
-  {
-   "cat": "opp",
-   "ev": -0.037,
-   "event_id": "be268ce293cf4fad1c0c867a3ca4c257",
-   "fair_joint": 0.235,
-   "game": "Baltimore Ravens @ Cincinnati Bengals",
-   "id": "be268ce293-jacoby brissett-237.5-tee higgins-70.5",
-   "legs": [
-    {
-     "fair": 0.4996,
-     "line": 237.5,
-     "market": "player_pass_yds",
-     "player": "Jacoby Brissett"
-    },
-    {
-     "fair": 0.4742,
-     "line": 70.5,
-     "market": "player_reception_yds",
-     "player": "Tee Higgins",
-     "team": "Cincinnati Bengals"
-    }
-   ],
-   "novig_ratio": 1.03,
-   "phi": -0.0078,
-   "price": 0.244,
-   "sport": "nfl",
-   "start": "2027-01-01T01:16:00Z",
-   "true_ratio": 0.992
-  },
-  {
-   "cat": "opp",
-   "ev": -0.0495,
-   "event_id": "be268ce293cf4fad1c0c867a3ca4c257",
-   "fair_joint": 0.2519,
-   "game": "Baltimore Ravens @ Cincinnati Bengals",
-   "id": "be268ce293-joe burrow-280.5-zay flowers-76.5",
-   "legs": [
-    {
-     "fair": 0.506,
-     "line": 280.5,
-     "market": "player_pass_yds",
-     "player": "Joe Burrow"
-    },
-    {
-     "fair": 0.5017,
-     "line": 76.5,
-     "market": "player_reception_yds",
-     "player": "Zay Flowers",
-     "team": "Baltimore Ravens"
-    }
-   ],
-   "novig_ratio": 1.044,
-   "phi": -0.0078,
-   "price": 0.265,
-   "sport": "nfl",
-   "start": "2027-01-01T01:16:00Z",
-   "true_ratio": 0.992
-  },
-  {
-   "cat": "opp",
-   "ev": -0.0519,
-   "event_id": "be268ce293cf4fad1c0c867a3ca4c257",
-   "fair_joint": 0.2399,
-   "game": "Baltimore Ravens @ Cincinnati Bengals",
-   "id": "be268ce293-joe burrow-280.5-mark andrews-27.5",
-   "legs": [
-    {
-     "fair": 0.506,
-     "line": 280.5,
-     "market": "player_pass_yds",
-     "player": "Joe Burrow"
-    },
-    {
-     "fair": 0.4779,
-     "line": 27.5,
-     "market": "player_reception_yds",
-     "player": "Mark Andrews",
-     "team": "Baltimore Ravens"
-    }
-   ],
-   "novig_ratio": 1.046,
-   "phi": -0.0078,
-   "price": 0.253,
-   "sport": "nfl",
-   "start": "2027-01-01T01:16:00Z",
-   "true_ratio": 0.992
-  },
-  {
-   "cat": "opp",
-   "ev": -0.0537,
-   "event_id": "be268ce293cf4fad1c0c867a3ca4c257",
-   "fair_joint": 0.247,
-   "game": "Baltimore Ravens @ Cincinnati Bengals",
-   "id": "be268ce293-jacoby brissett-237.5-mike gesicki-17.5",
-   "legs": [
-    {
-     "fair": 0.4996,
-     "line": 237.5,
-     "market": "player_pass_yds",
-     "player": "Jacoby Brissett"
-    },
-    {
-     "fair": 0.4982,
-     "line": 17.5,
-     "market": "player_reception_yds",
-     "player": "Mike Gesicki",
-     "team": "Cincinnati Bengals"
-    }
-   ],
-   "novig_ratio": 1.049,
-   "phi": -0.0078,
-   "price": 0.261,
-   "sport": "nfl",
-   "start": "2027-01-01T01:16:00Z",
-   "true_ratio": 0.992
-  },
-  {
-   "cat": "opp",
-   "ev": -0.0922,
-   "event_id": "be268ce293cf4fad1c0c867a3ca4c257",
-   "fair_joint": 0.2515,
-   "game": "Baltimore Ravens @ Cincinnati Bengals",
-   "id": "be268ce293-joe burrow-280.5-jakobi lane-49.5",
-   "legs": [
-    {
-     "fair": 0.506,
-     "line": 280.5,
-     "market": "player_pass_yds",
-     "player": "Joe Burrow"
-    },
-    {
-     "fair": 0.5008,
-     "line": 49.5,
-     "market": "player_reception_yds",
-     "player": "Ja'Kobi Lane",
-     "team": "Baltimore Ravens"
-    }
-   ],
-   "novig_ratio": 1.093,
-   "phi": -0.0078,
-   "price": 0.277,
-   "sport": "nfl",
-   "start": "2027-01-01T01:16:00Z",
-   "true_ratio": 0.992
-  },
-  {
-   "cat": "opp",
-   "ev": -0.0964,
-   "event_id": "be268ce293cf4fad1c0c867a3ca4c257",
-   "fair_joint": 0.2395,
-   "game": "Baltimore Ravens @ Cincinnati Bengals",
-   "id": "be268ce293-jacoby brissett-237.5-jamarr chase-87.5",
-   "legs": [
-    {
-     "fair": 0.4996,
-     "line": 237.5,
-     "market": "player_pass_yds",
-     "player": "Jacoby Brissett"
-    },
-    {
-     "fair": 0.4832,
-     "line": 87.5,
-     "market": "player_reception_yds",
-     "player": "Ja'Marr Chase",
-     "team": "Cincinnati Bengals"
-    }
-   ],
-   "novig_ratio": 1.098,
-   "phi": -0.0078,
-   "price": 0.265,
-   "sport": "nfl",
-   "start": "2027-01-01T01:16:00Z",
-   "true_ratio": 0.992
-  }
- ],
+ "board": [],
  "correlations": {
-  "opp": {
-   "n": 1070,
-   "phi": -0.0078,
-   "ratio": 0.992
+  "own3": {
+   "phi": 0.2003,
+   "ratio": 1.193,
+   "n": 355
   },
   "own1": {
-   "n": 374,
-   "phi": 0.3066,
-   "ratio": 1.303
+   "phi": 0.3047,
+   "ratio": 1.3,
+   "n": 376
   },
   "own2": {
-   "n": 342,
-   "phi": 0.3073,
-   "ratio": 1.313
+   "phi": 0.3113,
+   "ratio": 1.317,
+   "n": 344
   },
-  "own3": {
-   "n": 354,
-   "phi": 0.2035,
-   "ratio": 1.196
+  "opp": {
+   "phi": -0.0086,
+   "ratio": 0.991,
+   "n": 1075
   },
   "own4": {
-   "n": 332,
-   "phi": 0.2431,
-   "ratio": 1.237
+   "phi": 0.2368,
+   "ratio": 1.231,
+   "n": 324
   }
  },
  "min_ev": 0.05
