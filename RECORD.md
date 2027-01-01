@@ -1,18 +1,18 @@
 # Sharp Tracker: graded record
 
-Updated 2027-01-01 00:00 UTC. Every alert is logged at the price when it fired and graded automatically, losses included. CLV = price at game start minus alert price; consistently positive CLV is the strongest sign of real edge.
+Updated 2027-01-01 00:10 UTC. Every alert is logged at the price when it fired and graded automatically, losses included. CLV = price at game start minus alert price; consistently positive CLV is the strongest sign of real edge.
 
 ## Overall
 | | Record | Units ($100 = 1u) | ROI | Avg CLV | Beat close | Pending |
 |---|---|---|---|---|---|---|
-| All alerts | 217-199 | -2.81u | -0.7% | -0.1¢ | 34% | 8 |
+| All alerts | 217-199 | -2.81u | -0.7% | -0.1¢ | 34% | 9 |
 
 ## By signal
 | | Record | Units ($100 = 1u) | ROI | Avg CLV | Beat close | Pending |
 |---|---|---|---|---|---|---|
 | CONSENSUS | 5-5 | -1.90u | -19.0% | +0.4¢ | 30% | 0 |
 | ELITE | 0-3 | -3.00u | -100.0% | -1.3¢ | 33% | 0 |
-| ELITE_CONSENSUS | 212-191 | +2.09u | +0.5% | -0.1¢ | 34% | 8 |
+| ELITE_CONSENSUS | 212-191 | +2.09u | +0.5% | -0.1¢ | 34% | 9 |
 
 ## By sport
 | | Record | Units ($100 = 1u) | ROI | Avg CLV | Beat close | Pending |
@@ -23,17 +23,18 @@ Updated 2027-01-01 00:00 UTC. Every alert is logged at the price when it fired a
 | DOTA2 | 1-4 | -3.54u | -70.8% | -0.2¢ | 0% | 0 |
 | EPL | 22-17 | -1.50u | -3.8% | -0.1¢ | 31% | 0 |
 | NBA | 126-107 | +11.17u | +4.8% | -0.0¢ | 41% | 7 |
-| NFL | 32-38 | -10.57u | -15.1% | -0.1¢ | 30% | 0 |
+| NFL | 32-38 | -10.57u | -15.1% | -0.1¢ | 30% | 1 |
 | NHL | 24-28 | -4.84u | -9.3% | -0.5¢ | 14% | 1 |
 
 ## Last 50 alerts
 | Alerted (UTC) | Sport | Pick | Entry | Close | Books fair | Sharps | Result |
 |---|---|---|---|---|---|---|---|
+| 2027-01-01 00:10 | NFL | [Ravens +13.5: Ravens vs. Bengals](https://polymarket.com/event/nfl-bal-cin-2027-01-01) | 0.56 | 0.56 | – | 3 / $9,266 | pending |
 | 2026-12-31 21:30 | NBA | [Under 222.5: Nets vs. Kings](https://polymarket.com/event/nba-bkn-sac-2026-12-31) | 0.46 | 0.45 | – | 4 / $7,566 | pending |
 | 2026-12-31 20:50 | NBA | [Nets -5.5: Nets vs. Kings](https://polymarket.com/event/nba-bkn-sac-2026-12-31) | 0.48 | 0.48 | – | 3 / $2,571 | pending |
 | 2026-12-31 20:40 | NBA | [Timberwolves +2.5: Nuggets vs. Timberwolves](https://polymarket.com/event/nba-den-min-2026-12-31) | 0.52 | 0.52 | – | 3 / $5,611 | LOSS (-100) |
 | 2026-12-31 20:10 | NBA | [Knicks: Knicks vs. Suns](https://polymarket.com/event/nba-nyk-phx-2026-12-31) | 0.47 | 0.52 | 55% | 8 / $29,177 | pending |
-| 2026-12-31 20:10 | NBA | [Suns +2.5: Knicks vs. Suns](https://polymarket.com/event/nba-nyk-phx-2026-12-31) | 0.57 | 0.56 | – | 3 / $7,115 | pending |
+| 2026-12-31 20:10 | NBA | [Suns +2.5: Knicks vs. Suns](https://polymarket.com/event/nba-nyk-phx-2026-12-31) | 0.57 | 0.55 | – | 3 / $7,115 | pending |
 | 2026-12-31 19:50 | NHL | [St. Louis Blues: St. Louis Blues vs. Vegas Golden Knights](https://polymarket.com/event/nhl-stl-las-2026-12-31) | 0.39 | 0.39 | 40% | 5 / $6,281 | WIN (+160) |
 | 2026-12-31 19:20 | NBA | [Over 229.5: Clippers vs. Cavaliers](https://polymarket.com/event/nba-lac-cle-2026-12-31) | 0.48 | 0.54 | – | 3 / $11,009 | WIN (+106) |
 | 2026-12-31 19:00 | NBA | [Over 231.5: Bucks vs. Hawks](https://polymarket.com/event/nba-mil-atl-2026-12-31) | 0.42 | 0.42 | – | 3 / $5,914 | WIN (+135) |
@@ -78,4 +79,3 @@ Updated 2027-01-01 00:00 UTC. Every alert is logged at the price when it fired a
 | 2026-12-30 13:00 | NBA | [Knicks -5.5: Knicks vs. Jazz](https://polymarket.com/event/nba-nyk-uta-2026-12-30) | 0.52 | 0.51 | – | 3 / $5,793 | LOSS (-100) |
 | 2026-12-30 12:30 | NBA | [Suns -1.5: 76ers vs. Suns](https://polymarket.com/event/nba-phi-phx-2026-12-30) | 0.58 | 0.57 | – | 3 / $2,316 | WIN (+71) |
 | 2026-12-30 10:00 | EPL | [No draw: Aston Villa FC vs. Liverpool FC](https://polymarket.com/event/epl-ast-liv-2026-12-30) | 0.76 | 0.74 | – | 4 / $2,827 | WIN (+32) |
-| 2026-12-30 09:50 | EPL | [Over 3.5: Aston Villa FC vs. Liverpool FC - More Markets](https://polymarket.com/event/epl-ast-liv-2026-12-30-more-markets) | 0.49 | 0.47 | – | 5 / $10,789 | WIN (+102) |
