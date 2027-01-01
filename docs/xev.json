@@ -1,6 +1,6 @@
 {
- "updated": "2027-01-01T14:01:50.787754+00:00",
- "last_look": "2027-01-01T14:01:50.787754+00:00",
+ "updated": "2027-01-01T14:31:55.818644+00:00",
+ "last_look": "2027-01-01T14:31:55.818644+00:00",
  "min_ev": 0.02,
  "stake": 100.0,
  "record": {
@@ -12,7 +12,7 @@
   "roi": -0.1357,
   "expected_w": 65.0,
   "avg_ev": 0.0306,
-  "pending": 7
+  "pending": 9
  },
  "by_book": {
   "Kalshi": {
@@ -35,7 +35,7 @@
    "roi": -0.1435,
    "expected_w": 64.5,
    "avg_ev": 0.0307,
-   "pending": 7
+   "pending": 9
   }
  },
  "by_sport": {
@@ -70,7 +70,7 @@
    "roi": -0.0808,
    "expected_w": 45.4,
    "avg_ev": 0.0282,
-   "pending": 4
+   "pending": 6
   },
   "icehockey_nhl": {
    "n": 23,
@@ -94,7 +94,7 @@
    "roi": -0.1984,
    "expected_w": 29.3,
    "avg_ev": 0.0357,
-   "pending": 5
+   "pending": 6
   },
   "spreads": {
    "n": 42,
@@ -116,7 +116,7 @@
    "roi": -0.1387,
    "expected_w": 15.6,
    "avg_ev": 0.0257,
-   "pending": 1
+   "pending": 2
   }
  },
  "by_edge": {
@@ -129,7 +129,7 @@
    "roi": -0.0281,
    "expected_w": 45.9,
    "avg_ev": 0.0236,
-   "pending": 2
+   "pending": 3
   },
   "+3-5%": {
    "n": 36,
@@ -140,7 +140,7 @@
    "roi": -0.1703,
    "expected_w": 14.8,
    "avg_ev": 0.0369,
-   "pending": 4
+   "pending": 5
   },
   "+5% or more": {
    "n": 11,
@@ -175,7 +175,7 @@
    "roi": -0.0065,
    "expected_w": 39.7,
    "avg_ev": 0.0282,
-   "pending": 4
+   "pending": 5
   },
   "3 +150 to +249": {
    "n": 38,
@@ -186,7 +186,7 @@
    "roi": -0.4526,
    "expected_w": 13.5,
    "avg_ev": 0.0342,
-   "pending": 3
+   "pending": 4
   },
   "4 +250 or longer": {
    "n": 12,
@@ -228,6 +228,34 @@
    "result": null,
    "pnl": null,
    "id": "8ac5a8398bd1a495f71ebd50357ecf93|h2h|Niagara Purple Eagles|None|novig"
+  },
+  {
+   "event_id": "306adbec2cbf01e7840bccf442acfb2d",
+   "sport_key": "basketball_ncaab",
+   "game": "UNC Asheville Bulldogs @ South Carolina Upstate Spartans",
+   "home": "South Carolina Upstate Spartans",
+   "away": "UNC Asheville Bulldogs",
+   "start": "2027-01-01T19:00:00Z",
+   "market": "totals",
+   "name": "Over",
+   "point": 143.5,
+   "label": "Over 143.5",
+   "book": "novig",
+   "book_name": "Novig",
+   "price": 102,
+   "dec": 2.02,
+   "fair": 0.5181,
+   "ev": 0.0465,
+   "side": [
+    "306adbec2cbf01e7840bccf442acfb2d",
+    "totals",
+    "Over"
+   ],
+   "stake": 100,
+   "found_at": "2027-01-01T14:31:55.818644+00:00",
+   "result": null,
+   "pnl": null,
+   "id": "306adbec2cbf01e7840bccf442acfb2d|totals|Over|143.5|novig"
   },
   {
    "event_id": "ea45dd769f60f2e0e0770554f0f1d3fe",
@@ -370,6 +398,34 @@
    "id": "8c4029dc5c2b1627434fddf5d274ec73|spreads|Canisius Golden Griffins|12.5|novig"
   },
   {
+   "event_id": "f46cf046471187472bcfddb6cfd70b0b",
+   "sport_key": "basketball_ncaab",
+   "game": "Saint Peter's Peacocks @ Quinnipiac Bobcats",
+   "home": "Quinnipiac Bobcats",
+   "away": "Saint Peter's Peacocks",
+   "start": "2027-01-01T19:00:00Z",
+   "market": "h2h",
+   "name": "Saint Peter's Peacocks",
+   "point": null,
+   "label": "Saint Peter's Peacocks to win",
+   "book": "novig",
+   "book_name": "Novig",
+   "price": 156,
+   "dec": 2.56,
+   "fair": 0.3999,
+   "ev": 0.0238,
+   "side": [
+    "f46cf046471187472bcfddb6cfd70b0b",
+    "h2h",
+    "Saint Peter's Peacocks"
+   ],
+   "stake": 100,
+   "found_at": "2027-01-01T14:31:55.818644+00:00",
+   "result": null,
+   "pnl": null,
+   "id": "f46cf046471187472bcfddb6cfd70b0b|h2h|Saint Peter's Peacocks|None|novig"
+  },
+  {
    "event_id": "5ee4c90ae3b0e36645afdfc5b4e6ce29",
    "sport_key": "icehockey_nhl",
    "game": "New Jersey Devils @ Anaheim Ducks",
@@ -400,24 +456,6 @@
  ],
  "now": [
   {
-   "event_id": "8ac5a8398bd1a495f71ebd50357ecf93",
-   "sport_key": "basketball_ncaab",
-   "game": "Niagara Purple Eagles @ Sacred Heart Pioneers",
-   "home": "Sacred Heart Pioneers",
-   "away": "Niagara Purple Eagles",
-   "start": "2027-01-01T19:00:00Z",
-   "market": "h2h",
-   "name": "Niagara Purple Eagles",
-   "point": null,
-   "label": "Niagara Purple Eagles to win",
-   "book": "novig",
-   "book_name": "Novig",
-   "price": 213,
-   "dec": 3.13,
-   "fair": 0.3376,
-   "ev": 0.0567
-  },
-  {
    "event_id": "7d65fa032a7a74195bb104295a1f07c5",
    "sport_key": "basketball_ncaab",
    "game": "Merrimack Warriors @ Manhattan Jaspers",
@@ -430,10 +468,46 @@
    "label": "Manhattan Jaspers to win",
    "book": "novig",
    "book_name": "Novig",
-   "price": 170,
-   "dec": 2.7,
+   "price": 174,
+   "dec": 2.74,
    "fair": 0.3826,
-   "ev": 0.0331
+   "ev": 0.0484
+  },
+  {
+   "event_id": "306adbec2cbf01e7840bccf442acfb2d",
+   "sport_key": "basketball_ncaab",
+   "game": "UNC Asheville Bulldogs @ South Carolina Upstate Spartans",
+   "home": "South Carolina Upstate Spartans",
+   "away": "UNC Asheville Bulldogs",
+   "start": "2027-01-01T19:00:00Z",
+   "market": "totals",
+   "name": "Over",
+   "point": 143.5,
+   "label": "Over 143.5",
+   "book": "novig",
+   "book_name": "Novig",
+   "price": 102,
+   "dec": 2.02,
+   "fair": 0.5181,
+   "ev": 0.0465
+  },
+  {
+   "event_id": "8ac5a8398bd1a495f71ebd50357ecf93",
+   "sport_key": "basketball_ncaab",
+   "game": "Niagara Purple Eagles @ Sacred Heart Pioneers",
+   "home": "Sacred Heart Pioneers",
+   "away": "Niagara Purple Eagles",
+   "start": "2027-01-01T19:00:00Z",
+   "market": "h2h",
+   "name": "Niagara Purple Eagles",
+   "point": null,
+   "label": "Niagara Purple Eagles to win",
+   "book": "novig",
+   "book_name": "Novig",
+   "price": 208,
+   "dec": 3.08,
+   "fair": 0.3376,
+   "ev": 0.0398
   },
   {
    "event_id": "ea45dd769f60f2e0e0770554f0f1d3fe",
@@ -452,6 +526,24 @@
    "dec": 2.99,
    "fair": 0.3442,
    "ev": 0.0292
+  },
+  {
+   "event_id": "f46cf046471187472bcfddb6cfd70b0b",
+   "sport_key": "basketball_ncaab",
+   "game": "Saint Peter's Peacocks @ Quinnipiac Bobcats",
+   "home": "Quinnipiac Bobcats",
+   "away": "Saint Peter's Peacocks",
+   "start": "2027-01-01T19:00:00Z",
+   "market": "h2h",
+   "name": "Saint Peter's Peacocks",
+   "point": null,
+   "label": "Saint Peter's Peacocks to win",
+   "book": "novig",
+   "book_name": "Novig",
+   "price": 156,
+   "dec": 2.56,
+   "fair": 0.3999,
+   "ev": 0.0238
   },
   {
    "event_id": "5ee4c90ae3b0e36645afdfc5b4e6ce29",
