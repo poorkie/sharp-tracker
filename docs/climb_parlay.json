@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T00:22:20.470308+00:00",
+ "updated": "2027-01-01T01:01:30.313097+00:00",
  "mode": "parlay",
  "start": 10.0,
  "goals": [
@@ -241,7 +241,7 @@
       "dec": 1.3891,
       "fair": 0.709,
       "ev": -0.0151,
-      "result": null
+      "result": "LOSS"
      }
     ],
     "label": "Montana St Bobcats to win + CSU Fullerton Titans to win",
@@ -257,9 +257,12 @@
     "stake": 100.0,
     "to_win": 185.21,
     "placed_at": "2026-12-31T20:33:37.634195+00:00",
-    "result": null,
+    "result": "LOSS",
     "lock_at": "2026-12-31T20:30:00+00:00",
-    "swaps": 0
+    "swaps": 0,
+    "graded_at": "2027-01-01T01:01:30.313097+00:00",
+    "mult": 0.0,
+    "pnl": -100.0
    }
   ],
   "status": "climbing",
@@ -771,9 +774,9 @@
  ],
  "stats": {
   "climbs": 4,
-  "steps_graded": 11,
+  "steps_graded": 12,
   "step_wins": 5,
-  "expected_wins": 5.5,
+  "expected_wins": 6.0,
   "spent": 50.0,
   "reached": {
    "$100": 0,
@@ -967,72 +970,77 @@
  ],
  "flat": {
   "stake": 100,
-  "tickets": 11,
+  "tickets": 12,
   "w": 5,
-  "l": 6,
+  "l": 7,
   "push": 0,
-  "profit": -39.3,
-  "roi": -0.0357,
-  "expected_w": 5.5,
-  "riding": {
-   "legs": [
-    {
-     "event_id": "ee9a6d3217908963b69bd3bb6c35f3f8",
-     "sport_key": "basketball_ncaab",
-     "game": "Portland St Vikings @ Montana St Bobcats",
-     "home": "Montana St Bobcats",
-     "away": "Portland St Vikings",
-     "start": "2026-12-31T21:00:00Z",
-     "market": "h2h",
-     "name": "Montana St Bobcats",
-     "point": null,
-     "label": "Montana St Bobcats to win",
-     "book": "novig",
-     "book_name": "Novig",
-     "price": -300,
-     "dec": 1.3333,
-     "fair": 0.7377,
-     "ev": -0.0164,
-     "result": "WIN"
-    },
-    {
-     "event_id": "084cf4554960d24d00907cf1016af5c8",
-     "sport_key": "basketball_ncaab",
-     "game": "UC San Diego Tritons @ CSU Fullerton Titans",
-     "home": "CSU Fullerton Titans",
-     "away": "UC San Diego Tritons",
-     "start": "2026-12-31T22:00:00Z",
-     "market": "h2h",
-     "name": "CSU Fullerton Titans",
-     "point": null,
-     "label": "CSU Fullerton Titans to win",
-     "book": "novig",
-     "book_name": "Novig",
-     "price": -257,
-     "dec": 1.3891,
-     "fair": 0.709,
-     "ev": -0.0151,
-     "result": null
-    }
-   ],
-   "label": "Montana St Bobcats to win + CSU Fullerton Titans to win",
-   "game": "Portland St Vikings @ Montana St Bobcats / UC San Diego Tritons @ CSU Fullerton Titans",
-   "start": "2026-12-31T22:00:00Z",
-   "first_start": "2026-12-31T21:00:00Z",
-   "dec": 1.8521,
-   "price": -117,
-   "fair": 0.523,
-   "ev": -0.0314,
-   "book_name": "Novig",
-   "rollable": false,
-   "stake": 100.0,
-   "to_win": 185.21,
-   "placed_at": "2026-12-31T20:33:37.634195+00:00",
-   "result": null,
-   "lock_at": "2026-12-31T20:30:00+00:00",
-   "swaps": 0
-  },
+  "profit": -139.3,
+  "roi": -0.1161,
+  "expected_w": 6.0,
+  "riding": null,
   "recent": [
+   {
+    "legs": [
+     {
+      "event_id": "ee9a6d3217908963b69bd3bb6c35f3f8",
+      "sport_key": "basketball_ncaab",
+      "game": "Portland St Vikings @ Montana St Bobcats",
+      "home": "Montana St Bobcats",
+      "away": "Portland St Vikings",
+      "start": "2026-12-31T21:00:00Z",
+      "market": "h2h",
+      "name": "Montana St Bobcats",
+      "point": null,
+      "label": "Montana St Bobcats to win",
+      "book": "novig",
+      "book_name": "Novig",
+      "price": -300,
+      "dec": 1.3333,
+      "fair": 0.7377,
+      "ev": -0.0164,
+      "result": "WIN"
+     },
+     {
+      "event_id": "084cf4554960d24d00907cf1016af5c8",
+      "sport_key": "basketball_ncaab",
+      "game": "UC San Diego Tritons @ CSU Fullerton Titans",
+      "home": "CSU Fullerton Titans",
+      "away": "UC San Diego Tritons",
+      "start": "2026-12-31T22:00:00Z",
+      "market": "h2h",
+      "name": "CSU Fullerton Titans",
+      "point": null,
+      "label": "CSU Fullerton Titans to win",
+      "book": "novig",
+      "book_name": "Novig",
+      "price": -257,
+      "dec": 1.3891,
+      "fair": 0.709,
+      "ev": -0.0151,
+      "result": "LOSS"
+     }
+    ],
+    "label": "Montana St Bobcats to win + CSU Fullerton Titans to win",
+    "game": "Portland St Vikings @ Montana St Bobcats / UC San Diego Tritons @ CSU Fullerton Titans",
+    "start": "2026-12-31T22:00:00Z",
+    "first_start": "2026-12-31T21:00:00Z",
+    "dec": 1.8521,
+    "price": -117,
+    "fair": 0.523,
+    "ev": -0.0314,
+    "book_name": "Novig",
+    "rollable": false,
+    "stake": 100.0,
+    "to_win": 185.21,
+    "placed_at": "2026-12-31T20:33:37.634195+00:00",
+    "result": "LOSS",
+    "lock_at": "2026-12-31T20:30:00+00:00",
+    "swaps": 0,
+    "graded_at": "2027-01-01T01:01:30.313097+00:00",
+    "mult": 0.0,
+    "pnl": -100.0,
+    "flat_pnl": -100
+   },
    {
     "legs": [
      {
