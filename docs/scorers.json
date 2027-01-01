@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T22:13:49.358255+00:00",
+ "updated": "2027-01-01T10:01:43.364951+00:00",
  "meta": {
   "credits_remaining": 97500,
   "fb_backtest": {
@@ -110,23 +110,23 @@
  },
  "nfl": {
   "record": {
-   "n": 133,
+   "n": 136,
    "w": 18,
-   "l": 115,
-   "units": 4.01,
-   "roi": 0.0302,
-   "expected_w": 20.14,
-   "pending": 4
+   "l": 118,
+   "units": 1.01,
+   "roi": 0.0074,
+   "expected_w": 20.48,
+   "pending": 0
   },
   "by_market": {
    "Anytime TD": {
-    "n": 130,
+    "n": 133,
     "w": 18,
-    "l": 112,
-    "units": 7.01,
-    "roi": 0.0539,
-    "expected_w": 20.0,
-    "pending": 4
+    "l": 115,
+    "units": 4.01,
+    "roi": 0.0302,
+    "expected_w": 20.33,
+    "pending": 0
    },
    "First TD": {
     "n": 3,
@@ -140,31 +140,36 @@
   },
   "by_book": {
    "Novig": {
-    "n": 87,
+    "n": 89,
     "w": 10,
-    "l": 77,
-    "units": -18.8,
-    "roi": -0.2161,
-    "expected_w": 14.26,
-    "pending": 3
+    "l": 79,
+    "units": -20.8,
+    "roi": -0.2337,
+    "expected_w": 14.48,
+    "pending": 0
    },
    "polymarket_us": {
-    "n": 46,
+    "n": 47,
     "w": 8,
-    "l": 38,
-    "units": 22.81,
-    "roi": 0.4959,
-    "expected_w": 5.88,
-    "pending": 1
+    "l": 39,
+    "units": 21.81,
+    "roi": 0.464,
+    "expected_w": 5.99,
+    "pending": 0
    }
   },
-  "open": [
+  "open": [],
+  "board": [],
+  "scanned_at": "2026-12-31T22:13:49.358255+00:00",
+  "recent": [
    {
     "book": "novig",
     "book_name": "Novig",
     "books_p": 0.1336,
     "edge": 0.0684,
     "event_id": "be268ce293cf4fad1c0c867a3ca4c257",
+    "fair_now": 0.1255,
+    "fair_now_at": "2026-12-31T22:13:49.358255+00:00",
     "fair_odds": "+649",
     "fair_p": 0.1336,
     "found_at": "2026-12-31T16:31:57.900306+00:00",
@@ -189,49 +194,11 @@
      "polymarket_us": 669,
      "prophetx": 590
     },
-    "result": null,
+    "result": "LOSS",
     "sources": 11,
     "sport": "nfl",
     "start": "2027-01-01T01:16:00Z",
-    "stat": "Anytime TD",
-    "fair_now": 0.1255,
-    "fair_now_at": "2026-12-31T22:13:49.358255+00:00"
-   },
-   {
-    "id": "be268ce293-Josh Cuevas-player_anytime_td",
-    "event_id": "be268ce293cf4fad1c0c867a3ca4c257",
-    "sport": "nfl",
-    "game": "Baltimore Ravens @ Cincinnati Bengals",
-    "start": "2027-01-01T01:16:00Z",
-    "player": "Josh Cuevas",
-    "market": "player_anytime_td",
-    "stat": "Anytime TD",
-    "book": "novig",
-    "book_name": "Novig",
-    "price": 1011,
-    "fair_p": 0.0949,
-    "fair_odds": "+954",
-    "edge": 0.0546,
-    "sources": 11,
-    "model_p": null,
-    "books_p": 0.0949,
-    "grade": "B",
-    "quotes": {
-     "DraftKings": 950,
-     "Caesars": 850,
-     "FanDuel": 850,
-     "BetOnline": 900,
-     "Novig": 1011,
-     "BetRivers": 1400,
-     "prophetx": 840,
-     "Polymarket": 900,
-     "polymarket_us": 1011,
-     "Fanatics": 800,
-     "BetMGM": 1050,
-     "Bovada": 900
-    },
-    "found_at": "2026-12-31T22:13:49.358255+00:00",
-    "result": null
+    "stat": "Anytime TD"
    },
    {
     "book": "novig",
@@ -263,285 +230,84 @@
      "polymarket_us": 1150,
      "prophetx": 990
     },
-    "result": null,
+    "result": "VOID",
     "sources": 11,
     "sport": "nfl",
     "start": "2027-01-01T01:16:00Z",
     "stat": "Anytime TD"
    },
    {
-    "id": "be268ce293-Dohnte Meyers-player_anytime_td",
-    "event_id": "be268ce293cf4fad1c0c867a3ca4c257",
-    "sport": "nfl",
-    "game": "Baltimore Ravens @ Cincinnati Bengals",
-    "start": "2027-01-01T01:16:00Z",
-    "player": "Dohnte Meyers",
-    "market": "player_anytime_td",
-    "stat": "Anytime TD",
     "book": "polymarket_us",
     "book_name": "polymarket_us",
-    "price": 900,
-    "fair_p": 0.1053,
-    "fair_odds": "+850",
-    "edge": 0.0531,
-    "sources": 11,
-    "model_p": null,
     "books_p": 0.1053,
+    "edge": 0.0531,
+    "event_id": "be268ce293cf4fad1c0c867a3ca4c257",
+    "fair_odds": "+850",
+    "fair_p": 0.1053,
+    "found_at": "2026-12-31T22:13:49.358255+00:00",
+    "game": "Baltimore Ravens @ Cincinnati Bengals",
     "grade": "B",
+    "id": "be268ce293-Dohnte Meyers-player_anytime_td",
+    "market": "player_anytime_td",
+    "model_p": null,
+    "player": "Dohnte Meyers",
+    "price": 900,
     "quotes": {
-     "DraftKings": 850,
-     "Caesars": 800,
-     "FanDuel": 850,
+     "BetMGM": 700,
      "BetOnline": 800,
-     "Novig": 852,
      "BetRivers": 600,
-     "prophetx": 840,
+     "Bovada": 825,
+     "Caesars": 800,
+     "DraftKings": 850,
+     "FanDuel": 850,
+     "Fanatics": 900,
+     "Novig": 852,
      "Polymarket": 809,
      "polymarket_us": 900,
-     "Fanatics": 900,
-     "BetMGM": 700,
-     "Bovada": 825
+     "prophetx": 840
     },
-    "found_at": "2026-12-31T22:13:49.358255+00:00",
-    "result": null
-   }
-  ],
-  "board": [
-   {
-    "event_id": "be268ce293cf4fad1c0c867a3ca4c257",
+    "result": "LOSS",
+    "sources": 11,
     "sport": "nfl",
-    "game": "Baltimore Ravens @ Cincinnati Bengals",
     "start": "2027-01-01T01:16:00Z",
-    "players": [
-     {
-      "player": "Ja'Marr Chase",
-      "player_anytime_td": {
-       "fair": 0.576,
-       "n": 14,
-       "best": {
-        "book": "novig",
-        "book_name": "Novig",
-        "price": -135,
-        "ev": 0.0038,
-        "fair_ex": 0.5767,
-        "books_ex": 0.5767,
-        "n": 13
-       }
-      }
-     },
-     {
-      "player": "Tee Higgins",
-      "player_anytime_td": {
-       "fair": 0.5038,
-       "n": 14,
-       "best": {
-        "book": "novig",
-        "book_name": "Novig",
-        "price": -102,
-        "ev": -0.0008,
-        "fair_ex": 0.5046,
-        "books_ex": 0.5046,
-        "n": 13
-       }
-      }
-     },
-     {
-      "player": "Chase Brown",
-      "player_anytime_td": {
-       "fair": 0.4955,
-       "n": 14,
-       "best": {
-        "book": "novig",
-        "book_name": "Novig",
-        "price": 102,
-        "ev": 0.002,
-        "fair_ex": 0.496,
-        "books_ex": 0.496,
-        "n": 13
-       }
-      }
-     },
-     {
-      "player": "Derrick Henry",
-      "player_anytime_td": {
-       "fair": 0.4333,
-       "n": 14,
-       "best": {
-        "book": "polymarket_us",
-        "book_name": "polymarket_us",
-        "price": 127,
-        "ev": -0.0167,
-        "fair_ex": 0.4332,
-        "books_ex": 0.4332,
-        "n": 13
-       }
-      }
-     },
-     {
-      "player": "Samaje Perine",
-      "player_anytime_td": {
-       "fair": 0.4264,
-       "n": 13,
-       "best": {
-        "book": "polymarket_us",
-        "book_name": "polymarket_us",
-        "price": 138,
-        "ev": 0.0162,
-        "fair_ex": 0.427,
-        "books_ex": 0.427,
-        "n": 12
-       }
-      }
-     },
-     {
-      "player": "Justice Hill",
-      "player_anytime_td": {
-       "fair": 0.3154,
-       "n": 14,
-       "best": {
-        "book": "novig",
-        "book_name": "Novig",
-        "price": 217,
-        "ev": 0.0008,
-        "fair_ex": 0.3157,
-        "books_ex": 0.3157,
-        "n": 13
-       }
-      }
-     },
-     {
-      "player": "Zay Flowers",
-      "player_anytime_td": {
-       "fair": 0.3138,
-       "n": 14,
-       "best": {
-        "book": "novig",
-        "book_name": "Novig",
-        "price": 217,
-        "ev": -0.0051,
-        "fair_ex": 0.3138,
-        "books_ex": 0.3138,
-        "n": 13
-       }
-      }
-     },
-     {
-      "player": "Mike Gesicki",
-      "player_anytime_td": {
-       "fair": 0.2824,
-       "n": 14,
-       "best": {
-        "book": "novig",
-        "book_name": "Novig",
-        "price": 257,
-        "ev": 0.0108,
-        "fair_ex": 0.2831,
-        "books_ex": 0.2831,
-        "n": 13
-       }
-      }
-     },
-     {
-      "player": "Ja'Kobi Lane",
-      "player_anytime_td": {
-       "fair": 0.2578,
-       "n": 14,
-       "best": {
-        "book": "polymarket_us",
-        "book_name": "polymarket_us",
-        "price": 285,
-        "ev": -0.0075,
-        "fair_ex": 0.2578,
-        "books_ex": 0.2578,
-        "n": 13
-       }
-      }
-     },
-     {
-      "player": "Mark Andrews",
-      "player_anytime_td": {
-       "fair": 0.1967,
-       "n": 14,
-       "best": {
-        "book": "polymarket_us",
-        "book_name": "polymarket_us",
-        "price": 426,
-        "ev": 0.0364,
-        "fair_ex": 0.197,
-        "books_ex": 0.197,
-        "n": 13
-       }
-      }
-     },
-     {
-      "player": "Joe Burrow",
-      "player_anytime_td": {
-       "fair": 0.1826,
-       "n": 14,
-       "best": {
-        "book": "novig",
-        "book_name": "Novig",
-        "price": 456,
-        "ev": 0.019,
-        "fair_ex": 0.1833,
-        "books_ex": 0.1833,
-        "n": 13
-       }
-      }
-     },
-     {
-      "player": "Andrei Iosivas",
-      "player_anytime_td": {
-       "fair": 0.1638,
-       "n": 12,
-       "best": {
-        "book": "novig",
-        "book_name": "Novig",
-        "price": 506,
-        "ev": -0.0062,
-        "fair_ex": 0.164,
-        "books_ex": 0.164,
-        "n": 11
-       }
-      }
-     },
-     {
-      "player": "Jack Endries",
-      "player_anytime_td": {
-       "fair": 0.1383,
-       "n": 12,
-       "best": {
-        "book": "polymarket_us",
-        "book_name": "polymarket_us",
-        "price": 614,
-        "ev": -0.0125,
-        "fair_ex": 0.1383,
-        "books_ex": 0.1383,
-        "n": 11
-       }
-      }
-     },
-     {
-      "player": "Drew Sample",
-      "player_anytime_td": {
-       "fair": 0.1255,
-       "n": 12,
-       "best": {
-        "book": "novig",
-        "book_name": "Novig",
-        "price": 733,
-        "ev": 0.0692,
-        "fair_ex": 0.1284,
-        "books_ex": 0.1284,
-        "n": 11
-       }
-      }
-     }
-    ]
-   }
-  ],
-  "scanned_at": "2026-12-31T22:13:49.358255+00:00",
-  "recent": [
+    "stat": "Anytime TD"
+   },
+   {
+    "book": "novig",
+    "book_name": "Novig",
+    "books_p": 0.0949,
+    "edge": 0.0546,
+    "event_id": "be268ce293cf4fad1c0c867a3ca4c257",
+    "fair_odds": "+954",
+    "fair_p": 0.0949,
+    "found_at": "2026-12-31T22:13:49.358255+00:00",
+    "game": "Baltimore Ravens @ Cincinnati Bengals",
+    "grade": "B",
+    "id": "be268ce293-Josh Cuevas-player_anytime_td",
+    "market": "player_anytime_td",
+    "model_p": null,
+    "player": "Josh Cuevas",
+    "price": 1011,
+    "quotes": {
+     "BetMGM": 1050,
+     "BetOnline": 900,
+     "BetRivers": 1400,
+     "Bovada": 900,
+     "Caesars": 850,
+     "DraftKings": 950,
+     "FanDuel": 850,
+     "Fanatics": 800,
+     "Novig": 1011,
+     "Polymarket": 900,
+     "polymarket_us": 1011,
+     "prophetx": 840
+    },
+    "result": "LOSS",
+    "sources": 11,
+    "sport": "nfl",
+    "start": "2027-01-01T01:16:00Z",
+    "stat": "Anytime TD"
+   },
    {
     "book": "novig",
     "book_name": "Novig",
@@ -5877,151 +5643,6 @@
      "Polymarket": 567,
      "polymarket_us": 567,
      "prophetx": 520
-    },
-    "result": "LOSS",
-    "sources": 11,
-    "sport": "nfl",
-    "start": "2026-12-06T18:00:00Z",
-    "stat": "Anytime TD"
-   },
-   {
-    "book": "polymarket_us",
-    "book_name": "polymarket_us",
-    "books_p": 0.1093,
-    "edge": 0.0935,
-    "event_id": "c94419ba8fb818fc36a5b21b526aab75",
-    "fair_odds": "+815",
-    "fair_p": 0.1093,
-    "found_at": "2026-12-06T16:32:06.249801+00:00",
-    "game": "Detroit Lions @ Atlanta Falcons",
-    "grade": "B",
-    "id": "c94419ba8f-Charlie Woerner-player_anytime_td",
-    "market": "player_anytime_td",
-    "model_p": null,
-    "player": "Charlie Woerner",
-    "price": 900,
-    "quotes": {
-     "BetMGM": 650,
-     "BetOnline": 650,
-     "BetRivers": 550,
-     "Bovada": 725,
-     "Caesars": 675,
-     "DraftKings": 750,
-     "FanDuel": 700,
-     "Fanatics": 750,
-     "Novig": 852,
-     "Polymarket": 809,
-     "polymarket_us": 900,
-     "prophetx": 730
-    },
-    "result": "LOSS",
-    "sources": 11,
-    "sport": "nfl",
-    "start": "2026-12-06T18:00:00Z",
-    "stat": "Anytime TD"
-   },
-   {
-    "book": "novig",
-    "book_name": "Novig",
-    "books_p": 0.1092,
-    "edge": 0.0918,
-    "event_id": "c94419ba8fb818fc36a5b21b526aab75",
-    "fair_odds": "+816",
-    "fair_p": 0.1092,
-    "found_at": "2026-12-06T16:32:06.249801+00:00",
-    "game": "Detroit Lions @ Atlanta Falcons",
-    "grade": "B",
-    "id": "c94419ba8f-Michael Penix Jr.-player_anytime_td",
-    "market": "player_anytime_td",
-    "model_p": null,
-    "player": "Michael Penix Jr.",
-    "price": 900,
-    "quotes": {
-     "BetMGM": 475,
-     "BetOnline": 700,
-     "BetRivers": 525,
-     "Bovada": 900,
-     "Caesars": 800,
-     "DraftKings": 900,
-     "Fanatics": 800,
-     "Novig": 900,
-     "Polymarket": 809,
-     "circasports": 875,
-     "polymarket_us": 900,
-     "prophetx": 630
-    },
-    "result": "LOSS",
-    "sources": 11,
-    "sport": "nfl",
-    "start": "2026-12-06T18:00:00Z",
-    "stat": "Anytime TD"
-   },
-   {
-    "book": "polymarket_us",
-    "book_name": "polymarket_us",
-    "books_p": 0.0859,
-    "edge": 0.0737,
-    "event_id": "c94419ba8fb818fc36a5b21b526aab75",
-    "fair_odds": "+1064",
-    "fair_p": 0.0859,
-    "found_at": "2026-12-06T16:32:06.249801+00:00",
-    "game": "Detroit Lions @ Atlanta Falcons",
-    "grade": "B",
-    "id": "c94419ba8f-Jared Goff-player_anytime_td",
-    "market": "player_anytime_td",
-    "model_p": null,
-    "player": "Jared Goff",
-    "price": 1150,
-    "quotes": {
-     "BetMGM": 850,
-     "BetOnline": 900,
-     "BetRivers": 550,
-     "Bovada": 900,
-     "Caesars": 1000,
-     "DraftKings": 900,
-     "FanDuel": 1100,
-     "Fanatics": 1000,
-     "Novig": 1076,
-     "Polymarket": 1011,
-     "circasports": 1000,
-     "polymarket_us": 1150,
-     "prophetx": 960
-    },
-    "result": "LOSS",
-    "sources": 12,
-    "sport": "nfl",
-    "start": "2026-12-06T18:00:00Z",
-    "stat": "Anytime TD"
-   },
-   {
-    "book": "novig",
-    "book_name": "Novig",
-    "books_p": 0.074,
-    "edge": 0.0577,
-    "event_id": "c94419ba8fb818fc36a5b21b526aab75",
-    "fair_odds": "+1251",
-    "fair_p": 0.074,
-    "found_at": "2026-12-06T16:32:06.249801+00:00",
-    "game": "Detroit Lions @ Atlanta Falcons",
-    "grade": "B",
-    "id": "c94419ba8f-Austin Hooper-player_anytime_td",
-    "market": "player_anytime_td",
-    "model_p": null,
-    "player": "Austin Hooper",
-    "price": 1329,
-    "quotes": {
-     "BetMGM": 1050,
-     "BetOnline": 1000,
-     "BetRivers": 550,
-     "Bovada": 1100,
-     "Caesars": 1100,
-     "DraftKings": 1100,
-     "FanDuel": 1300,
-     "Fanatics": 1100,
-     "Novig": 1329,
-     "Polymarket": 1329,
-     "polymarket_us": 1329,
-     "prophetx": 1100
     },
     "result": "LOSS",
     "sources": 11,
