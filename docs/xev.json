@@ -1,18 +1,18 @@
 {
- "updated": "2027-01-01T23:22:01.125394+00:00",
- "last_look": "2027-01-01T23:22:01.125394+00:00",
+ "updated": "2027-01-01T23:52:56.099425+00:00",
+ "last_look": "2027-01-01T23:52:56.099425+00:00",
  "min_ev": 0.02,
  "stake": 100.0,
  "record": {
-  "n": 155,
-  "w": 57,
-  "l": 98,
+  "n": 158,
+  "w": 59,
+  "l": 99,
   "push": 0,
-  "profit": -2592.38,
-  "roi": -0.1673,
-  "expected_w": 68.5,
-  "avg_ev": 0.0309,
-  "pending": 11
+  "profit": -2446.38,
+  "roi": -0.1548,
+  "expected_w": 69.9,
+  "avg_ev": 0.0308,
+  "pending": 8
  },
  "by_book": {
   "Kalshi": {
@@ -27,15 +27,15 @@
    "pending": 0
   },
   "Novig": {
-   "n": 154,
-   "w": 56,
-   "l": 98,
+   "n": 157,
+   "w": 58,
+   "l": 99,
    "push": 0,
-   "profit": -2693.09,
-   "roi": -0.1749,
-   "expected_w": 68.0,
-   "avg_ev": 0.031,
-   "pending": 11
+   "profit": -2547.09,
+   "roi": -0.1622,
+   "expected_w": 69.4,
+   "avg_ev": 0.0308,
+   "pending": 8
   }
  },
  "by_sport": {
@@ -73,28 +73,28 @@
    "pending": 3
   },
   "icehockey_nhl": {
-   "n": 24,
-   "w": 7,
-   "l": 17,
+   "n": 27,
+   "w": 9,
+   "l": 18,
    "push": 0,
-   "profit": -825.91,
-   "roi": -0.3441,
-   "expected_w": 9.9,
-   "avg_ev": 0.0289,
-   "pending": 4
+   "profit": -679.91,
+   "roi": -0.2518,
+   "expected_w": 11.3,
+   "avg_ev": 0.0284,
+   "pending": 1
   }
  },
  "by_market": {
   "h2h": {
-   "n": 77,
-   "w": 23,
+   "n": 79,
+   "w": 25,
    "l": 54,
    "push": 0,
-   "profit": -1768.45,
-   "roi": -0.2297,
-   "expected_w": 30.5,
-   "avg_ev": 0.0359,
-   "pending": 8
+   "profit": -1522.45,
+   "roi": -0.1927,
+   "expected_w": 31.4,
+   "avg_ev": 0.0355,
+   "pending": 6
   },
   "spreads": {
    "n": 44,
@@ -108,28 +108,28 @@
    "pending": 1
   },
   "totals": {
-   "n": 34,
+   "n": 35,
    "w": 14,
-   "l": 20,
+   "l": 21,
    "push": 0,
-   "profit": -528.05,
-   "roi": -0.1553,
-   "expected_w": 17.1,
-   "avg_ev": 0.0268,
-   "pending": 2
+   "profit": -628.05,
+   "roi": -0.1794,
+   "expected_w": 17.6,
+   "avg_ev": 0.0269,
+   "pending": 1
   }
  },
  "by_edge": {
   "+2-3%": {
-   "n": 103,
-   "w": 45,
-   "l": 58,
+   "n": 106,
+   "w": 47,
+   "l": 59,
    "push": 0,
-   "profit": -581.45,
-   "roi": -0.0565,
-   "expected_w": 47.2,
+   "profit": -435.45,
+   "roi": -0.0411,
+   "expected_w": 48.6,
    "avg_ev": 0.0237,
-   "pending": 6
+   "pending": 3
   },
   "+3-5%": {
    "n": 40,
@@ -167,15 +167,15 @@
    "pending": 0
   },
   "2 +100 to +149": {
-   "n": 85,
-   "w": 39,
-   "l": 46,
+   "n": 88,
+   "w": 41,
+   "l": 47,
    "push": 0,
-   "profit": -250.29,
-   "roi": -0.0294,
-   "expected_w": 41.7,
-   "avg_ev": 0.0286,
-   "pending": 6
+   "profit": -104.29,
+   "roi": -0.0119,
+   "expected_w": 43.1,
+   "avg_ev": 0.0284,
+   "pending": 3
   },
   "3 +150 to +249": {
    "n": 42,
@@ -302,11 +302,98 @@
    "book_name": "Novig",
    "price": 300,
    "dec": 4.0,
-   "fair": 0.2583,
-   "ev": 0.0333
+   "fair": 0.2582,
+   "ev": 0.0327
   }
  ],
  "recent": [
+  {
+   "event_id": "5ee4c90ae3b0e36645afdfc5b4e6ce29",
+   "sport_key": "icehockey_nhl",
+   "game": "New Jersey Devils @ Anaheim Ducks",
+   "home": "Anaheim Ducks",
+   "away": "New Jersey Devils",
+   "start": "2027-01-01T21:10:00Z",
+   "market": "h2h",
+   "name": "Anaheim Ducks",
+   "point": null,
+   "label": "Anaheim Ducks to win",
+   "book": "novig",
+   "book_name": "Novig",
+   "price": 135,
+   "dec": 2.35,
+   "fair": 0.435,
+   "ev": 0.0223,
+   "side": [
+    "5ee4c90ae3b0e36645afdfc5b4e6ce29",
+    "h2h",
+    "Anaheim Ducks"
+   ],
+   "stake": 100,
+   "found_at": "2027-01-01T13:31:44.355969+00:00",
+   "result": "WIN",
+   "pnl": 135.0,
+   "id": "5ee4c90ae3b0e36645afdfc5b4e6ce29|h2h|Anaheim Ducks|None|novig",
+   "graded_at": "2027-01-01T23:52:56.099425+00:00"
+  },
+  {
+   "event_id": "641e60c8f48f57a221fc315cb5330534",
+   "sport_key": "icehockey_nhl",
+   "game": "Philadelphia Flyers @ San Jose Sharks",
+   "home": "San Jose Sharks",
+   "away": "Philadelphia Flyers",
+   "start": "2027-01-01T21:10:00Z",
+   "market": "h2h",
+   "name": "Philadelphia Flyers",
+   "point": null,
+   "label": "Philadelphia Flyers to win",
+   "book": "novig",
+   "book_name": "Novig",
+   "price": 111,
+   "dec": 2.11,
+   "fair": 0.4838,
+   "ev": 0.0207,
+   "side": [
+    "641e60c8f48f57a221fc315cb5330534",
+    "h2h",
+    "Philadelphia Flyers"
+   ],
+   "stake": 100,
+   "found_at": "2027-01-01T16:21:31.673109+00:00",
+   "result": "WIN",
+   "pnl": 111.0,
+   "id": "641e60c8f48f57a221fc315cb5330534|h2h|Philadelphia Flyers|None|novig",
+   "graded_at": "2027-01-01T23:52:56.099425+00:00"
+  },
+  {
+   "event_id": "641e60c8f48f57a221fc315cb5330534",
+   "sport_key": "icehockey_nhl",
+   "game": "Philadelphia Flyers @ San Jose Sharks",
+   "home": "San Jose Sharks",
+   "away": "Philadelphia Flyers",
+   "start": "2027-01-01T21:10:00Z",
+   "market": "totals",
+   "name": "Over",
+   "point": 6.5,
+   "label": "Over 6.5",
+   "book": "novig",
+   "book_name": "Novig",
+   "price": 117,
+   "dec": 2.17,
+   "fair": 0.474,
+   "ev": 0.0286,
+   "side": [
+    "641e60c8f48f57a221fc315cb5330534",
+    "totals",
+    "Over"
+   ],
+   "stake": 100,
+   "found_at": "2027-01-01T17:32:30.376459+00:00",
+   "result": "LOSS",
+   "pnl": -100,
+   "id": "641e60c8f48f57a221fc315cb5330534|totals|Over|6.5|novig",
+   "graded_at": "2027-01-01T23:52:56.099425+00:00"
+  },
   {
    "event_id": "f40f7bd395573df6789eb2a286f9ea4f",
    "sport_key": "icehockey_nhl",
@@ -2539,93 +2626,6 @@
    "pnl": -100,
    "id": "0b27e75fa01799a7ccb12fc471360ca3|totals|Over|6.5|novig",
    "graded_at": "2026-12-31T05:32:08.520911+00:00"
-  },
-  {
-   "event_id": "3a1916abebfd93832e2e4509c09135a8",
-   "sport_key": "basketball_nba",
-   "game": "New York Knicks @ Utah Jazz",
-   "home": "Utah Jazz",
-   "away": "New York Knicks",
-   "start": "2026-12-31T02:10:00Z",
-   "market": "h2h",
-   "name": "Utah Jazz",
-   "point": null,
-   "label": "Utah Jazz to win",
-   "book": "novig",
-   "book_name": "Novig",
-   "price": 186,
-   "dec": 2.86,
-   "fair": 0.3587,
-   "ev": 0.0259,
-   "side": [
-    "3a1916abebfd93832e2e4509c09135a8",
-    "h2h",
-    "Utah Jazz"
-   ],
-   "stake": 100,
-   "found_at": "2026-12-30T14:12:10.615847+00:00",
-   "result": "LOSS",
-   "pnl": -100,
-   "id": "3a1916abebfd93832e2e4509c09135a8|h2h|Utah Jazz|None|novig",
-   "graded_at": "2026-12-31T05:32:08.520911+00:00"
-  },
-  {
-   "event_id": "2067f17f6f4960ab53cebd83111bac60",
-   "sport_key": "basketball_nba",
-   "game": "Philadelphia 76ers @ Phoenix Suns",
-   "home": "Phoenix Suns",
-   "away": "Philadelphia 76ers",
-   "start": "2026-12-31T02:10:00Z",
-   "market": "h2h",
-   "name": "Phoenix Suns",
-   "point": null,
-   "label": "Phoenix Suns to win",
-   "book": "novig",
-   "book_name": "Novig",
-   "price": -135,
-   "dec": 1.7407,
-   "fair": 0.5973,
-   "ev": 0.0397,
-   "side": [
-    "2067f17f6f4960ab53cebd83111bac60",
-    "h2h",
-    "Phoenix Suns"
-   ],
-   "stake": 100,
-   "found_at": "2026-12-30T14:42:12.014718+00:00",
-   "result": "WIN",
-   "pnl": 74.07,
-   "id": "2067f17f6f4960ab53cebd83111bac60|h2h|Phoenix Suns|None|novig",
-   "graded_at": "2026-12-31T04:52:00.649578+00:00"
-  },
-  {
-   "event_id": "2067f17f6f4960ab53cebd83111bac60",
-   "sport_key": "basketball_nba",
-   "game": "Philadelphia 76ers @ Phoenix Suns",
-   "home": "Phoenix Suns",
-   "away": "Philadelphia 76ers",
-   "start": "2026-12-31T02:10:00Z",
-   "market": "h2h",
-   "name": "Philadelphia 76ers",
-   "point": null,
-   "label": "Philadelphia 76ers to win",
-   "book": "novig",
-   "book_name": "Novig",
-   "price": 153,
-   "dec": 2.53,
-   "fair": 0.4225,
-   "ev": 0.0688,
-   "side": [
-    "2067f17f6f4960ab53cebd83111bac60",
-    "h2h",
-    "Philadelphia 76ers"
-   ],
-   "stake": 100,
-   "found_at": "2026-12-30T20:02:03.255281+00:00",
-   "result": "LOSS",
-   "pnl": -100,
-   "id": "2067f17f6f4960ab53cebd83111bac60|h2h|Philadelphia 76ers|None|novig",
-   "graded_at": "2026-12-31T04:52:00.649578+00:00"
   }
  ]
 }
