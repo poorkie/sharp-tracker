@@ -46470,12 +46470,13 @@
   "elite_price": 0.83,
   "elite_roi": 0.2242,
   "elite_ts": "2027-01-01T20:16:52+00:00",
-  "elite_usd": 10047.31,
+  "elite_usd": 10680.97,
   "elite_wallets": [
    "0x7c1ee865a785de4c00ee90ed86a38489fb8bbab3",
    "0x496121ba250d47b62c2d84b3414a99aeeacade13",
    "0xcf7379b4b891c06d88807f6f70efa75378120215",
-   "0x0346afae2603313d2bbee96b628536c8cbe352a5"
+   "0x0346afae2603313d2bbee96b628536c8cbe352a5",
+   "0x52d93dcf81444f793dda7fedc370f7a35101fb1a"
   ],
   "event_title": "Leeds United FC vs. Everton FC",
   "fill_price": 0.83,
@@ -46505,6 +46506,54 @@
    "pmus": {
     "reason": "no match-winner market",
     "status": "no_market"
+   }
+  }
+ },
+ {
+  "alerted_at": "2027-01-01T21:12:18.349744+00:00",
+  "cid": "0x015fa2c078ae202b7b89e5231eea5fb55a000000000000000000000000000000",
+  "delay_s": 139,
+  "elite_n": 173,
+  "elite_price": 0.42,
+  "elite_roi": 0.2645,
+  "elite_ts": "2027-01-01T21:09:59+00:00",
+  "elite_usd": 1220.5,
+  "elite_wallets": [
+   "0x0d6a1ada6d7ff785ab4b7263d9ce8e2baa85aa98",
+   "0x4f29e103339919c4baaea2a60195cf1c8bb27a7e"
+  ],
+  "event_title": "New Jersey Devils vs. Anaheim Ducks",
+  "fill_price": 0.43,
+  "fill_usd_available": 1142.54,
+  "grade": "B",
+  "id": "0x015fa2c0-1-1798837938",
+  "idx": 1,
+  "market_type": "moneyline",
+  "pick": "Anaheim Ducks",
+  "pnl_100": null,
+  "result": null,
+  "source": "live",
+  "sport": "nhl",
+  "url": "https://polymarket.com/event/nhl-nj-ana-2027-01-01",
+  "venues": {
+   "kalshi": {
+    "ask": 0.43,
+    "ask_size": 3626.3,
+    "fee": 0.0172,
+    "status": "ok",
+    "team": "Anaheim",
+    "ticker": "KXNHLGAME-27JAN01NJANA-ANA",
+    "url": "https://kalshi.com/markets/kxnhlgame"
+   },
+   "pmus": {
+    "ask": 0.43,
+    "fee": 0.0233,
+    "market": "aec-nhl-nj-ana-2027-01-01",
+    "raw_ask": 0.58,
+    "raw_bid": 0.57,
+    "side": 1,
+    "status": "ok",
+    "url": "https://polymarket.us/event/nhl-nj-ana-2027-01-01"
    }
   }
  }
