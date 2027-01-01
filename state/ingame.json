@@ -46037,9 +46037,10 @@
   "elite_price": 0.56,
   "elite_roi": 0.1614,
   "elite_ts": "2027-01-01T01:01:01+00:00",
-  "elite_usd": 1230.78,
+  "elite_usd": 2192.4,
   "elite_wallets": [
-   "0xf9dcbb0a9b740625738cdd7cf83db99c7deaaba7"
+   "0xf9dcbb0a9b740625738cdd7cf83db99c7deaaba7",
+   "0xd9e0aaca471f489be338fd0f91a26e8669a805f2"
   ],
   "event_title": "Heat vs. Thunder",
   "fill_price": 0.57,
@@ -46072,6 +46073,47 @@
     "side": 1,
     "status": "ok",
     "url": "https://polymarket.us/event/nba-mia-okc-2026-12-31"
+   }
+  }
+ },
+ {
+  "alerted_at": "2027-01-01T01:06:29.850975+00:00",
+  "cid": "0x01c1c6e6b70fb3c631ad3a2547817c20a5000000000000000000000000000000",
+  "delay_s": 4,
+  "elite_n": 474,
+  "elite_price": 0.43,
+  "elite_roi": 0.1463,
+  "elite_ts": "2027-01-01T01:06:25+00:00",
+  "elite_usd": 861.45,
+  "elite_wallets": [
+   "0xf9dcbb0a9b740625738cdd7cf83db99c7deaaba7"
+  ],
+  "event_title": "Winnipeg Jets vs. Calgary Flames",
+  "fill_price": 0.44,
+  "fill_usd_available": 5832.76,
+  "grade": "B",
+  "id": "0x01c1c6e6-1-1798765589",
+  "idx": 1,
+  "market_type": "moneyline",
+  "pick": "Calgary Flames",
+  "pnl_100": null,
+  "result": null,
+  "source": "live",
+  "sport": "nhl",
+  "url": "https://polymarket.com/event/nhl-wpg-cal-2026-12-31",
+  "venues": {
+   "kalshi": {
+    "ask": 0.44,
+    "ask_size": 128676.32,
+    "fee": 0.0172,
+    "status": "ok",
+    "team": "Calgary",
+    "ticker": "KXNHLGAME-26DEC31WPGCGY-CGY",
+    "url": "https://kalshi.com/markets/kxnhlgame"
+   },
+   "pmus": {
+    "reason": "404 Client Error: Not Found for url: https://gateway.polymarket.us/v1/events/slug/nhl-wpg-cal-2026-12-31",
+    "status": "not_listed"
    }
   }
  }
