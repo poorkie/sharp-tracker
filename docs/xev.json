@@ -1,18 +1,18 @@
 {
- "updated": "2027-01-01T22:02:52.975001+00:00",
- "last_look": "2027-01-01T22:02:52.975001+00:00",
+ "updated": "2027-01-01T22:42:21.752733+00:00",
+ "last_look": "2027-01-01T22:42:21.752733+00:00",
  "min_ev": 0.02,
  "stake": 100.0,
  "record": {
-  "n": 154,
+  "n": 155,
   "w": 57,
-  "l": 97,
+  "l": 98,
   "push": 0,
-  "profit": -2492.38,
-  "roi": -0.1618,
-  "expected_w": 68.2,
+  "profit": -2592.38,
+  "roi": -0.1673,
+  "expected_w": 68.5,
   "avg_ev": 0.0309,
-  "pending": 12
+  "pending": 11
  },
  "by_book": {
   "Kalshi": {
@@ -27,15 +27,15 @@
    "pending": 0
   },
   "Novig": {
-   "n": 153,
+   "n": 154,
    "w": 56,
-   "l": 97,
+   "l": 98,
    "push": 0,
-   "profit": -2593.09,
-   "roi": -0.1695,
-   "expected_w": 67.7,
+   "profit": -2693.09,
+   "roi": -0.1749,
+   "expected_w": 68.0,
    "avg_ev": 0.031,
-   "pending": 12
+   "pending": 11
   }
  },
  "by_sport": {
@@ -73,15 +73,15 @@
    "pending": 3
   },
   "icehockey_nhl": {
-   "n": 23,
+   "n": 24,
    "w": 7,
-   "l": 16,
+   "l": 17,
    "push": 0,
-   "profit": -725.91,
-   "roi": -0.3156,
-   "expected_w": 9.5,
+   "profit": -825.91,
+   "roi": -0.3441,
+   "expected_w": 9.9,
    "avg_ev": 0.0289,
-   "pending": 5
+   "pending": 4
   }
  },
  "by_market": {
@@ -97,15 +97,15 @@
    "pending": 8
   },
   "spreads": {
-   "n": 43,
+   "n": 44,
    "w": 20,
-   "l": 23,
+   "l": 24,
    "push": 0,
-   "profit": -195.88,
-   "roi": -0.0456,
-   "expected_w": 20.6,
+   "profit": -295.88,
+   "roi": -0.0672,
+   "expected_w": 21.0,
    "avg_ev": 0.0254,
-   "pending": 2
+   "pending": 1
   },
   "totals": {
    "n": 34,
@@ -121,15 +121,15 @@
  },
  "by_edge": {
   "+2-3%": {
-   "n": 102,
+   "n": 103,
    "w": 45,
-   "l": 57,
+   "l": 58,
    "push": 0,
-   "profit": -481.45,
-   "roi": -0.0472,
-   "expected_w": 46.8,
-   "avg_ev": 0.0236,
-   "pending": 7
+   "profit": -581.45,
+   "roi": -0.0565,
+   "expected_w": 47.2,
+   "avg_ev": 0.0237,
+   "pending": 6
   },
   "+3-5%": {
    "n": 40,
@@ -178,15 +178,15 @@
    "pending": 6
   },
   "3 +150 to +249": {
-   "n": 41,
+   "n": 42,
    "w": 7,
-   "l": 34,
+   "l": 35,
    "push": 0,
-   "profit": -2020.0,
-   "roi": -0.4927,
-   "expected_w": 14.6,
-   "avg_ev": 0.0347,
-   "pending": 5
+   "profit": -2120.0,
+   "roi": -0.5048,
+   "expected_w": 15.0,
+   "avg_ev": 0.0346,
+   "pending": 4
   },
   "4 +250 or longer": {
    "n": 12,
@@ -314,45 +314,37 @@
    "id": "5baeead62b33b3045724e68cfa228992|h2h|Wake Forest Demon Deacons|None|novig"
   }
  ],
- "now": [
-  {
-   "event_id": "ea45dd769f60f2e0e0770554f0f1d3fe",
-   "sport_key": "icehockey_nhl",
-   "game": "Minnesota Wild @ Pittsburgh Penguins",
-   "home": "Pittsburgh Penguins",
-   "away": "Minnesota Wild",
-   "start": "2027-01-01T23:10:00Z",
-   "market": "h2h",
-   "name": "Pittsburgh Penguins",
-   "point": null,
-   "label": "Pittsburgh Penguins to win",
-   "book": "novig",
-   "book_name": "Novig",
-   "price": 217,
-   "dec": 3.17,
-   "fair": 0.3224,
-   "ev": 0.0219
-  },
-  {
-   "event_id": "1ab2241c43e97bc22420e000a1521e9e",
-   "sport_key": "basketball_nba",
-   "game": "Boston Celtics @ Utah Jazz",
-   "home": "Utah Jazz",
-   "away": "Boston Celtics",
-   "start": "2027-01-02T02:40:00Z",
-   "market": "h2h",
-   "name": "Utah Jazz",
-   "point": null,
-   "label": "Utah Jazz to win",
-   "book": "novig",
-   "book_name": "Novig",
-   "price": 285,
-   "dec": 3.85,
-   "fair": 0.2654,
-   "ev": 0.0219
-  }
- ],
+ "now": [],
  "recent": [
+  {
+   "event_id": "f40f7bd395573df6789eb2a286f9ea4f",
+   "sport_key": "icehockey_nhl",
+   "game": "Florida Panthers @ Nashville Predators",
+   "home": "Nashville Predators",
+   "away": "Florida Panthers",
+   "start": "2027-01-01T19:10:00Z",
+   "market": "spreads",
+   "name": "Florida Panthers",
+   "point": -1.5,
+   "label": "Florida Panthers -1.5",
+   "book": "novig",
+   "book_name": "Novig",
+   "price": 182,
+   "dec": 2.82,
+   "fair": 0.3646,
+   "ev": 0.0282,
+   "side": [
+    "f40f7bd395573df6789eb2a286f9ea4f",
+    "spreads",
+    "Florida Panthers"
+   ],
+   "stake": 100,
+   "found_at": "2027-01-01T18:11:56.219196+00:00",
+   "result": "LOSS",
+   "pnl": -100,
+   "id": "f40f7bd395573df6789eb2a286f9ea4f|spreads|Florida Panthers|-1.5|novig",
+   "graded_at": "2027-01-01T22:42:21.752733+00:00"
+  },
   {
    "event_id": "8ac5a8398bd1a495f71ebd50357ecf93",
    "sport_key": "basketball_ncaab",
@@ -2642,35 +2634,6 @@
    "result": "LOSS",
    "pnl": -100,
    "id": "2067f17f6f4960ab53cebd83111bac60|h2h|Philadelphia 76ers|None|novig",
-   "graded_at": "2026-12-31T04:52:00.649578+00:00"
-  },
-  {
-   "event_id": "05fba81f657a7476a1c21368034063a0",
-   "sport_key": "basketball_ncaab",
-   "game": "Lindenwood Lions @ SIU-Edwardsville Cougars",
-   "home": "SIU-Edwardsville Cougars",
-   "away": "Lindenwood Lions",
-   "start": "2026-12-31T02:00:00Z",
-   "market": "h2h",
-   "name": "Lindenwood Lions",
-   "point": null,
-   "label": "Lindenwood Lions to win",
-   "book": "novig",
-   "book_name": "Novig",
-   "price": 228,
-   "dec": 3.28,
-   "fair": 0.3118,
-   "ev": 0.0227,
-   "side": [
-    "05fba81f657a7476a1c21368034063a0",
-    "h2h",
-    "Lindenwood Lions"
-   ],
-   "stake": 100,
-   "found_at": "2026-12-30T14:42:12.014718+00:00",
-   "result": "LOSS",
-   "pnl": -100,
-   "id": "05fba81f657a7476a1c21368034063a0|h2h|Lindenwood Lions|None|novig",
    "graded_at": "2026-12-31T04:52:00.649578+00:00"
   }
  ]
