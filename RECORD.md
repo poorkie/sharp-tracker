@@ -1,6 +1,6 @@
 # Sharp Tracker: graded record
 
-Updated 2027-01-01 19:20 UTC. Every alert is logged at the price when it fired and graded automatically, losses included. CLV = price at game start minus alert price; consistently positive CLV is the strongest sign of real edge.
+Updated 2027-01-01 19:30 UTC. Every alert is logged at the price when it fired and graded automatically, losses included. CLV = price at game start minus alert price; consistently positive CLV is the strongest sign of real edge.
 
 ## Overall
 | | Record | Units ($100 = 1u) | ROI | Avg CLV | Beat close | Pending |
@@ -30,16 +30,16 @@ Updated 2027-01-01 19:20 UTC. Every alert is logged at the price when it fired a
 | Alerted (UTC) | Sport | Pick | Entry | Close | Books fair | Sharps | Result |
 |---|---|---|---|---|---|---|---|
 | 2027-01-01 19:10 | NBA | [76ers: 76ers vs. Bucks](https://polymarket.com/event/nba-phi-mil-2027-01-01) | 0.83 | 0.83 | 84% | 6 / $18,790 | pending |
-| 2027-01-01 19:10 | NBA | [Celtics -8.5: Celtics vs. Jazz](https://polymarket.com/event/nba-bos-uta-2027-01-01) | 0.46 | 0.46 | – | 7 / $16,708 | pending |
+| 2027-01-01 19:10 | NBA | [Celtics -8.5: Celtics vs. Jazz](https://polymarket.com/event/nba-bos-uta-2027-01-01) | 0.46 | 0.47 | – | 7 / $16,708 | pending |
 | 2027-01-01 18:50 | NBA | [Magic +7.5: Magic vs. Pistons](https://polymarket.com/event/nba-orl-det-2027-01-01) | 0.53 | 0.53 | – | 3 / $6,246 | pending |
 | 2027-01-01 18:10 | NBA | [Raptors -9.5: Clippers vs. Raptors](https://polymarket.com/event/nba-lac-tor-2027-01-01) | 0.52 | 0.51 | – | 3 / $3,780 | pending |
-| 2027-01-01 17:30 | NBA | [Under 226.5: Celtics vs. Jazz](https://polymarket.com/event/nba-bos-uta-2027-01-01) | 0.52 | 0.55 | – | 3 / $6,203 | pending |
+| 2027-01-01 17:30 | NBA | [Under 226.5: Celtics vs. Jazz](https://polymarket.com/event/nba-bos-uta-2027-01-01) | 0.52 | 0.56 | – | 3 / $6,203 | pending |
 | 2027-01-01 17:30 | NHL | [Philadelphia Flyers: Philadelphia Flyers vs. San Jose Sharks](https://polymarket.com/event/nhl-phi-sj-2027-01-01) | 0.47 | 0.47 | 49% | 3 / $5,061 | pending |
 | 2027-01-01 17:20 | NBA | [Spurs: Spurs vs. Wizards](https://polymarket.com/event/nba-sas-was-2027-01-01) | 0.82 | 0.82 | 84% | 7 / $36,969 | pending |
 | 2027-01-01 16:30 | NBA | [Over 220.5: Mavericks vs. Rockets](https://polymarket.com/event/nba-dal-hou-2027-01-01) | 0.47 | 0.47 | – | 3 / $4,643 | pending |
 | 2027-01-01 16:10 | NBA | [Over 215.5: Spurs vs. Wizards](https://polymarket.com/event/nba-sas-was-2027-01-01) | 0.54 | 0.52 | – | 4 / $3,376 | pending |
 | 2027-01-01 15:00 | NBA | [Spurs -12.5: Spurs vs. Wizards](https://polymarket.com/event/nba-sas-was-2027-01-01) | 0.52 | 0.47 | – | 5 / $10,013 | pending |
-| 2027-01-01 14:40 | NBA | [Bucks +11.5: 76ers vs. Bucks](https://polymarket.com/event/nba-phi-mil-2027-01-01) | 0.46 | 0.43 | – | 4 / $2,905 | pending |
+| 2027-01-01 14:40 | NBA | [Bucks +11.5: 76ers vs. Bucks](https://polymarket.com/event/nba-phi-mil-2027-01-01) | 0.46 | 0.45 | – | 4 / $2,905 | pending |
 | 2027-01-01 07:10 | EPL | [Leeds United FC not to win: Leeds United FC vs. Everton FC](https://polymarket.com/event/epl-lee-eve-2027-01-01) | 0.47 | 0.47 | 48% | 5 / $9,167 | pending |
 | 2027-01-01 01:30 | NBA | [Rockets: Mavericks vs. Rockets](https://polymarket.com/event/nba-dal-hou-2027-01-01) | 0.88 | 0.84 | 88% | 10 / $12,054 | pending |
 | 2027-01-01 00:50 | NBA | [Thunder -1.5: Heat vs. Thunder](https://polymarket.com/event/nba-mia-okc-2026-12-31) | 0.54 | 0.54 | – | 3 / $8,201 | WIN (+87) |
