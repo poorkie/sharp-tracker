@@ -47309,9 +47309,9 @@
   "idx": 1,
   "market_type": "moneyline",
   "pick": "Benjamin Bonzi",
-  "pnl_100": null,
+  "pnl_100": 53.85,
   "replaced_scan_fill": 0.65,
-  "result": null,
+  "result": "WIN",
   "source": "live",
   "sport": "atp",
   "url": "https://polymarket.com/event/atp-mayo-bonzi-2027-01-01",
@@ -47320,6 +47320,7 @@
     "ask": 0.67,
     "ask_size": 16044.84,
     "fee": 0.0155,
+    "pnl_100": 45.88,
     "status": "ok",
     "team": "Benjamin Bonzi",
     "ticker": "KXATPMATCH-27JAN01MAYBON-BON",
@@ -47457,6 +47458,54 @@
    },
    "pmus": {
     "reason": "404 Client Error: Not Found for url: https://gateway.polymarket.us/v1/events/slug/atp-gojo-virtane-2027-01-01",
+    "status": "not_listed"
+   }
+  }
+ },
+ {
+  "a_at": "2027-01-02T07:17:23.872591+00:00",
+  "a_elites": 2,
+  "a_price": 0.85,
+  "alerted_at": "2027-01-02T07:17:23.872591+00:00",
+  "cid": "0x01c4aa7c798f5bbbfc393ae27afef627f6000000000000000000000000000000",
+  "delay_s": 163,
+  "elite_n": 42,
+  "elite_price": 0.87,
+  "elite_roi": 0.1903,
+  "elite_ts": "2027-01-02T07:14:40+00:00",
+  "elite_usd": 2155.03,
+  "elite_wallets": [
+   "0xdb83e85ffd22faa4009273034770f96ffc5b1e50",
+   "0xd9e0aaca471f489be338fd0f91a26e8669a805f2",
+   "0x4f29e103339919c4baaea2a60195cf1c8bb27a7e",
+   "0x824978ad8f2aa87ec22da2df99ffbb7d58e0b23a",
+   "0x350bd0431fdf0df5474a910b1627bc08b23bdf3b"
+  ],
+  "event_title": "Brisbane International, Qualification: Sho Shimabukuro vs Nishesh Basavareddy",
+  "fill_price": 0.85,
+  "fill_usd_available": 10619.49,
+  "grade": "A",
+  "id": "0x01c4aa7c-1-1798874243",
+  "idx": 1,
+  "market_type": "moneyline",
+  "pick": "Nishesh Basavareddy",
+  "pnl_100": null,
+  "result": null,
+  "source": "live",
+  "sport": "atp",
+  "url": "https://polymarket.com/event/atp-shimabu-basavar-2027-01-01",
+  "venues": {
+   "kalshi": {
+    "ask": 0.85,
+    "ask_size": 15900.34,
+    "fee": 0.0089,
+    "status": "ok",
+    "team": "Nishesh Basavareddy",
+    "ticker": "KXATPMATCH-27JAN01SHIBAS-BAS",
+    "url": "https://kalshi.com/markets/kxatpmatch"
+   },
+   "pmus": {
+    "reason": "404 Client Error: Not Found for url: https://gateway.polymarket.us/v1/events/slug/atp-shimabu-basavar-2027-01-01",
     "status": "not_listed"
    }
   }
