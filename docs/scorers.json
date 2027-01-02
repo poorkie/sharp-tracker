@@ -1,7 +1,7 @@
 {
- "updated": "2027-01-02T10:03:51.079394+00:00",
+ "updated": "2027-01-02T11:33:20.532464+00:00",
  "meta": {
-  "credits_remaining": 98964,
+  "credits_remaining": 98346,
   "fb_backtest": {
    "games": 206,
    "log_loss_model": 2.3101,
@@ -71,11 +71,11 @@
   },
   "fb_weight": 0.0,
   "scanned_at": {
-   "epl": "2027-01-01T22:11:43.382832+00:00",
+   "epl": "2027-01-02T11:33:20.532464+00:00",
    "nba": "2026-12-23T16:31:57.531801+00:00",
    "nfl": "2027-01-01T22:11:43.382832+00:00",
    "nhl": "2026-12-22T16:32:23.435433+00:00",
-   "ucl": "2027-01-01T22:11:43.382832+00:00"
+   "ucl": "2027-01-02T11:33:20.532464+00:00"
   }
  },
  "rules": {
@@ -5953,8 +5953,956 @@
   "by_market": {},
   "by_book": {},
   "open": [],
-  "board": [],
-  "scanned_at": "2027-01-01T22:11:43.382832+00:00",
+  "board": [
+   {
+    "event_id": "463e4b62d1ce56e5db8c960ad4543782",
+    "sport": "epl",
+    "game": "Manchester United @ Brighton and Hove Albion",
+    "start": "2027-01-02T12:30:00Z",
+    "players": [
+     {
+      "player": "Charalampos Kostoulas",
+      "player_goal_scorer_anytime": {
+       "fair": 0.3379,
+       "n": 11,
+       "best": {
+        "book": "kalshi",
+        "book_name": "Kalshi",
+        "price": 186,
+        "ev": -0.0683,
+        "fair_ex": 0.3406,
+        "books_ex": 0.3406,
+        "n": 10
+       }
+      }
+     },
+     {
+      "player": "Jack Hinshelwood",
+      "player_goal_scorer_anytime": {
+       "fair": 0.2513,
+       "n": 11,
+       "best": {
+        "book": "kalshi",
+        "book_name": "Kalshi",
+        "price": 317,
+        "ev": 0.0125,
+        "fair_ex": 0.2557,
+        "books_ex": 0.2557,
+        "n": 10
+       }
+      }
+     },
+     {
+      "player": "Diego Alexander Gomez Amarilla",
+      "player_goal_scorer_anytime": {
+       "fair": 0.2306,
+       "n": 11,
+       "best": {
+        "book": "kalshi",
+        "book_name": "Kalshi",
+        "price": 355,
+        "ev": 0.0128,
+        "fair_ex": 0.2347,
+        "books_ex": 0.2347,
+        "n": 10
+       }
+      }
+     },
+     {
+      "player": "Bruno Fernandes",
+      "player_goal_scorer_anytime": {
+       "fair": 0.2165,
+       "n": 11,
+       "best": {
+        "book": "kalshi",
+        "book_name": "Kalshi",
+        "price": 355,
+        "ev": -0.0565,
+        "fair_ex": 0.2187,
+        "books_ex": 0.2187,
+        "n": 10
+       }
+      }
+     },
+     {
+      "player": "Marcus Rashford",
+      "player_goal_scorer_anytime": {
+       "fair": 0.2165,
+       "n": 11,
+       "best": {
+        "book": "kalshi",
+        "book_name": "Kalshi",
+        "price": 335,
+        "ev": -0.1022,
+        "fair_ex": 0.2175,
+        "books_ex": 0.2175,
+        "n": 10
+       }
+      }
+     },
+     {
+      "player": "Pascal Gross",
+      "player_goal_scorer_anytime": {
+       "fair": 0.2108,
+       "n": 11,
+       "best": {
+        "book": "kalshi",
+        "book_name": "Kalshi",
+        "price": 400,
+        "ev": 0.0162,
+        "fair_ex": 0.2146,
+        "books_ex": 0.2146,
+        "n": 10
+       }
+      }
+     },
+     {
+      "player": "Bryan Mbeumo",
+      "player_goal_scorer_anytime": {
+       "fair": 0.2039,
+       "n": 11,
+       "best": {
+        "book": "kalshi",
+        "book_name": "Kalshi",
+        "price": 426,
+        "ev": 0.0353,
+        "fair_ex": 0.208,
+        "books_ex": 0.208,
+        "n": 10
+       }
+      }
+     },
+     {
+      "player": "Georginio Rutter",
+      "player_goal_scorer_anytime": {
+       "fair": 0.1851,
+       "n": 3,
+       "best": null
+      }
+     },
+     {
+      "player": "Maxim de Cuyper",
+      "player_goal_scorer_anytime": {
+       "fair": 0.157,
+       "n": 11,
+       "best": {
+        "book": "kalshi",
+        "book_name": "Kalshi",
+        "price": 567,
+        "ev": 0.0057,
+        "fair_ex": 0.1597,
+        "books_ex": 0.1597,
+        "n": 10
+       }
+      }
+     },
+     {
+      "player": "Femi Azeez",
+      "player_goal_scorer_anytime": {
+       "fair": 0.1291,
+       "n": 3,
+       "best": null
+      }
+     },
+     {
+      "player": "Ibrahim Osman",
+      "player_goal_scorer_anytime": {
+       "fair": 0.1244,
+       "n": 3,
+       "best": null
+      }
+     },
+     {
+      "player": "Yankuba Minteh",
+      "player_goal_scorer_anytime": {
+       "fair": 0.1121,
+       "n": 3,
+       "best": null
+      }
+     },
+     {
+      "player": "Patrick Dorgu",
+      "player_goal_scorer_anytime": {
+       "fair": 0.112,
+       "n": 11,
+       "best": {
+        "book": "kalshi",
+        "book_name": "Kalshi",
+        "price": 1011,
+        "ev": 0.2124,
+        "fair_ex": 0.1161,
+        "books_ex": 0.1161,
+        "n": 10
+       }
+      }
+     },
+     {
+      "player": "Joshua Zirkzee",
+      "player_goal_scorer_anytime": {
+       "fair": 0.1089,
+       "n": 3,
+       "best": null
+      }
+     }
+    ],
+    "xg": {
+     "goals": 3.2,
+     "scorers": 2.79,
+     "source": "Pinnacle total"
+    }
+   },
+   {
+    "event_id": "b8a1f873d3951ef7d81eac51e422e5e3",
+    "sport": "epl",
+    "game": "Ipswich Town @ Arsenal",
+    "start": "2027-01-02T15:00:00Z",
+    "players": [
+     {
+      "player": "Kai Havertz",
+      "player_goal_scorer_anytime": {
+       "fair": 0.3338,
+       "n": 10,
+       "best": null
+      }
+     },
+     {
+      "player": "Viktor Gyokeres",
+      "player_goal_scorer_anytime": {
+       "fair": 0.32,
+       "n": 9,
+       "best": null
+      }
+     },
+     {
+      "player": "Bukayo Saka",
+      "player_goal_scorer_anytime": {
+       "fair": 0.2596,
+       "n": 8,
+       "best": null
+      }
+     },
+     {
+      "player": "Martin Odegaard",
+      "player_goal_scorer_anytime": {
+       "fair": 0.2121,
+       "n": 10,
+       "best": null
+      }
+     },
+     {
+      "player": "Eberechi Eze",
+      "player_goal_scorer_anytime": {
+       "fair": 0.1941,
+       "n": 9,
+       "best": null
+      }
+     },
+     {
+      "player": "Noni Madueke",
+      "player_goal_scorer_anytime": {
+       "fair": 0.189,
+       "n": 10,
+       "best": null
+      }
+     },
+     {
+      "player": "Christos Tzolis",
+      "player_goal_scorer_anytime": {
+       "fair": 0.1784,
+       "n": 10,
+       "best": null
+      }
+     },
+     {
+      "player": "Max Dowman",
+      "player_goal_scorer_anytime": {
+       "fair": 0.1735,
+       "n": 8,
+       "best": null
+      }
+     },
+     {
+      "player": "Mikel Merino",
+      "player_goal_scorer_anytime": {
+       "fair": 0.1694,
+       "n": 9,
+       "best": null
+      }
+     },
+     {
+      "player": "Bruno Guimar\u00e3es",
+      "player_goal_scorer_anytime": {
+       "fair": 0.1652,
+       "n": 10,
+       "best": null
+      }
+     },
+     {
+      "player": "Magalhaes Gabriel",
+      "player_goal_scorer_anytime": {
+       "fair": 0.0604,
+       "n": 8,
+       "best": null
+      }
+     },
+     {
+      "player": "Declan Rice",
+      "player_goal_scorer_anytime": {
+       "fair": 0.0539,
+       "n": 10,
+       "best": null
+      }
+     },
+     {
+      "player": "Zian Flemming",
+      "player_goal_scorer_anytime": {
+       "fair": 0.0523,
+       "n": 10,
+       "best": null
+      }
+     },
+     {
+      "player": "Martin Zubimendi Ibanez",
+      "player_goal_scorer_anytime": {
+       "fair": 0.0461,
+       "n": 9,
+       "best": null
+      }
+     }
+    ],
+    "xg": {
+     "goals": 3.22,
+     "scorers": 2.81,
+     "source": "Pinnacle total"
+    }
+   },
+   {
+    "event_id": "65fb374c9824e5fc73c075002d5bf2d9",
+    "sport": "epl",
+    "game": "Crystal Palace @ Brentford",
+    "start": "2027-01-02T15:00:00Z",
+    "players": [
+     {
+      "player": "Igor Thiago Nascimento Rodrigues",
+      "player_goal_scorer_anytime": {
+       "fair": 0.3403,
+       "n": 9,
+       "best": null
+      }
+     },
+     {
+      "player": "Kevin Schade",
+      "player_goal_scorer_anytime": {
+       "fair": 0.2458,
+       "n": 9,
+       "best": null
+      }
+     },
+     {
+      "player": "Gustavo Nunes Fernandes Gomes",
+      "player_goal_scorer_anytime": {
+       "fair": 0.2086,
+       "n": 6,
+       "best": null
+      }
+     },
+     {
+      "player": "Jaidon Anthony",
+      "player_goal_scorer_anytime": {
+       "fair": 0.1803,
+       "n": 9,
+       "best": null
+      }
+     },
+     {
+      "player": "Fabio Carvalho",
+      "player_goal_scorer_anytime": {
+       "fair": 0.1688,
+       "n": 6,
+       "best": null
+      }
+     },
+     {
+      "player": "Jorgen Strand Larsen",
+      "player_goal_scorer_anytime": {
+       "fair": 0.1582,
+       "n": 9,
+       "best": null
+      }
+     },
+     {
+      "player": "Edward Nketiah",
+      "player_goal_scorer_anytime": {
+       "fair": 0.1509,
+       "n": 8,
+       "best": null
+      }
+     },
+     {
+      "player": "Dango Ouattara",
+      "player_goal_scorer_anytime": {
+       "fair": 0.1429,
+       "n": 9,
+       "best": null
+      }
+     },
+     {
+      "player": "Keane Lewis-Potter",
+      "player_goal_scorer_anytime": {
+       "fair": 0.1356,
+       "n": 9,
+       "best": null
+      }
+     },
+     {
+      "player": "Mikkel Damsgaard",
+      "player_goal_scorer_anytime": {
+       "fair": 0.0946,
+       "n": 9,
+       "best": null
+      }
+     },
+     {
+      "player": "Antoni Milambo",
+      "player_goal_scorer_anytime": {
+       "fair": 0.0789,
+       "n": 7,
+       "best": null
+      }
+     },
+     {
+      "player": "Yeremi Pino",
+      "player_goal_scorer_anytime": {
+       "fair": 0.0708,
+       "n": 7,
+       "best": null
+      }
+     },
+     {
+      "player": "Dario Osorio",
+      "player_goal_scorer_anytime": {
+       "fair": 0.069,
+       "n": 9,
+       "best": null
+      }
+     },
+     {
+      "player": "Josh Dasilva",
+      "player_goal_scorer_anytime": {
+       "fair": 0.0633,
+       "n": 7,
+       "best": null
+      }
+     }
+    ],
+    "xg": {
+     "goals": 3.02,
+     "scorers": 2.64,
+     "source": "Pinnacle total"
+    }
+   },
+   {
+    "event_id": "0adfaae378e6b3c226a470a9b771409e",
+    "sport": "epl",
+    "game": "Coventry City @ Liverpool",
+    "start": "2027-01-02T15:00:00Z",
+    "players": [
+     {
+      "player": "Alexander Isak",
+      "player_goal_scorer_anytime": {
+       "fair": 0.5253,
+       "n": 11,
+       "best": null
+      }
+     },
+     {
+      "player": "Lewis Koumas",
+      "player_goal_scorer_anytime": {
+       "fair": 0.296,
+       "n": 6,
+       "best": null
+      }
+     },
+     {
+      "player": "Cody Gakpo",
+      "player_goal_scorer_anytime": {
+       "fair": 0.2774,
+       "n": 10,
+       "best": null
+      }
+     },
+     {
+      "player": "Jayden Danns",
+      "player_goal_scorer_anytime": {
+       "fair": 0.2648,
+       "n": 3,
+       "best": null
+      }
+     },
+     {
+      "player": "Victor Munoz",
+      "player_goal_scorer_anytime": {
+       "fair": 0.2394,
+       "n": 10,
+       "best": null
+      }
+     },
+     {
+      "player": "Florian Wirtz",
+      "player_goal_scorer_anytime": {
+       "fair": 0.2214,
+       "n": 10,
+       "best": null
+      }
+     },
+     {
+      "player": "Bradley Barcola",
+      "player_goal_scorer_anytime": {
+       "fair": 0.216,
+       "n": 10,
+       "best": null
+      }
+     },
+     {
+      "player": "Federico Chiesa",
+      "player_goal_scorer_anytime": {
+       "fair": 0.1846,
+       "n": 7,
+       "best": null
+      }
+     },
+     {
+      "player": "Rio Ngumoha",
+      "player_goal_scorer_anytime": {
+       "fair": 0.1835,
+       "n": 9,
+       "best": null
+      }
+     },
+     {
+      "player": "Dominik Szoboszlai",
+      "player_goal_scorer_anytime": {
+       "fair": 0.1823,
+       "n": 10,
+       "best": null
+      }
+     },
+     {
+      "player": "Alexis Mac Allister",
+      "player_goal_scorer_anytime": {
+       "fair": 0.0985,
+       "n": 10,
+       "best": null
+      }
+     },
+     {
+      "player": "Brandon Thomas-Asante",
+      "player_goal_scorer_anytime": {
+       "fair": 0.0883,
+       "n": 10,
+       "best": null
+      }
+     },
+     {
+      "player": "Jack Rudoni",
+      "player_goal_scorer_anytime": {
+       "fair": 0.0875,
+       "n": 10,
+       "best": null
+      }
+     },
+     {
+      "player": "Ellis Simms",
+      "player_goal_scorer_anytime": {
+       "fair": 0.0836,
+       "n": 9,
+       "best": null
+      }
+     }
+    ],
+    "xg": {
+     "goals": 3.77,
+     "scorers": 3.29,
+     "source": "Pinnacle total"
+    }
+   },
+   {
+    "event_id": "cada5c8a52a62c6c13d3afe23ca1b4c5",
+    "sport": "epl",
+    "game": "Fulham @ Nottingham Forest",
+    "start": "2027-01-02T15:00:00Z",
+    "players": [
+     {
+      "player": "Liam Delap",
+      "player_goal_scorer_anytime": {
+       "fair": 0.2278,
+       "n": 9,
+       "best": null
+      }
+     },
+     {
+      "player": "Igor Jesus Maciel da Cruz",
+      "player_goal_scorer_anytime": {
+       "fair": 0.2253,
+       "n": 9,
+       "best": null
+      }
+     },
+     {
+      "player": "Rodrigo Muniz",
+      "player_goal_scorer_anytime": {
+       "fair": 0.2059,
+       "n": 8,
+       "best": null
+      }
+     },
+     {
+      "player": "Morgan Gibbs-White",
+      "player_goal_scorer_anytime": {
+       "fair": 0.198,
+       "n": 9,
+       "best": null
+      }
+     },
+     {
+      "player": "Chris Wood",
+      "player_goal_scorer_anytime": {
+       "fair": 0.1879,
+       "n": 7,
+       "best": null
+      }
+     },
+     {
+      "player": "Arnaud Kalimuendo",
+      "player_goal_scorer_anytime": {
+       "fair": 0.1799,
+       "n": 6,
+       "best": null
+      }
+     },
+     {
+      "player": "Dan Ndoye",
+      "player_goal_scorer_anytime": {
+       "fair": 0.1436,
+       "n": 7,
+       "best": null
+      }
+     },
+     {
+      "player": "Callum Hudson-Odoi",
+      "player_goal_scorer_anytime": {
+       "fair": 0.1096,
+       "n": 6,
+       "best": null
+      }
+     },
+     {
+      "player": "Gonzalo Garcia",
+      "player_goal_scorer_anytime": {
+       "fair": 0.0942,
+       "n": 9,
+       "best": null
+      }
+     },
+     {
+      "player": "Cesar Palacios",
+      "player_goal_scorer_anytime": {
+       "fair": 0.0663,
+       "n": 9,
+       "best": null
+      }
+     },
+     {
+      "player": "Kevin Santos Lopes de Macedo",
+      "player_goal_scorer_anytime": {
+       "fair": 0.0563,
+       "n": 9,
+       "best": null
+      }
+     },
+     {
+      "player": "James McAtee",
+      "player_goal_scorer_anytime": {
+       "fair": 0.0558,
+       "n": 9,
+       "best": null
+      }
+     },
+     {
+      "player": "Alex Iwobi",
+      "player_goal_scorer_anytime": {
+       "fair": 0.0476,
+       "n": 9,
+       "best": null
+      }
+     },
+     {
+      "player": "Emile Smith-Rowe",
+      "player_goal_scorer_anytime": {
+       "fair": 0.0457,
+       "n": 7,
+       "best": null
+      }
+     }
+    ],
+    "xg": {
+     "goals": 2.5,
+     "scorers": 2.18,
+     "source": "Pinnacle total"
+    }
+   },
+   {
+    "event_id": "ffc65ae8ead9100f9beb4b2f1733b70f",
+    "sport": "epl",
+    "game": "Hull City @ Sunderland",
+    "start": "2027-01-02T15:00:00Z",
+    "players": [
+     {
+      "player": "Wilson Isidor",
+      "player_goal_scorer_anytime": {
+       "fair": 0.2139,
+       "n": 10,
+       "best": null
+      }
+     },
+     {
+      "player": "Timur Tutierov",
+      "player_goal_scorer_anytime": {
+       "fair": 0.1402,
+       "n": 9,
+       "best": null
+      }
+     },
+     {
+      "player": "Enzo Le Fee",
+      "player_goal_scorer_anytime": {
+       "fair": 0.1245,
+       "n": 10,
+       "best": null
+      }
+     },
+     {
+      "player": "Juan Riquelme Angulo Caicedo",
+      "player_goal_scorer_anytime": {
+       "fair": 0.1036,
+       "n": 5,
+       "best": null
+      }
+     },
+     {
+      "player": "Nilson David Angulo Ramirez",
+      "player_goal_scorer_anytime": {
+       "fair": 0.0978,
+       "n": 10,
+       "best": null
+      }
+     },
+     {
+      "player": "Ilyas Ansah",
+      "player_goal_scorer_anytime": {
+       "fair": 0.0969,
+       "n": 10,
+       "best": null
+      }
+     },
+     {
+      "player": "Joe Gelhardt",
+      "player_goal_scorer_anytime": {
+       "fair": 0.0938,
+       "n": 9,
+       "best": null
+      }
+     },
+     {
+      "player": "Romaine Mundle",
+      "player_goal_scorer_anytime": {
+       "fair": 0.0937,
+       "n": 8,
+       "best": null
+      }
+     },
+     {
+      "player": "Mohamed-Ali Cho",
+      "player_goal_scorer_anytime": {
+       "fair": 0.0928,
+       "n": 9,
+       "best": null
+      }
+     },
+     {
+      "player": "Mohamed Bachir Belloumi",
+      "player_goal_scorer_anytime": {
+       "fair": 0.0922,
+       "n": 10,
+       "best": null
+      }
+     },
+     {
+      "player": "Malick Martin Fofana",
+      "player_goal_scorer_anytime": {
+       "fair": 0.0724,
+       "n": 9,
+       "best": null
+      }
+     },
+     {
+      "player": "Sorba Thomas",
+      "player_goal_scorer_anytime": {
+       "fair": 0.072,
+       "n": 10,
+       "best": null
+      }
+     },
+     {
+      "player": "Robinio Vaz",
+      "player_goal_scorer_anytime": {
+       "fair": 0.072,
+       "n": 6,
+       "best": null
+      }
+     },
+     {
+      "player": "Jocelin Ta Bi",
+      "player_goal_scorer_anytime": {
+       "fair": 0.065,
+       "n": 8,
+       "best": null
+      }
+     }
+    ],
+    "xg": {
+     "goals": 2.13,
+     "scorers": 1.86,
+     "source": "Pinnacle total"
+    }
+   },
+   {
+    "event_id": "abc1f8407d11fdad443f46c5e26ae3ed",
+    "sport": "epl",
+    "game": "Aston Villa @ Bournemouth",
+    "start": "2027-01-02T17:30:00Z",
+    "players": [
+     {
+      "player": "Eli Junior Kroupi",
+      "player_goal_scorer_anytime": {
+       "fair": 0.2681,
+       "n": 9,
+       "best": null
+      }
+     },
+     {
+      "player": "Francisco Evanilson de Lima Barbosa",
+      "player_goal_scorer_anytime": {
+       "fair": 0.2643,
+       "n": 9,
+       "best": null
+      }
+     },
+     {
+      "player": "Nicolas Jackson",
+      "player_goal_scorer_anytime": {
+       "fair": 0.2563,
+       "n": 9,
+       "best": null
+      }
+     },
+     {
+      "player": "Marcus Tavernier",
+      "player_goal_scorer_anytime": {
+       "fair": 0.2138,
+       "n": 9,
+       "best": null
+      }
+     },
+     {
+      "player": "Justin Kluivert",
+      "player_goal_scorer_anytime": {
+       "fair": 0.2007,
+       "n": 9,
+       "best": null
+      }
+     },
+     {
+      "player": "Brian Madjo",
+      "player_goal_scorer_anytime": {
+       "fair": 0.1774,
+       "n": 4,
+       "best": null
+      }
+     },
+     {
+      "player": "Alvaro Daniel Rodriguez Munoz",
+      "player_goal_scorer_anytime": {
+       "fair": 0.1726,
+       "n": 5,
+       "best": null
+      }
+     },
+     {
+      "player": "Tammy Abraham",
+      "player_goal_scorer_anytime": {
+       "fair": 0.1612,
+       "n": 5,
+       "best": null
+      }
+     },
+     {
+      "player": "Rayan Vitor",
+      "player_goal_scorer_anytime": {
+       "fair": 0.1431,
+       "n": 9,
+       "best": null
+      }
+     },
+     {
+      "player": "Alysson Edward",
+      "player_goal_scorer_anytime": {
+       "fair": 0.1416,
+       "n": 7,
+       "best": null
+      }
+     },
+     {
+      "player": "Daniel Jebbison",
+      "player_goal_scorer_anytime": {
+       "fair": 0.1326,
+       "n": 5,
+       "best": null
+      }
+     },
+     {
+      "player": "Emiliano Buendia Stati",
+      "player_goal_scorer_anytime": {
+       "fair": 0.1195,
+       "n": 9,
+       "best": null
+      }
+     },
+     {
+      "player": "Johan Manzambi",
+      "player_goal_scorer_anytime": {
+       "fair": 0.1122,
+       "n": 9,
+       "best": null
+      }
+     },
+     {
+      "player": "Amine Adli",
+      "player_goal_scorer_anytime": {
+       "fair": 0.1106,
+       "n": 6,
+       "best": null
+      }
+     }
+    ],
+    "xg": {
+     "goals": 3.04,
+     "scorers": 2.66,
+     "source": "Pinnacle total"
+    }
+   }
+  ],
+  "scanned_at": "2027-01-02T11:33:20.532464+00:00",
   "recent": []
  }
 }
