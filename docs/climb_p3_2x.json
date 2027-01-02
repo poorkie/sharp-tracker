@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T23:52:56.099425+00:00",
+ "updated": "2027-01-02T02:22:23.984957+00:00",
  "mode": "p3_2x",
  "start": 10.0,
  "goals": [
@@ -403,7 +403,7 @@
       "dec": 1.2268,
       "fair": 0.7994,
       "ev": -0.0193,
-      "result": null
+      "result": "WIN"
      }
     ],
     "label": "Murray St Racers to win + Philadelphia Flyers +1.5 + Fairfield Stags to win",
@@ -419,9 +419,12 @@
     "stake": 100.0,
     "to_win": 186.1,
     "placed_at": "2027-01-01T13:01:40.760585+00:00",
-    "result": null,
+    "result": "WIN",
     "lock_at": "2027-01-01T20:30:00+00:00",
-    "swaps": 0
+    "swaps": 0,
+    "graded_at": "2027-01-02T02:22:23.984957+00:00",
+    "mult": 1.861,
+    "pnl": 86.1
    }
   ],
   "status": "climbing",
@@ -846,9 +849,9 @@
  ],
  "stats": {
   "climbs": 3,
-  "steps_graded": 9,
-  "step_wins": 5,
-  "expected_wins": 4.6,
+  "steps_graded": 10,
+  "step_wins": 6,
+  "expected_wins": 5.1,
   "spent": 40.0,
   "reached": {
    "$100": 0,
@@ -856,7 +859,7 @@
    "$10,000": 0
   },
   "best_peak": 34.69,
-  "longest": 3
+  "longest": 4
  },
  "next_look": [
   {
@@ -1042,91 +1045,96 @@
  ],
  "flat": {
   "stake": 100,
-  "tickets": 9,
-  "w": 5,
+  "tickets": 10,
+  "w": 6,
   "l": 4,
   "push": 0,
-  "profit": 31.13,
-  "roi": 0.0346,
-  "expected_w": 4.6,
-  "riding": {
-   "legs": [
-    {
-     "event_id": "9eb85c17dc63339be5ac93ef340d328c",
-     "sport_key": "basketball_ncaab",
-     "game": "Drake Bulldogs @ Murray St Racers",
-     "home": "Murray St Racers",
-     "away": "Drake Bulldogs",
-     "start": "2027-01-01T21:00:00Z",
-     "market": "h2h",
-     "name": "Murray St Racers",
-     "point": null,
-     "label": "Murray St Racers to win",
-     "book": "novig",
-     "book_name": "Novig",
-     "price": -1438,
-     "dec": 1.0695,
-     "fair": 0.9159,
-     "ev": -0.0204,
-     "result": "WIN"
-    },
-    {
-     "event_id": "641e60c8f48f57a221fc315cb5330534",
-     "sport_key": "icehockey_nhl",
-     "game": "Philadelphia Flyers @ San Jose Sharks",
-     "home": "San Jose Sharks",
-     "away": "Philadelphia Flyers",
-     "start": "2027-01-01T21:10:00Z",
-     "market": "spreads",
-     "name": "Philadelphia Flyers",
-     "point": 1.5,
-     "label": "Philadelphia Flyers +1.5",
-     "book": "novig",
-     "book_name": "Novig",
-     "price": -239,
-     "dec": 1.4184,
-     "fair": 0.6997,
-     "ev": -0.0075,
-     "result": "WIN"
-    },
-    {
-     "event_id": "ccf526641364c7061383bd004a3f12f7",
-     "sport_key": "basketball_ncaab",
-     "game": "Fairfield Stags @ Rider Broncs",
-     "home": "Rider Broncs",
-     "away": "Fairfield Stags",
-     "start": "2027-01-02T00:00:00Z",
-     "market": "h2h",
-     "name": "Fairfield Stags",
-     "point": null,
-     "label": "Fairfield Stags to win",
-     "book": "novig",
-     "book_name": "Novig",
-     "price": -441,
-     "dec": 1.2268,
-     "fair": 0.7994,
-     "ev": -0.0193,
-     "result": null
-    }
-   ],
-   "label": "Murray St Racers to win + Philadelphia Flyers +1.5 + Fairfield Stags to win",
-   "game": "Drake Bulldogs @ Murray St Racers / Philadelphia Flyers @ San Jose Sharks / Fairfield Stags @ Rider Broncs",
-   "start": "2027-01-02T00:00:00Z",
-   "first_start": "2027-01-01T21:00:00Z",
-   "dec": 1.861,
-   "price": -116,
-   "fair": 0.5123,
-   "ev": -0.0466,
-   "book_name": "Novig",
-   "rollable": true,
-   "stake": 100.0,
-   "to_win": 186.1,
-   "placed_at": "2027-01-01T13:01:40.760585+00:00",
-   "result": null,
-   "lock_at": "2027-01-01T20:30:00+00:00",
-   "swaps": 0
-  },
+  "profit": 117.23,
+  "roi": 0.1172,
+  "expected_w": 5.1,
+  "riding": null,
   "recent": [
+   {
+    "legs": [
+     {
+      "event_id": "9eb85c17dc63339be5ac93ef340d328c",
+      "sport_key": "basketball_ncaab",
+      "game": "Drake Bulldogs @ Murray St Racers",
+      "home": "Murray St Racers",
+      "away": "Drake Bulldogs",
+      "start": "2027-01-01T21:00:00Z",
+      "market": "h2h",
+      "name": "Murray St Racers",
+      "point": null,
+      "label": "Murray St Racers to win",
+      "book": "novig",
+      "book_name": "Novig",
+      "price": -1438,
+      "dec": 1.0695,
+      "fair": 0.9159,
+      "ev": -0.0204,
+      "result": "WIN"
+     },
+     {
+      "event_id": "641e60c8f48f57a221fc315cb5330534",
+      "sport_key": "icehockey_nhl",
+      "game": "Philadelphia Flyers @ San Jose Sharks",
+      "home": "San Jose Sharks",
+      "away": "Philadelphia Flyers",
+      "start": "2027-01-01T21:10:00Z",
+      "market": "spreads",
+      "name": "Philadelphia Flyers",
+      "point": 1.5,
+      "label": "Philadelphia Flyers +1.5",
+      "book": "novig",
+      "book_name": "Novig",
+      "price": -239,
+      "dec": 1.4184,
+      "fair": 0.6997,
+      "ev": -0.0075,
+      "result": "WIN"
+     },
+     {
+      "event_id": "ccf526641364c7061383bd004a3f12f7",
+      "sport_key": "basketball_ncaab",
+      "game": "Fairfield Stags @ Rider Broncs",
+      "home": "Rider Broncs",
+      "away": "Fairfield Stags",
+      "start": "2027-01-02T00:00:00Z",
+      "market": "h2h",
+      "name": "Fairfield Stags",
+      "point": null,
+      "label": "Fairfield Stags to win",
+      "book": "novig",
+      "book_name": "Novig",
+      "price": -441,
+      "dec": 1.2268,
+      "fair": 0.7994,
+      "ev": -0.0193,
+      "result": "WIN"
+     }
+    ],
+    "label": "Murray St Racers to win + Philadelphia Flyers +1.5 + Fairfield Stags to win",
+    "game": "Drake Bulldogs @ Murray St Racers / Philadelphia Flyers @ San Jose Sharks / Fairfield Stags @ Rider Broncs",
+    "start": "2027-01-02T00:00:00Z",
+    "first_start": "2027-01-01T21:00:00Z",
+    "dec": 1.861,
+    "price": -116,
+    "fair": 0.5123,
+    "ev": -0.0466,
+    "book_name": "Novig",
+    "rollable": true,
+    "stake": 100.0,
+    "to_win": 186.1,
+    "placed_at": "2027-01-01T13:01:40.760585+00:00",
+    "result": "WIN",
+    "lock_at": "2027-01-01T20:30:00+00:00",
+    "swaps": 0,
+    "graded_at": "2027-01-02T02:22:23.984957+00:00",
+    "mult": 1.861,
+    "pnl": 86.1,
+    "flat_pnl": 86.1
+   },
    {
     "legs": [
      {
