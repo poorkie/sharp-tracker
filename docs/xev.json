@@ -1,6 +1,6 @@
 {
- "updated": "2027-01-02T03:32:40.022329+00:00",
- "last_look": "2027-01-02T03:32:40.022329+00:00",
+ "updated": "2027-01-02T04:03:27.143794+00:00",
+ "last_look": "2027-01-02T04:03:27.143794+00:00",
  "min_ev": 0.02,
  "stake": 100.0,
  "record": {
@@ -12,7 +12,7 @@
   "roi": -0.1437,
   "expected_w": 72.5,
   "avg_ev": 0.0309,
-  "pending": 4
+  "pending": 6
  },
  "by_book": {
   "Kalshi": {
@@ -35,7 +35,7 @@
    "roi": -0.1508,
    "expected_w": 72.0,
    "avg_ev": 0.0309,
-   "pending": 4
+   "pending": 6
   }
  },
  "by_sport": {
@@ -70,7 +70,7 @@
    "roi": -0.0934,
    "expected_w": 49.5,
    "avg_ev": 0.0289,
-   "pending": 1
+   "pending": 3
   },
   "icehockey_nhl": {
    "n": 28,
@@ -94,7 +94,7 @@
    "roi": -0.1732,
    "expected_w": 32.9,
    "avg_ev": 0.0355,
-   "pending": 3
+   "pending": 4
   },
   "spreads": {
    "n": 45,
@@ -105,7 +105,7 @@
    "roi": -0.088,
    "expected_w": 21.5,
    "avg_ev": 0.0256,
-   "pending": 1
+   "pending": 2
   },
   "totals": {
    "n": 36,
@@ -129,7 +129,7 @@
    "roi": -0.0146,
    "expected_w": 49.5,
    "avg_ev": 0.0237,
-   "pending": 3
+   "pending": 4
   },
   "+3-5%": {
    "n": 44,
@@ -140,7 +140,7 @@
    "roi": -0.2273,
    "expected_w": 18.3,
    "avg_ev": 0.0368,
-   "pending": 1
+   "pending": 2
   },
   "+5% or more": {
    "n": 12,
@@ -175,7 +175,7 @@
    "roi": 0.0012,
    "expected_w": 44.6,
    "avg_ev": 0.0285,
-   "pending": 0
+   "pending": 1
   },
   "3 +150 to +249": {
    "n": 45,
@@ -186,7 +186,7 @@
    "roi": -0.4769,
    "expected_w": 16.0,
    "avg_ev": 0.0345,
-   "pending": 1
+   "pending": 2
   },
   "4 +250 or longer": {
    "n": 12,
@@ -201,6 +201,34 @@
   }
  },
  "open": [
+  {
+   "event_id": "c614a41e308002b27a03636bff985481",
+   "sport_key": "basketball_ncaab",
+   "game": "South Alabama Jaguars @ Appalachian St Mountaineers",
+   "home": "Appalachian St Mountaineers",
+   "away": "South Alabama Jaguars",
+   "start": "2027-01-02T18:00:00Z",
+   "market": "h2h",
+   "name": "South Alabama Jaguars",
+   "point": null,
+   "label": "South Alabama Jaguars to win",
+   "book": "novig",
+   "book_name": "Novig",
+   "price": 217,
+   "dec": 3.17,
+   "fair": 0.3253,
+   "ev": 0.0313,
+   "side": [
+    "c614a41e308002b27a03636bff985481",
+    "h2h",
+    "South Alabama Jaguars"
+   ],
+   "stake": 100,
+   "found_at": "2027-01-02T04:03:27.143794+00:00",
+   "result": null,
+   "pnl": null,
+   "id": "c614a41e308002b27a03636bff985481|h2h|South Alabama Jaguars|None|novig"
+  },
   {
    "event_id": "374c5029567a4f56a3141cb34e564bb6",
    "sport_key": "basketball_ncaab",
@@ -256,44 +284,72 @@
    "result": null,
    "pnl": null,
    "id": "497a309c88d6879588346836f8b74c4f|h2h|Oklahoma Sooners|None|novig"
+  },
+  {
+   "event_id": "028454d213edee2b6b27d57d00d4b057",
+   "sport_key": "basketball_ncaab",
+   "game": "VMI Keydets @ Western Carolina Catamounts",
+   "home": "Western Carolina Catamounts",
+   "away": "VMI Keydets",
+   "start": "2027-01-02T18:00:00Z",
+   "market": "spreads",
+   "name": "Western Carolina Catamounts",
+   "point": -8.5,
+   "label": "Western Carolina Catamounts -8.5",
+   "book": "novig",
+   "book_name": "Novig",
+   "price": 106,
+   "dec": 2.06,
+   "fair": 0.4955,
+   "ev": 0.0208,
+   "side": [
+    "028454d213edee2b6b27d57d00d4b057",
+    "spreads",
+    "Western Carolina Catamounts"
+   ],
+   "stake": 100,
+   "found_at": "2027-01-02T04:03:27.143794+00:00",
+   "result": null,
+   "pnl": null,
+   "id": "028454d213edee2b6b27d57d00d4b057|spreads|Western Carolina Catamounts|-8.5|novig"
   }
  ],
  "now": [
   {
-   "event_id": "374c5029567a4f56a3141cb34e564bb6",
+   "event_id": "c614a41e308002b27a03636bff985481",
    "sport_key": "basketball_ncaab",
-   "game": "Georgia Tech Yellow Jackets @ Syracuse Orange",
-   "home": "Syracuse Orange",
-   "away": "Georgia Tech Yellow Jackets",
-   "start": "2027-01-02T17:00:00Z",
-   "market": "spreads",
-   "name": "Georgia Tech Yellow Jackets",
-   "point": 16.5,
-   "label": "Georgia Tech Yellow Jackets +16.5",
+   "game": "South Alabama Jaguars @ Appalachian St Mountaineers",
+   "home": "Appalachian St Mountaineers",
+   "away": "South Alabama Jaguars",
+   "start": "2027-01-02T18:00:00Z",
+   "market": "h2h",
+   "name": "South Alabama Jaguars",
+   "point": null,
+   "label": "South Alabama Jaguars to win",
    "book": "novig",
    "book_name": "Novig",
-   "price": -102,
-   "dec": 1.9804,
-   "fair": 0.5188,
-   "ev": 0.0275
+   "price": 217,
+   "dec": 3.17,
+   "fair": 0.3253,
+   "ev": 0.0313
   },
   {
-   "event_id": "497a309c88d6879588346836f8b74c4f",
-   "sport_key": "americanfootball_ncaaf",
-   "game": "Oklahoma Sooners @ Wisconsin Badgers",
-   "home": "Wisconsin Badgers",
-   "away": "Oklahoma Sooners",
-   "start": "2027-01-02T17:00:00Z",
-   "market": "h2h",
-   "name": "Oklahoma Sooners",
-   "point": null,
-   "label": "Oklahoma Sooners to win",
+   "event_id": "028454d213edee2b6b27d57d00d4b057",
+   "sport_key": "basketball_ncaab",
+   "game": "VMI Keydets @ Western Carolina Catamounts",
+   "home": "Western Carolina Catamounts",
+   "away": "VMI Keydets",
+   "start": "2027-01-02T18:00:00Z",
+   "market": "spreads",
+   "name": "Western Carolina Catamounts",
+   "point": -8.5,
+   "label": "Western Carolina Catamounts -8.5",
    "book": "novig",
    "book_name": "Novig",
-   "price": -111,
-   "dec": 1.9009,
-   "fair": 0.5396,
-   "ev": 0.0258
+   "price": 106,
+   "dec": 2.06,
+   "fair": 0.4955,
+   "ev": 0.0208
   }
  ],
  "recent": [
