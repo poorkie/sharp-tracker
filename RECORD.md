@@ -1,6 +1,6 @@
 # Sharp Tracker: graded record
 
-Updated 2027-01-02 00:10 UTC. Every alert is logged at the price when it fired and graded automatically, losses included. CLV = price at game start minus alert price; consistently positive CLV is the strongest sign of real edge.
+Updated 2027-01-02 00:20 UTC. Every alert is logged at the price when it fired and graded automatically, losses included. CLV = price at game start minus alert price; consistently positive CLV is the strongest sign of real edge.
 
 ## Overall
 | | Record | Units ($100 = 1u) | ROI | Avg CLV | Beat close | Pending |
@@ -29,7 +29,7 @@ Updated 2027-01-02 00:10 UTC. Every alert is logged at the price when it fired a
 ## Last 50 alerts
 | Alerted (UTC) | Sport | Pick | Entry | Close | Books fair | Sharps | Result |
 |---|---|---|---|---|---|---|---|
-| 2027-01-01 23:58 | NBA | [Rockets -14.5: Mavericks vs. Rockets](https://polymarket.com/event/nba-dal-hou-2027-01-01) | 0.45 | 0.45 | – | 5 / $13,177 | pending |
+| 2027-01-01 23:58 | NBA | [Rockets -14.5: Mavericks vs. Rockets](https://polymarket.com/event/nba-dal-hou-2027-01-01) | 0.45 | 0.46 | – | 5 / $13,177 | pending |
 | 2027-01-01 23:58 | NBA | [Over 229.5: 76ers vs. Bucks](https://polymarket.com/event/nba-phi-mil-2027-01-01) | 0.51 | 0.51 | – | 6 / $2,803 | pending |
 | 2027-01-01 20:40 | NBA | [Under 211.5: Magic vs. Pistons](https://polymarket.com/event/nba-orl-det-2027-01-01) | 0.48 | 0.47 | – | 5 / $11,624 | pending |
 | 2027-01-01 20:40 | NHL | [Under 6.5: New Jersey Devils vs. Anaheim Ducks](https://polymarket.com/event/nhl-nj-ana-2027-01-01) | 0.46 | 0.46 | – | 4 / $3,454 | WIN (+120) |
