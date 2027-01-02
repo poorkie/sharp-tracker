@@ -1058,7 +1058,7 @@
        "dec": 1.8197,
        "fair": 0.5571,
        "ev": 0.0138,
-       "result": null
+       "result": "LOSS"
       },
       {
        "event_id": "73848306120bddb1683f27c1ce84357a",
@@ -1093,7 +1093,7 @@
      "stake": 100.0,
      "placed_at": "2027-01-01T13:01:40.760585+00:00",
      "to_win": 446.57,
-     "result": null,
+     "result": "LOSS",
      "lock_at": "2027-01-01T18:40:00+00:00",
      "swaps": 1,
      "swapped_at": "2027-01-01T14:01:50.787754+00:00",
@@ -1101,7 +1101,10 @@
       "label": "Chicago Blackhawks +1.5 + Philadelphia Flyers +1.5 + Pittsburgh Penguins +1.5 + Houston Rockets to win",
       "price": 348,
       "fair": 0.2161
-     }
+     },
+     "graded_at": "2027-01-02T02:02:52.263044+00:00",
+     "mult": 0.0,
+     "pnl": -100.0
     }
    ],
    "status": "climbing",
@@ -1384,5 +1387,5 @@
    "ev": -0.0108
   }
  ],
- "last_grade_try": "2027-01-02T01:32:33.934936+00:00"
+ "last_grade_try": "2027-01-02T02:02:52.263044+00:00"
 }
