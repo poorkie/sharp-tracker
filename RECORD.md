@@ -1,18 +1,18 @@
 # Sharp Tracker: graded record
 
-Updated 2027-01-02 05:20 UTC. Every alert is logged at the price when it fired and graded automatically, losses included. CLV = price at game start minus alert price; consistently positive CLV is the strongest sign of real edge.
+Updated 2027-01-02 05:30 UTC. Every alert is logged at the price when it fired and graded automatically, losses included. CLV = price at game start minus alert price; consistently positive CLV is the strongest sign of real edge.
 
 ## Overall
 | | Record | Units ($100 = 1u) | ROI | Avg CLV | Beat close | Pending |
 |---|---|---|---|---|---|---|
-| All alerts | 231-214 | -5.64u | -1.3% | -0.0¢ | 34% | 2 |
+| All alerts | 232-215 | -5.44u | -1.2% | -0.0¢ | 34% | 0 |
 
 ## By signal
 | | Record | Units ($100 = 1u) | ROI | Avg CLV | Beat close | Pending |
 |---|---|---|---|---|---|---|
 | CONSENSUS | 5-5 | -1.90u | -19.0% | +0.4¢ | 30% | 0 |
 | ELITE | 0-3 | -3.00u | -100.0% | -1.3¢ | 33% | 0 |
-| ELITE_CONSENSUS | 226-206 | -0.73u | -0.2% | -0.1¢ | 34% | 2 |
+| ELITE_CONSENSUS | 227-207 | -0.54u | -0.1% | -0.0¢ | 34% | 0 |
 
 ## By sport
 | | Record | Units ($100 = 1u) | ROI | Avg CLV | Beat close | Pending |
@@ -22,7 +22,7 @@ Updated 2027-01-02 05:20 UTC. Every alert is logged at the price when it fired a
 | CFB | 1-0 | +1.60u | +159.7% | +4.0¢ | 100% | 0 |
 | DOTA2 | 1-4 | -3.54u | -70.8% | -0.2¢ | 0% | 0 |
 | EPL | 22-18 | -2.50u | -6.2% | -0.1¢ | 30% | 0 |
-| NBA | 136-118 | +7.75u | +3.0% | -0.0¢ | 41% | 2 |
+| NBA | 137-119 | +7.94u | +3.1% | +0.0¢ | 41% | 0 |
 | NFL | 33-38 | -9.80u | -13.8% | -0.1¢ | 30% | 0 |
 | NHL | 27-31 | -4.01u | -6.9% | -0.4¢ | 14% | 0 |
 
@@ -37,10 +37,10 @@ Updated 2027-01-02 05:20 UTC. Every alert is logged at the price when it fired a
 | 2027-01-01 20:10 | NBA | [Under 218.5: Clippers vs. Raptors](https://polymarket.com/event/nba-lac-tor-2027-01-01) | 0.49 | 0.49 | – | 7 / $2,833 | LOSS (-100) |
 | 2027-01-01 19:50 | NHL | [Under 5.5: Boston Bruins vs. Chicago Blackhawks](https://polymarket.com/event/nhl-bos-chi-2027-01-01) | 0.40 | 0.40 | – | 3 / $2,953 | WIN (+153) |
 | 2027-01-01 19:10 | NBA | [76ers: 76ers vs. Bucks](https://polymarket.com/event/nba-phi-mil-2027-01-01) | 0.83 | 0.82 | 84% | 10 / $51,272 | WIN (+20) |
-| 2027-01-01 19:10 | NBA | [Celtics -8.5: Celtics vs. Jazz](https://polymarket.com/event/nba-bos-uta-2027-01-01) | 0.46 | 0.51 | – | 7 / $16,708 | pending |
+| 2027-01-01 19:10 | NBA | [Celtics -8.5: Celtics vs. Jazz](https://polymarket.com/event/nba-bos-uta-2027-01-01) | 0.46 | 0.51 | – | 7 / $16,708 | WIN (+120) |
 | 2027-01-01 18:50 | NBA | [Magic +7.5: Magic vs. Pistons](https://polymarket.com/event/nba-orl-det-2027-01-01) | 0.53 | 0.54 | – | 3 / $6,246 | LOSS (-100) |
 | 2027-01-01 18:10 | NBA | [Raptors -9.5: Clippers vs. Raptors](https://polymarket.com/event/nba-lac-tor-2027-01-01) | 0.52 | 0.48 | – | 3 / $3,780 | WIN (+94) |
-| 2027-01-01 17:30 | NBA | [Under 226.5: Celtics vs. Jazz](https://polymarket.com/event/nba-bos-uta-2027-01-01) | 0.52 | 0.55 | – | 3 / $21,532 | pending |
+| 2027-01-01 17:30 | NBA | [Under 226.5: Celtics vs. Jazz](https://polymarket.com/event/nba-bos-uta-2027-01-01) | 0.52 | 0.55 | – | 3 / $21,532 | LOSS (-100) |
 | 2027-01-01 17:30 | NHL | [Philadelphia Flyers: Philadelphia Flyers vs. San Jose Sharks](https://polymarket.com/event/nhl-phi-sj-2027-01-01) | 0.47 | 0.47 | 49% | 3 / $5,061 | WIN (+111) |
 | 2027-01-01 17:20 | NBA | [Spurs: Spurs vs. Wizards](https://polymarket.com/event/nba-sas-was-2027-01-01) | 0.82 | 0.83 | 84% | 7 / $36,969 | WIN (+21) |
 | 2027-01-01 16:30 | NBA | [Over 220.5: Mavericks vs. Rockets](https://polymarket.com/event/nba-dal-hou-2027-01-01) | 0.47 | 0.48 | – | 4 / $10,506 | LOSS (-100) |
