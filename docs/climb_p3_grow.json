@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T03:02:46.028780+00:00",
+ "updated": "2027-01-02T03:42:27.918376+00:00",
  "mode": "p3_grow",
  "start": 10.0,
  "goals": [
@@ -473,7 +473,7 @@
       "dec": 1.4082,
       "fair": 0.7026,
       "ev": -0.0107,
-      "result": null
+      "result": "WIN"
      }
     ],
     "label": "Nashville Predators +1.5 + Philadelphia Flyers +1.5 + Detroit Pistons to win",
@@ -489,9 +489,12 @@
     "stake": 100.0,
     "to_win": 298.13,
     "placed_at": "2027-01-01T13:01:40.760585+00:00",
-    "result": null,
+    "result": "WIN",
     "lock_at": "2027-01-01T18:40:00+00:00",
-    "swaps": 0
+    "swaps": 0,
+    "graded_at": "2027-01-02T03:42:27.918376+00:00",
+    "mult": 2.9813,
+    "pnl": 198.13
    }
   ],
   "status": "climbing",
@@ -916,9 +919,9 @@
  ],
  "stats": {
   "climbs": 3,
-  "steps_graded": 10,
-  "step_wins": 4,
-  "expected_wins": 3.2,
+  "steps_graded": 11,
+  "step_wins": 5,
+  "expected_wins": 3.6,
   "spent": 40.0,
   "reached": {
    "$100": 0,
@@ -926,7 +929,7 @@
    "$10,000": 0
   },
   "best_peak": 35.02,
-  "longest": 2
+  "longest": 3
  },
  "next_look": [
   {
@@ -1112,91 +1115,96 @@
  ],
  "flat": {
   "stake": 100,
-  "tickets": 10,
-  "w": 4,
+  "tickets": 11,
+  "w": 5,
   "l": 6,
   "push": 0,
-  "profit": 249.34,
-  "roi": 0.2493,
-  "expected_w": 3.2,
-  "riding": {
-   "legs": [
-    {
-     "event_id": "f40f7bd395573df6789eb2a286f9ea4f",
-     "sport_key": "icehockey_nhl",
-     "game": "Florida Panthers @ Nashville Predators",
-     "home": "Nashville Predators",
-     "away": "Florida Panthers",
-     "start": "2027-01-01T19:10:00Z",
-     "market": "spreads",
-     "name": "Nashville Predators",
-     "point": 1.5,
-     "label": "Nashville Predators +1.5",
-     "book": "novig",
-     "book_name": "Novig",
-     "price": -203,
-     "dec": 1.4926,
-     "fair": 0.6692,
-     "ev": -0.0012,
-     "result": "WIN"
-    },
-    {
-     "event_id": "641e60c8f48f57a221fc315cb5330534",
-     "sport_key": "icehockey_nhl",
-     "game": "Philadelphia Flyers @ San Jose Sharks",
-     "home": "San Jose Sharks",
-     "away": "Philadelphia Flyers",
-     "start": "2027-01-01T21:10:00Z",
-     "market": "spreads",
-     "name": "Philadelphia Flyers",
-     "point": 1.5,
-     "label": "Philadelphia Flyers +1.5",
-     "book": "novig",
-     "book_name": "Novig",
-     "price": -239,
-     "dec": 1.4184,
-     "fair": 0.6997,
-     "ev": -0.0075,
-     "result": "WIN"
-    },
-    {
-     "event_id": "fd7f1e2627194d4c3aac56e52b2313f2",
-     "sport_key": "basketball_nba",
-     "game": "Orlando Magic @ Detroit Pistons",
-     "home": "Detroit Pistons",
-     "away": "Orlando Magic",
-     "start": "2027-01-02T00:40:00Z",
-     "market": "h2h",
-     "name": "Detroit Pistons",
-     "point": null,
-     "label": "Detroit Pistons to win",
-     "book": "novig",
-     "book_name": "Novig",
-     "price": -245,
-     "dec": 1.4082,
-     "fair": 0.7026,
-     "ev": -0.0107,
-     "result": null
-    }
-   ],
-   "label": "Nashville Predators +1.5 + Philadelphia Flyers +1.5 + Detroit Pistons to win",
-   "game": "Florida Panthers @ Nashville Predators / Philadelphia Flyers @ San Jose Sharks / Orlando Magic @ Detroit Pistons",
-   "start": "2027-01-02T00:40:00Z",
-   "first_start": "2027-01-01T19:10:00Z",
-   "dec": 2.9813,
-   "price": 198,
-   "fair": 0.329,
-   "ev": -0.0192,
-   "book_name": "Novig",
-   "rollable": true,
-   "stake": 100.0,
-   "to_win": 298.13,
-   "placed_at": "2027-01-01T13:01:40.760585+00:00",
-   "result": null,
-   "lock_at": "2027-01-01T18:40:00+00:00",
-   "swaps": 0
-  },
+  "profit": 447.47,
+  "roi": 0.4068,
+  "expected_w": 3.6,
+  "riding": null,
   "recent": [
+   {
+    "legs": [
+     {
+      "event_id": "f40f7bd395573df6789eb2a286f9ea4f",
+      "sport_key": "icehockey_nhl",
+      "game": "Florida Panthers @ Nashville Predators",
+      "home": "Nashville Predators",
+      "away": "Florida Panthers",
+      "start": "2027-01-01T19:10:00Z",
+      "market": "spreads",
+      "name": "Nashville Predators",
+      "point": 1.5,
+      "label": "Nashville Predators +1.5",
+      "book": "novig",
+      "book_name": "Novig",
+      "price": -203,
+      "dec": 1.4926,
+      "fair": 0.6692,
+      "ev": -0.0012,
+      "result": "WIN"
+     },
+     {
+      "event_id": "641e60c8f48f57a221fc315cb5330534",
+      "sport_key": "icehockey_nhl",
+      "game": "Philadelphia Flyers @ San Jose Sharks",
+      "home": "San Jose Sharks",
+      "away": "Philadelphia Flyers",
+      "start": "2027-01-01T21:10:00Z",
+      "market": "spreads",
+      "name": "Philadelphia Flyers",
+      "point": 1.5,
+      "label": "Philadelphia Flyers +1.5",
+      "book": "novig",
+      "book_name": "Novig",
+      "price": -239,
+      "dec": 1.4184,
+      "fair": 0.6997,
+      "ev": -0.0075,
+      "result": "WIN"
+     },
+     {
+      "event_id": "fd7f1e2627194d4c3aac56e52b2313f2",
+      "sport_key": "basketball_nba",
+      "game": "Orlando Magic @ Detroit Pistons",
+      "home": "Detroit Pistons",
+      "away": "Orlando Magic",
+      "start": "2027-01-02T00:40:00Z",
+      "market": "h2h",
+      "name": "Detroit Pistons",
+      "point": null,
+      "label": "Detroit Pistons to win",
+      "book": "novig",
+      "book_name": "Novig",
+      "price": -245,
+      "dec": 1.4082,
+      "fair": 0.7026,
+      "ev": -0.0107,
+      "result": "WIN"
+     }
+    ],
+    "label": "Nashville Predators +1.5 + Philadelphia Flyers +1.5 + Detroit Pistons to win",
+    "game": "Florida Panthers @ Nashville Predators / Philadelphia Flyers @ San Jose Sharks / Orlando Magic @ Detroit Pistons",
+    "start": "2027-01-02T00:40:00Z",
+    "first_start": "2027-01-01T19:10:00Z",
+    "dec": 2.9813,
+    "price": 198,
+    "fair": 0.329,
+    "ev": -0.0192,
+    "book_name": "Novig",
+    "rollable": true,
+    "stake": 100.0,
+    "to_win": 298.13,
+    "placed_at": "2027-01-01T13:01:40.760585+00:00",
+    "result": "WIN",
+    "lock_at": "2027-01-01T18:40:00+00:00",
+    "swaps": 0,
+    "graded_at": "2027-01-02T03:42:27.918376+00:00",
+    "mult": 2.9813,
+    "pnl": 198.13,
+    "flat_pnl": 198.13
+   },
    {
     "legs": [
      {
