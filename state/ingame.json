@@ -46771,11 +46771,13 @@
   "elite_price": 0.76,
   "elite_roi": 0.1614,
   "elite_ts": "2027-01-02T00:31:38+00:00",
-  "elite_usd": 4738.9,
+  "elite_usd": 8283.68,
   "elite_wallets": [
    "0xf9dcbb0a9b740625738cdd7cf83db99c7deaaba7",
    "0xdc41c39b95453c943174f369926018f6963bdd7e",
-   "0x2005d16a84ceefa912d4e380cd32e7ff827875ea"
+   "0x2005d16a84ceefa912d4e380cd32e7ff827875ea",
+   "0x958bdb8aa30b8e5bd1fe4ee071f309c84e97f826",
+   "0xebe6d42fbbd15b89ef9af70e459dd05e20679278"
   ],
   "event_title": "Clippers vs. Raptors",
   "fill_price": 0.77,
@@ -46955,6 +46957,46 @@
     "side": 0,
     "status": "ok",
     "url": "https://polymarket.us/event/nba-phi-mil-2027-01-01"
+   }
+  }
+ },
+ {
+  "alerted_at": "2027-01-02T01:10:17.612124+00:00",
+  "cid": "0x01d8c910ca7220f2bd7c370acf7ae830cf000000000000000000000000000000",
+  "delay_s": -50,
+  "elite_n": 56,
+  "elite_price": 0.66,
+  "elite_roi": 0.2306,
+  "elite_ts": "2027-01-02T01:11:07+00:00",
+  "elite_usd": 246.45,
+  "elite_wallets": [
+   "0xd9e0aaca471f489be338fd0f91a26e8669a805f2"
+  ],
+  "event_title": "Brisbane International, Qualification: Marco Trungelliti vs Max Purcell",
+  "fill_price": 0.69,
+  "fill_usd_available": 10446.11,
+  "grade": "B",
+  "id": "0x01d8c910-0-1798852217",
+  "idx": 0,
+  "market_type": "moneyline",
+  "pick": "Marco Trungelliti",
+  "pnl_100": null,
+  "result": null,
+  "sport": "atp",
+  "url": "https://polymarket.com/event/atp-trungel-purcell-2027-01-01",
+  "venues": {
+   "kalshi": {
+    "ask": 0.67,
+    "ask_size": 32192.88,
+    "fee": 0.0155,
+    "status": "ok",
+    "team": "Marco Trungelliti",
+    "ticker": "KXATPMATCH-27JAN01TRUPUR-TRU",
+    "url": "https://kalshi.com/markets/kxatpmatch"
+   },
+   "pmus": {
+    "reason": "404 Client Error: Not Found for url: https://gateway.polymarket.us/v1/events/slug/atp-trungel-purcell-2027-01-01",
+    "status": "not_listed"
    }
   }
  }
