@@ -4808,9 +4808,10 @@
    ],
    "stake": 100,
    "found_at": "2027-01-01T20:51:53.747778+00:00",
-   "result": null,
-   "pnl": null,
-   "id": "1ab2241c43e97bc22420e000a1521e9e|h2h|Utah Jazz|None|novig"
+   "result": "LOSS",
+   "pnl": -100,
+   "id": "1ab2241c43e97bc22420e000a1521e9e|h2h|Utah Jazz|None|novig",
+   "graded_at": "2027-01-02T05:23:15.224078+00:00"
   },
   {
    "event_id": "374c5029567a4f56a3141cb34e564bb6",
@@ -5035,10 +5036,66 @@
    "result": null,
    "pnl": null,
    "id": "18a16e48c24998ab3ca114cfaf4a1c2f|spreads|Cincinnati Bearcats|-1.5|novig"
+  },
+  {
+   "event_id": "0e03968bc01703c40b1022fdc5727071",
+   "sport_key": "basketball_ncaab",
+   "game": "Stony Brook Seawolves @ Hofstra Pride",
+   "home": "Hofstra Pride",
+   "away": "Stony Brook Seawolves",
+   "start": "2027-01-02T19:00:00Z",
+   "market": "h2h",
+   "name": "Hofstra Pride",
+   "point": null,
+   "label": "Hofstra Pride to win",
+   "book": "novig",
+   "book_name": "Novig",
+   "price": 156,
+   "dec": 2.56,
+   "fair": 0.41,
+   "ev": 0.0495,
+   "side": [
+    "0e03968bc01703c40b1022fdc5727071",
+    "h2h",
+    "Hofstra Pride"
+   ],
+   "stake": 100,
+   "found_at": "2027-01-02T05:23:15.224078+00:00",
+   "result": null,
+   "pnl": null,
+   "id": "0e03968bc01703c40b1022fdc5727071|h2h|Hofstra Pride|None|novig"
+  },
+  {
+   "event_id": "18a16e48c24998ab3ca114cfaf4a1c2f",
+   "sport_key": "basketball_ncaab",
+   "game": "Texas Tech Red Raiders @ Cincinnati Bearcats",
+   "home": "Cincinnati Bearcats",
+   "away": "Texas Tech Red Raiders",
+   "start": "2027-01-02T17:00:00Z",
+   "market": "h2h",
+   "name": "Cincinnati Bearcats",
+   "point": null,
+   "label": "Cincinnati Bearcats to win",
+   "book": "novig",
+   "book_name": "Novig",
+   "price": -104,
+   "dec": 1.9615,
+   "fair": 0.5201,
+   "ev": 0.0202,
+   "side": [
+    "18a16e48c24998ab3ca114cfaf4a1c2f",
+    "h2h",
+    "Cincinnati Bearcats"
+   ],
+   "stake": 100,
+   "found_at": "2027-01-02T05:23:15.224078+00:00",
+   "result": null,
+   "pnl": null,
+   "id": "18a16e48c24998ab3ca114cfaf4a1c2f|h2h|Cincinnati Bearcats|None|novig"
   }
  ],
- "last_grade": "2027-01-02T04:43:36.729444+00:00",
- "last_look": "2027-01-02T04:43:36.729444+00:00",
+ "last_grade": "2027-01-02T05:23:15.224078+00:00",
+ "last_look": "2027-01-02T05:23:15.224078+00:00",
  "now": [
   {
    "event_id": "c614a41e308002b27a03636bff985481",
@@ -5059,6 +5116,24 @@
    "ev": 0.0671
   },
   {
+   "event_id": "0e03968bc01703c40b1022fdc5727071",
+   "sport_key": "basketball_ncaab",
+   "game": "Stony Brook Seawolves @ Hofstra Pride",
+   "home": "Hofstra Pride",
+   "away": "Stony Brook Seawolves",
+   "start": "2027-01-02T19:00:00Z",
+   "market": "h2h",
+   "name": "Hofstra Pride",
+   "point": null,
+   "label": "Hofstra Pride to win",
+   "book": "novig",
+   "book_name": "Novig",
+   "price": 156,
+   "dec": 2.56,
+   "fair": 0.41,
+   "ev": 0.0495
+  },
+  {
    "event_id": "09ef376782057816e748d9eeb6a8bf58",
    "sport_key": "basketball_ncaab",
    "game": "Seton Hall Pirates @ Xavier Musketeers",
@@ -5073,8 +5148,8 @@
    "book_name": "Novig",
    "price": 285,
    "dec": 3.85,
-   "fair": 0.2727,
-   "ev": 0.0499
+   "fair": 0.2697,
+   "ev": 0.0384
   },
   {
    "event_id": "c614a41e308002b27a03636bff985481",
@@ -5089,22 +5164,22 @@
    "label": "South Alabama Jaguars +5.5",
    "book": "novig",
    "book_name": "Novig",
-   "price": 104,
-   "dec": 2.04,
+   "price": 106,
+   "dec": 2.06,
    "fair": 0.5022,
-   "ev": 0.0245
+   "ev": 0.0346
   },
   {
-   "event_id": "09ef376782057816e748d9eeb6a8bf58",
+   "event_id": "028454d213edee2b6b27d57d00d4b057",
    "sport_key": "basketball_ncaab",
-   "game": "Seton Hall Pirates @ Xavier Musketeers",
-   "home": "Xavier Musketeers",
-   "away": "Seton Hall Pirates",
-   "start": "2027-01-02T17:00:00Z",
+   "game": "VMI Keydets @ Western Carolina Catamounts",
+   "home": "Western Carolina Catamounts",
+   "away": "VMI Keydets",
+   "start": "2027-01-02T18:00:00Z",
    "market": "spreads",
-   "name": "Seton Hall Pirates",
-   "point": 7.5,
-   "label": "Seton Hall Pirates +7.5",
+   "name": "Western Carolina Catamounts",
+   "point": -8.5,
+   "label": "Western Carolina Catamounts -8.5",
    "book": "novig",
    "book_name": "Novig",
    "price": 100,
@@ -5119,16 +5194,16 @@
    "home": "Cincinnati Bearcats",
    "away": "Texas Tech Red Raiders",
    "start": "2027-01-02T17:00:00Z",
-   "market": "spreads",
+   "market": "h2h",
    "name": "Cincinnati Bearcats",
-   "point": -1.5,
-   "label": "Cincinnati Bearcats -1.5",
+   "point": null,
+   "label": "Cincinnati Bearcats to win",
    "book": "novig",
    "book_name": "Novig",
-   "price": 106,
-   "dec": 2.06,
-   "fair": 0.4955,
-   "ev": 0.0208
+   "price": -104,
+   "dec": 1.9615,
+   "fair": 0.5201,
+   "ev": 0.0202
   }
  ],
  "alerts": {}
