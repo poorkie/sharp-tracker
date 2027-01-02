@@ -24,7 +24,7 @@ Updated 2027-01-01 23:58 UTC. Every alert is logged at the price when it fired a
 | EPL | 22-18 | -2.50u | -6.2% | -0.1¢ | 30% | 0 |
 | NBA | 131-110 | +12.58u | +5.2% | -0.0¢ | 41% | 15 |
 | NFL | 33-38 | -9.80u | -13.8% | -0.1¢ | 30% | 0 |
-| NHL | 25-30 | -5.31u | -9.7% | -0.5¢ | 14% | 3 |
+| NHL | 27-31 | -4.01u | -6.9% | -0.4¢ | 14% | 0 |
 
 ## Last 50 alerts
 | Alerted (UTC) | Sport | Pick | Entry | Close | Books fair | Sharps | Result |
@@ -32,8 +32,8 @@ Updated 2027-01-01 23:58 UTC. Every alert is logged at the price when it fired a
 | 2027-01-01 23:58 | NBA | [Rockets -14.5: Mavericks vs. Rockets](https://polymarket.com/event/nba-dal-hou-2027-01-01) | 0.45 | 0.45 | – | 5 / $13,177 | pending |
 | 2027-01-01 23:58 | NBA | [Over 229.5: 76ers vs. Bucks](https://polymarket.com/event/nba-phi-mil-2027-01-01) | 0.51 | 0.51 | – | 6 / $2,803 | pending |
 | 2027-01-01 20:40 | NBA | [Under 211.5: Magic vs. Pistons](https://polymarket.com/event/nba-orl-det-2027-01-01) | 0.48 | 0.47 | – | 5 / $11,624 | pending |
-| 2027-01-01 20:40 | NHL | [Under 6.5: New Jersey Devils vs. Anaheim Ducks](https://polymarket.com/event/nhl-nj-ana-2027-01-01) | 0.46 | 0.46 | – | 4 / $3,454 | pending |
-| 2027-01-01 20:20 | NHL | [New Jersey Devils: New Jersey Devils vs. Anaheim Ducks](https://polymarket.com/event/nhl-nj-ana-2027-01-01) | 0.56 | 0.56 | 57% | 3 / $13,012 | pending |
+| 2027-01-01 20:40 | NHL | [Under 6.5: New Jersey Devils vs. Anaheim Ducks](https://polymarket.com/event/nhl-nj-ana-2027-01-01) | 0.46 | 0.46 | – | 4 / $3,454 | WIN (+120) |
+| 2027-01-01 20:20 | NHL | [New Jersey Devils: New Jersey Devils vs. Anaheim Ducks](https://polymarket.com/event/nhl-nj-ana-2027-01-01) | 0.56 | 0.56 | 57% | 3 / $13,012 | LOSS (-100) |
 | 2027-01-01 20:10 | NBA | [Under 218.5: Clippers vs. Raptors](https://polymarket.com/event/nba-lac-tor-2027-01-01) | 0.49 | 0.49 | – | 7 / $2,833 | pending |
 | 2027-01-01 19:50 | NHL | [Under 5.5: Boston Bruins vs. Chicago Blackhawks](https://polymarket.com/event/nhl-bos-chi-2027-01-01) | 0.40 | 0.40 | – | 3 / $2,953 | WIN (+153) |
 | 2027-01-01 19:10 | NBA | [76ers: 76ers vs. Bucks](https://polymarket.com/event/nba-phi-mil-2027-01-01) | 0.83 | 0.82 | 84% | 6 / $18,790 | pending |
@@ -41,7 +41,7 @@ Updated 2027-01-01 23:58 UTC. Every alert is logged at the price when it fired a
 | 2027-01-01 18:50 | NBA | [Magic +7.5: Magic vs. Pistons](https://polymarket.com/event/nba-orl-det-2027-01-01) | 0.53 | 0.54 | – | 3 / $6,246 | pending |
 | 2027-01-01 18:10 | NBA | [Raptors -9.5: Clippers vs. Raptors](https://polymarket.com/event/nba-lac-tor-2027-01-01) | 0.52 | 0.48 | – | 3 / $3,780 | pending |
 | 2027-01-01 17:30 | NBA | [Under 226.5: Celtics vs. Jazz](https://polymarket.com/event/nba-bos-uta-2027-01-01) | 0.52 | 0.57 | – | 3 / $6,203 | pending |
-| 2027-01-01 17:30 | NHL | [Philadelphia Flyers: Philadelphia Flyers vs. San Jose Sharks](https://polymarket.com/event/nhl-phi-sj-2027-01-01) | 0.47 | 0.47 | 49% | 3 / $5,061 | pending |
+| 2027-01-01 17:30 | NHL | [Philadelphia Flyers: Philadelphia Flyers vs. San Jose Sharks](https://polymarket.com/event/nhl-phi-sj-2027-01-01) | 0.47 | 0.47 | 49% | 3 / $5,061 | WIN (+111) |
 | 2027-01-01 17:20 | NBA | [Spurs: Spurs vs. Wizards](https://polymarket.com/event/nba-sas-was-2027-01-01) | 0.82 | 0.83 | 84% | 7 / $36,969 | pending |
 | 2027-01-01 16:30 | NBA | [Over 220.5: Mavericks vs. Rockets](https://polymarket.com/event/nba-dal-hou-2027-01-01) | 0.47 | 0.47 | – | 3 / $4,643 | pending |
 | 2027-01-01 16:10 | NBA | [Over 215.5: Spurs vs. Wizards](https://polymarket.com/event/nba-sas-was-2027-01-01) | 0.54 | 0.53 | – | 4 / $3,376 | pending |
