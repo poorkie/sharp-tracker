@@ -46761,6 +46761,9 @@
   }
  },
  {
+  "a_at": "2027-01-02T00:50:21.735864+00:00",
+  "a_elites": 3,
+  "a_price": 0.77,
   "alerted_at": "2027-01-02T00:34:47.603636+00:00",
   "cid": "0x0166e2917801148cd7ca8e4e3453ed073b000000000000000000000000000000",
   "delay_s": 189,
@@ -46777,7 +46780,7 @@
   "event_title": "Clippers vs. Raptors",
   "fill_price": 0.77,
   "fill_usd_available": 3813.45,
-  "grade": "B",
+  "grade": "A",
   "id": "0x0166e291-1-1798850087",
   "idx": 1,
   "market_type": "moneyline",
@@ -46811,6 +46814,9 @@
   }
  },
  {
+  "a_at": "2027-01-02T00:50:21.735864+00:00",
+  "a_elites": 3,
+  "a_price": 0.71,
   "alerted_at": "2027-01-02T00:39:52.579292+00:00",
   "cid": "0x01d8a7ae2611360bd2f69e59452a00e55f000000000000000000000000000000",
   "delay_s": 261,
@@ -46818,17 +46824,18 @@
   "elite_price": 0.69,
   "elite_roi": 0.1616,
   "elite_ts": "2027-01-02T00:35:31+00:00",
-  "elite_usd": 7005.93,
+  "elite_usd": 7420.93,
   "elite_wallets": [
    "0xd9e0aaca471f489be338fd0f91a26e8669a805f2",
    "0x0d6a1ada6d7ff785ab4b7263d9ce8e2baa85aa98",
    "0x2005d16a84ceefa912d4e380cd32e7ff827875ea",
-   "0x7c1ee865a785de4c00ee90ed86a38489fb8bbab3"
+   "0x7c1ee865a785de4c00ee90ed86a38489fb8bbab3",
+   "0xebe6d42fbbd15b89ef9af70e459dd05e20679278"
   ],
   "event_title": "Magic vs. Pistons",
   "fill_price": 0.7,
   "fill_usd_available": 85919.4,
-  "grade": "B",
+  "grade": "A",
   "id": "0x01d8a7ae-1-1798850392",
   "idx": 1,
   "market_type": "moneyline",
@@ -46901,6 +46908,53 @@
    "pmus": {
     "reason": "404 Client Error: Not Found for url: https://gateway.polymarket.us/v1/events/slug/atp-samuel-travagl-2027-01-01",
     "status": "not_listed"
+   }
+  }
+ },
+ {
+  "alerted_at": "2027-01-02T01:00:29.572027+00:00",
+  "cid": "0x01e7ae3891c7f4fc2ba327d818ddba18b7000000000000000000000000000000",
+  "delay_s": -69,
+  "elite_n": 932,
+  "elite_price": 0.83,
+  "elite_roi": 0.1822,
+  "elite_ts": "2027-01-02T01:01:38+00:00",
+  "elite_usd": 1769.83,
+  "elite_wallets": [
+   "0xdc41c39b95453c943174f369926018f6963bdd7e",
+   "0x5268527977f700f9bf9b6d5cd843859e4e70135d"
+  ],
+  "event_title": "76ers vs. Bucks",
+  "fill_price": 0.84,
+  "fill_usd_available": 41449.2,
+  "grade": "B",
+  "id": "0x01e7ae38-0-1798851629",
+  "idx": 0,
+  "market_type": "moneyline",
+  "pick": "76ers",
+  "pnl_100": null,
+  "result": null,
+  "sport": "nba",
+  "url": "https://polymarket.com/event/nba-phi-mil-2027-01-01",
+  "venues": {
+   "kalshi": {
+    "ask": 0.84,
+    "ask_size": 232814.17,
+    "fee": 0.0094,
+    "status": "ok",
+    "team": "Philadelphia",
+    "ticker": "KXNBAGAME-27JAN01PHIMIL-PHI",
+    "url": "https://kalshi.com/markets/kxnbagame"
+   },
+   "pmus": {
+    "ask": 0.838,
+    "fee": 0.0129,
+    "market": "aec-nba-phi-mil-2027-01-01-v2",
+    "raw_ask": 0.838,
+    "raw_bid": 0.837,
+    "side": 0,
+    "status": "ok",
+    "url": "https://polymarket.us/event/nba-phi-mil-2027-01-01"
    }
   }
  }
