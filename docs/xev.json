@@ -1,18 +1,18 @@
 {
- "updated": "2027-01-02T02:52:32.952319+00:00",
- "last_look": "2027-01-02T02:52:32.952319+00:00",
+ "updated": "2027-01-02T03:32:40.022329+00:00",
+ "last_look": "2027-01-02T03:32:40.022329+00:00",
  "min_ev": 0.02,
  "stake": 100.0,
  "record": {
-  "n": 163,
+  "n": 164,
   "w": 62,
-  "l": 101,
+  "l": 102,
   "push": 0,
-  "profit": -2257.38,
-  "roi": -0.1385,
-  "expected_w": 72.2,
-  "avg_ev": 0.0308,
-  "pending": 3
+  "profit": -2357.38,
+  "roi": -0.1437,
+  "expected_w": 72.5,
+  "avg_ev": 0.0309,
+  "pending": 4
  },
  "by_book": {
   "Kalshi": {
@@ -27,15 +27,15 @@
    "pending": 0
   },
   "Novig": {
-   "n": 162,
+   "n": 163,
    "w": 61,
-   "l": 101,
+   "l": 102,
    "push": 0,
-   "profit": -2358.09,
-   "roi": -0.1456,
-   "expected_w": 71.6,
+   "profit": -2458.09,
+   "roi": -0.1508,
+   "expected_w": 72.0,
    "avg_ev": 0.0309,
-   "pending": 3
+   "pending": 4
   }
  },
  "by_sport": {
@@ -48,18 +48,18 @@
    "roi": -0.0581,
    "expected_w": 5.2,
    "avg_ev": 0.0306,
-   "pending": 1
+   "pending": 2
   },
   "basketball_nba": {
-   "n": 13,
+   "n": 14,
    "w": 4,
-   "l": 9,
+   "l": 10,
    "push": 0,
-   "profit": -376.78,
-   "roi": -0.2898,
-   "expected_w": 5.9,
-   "avg_ev": 0.0518,
-   "pending": 2
+   "profit": -476.78,
+   "roi": -0.3406,
+   "expected_w": 6.2,
+   "avg_ev": 0.0505,
+   "pending": 1
   },
   "basketball_ncaab": {
    "n": 111,
@@ -70,7 +70,7 @@
    "roi": -0.0934,
    "expected_w": 49.5,
    "avg_ev": 0.0289,
-   "pending": 0
+   "pending": 1
   },
   "icehockey_nhl": {
    "n": 28,
@@ -86,13 +86,13 @@
  },
  "by_market": {
   "h2h": {
-   "n": 82,
+   "n": 83,
    "w": 27,
-   "l": 55,
+   "l": 56,
    "push": 0,
-   "profit": -1337.45,
-   "roi": -0.1631,
-   "expected_w": 32.6,
+   "profit": -1437.45,
+   "roi": -0.1732,
+   "expected_w": 32.9,
    "avg_ev": 0.0355,
    "pending": 3
   },
@@ -105,7 +105,7 @@
    "roi": -0.088,
    "expected_w": 21.5,
    "avg_ev": 0.0256,
-   "pending": 0
+   "pending": 1
   },
   "totals": {
    "n": 36,
@@ -129,18 +129,18 @@
    "roi": -0.0146,
    "expected_w": 49.5,
    "avg_ev": 0.0237,
-   "pending": 1
+   "pending": 3
   },
   "+3-5%": {
-   "n": 43,
+   "n": 44,
    "w": 13,
-   "l": 30,
+   "l": 31,
    "push": 0,
-   "profit": -899.93,
-   "roi": -0.2093,
-   "expected_w": 18.0,
-   "avg_ev": 0.0369,
-   "pending": 2
+   "profit": -999.93,
+   "roi": -0.2273,
+   "expected_w": 18.3,
+   "avg_ev": 0.0368,
+   "pending": 1
   },
   "+5% or more": {
    "n": 12,
@@ -164,7 +164,7 @@
    "roi": -0.0551,
    "expected_w": 8.5,
    "avg_ev": 0.0288,
-   "pending": 0
+   "pending": 2
   },
   "2 +100 to +149": {
    "n": 91,
@@ -178,15 +178,15 @@
    "pending": 0
   },
   "3 +150 to +249": {
-   "n": 44,
+   "n": 45,
    "w": 8,
-   "l": 36,
+   "l": 37,
    "push": 0,
-   "profit": -2046.0,
-   "roi": -0.465,
-   "expected_w": 15.7,
-   "avg_ev": 0.0346,
-   "pending": 2
+   "profit": -2146.0,
+   "roi": -0.4769,
+   "expected_w": 16.0,
+   "avg_ev": 0.0345,
+   "pending": 1
   },
   "4 +250 or longer": {
    "n": 12,
@@ -200,9 +200,132 @@
    "pending": 1
   }
  },
- "open": [],
- "now": [],
+ "open": [
+  {
+   "event_id": "374c5029567a4f56a3141cb34e564bb6",
+   "sport_key": "basketball_ncaab",
+   "game": "Georgia Tech Yellow Jackets @ Syracuse Orange",
+   "home": "Syracuse Orange",
+   "away": "Georgia Tech Yellow Jackets",
+   "start": "2027-01-02T17:00:00Z",
+   "market": "spreads",
+   "name": "Georgia Tech Yellow Jackets",
+   "point": 16.5,
+   "label": "Georgia Tech Yellow Jackets +16.5",
+   "book": "novig",
+   "book_name": "Novig",
+   "price": -102,
+   "dec": 1.9804,
+   "fair": 0.5188,
+   "ev": 0.0275,
+   "side": [
+    "374c5029567a4f56a3141cb34e564bb6",
+    "spreads",
+    "Georgia Tech Yellow Jackets"
+   ],
+   "stake": 100,
+   "found_at": "2027-01-02T03:32:40.022329+00:00",
+   "result": null,
+   "pnl": null,
+   "id": "374c5029567a4f56a3141cb34e564bb6|spreads|Georgia Tech Yellow Jackets|16.5|novig"
+  },
+  {
+   "event_id": "497a309c88d6879588346836f8b74c4f",
+   "sport_key": "americanfootball_ncaaf",
+   "game": "Oklahoma Sooners @ Wisconsin Badgers",
+   "home": "Wisconsin Badgers",
+   "away": "Oklahoma Sooners",
+   "start": "2027-01-02T17:00:00Z",
+   "market": "h2h",
+   "name": "Oklahoma Sooners",
+   "point": null,
+   "label": "Oklahoma Sooners to win",
+   "book": "novig",
+   "book_name": "Novig",
+   "price": -111,
+   "dec": 1.9009,
+   "fair": 0.5396,
+   "ev": 0.0258,
+   "side": [
+    "497a309c88d6879588346836f8b74c4f",
+    "h2h",
+    "Oklahoma Sooners"
+   ],
+   "stake": 100,
+   "found_at": "2027-01-02T03:32:40.022329+00:00",
+   "result": null,
+   "pnl": null,
+   "id": "497a309c88d6879588346836f8b74c4f|h2h|Oklahoma Sooners|None|novig"
+  }
+ ],
+ "now": [
+  {
+   "event_id": "374c5029567a4f56a3141cb34e564bb6",
+   "sport_key": "basketball_ncaab",
+   "game": "Georgia Tech Yellow Jackets @ Syracuse Orange",
+   "home": "Syracuse Orange",
+   "away": "Georgia Tech Yellow Jackets",
+   "start": "2027-01-02T17:00:00Z",
+   "market": "spreads",
+   "name": "Georgia Tech Yellow Jackets",
+   "point": 16.5,
+   "label": "Georgia Tech Yellow Jackets +16.5",
+   "book": "novig",
+   "book_name": "Novig",
+   "price": -102,
+   "dec": 1.9804,
+   "fair": 0.5188,
+   "ev": 0.0275
+  },
+  {
+   "event_id": "497a309c88d6879588346836f8b74c4f",
+   "sport_key": "americanfootball_ncaaf",
+   "game": "Oklahoma Sooners @ Wisconsin Badgers",
+   "home": "Wisconsin Badgers",
+   "away": "Oklahoma Sooners",
+   "start": "2027-01-02T17:00:00Z",
+   "market": "h2h",
+   "name": "Oklahoma Sooners",
+   "point": null,
+   "label": "Oklahoma Sooners to win",
+   "book": "novig",
+   "book_name": "Novig",
+   "price": -111,
+   "dec": 1.9009,
+   "fair": 0.5396,
+   "ev": 0.0258
+  }
+ ],
  "recent": [
+  {
+   "event_id": "fd7f1e2627194d4c3aac56e52b2313f2",
+   "sport_key": "basketball_nba",
+   "game": "Orlando Magic @ Detroit Pistons",
+   "home": "Detroit Pistons",
+   "away": "Orlando Magic",
+   "start": "2027-01-02T00:40:00Z",
+   "market": "h2h",
+   "name": "Orlando Magic",
+   "point": null,
+   "label": "Orlando Magic to win",
+   "book": "novig",
+   "book_name": "Novig",
+   "price": 233,
+   "dec": 3.33,
+   "fair": 0.3102,
+   "ev": 0.0331,
+   "side": [
+    "fd7f1e2627194d4c3aac56e52b2313f2",
+    "h2h",
+    "Orlando Magic"
+   ],
+   "stake": 100,
+   "found_at": "2027-01-01T16:21:31.673109+00:00",
+   "result": "LOSS",
+   "pnl": -100,
+   "id": "fd7f1e2627194d4c3aac56e52b2313f2|h2h|Orlando Magic|None|novig",
+   "graded_at": "2027-01-02T03:32:40.022329+00:00"
+  },
   {
    "event_id": "ea45dd769f60f2e0e0770554f0f1d3fe",
    "sport_key": "icehockey_nhl",
@@ -2492,35 +2615,6 @@
    "result": "LOSS",
    "pnl": -100,
    "id": "03cb08c26d41dbec6d1661db77685caa|h2h|Monmouth Hawks|None|novig",
-   "graded_at": "2026-12-31T20:43:48.944081+00:00"
-  },
-  {
-   "event_id": "179d3867fda46f575ed3f59f5714b6d6",
-   "sport_key": "basketball_ncaab",
-   "game": "Southern Miss Golden Eagles @ Georgia St Panthers",
-   "home": "Georgia St Panthers",
-   "away": "Southern Miss Golden Eagles",
-   "start": "2026-12-31T18:00:00Z",
-   "market": "totals",
-   "name": "Over",
-   "point": 148.5,
-   "label": "Over 148.5",
-   "book": "novig",
-   "book_name": "Novig",
-   "price": 104,
-   "dec": 2.04,
-   "fair": 0.5043,
-   "ev": 0.0288,
-   "side": [
-    "179d3867fda46f575ed3f59f5714b6d6",
-    "totals",
-    "Over"
-   ],
-   "stake": 100,
-   "found_at": "2026-12-31T15:11:41.126513+00:00",
-   "result": "LOSS",
-   "pnl": -100,
-   "id": "179d3867fda46f575ed3f59f5714b6d6|totals|Over|148.5|novig",
    "graded_at": "2026-12-31T20:43:48.944081+00:00"
   }
  ]
