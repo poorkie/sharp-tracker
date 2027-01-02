@@ -1,6 +1,6 @@
 # Sharp Tracker: graded record
 
-Updated 2027-01-02 13:10 UTC. Every alert is logged at the price when it fired and graded automatically, losses included. CLV = price at game start minus alert price; consistently positive CLV is the strongest sign of real edge.
+Updated 2027-01-02 13:20 UTC. Every alert is logged at the price when it fired and graded automatically, losses included. CLV = price at game start minus alert price; consistently positive CLV is the strongest sign of real edge.
 
 ## Overall
 | | Record | Units ($100 = 1u) | ROI | Avg CLV | Beat close | Pending |
@@ -31,7 +31,7 @@ Updated 2027-01-02 13:10 UTC. Every alert is logged at the price when it fired a
 |---|---|---|---|---|---|---|---|
 | 2027-01-02 11:00 | NFL | [Chargers: Chiefs vs. Chargers](https://polymarket.com/event/nfl-kc-lac-2027-01-03) | 0.23 | 0.23 | 24% | 3 / $2,936 | pending |
 | 2027-01-02 08:40 | NFL | [Chargers +7.5: Chiefs vs. Chargers](https://polymarket.com/event/nfl-kc-lac-2027-01-03) | 0.53 | 0.53 | – | 3 / $7,402 | pending |
-| 2027-01-02 07:40 | NBA | [Cavaliers: Cavaliers vs. Hornets](https://polymarket.com/event/nba-cle-cha-2027-01-02) | 0.56 | 0.56 | 57% | 6 / $4,048 | pending |
+| 2027-01-02 07:40 | NBA | [Cavaliers: Cavaliers vs. Hornets](https://polymarket.com/event/nba-cle-cha-2027-01-02) | 0.56 | 0.56 | 57% | 8 / $7,225 | pending |
 | 2027-01-01 23:58 | NBA | [Rockets -14.5: Mavericks vs. Rockets](https://polymarket.com/event/nba-dal-hou-2027-01-01) | 0.45 | 0.47 | – | 5 / $13,177 | LOSS (-100) |
 | 2027-01-01 23:58 | NBA | [Over 229.5: 76ers vs. Bucks](https://polymarket.com/event/nba-phi-mil-2027-01-01) | 0.51 | 0.51 | – | 6 / $2,803 | LOSS (-100) |
 | 2027-01-01 20:40 | NBA | [Under 211.5: Magic vs. Pistons](https://polymarket.com/event/nba-orl-det-2027-01-01) | 0.48 | 0.47 | – | 5 / $11,624 | LOSS (-100) |
