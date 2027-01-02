@@ -46597,8 +46597,8 @@
   "idx": 1,
   "market_type": "moneyline",
   "pick": "Wizards",
-  "pnl_100": null,
-  "result": null,
+  "pnl_100": -100.0,
+  "result": "LOSS",
   "sport": "nba",
   "url": "https://polymarket.com/event/nba-sas-was-2027-01-01",
   "venues": {
@@ -46606,6 +46606,7 @@
     "ask": 0.16,
     "ask_size": 14171.73,
     "fee": 0.0094,
+    "pnl_100": -100.0,
     "status": "ok",
     "team": "Washington",
     "ticker": "KXNBAGAME-27JAN01SASWAS-WAS",
@@ -46625,13 +46626,14 @@
   "elite_price": 0.3,
   "elite_roi": 0.1463,
   "elite_ts": "2027-01-01T23:02:19+00:00",
-  "elite_usd": 81366.18,
+  "elite_usd": 81879.63,
   "elite_wallets": [
    "0xf9dcbb0a9b740625738cdd7cf83db99c7deaaba7",
    "0x4f29e103339919c4baaea2a60195cf1c8bb27a7e",
    "0xb4f978be63cdf75554b0b46a4262a6db597cc9a7",
    "0x0d6a1ada6d7ff785ab4b7263d9ce8e2baa85aa98",
-   "0xe40172522c7c64afa2d052ddae6c92cd0f417b88"
+   "0xe40172522c7c64afa2d052ddae6c92cd0f417b88",
+   "0x277ba20ae11cd6a022e2f087dc7ee3835ab031fa"
   ],
   "event_title": "Minnesota Wild vs. Pittsburgh Penguins",
   "fill_price": 0.3,
@@ -46759,33 +46761,36 @@
   }
  },
  {
-  "alerted_at": "2027-01-02T00:30:19.129598+00:00",
+  "alerted_at": "2027-01-02T00:34:47.603636+00:00",
   "cid": "0x0166e2917801148cd7ca8e4e3453ed073b000000000000000000000000000000",
-  "delay_s": -79,
+  "delay_s": 189,
   "elite_n": 1162,
   "elite_price": 0.76,
   "elite_roi": 0.1614,
   "elite_ts": "2027-01-02T00:31:38+00:00",
-  "elite_usd": 653.22,
+  "elite_usd": 1423.22,
   "elite_wallets": [
-   "0xf9dcbb0a9b740625738cdd7cf83db99c7deaaba7"
+   "0xf9dcbb0a9b740625738cdd7cf83db99c7deaaba7",
+   "0xdc41c39b95453c943174f369926018f6963bdd7e"
   ],
   "event_title": "Clippers vs. Raptors",
   "fill_price": 0.77,
-  "fill_usd_available": 3820.44,
+  "fill_usd_available": 3813.45,
   "grade": "B",
-  "id": "0x0166e291-1-1798849819",
+  "id": "0x0166e291-1-1798850087",
   "idx": 1,
   "market_type": "moneyline",
   "pick": "Raptors",
   "pnl_100": null,
+  "replaced_scan_fill": 0.77,
   "result": null,
+  "source": "live",
   "sport": "nba",
   "url": "https://polymarket.com/event/nba-lac-tor-2027-01-01",
   "venues": {
    "kalshi": {
     "ask": 0.78,
-    "ask_size": 123228.1,
+    "ask_size": 109702.34,
     "fee": 0.012,
     "status": "ok",
     "team": "Toronto",
@@ -46793,14 +46798,106 @@
     "url": "https://kalshi.com/markets/kxnbagame"
    },
    "pmus": {
-    "ask": 0.77,
+    "ask": 0.771,
     "fee": 0.0168,
     "market": "aec-nba-lac-tor-2027-01-01-v2",
-    "raw_ask": 0.231,
-    "raw_bid": 0.23,
+    "raw_ask": 0.23,
+    "raw_bid": 0.229,
     "side": 1,
     "status": "ok",
     "url": "https://polymarket.us/event/nba-lac-tor-2027-01-01"
+   }
+  }
+ },
+ {
+  "alerted_at": "2027-01-02T00:39:52.579292+00:00",
+  "cid": "0x01d8a7ae2611360bd2f69e59452a00e55f000000000000000000000000000000",
+  "delay_s": 261,
+  "elite_n": 1200,
+  "elite_price": 0.69,
+  "elite_roi": 0.1616,
+  "elite_ts": "2027-01-02T00:35:31+00:00",
+  "elite_usd": 2150.23,
+  "elite_wallets": [
+   "0xd9e0aaca471f489be338fd0f91a26e8669a805f2",
+   "0x0d6a1ada6d7ff785ab4b7263d9ce8e2baa85aa98"
+  ],
+  "event_title": "Magic vs. Pistons",
+  "fill_price": 0.7,
+  "fill_usd_available": 85919.4,
+  "grade": "B",
+  "id": "0x01d8a7ae-1-1798850392",
+  "idx": 1,
+  "market_type": "moneyline",
+  "pick": "Pistons",
+  "pnl_100": null,
+  "result": null,
+  "source": "live",
+  "sport": "nba",
+  "url": "https://polymarket.com/event/nba-orl-det-2027-01-01",
+  "venues": {
+   "kalshi": {
+    "ask": 0.7,
+    "ask_size": 202706.1,
+    "fee": 0.0147,
+    "status": "ok",
+    "team": "Detroit",
+    "ticker": "KXNBAGAME-27JAN01ORLDET-DET",
+    "url": "https://kalshi.com/markets/kxnbagame"
+   },
+   "pmus": {
+    "ask": 0.691,
+    "fee": 0.0203,
+    "market": "aec-nba-orl-det-2027-01-01-v2",
+    "raw_ask": 0.31,
+    "raw_bid": 0.309,
+    "side": 1,
+    "status": "ok",
+    "url": "https://polymarket.us/event/nba-orl-det-2027-01-01"
+   }
+  }
+ },
+ {
+  "alerted_at": "2027-01-02T00:39:52.579292+00:00",
+  "cid": "0x01391e8af585fc6abf04244981a2d025e5000000000000000000000000000000",
+  "delay_s": 59,
+  "elite_n": 60,
+  "elite_price": 0.32,
+  "elite_roi": 0.1841,
+  "elite_ts": "2027-01-02T00:38:53+00:00",
+  "elite_usd": 1251.22,
+  "elite_wallets": [
+   "0xce42b95fbb42774924263e8cb9cf6a97d9309090",
+   "0x4f29e103339919c4baaea2a60195cf1c8bb27a7e",
+   "0x350bd0431fdf0df5474a910b1627bc08b23bdf3b",
+   "0xd9e0aaca471f489be338fd0f91a26e8669a805f2"
+  ],
+  "event_title": "Brisbane International, Qualification: Toby Samuel vs Stefano Travaglia",
+  "fill_price": 0.39,
+  "fill_usd_available": 41.94,
+  "grade": "B",
+  "id": "0x01391e8a-0-1798850392",
+  "idx": 0,
+  "market_type": "moneyline",
+  "pick": "Toby Samuel",
+  "pnl_100": null,
+  "result": null,
+  "source": "live",
+  "sport": "atp",
+  "url": "https://polymarket.com/event/atp-samuel-travagl-2027-01-01",
+  "venues": {
+   "kalshi": {
+    "ask": 0.4,
+    "ask_size": 0.01,
+    "fee": 0.0168,
+    "status": "ok",
+    "team": "Toby Samuel",
+    "ticker": "KXATPMATCH-27JAN01SAMTRA-SAM",
+    "url": "https://kalshi.com/markets/kxatpmatch"
+   },
+   "pmus": {
+    "reason": "404 Client Error: Not Found for url: https://gateway.polymarket.us/v1/events/slug/atp-samuel-travagl-2027-01-01",
+    "status": "not_listed"
    }
   }
  }
