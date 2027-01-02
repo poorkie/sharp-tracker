@@ -1,18 +1,18 @@
 {
- "updated": "2027-01-02T01:03:09.976327+00:00",
- "last_look": "2027-01-02T01:03:09.976327+00:00",
+ "updated": "2027-01-02T01:43:37.432736+00:00",
+ "last_look": "2027-01-02T01:43:37.432736+00:00",
  "min_ev": 0.02,
  "stake": 100.0,
  "record": {
-  "n": 162,
+  "n": 163,
   "w": 62,
-  "l": 100,
+  "l": 101,
   "push": 0,
-  "profit": -2157.38,
-  "roi": -0.1332,
-  "expected_w": 71.8,
+  "profit": -2257.38,
+  "roi": -0.1385,
+  "expected_w": 72.2,
   "avg_ev": 0.0308,
-  "pending": 4
+  "pending": 3
  },
  "by_book": {
   "Kalshi": {
@@ -27,15 +27,15 @@
    "pending": 0
   },
   "Novig": {
-   "n": 161,
+   "n": 162,
    "w": 61,
-   "l": 100,
+   "l": 101,
    "push": 0,
-   "profit": -2258.09,
-   "roi": -0.1403,
-   "expected_w": 71.3,
-   "avg_ev": 0.0308,
-   "pending": 4
+   "profit": -2358.09,
+   "roi": -0.1456,
+   "expected_w": 71.6,
+   "avg_ev": 0.0309,
+   "pending": 3
   }
  },
  "by_sport": {
@@ -73,28 +73,28 @@
    "pending": 0
   },
   "icehockey_nhl": {
-   "n": 27,
+   "n": 28,
    "w": 9,
-   "l": 18,
+   "l": 19,
    "push": 0,
-   "profit": -679.91,
-   "roi": -0.2518,
-   "expected_w": 11.3,
-   "avg_ev": 0.0284,
-   "pending": 1
+   "profit": -779.91,
+   "roi": -0.2785,
+   "expected_w": 11.6,
+   "avg_ev": 0.0289,
+   "pending": 0
   }
  },
  "by_market": {
   "h2h": {
-   "n": 81,
+   "n": 82,
    "w": 27,
-   "l": 54,
+   "l": 55,
    "push": 0,
-   "profit": -1237.45,
-   "roi": -0.1528,
-   "expected_w": 32.2,
-   "avg_ev": 0.0354,
-   "pending": 4
+   "profit": -1337.45,
+   "roi": -0.1631,
+   "expected_w": 32.6,
+   "avg_ev": 0.0355,
+   "pending": 3
   },
   "spreads": {
    "n": 45,
@@ -132,15 +132,15 @@
    "pending": 1
   },
   "+3-5%": {
-   "n": 42,
+   "n": 43,
    "w": 13,
-   "l": 29,
+   "l": 30,
    "push": 0,
-   "profit": -799.93,
-   "roi": -0.1905,
-   "expected_w": 17.7,
-   "avg_ev": 0.0368,
-   "pending": 3
+   "profit": -899.93,
+   "roi": -0.2093,
+   "expected_w": 18.0,
+   "avg_ev": 0.0369,
+   "pending": 2
   },
   "+5% or more": {
    "n": 12,
@@ -178,15 +178,15 @@
    "pending": 0
   },
   "3 +150 to +249": {
-   "n": 43,
+   "n": 44,
    "w": 8,
-   "l": 35,
+   "l": 36,
    "push": 0,
-   "profit": -1946.0,
-   "roi": -0.4526,
-   "expected_w": 15.3,
-   "avg_ev": 0.0344,
-   "pending": 3
+   "profit": -2046.0,
+   "roi": -0.465,
+   "expected_w": 15.7,
+   "avg_ev": 0.0346,
+   "pending": 2
   },
   "4 +250 or longer": {
    "n": 12,
@@ -246,11 +246,40 @@
    "book_name": "Novig",
    "price": 300,
    "dec": 4.0,
-   "fair": 0.2556,
-   "ev": 0.0225
+   "fair": 0.2561,
+   "ev": 0.0245
   }
  ],
  "recent": [
+  {
+   "event_id": "ea45dd769f60f2e0e0770554f0f1d3fe",
+   "sport_key": "icehockey_nhl",
+   "game": "Minnesota Wild @ Pittsburgh Penguins",
+   "home": "Pittsburgh Penguins",
+   "away": "Minnesota Wild",
+   "start": "2027-01-01T23:10:00Z",
+   "market": "h2h",
+   "name": "Pittsburgh Penguins",
+   "point": null,
+   "label": "Pittsburgh Penguins to win",
+   "book": "novig",
+   "book_name": "Novig",
+   "price": 203,
+   "dec": 3.03,
+   "fair": 0.3442,
+   "ev": 0.043,
+   "side": [
+    "ea45dd769f60f2e0e0770554f0f1d3fe",
+    "h2h",
+    "Pittsburgh Penguins"
+   ],
+   "stake": 100,
+   "found_at": "2027-01-01T13:01:40.760585+00:00",
+   "result": "LOSS",
+   "pnl": -100,
+   "id": "ea45dd769f60f2e0e0770554f0f1d3fe|h2h|Pittsburgh Penguins|None|novig",
+   "graded_at": "2027-01-02T01:43:37.432736+00:00"
+  },
   {
    "event_id": "be0c477711bf07b464662259c000e141",
    "sport_key": "basketball_ncaab",
@@ -2540,35 +2569,6 @@
    "result": "LOSS",
    "pnl": -100,
    "id": "179d3867fda46f575ed3f59f5714b6d6|totals|Over|148.5|novig",
-   "graded_at": "2026-12-31T20:43:48.944081+00:00"
-  },
-  {
-   "event_id": "179d3867fda46f575ed3f59f5714b6d6",
-   "sport_key": "basketball_ncaab",
-   "game": "Southern Miss Golden Eagles @ Georgia St Panthers",
-   "home": "Georgia St Panthers",
-   "away": "Southern Miss Golden Eagles",
-   "start": "2026-12-31T18:00:00Z",
-   "market": "h2h",
-   "name": "Southern Miss Golden Eagles",
-   "point": null,
-   "label": "Southern Miss Golden Eagles to win",
-   "book": "novig",
-   "book_name": "Novig",
-   "price": 285,
-   "dec": 3.85,
-   "fair": 0.2661,
-   "ev": 0.0245,
-   "side": [
-    "179d3867fda46f575ed3f59f5714b6d6",
-    "h2h",
-    "Southern Miss Golden Eagles"
-   ],
-   "stake": 100,
-   "found_at": "2026-12-31T17:12:17.166083+00:00",
-   "result": "LOSS",
-   "pnl": -100,
-   "id": "179d3867fda46f575ed3f59f5714b6d6|h2h|Southern Miss Golden Eagles|None|novig",
    "graded_at": "2026-12-31T20:43:48.944081+00:00"
   }
  ]
