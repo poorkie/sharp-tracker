@@ -37267,5 +37267,93 @@
     "url": "https://polymarket.us/event/nba-lac-tor-2027-01-01"
    }
   }
+ },
+ {
+  "alerted_at": "2027-01-02T00:39:52.579292+00:00",
+  "cid": "0x01d8a7ae2611360bd2f69e59452a00e55f000000000000000000000000000000",
+  "delay_s": 261,
+  "elite_n": 1200,
+  "elite_price": 0.69,
+  "elite_roi": 0.1616,
+  "elite_ts": "2027-01-02T00:35:31+00:00",
+  "elite_usd": 281.31,
+  "elite_wallets": [
+   "0xd9e0aaca471f489be338fd0f91a26e8669a805f2"
+  ],
+  "event_title": "Magic vs. Pistons",
+  "fill_price": 0.7,
+  "fill_usd_available": 85919.4,
+  "grade": "B",
+  "id": "0x01d8a7ae-1-1798850392",
+  "idx": 1,
+  "market_type": "moneyline",
+  "pick": "Pistons",
+  "pnl_100": null,
+  "result": null,
+  "source": "live",
+  "sport": "nba",
+  "url": "https://polymarket.com/event/nba-orl-det-2027-01-01",
+  "venues": {
+   "kalshi": {
+    "ask": 0.7,
+    "ask_size": 202706.1,
+    "fee": 0.0147,
+    "status": "ok",
+    "team": "Detroit",
+    "ticker": "KXNBAGAME-27JAN01ORLDET-DET",
+    "url": "https://kalshi.com/markets/kxnbagame"
+   },
+   "pmus": {
+    "ask": 0.691,
+    "fee": 0.0203,
+    "market": "aec-nba-orl-det-2027-01-01-v2",
+    "raw_ask": 0.31,
+    "raw_bid": 0.309,
+    "side": 1,
+    "status": "ok",
+    "url": "https://polymarket.us/event/nba-orl-det-2027-01-01"
+   }
+  }
+ },
+ {
+  "alerted_at": "2027-01-02T00:39:52.579292+00:00",
+  "cid": "0x01391e8af585fc6abf04244981a2d025e5000000000000000000000000000000",
+  "delay_s": 59,
+  "elite_n": 60,
+  "elite_price": 0.32,
+  "elite_roi": 0.1841,
+  "elite_ts": "2027-01-02T00:38:53+00:00",
+  "elite_usd": 320.0,
+  "elite_wallets": [
+   "0xce42b95fbb42774924263e8cb9cf6a97d9309090"
+  ],
+  "event_title": "Brisbane International, Qualification: Toby Samuel vs Stefano Travaglia",
+  "fill_price": 0.39,
+  "fill_usd_available": 41.94,
+  "grade": "B",
+  "id": "0x01391e8a-0-1798850392",
+  "idx": 0,
+  "market_type": "moneyline",
+  "pick": "Toby Samuel",
+  "pnl_100": null,
+  "result": null,
+  "source": "live",
+  "sport": "atp",
+  "url": "https://polymarket.com/event/atp-samuel-travagl-2027-01-01",
+  "venues": {
+   "kalshi": {
+    "ask": 0.4,
+    "ask_size": 0.01,
+    "fee": 0.0168,
+    "status": "ok",
+    "team": "Toby Samuel",
+    "ticker": "KXATPMATCH-27JAN01SAMTRA-SAM",
+    "url": "https://kalshi.com/markets/kxatpmatch"
+   },
+   "pmus": {
+    "reason": "404 Client Error: Not Found for url: https://gateway.polymarket.us/v1/events/slug/atp-samuel-travagl-2027-01-01",
+    "status": "not_listed"
+   }
+  }
  }
 ]
